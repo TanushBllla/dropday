@@ -258,6 +258,24 @@ try:
     shot("4-trip")
     no_sideways("trip")
 
+    # Moving through the item rows with Tab alone must not change any answer or the plan (a dropdown's
+    # blur used to re-fire its handler, which cleared the row's answer and replaced the trip).
+    snapshot = ("JSON.stringify([...document.querySelectorAll('#review input:checked, #review .wrap-inner input')]"
+                ".map(e => e.type === 'radio' ? e.value + ':' + e.checked : e.value))")
+    before_answers, before_sign = js(snapshot), text_of("#plan .sign h2")
+    js("document.querySelector('#row-0 .wrap-inner input').focus()")
+    for _ in range(40):  # Tab until focus leaves the item list (stops before the visit-day box)
+        key("Tab", "Tab", 9)
+        time.sleep(0.12)
+        if not js("!!(document.activeElement && document.activeElement.closest('#review'))"):
+            break
+    time.sleep(1.2)
+    check("tabbing through the rows keeps every answer", js(snapshot) == before_answers, js(snapshot)[:200])
+    check("tabbing through the rows keeps the plan", text_of("#plan .sign h2") == before_sign, text_of("#plan .sign h2"))
+    key("Escape", "Escape", 27)
+    js("document.activeElement && document.activeElement.blur()")
+    time.sleep(0.5)
+
     # Same pile, two towns.
     wait("[...document.querySelectorAll('.compare-box button')].some(b => b.innerText.includes('Compare with Old Bridge Township'))",
          "the compare button")

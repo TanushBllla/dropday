@@ -329,15 +329,15 @@ class MotionAndFocusTest(unittest.TestCase):
 
     def test_motion_timings_and_reduced_motion(self):
         self.assertIn("background-color 120ms ease-out", app.CSS)
-        self.assertIn("animation: dd-arrive 160ms ease-out", app.CSS)
+        self.assertIn("animation: dd-arrive 240ms var(--dd-ease)", app.CSS)
         reduced = app.CSS.split("@media (prefers-reduced-motion: reduce)")[1].split("@media")[0]
         self.assertIn("transition: none !important", reduced)
         self.assertIn(".quick-pick label:has(input:checked) span", reduced)  # beats the selected-state rule
         self.assertIn("animation: none", reduced)
-        self.assertIn("translateY(4px)", app.CSS)
+        self.assertIn("translateY(6px)", app.CSS)
 
-    def test_dark_focus_ring_is_mint(self):
-        self.assertIn("--dd-focus: #8FCFA8", app.CSS)
+    def test_dark_focus_ring_is_lime(self):
+        self.assertIn("--dd-focus: #DDF781", app.CSS)
         self.assertIn("outline: 3px solid var(--dd-focus) !important", app.CSS)
 
     def test_summary_highlight_only_on_town_change(self):

@@ -236,7 +236,7 @@ class CountyTripTests(unittest.TestCase):
 
     def test_trip_is_labeled_county_level_and_never_verified(self):
         html = plan("Tinton Falls", ["paint"], ["Oil-based"])
-        self.assertIn("County level only: drop-off trip: 1 stop", html)
+        self.assertIn("County-level drop-off trip: 1 stop", html)
         self.assertIn("County level only.", html)
         self.assertIn("DropDay hasn't verified Tinton Falls Borough", html)
         self.assertIn("using the county program's official pages (county level only)", html)
@@ -258,7 +258,7 @@ class CountyTripTests(unittest.TestCase):
 
     def test_unsure_type_and_unknown_items_go_to_checking(self):
         html = plan("Tinton Falls", ["paint", "aerosol_can"], ["Not sure", "Something else, not empty"])
-        self.assertIn("County level only: drop-off trip: 0 stops", html)
+        self.assertIn("County-level drop-off trip: 0 stops", html)
         self.assertIn("takes some types and not others", html)
         self.assertIn("doesn't say whether this is accepted", html)
 
@@ -278,14 +278,14 @@ class CountyTripTests(unittest.TestCase):
     def test_empty_spray_can_only_where_the_page_says_so(self):
         ocean = plan("Toms River", ["aerosol_can"], ["Empty"])                      # Ocean: "full or empty spray cans"
         sussex = plan("Newton", ["aerosol_can"], ["Empty"])
-        self.assertIn("County level only: drop-off trip: 1 stop", ocean)
+        self.assertIn("County-level drop-off trip: 1 stop", ocean)
         self.assertIn("full or empty spray cans", ocean)
         self.assertIn("Empty cans aren't covered", sussex)
 
     def test_sussex_center_takes_oil_but_paint_waits_for_events(self):
         html = plan("Newton", ["paint", "motor_oil"], ["Oil-based"])
         self.assertIn("34 South Route 94, Lafayette, NJ 07848", html)
-        self.assertIn("County level only: drop-off trip: 1 stop", html)
+        self.assertIn("County-level drop-off trip: 1 stop", html)
         self.assertIn("SCMUA's year-round site doesn't take this. It's taken only at the county's hazardous waste collection events", html)
         self.assertIn("The next is in June 2027; no day was posted", html)
         self.assertNotIn("SCMUA's page says not to bring this. SCMUA takes", html)
@@ -337,7 +337,7 @@ class CountyReviewFixTests(unittest.TestCase):
 
     def test_monmouth_spray_paint_is_named(self):
         html = plan("Tinton Falls", ["aerosol_can"], ["Spray paint, not empty"])
-        self.assertIn("County level only: drop-off trip: 1 stop", html)
+        self.assertIn("County-level drop-off trip: 1 stop", html)
         self.assertEqual(html.count("separate holiday schedule page"), 1)
 
     def test_no_empty_sources_fold(self):

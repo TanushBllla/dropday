@@ -79,6 +79,8 @@ ICONS = {  # one small stroke set, drawn in the text color
     "home": '<path d="m3.5 11 8.5-7 8.5 7"/><path d="M5.5 9.8V20h13V9.8"/>',
     "book": '<path d="M5 4.5h11a3 3 0 0 1 3 3V20H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h11"/>',
     "swap": '<path d="M4 8h14l-3.5-3.5M20 16H6l3.5 3.5"/>',
+    "up-left": '<path d="M17 19 7 9M7 16V9h7"/>',
+    "up-right": '<path d="M7 19 17 9M10 9h7v7"/>',
     "camera": '<path d="M4 8h3.2l1.6-2.5h6.4L16.8 8H20v11H4z"/><circle cx="12" cy="13.2" r="3.2"/>',
     "list": '<path d="M8.5 7h11M8.5 12h11M8.5 17h11M4.5 7v.1M4.5 12v.1M4.5 17v.1"/>',
 }
@@ -623,17 +625,17 @@ def summary_block(plan, rules):
     stops, day = plan["stops"], plan["day"]
     county_only = rules.get("scope") == cp.SCOPE
     plural = "" if len(stops) == 1 else "s"
-    lead = "County level only: drop-off trip" if county_only else "Your trip"
+    lead = "County-level drop-off trip" if county_only else "Your trip"
     title = f"{lead} for {day_label(day)}: {len(stops)} stop{plural}" if day else f"{lead}: {len(stops)} stop{plural}"
     routed = sum(len(s["items"]) for s in stops) + len(plan["home"])
     total = routed + len(plan["check_first"]) + sum(len(s["items"]) for s in plan["not_this_day"])
     day_text = day_label(day) if day else "Any day (regular hours)"
-    meter = "".join(f'<i class="{"on" if k < routed else "off"}"></i>' for k in range(total))
+    meter = "".join(f'<i class="{"on" if k < routed else "off"}" style="--i:{k}"></i>' for k in range(total))
     basis = ("using the county program's official pages (county level only)." if county_only
              else "using verified local rules.")
     said = (f"{'County-level drop-off' if county_only else 'Trip'} plan for {rules['town']['name']}, {day_text}: "
             f"{len(stops)} stop{plural}, {routed} of {total} placed.")
-    out = [f'<div class="sign"><div class="sign-ctx"><p class="trip-where">{icon("pin")}{esc(rules["town"]["name"])}, '
+    out = [f'<div class="sign{" sign-svc" if county_only else ""}"><div class="sign-ctx"><p class="trip-where">{icon("pin")}{esc(rules["town"]["name"])}, '
            f'{esc(rules["town"]["county"])}</p><p class="trip-day">{icon("calendar")}{day_text}</p></div>'
            f'<h2>{title}</h2>',
            f'<p class="coverage"><span class="meter" aria-hidden="true">{meter}</span>'
@@ -792,7 +794,8 @@ def county_block(geoid, confirmed):
             line += f' {esc(site["note"])}'
         places.append(line + f' {link(directions_link(site["address"]), "Directions")}')
     out = [f'<section class="directory county"><h3>{icon("pin")}{esc(county)} hazardous waste drop-off</h3>',
-           f'<p class="cty-chip">County level only · checked {program["sources"][0]["last_checked"]}</p>',
+           f'<p class="cty-chip"><span class="chip chip-dir">County level only</span> '
+           f'<span class="cty-date">checked {program["sources"][0]["last_checked"]}</span></p>',
            f'<p>Run by {esc(program["run_by"])}. {esc(program["how"])}</p>']
     if when:
         out.append("<h4>Upcoming dates</h4>" + bullet_list(when))
@@ -844,7 +847,7 @@ def format_directory(geoid, confirmed, day=None):
     return ('<div class="trip"><header class="trip-head"><div class="sign sign-dir"><div class="sign-ctx">'
             f'<p class="trip-where">{icon("pin")}{esc(pl.label(geoid))}</p></div><h2>Directory only</h2>'
             f'<span class="sr-only" data-dd-announce="trip">Directory only for {esc(pl.label(geoid))}.</span></div>'
-            '<p class="visit-warn" role="note">DropDay hasn\'t verified trip planning for this town, so it won\'t '
+            '<p class="visit-warn county-only" role="note">DropDay hasn\'t verified trip planning for this town, so it won\'t '
             "suggest town stops, town hours or a visit day. "
             + ("Below is your county's hazardous waste drop-off, confirmed on the county's own page, then the official directory for everything else.</p>"
                if block else "Use the official directory below.</p>")
@@ -1084,96 +1087,105 @@ county recycling coordinator ([NJDEP list]({pl.STATEWIDE["sources"]["njdep_coord
 """
 
 
-# ---------- look: a local wayfinding guide (warm paper, one deep green, road-sign type) ----------
+# ---------- look: warm paper, light big type, one deep-teal sign for verified routes ----------
+# Reference: &why's GWH Impact Report case (why.de/cases/gwh-impact-report): cream paper, near-black text,
+# large light headlines with tight tracking, pill buttons with a lime primary, full-width black bands, and a
+# block mosaic in GWH's teal / lime / peach / pink. The mosaic here is plain CSS squares, not their artwork.
+# Meaning never rides on colour alone: solid deep-teal sign = a verified route; pale mint outlined sign =
+# information only (directory, county level); peach = check first. The words always say it too.
 
 THEME = gr.themes.Base(
-    primary_hue="green",
+    primary_hue="lime",
     neutral_hue="stone",
-    font=[gr.themes.GoogleFont("Public Sans"), "system-ui", "sans-serif"],
+    font=[gr.themes.GoogleFont("Atkinson Hyperlegible Next", weights=(300, 400, 600, 700)), "system-ui", "sans-serif"],
 ).set(
-    body_background_fill="#F3F0E8",
-    body_background_fill_dark="#161915",
-    background_fill_primary="#FFFDF8",
-    background_fill_primary_dark="#1F231E",
-    background_fill_secondary="#FFFDF8",
-    background_fill_secondary_dark="#1F231E",
+    body_background_fill="#FBF7F0",          # cream paper (the reference's page colour)
+    body_background_fill_dark="#121212",
+    background_fill_primary="#FFFFFF",
+    background_fill_primary_dark="#1C1C1C",
+    background_fill_secondary="#FFFFFF",
+    background_fill_secondary_dark="#1C1C1C",
     block_background_fill="transparent",
     block_background_fill_dark="transparent",
     block_border_width="0px",
     block_padding="0px",
-    block_border_color="#D9D2C3",
-    block_border_color_dark="#3A4037",
-    border_color_primary="#D9D2C3",
-    border_color_primary_dark="#3A4037",
-    body_text_color="#20241E",
-    body_text_color_dark="#ECEBE4",
-    body_text_color_subdued="#565B51",
-    body_text_color_subdued_dark="#B3B6AB",
-    block_label_text_color="#20241E",
-    block_label_text_color_dark="#ECEBE4",
-    block_title_text_color="#20241E",
-    block_title_text_color_dark="#ECEBE4",
-    block_title_text_weight="700",
+    block_border_color="#E7E0D5",
+    block_border_color_dark="#2A2724",
+    border_color_primary="#E7E0D5",
+    border_color_primary_dark="#2A2724",
+    body_text_color="#141414",               # 17.3:1 on the paper
+    body_text_color_dark="#F3EFE8",          # 16.4:1
+    body_text_color_subdued="#5C5650",       # 6.8:1
+    body_text_color_subdued_dark="#B8B0A6",  # 8.7:1
+    block_label_text_color="#141414",
+    block_label_text_color_dark="#F3EFE8",
+    block_title_text_color="#141414",
+    block_title_text_color_dark="#F3EFE8",
+    block_title_text_weight="600",
     block_title_text_size="1rem",
-    block_info_text_size="0.92rem",
+    block_info_text_size="0.95rem",
     input_background_fill="#FFFFFF",
-    input_background_fill_dark="#121411",
+    input_background_fill_dark="#1C1C1C",
     input_border_width="1px",
-    input_border_color="#918775",       # 3.54:1 against the input fill
-    input_border_color_dark="#747C70",  # 4.29:1
-    input_border_color_hover="#918775",
-    input_border_color_hover_dark="#747C70",
-    input_border_color_focus="#1D5B3A",
-    input_border_color_focus_dark="#8FCFA8",
-    input_radius="8px",
-    input_text_size="1.02rem",
-    color_accent="#1D5B3A",
-    color_accent_soft="#E4EEE6",
-    color_accent_soft_dark="#233A2B",
-    checkbox_background_color_selected="#1D5B3A",
-    checkbox_background_color_selected_dark="#2E7A51",
-    checkbox_border_color_selected="#1D5B3A",
-    checkbox_border_color_selected_dark="#2E7A51",
-    checkbox_label_background_fill="#FFFDF8",
-    checkbox_label_background_fill_dark="#1F231E",
-    checkbox_label_border_color="#918775",
-    checkbox_label_border_color_dark="#747C70",
-    button_primary_background_fill="#1D5B3A",
-    button_primary_background_fill_dark="#2E7A51",
-    button_primary_background_fill_hover="#164A2F",
-    button_primary_background_fill_hover_dark="#276A46",
-    button_primary_border_color="#1D5B3A",
-    button_primary_border_color_dark="#2E7A51",
-    button_primary_text_color="#FFFFFF",
-    button_primary_text_color_dark="#FFFFFF",
-    button_secondary_background_fill="#FFFDF8",
-    button_secondary_background_fill_dark="#1F231E",
-    button_secondary_background_fill_hover="#ECE8DE",
-    button_secondary_background_fill_hover_dark="#2A2F28",
-    button_secondary_border_color="#918775",
-    button_secondary_border_color_dark="#747C70",
-    button_secondary_text_color="#20241E",
-    button_secondary_text_color_dark="#ECEBE4",
-    button_large_radius="10px",
-    button_large_text_weight="700",
+    input_border_color="#857D74",            # 4.1:1 against the input fill
+    input_border_color_dark="#7D766E",       # 3.8:1
+    input_border_color_hover="#141414",
+    input_border_color_hover_dark="#F3EFE8",
+    input_border_color_focus="#141414",
+    input_border_color_focus_dark="#DDF781",
+    input_radius="14px",
+    input_text_size="1.05rem",
+    input_placeholder_color="#5C5650",       # 7.2:1 on white
+    input_placeholder_color_dark="#B8B0A6",
+    color_accent="#0B4A46",
+    color_accent_soft="#DDF2EE",
+    color_accent_soft_dark="#10302D",
+    checkbox_border_color="#857D74",         # unchecked radios and boxes need a 3:1 edge
+    checkbox_border_color_dark="#7D766E",
+    checkbox_background_color_selected="#0B4A46",
+    checkbox_background_color_selected_dark="#3CBFB5",
+    checkbox_border_color_selected="#0B4A46",
+    checkbox_border_color_selected_dark="#3CBFB5",
+    checkbox_label_background_fill="#FFFFFF",
+    checkbox_label_background_fill_dark="#1C1C1C",
+    checkbox_label_border_color="#857D74",
+    checkbox_label_border_color_dark="#7D766E",
+    button_primary_background_fill="#DDF781",          # lime pill, black text 15.5:1
+    button_primary_background_fill_dark="#DDF781",
+    button_primary_background_fill_hover="#CDEB5E",
+    button_primary_background_fill_hover_dark="#E8FBA6",
+    button_primary_border_color="#141414",             # lime has no edge on cream (1.1:1), so the pill is outlined
+    button_primary_border_color_dark="#DDF781",
+    button_primary_text_color="#141414",
+    button_primary_text_color_dark="#141414",
+    button_secondary_background_fill="#FFFFFF",
+    button_secondary_background_fill_dark="#1C1C1C",
+    button_secondary_background_fill_hover="#F3EEE6",
+    button_secondary_background_fill_hover_dark="#2A2724",
+    button_secondary_border_color="#141414",
+    button_secondary_border_color_dark="#B8B0A6",
+    button_secondary_text_color="#141414",
+    button_secondary_text_color_dark="#F3EFE8",
+    button_large_radius="999px",
+    button_large_text_weight="600",
     button_large_text_size="1.05rem",
-    button_small_radius="8px",
+    button_small_radius="999px",
     button_small_text_weight="600",
     button_small_text_size="0.95rem",
-    button_small_padding="0.55rem 0.9rem",
-    link_text_color="#1D5B3A",
-    link_text_color_dark="#8FCFA8",
-    link_text_color_hover="#164A2F",
-    link_text_color_hover_dark="#B5E2C6",
-    button_border_width="1px",
-    block_radius="12px",
+    button_small_padding="0.55rem 1.1rem",
+    link_text_color="#0B6B64",               # 6.0:1
+    link_text_color_dark="#8EDDD4",          # 12.0:1
+    link_text_color_hover="#0B4A46",
+    link_text_color_hover_dark="#BFE9E3",
+    button_border_width="1.5px",
+    block_radius="16px",
     block_shadow="none",
     block_shadow_dark="none",
     layout_gap="14px",
 )
 
-# Overpass is an open typeface drawn from US highway-sign lettering: it carries the headings, stop
-# numbers and the trip "guide sign". Public Sans (the US Web Design System face) carries everything else.
+# Atkinson Hyperlegible Next (Braille Institute) carries everything: drawn so similar letters stay distinct. Its
+# light weight gives the reference's large, thin headlines; body text stays at the regular weight.
 # Open in light mode unless the address asks for a theme (?__theme=dark still works, and the browser checks use it).
 # Gradio reads ?__theme= when it starts, before this script could change it, so a missing value means one quick
 # reload with ?__theme=light. The CSS rule "body:not(.dark)" below covers Gradio's own dark page background.
@@ -1182,42 +1194,98 @@ LIGHT_FIRST = ("<script>(function(){var u=new URL(window.location.href);"
                "window.location.replace(u.toString());}})();</script>")
 HEAD = (LIGHT_FIRST + '<link rel="preconnect" href="https://fonts.googleapis.com">'
         '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
-        '<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@700;800&display=swap" rel="stylesheet">')
+        '<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@300;400;600;700&display=swap" rel="stylesheet">')
 
 CSS = """
 /* Light mode stays light on a computer set to dark: Gradio's page style paints the body from the system setting. */
 html:not(.dark) body:not(.dark) { background: var(--body-background-fill) !important; color: var(--body-text-color) !important; }
-:root { --dd-surface: #FFFDF8; --dd-border: #D9D2C3; --dd-line: #918775; --dd-green: #1D5B3A; --dd-green-text: #1D5B3A;
-        --dd-green-soft: #E4EEE6; --dd-amber-bg: #FBEFD5; --dd-amber-text: #6B4700; --dd-amber-border: #C99A3E;
-        --dd-off-bg: #ECE8E0; --dd-off-text: #4D5149; --dd-muted: #565B51; --dd-focus: #1D5B3A;
-        --dd-sign: #1D5B3A; --dd-sign-soft: #D4E6DA; --dd-ink: #20241E;
-        --dd-display: "Overpass", "Public Sans", system-ui, sans-serif; }
-.dark { --dd-surface: #1F231E; --dd-border: #3A4037; --dd-line: #747C70; --dd-green: #2E7A51; --dd-green-text: #8FCFA8;
-        --dd-green-soft: #233A2B; --dd-amber-bg: #3A2F17; --dd-amber-text: #F2D28B; --dd-amber-border: #9A7A33;
-        --dd-off-bg: #2B2E29; --dd-off-text: #C9CBC2; --dd-muted: #B3B6AB; --dd-focus: #8FCFA8;
-        --dd-sign: #1F5A3C; --dd-sign-soft: #CFE5D7; --dd-ink: #ECEBE4; }
-.gradio-container { max-width: 760px !important; margin: 0 auto !important; padding: 0 0 3rem !important; }
-.gradio-container .main { padding: 1rem 1.25rem !important; }
+/* Tokens. Light: cream paper, near-black ink. Ratios are on the paper unless noted. */
+:root { --dd-paper: #FBF7F0; --dd-surface: #FFFFFF; --dd-ink: #141414; --dd-muted: #5C5650;     /* 17.3, 6.8 */
+        --dd-line: #857D74; --dd-border: #E7E0D5;                                               /* 4.1 control edge on white; hairline */
+        --dd-sign: #0B4A46; --dd-sign-soft: #BFE9E3;                                            /* white 10.1; mint 7.7 on it */
+        --dd-accent: #0B4A46; --dd-accent-hover: #083A37; --dd-lime: #DDF781; --dd-band: #000000;
+        --dd-ok-text: #0B6B64; --dd-ok-soft: #EEF8C8;                                           /* 6.0 */
+        --dd-svc: #0E8A81; --dd-svc-text: #0B5C56; --dd-svc-soft: #DDF2EE;                      /* 4.0 edge; 6.7 on soft */
+        --dd-amber-bg: #FCE5D6; --dd-amber-text: #7A3410; --dd-amber-border: #C2612B;           /* 7.4; edge 3.9 */
+        --dd-off-bg: #EFEAE2; --dd-off-text: #3D3833; --dd-route: #CFC6B8; --dd-focus: #0B4A46;
+        --dd-t1: #0B4A46; --dd-t2: #2BB7AE; --dd-t3: #C9E85A; --dd-t4: #F7B497; --dd-t5: #F6DEDA; --dd-t6: #FFFFFF;
+        --dd-reflect: rgba(255, 255, 255, .9); --dd-ease: cubic-bezier(.2, .7, .2, 1);
+        --dd-display: "Atkinson Hyperlegible Next", system-ui, sans-serif; }
+.dark { --dd-paper: #121212; --dd-surface: #1C1C1C; --dd-ink: #F3EFE8; --dd-muted: #B8B0A6;     /* 16.4, 8.7 */
+        --dd-line: #7D766E; --dd-border: #2A2724;                                               /* 3.8 on surface */
+        --dd-sign: #0B4A46; --dd-sign-soft: #BFE9E3;                                            /* white 10.1; its edge is the white ring */
+        --dd-accent: #3CBFB5; --dd-accent-hover: #5ACDC4; --dd-band: #000000;
+        --dd-ok-text: #8EDDD4; --dd-ok-soft: #1F2A12;                                           /* 12.0 */
+        --dd-svc: #3CBFB5; --dd-svc-text: #BFE9E3; --dd-svc-soft: #10302D;                      /* 8.3 edge; 10.8 */
+        --dd-amber-bg: #3A2217; --dd-amber-text: #F7C3A3; --dd-amber-border: #D9814F;           /* 9.4; edge 6.4 */
+        --dd-off-bg: #2A2622; --dd-off-text: #E6E0D8; --dd-route: #3A3632; --dd-focus: #DDF781; }
+.gradio-container { max-width: 860px !important; margin: 0 auto !important; padding: 0 0 0 !important; }
+/* The bands paint past the column; Gradio clips its container, so let them through (shadows never widen the page). */
+.gradio-container { overflow: visible !important; }
+html, body { overflow-x: clip; }
+.gradio-container .main { padding: 1rem clamp(1rem, 4vw, 1.5rem) 0 !important; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-.ic { width: 1.15em; height: 1.15em; flex: none; vertical-align: -.2em; }
+.ic { width: 1.15em; height: 1.15em; flex: none; vertical-align: -.2em; color: inherit !important; }
+/* Full-width bands without sideways scroll: paint past the column with a shadow, clip it to the viewport. */
+.band { position: relative; background: var(--dd-band); color: #FBF7F0; box-shadow: 0 0 0 100vmax var(--dd-band);
+        clip-path: inset(0 -100vmax); }
 
-/* Masthead: the product name, what it does, and exactly where it is verified. */
-.mast { padding: 1.5rem 0 .25rem; }
-.mast-brand { display: flex; align-items: center; gap: .55rem; margin: 0; font-family: var(--dd-display);
-              font-weight: 800; font-size: 1.3rem; letter-spacing: .005em; line-height: 1; }
-.mast-brand svg { width: 34px; height: 34px; flex: none; }
-.mast h1 { font-family: var(--dd-display); font-weight: 800; font-size: clamp(1.75rem, 6.2vw, 2.5rem); line-height: 1.08;
-           letter-spacing: -.012em; margin: 1.1rem 0 .55rem; max-width: 19ch; }
-.mast-cov { margin: 0; color: var(--dd-muted); font-size: 1rem; line-height: 1.5; max-width: 58ch; }
+/* Masthead: a pill bar, the promise in large light type, and a block mosaic. */
+.mast { padding: .75rem 0 0; }
+.mast-bar { display: flex; align-items: center; justify-content: space-between; gap: .75rem; flex-wrap: wrap; }
+.mast-pill { display: inline-flex; align-items: center; gap: .25rem; padding: .3rem .4rem .3rem .3rem; border-radius: 999px;
+             background: #262626; color: #FBF7F0; }
+.mast-brand { display: inline-flex; align-items: center; gap: .45rem; margin: 0; padding: .35rem .9rem .35rem .4rem; border-radius: 999px;
+              background: #4A4A4A; font: 700 1.05rem/1 var(--dd-display); color: #fff; }
+.mast-brand svg { width: 26px; height: 26px; flex: none; }
+.mast-pill a { color: #FBF7F0 !important; text-decoration: none; font-size: .95rem; padding: .55rem .75rem; border-radius: 999px; }
+.mast-pill a:hover { background: #3A3A3A; }
+.mast-eyebrow, .eyebrow { margin: 0; font: 600 .8rem/1.2 var(--dd-display); letter-spacing: .06em; text-transform: uppercase; color: var(--dd-muted); }
+.mast-eyebrow { margin-top: 2.6rem; }
+.mast h1 { font-family: var(--dd-display); font-weight: 300; font-size: clamp(2.5rem, 7.4vw, 4rem); line-height: 1.06;
+           letter-spacing: -.035em; margin: .6rem 0 0; max-width: 15ch; text-wrap: balance; }
+.mast-lede { margin: 1.1rem 0 0 auto; max-width: 34rem; font-size: 1.1rem; line-height: 1.55; color: var(--dd-ink); }
+.mast-cov { margin: 1.3rem 0 0 auto; max-width: 34rem; color: var(--dd-muted); font-size: .97rem; line-height: 1.55; }
+/* The mosaic: decorative squares in the reference's block colours. It carries no information. */
+.mosaic { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 4px; margin: 2rem 0 0; }
+.mosaic i { aspect-ratio: 1; border-radius: 4px; background: var(--c);
+            box-shadow: inset 0 -5px 0 rgba(0, 0, 0, .12), inset 0 2px 0 rgba(255, 255, 255, .35); }
+.mosaic i:nth-child(n+25) { display: none; }
+/* The hook: a full-width black band, like the reference's "From start to finish." section. */
+.hook { margin: 3rem 0 0; padding: 3rem 0 2.6rem; }
+.hook .eyebrow { color: #B8B0A6; }
+.hook-line { display: flex; align-items: center; gap: .6rem; margin: .7rem 0 0; font: 300 clamp(1.9rem, 5.4vw, 3rem)/1.1 var(--dd-display);
+             letter-spacing: -.03em; color: #FBF7F0; text-wrap: balance; }
+.hook-towns { display: grid; grid-template-columns: 1fr 1fr; gap: .6rem; margin-top: 1.6rem; }
+.hook-towns p { display: flex; align-items: center; gap: .5rem; margin: 0; padding: .95rem 1.1rem; border-radius: 14px;
+                font: 600 1.05rem/1.25 var(--dd-display); text-wrap: balance; color: #141414; background: var(--dd-lime); }
+.hook-towns p:first-child { background: #2BB7AE; }
+.hook-towns p + p { justify-content: flex-end; text-align: right; }
+.hook-towns .ic { width: 1.3em; height: 1.3em; stroke: #141414; stroke-width: 2.4; }
+/* The compare header reuses the hook as a rounded black card inside the column. */
+.hook-sm { margin: 0 0 .4rem; padding: 1.4rem 1.4rem 1.3rem; border-radius: 18px; background: var(--dd-band); color: #FBF7F0; }
+.hook-sm .hook-line { margin: 0; font-size: clamp(1.6rem, 4.6vw, 2.2rem); }
+.hook-sm .hook-line .ic { stroke: var(--dd-lime); }
+/* How it works: three tiles in the mosaic colours. */
+.how { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .6rem; list-style: none; margin: 2.4rem 0 0; padding: 0; }
+.how li { display: flex; flex-direction: column; gap: 1.6rem; margin: 0; padding: 1rem 1.1rem 1.1rem; min-height: 8.5rem;
+          font-size: 1.02rem; line-height: 1.35; font-weight: 600; color: #141414; border-radius: 16px; background: #F6DEDA; }
+.how li:nth-child(2) { background: #EEF8C8; }
+.how li:nth-child(3) { background: #FCE5D6; }
+.how li span { font: 300 2.4rem/1 var(--dd-display); letter-spacing: -.03em; }
+/* Keyboard users can jump past the header; the link appears only when focused. */
+.skip { position: absolute; left: 1rem; top: -4rem; z-index: 10; padding: .7rem 1.2rem; border-radius: 999px; background: var(--dd-lime);
+        color: #141414 !important; font-weight: 700; text-decoration: none; box-shadow: inset 0 0 0 1.5px #141414; }
+.skip:focus { top: .75rem; }
 
-/* The four steps are a real sequence, so each gets a numbered marker shaped like a small sign. */
-.step { margin-top: 1.9rem; padding-top: 1.6rem; border-top: 1px solid var(--dd-border); }
-.step-h { display: flex; align-items: center; gap: .65rem; }
-.step-h h2 { font-family: var(--dd-display); font-weight: 700; font-size: 1.4rem; line-height: 1.15; margin: 0; }
-.step-n { display: grid; place-items: center; flex: none; width: 2rem; height: 2rem; border-radius: 7px;
-          background: var(--dd-sign); color: #fff; font: 800 1.05rem/1 var(--dd-display); padding-top: .12em;
-          box-shadow: inset 0 0 0 2px var(--dd-sign), inset 0 0 0 3.5px rgba(255, 255, 255, .88); }
-.step-sub { margin: .3rem 0 0; color: var(--dd-muted); }
+/* The four steps: lots of room, an eyebrow with a mosaic square, and a large light heading. */
+.step { margin-top: 4rem; padding-top: 0; border-top: 0; }
+.step-h { display: block; }
+.step-h .eyebrow { display: flex; align-items: center; gap: .5rem; }
+.step-n { display: inline-block; width: .8rem; height: .8rem; border-radius: 3px; background: var(--c, var(--dd-t1)); }
+.step-h h2 { font-family: var(--dd-display); font-weight: 300; font-size: clamp(1.9rem, 5vw, 2.6rem); line-height: 1.1;
+             letter-spacing: -.03em; margin: .55rem 0 0; text-wrap: balance; }
+.step-sub { margin: .6rem 0 0; color: var(--dd-muted); font-size: 1.02rem; }
 /* Gradio wraps neighbouring fields in a tinted "form" box and clips each block; neither suits a plain form. */
 .form { background: transparent !important; border: 0 !important; box-shadow: none !important; gap: 14px !important; overflow: visible !important; }
 .step .block { overflow: visible !important; }
@@ -1228,8 +1296,15 @@ html:not(.dark) body:not(.dark) { background: var(--body-background-fill) !impor
 /* Gradio draws list boxes with a fainter edge than text boxes; use the same 3:1 edge on both. */
 .step .wrap:has(> .wrap-inner) { border-color: var(--input-border-color) !important; }
 .secondary-actions { gap: .6rem !important; }
-.secondary-actions button { min-height: 44px; }
-button.primary { min-height: 52px; }
+.secondary-actions button { min-height: 48px; }
+.secondary-actions button:first-child { border: 1.5px solid var(--dd-ink) !important; color: var(--dd-ink) !important; }
+.secondary-actions button:last-child { border: 0 !important; background: transparent !important; text-decoration: underline;
+                                       text-underline-offset: 3px; min-height: 44px; }
+button, summary, .tick, label { cursor: pointer; }
+button.primary { min-height: 54px; padding-left: 1.6rem !important; padding-right: 1.4rem !important; }
+/* The reference's call to action: a lime pill with a diagonal arrow. */
+button.primary:not(.dd-busy)::after { content: ""; width: 1em; height: 1em; margin-left: .5em; flex: none; background: currentColor;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M7 17 17 7M8 7h9v9'/%3E%3C/svg%3E") center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M7 17 17 7M8 7h9v9'/%3E%3C/svg%3E") center / contain no-repeat; }
 #town input { font-weight: 600; }
 /* The list arrow sits on top of the text box's right end: keep long town names clear of it. */
 .step .wrap-inner input { padding-right: 1.75rem !important; text-overflow: ellipsis; }
@@ -1241,48 +1316,65 @@ button.primary { min-height: 52px; }
 .chip { display: inline-flex; align-items: center; gap: .3rem; font-weight: 700; font-size: .86rem; line-height: 1.2;
         padding: .22rem .65rem .22rem .45rem; border-radius: 999px; border: 1px solid transparent; white-space: nowrap; }
 .chip .ic { vertical-align: 0; }
-.chip-ok { background: var(--dd-green-soft); color: var(--dd-green-text); border-color: var(--dd-green); }
-.chip-dir { background: var(--dd-off-bg); color: var(--dd-off-text); border-color: var(--dd-line); }
+.chip-ok { background: var(--dd-sign); color: #fff; border-color: var(--dd-sign); }
+.chip { padding: .28rem .75rem .28rem .5rem; }
+.dark .chip-ok { box-shadow: inset 0 0 0 1px var(--dd-reflect); }
+.chip-dir { background: var(--dd-svc-soft); color: var(--dd-svc-text); border-color: var(--dd-svc); }
+.chip-off { background: var(--dd-off-bg); color: var(--dd-off-text); border-color: var(--dd-line); }
 .chip-ask { background: var(--dd-amber-bg); color: var(--dd-amber-text); border-color: var(--dd-amber-border); }
-#photo-path, #about { border: 1px solid var(--dd-border) !important; border-radius: 10px !important;
-                       background: var(--dd-surface) !important; padding: .1rem .95rem !important; }
+#photo-path, #about { border: 0 !important; border-top: 1px solid var(--dd-border) !important; border-radius: 0 !important;
+                       background: transparent !important; padding: 0 .15rem !important; overflow: visible !important; }
+#photo-path .label-wrap:focus-visible, #about .label-wrap:focus-visible { outline-offset: -3px !important; }
+#about > div:last-child { padding-bottom: 1rem; }
+#about h3, #about h4 { font-family: var(--dd-display); font-weight: 700; font-size: 1.125rem; }
+#photo-path [data-testid="block-label"] { box-shadow: none !important; background: transparent !important; border: 0 !important; }
+#photo-path .label-wrap .icon, #about .label-wrap .icon { display: none !important; }
+#photo-path .label-wrap::after, #about .label-wrap::after { content: ""; flex: none; margin: 0 .45rem 0 auto; width: .55rem; height: .55rem;
+  border-right: 2px solid var(--dd-muted); border-bottom: 2px solid var(--dd-muted); transform: translateY(-25%) rotate(45deg);
+  transition: transform 160ms ease-out; }
+#photo-path .label-wrap.open::after, #about .label-wrap.open::after { transform: translateY(15%) rotate(225deg); }
 #photo-path .label-wrap, #about .label-wrap { min-height: 48px; align-items: center; font-weight: 600; font-size: 1rem; }
-#about { margin-top: 2rem; }
+#about { margin-top: 4rem; border-bottom: 0 !important; }
 #photo-path .label-wrap span, #about .label-wrap span { text-align: left; }
 footer { display: none !important; }  /* Gradio's own footer; DropDay's is below */
-.foot { margin: 1.4rem 0 0; color: var(--dd-muted); font-size: .9rem; line-height: 1.5; max-width: 62ch; }
+.foot { margin: 3rem 0 0; padding: 2.4rem max(0px, calc(100% - 62ch)) 3rem 0; color: #B8B0A6; font-size: .95rem; line-height: 1.6; }
+.foot strong { display: block; margin-bottom: .5rem; color: #FBF7F0; font: 300 1.6rem/1.2 var(--dd-display); letter-spacing: -.02em; }
 .step-h, #plan .sign { scroll-margin-top: 1rem; }
 .step-h h2:focus, #plan .sign h2:focus { outline: none; }  /* focused by script after it appears; not a control */
 #photo-ready { padding: .2rem 0 .5rem; }
 .trip-where { margin: 0; }
 
 /* Step 3: one row per item, with its status beside it. The left edge shows the state. */
-.field-error { display: flex; gap: .5rem; align-items: flex-start; margin: 0; padding: .55rem .75rem; border-radius: 8px;
+.field-error { display: flex; gap: .5rem; align-items: flex-start; margin: 0; padding: .55rem .75rem; border-radius: 6px;
                background: var(--dd-amber-bg); color: var(--dd-amber-text); border-left: 4px solid var(--dd-amber-border); }
 .field-error .ic { margin-top: .15em; }
-.review { display: flex; gap: .5rem; align-items: flex-start; margin: 0; padding: .6rem .8rem; border-radius: 8px; font-size: 1rem; }
+.review { display: flex; gap: .5rem; align-items: flex-start; margin: 0; padding: .6rem .8rem; border-radius: 6px; font-size: 1rem; }
 .review .ic { margin-top: .15em; }
-.review-ok { background: var(--dd-green-soft); color: var(--dd-ink); }
-.review-ok .ic { color: var(--dd-green-text); }
+.review-ok { background: var(--dd-ok-soft); color: var(--dd-ink); }
+.review-ok .ic { color: var(--dd-ok-text); }
 .review-ask { background: var(--dd-amber-bg); color: var(--dd-amber-text); }
 #notice p { margin: 0; color: var(--dd-muted); }
-.item-row { border: 1px solid var(--dd-border) !important; border-left: 5px solid var(--dd-line) !important;
-            border-radius: 12px !important; background: var(--dd-surface) !important; animation: dd-in 160ms ease-out; }
+.item-row { border: 0 !important; border-top: 1px solid var(--dd-border) !important; border-left: 0 !important;
+            border-radius: 0 !important; background: transparent !important; animation: none; }
 .item-row .item-row, .item-row .styler { border: 0 !important; background: transparent !important; animation: none; }
-.item-row:has(.tag-ask) { border-left-color: var(--dd-amber-border) !important; }
-.item-row:has(.status-ok) { border-left-color: var(--dd-green) !important; }
+.item-row:has(.tag-ask) { border-left: 4px solid var(--dd-amber-border) !important; background: var(--dd-amber-bg) !important; }
+.item-row:has(.tag-off) { border-left: 4px solid var(--dd-line) !important; }
+.item-row:has(.tag-ask) .block:not(.item-hint), .item-row:has(.tag-off) .block:not(.item-hint) { padding-left: .8rem !important; padding-right: .8rem !important; }
+.item-row:has(.tag-ask) .item-hint .html-container, .item-row:has(.tag-off) .item-hint .html-container { padding-left: .8rem !important; padding-right: .8rem !important; }
+.item-row .item-row:has(.tag-ask), .item-row .item-row:has(.tag-off) { background: transparent !important; border-left: 0 !important; }
+.item-row .block, .item-row .styler { overflow: visible !important; }
 .item-row .block { background: transparent !important; }
-.item-row .block:not(.item-hint) { padding: .3rem 1rem .55rem !important; }
+.item-row .block:not(.item-hint) { padding: .3rem 0 .55rem !important; }
 .block.item-hint, .prose.item-hint { padding: 0 !important; }
-.item-hint .html-container { padding: .85rem 1rem .3rem !important; }
+.item-hint .html-container { padding: 1rem 0 .3rem !important; }
 #plan .html-container { padding: 0 !important; }
 .item-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .3rem .75rem; }
 .item-name { font-weight: 700; font-size: 1.08rem; margin: 0; overflow-wrap: anywhere; }
 .item-note { margin: .3rem 0 0; color: var(--dd-muted); }
 .tag { display: inline-block; font-size: .84rem; font-weight: 700; padding: .14rem .6rem; border-radius: 999px;
        border: 1px solid transparent; white-space: nowrap; }
-.status-ok { font-size: .9rem; font-weight: 700; color: var(--dd-green-text); white-space: nowrap; }
-.tag-ask { background: var(--dd-amber-bg); color: var(--dd-amber-text); border-color: var(--dd-amber-border); }
+.status-ok { font-size: .9rem; font-weight: 700; color: var(--dd-ok-text); white-space: nowrap; }
+.tag-ask { background: var(--dd-surface); color: var(--dd-amber-text); border-color: var(--dd-amber-border); }
 .tag-off { background: var(--dd-off-bg); color: var(--dd-off-text); }
 button.row-remove { align-self: flex-end; width: auto !important; min-width: 0 !important; flex: none !important;
                     min-height: 44px; margin: 0 .35rem .2rem 0; padding: .4rem .7rem !important; border: 0 !important;
@@ -1294,11 +1386,11 @@ button.row-remove:hover { color: var(--dd-ink) !important; }
 
 /* One-tap choices: the radio options look and act like large buttons */
 .quick-pick .wrap { gap: .5rem !important; }
-.quick-pick label { border: 1.5px solid var(--dd-green) !important; border-radius: 999px !important;
+.quick-pick label { border: 1.5px solid var(--dd-ink) !important; border-radius: 999px !important; gap: 0 !important;
                     background: var(--dd-surface) !important; min-height: 44px; padding: .45rem 1rem !important;
                     font-weight: 600; cursor: pointer; }
-.quick-pick label:has(input:checked), .quick-pick label.selected { background: var(--dd-green) !important; color: #fff !important; }
-.quick-pick label:has(input:checked) span, .quick-pick label.selected span { color: #fff !important; }
+.quick-pick label:has(input:checked), .quick-pick label.selected { background: var(--dd-ink) !important; color: var(--dd-paper) !important; }
+.quick-pick label:has(input:checked) span, .quick-pick label.selected span { color: var(--dd-paper) !important; }
 .quick-pick label:has(input:focus-visible) { outline: 3px solid var(--dd-focus); outline-offset: 2px; }
 /* Choice confirmed: the fill and edge ease for 120 ms. Gradio's own 0.2 s "all" transition turned the
    text white before the fill arrived and delayed the focus outline. The text color switches in one step
@@ -1308,61 +1400,73 @@ button.row-remove:hover { color: var(--dd-ink) !important; }
   transition: background-color 120ms ease-out, border-color 120ms ease-out, color 20ms steps(1, end) !important; }
 .quick-pick label:has(input:checked), .quick-pick label:has(input:checked) span {
   transition: background-color 120ms ease-out, border-color 120ms ease-out, color 60ms steps(1, end) !important; }
-.quick-pick input { position: absolute; opacity: 0; }
+.quick-pick input { position: absolute; opacity: 0; width: 0; height: 0; margin: 0; }
 /* The follow-up question (paint type, battery type): plain radio rows with a clear selected state. */
-.detail-q label { border-radius: 8px !important; min-height: 44px; }
-.detail-q label:has(input:checked) { border-color: var(--dd-green) !important; background: var(--dd-green-soft) !important;
-                                     box-shadow: inset 0 0 0 1px var(--dd-green); }
+.detail-q label { border-radius: 12px !important; min-height: 44px; }
+.detail-q label:has(input:checked) { border-color: var(--dd-accent) !important; background: var(--dd-ok-soft) !important;
+                                     box-shadow: inset 0 0 0 1px var(--dd-accent); }
 
 /* Step 4: the trip. A green guide sign on top says where, when and how much is placed. */
-.trip { background: var(--dd-surface); border: 1px solid var(--dd-border); border-radius: 14px; padding: .5rem .5rem .4rem; }
-.sign { background: var(--dd-sign); color: #fff; border-radius: 10px; padding: 1rem 1.15rem 1.1rem;
-        box-shadow: inset 0 0 0 3px var(--dd-sign), inset 0 0 0 5px rgba(255, 255, 255, .88); }
+.trip { background: transparent; border: 0; padding: 0; }
+.sign { background: var(--dd-sign); color: #fff; border-radius: 20px; padding: 1.5rem 1.6rem 1.6rem; }
+.dark .sign:not(.sign-svc):not(.sign-dir) { box-shadow: inset 0 0 0 1.5px var(--dd-reflect); }
+/* Information-only results use the blue "services" sign, and say so in words too. */
+.sign-svc, .sign-dir { background: var(--dd-svc-soft); color: var(--dd-ink); box-shadow: inset 0 0 0 2px var(--dd-svc); }
+#plan .sign-svc h2, #plan .sign-dir h2, .sign-svc .when, .sign-svc .coverage, .sign-svc .when strong, .sign-svc .coverage strong { color: var(--dd-ink); }
+.sign-svc .trip-where, .sign-svc .trip-day, .sign-dir .trip-where { color: var(--dd-svc-text) !important; }
+.sign-svc .meter i { background: var(--dd-svc); }
+.sign-svc, .sign-dir { border-radius: 20px; }
+.sign-svc .meter i.off { background: transparent; box-shadow: inset 0 0 0 1.5px var(--dd-svc); }
 .sign-ctx { display: flex; flex-wrap: wrap; gap: .2rem 1.1rem; }
+.sign-ctx p { text-wrap: balance; }
 .sign .trip-where, .sign .trip-day { display: flex; align-items: center; gap: .35rem; margin: 0; font-size: .95rem;
                                      font-weight: 700; color: var(--dd-sign-soft); }
-#plan .sign h2 { font-family: var(--dd-display); font-weight: 800; font-size: clamp(1.45rem, 5vw, 1.95rem); line-height: 1.12;
-                 margin: .55rem 0 .4rem; color: #fff; }
+#plan .sign h2 { font-family: var(--dd-display); font-weight: 300; font-size: clamp(2.2rem, 7.6vw, 3.3rem); line-height: 1.05; text-wrap: balance;
+                 letter-spacing: -.035em; margin: .8rem 0 .6rem; color: #fff; }
 .sign .when, .sign .coverage { font-size: 1.05rem; margin: .3rem 0 0; color: #fff; }
 .sign .when strong, .sign .coverage strong { color: #fff; }
 .meter { display: inline-flex; gap: 3px; margin-right: .55rem; vertical-align: .08em; }
-.meter i { width: 14px; height: 9px; border-radius: 2px; background: #fff; }
+.meter i { width: 14px; height: 14px; border-radius: 3px; background: var(--dd-lime); }
 .meter i.off { background: transparent; box-shadow: inset 0 0 0 1.5px rgba(255, 255, 255, .8); }
-.sign-dir { background: var(--dd-off-bg); color: var(--dd-ink);
-            box-shadow: inset 0 0 0 3px var(--dd-off-bg), inset 0 0 0 5px var(--dd-line); }
-#plan .sign-dir h2, .sign-dir .trip-where { color: var(--dd-ink); }
-.trip-head .visit-warn { margin: .6rem .15rem 0; }
-#plan .trip-head .meta { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 1.1rem; margin: .55rem .6rem 0; }
+
+.trip-head .visit-warn { margin: .6rem 0 0; }
+#plan .trip-head .meta { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 1.1rem; margin: .55rem .15rem 0; }
 .meta, .muted, .sources, .visit-label, .why, .kind, .schedule-notes, .fold-n { color: var(--dd-muted); }
 .meta { font-size: .9rem; }
 a.dd-jump { display: inline-block; padding: .3rem 0; font-weight: 700; white-space: nowrap; }
 #plan li a.dd-jump { display: inline; padding: 0; }  /* inside a sentence: keep the line spacing even */
-.placeholder { margin: 0; padding: 1.1rem; text-align: center; color: var(--dd-muted);
-               border: 1.5px dashed var(--dd-line); border-radius: 12px; }
+.placeholder { margin: 0; padding: 1.3rem; text-align: center; color: var(--dd-muted);
+               border: 1.5px dashed var(--dd-line); border-radius: 16px; }
 #plan p { display: block; }  /* Gradio's prose styles can make paragraphs inline */
 #plan p, #plan li, .item-note, .cov p, .cmp-lede, .cmp-intro { line-height: 1.5; }
 #plan .sign .when, #plan .sign .coverage { line-height: 1.4; }
-.trip > .fold { margin: 1rem .6rem 0; }
+.trip > .fold { margin: 1rem 0 0; }
 #plan .sign p, #plan .cov p, #plan .directions { display: flex; }
 #plan .sign .when, #plan .sign .coverage { display: block; }
 #plan li { font-size: 1rem; }
 #plan .schedule-notes li { font-size: .88rem; }
 /* Stops are a route: numbered markers joined by a line. */
-.stops { margin: 1.3rem .6rem 0; }
+.stops { margin: 1.5rem .15rem 0; }
 .stop { position: relative; display: grid; grid-template-columns: 2.3rem minmax(0, 1fr); column-gap: .9rem; padding-bottom: 1.6rem; }
 .stop::before { content: ""; position: absolute; left: calc(1.15rem - 1px); top: 2.5rem; bottom: .2rem; width: 2px;
-                background: var(--dd-green); opacity: .35; }
+                background: var(--dd-route); }
 .stop:last-child { padding-bottom: .6rem; }
 .stop:last-child::before { display: none; }
-.stop-mark { display: grid; place-items: center; width: 2.3rem; height: 2.3rem; border-radius: 50%; background: var(--dd-green);
-             color: #fff; font: 800 1.1rem/1 var(--dd-display); padding-top: .12em; }
-.stop-num { margin: 0; font-size: .9rem; font-weight: 700; color: var(--dd-green-text); }
-#plan .stop h3 { font-family: var(--dd-display); font-weight: 700; font-size: 1.3rem; line-height: 1.25; margin: .05rem 0 .5rem; }
+.stop-mark { display: grid; place-items: center; width: 2.3rem; height: 2.3rem; border-radius: 10px; background: var(--dd-sign);
+             color: #fff; font: 600 1.1rem/1 var(--dd-display); }
+.dark .stop-mark { box-shadow: inset 0 0 0 1.5px var(--dd-reflect); }
+.stop-num { margin: 0; font-size: .9rem; font-weight: 700; color: var(--dd-ok-text); }
+.trip:has(.sign-svc) .stop-mark { background: var(--dd-svc-soft); color: var(--dd-svc-text); box-shadow: inset 0 0 0 2px var(--dd-svc); }
+.trip:has(.sign-svc) .stop::before { background: var(--dd-svc); opacity: .45; }
+.trip:has(.sign-svc) .stop-num { color: var(--dd-svc-text); }
+#plan .stop h3 { font-family: var(--dd-display); font-weight: 600; font-size: 1.35rem; line-height: 1.25; margin: .05rem 0 .5rem; text-wrap: balance; }
+#plan ul.before li { font-size: .9375rem; }
 #plan .stop h4, #plan .fold h4 { font-size: .98rem; margin: 1rem 0 .3rem; }
 .visit-time { font-size: 1.12rem; font-weight: 700; margin: 0; }
 .visit-label { font-size: .9rem; margin: .1rem 0 0; }
-.visit-warn { font-size: .95rem; margin: .35rem 0 0; padding: .45rem .65rem; border-left: 4px solid var(--dd-amber-border);
-              background: var(--dd-amber-bg); color: var(--dd-amber-text); border-radius: 4px; }
+.visit-warn { font-size: .95rem; margin: .35rem 0 0; padding: .5rem .75rem; border-left: 4px solid var(--dd-amber-border);
+              background: var(--dd-amber-bg); color: var(--dd-amber-text); border-radius: 10px; }
+.visit-warn.county-only { border-left-color: var(--dd-svc); background: var(--dd-svc-soft); color: var(--dd-ink); }
 .schedule-notes { font-size: .88rem; margin: .3rem 0 0; padding-left: 1.1rem; }
 #plan ul.bring { list-style: none; margin: .1rem 0 0; padding: 0; }
 #plan ul.before { margin: .1rem 0 .4rem; padding-left: 1.15rem; }
@@ -1371,14 +1475,14 @@ a.dd-jump { display: inline-block; padding: .3rem 0; font-weight: 700; white-spa
 .tick input { flex: none; display: grid; place-content: center; width: 1.35rem; height: 1.35rem; margin: .1rem 0 0;
               appearance: none; -webkit-appearance: none; cursor: pointer; border: 1.5px solid var(--dd-line) !important;
               border-radius: 5px !important; background: var(--input-background-fill) !important; box-shadow: none !important; }
-.tick input:checked { background: var(--dd-green) !important; border-color: var(--dd-green) !important; }
+.tick input:checked { background: var(--dd-accent) !important; border-color: var(--dd-accent) !important; }
 .tick input:checked::after { content: ""; width: .7rem; height: .38rem; border-left: 2.5px solid #fff;
                              border-bottom: 2.5px solid #fff; transform: translateY(-18%) rotate(-45deg); }
 .tick input:checked + span > strong { text-decoration: line-through; color: var(--dd-muted); }
 .bring .why { display: block; font-size: .9rem; }
 .before.unknown li { color: var(--dd-amber-text); }
 #plan .addr { margin: 0; overflow-wrap: anywhere; font-size: 1rem; }
-.directions { align-items: center; gap: .35rem; margin: .4rem 0 0; font-weight: 700; color: var(--dd-green-text); }
+.directions { align-items: center; gap: .35rem; margin: .4rem 0 0; font-weight: 700; color: var(--dd-ok-text); }
 /* Folded detail: rules for the stop (open at first) and official sources (closed at first). */
 .fold { margin-top: .9rem; border-top: 1px solid var(--dd-border); }
 .fold summary { display: flex; align-items: center; gap: .6rem; min-height: 44px; cursor: pointer; list-style: none; }
@@ -1389,12 +1493,14 @@ a.dd-jump { display: inline-block; padding: .3rem 0; font-weight: 700; white-spa
                        border-bottom: 2px solid var(--dd-muted); transform: translateY(-25%) rotate(45deg);
                        transition: transform 160ms ease-out; }
 .fold[open] summary::after { transform: translateY(15%) rotate(225deg); }
-.fold[open] > :not(summary) { animation: dd-in 160ms ease-out; }
 .sources { font-size: .88rem; margin: 0 0 .7rem; overflow-wrap: anywhere; }
 /* What isn't on the trip sits apart from the stops, each kind in its own block. */
-.not-today, .check-first, .home, .directory { margin: 1rem .15rem 0; padding: .9rem .95rem .5rem; border-radius: 10px;
-                                              border: 1px solid var(--dd-border); }
-.not-today, .check-first { background: var(--dd-amber-bg); border-color: var(--dd-amber-border); color: var(--dd-amber-text); }
+.not-today, .check-first, .home, .directory { margin: 1.1rem 0 0; padding: .9rem 1rem .5rem; border-radius: 16px; border: 0; }
+.not-today, .check-first, .home, .directory, .needs-more, .visit-warn { overflow-wrap: anywhere; }
+.not-today, .check-first { background: var(--dd-amber-bg); border-left: 4px solid var(--dd-amber-border); color: var(--dd-amber-text); }
+.home { border-radius: 0; border-top: 1px solid var(--dd-border); padding-left: .15rem; padding-right: .15rem; }
+.directory { background: var(--dd-svc-soft); border-left: 4px solid var(--dd-svc); }
+.directory .fold { border-top-color: color-mix(in srgb, var(--dd-svc) 35%, transparent); }
 .not-today a, .check-first a { color: var(--dd-amber-text) !important; }
 .check-first .kind, .check-first .fold-n, .check-first .sources { color: var(--dd-amber-text); }
 .check-first .fold { border-top-color: var(--dd-amber-border); }
@@ -1404,16 +1510,17 @@ a.dd-jump { display: inline-block; padding: .3rem 0; font-weight: 700; white-spa
 .not-today ul, .check-first ul, .home ul, .directory ul { padding-left: 1.15rem; margin: .2rem 0 .5rem; }
 .check-first > p, .fix { margin: 0 0 .3rem; }
 /* County hazardous-waste block for directory-only towns: plainly marked as county level. */
-.county { background: var(--dd-surface); }
+.county { background: var(--dd-svc-soft); }
 .county > p { margin: 0 0 .5rem; }
 #plan .county h4 { font-family: var(--dd-display); font-size: 1rem; margin: .7rem 0 .15rem; }
-.cty-chip { display: block; width: fit-content; max-width: 100%; font-size: .82rem; font-weight: 700; letter-spacing: .02em; padding: .1rem .55rem;
-            border: 1px solid var(--dd-border); border-radius: 999px; color: var(--dd-muted); }
+.cty-chip { display: flex; flex-wrap: wrap; align-items: center; gap: .3rem .6rem; }
+.cty-date { font-size: .88rem; color: var(--dd-muted); }
 .cty-small { font-size: .92rem; color: var(--dd-muted); }
-.cty-yes { font-weight: 700; color: var(--dd-green-text); }
+.cty-yes { font-weight: 700; color: var(--dd-svc-text); }
 .cty-no, .cty-ask { font-weight: 700; color: var(--dd-amber-text); }
-.needs-more { background: var(--dd-surface); border: 1px solid var(--dd-amber-border); border-left: 5px solid var(--dd-amber-border);
-              border-radius: 10px; padding: .9rem 1.1rem; }
+.needs-more { background: var(--dd-amber-bg); border: 0; border-left: 4px solid var(--dd-amber-border);
+              border-radius: 16px; padding: 1rem 1.2rem; color: var(--dd-amber-text); }
+.needs-more a { color: var(--dd-amber-text) !important; }
 #plan .needs-more h2 { display: flex; align-items: center; gap: .45rem; font-family: var(--dd-display); font-size: 1.25rem; margin: 0 0 .3rem; }
 .needs-more h2 .ic { color: var(--dd-amber-text); }
 .needs-more ul { padding-left: 1.15rem; margin: .4rem 0 0; }
@@ -1421,28 +1528,76 @@ a.dd-jump { display: inline-block; padding: .3rem 0; font-weight: 700; white-spa
 #plan li a, #plan p a { padding-left: 0 !important; padding-right: 0 !important; }  /* Gradio pads links in lists */
 
 /* Same pile, two towns */
-.compare-box { border: 1px solid var(--dd-border) !important; border-radius: 14px !important; background: var(--dd-surface) !important;
-               padding: .95rem 1rem 1rem !important; }
+.compare-box { border: 0 !important; border-radius: 0 !important; background: transparent !important; padding: 2.4rem 0 .5rem !important; margin-top: .6rem; }
 .compare-box .compare-box { border: 0 !important; padding: 0 !important; }  /* Gradio repeats the class on an inner div */
 .compare-box .styler { background: transparent !important; border: 0 !important; gap: .7rem !important; }
-.compare-box button { border: 1px solid var(--dd-line) !important; border-radius: 10px !important; min-height: 46px; }
-.cmp-intro { display: flex; align-items: center; gap: .45rem; margin: 0; font-family: var(--dd-display);
-             font-weight: 700; font-size: 1.15rem; }
+.compare-box button { border: 1.5px solid var(--dd-ink) !important; color: var(--dd-ink) !important;
+                      border-radius: 999px !important; min-height: 48px; }
+/* The comparison opens with the hook sign again: this is where it pays off. */
 .compare-box, .compare-box .styler { overflow: visible !important; }
 .cmp-lede { margin: 0; color: var(--dd-muted); }
 .cmp-grid { display: grid; grid-template-columns: 1fr 1fr; gap: .75rem; margin-top: .8rem; }
-.cmp-col { border: 1px solid var(--dd-border); border-top: 5px solid var(--dd-line); border-radius: 10px; padding: .75rem .85rem .3rem; min-width: 0; }
-.cmp-now { border-top-color: var(--dd-green); }
-.cmp-town { display: flex; flex-wrap: wrap; align-items: center; gap: .3rem .5rem; margin: 0; font-weight: 700; }
-.cmp-flag { font-size: .78rem; font-weight: 700; padding: .08rem .5rem; border-radius: 999px; background: var(--dd-green-soft); color: var(--dd-green-text); }
-.cmp-big { font: 800 1.75rem/1.1 var(--dd-display); margin: .4rem 0 0; }
+.cmp-col { min-width: 0; }
+.cmp-town { display: flex; flex-wrap: wrap; align-items: center; gap: .3rem .5rem; margin: 0; padding: .6rem .85rem;
+            border-radius: 14px; background: var(--dd-sign); color: #fff; font: 600 1.05rem/1.25 var(--dd-display); }
+.cmp-flag { font: 700 .8rem/1.3 var(--dd-display); padding: .1rem .55rem; border-radius: 999px;
+            background: var(--dd-lime); color: #141414; }
+.cmp-big { font: 300 2.6rem/1.05 var(--dd-display); letter-spacing: -.03em; margin: .7rem 0 0; }
 .cmp-placed { margin: .1rem 0 .55rem; }
 .cmp-col ul { list-style: none; padding: 0; margin: 0; }
 .cmp-col li { padding: .5rem 0; border-top: 1px solid var(--dd-border); font-size: .96rem; overflow-wrap: anywhere; }
-.cmp-col li span { display: block; font-size: .84rem; font-weight: 700; color: var(--dd-green-text); }
+.cmp-col li span { display: block; font-size: .84rem; font-weight: 700; color: var(--dd-ok-text); }
 .cmp-col li.cmp-ask span { color: var(--dd-amber-text); }
-.cmp-col li.cmp-ask { background: var(--dd-amber-bg); margin: 0 -.85rem; padding: .5rem .85rem; color: var(--dd-amber-text); }
+.cmp-col li.cmp-ask { background: var(--dd-amber-bg); padding: .5rem .6rem; color: var(--dd-amber-text); border-left: 4px solid var(--dd-amber-border); }
 
+/* ---- Review fixes (2026-12-14) ---- */
+/* Information-only signs: ink text on mint. These must beat the white text rules for the verified sign. */
+#plan .sign.sign-svc h2, #plan .sign.sign-dir h2, #plan .sign.sign-svc .when, #plan .sign.sign-svc .coverage,
+#plan .sign.sign-svc .when strong, #plan .sign.sign-svc .coverage strong, #plan .sign.sign-dir p { color: var(--dd-ink) !important; }
+#plan .sign.sign-svc .meter i.off { box-shadow: inset 0 0 0 1.5px var(--dd-svc); }
+/* Dark: the information-only sign is outlined, never a second solid teal sign. */
+.dark .sign.sign-svc, .dark .sign.sign-dir { background: var(--dd-paper); box-shadow: inset 0 0 0 2px var(--dd-svc); }
+/* Fixed-colour tiles keep their own text colour (Gradio's prose rule paints every span with the theme ink). */
+.how li span, .hook-towns p, .hook-towns p *, .cmp-flag { color: #141414 !important; }
+/* The town tiles are labels, not buttons: small corners, light type, no arrows. */
+.hook-towns { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.hook-towns p { border-radius: 6px; font: 300 clamp(1.15rem, 3.4vw, 1.6rem)/1.15 var(--dd-display); letter-spacing: -.02em;
+                min-width: 0; overflow-wrap: anywhere; }
+.hook-towns .ic { display: none; }
+/* Focus: lime ring inside the dark nav pill; rings inside item rows aren't clipped. */
+.mast-pill a:focus-visible { outline-color: var(--dd-lime) !important; }
+.item-row, .item-row[id] { overflow: visible !important; }
+/* 44px targets for stand-alone links and small buttons. */
+.mast-pill a, #plan .meta a.dd-jump, .directions a { display: inline-flex; align-items: center; min-height: 44px; }
+#trip-step button.sm, .skip { min-height: 44px; }
+/* Gradio's 14px defaults leaking through. */
+.label-wrap span { font: inherit !important; }
+.item-note, #notice p, .cmp-lede, .detail-q label, .detail-q label span { font-size: 1rem !important; }
+ul[class*=option] li { font-size: var(--input-text-size) !important; }
+#photo [data-testid="block-label"], #photo label { font-size: 1rem !important; }
+/* The photo drop zone gets a visible edge (4.1:1). */
+#photo { border: 1.5px dashed var(--dd-line) !important; border-radius: 16px !important; }
+/* Eyebrows: regular weight at body size, as in the reference. */
+.mast-eyebrow, .eyebrow { font: 400 .95rem/1.4 var(--dd-display); letter-spacing: .02em; }
+/* The paint/battery question uses the same pills as the quick picks. */
+.detail-q .wrap { gap: .5rem !important; }
+.detail-q label { border: 1.5px solid var(--dd-ink) !important; border-radius: 999px !important; background: var(--dd-surface) !important;
+                  padding: .45rem 1.1rem !important; font-weight: 600 !important; box-shadow: none !important; }
+.detail-q label:has(input:checked) { background: var(--dd-ink) !important; color: var(--dd-paper) !important; }
+.detail-q label:has(input:checked) span { color: var(--dd-paper) !important; }
+.detail-q label input { position: absolute; opacity: 0; width: 0; height: 0; margin: 0; }
+.detail-q label:has(input:focus-visible) { outline: 3px solid var(--dd-focus); outline-offset: 2px; }
+/* The busy state reuses the arrow's slot for the spinner, so the label doesn't jump. */
+.dd-busy { white-space: nowrap; }
+button.primary.dd-busy::before { display: none !important; }
+button.primary.dd-busy::after { content: ""; width: 1em; height: 1em; margin-left: .5em; flex: none; box-sizing: border-box;
+  border: 2.5px solid currentColor; border-right-color: transparent; border-radius: 50%; background: none;
+  -webkit-mask: none; mask: none; animation: dd-spin 700ms linear infinite; }
+/* On wider screens the lime and outline pills size to their label, like the reference's call to action. */
+@media (min-width: 561px) {
+  button.primary, .compare-box button, #trip-step button.sm { width: auto !important; flex: none !important; align-self: flex-start;
+                                                              min-width: 0 !important; }
+}
 a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible, summary:focus-visible {
   outline: 3px solid var(--dd-focus) !important; outline-offset: 2px; transition: none !important; }
 /* A list box shows one ring around the whole field, not a second one around the text inside it. */
@@ -1459,25 +1614,59 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .dd-flash { animation: dd-flash 900ms ease-out; border-radius: 10px; }
 /* A different town's plan arrived: one 160 ms settle on the summary (town, stops, items placed,
    "need checking"). Its text is already final; only opacity and 4 px of movement change. */
-@keyframes dd-arrive { from { opacity: .55; transform: translateY(4px); } to { opacity: 1; transform: none; } }
-#plan .trip-head.dd-arrive { animation: dd-arrive 160ms ease-out; }
+@keyframes dd-arrive { from { opacity: .6; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+#plan .trip-head.dd-arrive { animation: dd-arrive 240ms var(--dd-ease); }
+@keyframes dd-fill { from { transform: scaleX(0); } to { transform: none; } }
+#plan .trip-head.dd-arrive .meter i.on { transform-origin: left; animation: dd-fill 160ms ease-out both;
+                                          animation-delay: min(calc(var(--i, 0) * 40ms), 400ms); }
 @media (prefers-reduced-motion: reduce) {
   .quick-pick label, .quick-pick label span,
   .quick-pick label:has(input:checked), .quick-pick label:has(input:checked) span { transition: none !important; }
-  #plan .trip-head.dd-arrive { animation: none; }
-  .item-row, .fold[open] > :not(summary), .dd-flash { animation: none; }
+  #plan .trip-head.dd-arrive, #plan .trip-head.dd-arrive .meter i.on { animation: none; }
+  #photo-path .label-wrap::after, #about .label-wrap::after { transition: none; }
+  .item-row, .dd-flash { animation: none; }
   .fold summary::after { transition: none; }
   .dd-busy::before { animation: none; border-right-color: currentColor; opacity: .6; }
+  button.primary.dd-busy::after { animation: none; border-right-color: currentColor; opacity: .6; }
+}
+@media print {
+  .sign, .hook, .cmp-town, .stop-mark, .chip-ok, .band, .hook-towns p { background: none !important; color: #000 !important;
+    border: 2px solid #000 !important; box-shadow: none !important; clip-path: none !important; }
+  .sign *, .hook *, .cmp-town *, .band * { color: #000 !important; }
+  .mosaic, .how, .mast-pill { display: none !important; }
+  body, .gradio-container, .gradio-container * { color: #000 !important; }
+  body, .gradio-container { background: #fff !important; }
+  .band, .hook { padding-inline: 1rem !important; border-radius: 12px; }
+  .meter i.on { background: #000 !important; }
+  .skip, .secondary-actions, #photo-path, #compare-btn, #plan-btn, #suggest-btn { display: none !important; }
+}
+@media (forced-colors: active) {
+  .sign, .hook, .cmp-town, .stop-mark, .chip, .how li, .hook-towns p, button.primary { border: 2px solid CanvasText; }
+  .mosaic { display: none; }
+  .meter i { forced-color-adjust: none; border: 1.5px solid CanvasText; }
+  .meter i.on { background: CanvasText; }
+  .band, .hook { padding-inline: 1rem; border: 2px solid CanvasText; border-radius: 12px; }
+  button.primary::after { forced-color-adjust: none; background: ButtonText; }
 }
 @media (max-width: 560px) {
-  .gradio-container .main { padding: .75rem 1rem !important; }
-  .mast { padding-top: 1.1rem; }
-  .step { margin-top: 1.5rem; padding-top: 1.3rem; }
+  .gradio-container .main { padding: .75rem 1rem 0 !important; }
+  .mast-pill a:not(:first-of-type) { display: none; }
+  .mast-eyebrow { margin-top: 1.8rem; }
+  .mosaic { grid-template-columns: repeat(8, minmax(0, 1fr)); }
+  .mosaic i:nth-child(n+17) { display: none; }
+  .hook { padding: 2.2rem 0 2rem; margin-top: 2.2rem; }
+  .step { margin-top: 3rem; }
+  .how li { min-height: 0; flex-direction: row; align-items: center; gap: .9rem; }
   .stops { margin: 1.2rem .35rem 0; }
   .stop { grid-template-columns: 2rem minmax(0, 1fr); column-gap: .7rem; }
   .stop::before { left: calc(1rem - 1px); top: 2.2rem; }
   .stop-mark { width: 2rem; height: 2rem; font-size: 1rem; }
-  .sign { padding: .9rem .95rem 1rem; }
+  .sign { padding: 1.2rem 1.1rem 1.3rem; }
+  .hook-sm { padding: 1.1rem 1.1rem 1rem; }
+  .hook-towns p { font-size: .98rem; padding: .8rem .85rem; }
+  .secondary-actions { flex-direction: column !important; }
+  .how { grid-template-columns: 1fr; }
+  .secondary-actions > * { flex: 1 1 100% !important; min-width: 0 !important; width: 100% !important; }
   .cmp-grid { grid-template-columns: 1fr; }
 }
 """
@@ -1545,6 +1734,31 @@ JS = """
   // meant, instead of taking whichever town the list happens to show first.
   let arrowed = false;
   document.addEventListener('input', (e) => { if (isList(e.target)) { settled.delete(e.target); arrowed = false; } });
+  // An item's (or the visit day's) list closes when focus leaves it. (Its handler runs only on a real pick now, so nothing else
+  // redraws the box on blur; without this its one-line list stayed open after Tab.)
+  // Chrome lets Tab land on a scrollable box, and Gradio's open option list is one: Tab went there, Gradio then
+  // removed the list, and focus fell to the page. Take open lists out of the Tab order before Tab moves focus.
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Tab') document.querySelectorAll('ul[class*=option]').forEach((u) => { u.tabIndex = -1; });
+  }, true);
+  // Gradio's page sets <base href="./">, so a plain "#town" link reloads the page (losing answers and the theme).
+  // The skip link and the nav links move within the page instead, and put focus where they point.
+  document.addEventListener('click', (e) => {
+    const a = e.target.closest && e.target.closest('a.skip, .mast-pill a');
+    if (!a) return;
+    const id = (a.getAttribute('href') || '').replace('#', '');
+    const target = id && document.getElementById(id);
+    if (!target) return;
+    e.preventDefault();
+    target.scrollIntoView({block: 'start'});
+    const focusable = target.querySelector('input, button, textarea, summary') || target;
+    focusable.focus({preventScroll: true});
+  });
+  document.addEventListener('focusout', (e) => {
+    const t = e.target;
+    if (t.matches && t.matches('.item-row .wrap-inner input, #day .wrap-inner input'))
+      t.dispatchEvent(new KeyboardEvent('keydown', {key: 'Escape', code: 'Escape', bubbles: true}));
+  }, true);
   document.addEventListener('keydown', (e) => {
     const box = e.target;
     if (!isList(box)) return;
@@ -1629,6 +1843,31 @@ def planned_counties():
     return [name for name, c in pl.COUNTY_HHW["counties"].items() if cp.plannable(c, today())]
 
 
+def hook_sign(towns):
+    """The signature: a full-width black band with the hook, then one tile for each verified town."""
+    if len(towns) < 2:
+        return ""
+    return hook_markup("Two NJ towns. Two different plans.", towns, " band", eyebrow="Same pile of stuff.")
+
+
+def hook_markup(legend, towns, extra="", eyebrow=""):
+    """The hook: an optional eyebrow, a legend, then one tile per town (the names are decoration; the legend says it)."""
+    top = f'<p class="eyebrow">{eyebrow}</p>' if eyebrow else ""
+    return (f'<div class="hook{extra}">{top}<p class="hook-line">{legend}</p>'
+            f'<div class="hook-towns" aria-hidden="true"><p>{icon("up-left")}{esc(towns[0])}</p>'
+            f'<p>{esc(towns[1])}{icon("up-right")}</p></div></div>')
+
+
+# Decorative block mosaic (the reference's colours). A fixed pattern so the page looks the same on every load.
+MOSAIC_PATTERN = "152634215364412536251643361524543162263415"
+
+
+def mosaic():
+    colours = {"1": "--dd-t1", "2": "--dd-t2", "3": "--dd-t3", "4": "--dd-t4", "5": "--dd-t5", "6": "--dd-t6"}
+    cells = "".join(f'<i style="--c:var({colours[c]})"></i>' for c in MOSAIC_PATTERN[:24])
+    return f'<div class="mosaic" aria-hidden="true">{cells}</div>'
+
+
 def masthead():
     towns = [r["town"]["name"] for r in RULESETS.values()]
     verified = " and ".join(f"<strong>{esc(t)}</strong>" for t in towns)
@@ -1637,15 +1876,28 @@ def masthead():
     county_line = (f"In towns across {esc(named)} {'counties' if len(counties) > 1 else 'County'}, it also plans "
                    "county-level drop-off trips for hazardous waste, from the county's own pages; those towns' own "
                    "rules aren't verified. " if counties else "")
-    return (f'<header class="mast"><p class="mast-brand">{MARK}DropDay</p>'
+    how = ('<ol class="how" aria-label="How it works">'
+           "<li><span>1</span>Type your stuff in your own words</li>"
+           "<li><span>2</span>Confirm what each item is</li>"
+           "<li><span>3</span>Get one trip from official rules</li></ol>")
+    bar = ('<nav class="mast-bar" aria-label="DropDay"><div class="mast-pill">'
+           f'<p class="mast-brand">{MARK}DropDay</p><a href="#town">Plan a trip</a><a href="#about">Sources</a></div></nav>')
+    return (f'<a class="skip" href="#town">Skip to Step 1: your town</a>'
+            f'<header class="mast">{bar}<p class="mast-eyebrow">New Jersey household drop-off planner</p>'
             "<h1>Turn a pile of stuff into one verified drop-off trip.</h1>"
+            '<p class="mast-lede">Type what you want to get rid of. DropDay suggests what each thing is, you confirm it, '
+            "and your town's official rules decide where it goes.</p>"
             f'<p class="mast-cov">Trip planning is verified for {verified}. {county_line}Every other New Jersey town gets the '
-            "official directory, and DropDay says so.</p></header>")
+            "official directory, and DropDay says so.</p>"
+            + mosaic() + how + hook_sign(towns) + "</header>")
+
+
+STEP_TILES = ("var(--dd-t2)", "var(--dd-t3)", "var(--dd-t4)", "var(--dd-t1)")
 
 
 def step_heading(n, title, sub=""):
-    return (f'<div class="step-h"><span class="step-n" aria-hidden="true">{n}</span><h2>'
-            f'<span class="sr-only">Step {n} of 4: </span>{title}</h2></div>'
+    return (f'<div class="step-h"><p class="eyebrow" aria-hidden="true"><span class="step-n" style="--c:{STEP_TILES[n - 1]}">'
+            f'</span>Step {n} of 4</p><h2><span class="sr-only">Step {n} of 4: </span>{title}</h2></div>'
             + (f'<p class="step-sub">{sub}</p>' if sub else ""))
 
 
@@ -1653,7 +1905,7 @@ def photo_readiness():
     """Says plainly whether a photo will suggest anything. Suggestions stay off until a photo model has
     passed the phone-photo test and been approved (see photo.load_enabled_model)."""
     if PHOTO_MODEL is None:
-        return (f'<div class="cov"><span class="chip chip-dir">{icon("camera")}Photo suggestions: off</span>'
+        return (f'<div class="cov"><span class="chip chip-off">{icon("camera")}Photo suggestions: off</span>'
                 "<p>Two pilot photo models are still being tested on phone photos, so DropDay won't guess from a "
                 "picture yet. A photo adds a row that <strong>you label yourself</strong>. It's read on this "
                 "computer and deleted right away.</p></div>")
@@ -1698,7 +1950,7 @@ with gr.Blocks(title="DropDay", analytics_enabled=False) as demo:
     with gr.Column(elem_classes="step"):
         plain(value=step_heading(2, "What are you getting rid of?"))
         items_box = gr.Textbox(label="Your items", info="One item per line, in your own words.",
-                               lines=4, placeholder=EXAMPLE, elem_id="items")
+                               lines=4, placeholder="For example:\n" + EXAMPLE, elem_id="items")
         items_err = plain(elem_id="items-error")
         suggest_btn = gr.Button("Suggest items", variant="primary", elem_id="suggest-btn")
         with gr.Row(elem_classes="secondary-actions"):
@@ -1741,7 +1993,8 @@ with gr.Blocks(title="DropDay", analytics_enabled=False) as demo:
         plan_btn = gr.Button("Make my trip plan", variant="primary", visible=False, elem_id="plan-btn")
         plan_html = gr.HTML(PLAN_PLACEHOLDER, elem_id="plan", js_on_load=None)
         with gr.Group(visible=False, elem_classes="compare-box", elem_id="compare") as compare_box:
-            plain(value=f'<p class="cmp-intro">{icon("swap")}Same pile, two towns</p>')
+            plain(value=hook_markup(f'{icon("swap")}Same pile, two towns', [r["town"]["name"] for r in RULESETS.values()],
+                                    " hook-sm cmp-intro"))
             compare_btn = gr.Button("Compare", elem_id="compare-btn")
             compare_html = plain(elem_id="compare-result")
             switch_btn = gr.Button("Show the full plan", size="sm", visible=False)
@@ -1749,9 +2002,9 @@ with gr.Blocks(title="DropDay", analytics_enabled=False) as demo:
 
     with gr.Accordion("How DropDay works, sources, and what still needs checking", open=False, elem_id="about"):
         gr.Markdown(about_markdown())
-    plain(value='<p class="foot">DropDay uses town and public facility addresses only and never asks for your home '
-                "address. Rules and hours can change, so check the official sources before you go. Built for Arbiter "
-                "Hacks V1 with Python, scikit-learn and Gradio.</p>")
+    plain(value='<p class="foot band"><strong>Check before you go.</strong>DropDay uses town and public facility addresses '
+                "only and never asks for your home address. Rules and hours can change, so check the official sources "
+                "before you go. Built for Arbiter Hacks V1 with Python, scikit-learn and Gradio.</p>")
 
     row_outputs = ([rows_state, status_md, plan_html] + groups + hints + dropdowns + radios + quicks
                    + [step2, step3, download_btn, plan_btn])
@@ -1781,7 +2034,9 @@ with gr.Blocks(title="DropDay", analytics_enabled=False) as demo:
                           show_progress="full", show_progress_on=[photo_in])
            ).then(None, None, None, js="() => { window.ddGo && window.ddGo('#review'); }")
     for i, (group, dropdown, radio, hint, quick, remove) in enumerate(zip(groups, dropdowns, radios, hints, quicks, removes)):
-        edited(dropdown.input(lambda item, texts, i=i: (detail_update(item), chosen_hint(texts, i, item, None),
+        # select, not input: Gradio fires a dropdown's input event on blur even when nothing changed, which
+        # wiped the row's answer (and the trip) for anyone moving through the page with Tab.
+        edited(dropdown.select(lambda item, texts, i=i: (detail_update(item), chosen_hint(texts, i, item, None),
                                                         gr.update(value=None)),
                               [dropdown, rows_state], [radio, hint, quick], **quiet))
         edited(quick.input(lambda item, texts, i=i: (gr.update(value=item), detail_update(item),
