@@ -31,8 +31,12 @@ CHESTERFIELD, OLD_BRIDGE = "3400512670", "3402354705"  # Census town ids
 RULESETS = {geoid: rl.load(rl.DATA / name) for geoid, name in pl.STATEWIDE["verified_towns"].items()}
 RULES = RULESETS[CHESTERFIELD]  # item labels and questions are the same in every town's rules (tested)
 HOOK_TOWNS = [RULESETS[g]["town"]["name"] for g in (CHESTERFIELD, OLD_BRIDGE) if g in RULESETS]  # the two-county demo
-BURLINGTON = sorted((g for g, r in RULESETS.items() if r["town"]["county"] == "Burlington County"),
-                    key=lambda g: RULESETS[g]["town"]["name"])
+BY_COUNTY = {}  # county -> its verified towns, by name
+for _g in sorted(RULESETS, key=lambda g: RULESETS[g]["town"]["name"]):
+    BY_COUNTY.setdefault(RULESETS[_g]["town"]["county"], []).append(_g)
+BURLINGTON = BY_COUNTY.get("Burlington County", [])
+OCEAN = BY_COUNTY.get("Ocean County", [])
+GROUPED = dict(sorted(((c, t) for c, t in BY_COUNTY.items() if len(t) > 1), key=lambda ct: -len(ct[1])))  # counties listed as a count, not by name
 MAX_ITEMS = 8
 ITEM_CHOICES = [(info["label"], item_id) for item_id, info in RULES["items"].items()]
 EXAMPLE = "a dead Chromebook\nthe plastic bags my groceries came in\nhalf a can of paint"
@@ -1082,7 +1086,7 @@ def about_markdown():
     n_train = len(ml.load_examples(ml.TRAIN_CSV)[0])
     towns = []
     for geoid, rules in RULESETS.items():
-        if geoid in BURLINGTON and geoid != CHESTERFIELD:
+        if geoid in BURLINGTON and geoid != CHESTERFIELD or geoid in OCEAN and geoid != OCEAN[0]:
             continue
         sources = "\n".join(f"- [{s['title']}]({s['url']}), last checked {s['last_checked']}"
                             for s in rules["sources"].values())
@@ -1101,6 +1105,17 @@ def about_markdown():
     if burl:
         towns.append(f"**The other Burlington County towns: official sources** (each also uses the county sources listed "
                      f"under Chesterfield)\n" + "\n".join(burl))
+    ocean = []
+    for geoid in OCEAN[1:]:
+        rules = RULESETS[geoid]
+        own = [s for k, s in rules["sources"].items() if not k.startswith("ocean_")]
+        flags = [f for f in rules["verification_flags"] if f["topic"].startswith("How DropDay")]
+        line = f"- **{rules['town']['name']}:** " + (", ".join(f"[{s['title']}]({s['url']}), checked {s['last_checked']}" for s in own)
+                                                    or "no town drop-off; county centers only")
+        ocean.append(line + "".join(f"\n  - {f['detail']}" for f in flags))
+    if ocean:
+        towns.append(f"**The other Ocean County towns: official sources** (each also uses the county sources listed under "
+                     f"{RULESETS[OCEAN[0]]['town']['name']})\n" + "\n".join(ocean))
     town_text = "\n\n".join(towns)
     shown = [name for name, c in pl.COUNTY_HHW["counties"].items() if pl.county_confirmed(c, today())]
     planned = planned_counties()
@@ -1941,8 +1956,9 @@ MARK = ('<svg viewBox="0 0 40 40" aria-hidden="true"><rect x="1" y="1" width="38
 
 
 def planned_counties():
-    """Counties where DropDay plans county-level hazardous waste trips today."""
-    return [name for name, c in pl.COUNTY_HHW["counties"].items() if cp.plannable(c, today())]
+    """Counties where DropDay plans county-level hazardous waste trips today, for at least one town that isn't verified."""
+    return [name for name, c in pl.COUNTY_HHW["counties"].items() if cp.plannable(c, today())
+            and any(row["county"] == name and g not in RULESETS for g, row in pl.TOWNS.items())]
 
 
 def hook_sign(towns):
@@ -1971,13 +1987,14 @@ def mosaic():
 
 
 def verified_towns_text(strong=False):
-    """'all 36 Burlington County towns with a town drop-off site and Old Bridge Township', or the names when few."""
+    """'35 Burlington County towns, all 33 Ocean County towns and Old Bridge Township' (single towns by name)."""
     wrap = (lambda t: f"<strong>{esc(t)}</strong>") if strong else (lambda t: t)
-    others = [r["town"]["name"] for g, r in RULESETS.items() if g not in BURLINGTON]
-    if len(BURLINGTON) <= 1:
-        return " and ".join(wrap(r["town"]["name"]) for r in RULESETS.values())
-    burl = wrap(f"{len(BURLINGTON)} Burlington County towns")
-    return " and ".join([burl] + [wrap(t) for t in others])
+    parts = []
+    for county, towns in GROUPED.items():
+        every = len(towns) == sum(1 for row in pl.TOWNS.values() if row["county"] == county)
+        parts.append(wrap(f"{'all ' if every else ''}{len(towns)} {county} towns"))
+    parts += [wrap(r["town"]["name"]) for g, r in RULESETS.items() if r["town"]["county"] not in GROUPED]
+    return ", ".join(parts[:-1]) + " and " + parts[-1] if len(parts) > 1 else "".join(parts)
 
 
 def masthead():

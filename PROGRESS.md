@@ -1,8 +1,18 @@
 # DropDay progress
 
-_Last updated: 2026-12-14 (35 Burlington County towns verified from their 2026-27 brochures, 36 verified towns in all; all 21 counties re-read and shown: 7 with dates or sites, 14 "No upcoming dates posted yet"; before/after slider with AI pictures; county-level hazardous waste trips for 149 towns in 4 counties; light mode by default; county data for all 21 on file; v8 text model shipped by the owner's decision, v3 kept for rollback; pilot session checklist for one volunteer; photo suggestions still off). Hackathon deadline per the official rules page: Dec 20, 2026, 9:00 PM PST (Dec 21, 12:00 AM EST)._
+_Last updated: 2026-12-14 (69 verified towns: all 33 in Ocean County, 35 of Burlington's 40, and Old Bridge; all 21 counties re-read and shown: 7 with dates or sites, 14 "No upcoming dates posted yet"; before/after slider with AI pictures; county-level hazardous waste trips for 149 towns in 4 counties; light mode by default; county data for all 21 on file; v8 text model shipped by the owner's decision, v3 kept for rollback; pilot session checklist for one volunteer; photo suggestions still off). Hackathon deadline per the official rules page: Dec 20, 2026, 9:00 PM PST (Dec 21, 12:00 AM EST)._
 
-## Latest: 35 Burlington County towns verified (2026-12-14, night)
+## Latest: all 33 Ocean County towns verified (2026-12-14, late night)
+
+Asked for: another county. Ocean picked because every resident may use its two county recycling centers
+(2026 guide), so all 33 towns get full trips; town drop-offs layered on top from each town's own site.
+12 agents: county extract + check, 5 town extractors + 5 checkers. DropDay calls in
+`data/ocean/towns.json` (`dropday_decisions`); see README "Ocean County towns". Old county-level tests
+that used Toms River now use Newton (Sussex) or check the new verified Ocean rules.
+Checks: 238 unit tests OK (10 new in tests/test_ocean.py); browser check 52/52, 52/52, 52/52, 53/53.
+Toms River tried by hand in the preview. Not done: town holiday closures where towns list none.
+
+## Earlier: 35 Burlington County towns verified (2026-12-14, night)
 
 Asked for: all 40 Burlington towns. Result: 35 verified (34 new + Chesterfield), 5 kept at county
 level (4 print no hours, Southampton's hours conflict with its website). Brochures from the county

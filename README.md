@@ -11,8 +11,8 @@ link, and its sources.
 
 | Level | Where | What you get |
 |---|---|---|
-| **Verified town** | 36 towns: 35 Burlington County towns (all but 5) and Old Bridge Township (Middlesex County) | A full trip: every item, town and county stops, hours, closures, visit-day check |
-| **County level only** | The other 115 towns in Burlington, Monmouth, Ocean and Sussex counties | A trip for the **hazardous waste items** the county's year-round site lists as accepted, with hours, published closures and a visit-day check. Everything else goes to "Needs checking" |
+| **Verified town** | 69 towns: all 33 Ocean County towns, 35 of Burlington County's 40, and Old Bridge Township (Middlesex County) | A full trip: every item, town and county stops, hours, closures, visit-day check |
+| **County level only** | The other 82 towns in Burlington, Monmouth and Sussex counties | A trip for the **hazardous waste items** the county's year-round site lists as accepted, with hours, published closures and a visit-day check. Everything else goes to "Needs checking" |
 | **Directory only** | Every other NJ town | Official links (NJDEP Recycle Coach, county coordinator), plus the county's hazardous waste program, marked "County level only". In Atlantic, Camden and Morris it shows dates or the appointment site; in the other 14 counties it says "No upcoming dates posted yet" and gives no date, time or place |
 
 A town is never shown as verified unless its own rules file exists. County-level trips are built by
@@ -408,9 +408,32 @@ batteries and aerosol rules are Burlington County's, shared with Chesterfield.
 `tests/test_burlington.py` checks that every Burlington town is accounted for and that each stop
 matches what the checked brochure lists.
 
+## Ocean County towns (added 2026-12-14)
+
+All 33 Ocean County towns are verified. Every Ocean County resident may use the county's two recycling
+centers (Northern, Lakewood; Southern, Manahawkin), and the county's 2026 Recycling Guide and web pages
+say what they take: electronics, car and rechargeable batteries, every kind of paint, motor oil,
+aerosols, brush and leaves, and clothing bins. So every town gets a full trip, planned with the nearer
+center. On top of that, five agents read each town's own website for a resident drop-off (address,
+weekly hours, items, who may use it, closures) and five separate checkers re-opened every source and
+looked for newer ones (they found a newer 2026 hours sheet for Barnegat, dropped Lakehurst electronics
+that only a 2023 PDF supported, and added a missed Jackson closure). A town stop replaces the county
+center for an item only when the town lists it there with a street address and weekly hours.
+
+DropDay's own calls (`dropday_decisions` in `data/ocean/towns.json`): Seaside Park's seasonal hours and
+2025 closure list aren't planned; Sunday hours in Tuckerton and Point Pleasant are seasonal and left out;
+Lacey's short Dec 24 hours count as closed; South Toms River (no street address), Ship Bottom (by
+appointment), Lakehurst (2nd and 4th Saturdays) and Ocean Township (no hours) use the county centers.
+Bay Head's website blocked automated reading, so its trips use the county centers too. County sources
+disagree on a few things, and DropDay says so instead of picking: holiday closures (listed without years),
+the clothing bins' hours (it uses the narrower Mon-Sat 7:30 AM-7 PM), and alkaline batteries (trash is
+allowed, Staples also takes them). Chemicals go to "Needs checking": the county takes them only at
+events, and no 2027 dates are posted. Built by `scripts/build_ocean_rules.py`; tested in
+`tests/test_ocean.py`.
+
 ## Limitations
 
-- 36 verified towns (35 in Burlington County, plus Old Bridge). 115 more get county-level hazardous waste trips only; the rest get the official directory, not a trip plan.
+- 69 verified towns (33 in Ocean County, 35 in Burlington County, plus Old Bridge). 82 more get county-level hazardous waste trips only; the rest get the official directory, not a trip plan.
 - Burlington town hours come from each town's 2026-27 county-printed brochure. Most brochures print no closure dates, so holiday closures at town sites aren't known.
 - Only 11 item types. Many real items (mattresses, appliances, light bulbs) get the fallback message.
 - Up to 8 items per plan. The tick boxes on a trip aren't saved: they clear when the plan is rebuilt.

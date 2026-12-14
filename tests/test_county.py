@@ -234,9 +234,9 @@ class CountyBlockTests(unittest.TestCase):
             self.assertIn("Where to check your town", html, row["county"])
             self.assertNotIn("No upcoming date on file", html, row["county"])
             self.assertFalse(re.search(r"\bNone\b", html), row["county"])
-        self.assertEqual(len(seen), 21)
-        self.assertEqual(shown, set(COUNTIES))                                  # every county shows something
-        self.assertEqual(trips, {"Burlington County", "Monmouth County", "Ocean County", "Sussex County"})
+        self.assertEqual(len(seen), 20)                    # every Ocean County town is verified now (data/ocean)
+        self.assertEqual(shown, set(COUNTIES) - {"Ocean County"})               # every other county shows something
+        self.assertEqual(trips, {"Burlington County", "Monmouth County", "Sussex County"})
 
 
 class CountyTripTests(unittest.TestCase):
@@ -298,10 +298,10 @@ class CountyTripTests(unittest.TestCase):
         self.assertNotIn("no published closure that day", html)
 
     def test_empty_spray_can_only_where_the_page_says_so(self):
-        ocean = plan("Toms River", ["aerosol_can"], ["Empty"])                      # Ocean: "full or empty spray cans"
+        ocean = plan("Toms River", ["aerosol_can"], ["Empty"])          # Ocean (verified): the guide lists "Aerosols"
         sussex = plan("Newton", ["aerosol_can"], ["Empty"])
-        self.assertIn("County-level drop-off trip: 1 stop", ocean)
-        self.assertIn("full or empty spray cans", ocean)
+        self.assertIn("Your trip: 1 stop", ocean)
+        self.assertIn("The county takes aerosol cans at its special waste drop-off", ocean)
         self.assertIn("Empty cans aren't covered", sussex)
 
     def test_sussex_center_takes_oil_but_paint_waits_for_events(self):
@@ -314,10 +314,11 @@ class CountyTripTests(unittest.TestCase):
 
     def test_ocean_mentions_its_second_center(self):
         html = plan("Toms River", ["motor_oil"])
-        self.assertIn("379 Haywood Road, Manahawkin", html)
+        self.assertIn("379 Haywood Rd, Manahawkin", html)
 
     def test_town_note_and_checklist(self):
-        g = town("Toms River")
+        self.assertIn("Verified town", app.town_status(town("Toms River")))   # Ocean County is verified now
+        g = town("Newton")
         self.assertIn("County level only", app.town_status(g))
         n = 1
         values = ["motor_oil"] + [None] * (app.MAX_ITEMS - n) + [None] * app.MAX_ITEMS
@@ -325,7 +326,7 @@ class CountyTripTests(unittest.TestCase):
         self.assertTrue(update["visible"])
         text = open(update["value"], encoding="utf-8").read()
         self.assertIn("COUNTY LEVEL ONLY", text)
-        self.assertIn("Northern Recycling Center", text)
+        self.assertIn("SCMUA Recycling Center", text)
 
 
 class CountyReviewFixTests(unittest.TestCase):
@@ -355,7 +356,8 @@ class CountyReviewFixTests(unittest.TestCase):
 
     def test_ocean_chemicals_are_event_only(self):
         html = plan("Toms River", ["household_chemicals"])
-        self.assertIn("taken only at the county's hazardous waste collection events", html)
+        self.assertIn("only at its household hazardous waste events, by appointment", html)
+        self.assertIn("Needs checking", html)
 
     def test_monmouth_spray_paint_is_named(self):
         html = plan("Tinton Falls", ["aerosol_can"], ["Spray paint, not empty"])
