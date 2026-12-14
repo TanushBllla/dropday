@@ -498,6 +498,15 @@ def day_label(day):
     return f"{day:%a}, {day:%b} {day.day}"
 
 
+def later_event_note(facility, day, fallback, lead="Next"):
+    """For a one-day event past the two-month window: name its published date instead of saying there is none."""
+    later = sorted(d for d in facility.get("event_dates", {}) if d > day.isoformat())
+    if not later:
+        return fallback
+    when = date.fromisoformat(later[0])
+    return f"{lead} published date: {day_label(when)}, {when.year}, {times(facility['event_dates'][later[0]])}, more than two months away."
+
+
 def parse_day(day_iso):
     """The chosen visit day, or None. Days before today are refused."""
     if not day_iso:
@@ -734,7 +743,7 @@ def format_plan(plan, rules=None):
             sure = stop["facility"].get("closures_checked", True)
             nxt = (f"{'Next confirmed date' if sure else 'Next open day under regular hours'}: {day_label(next_day)}, "
                    f"{times(status['hours'])}{'' if sure else ' (holiday closures not checked)'}."
-                   if next_day else "No confirmed date found in the next two months.")
+                   if next_day else later_event_note(stop["facility"], day, "No confirmed date found in the next two months."))
             entries.append(f"{names}: {esc(stop['facility']['name'])} ({esc(stop['status']['reason'])}). {nxt}")
         out.append(f'<section class="not-today"><h3>{icon("calendar")}Not possible on {day_label(day)}</h3>'
                    + bullet_list(entries)
@@ -1033,7 +1042,7 @@ def plan_text(plan, rules=None):
             next_day, status = stop["next_open"]
             sure = stop["facility"].get("closures_checked", True)
             nxt = (f"{'next confirmed date' if sure else 'next open day under regular hours (holiday closures not checked)'} "
-                   f"{day_label(next_day)}, {times(status['hours'])}" if next_day else "no date in 2 months")
+                   f"{day_label(next_day)}, {times(status['hours'])}" if next_day else later_event_note(stop["facility"], day, "no date in 2 months", "next")).rstrip(".")
             out += [f"- {', '.join(e['text'] or e['label'] for e in stop['items'])}: {stop['facility']['name']} "
                     f"({stop['status']['reason']}); {nxt}"]
         out += [""]

@@ -76,6 +76,9 @@ class SussexTownTests(unittest.TestCase):
             self.assertEqual(rules["items"]["aerosol_can"]["options"]["Empty"]["type"], "verify")
         plan = rl.build_plan(app.RULESETS[by_name("Sparta Township")], [ENTRIES[6]], today=date(2026, 12, 14))
         self.assertIn("Saturday, June 5, 2027, more than 60 days away", plan["check_first"][0]["why"])
+        plan = rl.build_plan(app.RULESETS[by_name("Sparta Township")], [ENTRIES[6]], date(2026, 12, 19), today=date(2026, 12, 15))
+        self.assertIn("Next published date: Sat, Jun 5, 2027, 7:00 AM–2:00 PM", app.format_plan(plan, app.RULESETS[by_name("Sparta Township")]))
+        self.assertIn("; next published date: Sat, Jun 5, 2027", app.plan_text(plan, app.RULESETS[by_name("Sparta Township")]))
         plan = rl.build_plan(app.RULESETS[by_name("Sparta Township")], [ENTRIES[6]], date(2027, 6, 5), today=date(2027, 5, 20))
         self.assertEqual(plan["stops"][0]["status"]["status"], "open")
 

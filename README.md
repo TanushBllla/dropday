@@ -41,8 +41,9 @@ An item a county's page doesn't mention is shown as "doesn't say", never as acce
 moves to waiting by itself after its last date (Camden after Oct 16, 2027). Re-check the county pages
 in January 2027, when most post new schedules.
 
-> **Same pile of stuff. Two NJ towns. Two different plans.** On Sat, Dec 12, the example list is
-> 2 stops in Chesterfield and 1 stop in Old Bridge. See [DEMO.md](DEMO.md).
+> **Same pile of stuff. Two NJ towns. Two different plans.** On Sat, Dec 19, the example list is
+> 2 stops and 4 of 4 items placed in Chesterfield, and 2 stops but only 2 of 4 in Toms River, where
+> DropDay won't guess where plastic bags go. See [DEMO.md](DEMO.md).
 
 Built for Arbiter Hacks V1, Theme Track: Rethinking Waste.
 

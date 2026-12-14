@@ -28,7 +28,7 @@ Checked against the official pages on 2026-11-09
 | Impact on the waste problem | 35 | Routes items people commonly misplace (plastic bags, electronics, paint, oil, batteries) to verified places. It also keeps unsure or unsupported items out of the plan, and shows "X of Y items placed" next to the stop count | No measured impact yet. Run Part B of [VOLUNTEER-PROTOCOL.md](VOLUNTEER-PROTOCOL.md); the results table below stays blank until then |
 | Technical execution | 25 | A trained text classifier, grouped cross-validation, locked holdouts, a keyword baseline, significance tests, 247 unit tests (model, rules, visit days, 93 verified towns, town lookup, multi-item lines, an app-level regression suite, locked files, the Part B summary, the page's interactions), and a browser check that runs the whole page at phone and desktop widths. v4, v5 and v6 models were tried and held back by a pre-set promotion gate (results/v6_report.md) | DropDay's own training and test phrases were written by me. Later rounds (v7, v8) were tested on city-written item lists (Toronto, Brisbane) that I labeled, and v3 got 54–58% there. v8 got 95% on Brisbane and is now shipped, although it missed two pre-set checks narrowly (stated in the write-up). Real phrases from people (Part A) are still needed |
 | Feasibility | 20 | Real facilities and hours, source links with check dates, a warning when the rules get stale, a downloadable checklist, and free local hosting. Each town's rules are one JSON file; adding a town means verifying its facts, not retraining. Unverified NJ towns get the official county directory | 93 towns verified, in three whole counties plus Old Bridge. Not deployed (on purpose). Say how you would host it, for example on a free Hugging Face Space |
-| Presentation and demo clarity | 20 | Demo script rehearsed in both towns on 2026-11-09 and again on 2026-11-11 with the new page: a four-step journey that works on a phone, and a side-by-side "same pile, two towns" comparison. Dated screenshot fallback retaken with the new page on 2026-11-11, plain-English reports | Record the video by Dec 12 |
+| Presentation and demo clarity | 20 | Demo script rehearsed in both towns on 2026-11-09 and again on 2026-11-11 with the new page: a four-step journey that works on a phone, and a side-by-side "same pile, two towns" comparison. Dated screenshot fallback retaken with the new page on 2026-11-11, plain-English reports | Record the video Dec 15–19 |
 
 There are also **Best ML Usage** and **Best Pitch** prizes in the Theme Track. The measured
 model comparison in [results/MODEL_REPORT.md](results/MODEL_REPORT.md) is the evidence for Best ML Usage.
@@ -38,17 +38,16 @@ model comparison in [results/MODEL_REPORT.md](results/MODEL_REPORT.md) is the ev
 **Judging hook:** *Same pile of stuff. Two NJ towns. Two different plans.*
 
 Four lines (a dead Chromebook, grocery plastic bags, half a can of oil-based paint, "bags"), one
-Saturday, Dec 12, 2026. Rehearsed in the local app on 2026-11-09:
+Saturday, Dec 19, 2026. Planned with the app's planner on 2026-12-15:
 
-| Sat, Dec 12 | Stops | Items placed with verified rules |
+| Sat, Dec 19 | Stops | Items placed with verified rules |
 |---|---|---|
 | Chesterfield Township (Burlington County) | 2 | 4 of 4 |
-| Old Bridge Township (Middlesex County) | 1 | 2 of 4: both bag lines go to "Needs checking", because Old Bridge doesn't list a plastic-bag drop-off |
+| Toms River Township (Ocean County) | 2 | 2 of 4: both bag lines go to "Needs checking", because Ocean County's centers don't take plastic bags |
 
-Old Bridge has fewer stops because DropDay refuses to guess, not because the trip is easier. The
-app shows the item count next to the stop count so that's visible. Script: [DEMO.md](DEMO.md). Record by
-Dec 12, 2026, because Old Bridge's 2026 paint days end then. After that, use the dated screenshots in
-`docs/screenshots/demo-fallback-2026-11-22/`.
+Toms River places fewer items because DropDay refuses to guess, not because the trip is easier. The
+app shows the item count next to the stop count so that's visible. Script: [DEMO.md](DEMO.md). Record
+Dec 15–19 with Sat, Dec 19 as the visit day; on Dec 20, use "Any day" (same counts).
 
 **Coverage, stated plainly:**
 - **Verified trip planning: 93 towns.** All 33 Ocean County towns (county recycling centers from the
