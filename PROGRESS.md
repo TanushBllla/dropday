@@ -1,8 +1,20 @@
 # DropDay progress
 
-_Last updated: 2026-12-14 (69 verified towns: all 33 in Ocean County, 35 of Burlington's 40, and Old Bridge; all 21 counties re-read and shown: 7 with dates or sites, 14 "No upcoming dates posted yet"; before/after slider with AI pictures; county-level hazardous waste trips for 149 towns in 4 counties; light mode by default; county data for all 21 on file; v8 text model shipped by the owner's decision, v3 kept for rollback; pilot session checklist for one volunteer; photo suggestions still off). Hackathon deadline per the official rules page: Dec 20, 2026, 9:00 PM PST (Dec 21, 12:00 AM EST)._
+_Last updated: 2026-12-14 (93 verified towns: all 33 in Ocean County, all 24 in Sussex, 35 of Burlington's 40, and Old Bridge; all 21 counties re-read and shown: 7 with dates or sites, 14 "No upcoming dates posted yet"; before/after slider with AI pictures; county-level hazardous waste trips for 149 towns in 4 counties; light mode by default; county data for all 21 on file; v8 text model shipped by the owner's decision, v3 kept for rollback; pilot session checklist for one volunteer; photo suggestions still off). Hackathon deadline per the official rules page: Dec 20, 2026, 9:00 PM PST (Dec 21, 12:00 AM EST)._
 
-## Latest: all 33 Ocean County towns verified (2026-12-14, late night)
+## Latest: all 24 Sussex County towns verified (2026-12-14, late night)
+
+Asked for: Sussex next. Every resident may use SCMUA in Lafayette, which takes nearly every item all year,
+with dated 2026 and 2027 holiday closures. HHW items go to SCMUA's 2027 event days (Jun 5, Nov 6). 10 agents:
+county extract + check, 4 town extractors + 4 checkers. Town stops in Hopatcong, Newton, Stanhope; see README
+"Sussex County towns". Also fixed: a dated event past the 60-day window now names its date instead of
+"no upcoming date"; the About page no longer lists fully verified counties as county-level; Ocean and
+Sussex say "website" instead of "brochure" when a site's eligibility isn't stated. County-level tests
+that used Newton now use Tinton Falls (Monmouth).
+Checks: 247 unit tests OK (9 new in tests/test_sussex.py); browser check 52/52, 52/52, 52/52, 53/53.
+Newton planned by hand for Sat Dec 19 (town center + SCMUA brush; oil paint waits for June 5).
+
+## Earlier: all 33 Ocean County towns verified (2026-12-14, late night)
 
 Asked for: another county. Ocean picked because every resident may use its two county recycling centers
 (2026 guide), so all 33 towns get full trips; town drop-offs layered on top from each town's own site.

@@ -234,9 +234,9 @@ class CountyBlockTests(unittest.TestCase):
             self.assertIn("Where to check your town", html, row["county"])
             self.assertNotIn("No upcoming date on file", html, row["county"])
             self.assertFalse(re.search(r"\bNone\b", html), row["county"])
-        self.assertEqual(len(seen), 20)                    # every Ocean County town is verified now (data/ocean)
-        self.assertEqual(shown, set(COUNTIES) - {"Ocean County"})               # every other county shows something
-        self.assertEqual(trips, {"Burlington County", "Monmouth County", "Sussex County"})
+        self.assertEqual(len(seen), 19)                    # every Ocean and Sussex County town is verified now
+        self.assertEqual(shown, set(COUNTIES) - {"Ocean County", "Sussex County"})  # every other county shows something
+        self.assertEqual(trips, {"Burlington County", "Monmouth County"})
 
 
 class CountyTripTests(unittest.TestCase):
@@ -299,18 +299,19 @@ class CountyTripTests(unittest.TestCase):
 
     def test_empty_spray_can_only_where_the_page_says_so(self):
         ocean = plan("Toms River", ["aerosol_can"], ["Empty"])          # Ocean (verified): the guide lists "Aerosols"
-        sussex = plan("Newton", ["aerosol_can"], ["Empty"])
+        sussex = plan("Newton", ["aerosol_can"], ["Empty"])             # Sussex (verified): SCMUA's pages are silent
         self.assertIn("Your trip: 1 stop", ocean)
         self.assertIn("The county takes aerosol cans at its special waste drop-off", ocean)
-        self.assertIn("Empty cans aren't covered", sussex)
+        self.assertIn("Your trip: 0 stops", sussex)
+        self.assertIn("SCMUA's pages don't say whether empty aerosol cans", sussex)
 
     def test_sussex_center_takes_oil_but_paint_waits_for_events(self):
-        html = plan("Newton", ["paint", "motor_oil"], ["Oil-based"])
+        html = plan("Newton", ["paint", "motor_oil"], ["Oil-based"])          # Sussex is verified now (data/sussex)
         self.assertIn("34 South Route 94, Lafayette, NJ 07848", html)
-        self.assertIn("County-level drop-off trip: 1 stop", html)
-        self.assertIn("SCMUA's year-round site doesn't take this. It's taken only at the county's hazardous waste collection events", html)
-        self.assertIn("The next is in June 2027; no day was posted", html)
-        self.assertNotIn("SCMUA's page says not to bring this. SCMUA takes", html)
+        self.assertIn("Your trip: 1 stop", html)
+        self.assertIn("SCMUA takes it only at its household hazardous waste days", html)
+        self.assertIn("is Saturday, June 5, 2027, more than 60 days away", html)
+        self.assertNotIn("found no upcoming date", html)
 
     def test_ocean_mentions_its_second_center(self):
         html = plan("Toms River", ["motor_oil"])
@@ -318,7 +319,7 @@ class CountyTripTests(unittest.TestCase):
 
     def test_town_note_and_checklist(self):
         self.assertIn("Verified town", app.town_status(town("Toms River")))   # Ocean County is verified now
-        g = town("Newton")
+        g = town("Tinton Falls")                                            # Monmouth is still county level
         self.assertIn("County level only", app.town_status(g))
         n = 1
         values = ["motor_oil"] + [None] * (app.MAX_ITEMS - n) + [None] * app.MAX_ITEMS
@@ -326,7 +327,7 @@ class CountyTripTests(unittest.TestCase):
         self.assertTrue(update["visible"])
         text = open(update["value"], encoding="utf-8").read()
         self.assertIn("COUNTY LEVEL ONLY", text)
-        self.assertIn("SCMUA Recycling Center", text)
+        self.assertIn("Monmouth County Household Hazardous Waste Facility", text)
 
 
 class CountyReviewFixTests(unittest.TestCase):
@@ -370,8 +371,8 @@ class CountyReviewFixTests(unittest.TestCase):
     def test_checklist_names_recycle_coach(self):
         n = 1
         values = ["plastic_bags", "motor_oil"] + [None] * (app.MAX_ITEMS - 2) + [None] * app.MAX_ITEMS
-        update = app.checklist_file(["bags", "oil"], town("Newton"), "", *values)
-        self.assertIn("Recycle Coach for Sussex County: http", open(update["value"], encoding="utf-8").read())
+        update = app.checklist_file(["bags", "oil"], town("Tinton Falls"), "", *values)
+        self.assertIn("Recycle Coach for Monmouth County: http", open(update["value"], encoding="utf-8").read())
 
     def test_about_names_the_planned_counties(self):
         about = app.about_markdown()

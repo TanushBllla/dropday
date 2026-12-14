@@ -36,6 +36,7 @@ for _g in sorted(RULESETS, key=lambda g: RULESETS[g]["town"]["name"]):
     BY_COUNTY.setdefault(RULESETS[_g]["town"]["county"], []).append(_g)
 BURLINGTON = BY_COUNTY.get("Burlington County", [])
 OCEAN = BY_COUNTY.get("Ocean County", [])
+SUSSEX = BY_COUNTY.get("Sussex County", [])
 GROUPED = dict(sorted(((c, t) for c, t in BY_COUNTY.items() if len(t) > 1), key=lambda ct: -len(ct[1])))  # counties listed as a count, not by name
 MAX_ITEMS = 8
 ITEM_CHOICES = [(info["label"], item_id) for item_id, info in RULES["items"].items()]
@@ -1086,7 +1087,8 @@ def about_markdown():
     n_train = len(ml.load_examples(ml.TRAIN_CSV)[0])
     towns = []
     for geoid, rules in RULESETS.items():
-        if geoid in BURLINGTON and geoid != CHESTERFIELD or geoid in OCEAN and geoid != OCEAN[0]:
+        if (geoid in BURLINGTON and geoid != CHESTERFIELD or geoid in OCEAN and geoid != OCEAN[0]
+                or geoid in SUSSEX and geoid != SUSSEX[0]):
             continue
         sources = "\n".join(f"- [{s['title']}]({s['url']}), last checked {s['last_checked']}"
                             for s in rules["sources"].values())
@@ -1116,14 +1118,26 @@ def about_markdown():
     if ocean:
         towns.append(f"**The other Ocean County towns: official sources** (each also uses the county sources listed under "
                      f"{RULESETS[OCEAN[0]]['town']['name']})\n" + "\n".join(ocean))
+    sussex = []
+    for geoid in SUSSEX[1:]:
+        rules = RULESETS[geoid]
+        own = [s for k, s in rules["sources"].items() if not k.startswith("scmua_")]
+        flags = [f for f in rules["verification_flags"] if f["topic"].startswith("How DropDay")]
+        line = f"- **{rules['town']['name']}:** " + (", ".join(f"[{s['title']}]({s['url']}), checked {s['last_checked']}" for s in own)
+                                                    or "no town page found; SCMUA only")
+        sussex.append(line + "".join(f"\n  - {f['detail']}" for f in flags))
+    if sussex:
+        towns.append(f"**The other Sussex County towns: official sources** (each also uses the SCMUA sources listed under "
+                     f"{RULESETS[SUSSEX[0]]['town']['name']})\n" + "\n".join(sussex))
     town_text = "\n\n".join(towns)
-    shown = [name for name, c in pl.COUNTY_HHW["counties"].items() if pl.county_confirmed(c, today())]
+    unverified = {row["county"] for g, row in pl.TOWNS.items() if g not in RULESETS}  # counties not fully verified
+    shown = [name for name, c in pl.COUNTY_HHW["counties"].items() if pl.county_confirmed(c, today()) and name in unverified]
     planned = planned_counties()
-    planned_text = (f"In the other towns of {', '.join(planned)}, it plans county-level drop-off trips: only the items the "
+    planned_text = (f"In the other towns of {join_and(planned)}, it plans county-level drop-off trips: only the items the "
                     "county program's own page lists as accepted at its year-round site, with its published hours, marked "
                     '"County level only". Those towns\' own rules aren\'t verified.\n' if planned else "")
     info_only = [n for n in shown if n not in planned]
-    county_text = (f'For towns in {", ".join(info_only)}, it also shows the county\'s hazardous waste drop-off, marked '
+    county_text = (f'For towns in {join_and(info_only)}, it also shows the county\'s hazardous waste drop-off, marked '
                    '"County level only". A county is shown only when its official page gave the accepted items and a '
                    "place with a time that is still ahead.\n" if info_only else "")
     waiting = [n for n, c in pl.COUNTY_HHW["counties"].items() if pl.county_waiting(c, today())]
@@ -1953,6 +1967,10 @@ MARK = ('<svg viewBox="0 0 40 40" aria-hidden="true"><rect x="1" y="1" width="38
         '<rect x="4.5" y="4.5" width="31" height="31" rx="6" fill="none" stroke="#fff" stroke-opacity=".9" stroke-width="1.6"/>'
         '<path d="M20 10v14m-6-5.5 6 6 6-6M12 30h16" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" '
         'stroke-linejoin="round"/></svg>')
+
+
+def join_and(names):
+    return names[0] if len(names) == 1 else ", ".join(names[:-1]) + " and " + names[-1]
 
 
 def planned_counties():

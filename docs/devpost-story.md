@@ -29,12 +29,13 @@ A timed test with volunteers: each person plans the same disposal trips twice, o
 Anything it can't verify stays out of the trip, with a number to call. The summary shows "X of Y items placed" next to the stop count, so a shorter trip never hides a gap.
 
 **Coverage, stated plainly:**
-- **Verified trip planning: 69 towns.**
+- **Verified trip planning: 93 towns.**
   - **All 33 Ocean County towns:** the county's two recycling centers (from its 2026 guide), plus each town's own drop-off wherever the town publishes an address and weekly hours.
+  - **All 24 Sussex County towns:** the county utility's (SCMUA's) Lafayette site, its two 2027 hazardous waste days, and town drop-offs in Hopatcong, Newton and Stanhope.
   - **35 of Burlington County's 40 towns,** each from its official 2026-27 recycling brochure. The other 5 print no hours or conflicting hours, so they stay at county level instead of guessing.
   - **Old Bridge Township.**
   - Every fact was read by one agent, then re-checked against the source by another.
-- **County-level hazardous waste trips: 82 more towns** in Burlington, Monmouth and Sussex counties. These cover only items the county's year-round site lists as accepted, and are labeled "County level only".
+- **County-level hazardous waste trips: 58 more towns** in Burlington and Monmouth counties. These cover only items the county's year-round site lists as accepted, and are labeled "County level only".
 - **All 21 NJ counties:** every other town sees its county's hazardous waste program from the county's own page.
   - Atlantic, Camden and Morris show their 2027 dates or appointment site.
   - The 14 counties that haven't posted 2027 dates say "No upcoming dates posted yet. Check back in January." DropDay never guesses a date, time or place.
@@ -48,7 +49,7 @@ Anything it can't verify stays out of the trip, with a number to call. The summa
 - **Choosing settings:** grouped cross-validation, so paraphrases never leak between training and testing. The same method set when the app should ask instead of guess.
 - **Town lookup:** Census 2020 ZIP-to-town files for all 565 NJ municipalities.
 - **County data:** all 21 counties' official hazardous waste pages were read, then a second pass re-opened every source and dropped anything it couldn't confirm.
-- **Testing:** 238 unit tests, plus a browser check that runs the whole page at phone and desktop widths, in light and dark mode.
+- **Testing:** 247 unit tests, plus a browser check that runs the whole page at phone and desktop widths, in light and dark mode.
 
 ## Results (stated honestly)
 

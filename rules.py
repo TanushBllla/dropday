@@ -160,9 +160,14 @@ def _plan_any_day(rules, plan, facility_lines, today):
                 chosen = {**_with_option(line, option), "next_date": (next_day, status)}
                 break
         if chosen is None:
-            name = rules["facilities"][line["facility"]]["name"]
-            plan["check_first"].append({**line, "type": "verify",
-                                        "why": f"{line['why']} DropDay found no upcoming date for the {name}."})
+            facility = rules["facilities"][line["facility"]]
+            later = sorted(d for d in facility.get("event_dates", {}) if d >= today.isoformat())
+            if later:  # a published date exists, just beyond the 60-day planning window
+                when = date.fromisoformat(later[0]).strftime("%A, %B %-d, %Y")
+                note = f"The next {facility['name']} is {when}, more than 60 days away. Check back closer to the date."
+            else:
+                note = f"DropDay found no upcoming date for the {facility['name']}."
+            plan["check_first"].append({**line, "type": "verify", "why": f"{line['why']} {note}"})
             continue
         stops.setdefault(chosen["facility"], []).append(chosen)
     plan["stops"] = [{"facility_id": fid, "facility": rules["facilities"][fid], "items": items}

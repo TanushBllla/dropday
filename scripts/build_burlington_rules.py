@@ -38,12 +38,12 @@ def usable(site):
     return any(site.get("regular_hours", {}).values())
 
 
-def eligibility(site):
+def eligibility(site, where="brochure"):
     """Who may use the site, as a list of sentences. The checkers sometimes returned one string."""
     lines = site.get("eligibility") or []
     lines = [lines] if isinstance(lines, str) else list(lines)
     lines = [l for l in lines if "does not say who may use" not in l]
-    return lines or ["Who may use this site isn't stated in the town's brochure. Check signage at the site."]
+    return lines or [f"Who may use this site isn't stated in the town's {where}. Check signage at the site."]
 
 
 def site_address(site, town):

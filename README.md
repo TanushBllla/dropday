@@ -11,8 +11,8 @@ link, and its sources.
 
 | Level | Where | What you get |
 |---|---|---|
-| **Verified town** | 69 towns: all 33 Ocean County towns, 35 of Burlington County's 40, and Old Bridge Township (Middlesex County) | A full trip: every item, town and county stops, hours, closures, visit-day check |
-| **County level only** | The other 82 towns in Burlington, Monmouth and Sussex counties | A trip for the **hazardous waste items** the county's year-round site lists as accepted, with hours, published closures and a visit-day check. Everything else goes to "Needs checking" |
+| **Verified town** | 93 towns: all 33 Ocean County towns, all 24 Sussex County towns, 35 of Burlington County's 40, and Old Bridge Township (Middlesex County) | A full trip: every item, town and county stops, hours, closures, visit-day check |
+| **County level only** | The other 58 towns, in Burlington and Monmouth counties | A trip for the **hazardous waste items** the county's year-round site lists as accepted, with hours, published closures and a visit-day check. Everything else goes to "Needs checking" |
 | **Directory only** | Every other NJ town | Official links (NJDEP Recycle Coach, county coordinator), plus the county's hazardous waste program, marked "County level only". In Atlantic, Camden and Morris it shows dates or the appointment site; in the other 14 counties it says "No upcoming dates posted yet" and gives no date, time or place |
 
 A town is never shown as verified unless its own rules file exists. County-level trips are built by
@@ -431,9 +431,30 @@ allowed, Staples also takes them). Chemicals go to "Needs checking": the county 
 events, and no 2027 dates are posted. Built by `scripts/build_ocean_rules.py`; tested in
 `tests/test_ocean.py`.
 
+## Sussex County towns (added 2026-12-14)
+
+All 24 Sussex County towns are verified. Every Sussex County resident may use SCMUA's Solid Waste & Recycling
+Facility in Lafayette (Mon-Sat 7 AM-2 PM), and SCMUA's own pages say what it takes: laptops, TVs and
+other electronics, rechargeable and car batteries, motor oil, plastic bags, clothing, cardboard, brush and
+leaves. Its 2026 holiday page and 2027 holiday PDF give dated closures, so DropDay checks visit days
+against them. Oil-based paint, spray paint, full aerosols and chemicals are taken only at SCMUA's two
+household hazardous waste days (Saturday, June 5 and Saturday, November 6, 2027). Those are more than
+60 days away, so a plan today puts them under "Needs checking" with the date. Latex paint is dried and
+trashed, as SCMUA says. Empty aerosol cans go to "Needs checking": no SCMUA page covers them.
+
+Four agents read each town's own site and four checkers re-opened every source. Town drop-offs are used
+only where the town lists the item with an address and weekly hours: Hopatcong (electronics, brush and
+leaves), Newton (electronics, plastic bags, cardboard, car batteries) and Stanhope (brush and leaves, car
+batteries). Cardboard stays home in the 15 towns with curbside paper pickup; elsewhere it goes to SCMUA,
+or to Newton's center (Newton's curbside doesn't take cardboard). DropDay's own calls are in
+`dropday_decisions` in `data/sussex/towns.json`. For example, Hopatcong's Wednesday hours start at 9 AM
+because its pages disagree (8 or 9), and Byram's "daylight hours" center isn't planned. SCMUA's pages
+disagree on the car battery fee ($0.15 or $0.0625 per pound) and the motor oil limit, and the plan says
+so. Built by `scripts/build_sussex_rules.py`; tested in `tests/test_sussex.py`.
+
 ## Limitations
 
-- 69 verified towns (33 in Ocean County, 35 in Burlington County, plus Old Bridge). 82 more get county-level hazardous waste trips only; the rest get the official directory, not a trip plan.
+- 93 verified towns (33 in Ocean County, 24 in Sussex County, 35 in Burlington County, plus Old Bridge). 58 more get county-level hazardous waste trips only; the rest get the official directory, not a trip plan.
 - Burlington town hours come from each town's 2026-27 county-printed brochure. Most brochures print no closure dates, so holiday closures at town sites aren't known.
 - Only 11 item types. Many real items (mattresses, appliances, light bulbs) get the fallback message.
 - Up to 8 items per plan. The tick boxes on a trip aren't saved: they clear when the plan is rebuilt.

@@ -187,7 +187,7 @@ def build(town, base):
         facility = {"name": site["name"], "address": town_address(site, name), "where": "" if (site.get("where") or "").split(",")[0] in site["address"] else (site.get("where") or ""),
                     "regular_hours": site["regular_hours"], "phone": site.get("phone"), "sources": [sid], "schedule_notes": notes,
                     "closures": sorted(site.get("closures") or []), "closures_checked": bool(site.get("closures")),
-                    "eligibility_known": bool(site.get("eligibility_known")), "eligibility": eligibility(site), "prep": []}
+                    "eligibility_known": bool(site.get("eligibility_known")), "eligibility": eligibility(site, "website"), "prep": []}
         if site.get("closures_note"):
             facility["closures_note"] = site["closures_note"]
         facilities[fid] = facility
