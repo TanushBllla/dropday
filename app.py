@@ -30,6 +30,9 @@ PHOTO_MODEL = ph.load_enabled_model()  # None (manual selection) until a model p
 CHESTERFIELD, OLD_BRIDGE = "3400512670", "3402354705"  # Census town ids
 RULESETS = {geoid: rl.load(rl.DATA / name) for geoid, name in pl.STATEWIDE["verified_towns"].items()}
 RULES = RULESETS[CHESTERFIELD]  # item labels and questions are the same in every town's rules (tested)
+HOOK_TOWNS = [RULESETS[g]["town"]["name"] for g in (CHESTERFIELD, OLD_BRIDGE) if g in RULESETS]  # the two-county demo
+BURLINGTON = sorted((g for g, r in RULESETS.items() if r["town"]["county"] == "Burlington County"),
+                    key=lambda g: RULESETS[g]["town"]["name"])
 MAX_ITEMS = 8
 ITEM_CHOICES = [(info["label"], item_id) for item_id, info in RULES["items"].items()]
 EXAMPLE = "a dead Chromebook\nthe plastic bags my groceries came in\nhalf a can of paint"
@@ -54,6 +57,8 @@ def label(item_id):
 
 
 def format_time(hhmm):
+    if hhmm == "24:00":
+        return "midnight"
     hour, minute = map(int, hhmm.split(":"))
     suffix = "AM" if hour < 12 else "PM"
     return f"{hour % 12 or 12}:{minute:02d} {suffix}"
@@ -61,6 +66,8 @@ def format_time(hhmm):
 
 def format_hours(regular_hours):
     """{'Tue': [['07:30','19:30']], ...} -> 'Tue, Thu 7:30 AM–7:30 PM; Sat, Sun 8:00 AM–3:00 PM'"""
+    if all(regular_hours.get(day) == [["00:00", "24:00"]] for day in rl.DAYS):
+        return "Open 24 hours, 7 days"
     by_time = {}
     for day in rl.DAYS:
         for start, end in regular_hours.get(day, []):
@@ -442,8 +449,10 @@ def on_town(value):
 
 
 def other_town(town):
-    """Another verified town to compare with (None when there isn't one)."""
-    return next((g for g in RULESETS if g != town), None)
+    """The verified town to compare with: the other county's demo town, so the two plans come from different
+    rules (Old Bridge for every Burlington town, Chesterfield for Old Bridge). None when there isn't one."""
+    pick = CHESTERFIELD if town == OLD_BRIDGE else OLD_BRIDGE
+    return pick if pick in RULESETS and pick != town else next((g for g in RULESETS if g != town), None)
 
 
 def demo_day():
@@ -620,7 +629,7 @@ def stop_block(n, stop, day, first, rules):
             + visit_block(stop, day, first)
             + f'<h4>Bring</h4>{bullet_list((bring_line(e, day) for e in stop["items"]), "bring")}'
             + before_html
-            + f'<h4>Where</h4><p class="addr">{esc(f["address"])}<br><span class="muted">{esc(f["where"])}</span>{phone}</p>'
+            + f'<h4>Where</h4><p class="addr">{esc(f["address"])}{f'<br><span class="muted">{esc(f["where"])}</span>' if f["where"] else ""}{phone}</p>'
             + f'<p class="directions">{icon("pin")}{link(directions_link(f["address"]), "Directions in Google Maps")}</p>'
             + source_links(f["sources"] + item_sources, rules["sources"]) + "</div></section>")
 
@@ -1011,7 +1020,7 @@ def plan_text(plan, rules=None):
                 when, status = e["next_date"]
                 out += [f"    Only on set days. Next: {day_label(when)}, {times(status['hours'])}"]
         out += [f"Before you go: {b}" for b in f["eligibility"] + f["prep"]]
-        out += [f"Where: {f['address']} ({f['where']})"] + ([f"Phone: {f['phone']}"] if f["phone"] else [])
+        out += [f"Where: {f['address']}" + (f" ({f['where']})" if f["where"] else "")] + ([f"Phone: {f['phone']}"] if f["phone"] else [])
         out += [f"Note: {note}" for note in f["schedule_notes"]] + [""]
     if plan["not_this_day"]:
         out += [f"NOT POSSIBLE ON {day_label(day).upper()}"]
@@ -1072,12 +1081,26 @@ def refresh_checklist(plan_now, texts, town, day_iso, *values):
 def about_markdown():
     n_train = len(ml.load_examples(ml.TRAIN_CSV)[0])
     towns = []
-    for rules in RULESETS.values():
+    for geoid, rules in RULESETS.items():
+        if geoid in BURLINGTON and geoid != CHESTERFIELD:
+            continue
         sources = "\n".join(f"- [{s['title']}]({s['url']}), last checked {s['last_checked']}"
                             for s in rules["sources"].values())
         flags = "\n".join(f"- **{f['topic']}:** {f['detail']}" for f in rules["verification_flags"])
         towns.append(f"**{rules['town']['name']}, {rules['town']['county']}: official sources**\n{sources}\n\n"
                      f"**Flagged for verification**\n{flags}")
+    burl = []
+    for geoid in BURLINGTON:
+        if geoid == CHESTERFIELD:
+            continue
+        rules = RULESETS[geoid]
+        own = [s for k, s in rules["sources"].items() if k.endswith("_brochure")]
+        flags = [f for f in rules["verification_flags"] if f["source"].endswith("_brochure")]
+        line = f"- **{rules['town']['name']}:** " + ", ".join(f"[{s['title']}]({s['url']}), checked {s['last_checked']}" for s in own)
+        burl.append(line + "".join(f"\n  - {f['topic']}: {f['detail']}" for f in flags))
+    if burl:
+        towns.append(f"**The other Burlington County towns: official sources** (each also uses the county sources listed "
+                     f"under Chesterfield)\n" + "\n".join(burl))
     town_text = "\n\n".join(towns)
     shown = [name for name, c in pl.COUNTY_HHW["counties"].items() if pl.county_confirmed(c, today())]
     planned = planned_counties()
@@ -1117,7 +1140,7 @@ things ("bags", "sacks", "notebook", "oil"). These cutoffs were chosen on valida
 Paint and batteries always get a follow-up question, because the type changes where they go.
 The model score ranks the model's guesses. It is not the chance that the guess is right.
 
-**Where DropDay plans trips.** Verified towns: {", ".join(r["town"]["name"] for r in RULESETS.values())}.
+**Where DropDay plans trips.** Verified towns: {verified_towns_text()}.
 {planned_text}For every other New Jersey town it shows the official directory instead: NJDEP's Recycle Coach page and
 county recycling coordinator ([NJDEP list]({pl.STATEWIDE["sources"]["njdep_coordinators"]["url"]})).
 {county_text}Town and ZIP lookup uses Census 2020 data; Census ZIP areas approximate USPS ZIP codes.
@@ -1947,12 +1970,22 @@ def mosaic():
     return f'<div class="mosaic" aria-hidden="true">{cells}</div>'
 
 
+def verified_towns_text(strong=False):
+    """'all 36 Burlington County towns with a town drop-off site and Old Bridge Township', or the names when few."""
+    wrap = (lambda t: f"<strong>{esc(t)}</strong>") if strong else (lambda t: t)
+    others = [r["town"]["name"] for g, r in RULESETS.items() if g not in BURLINGTON]
+    if len(BURLINGTON) <= 1:
+        return " and ".join(wrap(r["town"]["name"]) for r in RULESETS.values())
+    burl = wrap(f"{len(BURLINGTON)} Burlington County towns")
+    return " and ".join([burl] + [wrap(t) for t in others])
+
+
 def masthead():
-    towns = [r["town"]["name"] for r in RULESETS.values()]
-    verified = " and ".join(f"<strong>{esc(t)}</strong>" for t in towns)
+    towns = HOOK_TOWNS
+    verified = verified_towns_text(strong=True)
     counties = [c.replace(" County", "") for c in planned_counties()]
     named = ", ".join(counties[:-1]) + (" and " if len(counties) > 1 else "") + counties[-1] if counties else ""
-    county_line = (f"In towns across {esc(named)} {'counties' if len(counties) > 1 else 'County'}, it also plans "
+    county_line = (f"In the other towns across {esc(named)} {'counties' if len(counties) > 1 else 'County'}, it also plans "
                    "county-level drop-off trips for hazardous waste, from the county's own pages; those towns' own "
                    "rules aren't verified. " if counties else "")
     county_line += ("Every town in all 21 New Jersey counties gets its county's hazardous waste program, with dates "
@@ -1997,7 +2030,7 @@ def photo_readiness():
 
 def town_choices():
     """Every New Jersey town, verified ones first and marked."""
-    verified = [(f"{pl.label(g)} (verified)", g) for g in RULESETS]
+    verified = sorted(((f"{pl.label(g)} (verified)", g) for g in RULESETS), key=lambda c: c[0])
     others = sorted(((pl.label(g), g) for g in pl.TOWNS if g not in RULESETS), key=lambda c: c[0])
     return verified + others
 
@@ -2076,7 +2109,7 @@ with gr.Blocks(title="DropDay", analytics_enabled=False) as demo:
         plan_btn = gr.Button("Make my trip plan", variant="primary", visible=False, elem_id="plan-btn")
         plan_html = gr.HTML(PLAN_PLACEHOLDER, elem_id="plan", js_on_load=None)
         with gr.Group(visible=False, elem_classes="compare-box", elem_id="compare") as compare_box:
-            plain(value=hook_markup(f'{icon("swap")}Same pile, two towns', [r["town"]["name"] for r in RULESETS.values()],
+            plain(value=hook_markup(f'{icon("swap")}Same pile, two towns', HOOK_TOWNS,
                                     " hook-sm cmp-intro"))
             compare_btn = gr.Button("Compare", elem_id="compare-btn")
             compare_html = plain(elem_id="compare-result")

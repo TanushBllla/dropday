@@ -26,8 +26,8 @@ Checked against the official pages on 2026-11-09
 | Criterion | Points | What DropDay shows | Gap |
 |---|---|---|---|
 | Impact on the waste problem | 35 | Routes items people commonly misplace (plastic bags, electronics, paint, oil, batteries) to verified places. It also keeps unsure or unsupported items out of the plan, and shows "X of Y items placed" next to the stop count | No measured impact yet. Run Part B of [VOLUNTEER-PROTOCOL.md](VOLUNTEER-PROTOCOL.md); the results table below stays blank until then |
-| Technical execution | 25 | A trained text classifier, grouped cross-validation, locked holdouts, a keyword baseline, significance tests, 214 unit tests (model, rules, visit days, two towns, town lookup, multi-item lines, an app-level regression suite, locked files, the Part B summary, the page's interactions), and a browser check that runs the whole page at phone and desktop widths. v4, v5 and v6 models were tried and held back by a pre-set promotion gate (results/v6_report.md) | DropDay's own training and test phrases were written by me. Later rounds (v7, v8) were tested on city-written item lists (Toronto, Brisbane) that I labeled, and v3 got 54–58% there. v8 got 95% on Brisbane and is now shipped, although it missed two pre-set checks narrowly (stated in the write-up). Real phrases from people (Part A) are still needed |
-| Feasibility | 20 | Real facilities and hours, source links with check dates, a warning when the rules get stale, a downloadable checklist, and free local hosting. Each town's rules are one JSON file; adding a town means verifying its facts, not retraining. Unverified NJ towns get the official county directory | Only two towns verified. Not deployed (on purpose). Say how you would host it, for example on a free Hugging Face Space |
+| Technical execution | 25 | A trained text classifier, grouped cross-validation, locked holdouts, a keyword baseline, significance tests, 228 unit tests (model, rules, visit days, 36 verified towns, town lookup, multi-item lines, an app-level regression suite, locked files, the Part B summary, the page's interactions), and a browser check that runs the whole page at phone and desktop widths. v4, v5 and v6 models were tried and held back by a pre-set promotion gate (results/v6_report.md) | DropDay's own training and test phrases were written by me. Later rounds (v7, v8) were tested on city-written item lists (Toronto, Brisbane) that I labeled, and v3 got 54–58% there. v8 got 95% on Brisbane and is now shipped, although it missed two pre-set checks narrowly (stated in the write-up). Real phrases from people (Part A) are still needed |
+| Feasibility | 20 | Real facilities and hours, source links with check dates, a warning when the rules get stale, a downloadable checklist, and free local hosting. Each town's rules are one JSON file; adding a town means verifying its facts, not retraining. Unverified NJ towns get the official county directory | 36 towns verified, 35 of them in one county. Not deployed (on purpose). Say how you would host it, for example on a free Hugging Face Space |
 | Presentation and demo clarity | 20 | Demo script rehearsed in both towns on 2026-11-09 and again on 2026-11-11 with the new page: a four-step journey that works on a phone, and a side-by-side "same pile, two towns" comparison. Dated screenshot fallback retaken with the new page on 2026-11-11, plain-English reports | Record the video by Dec 12 |
 
 There are also **Best ML Usage** and **Best Pitch** prizes in the Theme Track. The measured
@@ -51,11 +51,12 @@ Dec 12, 2026, because Old Bridge's 2026 paint days end then. After that, use the
 `docs/screenshots/demo-fallback-2026-11-22/`.
 
 **Coverage, stated plainly:**
-- **Verified trip planning: 2 towns.** Chesterfield and Old Bridge. Stops, hours, closures and
+- **Verified trip planning: 36 towns.** 35 of Burlington County's 40 towns (from each town's official
+  2026-27 brochure, read and then checked a second time) plus Old Bridge. Stops, hours, closures and
   eligibility come from official sources with check dates.
 - **Directory only: every other NJ town.** ZIP and town lookup covers all 565 NJ municipalities, but
   these towns get links to the official county directory and coordinator, never town stops or town hours.
-- **County-level hazardous waste trips: 149 towns** in Burlington, Monmouth, Ocean and Sussex counties
+- **County-level hazardous waste trips: 115 towns** in Burlington, Monmouth, Ocean and Sussex counties
   (added 2026-12-14). The trip covers only items the county's year-round site lists as accepted, with
   hours, published closures and a visit-day check, and is labeled "County level only". Everything else
   goes to "Needs checking" with the town's official links.

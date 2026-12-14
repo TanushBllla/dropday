@@ -1,8 +1,19 @@
 # DropDay progress
 
-_Last updated: 2026-12-14 (all 21 counties re-read and shown: 7 with dates or sites, 14 "No upcoming dates posted yet"; before/after slider with AI pictures; county-level hazardous waste trips for 149 towns in 4 counties; light mode by default; county data for all 21 on file; v8 text model shipped by the owner's decision, v3 kept for rollback; pilot session checklist for one volunteer; photo suggestions still off). Hackathon deadline per the official rules page: Dec 20, 2026, 9:00 PM PST (Dec 21, 12:00 AM EST)._
+_Last updated: 2026-12-14 (35 Burlington County towns verified from their 2026-27 brochures, 36 verified towns in all; all 21 counties re-read and shown: 7 with dates or sites, 14 "No upcoming dates posted yet"; before/after slider with AI pictures; county-level hazardous waste trips for 149 towns in 4 counties; light mode by default; county data for all 21 on file; v8 text model shipped by the owner's decision, v3 kept for rollback; pilot session checklist for one volunteer; photo suggestions still off). Hackathon deadline per the official rules page: Dec 20, 2026, 9:00 PM PST (Dec 21, 12:00 AM EST)._
 
-## Latest: all 21 counties, "no dates yet", before/after slider (2026-12-14, evening)
+## Latest: 35 Burlington County towns verified (2026-12-14, night)
+
+Asked for: all 40 Burlington towns. Result: 35 verified (34 new + Chesterfield), 5 kept at county
+level (4 print no hours, Southampton's hours conflict with its website). Brochures from the county
+Document Center; 5 extractors + 5 checkers (about 20 corrections). DropDay's own calls are in
+`data/burlington/towns.json` (`dropday_decisions`): staffed-hours stops for the two Pembertons and
+North Hanover brush; Riverton brush/textiles and Tabernacle electronics "check first". Compare now
+always pairs a Burlington town with Old Bridge. 24/7 sites show "Open 24 hours, 7 days".
+Checks: 228 unit tests OK (8 new in tests/test_burlington.py); browser check 52/52, 52/52, 52/52,
+53/53. Not done: town-site holiday closures (most brochures print none).
+
+## Earlier: all 21 counties, "no dates yet", before/after slider (2026-12-14, evening)
 
 Asked for: all 21 counties with dates after December, saying "no dates till Jan" where none are
 posted; and a before/after picture slider.

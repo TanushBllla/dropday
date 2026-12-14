@@ -11,8 +11,8 @@ link, and its sources.
 
 | Level | Where | What you get |
 |---|---|---|
-| **Verified town** | Chesterfield Township (Burlington County), Old Bridge Township (Middlesex County) | A full trip: every item, town and county stops, hours, closures, visit-day check |
-| **County level only** | The other 149 towns in Burlington, Monmouth, Ocean and Sussex counties | A trip for the **hazardous waste items** the county's year-round site lists as accepted, with hours, published closures and a visit-day check. Everything else goes to "Needs checking" |
+| **Verified town** | 36 towns: 35 Burlington County towns (all but 5) and Old Bridge Township (Middlesex County) | A full trip: every item, town and county stops, hours, closures, visit-day check |
+| **County level only** | The other 115 towns in Burlington, Monmouth, Ocean and Sussex counties | A trip for the **hazardous waste items** the county's year-round site lists as accepted, with hours, published closures and a visit-day check. Everything else goes to "Needs checking" |
 | **Directory only** | Every other NJ town | Official links (NJDEP Recycle Coach, county coordinator), plus the county's hazardous waste program, marked "County level only". In Atlantic, Camden and Morris it shows dates or the appointment site; in the other 14 counties it says "No upcoming dates posted yet" and gives no date, time or place |
 
 A town is never shown as verified unless its own rules file exists. County-level trips are built by
@@ -188,7 +188,7 @@ when it starts. That takes under a second and gives the same model every time.
 | `train.py` | Chooses model settings and the pre-fill rule with grouped cross-validation. |
 | `evaluate.py` | Reproducible comparison on fixed benchmarks. |
 | `model_config.json` | The shipped model's settings and pre-fill rule: v8 since 2026-11-21 (copied from `experiments/v8/candidate/`). |
-| `data/rules.json`, `data/rules_old_bridge.json` | One rules file per verified town: every facility, hour, closure, event date and rule, with its official source link and last-checked date. |
+| `data/rules.json`, `data/rules_old_bridge.json`, `data/burlington/*.json` | One rules file per verified town: every facility, hour, closure, event date and rule, with its official source link and last-checked date. The Burlington files are built by `scripts/build_burlington_rules.py` from `data/burlington/towns.json` (see "Burlington County towns" below). |
 | `data/nj/county_hhw.json` | What each county's official household hazardous waste page said (all 21 re-read 2026-12-14; Passaic, Somerset and Middlesex kept their November checks). Confirmed counties show dates; the rest show "No upcoming dates posted yet". County level only. |
 | `data/nj/` | `towns.csv` and `zip_towns.csv` (565 NJ towns, 598 ZIP areas, from Census 2020 files) and `statewide.json` (all 21 counties' official directory links, and which towns are verified). |
 | `scripts/build_nj_lookup.py` | Rebuilds `towns.csv` and `zip_towns.csv` from the Census files. |
@@ -383,9 +383,35 @@ Flagged in `data/rules_old_bridge.json`:
 - **Paint days for other towns.** Middlesex doesn't say outright whether other towns' residents may use
   Old Bridge's paint days, so DropDay only plans Old Bridge residents' trips there.
 
+## Burlington County towns (added 2026-12-14)
+
+Burlington County prints a 2026-27 recycling brochure for every town. DropDay downloaded all 39
+(besides Chesterfield's) from the county's Document Center. Ten agents read them: five extracted
+each town's drop-off site (address, hours, accepted items, who may use it), and five separate
+checkers re-read every PDF page and fixed or removed anything they couldn't confirm. Checkers made
+about 20 corrections, for example a phone number that belonged to a different box, "closed Sunday"
+claims the brochure doesn't make, and electronics notes that didn't say what they were taken to say.
+
+Where the printed text isn't safe to plan from, DropDay doesn't plan from it (`dropday_decisions` in
+`data/burlington/towns.json`):
+- **Item-only hours:** Pemberton Borough and Pemberton Township are open 24/7 for paper and cans, but
+  electronics (and in Pemberton Township, brush) are only taken in staffed hours, so those items get a
+  stop with the staffed hours. North Hanover's brush stops at 4 PM and its Saturdays change by season.
+- **Unclear text:** Riverton's brush and textile line and Tabernacle's electronics are "check first".
+- **County level only (5):** Beverly, Edgewater Park, New Hanover and Washington print no drop-off
+  hours. Southampton's brochure and township website give different hours.
+
+A town item goes to the town stop only when its brochure lists it there and the site has hours that
+apply every week (1st-and-3rd Saturdays and seasonal hours are shown as notes, never planned). Items
+a brochure doesn't list are "Needs checking" with the town's recycling contact. The county facility,
+batteries and aerosol rules are Burlington County's, shared with Chesterfield.
+`tests/test_burlington.py` checks that every Burlington town is accounted for and that each stop
+matches what the checked brochure lists.
+
 ## Limitations
 
-- Two verified towns. 149 more get county-level hazardous waste trips only; the rest get the official directory, not a trip plan.
+- 36 verified towns (35 in Burlington County, plus Old Bridge). 115 more get county-level hazardous waste trips only; the rest get the official directory, not a trip plan.
+- Burlington town hours come from each town's 2026-27 county-printed brochure. Most brochures print no closure dates, so holiday closures at town sites aren't known.
 - Only 11 item types. Many real items (mattresses, appliances, light bulbs) get the fallback message.
 - Up to 8 items per plan. The tick boxes on a trip aren't saved: they clear when the plan is rebuilt.
 - The model has only seen synthetic phrases. Expect lower accuracy on real wording until volunteer phrases are added.

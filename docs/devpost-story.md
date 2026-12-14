@@ -1,0 +1,72 @@
+## Same pile of stuff. Two NJ towns. Two different plans.
+
+Take one pile: a dead Chromebook, the plastic bags your groceries came in, and half a can of oil-based paint. In **Chesterfield Township** that's a 2-stop trip: the township drop-off and the county hazardous waste facility. In **Old Bridge Township** it's a different trip, with different places, hours and rules, and the bags go to "Needs checking" because Old Bridge doesn't list a plastic-bag drop-off. DropDay plans both from each town's official rules, and it says plainly when something can't be verified.
+
+## Inspiration
+
+The curbside cart is the easy part. Chesterfield recycled 1,035,750 pounds of paper, cardboard, bottles and cans in 2025, saving $52,979 in landfill fees (Burlington County, *Chesterfield 2026-27 Recycling Brochure*). The hard part is everything that *doesn't* go in the cart:
+- Plastic bags, electronics and textiles go to the township drop-off site.
+- Oil-based paint, motor oil, chemicals and rechargeable batteries go to the county hazardous waste facility.
+- The two places have different hours, and the rules are spread across a printed brochure and several county pages.
+
+So these items end up in the trash or the wrong cart, and a cart with plastic bags in it isn't collected at all. DropDay turns a messy list into one verified trip.
+
+## How we'd measure success
+
+A timed test with volunteers: each person plans the same disposal trips twice, once with the official pages and once with DropDay. We compare how many pick the correct place for every item, how many pick a time when every stop is actually open, and how long it takes. The protocol and answer key are written; the sessions haven't been run yet.
+
+## What it does
+
+1. **Type your stuff in your own words**, one item per line. Enter your New Jersey town or ZIP code, never a street address. If a ZIP covers several towns, DropDay asks which one.
+2. **Confirm what each item is.** A machine-learning model suggests the item. When it isn't sure, or a word could mean two things ("bags": plastic or paper?), it shows one-tap choices instead of guessing. Paint and batteries get a follow-up question, because the type changes where they go.
+3. **Get one trip from official rules:**
+   - stops with addresses, directions, hours and what to bring
+   - an optional visit day, checked against published hours, closures and one-day events
+   - the fewest stops open that day
+   - a source link and check date on every stop
+   - a checklist you can download
+
+Anything it can't verify stays out of the trip, with a number to call. The summary shows "X of Y items placed" next to the stop count, so a shorter trip never hides a gap.
+
+**Coverage, stated plainly:**
+- **Verified trip planning: 36 towns.** 35 of Burlington County's 40 towns, each from its official 2026-27 recycling brochure (read by one agent, then re-checked against the PDF by another), plus Old Bridge. The other 5 print no hours or conflicting hours, so they stay at county level instead of guessing.
+- **County-level hazardous waste trips: 115 more towns** in Burlington, Monmouth, Ocean and Sussex counties. These cover only items the county's year-round site lists as accepted, and are labeled "County level only".
+- **All 21 NJ counties:** every other town sees its county's hazardous waste program from the county's own page.
+  - Atlantic, Camden and Morris show their 2027 dates or appointment site.
+  - The 14 counties that haven't posted 2027 dates say "No upcoming dates posted yet. Check back in January." DropDay never guesses a date, time or place.
+- **Every NJ town** gets links to the official directory (NJDEP Recycle Coach and the county coordinator).
+
+## How we built it
+
+- **Stack:** Python, scikit-learn and Gradio. No paid APIs, accounts or GPU.
+- **The model only names the item.** It never decides where anything goes. Each town's rules are a separate JSON file with source links and check dates, so adding a town means verifying its facts, not retraining.
+- **Model:** TF-IDF features plus small pretrained word embeddings, with logistic regression. It's trained on 441 phrases I wrote for the project and 1,809 labeled item names from Toronto's public Waste Wizard list.
+- **Choosing settings:** grouped cross-validation, so paraphrases never leak between training and testing. The same method set when the app should ask instead of guess.
+- **Town lookup:** Census 2020 ZIP-to-town files for all 565 NJ municipalities.
+- **County data:** all 21 counties' official hazardous waste pages were read, then a second pass re-opened every source and dropped anything it couldn't confirm.
+- **Testing:** 228 unit tests, plus a browser check that runs the whole page at phone and desktop widths, in light and dark mode.
+
+## Results (stated honestly)
+
+- **Wording I didn't write:** 239 item names from Brisbane's public waste list, scored once and never trained on. The shipped model (v8) picked the right item for 95%. The earlier model (v3) got 58%. Wrong pre-filled answers dropped from 22 to 3.
+- **Shipped despite two missed checks:** v8 missed two of my pre-set promotion checks narrowly. It got 46 of 49 covered Brisbane items right where the check needed 47, and on my own older phrase sets it asks more often. I shipped it anyway because it's far better on outside wording, and the user still confirms every item before any rule is applied.
+- **Earlier versions held back:** three models (v4–v6) were held back by promotion rules written before testing.
+- **Not tested with real people yet.** The timed volunteer test (official pages vs. DropDay) is written but hasn't been run, so there are no user results to report.
+
+## Challenges
+
+- Making the app admit uncertainty without asking about everything.
+- Keeping every claim tied to an official source. For example, no official page says where an empty aerosol can goes in Old Bridge, so DropDay sends it to "Needs checking" instead of guessing.
+- County pages publish dates at different times. Most hadn't posted 2027 dates in December, so DropDay shows the program and says plainly that dates aren't posted yet.
+
+## What we learned
+
+A trip planner is only as good as its sources. The most useful thing DropDay does is refuse to guess: it plans what's verified, and it says what isn't.
+
+## What's next
+
+1. Run the timed trip-planning test with volunteers: official pages vs. DropDay.
+2. Collect real people's phrases, keeping some people completely out of training.
+3. Verify more towns, starting with other Middlesex towns that share the county's programs.
+4. Re-check county pages in January 2027, when most post new schedules.
+5. Show townships how to update their own rules file.

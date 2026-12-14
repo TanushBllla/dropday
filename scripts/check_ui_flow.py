@@ -162,7 +162,8 @@ try:
     shot("1-start")
     no_sideways("start")
     check("masthead names the verified towns",
-          "Chesterfield Township" in text_of(".mast-cov") and "Old Bridge Township" in text_of(".mast-cov"))
+          "Burlington County towns" in text_of(".mast-cov") and "Old Bridge Township" in text_of(".mast-cov"),
+          text_of(".mast-cov")[:120])
     check("town shows a coverage chip", "Verified town" in text_of("#town-note"), text_of("#town-note")[:80])
     check("photo readiness is stated", js("document.querySelector('#photo-path') !== null"))
 
