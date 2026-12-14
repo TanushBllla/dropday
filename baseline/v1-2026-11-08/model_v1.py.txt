@@ -1,0 +1,138 @@
+"""DropDay's item suggester: a TF-IDF + logistic regression text classifier.
+
+The model only suggests WHAT an item is ("a dead Chromebook" -> laptop).
+It never decides where an item goes. The user confirms the suggestion first,
+then rules.py looks up the official disposal rule.
+"""
+
+import csv
+import re
+from pathlib import Path
+
+from sklearn.feature_extraction.text import TfidfVectorizer
+from sklearn.linear_model import LogisticRegression
+from sklearn.pipeline import make_pipeline, make_union
+
+DATA_DIR = Path(__file__).parent / "data"
+TRAIN_CSV = DATA_DIR / "train.csv"
+
+# Below this confidence the app shows no pre-selected answer and asks the user to pick.
+# Chosen with 5-fold cross-validation on the training set only (never the test set):
+# at 0.5, pre-selected suggestions were right 92.9% of the time (0.4 gave 90.4%).
+SURE_THRESHOLD = 0.5
+
+
+def load_examples(path):
+    """Read a CSV with `text` and `label` columns. Returns (texts, labels)."""
+    with open(path, newline="", encoding="utf-8") as f:
+        rows = list(csv.DictReader(f))
+    return [r["text"] for r in rows], [r["label"] for r in rows]
+
+
+def build_pipeline():
+    """Word features catch whole words; character features catch typos like 'chromebok'."""
+    return make_pipeline(
+        make_union(
+            TfidfVectorizer(analyzer="word", ngram_range=(1, 2)),
+            TfidfVectorizer(analyzer="char_wb", ngram_range=(2, 4)),
+        ),
+        LogisticRegression(C=10, max_iter=2000),
+    )
+
+
+def train(path=TRAIN_CSV):
+    texts, labels = load_examples(path)
+    model = build_pipeline()
+    model.fit(texts, labels)
+    return model
+
+
+def suggest(model, text, top_n=3):
+    """Suggest an item label for one line of user text.
+
+    Returns a dict: label, confidence (0-1), sure (confidence >= SURE_THRESHOLD),
+    and alternatives (the next most likely labels).
+    """
+    probs = model.predict_proba([text])[0]
+    ranked = sorted(zip(model.classes_, probs), key=lambda pair: pair[1], reverse=True)
+    label, confidence = ranked[0]
+    return {
+        "label": str(label),
+        "confidence": float(confidence),
+        "sure": confidence >= SURE_THRESHOLD,
+        "alternatives": [str(lbl) for lbl, _ in ranked[1:top_n]],
+    }
+
+
+# Baseline for the evaluation: the first keyword found wins. Most specific keywords come first.
+KEYWORDS = [
+    ("paint thinner", "household_chemicals"),
+    ("plastic bag", "plastic_bags"),
+    ("grocery bag", "plastic_bags"),
+    ("shopping bag", "plastic_bags"),
+    ("batter", "battery"),
+    ("motor oil", "motor_oil"),
+    ("engine oil", "motor_oil"),
+    ("antifreeze", "motor_oil"),
+    ("coolant", "motor_oil"),
+    ("weed killer", "household_chemicals"),
+    ("pesticide", "household_chemicals"),
+    ("pool", "household_chemicals"),
+    ("cleaner", "household_chemicals"),
+    ("thinner", "household_chemicals"),
+    ("poison", "household_chemicals"),
+    ("varnish", "household_chemicals"),
+    ("paint", "paint"),
+    ("laptop", "laptop"),
+    ("chromebook", "laptop"),
+    ("macbook", "laptop"),
+    ("notebook", "laptop"),
+    ("tv", "electronics"),
+    ("television", "electronics"),
+    ("monitor", "electronics"),
+    ("computer", "electronics"),
+    ("printer", "electronics"),
+    ("xbox", "electronics"),
+    ("playstation", "electronics"),
+    ("dvd", "electronics"),
+    ("router", "electronics"),
+    ("stereo", "electronics"),
+    ("cloth", "textiles"),
+    ("shirt", "textiles"),
+    ("jeans", "textiles"),
+    ("towel", "textiles"),
+    ("sheet", "textiles"),
+    ("blanket", "textiles"),
+    ("coat", "textiles"),
+    ("leaves", "yard_waste"),
+    ("leaf", "yard_waste"),
+    ("branch", "yard_waste"),
+    ("brush", "yard_waste"),
+    ("twig", "yard_waste"),
+    ("hedge", "yard_waste"),
+    ("cardboard", "cardboard_paper"),
+    ("box", "cardboard_paper"),
+    ("newspaper", "cardboard_paper"),
+    ("paper", "cardboard_paper"),
+    ("magazine", "cardboard_paper"),
+    ("mail", "cardboard_paper"),
+    ("medicine", "not_supported"),
+    ("pill", "not_supported"),
+    ("mattress", "not_supported"),
+    ("couch", "not_supported"),
+    ("food", "not_supported"),
+    ("needle", "not_supported"),
+    ("syringe", "not_supported"),
+    ("styrofoam", "not_supported"),
+    ("tire", "not_supported"),
+    ("oil", "motor_oil"),
+]
+
+
+def keyword_baseline(text):
+    """Return the label of the first keyword that starts a word in `text`, or None."""
+    text = text.lower()
+    for keyword, label in KEYWORDS:
+        if re.search(r"\b" + re.escape(keyword), text):
+            return label
+    return None

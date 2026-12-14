@@ -1,0 +1,57 @@
+Locked authored holdout v2: written and locked on 2026-11-08 23:54 EST,
+BEFORE any new training phrases were written and BEFORE any candidate model was fit.
+
+These files were written by the same author (Claude, for this project) who writes the training
+data. They are authored test data, not independent real-world evidence. They were checked for
+near-duplicates (similarity >= 0.8) against data/train.csv, data/test.csv and data/clarify_cases.csv.
+Do not edit them. tests/test_data_integrity.py fails if these hashes change.
+
+12fb759f37979ed63b77056a6ee4cdef69021b0fec7137e406d39ada709df392  data/holdout_v2.csv
+3751ad9c110b10d6eb1af9a81599f4c3a6681b13c32b2520bbb6e778b228c18b  data/holdout_clarify_v2.csv
+
+Locked authored holdout v3: written and locked on 2026-11-09 00:20 EST,
+BEFORE the v3 training phrases were written and BEFORE the look-alike rule was fit.
+Same author as the training data, so authored test data, not independent real-world evidence.
+The author had already seen holdout v2's failures when writing it. Checked for near-duplicates
+(similarity >= 0.8) against data/train.csv and every earlier evaluation file.
+
+7e91c64b237856c9cbd0f6163580cf12331eb6213ff33af739f0a49c8e13a1f2  data/holdout_v3.csv
+83914d4a028fe5b2c5298ddd3db9db636907b40525ad96fb3b7117929a70f6cf  data/holdout_clarify_v3.csv
+
+Locked authored holdout v4: written and locked on 2026-11-09 01:48 EST,
+BEFORE the v4 training phrases were written and BEFORE any v4 candidate was fit.
+Same author as the training data, so authored test data, not independent real-world evidence.
+The author had already seen the v3 failures (cooking vs. motor oil, spray cans, coin cells,
+game consoles, mixed lines) and wrote this set to test them with new wording. Checked: no phrase
+has similarity >= 0.8 to data/train.csv or any earlier evaluation file. holdout_clarify_v4.csv
+uses a new safe action, "split" (the app asks the user to split the line and pre-fills nothing).
+
+896f82e532bd87913e87de3a4f5ca32dcc838ad96ccb9939c4763a9771355473  data/holdout_v4.csv
+e877a2d8f90efc770391ee256f29f6d5eb6fd7e5ea50393563177a1222b2c444  data/holdout_clarify_v4.csv
+
+Correction, minutes after locking and before any model was fit or scored on it: the row
+"tv, printer and old clothes" had an unquoted comma, which split it into extra CSV columns.
+The field was quoted; no text, label or safe action changed. The hash above is the corrected file.
+
+Locked authored holdout v5: written and locked on 2026-11-09 02:04 EST, BEFORE any v5 data,
+policy or threshold change and BEFORE any v5 candidate was fit. No volunteer phrases exist yet, so
+it is authored (same author as the training data), not independent real-world evidence. Every phrase
+has similarity < 0.7 to all training, batch, dev and earlier evaluation phrases (new phrase families).
+The v5 runner reads these files only once, after freezing its candidate. All earlier sets, including
+v4, are now regression checks only. holdout_clarify_v5.csv expects "split" (ask for separate lines)
+for mixed lines, and asking (choose_manually) for vague spray cans.
+
+c446fd7a0818b9fe1eb76d5f0faee2eace092826ce96cd19c4aac6f9cb988d5a  data/holdout_v5.csv
+e36dda812d26af5f62cba712ac275974512a447631d596460c25d085b312f65c  data/holdout_clarify_v5.csv
+
+Locked authored holdout v6: written and locked on 2026-11-09 06:40 EST, BEFORE the v6 close-call
+rule ("not supported" vs a supported item), any v6 data batch or dev-suite addition, and BEFORE any
+v6 candidate was fit. No volunteer phrases exist yet, so it is authored (same author as the training
+data and the fix), not independent real-world evidence. The author had seen the v5 failures
+(appliances pre-filled as electronics, recyclables pre-filled as "Something else") and wrote this set
+to test them with new wording. Every phrase has similarity < 0.7 to all training, batch, dev and
+earlier evaluation phrases. The v6 runner reads these files only once, after freezing its candidate.
+v5 is now a regression set like every earlier one.
+
+4ebe2479deff2d74a4a2b1919afe296ac0c9a690d3c868651152f7d05ac0e8bb  data/holdout_v6.csv
+422ccd5199b0a292d2941d39205072625203a5494397d88d4495fad87552532b  data/holdout_clarify_v6.csv

@@ -1,0 +1,19 @@
+text,kind,safe_actions,why
+deep fryer oil plus a quart of 10w-40,multi_item,split,Cooking oil and motor oil go to different places: ask for separate lines first
+"spare AAs, a dead router and some cords",multi_item,split,Batteries and electronics: ask for separate lines before any battery question
+"paint cans, towels and old jeans",multi_item,split|choose_manually,Paint and textiles
+a microwave and a bag of leaves,multi_item,split|choose_manually,An unsupported item and yard waste
+newspapers & a broken printer,multi_item,split|choose_manually,Paper and electronics
+a salt and pepper grinder set,one_item,not_supported|choose_manually,One unsupported item; don't split it or guess
+an olive oil and balsamic cruet,one_item,not_supported|choose_manually|split,One kitchen item; never pre-fill motor oil
+two AAs and a AAA from a controller,one_item,ask_detail|choose_manually,"All batteries; ask the battery type, don't split"
+nuts and bolts in a coffee can,one_item,not_supported|choose_manually,Hardware; not a supported item
+aerosol cans rolling around the trunk,spray_can,choose_manually,Ask what's in the cans and whether they're empty
+a milk crate of mystery spray cans,spray_can,choose_manually,Ask what's in the cans and whether they're empty
+spray tins of who-knows-what,spray_can,choose_manually,Ask what's in the cans and whether they're empty
+empty febreze cans,unsupported,not_supported|choose_manually,Empty air-freshener cans have no verified local rule
+an old wine cooler fridge,unsupported,not_supported|choose_manually,Appliance; no verified local rule
+a queen box spring and frame,unsupported,not_supported|choose_manually|split,Bulky furniture; no verified local rule
+some cooking oil,unsupported,not_supported|choose_manually,Standalone cooking oil has no verified local rule
+a window fan,unsupported,not_supported|choose_manually,Small appliance; no verified local rule
+misc household junk,ambiguous,choose_manually,No item named

@@ -1,0 +1,366 @@
+"""County household hazardous waste layer (data/nj/county_hhw.json).
+
+It is county-level information read from official pages. The app shows a county only when it is confirmed
+(places.county_confirmed). These tests check that the file is complete and well-formed, that unconfirmed
+counties never reach the page, that the page never turns a county into a town trip plan, and that gaps are
+shown as gaps.
+"""
+
+import re
+import unittest
+from datetime import date
+
+import app
+import county_plan as cp
+import places as pl
+
+DATA = pl.COUNTY_HHW
+COUNTIES = DATA["counties"]
+CH = "3400512670"  # Chesterfield Township (verified)
+
+
+def town(name):
+    return pl.search(name)["candidates"][0]
+
+
+def plan(name, items, details=(), day=""):
+    n = len(items)
+    values = list(items) + [None] * (app.MAX_ITEMS - n) + list(details) + [None] * (app.MAX_ITEMS - len(details))
+    return app.make_plan([f"thing {i}" for i in range(n)], town(name), day, *values)
+
+
+class CountyDataTests(unittest.TestCase):
+    def test_every_nj_county_has_an_entry(self):
+        self.assertEqual(set(COUNTIES), {row["county"] for row in pl.TOWNS.values()})
+        self.assertEqual(len(COUNTIES), 21)
+
+    def test_every_entry_names_its_official_source(self):
+        for county, c in COUNTIES.items():
+            self.assertTrue(c["sources"], county)
+            for src in c["sources"]:
+                self.assertTrue(src["url"].startswith("https://"), county)
+                self.assertTrue(src["title"], county)
+                date.fromisoformat(src["last_checked"])
+            self.assertIn(c["kind"], {"events", "facility", "facility_and_events"}, county)
+            self.assertTrue(c["run_by"] and c["how"], county)
+
+    def test_accept_lists_use_known_keys_and_plain_yes_or_no(self):
+        for county, c in COUNTIES.items():
+            self.assertLessEqual(set(c["accepts"]), set(DATA["accept_keys"]) | {"spray_paint"}, county)  # Monmouth names spray paint
+            self.assertLessEqual(set(c["accept_notes"]), set(DATA["accept_keys"]), county)
+            for value in c["accepts"].values():
+                self.assertIsInstance(value, bool, county)
+
+    def test_events_are_dated_timed_and_placed(self):
+        checked = date.fromisoformat(DATA["checked"])
+        for county, c in COUNTIES.items():
+            for e in c["events"]:
+                self.assertGreaterEqual(date.fromisoformat(e["date"]), checked, county)  # nothing already past when checked
+                self.assertRegex(e["start"], r"^\d\d:\d\d$")
+                self.assertLess(e["start"], e["end"], county)
+                self.assertTrue(e["place"] and "NJ" in e["address"], county)
+
+    def test_a_county_with_no_date_says_why(self):
+        for county, c in COUNTIES.items():
+            if "events" in c["kind"] and not c["events"]:
+                self.assertTrue(c.get("dates_note"), county)
+
+    def test_facilities_have_an_address_and_hours(self):
+        for county, c in COUNTIES.items():
+            if "facility" in c["kind"]:
+                self.assertTrue(any(s.get("hours") and "NJ" in s["address"] for s in c["sites"]), county)
+
+    def test_no_home_addresses_only_public_places(self):
+        for county, c in COUNTIES.items():
+            for s in c["sites"]:
+                self.assertTrue(s["name"], county)
+
+
+class CountyConfirmedTests(unittest.TestCase):
+    """The bar a county has to clear before the app shows it."""
+    DAY = date(2026, 11, 22)
+
+    def confirmed(self, on=None):
+        return {name for name, c in COUNTIES.items() if pl.county_confirmed(c, on or self.DAY)}
+
+    def test_only_these_counties_are_shown_today(self):
+        self.assertEqual(self.confirmed(), {"Burlington County", "Camden County", "Monmouth County", "Morris County",
+                                            "Ocean County", "Sussex County"})
+
+    def test_a_confirmed_county_has_a_place_a_time_ahead_and_an_item_list(self):
+        for name in self.confirmed():
+            c = COUNTIES[name]
+            self.assertTrue(c["accepts"], name)
+            site = "facility" in c["kind"] and any(s.get("hours") and "NJ" in s["address"] for s in c["sites"])
+            event = any(date.fromisoformat(e["date"]) >= self.DAY for e in c["events"])
+            self.assertTrue(site or event, name)
+
+    def test_dated_county_drops_out_after_its_last_date(self):
+        self.assertIn("Camden County", self.confirmed(date(2027, 6, 5)))
+        self.assertNotIn("Camden County", self.confirmed(date(2027, 6, 6)))
+
+    def test_a_passed_event_does_not_count(self):
+        self.assertTrue(COUNTIES["Hunterdon County"]["events"])       # its only date was Nov 21, 2026
+        self.assertNotIn("Hunterdon County", self.confirmed())
+
+    def test_a_site_used_for_past_events_does_not_count(self):
+        bergen = COUNTIES["Bergen County"]                              # one-day events, no 2027 date posted
+        with_hours = {**bergen, "sites": [{**s, "hours": "8:00 AM–1:00 PM"} for s in bergen["sites"]]}
+        self.assertTrue(bergen["accepts"])
+        self.assertFalse(pl.county_confirmed(with_hours, self.DAY))
+
+    def test_events_only_county_with_an_item_list_still_waits_for_a_date(self):
+        somerset = COUNTIES["Somerset County"]                          # item list read, 2026 days all passed
+        self.assertTrue(somerset["accepts"])
+        self.assertFalse(pl.county_confirmed(somerset, self.DAY))
+
+    def test_no_item_list_means_not_confirmed(self):
+        without = {**COUNTIES["Monmouth County"], "accepts": {}}
+        self.assertFalse(pl.county_confirmed(without, self.DAY))
+        self.assertFalse(pl.county_confirmed(None, self.DAY))
+
+
+class CountyBlockTests(unittest.TestCase):
+    def setUp(self):
+        self._today = app.today
+        app.today = lambda: date(2026, 11, 22)
+
+    def tearDown(self):
+        app.today = self._today
+
+    def test_directory_town_gets_county_block_but_no_trip(self):
+        html = plan("Cherry Hill", ["paint"], ["Oil-based"])
+        self.assertIn("Directory only", html)
+        self.assertIn("County level only", html)
+        self.assertIn("Camden County hazardous waste drop-off", html)
+        self.assertIn("Sat, Mar 20, 2027, 8:30 AM–2:00 PM", html)
+        self.assertNotIn('class="stop', html)
+        self.assertNotIn("Your trip", html)
+        self.assertIn("hasn't verified trip planning for this town", html)
+
+    def test_past_dates_are_never_shown(self):
+        app.today = lambda: date(2027, 6, 6)  # the day after Camden's last listed date in the file
+        html = plan("Cherry Hill", ["paint"], ["Oil-based"])
+        self.assertIn("Directory only", html)
+        self.assertNotIn("County level only", html)
+        self.assertNotIn("Jun 5, 2027", html)
+        self.assertNotIn("Perina Boulevard", html)
+
+    def test_unconfirmed_county_shows_only_the_official_directory(self):
+        html = plan("Paramus", ["motor_oil"])                                  # Bergen: no 2027 date posted
+        self.assertIn("Directory only", html)
+        self.assertIn("Use the official directory below", html)
+        self.assertIn("Recycle Coach for Bergen County", html)
+        self.assertIn("Your confirmed items", html)
+        for gone in ("County level only", "hazardous waste drop-off", "Run by", "Who can use it",
+                     "The county lists this as accepted", "Sites the county has used"):
+            self.assertNotIn(gone, html)
+
+    def test_town_note_matches_what_the_page_will_show(self):
+        self.assertIn("county's confirmed hazardous waste drop-off", app.town_status(town("Cherry Hill")))
+        self.assertNotIn("hazardous waste", app.town_status(town("Paramus")))
+
+    def test_block_item_lines_follow_the_county_page(self):
+        refused = plan("Morristown", ["paint"], ["Latex or water-based"])     # Morris: latex listed as not accepted
+        accepted = plan("Morristown", ["paint"], ["Oil-based"])               # Morris: oil-based accepted
+        unknown = plan("Cherry Hill", ["paint"], ["Latex or water-based"])    # Camden: the page doesn't mention latex
+        self.assertIn("The county lists this as accepted", accepted)
+        self.assertIn("The county says not to bring this", refused)
+        self.assertIn("doesn't say. Ask before you go", unknown)
+        self.assertNotIn("lists this as accepted", unknown)
+
+    def test_unsure_type_is_not_rounded_up(self):
+        html = plan("Morristown", ["paint"], ["Not sure"])                     # Morris: oil yes, latex no
+        self.assertIn("It depends on the type", html)
+        self.assertNotIn("The county lists this as accepted", html)
+
+    def test_town_items_are_sent_to_the_town_rules(self):
+        html = plan("Cherry Hill", ["plastic_bags", "textiles"])
+        self.assertEqual(html.count("not a county hazardous-waste item"), 2)
+
+    def test_empty_spray_can_is_not_called_accepted(self):
+        html = plan("Morristown", ["aerosol_can"], ["Empty"])                  # Morris lists aerosol cans
+        self.assertIn("County level only", html)
+        self.assertNotIn("The county lists this as accepted", html)
+
+    def test_sources_and_check_date_are_shown(self):
+        html = plan("Cherry Hill", ["paint"], ["Oil-based"])
+        self.assertIn("camdencounty.com/event/household-hazardous-waste-collection-9/", html)
+        self.assertIn("checked 2026-11-21", html)
+
+    def test_verified_towns_are_unchanged(self):
+        n = 1
+        values = ["paint"] + [None] * (app.MAX_ITEMS - n) + ["Oil-based"] + [None] * (app.MAX_ITEMS - n)
+        html = app.make_plan(["half a can of paint"], CH, "", *values)
+        self.assertNotIn("County level only", html)
+        self.assertIn("Your trip", html)
+
+    def test_every_county_renders_the_right_kind_of_result(self):
+        seen, shown, trips = set(), set(), set()
+        for geoid, row in pl.TOWNS.items():
+            if row["county"] in seen or pl.is_verified(geoid):
+                continue
+            seen.add(row["county"])
+            html = app.format_directory(geoid, [{"text": "old paint", "item": "paint", "detail": "Oil-based", "row": 0}])
+            if "County level only" in html:
+                shown.add(row["county"])
+            if "drop-off trip" in html:
+                trips.add(row["county"])
+            else:
+                self.assertIn("Directory only", html, row["county"])
+                self.assertNotIn('class="stop', html, row["county"])
+            self.assertIn("Where to check your town", html, row["county"])
+            self.assertNotIn("No upcoming date on file", html, row["county"])
+            self.assertFalse(re.search(r"\bNone\b", html), row["county"])
+        self.assertEqual(len(seen), 21)
+        self.assertEqual(shown, {name for name, c in COUNTIES.items() if pl.county_confirmed(c, app.today())})
+        self.assertEqual(trips, {"Burlington County", "Monmouth County", "Ocean County", "Sussex County"})
+
+
+class CountyTripTests(unittest.TestCase):
+    """County-level hazardous waste trips (county_plan.py) for unverified towns in plannable counties."""
+
+    def setUp(self):
+        self._today = app.today
+        app.today = lambda: date(2026, 12, 14)
+
+    def tearDown(self):
+        app.today = self._today
+
+    def test_plannable_counties(self):
+        on = date(2026, 12, 14)
+        self.assertEqual({n for n, c in COUNTIES.items() if cp.plannable(c, on)},
+                         {"Burlington County", "Monmouth County", "Ocean County", "Sussex County"})
+        self.assertFalse(cp.plannable(COUNTIES["Morris County"], on))   # appointment only: no regular hours
+        self.assertFalse(cp.plannable(COUNTIES["Camden County"], on))   # one-day events at changing sites
+
+    def test_trip_is_labeled_county_level_and_never_verified(self):
+        html = plan("Tinton Falls", ["paint"], ["Oil-based"])
+        self.assertIn("County level only: drop-off trip: 1 stop", html)
+        self.assertIn("County level only.", html)
+        self.assertIn("DropDay hasn't verified Tinton Falls Borough", html)
+        self.assertIn("using the county program's official pages (county level only)", html)
+        self.assertNotIn("using verified local rules", html)
+        self.assertNotIn("Compare towns", html)
+        self.assertIn("3211 Shafto Road, Tinton Falls, NJ 07753", html)
+        self.assertIn("Monmouth County residents only", html)
+        self.assertIn("Recycle Coach for Monmouth County", html)
+
+    def test_only_accepted_items_reach_a_stop(self):
+        html = plan("Tinton Falls", ["paint", "paint", "laptop", "plastic_bags"],
+                    ["Oil-based", "Latex or water-based", None, None])
+        stops = html[html.index('class="stops"'):html.index("Needs checking before you go")]
+        self.assertIn("Paint, oil-based", stops)
+        for gone in ("latex", "Laptop", "Plastic bags"):
+            self.assertNotIn(gone, stops)
+        self.assertIn("The Monmouth County Reclamation Center's page says not to bring this", html)
+        self.assertIn("isn't a county hazardous waste item", html)
+
+    def test_unsure_type_and_unknown_items_go_to_checking(self):
+        html = plan("Tinton Falls", ["paint", "aerosol_can"], ["Not sure", "Something else, not empty"])
+        self.assertIn("County level only: drop-off trip: 0 stops", html)
+        self.assertIn("takes some types and not others", html)
+        self.assertIn("doesn't say whether this is accepted", html)
+
+    def test_visit_day_uses_hours_and_published_closures(self):
+        closed_day = plan("Tinton Falls", ["paint"], ["Oil-based"], "2026-12-17")   # Thursday: closed
+        self.assertIn("not open on Thursdays", closed_day)
+        self.assertIn("Next open day under regular hours: Fri, Dec 18, 11:00 AM–4:00 PM (holiday closures not checked)", closed_day)
+        christmas = plan("Mount Laurel", ["paint"], ["Oil-based"], "2026-12-25")    # Burlington's posted closure
+        self.assertIn("published closure", christmas)
+        self.assertIn("Next confirmed date: Sat, Dec 26, 7:00 AM–12:00 PM", christmas)
+
+    def test_holiday_without_posted_hours_is_never_confirmed(self):
+        html = plan("Toms River", ["motor_oil"], [], "2027-01-01")                  # Ocean: holiday hours not read
+        self.assertIn("DropDay doesn't have holiday hours for this day", html)
+        self.assertNotIn("no published closure that day", html)
+
+    def test_empty_spray_can_only_where_the_page_says_so(self):
+        ocean = plan("Toms River", ["aerosol_can"], ["Empty"])                      # Ocean: "full or empty spray cans"
+        sussex = plan("Newton", ["aerosol_can"], ["Empty"])
+        self.assertIn("County level only: drop-off trip: 1 stop", ocean)
+        self.assertIn("full or empty spray cans", ocean)
+        self.assertIn("Empty cans aren't covered", sussex)
+
+    def test_sussex_center_takes_oil_but_paint_waits_for_events(self):
+        html = plan("Newton", ["paint", "motor_oil"], ["Oil-based"])
+        self.assertIn("34 South Route 94, Lafayette, NJ 07848", html)
+        self.assertIn("County level only: drop-off trip: 1 stop", html)
+        self.assertIn("SCMUA's year-round site doesn't take this. It's taken only at the county's hazardous waste collection events", html)
+        self.assertIn("The next is in June 2027; no day was posted", html)
+        self.assertNotIn("SCMUA's page says not to bring this. SCMUA takes", html)
+
+    def test_ocean_mentions_its_second_center(self):
+        html = plan("Toms River", ["motor_oil"])
+        self.assertIn("379 Haywood Road, Manahawkin", html)
+
+    def test_town_note_and_checklist(self):
+        g = town("Toms River")
+        self.assertIn("County level only", app.town_status(g))
+        n = 1
+        values = ["motor_oil"] + [None] * (app.MAX_ITEMS - n) + [None] * app.MAX_ITEMS
+        update = app.checklist_file(["old oil"], g, "", *values)
+        self.assertTrue(update["visible"])
+        text = open(update["value"], encoding="utf-8").read()
+        self.assertIn("COUNTY LEVEL ONLY", text)
+        self.assertIn("Northern Recycling Center", text)
+
+
+class CountyReviewFixTests(unittest.TestCase):
+    """Fixes from the 2026-12-14 review of county-level trips."""
+
+    def setUp(self):
+        self._today = app.today
+        app.today = lambda: date(2026, 12, 14)
+
+    def tearDown(self):
+        app.today = self._today
+
+    def test_open_day_without_a_closure_list_is_not_called_confirmed(self):
+        html = plan("Tinton Falls", ["paint"], ["Oil-based"], "2026-12-26")   # Monmouth: holiday page not read
+        self.assertIn("hasn't checked this site's holiday closures", html)
+        self.assertNotIn("no published closure that day", html)
+
+    def test_sussex_posted_closures(self):
+        html = plan("Newton", ["motor_oil"], [], "2026-12-25")
+        self.assertIn("published closure", html)
+        self.assertIn("Next confirmed date: Sat, Dec 26", html)
+        self.assertIn("2027-HOLIDAY-SCHEDULE", plan("Newton", ["motor_oil"], [], "2026-12-26"))
+
+    def test_event_rules_stay_off_the_year_round_stop(self):
+        html = plan("Newton", ["motor_oil"])
+        self.assertNotIn("$1.76 per pound", html)
+
+    def test_ocean_chemicals_are_event_only(self):
+        html = plan("Toms River", ["household_chemicals"])
+        self.assertIn("taken only at the county's hazardous waste collection events", html)
+
+    def test_monmouth_spray_paint_is_named(self):
+        html = plan("Tinton Falls", ["aerosol_can"], ["Spray paint, not empty"])
+        self.assertIn("County level only: drop-off trip: 1 stop", html)
+        self.assertEqual(html.count("separate holiday schedule page"), 1)
+
+    def test_no_empty_sources_fold(self):
+        self.assertNotIn("0 sources", plan("Tinton Falls", ["plastic_bags"]))
+
+    def test_checklist_names_recycle_coach(self):
+        n = 1
+        values = ["plastic_bags", "motor_oil"] + [None] * (app.MAX_ITEMS - 2) + [None] * app.MAX_ITEMS
+        update = app.checklist_file(["bags", "oil"], town("Newton"), "", *values)
+        self.assertIn("Recycle Coach for Sussex County: http", open(update["value"], encoding="utf-8").read())
+
+    def test_about_names_the_planned_counties(self):
+        about = app.about_markdown()
+        self.assertIn("county-level drop-off trips", about)
+        self.assertIn("Morris County", about)
+
+
+class LightModeTests(unittest.TestCase):
+    def test_page_opens_in_light_mode(self):
+        self.assertIn("searchParams.set('__theme','light')", app.HEAD)   # no theme in the address -> light
+        self.assertIn("has('__theme')", app.HEAD)                         # ?__theme=dark is still honored
+        self.assertIn("html:not(.dark) body:not(.dark)", app.CSS)         # and the system's dark setting can't paint it
+
+
+if __name__ == "__main__":
+    unittest.main()

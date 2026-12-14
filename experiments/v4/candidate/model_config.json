@@ -1,0 +1,31 @@
+{
+  "name": "v1",
+  "settings": {
+    "word_ngrams": [
+      1,
+      2
+    ],
+    "char_ngrams": [
+      2,
+      4
+    ],
+    "char_weight": 1.0,
+    "C": 10
+  },
+  "policy": {
+    "min_score": 0.5,
+    "min_margin": 0.0,
+    "pair_margin": 0.75,
+    "ambiguous_terms": true,
+    "split_multi": true,
+    "split_or": true
+  },
+  "chosen_on": "grouped 5-fold CV on v3 + v4 batch phrases (502), seeds [42, 43, 44]; data D2_v3+batch_no_unsupported, policy P2_split_or",
+  "validation": {
+    "top_choice_accuracy": 0.832,
+    "preselect_rate": 0.6414,
+    "preselect_precision": 0.9514,
+    "dev_clarify_safe": 0.8407
+  },
+  "date": "2026-11-09"
+}

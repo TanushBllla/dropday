@@ -1,0 +1,56 @@
+{
+  "name": "v8",
+  "settings": {
+    "word_ngrams": [
+      1,
+      2
+    ],
+    "char_ngrams": [
+      2,
+      4
+    ],
+    "char_weight": 1.0,
+    "C": 10,
+    "features": "hybrid",
+    "embedding": "minishlab/potion-base-8M",
+    "extra_training": [
+      {
+        "path": "data/external/toronto_v7_train.csv",
+        "weight_supported": 1.0,
+        "weight_not_supported": 0.05
+      },
+      {
+        "path": "data/external/toronto_v7_test.csv",
+        "weight_supported": 1.0,
+        "weight_not_supported": 0.05
+      }
+    ]
+  },
+  "policy": {
+    "min_score": 0.8,
+    "min_margin": 0.0,
+    "pair_margin": 0.75,
+    "ambiguous_terms": true,
+    "extra_pairs": [
+      [
+        "battery",
+        "electronics"
+      ],
+      [
+        "battery",
+        "laptop"
+      ]
+    ],
+    "unsupported_margin": 0.0,
+    "split_multi": true,
+    "split_guard": true,
+    "aerosol_check": true,
+    "extra_terms": true
+  },
+  "chosen_on": "grouped 5-fold CV on data/train.csv + 1,809 labeled Toronto Waste Wizard rows, seeds [42, 43, 44] (results/v8_selection.md)",
+  "validation": {
+    "train_csv_top_choice_accuracy": 0.9138
+  },
+  "status": "STAGED, not shipped: failed v8 gate G1 and G4 (results/v8_report.md)",
+  "date": "2026-11-09"
+}

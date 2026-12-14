@@ -1,0 +1,30 @@
+01:56:18 === v4 run (started 2026-11-09T01:56:18); 0 configurations already checkpointed ===
+01:56:22 [tests:v3_before] exit 0: Ran 109 tests in 2.332s | OK
+01:56:24 [R0] v3 CV reproduced=True: acc 0.8193 (saved 0.8193), pre-fill 0.6659, precision 0.9523; keyword on v3 train 0.599
+01:56:26 [frame] 502 phrases (441 v3 + 61 batch), 416 families, 18 dev clarify lines
+01:56:27 [R1 data] #2 D0_v3__v1__P0_v3_rule: acc 0.818 (v3 rows 0.828, batch rows 0.749) cov 0.592 prec 0.954 wrong 13.7 dev_safe 0.619 (1.6s)
+01:56:29 [R1 data] #3 D1_v3+batch__v1__P0_v3_rule: acc 0.826 (v3 rows 0.835, batch rows 0.760) cov 0.643 prec 0.951 wrong 16.0 dev_safe 0.559 (1.9s)
+01:56:31 [R1 data] #4 D2_v3+batch_no_unsupported__v1__P0_v3_rule: acc 0.832 (v3 rows 0.840, batch rows 0.776) cov 0.642 prec 0.951 wrong 15.7 dev_safe 0.541 (1.8s)
+01:56:31 [R1 data] improved=True: best D2_v3+batch_no_unsupported acc 0.832 vs 0.818 on v3 data. Incumbent now {'data': 'D2_v3+batch_no_unsupported', 'settings': 'v1', 'policy': 'P0_v3_rule'}. Flat rounds in a row: 0
+01:56:31 [R2 policy] reuse D2_v3+batch_no_unsupported__v1__P0_v3_rule: acc 0.832 cov 0.642 wrong 15.7 dev_safe 0.541
+01:56:31 [R2 policy] #5 D2_v3+batch_no_unsupported__v1__P1_split: acc 0.832 (v3 rows 0.840, batch rows 0.776) cov 0.641 prec 0.951 wrong 15.7 dev_safe 0.837 (0.0s)
+01:56:31 [R2 policy] #6 D2_v3+batch_no_unsupported__v1__P2_split_or: acc 0.832 (v3 rows 0.840, batch rows 0.776) cov 0.641 prec 0.951 wrong 15.7 dev_safe 0.841 (0.0s)
+01:56:32 [R2 policy] #7 D2_v3+batch_no_unsupported__v1__P3_split_or_terms: acc 0.832 (v3 rows 0.840, batch rows 0.776) cov 0.641 prec 0.951 wrong 15.7 dev_safe 0.841 (0.7s)
+01:56:32 [R2 policy] #8 D2_v3+batch_no_unsupported__v1__P4_terms_only: acc 0.832 (v3 rows 0.840, batch rows 0.776) cov 0.642 prec 0.951 wrong 15.7 dev_safe 0.541 (0.0s)
+01:56:32 [R2 policy] improved=True: best P2_split_or dev safe 0.841 vs 0.541, wrong pre-fills 15.7 vs 15.7. Incumbent now {'data': 'D2_v3+batch_no_unsupported', 'settings': 'v1', 'policy': 'P2_split_or'}. Flat rounds in a row: 0
+01:56:32 [R3 settings] reuse D2_v3+batch_no_unsupported__v1__P2_split_or: acc 0.832 cov 0.641 wrong 15.7 dev_safe 0.841
+01:56:33 [R3 settings] #9 D2_v3+batch_no_unsupported__v1_C3__P2_split_or: acc 0.823 (v3 rows 0.831, batch rows 0.765) cov 0.620 prec 0.951 wrong 15.3 dev_safe 0.785 (1.6s)
+01:56:35 [R3 settings] #10 D2_v3+batch_no_unsupported__v1_C30__P2_split_or: acc 0.839 (v3 rows 0.847, batch rows 0.781) cov 0.667 prec 0.953 wrong 15.7 dev_safe 0.844 (1.8s)
+01:56:37 [R3 settings] #11 D2_v3+batch_no_unsupported__char_2to5__P2_split_or: acc 0.837 (v3 rows 0.845, batch rows 0.776) cov 0.671 prec 0.953 wrong 16.0 dev_safe 0.778 (2.1s)
+01:56:39 [R3 settings] #12 D2_v3+batch_no_unsupported__char_half_weight__P2_split_or: acc 0.805 (v3 rows 0.817, batch rows 0.716) cov 0.572 prec 0.952 wrong 13.7 dev_safe 0.804 (1.9s)
+01:56:41 [R3 settings] #13 D2_v3+batch_no_unsupported__words_1gram__P2_split_or: acc 0.836 (v3 rows 0.843, batch rows 0.787) cov 0.667 prec 0.950 wrong 16.7 dev_safe 0.811 (1.7s)
+01:56:43 [R3 settings] #14 D2_v3+batch_no_unsupported__balanced__P2_split_or: acc 0.831 (v3 rows 0.840, batch rows 0.770) cov 0.637 prec 0.955 wrong 14.3 dev_safe 0.807 (1.8s)
+01:56:43 [R3 settings] improved=False: best v1_C30 acc 0.839 vs 0.832. Incumbent now {'data': 'D2_v3+batch_no_unsupported', 'settings': 'v1', 'policy': 'P2_split_or'}. Flat rounds in a row: 1
+01:56:43 [R4 refine] #15 D0_v3__v1__P2_split_or: acc 0.818 (v3 rows 0.828, batch rows 0.749) cov 0.592 prec 0.954 wrong 13.7 dev_safe 0.822 (0.0s)
+01:56:43 [R4 refine] #16 D1_v3+batch__v1__P2_split_or: acc 0.826 (v3 rows 0.835, batch rows 0.760) cov 0.643 prec 0.951 wrong 16.0 dev_safe 0.878 (0.0s)
+01:56:43 [R4 refine] reuse D2_v3+batch_no_unsupported__v1__P2_split_or: acc 0.832 cov 0.641 wrong 15.7 dev_safe 0.841
+01:56:43 [R4 refine] improved=False: best D2_v3+batch_no_unsupported acc 0.832 vs 0.832. Incumbent now {'data': 'D2_v3+batch_no_unsupported', 'settings': 'v1', 'policy': 'P2_split_or'}. Flat rounds in a row: 2
+01:56:43 [freeze] FROZEN D2_v3+batch_no_unsupported__v1__P2_split_or at 2026-11-09T01:56:43 (488 phrases). No holdout has been read yet.
+01:56:43 [gate] G1 improvement: True; G2 no new risky pre-fills: False; G3 coverage within 5 points: True; G4 older sets within 2: True; G5 demo unchanged: True
+01:56:43 [promote] gate failed: keeping v3
+01:56:43 === done: keep v3 (gate failed). Morning report: results/MORNING-REPORT-v4.md ===

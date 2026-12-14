@@ -1,0 +1,8 @@
+{
+  "frozen_at": "2026-11-09T01:56:43",
+  "config": "D2_v3+batch_no_unsupported__v1__P2_split_or",
+  "train_sha256": "f59840a0fdd04b5793a408b1c84904b8f7d925e8db549aa796b7ae80a0bedcea",
+  "config_sha256": "0727798d8d3ae9a2190c2320f7bf6836f88758ba21bc3fd21e0966eb77cde98b",
+  "train_phrases": 488,
+  "gate": "Promote the frozen candidate over v3 only if ALL of these hold (fixed before scoring):\nG1 improvement: on the fresh v4 holdout, more top choices correct than v3, OR on the fresh v4\n   clarify set, more inputs handled safely than v3.\nG2 no new risky pre-fills: on every labeled holdout, every wrong answer the candidate pre-fills is\n   one v3 also pre-fills wrongly; on every clarify set, nothing v3 handles safely becomes unsafe.\nG3 coverage: on every labeled holdout, the candidate pre-fills at least (v3's share - 5 points).\nG4 no big regression (carried over from the v3 rule): on each older labeled set, top choice is\n   no more than 2 phrases below v3.\nG5 demo: the demo lines (Chromebook, plastic bags, paint, \"bags\") get the same answer and the\n   same next step as with v3, so the same-list two-town demo is unchanged.\nG6 the existing test suite passes with the candidate installed.\n\"Safe\" on a clarify input: the app asks (a question, a choice, or now \"split this line\") or marks\nit not supported, as the file allows. A split request pre-fills nothing, so it counts wherever\nasking the user to choose counts."
+}

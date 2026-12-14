@@ -1,0 +1,1817 @@
+"""DropDay web app (Gradio Blocks).
+
+Flow: add items -> the model suggests what each one is -> the user confirms or
+corrects it (and answers follow-up questions like paint type) -> the verified
+rules for the person's town (data/rules*.json) build a trip plan grouped by facility.
+Towns DropDay hasn't verified get the official directory instead (data/nj/statewide.json).
+
+Run with:  python app.py
+"""
+
+import html
+import tempfile
+from datetime import date, timedelta
+from pathlib import Path
+from urllib.parse import quote_plus
+
+import county_plan as cp
+import gradio as gr
+
+import model as ml
+import photo as ph
+import places as pl
+import rules as rl
+
+CONFIG = ml.load_config()  # settings and pre-fill rule chosen by train.py
+MODEL = ml.train(settings=CONFIG["settings"])
+POLICY = CONFIG["policy"]
+PHOTO_MODEL = ph.load_enabled_model()  # None (manual selection) until a model passes the phone-photo test
+CHESTERFIELD, OLD_BRIDGE = "3400512670", "3402354705"  # Census town ids
+RULESETS = {geoid: rl.load(rl.DATA / name) for geoid, name in pl.STATEWIDE["verified_towns"].items()}
+RULES = RULESETS[CHESTERFIELD]  # item labels and questions are the same in every town's rules (tested)
+MAX_ITEMS = 8
+ITEM_CHOICES = [(info["label"], item_id) for item_id, info in RULES["items"].items()]
+EXAMPLE = "a dead Chromebook\nthe plastic bags my groceries came in\nhalf a can of paint"
+STALE_AFTER_DAYS = 90  # after this, the trip summary warns that the rules need re-checking
+PLAN_PLACEHOLDER = '<p class="placeholder">Your trip shows up here after you press Make my trip plan.</p>'
+
+
+# ---------- text helpers ----------
+
+def today():
+    """Today's date. One function so tests can pin it."""
+    return date.today()
+
+
+def esc(text):
+    """Escape text shown inside HTML (user input is shown back on the page)."""
+    return html.escape(str(text), quote=False)
+
+
+def label(item_id):
+    return RULES["items"][item_id]["label"]
+
+
+def format_time(hhmm):
+    hour, minute = map(int, hhmm.split(":"))
+    suffix = "AM" if hour < 12 else "PM"
+    return f"{hour % 12 or 12}:{minute:02d} {suffix}"
+
+
+def format_hours(regular_hours):
+    """{'Tue': [['07:30','19:30']], ...} -> 'Tue, Thu 7:30 AM–7:30 PM; Sat, Sun 8:00 AM–3:00 PM'"""
+    by_time = {}
+    for day in rl.DAYS:
+        for start, end in regular_hours.get(day, []):
+            by_time.setdefault((start, end), []).append(day)
+    return "; ".join(
+        f"{', '.join(days)} {format_time(start)}–{format_time(end)}"
+        for (start, end), days in by_time.items()
+    )
+
+
+ICONS = {  # one small stroke set, drawn in the text color
+    "check": '<circle cx="12" cy="12" r="9"/><path d="m8 12.4 2.8 2.8L16 9.7"/>',
+    "alert": '<path d="M12 4 2.8 19.5h18.4z"/><path d="M12 10v4.5M12 17.1v.2"/>',
+    "info": '<circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.7v.2"/>',
+    "pin": '<path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/>',
+    "calendar": '<rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/>',
+    "home": '<path d="m3.5 11 8.5-7 8.5 7"/><path d="M5.5 9.8V20h13V9.8"/>',
+    "book": '<path d="M5 4.5h11a3 3 0 0 1 3 3V20H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h11"/>',
+    "swap": '<path d="M4 8h14l-3.5-3.5M20 16H6l3.5 3.5"/>',
+    "camera": '<path d="M4 8h3.2l1.6-2.5h6.4L16.8 8H20v11H4z"/><circle cx="12" cy="13.2" r="3.2"/>',
+    "list": '<path d="M8.5 7h11M8.5 12h11M8.5 17h11M4.5 7v.1M4.5 12v.1M4.5 17v.1"/>',
+}
+
+
+def icon(name):
+    return ('<svg class="ic" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" '
+            f'stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{ICONS[name]}</svg>')
+
+
+def live_rows(texts):
+    """(row number, text) for every row still on the page. A removed row is kept as None so the
+    other rows stay in their slots."""
+    return [(i, t) for i, t in enumerate(texts or []) if t is not None]
+
+
+def link(url, text):
+    return f'<a href="{html.escape(url)}" target="_blank" rel="noopener">{esc(text)}</a>'
+
+
+def directions_link(address):
+    return "https://www.google.com/maps/dir/?api=1&destination=" + quote_plus(address)
+
+
+def source_links(source_ids, sources=None):
+    """Official sources, folded away until the person opens them."""
+    sources = sources or RULES["sources"]
+    if not source_ids:
+        return ""
+    parts = []
+    for sid in dict.fromkeys(source_ids):  # keep order, drop repeats
+        src = sources[sid]
+        parts.append(f"{link(src['url'], src['title'])} (checked {src['last_checked']})")
+    n = f"{len(parts)} source" + ("" if len(parts) == 1 else "s")
+    return (f'<details class="fold"><summary><h4>Official sources</h4><span class="fold-n">{n}</span></summary>'
+            '<p class="sources">Sources: ' + "; ".join(parts) + "</p></details>")
+
+
+def describe(entry):
+    name = f"“{entry['text']}” → {entry['label']}" if entry["text"] else entry["label"]
+    return esc(f"{name} ({entry['detail'].lower()})" if entry.get("detail") else name)
+
+
+# ---------- step 2: confirm matches ----------
+
+TAGS = {
+    "matched": ("✓ Matched", "status-ok"),
+    "ready": ("✓ Ready", "status-ok"),
+    "detail": ("Needs one detail", "tag-ask"),
+    "clarify": ("Needs clarification", "tag-ask"),
+    "split": ("More than one item?", "tag-ask"),
+    "unsupported": ("Not covered yet", "tag-off"),
+}
+
+
+def row_card(heading, tag, note):
+    text, cls = TAGS[tag]
+    badge = cls if cls == "status-ok" else f"tag {cls}"  # a badge only when the person must act
+    return (f'<div class="item-head"><p class="item-name">{heading}</p>'
+            f'<span class="{badge}">{text}</span></div><p class="item-note">{note}</p>')
+
+
+def row_hint(text, s):
+    heading = esc(f"“{text}”")
+    best = f"<strong>{esc(label(s['label']))}</strong>"
+    score = f"model score {s['score']:.2f}"  # a ranking score, not a chance of being right
+    if s["reason"] == "ambiguous_term":
+        options = " or ".join(f"<strong>{esc(label(c))}</strong>" for c in s["choices"])
+        return row_card(heading, "clarify", f"This could mean {options}, and they go to different places. Tap the one that fits.")
+    if s["reason"] == "multi_item":
+        options = " and ".join(f"<strong>{esc(label(c))}</strong>" for c in s["choices"])
+        return row_card(heading, "split", f"This line seems to name more than one item ({options}), and they "
+                        "can go to different places. Put each item on its own line in step 1 and press "
+                        "<strong>Suggest items</strong> again. If it's really one item, tap it below.")
+    if s["reason"] == "aerosol":
+        return row_card(heading, "clarify", "What's in the can, and is it empty? Spray paint is <strong>Paint</strong>. "
+                        "Bug spray, cleaners and other chemicals are <strong>Household chemicals</strong>. "
+                        "For an empty can or anything else, pick <strong>Something else</strong>: DropDay has no "
+                        "verified local rule for empty spray cans, so it will tell you who to ask.")
+    if s["reason"] == "unsupported_close":
+        item = next(c for c in s["choices"] if c != "not_supported")
+        return row_card(heading, "clarify", f"DropDay can't tell if this is <strong>{esc(label(item))}</strong> or something "
+                        "it doesn't cover yet. Tap the one that fits: if it's neither, pick <strong>Something else</strong>.")
+    if s["reason"] in ("lookalike_pair", "small_margin"):
+        first, second = (f"<strong>{esc(label(c))}</strong>" for c in s["choices"][:2])
+        return row_card(heading, "clarify", f"DropDay can't tell if this is {first} or {second}. Tap the one that fits.")
+    if not s["preselect"]:
+        return row_card(heading, "clarify", "DropDay won't guess this one. Tap the closest match, or choose from the full list.")
+    if s["label"] == "not_supported":
+        return row_card(heading, "unsupported", f"This looks like something DropDay doesn't cover yet ({score}). Pick an item below if it's one of these.")
+    if rl.question(RULES, s["label"]):
+        return row_card(heading, "detail", f"DropDay suggests {best} ({score}). Answer the question below so it knows where this goes.")
+    return row_card(heading, "matched", f"DropDay suggests {best} ({score}). Change it below if that's wrong.")
+
+
+def chosen_hint(texts, i, item_id, detail):
+    """The row's note after the user picks an item or answers its question."""
+    heading = esc(f"“{texts[i]}”") if i < len(texts) and texts[i] else f"Item {i + 1}"
+    if not item_id:
+        return row_card(heading, "clarify", "Choose what it is below.")
+    if item_id == "not_supported":
+        return row_card(heading, "unsupported", "DropDay won't add this to your trip. It will tell you who to ask instead.")
+    if rl.question(RULES, item_id) and not detail:
+        return row_card(heading, "detail", f"You chose <strong>{esc(label(item_id))}</strong>. Answer the question below so DropDay knows where this goes.")
+    chosen = label(item_id) + (f" ({detail.lower()})" if detail else "")
+    return row_card(heading, "ready", f"You chose <strong>{esc(chosen)}</strong>.")
+
+
+def quick_update(choices):
+    """One-tap buttons with the likely answers. Shown only when DropDay asks instead of guessing."""
+    if not choices:
+        return gr.update(visible=False, value=None, choices=[])
+    if "not_supported" not in choices:
+        choices = [*choices, "not_supported"]
+    return gr.update(visible=True, value=None, choices=[(label(c), c) for c in choices])
+
+
+def detail_update(item_id):
+    """Show the follow-up question (e.g. paint type) only for items that need one."""
+    if item_id and rl.question(RULES, item_id):
+        return gr.update(visible=True, label=rl.question(RULES, item_id),
+                         choices=rl.detail_options(RULES, item_id), value=None)
+    return gr.update(visible=False, value=None)
+
+
+def show_rows(texts, hints, values, choices, status):
+    """Build the updates for every row slot: visible rows first, the rest hidden."""
+    groups, hint_htmls, dropdowns, radios, quicks = [], [], [], [], []
+    for i in range(MAX_ITEMS):
+        visible = i < len(texts)
+        groups.append(gr.update(visible=visible))
+        hint_htmls.append(gr.update(value=hints[i] if visible else ""))
+        dropdowns.append(gr.update(value=values[i] if visible else None))
+        radios.append(detail_update(values[i] if visible else None))
+        quicks.append(quick_update(choices[i] if visible else []))
+    return ([texts, status, PLAN_PLACEHOLDER] + groups + hint_htmls + dropdowns + radios + quicks
+            + [gr.update(visible=True), gr.update(visible=bool(texts)), gr.update(visible=False),
+               gr.update(visible=bool(texts))])
+
+
+def suggest_items(text):
+    lines = [line.strip() for line in (text or "").splitlines() if line.strip()]
+    if not lines:  # nothing typed: keep whatever rows are already there and say what's missing
+        return ([gr.update(), "Type at least one item, one per line, or use **Pick items from a list instead**."]
+                + [gr.update()] * (1 + 5 * MAX_ITEMS + 4))
+    status = ("Check each item and answer any questions. Pressing **Make my trip plan** "
+              "confirms the items as they're shown.")
+    if len(lines) > MAX_ITEMS:
+        status = f"DropDay plans up to {MAX_ITEMS} items at a time, so only the first {MAX_ITEMS} are below. " + status
+        lines = lines[:MAX_ITEMS]
+    suggestions = [ml.suggest(MODEL, line, POLICY) for line in lines]
+    hints = [row_hint(line, s) for line, s in zip(lines, suggestions)]
+    values = [s["label"] if s["preselect"] else None for s in suggestions]
+    return show_rows(lines, hints, values, [s["choices"] for s in suggestions], status)
+
+
+def items_feedback(text):
+    """The message under the items box when Suggest items is pressed with nothing typed."""
+    if (text or "").strip():
+        return ""
+    return (f'<p class="field-error" role="alert">{icon("alert")}<span>Type at least one item first, one per line. '
+            "Or use one of the two buttons below.</span></p>")
+
+
+def append_row(texts, text, hint, value, choices, status):
+    """Add one row after the existing ones, leaving their answers untouched."""
+    texts = list(texts)
+    free = [k for k, t in enumerate(texts) if t is None]  # slots left by removed rows
+    if len(texts) < MAX_ITEMS:
+        i = len(texts)
+        texts.append(text)
+    elif free:
+        i = free[0]
+        texts[i] = text
+    else:
+        return row_noop(texts, f"DropDay plans up to {MAX_ITEMS} items at a time. Remove one to add another.")
+    updates = [[gr.update()] * MAX_ITEMS for _ in range(5)]
+    updates[0][i] = gr.update(visible=True)
+    updates[1][i] = gr.update(value=hint(texts, i))
+    updates[2][i] = gr.update(value=value)
+    updates[3][i] = detail_update(value)
+    updates[4][i] = quick_update(choices)
+    return ([texts, status, gr.update()] + [u for group in updates for u in group]
+            + [gr.update(visible=True), gr.update(visible=True), gr.update(visible=False), gr.update(visible=True)])
+
+
+def row_noop(texts, message):
+    """Leave every row as it is and show a message in the review step."""
+    return ([list(texts), message, gr.update()] + [gr.update()] * (5 * MAX_ITEMS)
+            + [gr.update(visible=True)] + [gr.update()] * 3)
+
+
+def add_typed(text, texts):
+    """The review step's "Add another item" box: one new line, suggested like the others."""
+    line = (text or "").strip()
+    if not line:
+        return row_noop(texts, "Type the item first, for example **old towels**.") + [gr.update()]
+    s = ml.suggest(MODEL, line, POLICY)
+    out = append_row(texts, line, lambda t, i: row_hint(line, s), s["label"] if s["preselect"] else None,
+                     s["choices"], "Added. Check it below with the others.")
+    added = len(live_rows(out[0])) > len(live_rows(texts))
+    return out + [gr.update(value="") if added else gr.update()]
+
+
+def remove_row(i, texts):
+    """Take one row off the page. Outputs: rows, then that row's group, note, item, question and
+    one-tap buttons, then the plan button and the review message."""
+    texts = list(texts)
+    if i < len(texts):
+        texts[i] = None
+    while texts and texts[-1] is None:
+        texts.pop()
+    left = bool(live_rows(texts))
+    message = "Removed." if left else "No items left. Add one below, or type a new list in step 2."
+    return (texts, gr.update(visible=False), gr.update(value=""), gr.update(value=None),
+            gr.update(visible=False, value=None), gr.update(visible=False, value=None, choices=[]),
+            gr.update(visible=left), message)
+
+
+def review_status(texts, *values):
+    """One line above the rows: how many items are ready and how many still need an answer."""
+    confirmed, missing = confirm_items(texts, values)
+    total = len(confirmed) + len(missing)
+    if not total:
+        return ""
+    if missing:
+        verb = "needs" if len(missing) == 1 else "need"
+        return (f'<p class="review review-ask" data-dd-announce="review">{icon("alert")}<span><strong>'
+                f'{count(missing)} still {verb} an answer.</strong> {len(confirmed)} of {total} ready.</span></p>')
+    ready = "Your item is ready." if total == 1 else f"All {total} items are ready."
+    return (f'<p class="review review-ok" data-dd-announce="review">{icon("check")}<span><strong>{ready}</strong> '
+            "Pick a visit day below, then make your plan.</span></p>")
+
+
+def add_item(texts):
+    """Manual mode: reveal one more empty row the user fills in from the list."""
+    return append_row(texts, "", lambda t, i: chosen_hint(t, i, None, None), None, [],
+                      "Choose what each item is and answer any questions, then press **Make my trip plan**.")
+
+
+# ---------- photo path: one item per photo, a suggestion only ----------
+
+def photo_hint(s):
+    """The row note for a photo. The photo only suggests a category; the person confirms it."""
+    def hint(texts, i):
+        heading = esc(f"“{texts[i]}”")
+        retry = ("Or type a description in step 1 and press <strong>Suggest items</strong> "
+                 "(that starts the list over).")
+        if s["status"] == "no_model":
+            return row_card(heading, "clarify", "Photo suggestions aren't turned on yet, so DropDay won't guess from "
+                            "the photo. Choose what it is below. " + retry)
+        if s["status"] == "spray_can":
+            return row_card(heading, "clarify", "This looks like a spray can. A photo can't show what's in it or "
+                            "whether it's empty, so tap <strong>Aerosol or spray can</strong> below and DropDay "
+                            "will ask.")
+        score = f"photo score {s['ranked'][0][1]:.2f}"  # a ranking score, not a chance of being right
+        if s["status"] == "sure":
+            best = f"<strong>{esc(label(s['preselect']))}</strong>"
+            if rl.question(RULES, s["preselect"]):
+                return row_card(heading, "detail", f"The photo looks like {best} ({score}). A photo can't show "
+                                "the type, so answer the question below. Change it if that's wrong.")
+            return row_card(heading, "matched", f"The photo looks like {best} ({score}). Change it below if that's wrong.")
+        options = " or ".join(f"<strong>{esc(label(c))}</strong>" for c in s["choices"]) or "something else"
+        return row_card(heading, "clarify", f"DropDay isn't sure from the photo. It might be {options}. Tap the one "
+                        "that fits, or choose from the full list. " + retry)
+    return hint
+
+
+def forget_upload(path):
+    """Delete the uploaded file (and its folder if now empty) as soon as it's been read."""
+    try:
+        p = Path(path)
+        p.unlink(missing_ok=True)
+        p.parent.rmdir()
+    except OSError:
+        pass
+
+
+def add_photo(path, texts):
+    """One photo -> one new editable row. Outputs: the row updates, then the cleared photo box."""
+    if not path:
+        return [gr.update()] * (3 + 5 * MAX_ITEMS + 4) + [gr.update()]  # the box was cleared
+    try:
+        img = ph.load_image(path)
+    except Exception:
+        img = None
+    finally:
+        forget_upload(path)
+    if img is None:
+        return ([list(texts), "DropDay couldn't open that photo. Try a JPG or PNG, or type the item instead.",
+                 gr.update()] + [gr.update()] * (5 * MAX_ITEMS + 4) + [gr.update(value=None)])
+    s = ph.suggest(PHOTO_MODEL, img)
+    del img
+    name = f"Photo {sum(1 for t in texts if t and t.startswith('Photo ')) + 1}"
+    status = ("Check the photo's suggestion below and answer any questions. The photo has already been deleted. "
+              "Pressing **Make my trip plan** confirms the items as they're shown.")
+    return append_row(texts, name, photo_hint(s), s["preselect"], s["choices"], status) + [gr.update(value=None)]
+
+
+# ---------- where: town or ZIP (New Jersey only, never a street address) ----------
+
+def town_note(kind, chip, body):
+    """The line under the town box. kind: ok (verified), dir (directory only) or ask (needs a fix)."""
+    mark = {"ok": "check", "dir": "book", "ask": "alert"}[kind]
+    return (f'<div class="cov cov-{kind}" data-dd-announce="town"><span class="chip chip-{kind}">{icon(mark)}{chip}</span>'
+            f"<p>{body}</p></div>")
+
+
+def town_status(geoid):
+    if not geoid:
+        return ""
+    name = f"<strong>{esc(pl.label(geoid))}.</strong>"
+    if pl.is_verified(geoid):
+        return town_note("ok", "Verified town", f"{name} DropDay has verified trip planning here: "
+                         "stops, hours and visit days come from official local rules.")
+    program = pl.county_program(geoid)
+    if cp.plannable(program, today()):
+        return town_note("dir", "County level only", f"{name} DropDay hasn't verified this town yet. It can plan a "
+                         "trip for the hazardous waste items your county's drop-off takes, and points you to the "
+                         "official directory for everything else.")
+    county_too = pl.county_confirmed(program, today())
+    return town_note("dir", "Directory only", f"{name} DropDay hasn't verified this town yet. Instead of planning stops, it "
+                     + ("shows your county's confirmed hazardous waste drop-off and points you to the official directory."
+                        if county_too else "points you to the official directory."))
+
+
+def resolve_town(query):
+    """Town-or-ZIP box -> (town id or None, status text, town picker update)."""
+    result = pl.search(query)
+    hide = gr.update(visible=False, choices=[], value=None)
+    if result["status"] == "found":
+        geoid = result["candidates"][0]
+        return geoid, town_status(geoid), hide
+    if result["status"] == "ambiguous":
+        what = "ZIP code covers" if query.strip().isdigit() else "name matches"
+        return (None, town_note("ask", "Choose one", f"That {what} more than one town. Choose yours below."),
+                gr.update(visible=True, value=None, choices=[(pl.label(g), g) for g in result["candidates"]]))
+    if result["status"] == "empty":
+        return None, town_note("ask", "Town needed", "Type a New Jersey town or ZIP code."), hide
+    return (None, town_note("ask", "Not found", f"No New Jersey town or ZIP code matches “{esc(query.strip())}”. "
+                            "Check the spelling, or try your 5-digit ZIP code."), hide)
+
+
+def choose_town(geoid):
+    return geoid, town_status(geoid), gr.update(visible=False)
+
+
+def on_town(value):
+    """The town box is a searchable list that also takes a typed name or ZIP code.
+    Returns the town id, the coverage note, the "which town?" picker, and the box itself."""
+    if value in pl.TOWNS:
+        return value, town_status(value), gr.update(visible=False, choices=[], value=None), gr.update()
+    geoid, note, picker = resolve_town(value if isinstance(value, str) else "")
+    return geoid, note, picker, (gr.update(value=geoid) if geoid else gr.update())
+
+
+def other_town(town):
+    """Another verified town to compare with (None when there isn't one)."""
+    return next((g for g in RULESETS if g != town), None)
+
+
+def demo_day():
+    """The visit day for the two-town example: Old Bridge's next published paint day that is still
+    on the day list. '' (any day) when none is left."""
+    dates = RULESETS[OLD_BRIDGE]["items"]["paint"]["options"]["Oil-based"]["only_dates"]
+    offered = {value for _, value in day_choices()}
+    upcoming = sorted(d for d in dates if d >= today().isoformat() and d in offered)
+    return upcoming[0] if upcoming else ""
+
+
+def load_example():
+    """Fill the items box with the example pile and set the example's visit day."""
+    return EXAMPLE, gr.update(value=demo_day())
+
+
+def suggest_example():
+    out = suggest_items(EXAMPLE)
+    day = demo_day()
+    other = pl.town_name(other_town(CHESTERFIELD))
+    when = (f"The visit day is set to **{day_label(date.fromisoformat(day))}**, the next day {other} takes paint. "
+            if day else "")
+    out[1] = (f"Example pile loaded. {when}Answer the paint question, press **Make my trip plan**, then "
+              f"press **Compare with {other}** to see the same pile under another town's rules.")
+    return out
+
+
+# ---------- step 3: view your trip ----------
+
+def day_choices(today_override=None):
+    """'Any day' plus the next six weeks. Past dates are never offered."""
+    start = today_override or today()
+    days = [start + timedelta(days=i) for i in range(42)]
+    return [("Any day (show regular hours)", "")] + [(day_label(d), d.isoformat()) for d in days]
+
+
+def day_label(day):
+    return f"{day:%a}, {day:%b} {day.day}"
+
+
+def parse_day(day_iso):
+    """The chosen visit day, or None. Days before today are refused."""
+    if not day_iso:
+        return None
+    day = date.fromisoformat(day_iso)
+    if day < today():
+        raise ValueError("past day")
+    return day
+
+
+def confirm_items(texts, values):
+    """Split the rows into confirmed items and the answers still missing."""
+    items, details = values[:MAX_ITEMS], values[MAX_ITEMS:]
+    confirmed, missing = [], []
+    for i, text in live_rows(texts):
+        name = esc(f"“{text}”") if text else f"Item {i + 1}"
+        jump = f' <a class="dd-jump" href="#row-{i}">Answer it</a>'
+        if not items[i]:
+            missing.append(f"<li><strong>{name}</strong>: choose what it is.{jump}</li>")
+        elif rl.question(RULES, items[i]) and not details[i]:
+            missing.append(f"<li><strong>{name}</strong>: {esc(rl.question(RULES, items[i]))}{jump}</li>")
+        else:
+            confirmed.append({"text": text, "item": items[i], "detail": details[i], "row": i})
+    return confirmed, missing
+
+
+def needs_more(title, body, items=()):
+    return (f'<section class="needs-more" role="alert"><h2>{icon("alert")}{title}</h2><p>{body}</p>'
+            + (f"<ul>{''.join(items)}</ul>" if items else "") + "</section>")
+
+
+def make_plan(texts, town, day_iso, *values):
+    if not live_rows(texts):
+        return '<p class="placeholder">Add at least one item first.</p>'
+    if not town:
+        return needs_more("Choose your town", "Pick your town in step 1 so DropDay knows which local rules apply. "
+                          '<a class="dd-jump" href="#town">Go to the town box</a>')
+    try:
+        day = parse_day(day_iso)
+    except ValueError:
+        return needs_more("Pick another day", "That day has passed. Choose a visit day from today on. "
+                          '<a class="dd-jump" href="#day">Go to the visit day</a>')
+    confirmed, missing = confirm_items(texts, values)
+    if missing:
+        return needs_more("Almost there", "DropDay needs one more answer for these items. Your other answers are kept.", missing)
+    if town not in RULESETS:
+        return format_directory(town, confirmed, day)
+    rules = RULESETS[town]
+    return format_plan(rl.build_plan(rules, confirmed, day, today()), rules)
+
+
+def rules_checked(rules=None):
+    """The oldest last-checked date among a town's official sources, and how many days ago it was."""
+    oldest = min(date.fromisoformat(src["last_checked"]) for src in (rules or RULES)["sources"].values())
+    return oldest, (today() - oldest).days
+
+
+def count(entries):
+    return f"{len(entries)} item" + ("" if len(entries) == 1 else "s")
+
+
+def bullet_list(items, cls=""):
+    items = list(items)
+    return f'<ul class="{cls}">' + "".join(f"<li>{item}</li>" for item in items) + "</ul>" if items else ""
+
+
+def times(hours):
+    return ", ".join(f"{format_time(s)}–{format_time(e)}" for s, e in hours)
+
+
+def item_name(entry):
+    """Short phrase for a confirmed item: what the person typed, else the item type."""
+    return esc(entry["text"] or entry["label"])
+
+
+def item_kind(entry):
+    return esc(entry["label"] + (f", {entry['detail'].lower()}" if entry.get("detail") else ""))
+
+
+def next_event(stop):
+    """The earliest upcoming date among a stop's items (for one-day events and set-day items)."""
+    dates = [e["next_date"] for e in stop["items"] if e.get("next_date")]
+    return min(dates, key=lambda n: n[0]) if dates else (None, None)
+
+
+def visit_block(stop, day, first):
+    """Visit time first: the verified day window, or clearly labeled regular hours or event date."""
+    f = stop["facility"]
+    notes = bullet_list((esc(n) for n in f["schedule_notes"]), "schedule-notes")
+    if day is None and "event_dates" in f:
+        when, status = next_event(stop)
+        return (f'<p class="visit-time">{day_label(when)}: {times(status["hours"])}</p>'
+                '<p class="visit-label">One-day event. Pick that day above to plan the trip around it.</p>' + notes)
+    if day is None:
+        lines = "<br>".join(esc(p) for p in format_hours(f["regular_hours"]).split("; "))
+        return (f'<p class="visit-time">{lines}</p><p class="visit-label">Regular hours. '
+                "Pick a visit day above to check published closures.</p>" + notes)
+    status = stop["status"]
+    out = f'<p class="visit-time">{day_label(day)}: {times(status["hours"])}</p>'
+    if status["status"] == "uncertain":
+        reason = status["reason"]
+        out += f'<p class="visit-warn" role="note">{esc(reason[:1].upper() + reason[1:])}. Call or check before you go.</p>'
+    elif not f.get("closures_checked", True):
+        out += ('<p class="visit-warn" role="note">Regular hours. DropDay hasn\'t checked this site\'s holiday '
+                "closures, so call or check before you go.</p>")
+    else:
+        kind = "Scheduled one-day event." if "event_dates" in f else "Regular hours, no published closure that day."
+        out += f'<p class="visit-label">{kind}' + (" This stop closes first, so go here first." if first else "") + "</p>"
+    return out + notes
+
+
+def bring_line(entry, day):
+    line = (f'<strong>{item_name(entry)}</strong> <span class="kind">({item_kind(entry)})</span>'
+            f'<span class="why">{esc(entry["why"])}</span>')
+    if day is None and entry.get("only_dates") and entry.get("next_date"):
+        when, status = entry["next_date"]
+        line += f'<span class="why"><strong>Only on set days.</strong> Next: {day_label(when)}, {times(status["hours"])}.</span>'
+    # A real checkbox, so people can tick items off as they load the car. It isn't saved anywhere.
+    return (f'<label class="tick"><input type="checkbox" aria-label="Packed: {html.escape(entry["text"] or entry["label"])}">'
+            f"<span>{line}</span></label>")
+
+
+def stop_block(n, stop, day, first, rules):
+    f = stop["facility"]
+    before = list(f["eligibility"]) + list(f["prep"]) + [p for e in stop["items"] for p in e.get("prep", [])]
+    before_cls = "before" if f.get("eligibility_known", True) else "before unknown"
+    phone = f'<br>Phone {esc(f["phone"])}' if f["phone"] else ""
+    item_sources = [sid for e in stop["items"] for sid in e["sources"]]
+    rules_n = f"{len(before)} rule" + ("" if len(before) == 1 else "s")
+    before_html = (f'<details class="fold" open><summary><h4>Before you go</h4><span class="fold-n">{rules_n}</span>'
+                   f'</summary>{bullet_list((esc(b) for b in before), before_cls)}</details>' if before else "")
+    return (f'<section class="stop"><span class="stop-mark" aria-hidden="true">{n}</span><div class="stop-body">'
+            f'<p class="stop-num">Stop {n}</p><h3>{esc(f["name"])}</h3>'
+            + visit_block(stop, day, first)
+            + f'<h4>Bring</h4>{bullet_list((bring_line(e, day) for e in stop["items"]), "bring")}'
+            + before_html
+            + f'<h4>Where</h4><p class="addr">{esc(f["address"])}<br><span class="muted">{esc(f["where"])}</span>{phone}</p>'
+            + f'<p class="directions">{icon("pin")}{link(directions_link(f["address"]), "Directions in Google Maps")}</p>'
+            + source_links(f["sources"] + item_sources, rules["sources"]) + "</div></section>")
+
+
+def summary_block(plan, rules):
+    stops, day = plan["stops"], plan["day"]
+    county_only = rules.get("scope") == cp.SCOPE
+    plural = "" if len(stops) == 1 else "s"
+    lead = "County level only: drop-off trip" if county_only else "Your trip"
+    title = f"{lead} for {day_label(day)}: {len(stops)} stop{plural}" if day else f"{lead}: {len(stops)} stop{plural}"
+    routed = sum(len(s["items"]) for s in stops) + len(plan["home"])
+    total = routed + len(plan["check_first"]) + sum(len(s["items"]) for s in plan["not_this_day"])
+    day_text = day_label(day) if day else "Any day (regular hours)"
+    meter = "".join(f'<i class="{"on" if k < routed else "off"}"></i>' for k in range(total))
+    basis = ("using the county program's official pages (county level only)." if county_only
+             else "using verified local rules.")
+    said = (f"{'County-level drop-off' if county_only else 'Trip'} plan for {rules['town']['name']}, {day_text}: "
+            f"{len(stops)} stop{plural}, {routed} of {total} placed.")
+    out = [f'<div class="sign"><div class="sign-ctx"><p class="trip-where">{icon("pin")}{esc(rules["town"]["name"])}, '
+           f'{esc(rules["town"]["county"])}</p><p class="trip-day">{icon("calendar")}{day_text}</p></div>'
+           f'<h2>{title}</h2>',
+           f'<p class="coverage"><span class="meter" aria-hidden="true">{meter}</span>'
+           f'<strong>{routed} of {count(range(total))} placed</strong> {basis}</p>'
+           f'<span class="sr-only" data-dd-announce="trip">{esc(said)}</span>']
+    notes_from = len(out)  # everything after this is a notice, shown under the sign
+    if county_only:
+        out.append(f'<p class="visit-warn county-only" role="note"><strong>County level only.</strong> DropDay hasn\'t '
+                   f"verified {esc(rules['town']['name'])}. This trip covers only the items "
+                   f"{esc(rules['town']['county'])}'s program lists as accepted at its year-round site. Your town's own drop-off site and "
+                   "curbside rules aren't checked here, so everything else is under “Needs checking”.</p>")
+    weekly = [s for s in stops if "event_dates" not in s["facility"]]
+    events = [s for s in stops if "event_dates" in s["facility"]]
+    if not stops:
+        out.append("<p class=\"when\">No stop on this trip. See below for what to do with each item.</p>")
+    elif day and plan["day_windows"]:
+        start, end = plan["day_windows"][0]
+        both = "both stops are" if len(stops) == 2 else f"all {len(stops)} stops are"
+        out.append(f'<p class="when">Go between <strong>{format_time(start)} and {format_time(end)}</strong>, '
+                   f"when {both} open. Start with Stop 1.</p>")
+    elif day and len(stops) == 1:
+        out.append(f'<p class="when">Go <strong>{times(stops[0]["status"]["hours"])}</strong>.</p>')
+    elif day:
+        out.append('<p class="when">These stops aren\'t open at the same time that day, so visit them separately.</p>')
+    elif plan["shared_windows"]:
+        both = "Both stops" if len(weekly) == 2 else f"All {len(weekly)} stops"
+        shared = "; ".join(f"{d} {format_time(s)}–{format_time(e)}" for d, s, e in plan["shared_windows"])
+        out.append(f'<p class="when">{both} are open <strong>{shared}</strong> (regular hours). '
+                   "Pick a visit day above to check published closures.</p>")
+    elif plan["shared_windows"] is not None:
+        out.append('<p class="when">No shared opening window. These stops are never open at the same time '
+                   "during regular hours, so plan a separate trip for each one.</p>")
+    elif weekly and not events:
+        out.append('<p class="when">Regular hours are below. Pick a visit day above to check published closures.</p>')
+    if not day and events:
+        when, _ = next_event(events[0])
+        out.append(f'<p class="when">Includes a one-day event on <strong>{day_label(when)}</strong>. '
+                   "Pick that day above to plan the trip around it.</p>")
+    blocked = sum(len(s["items"]) for s in plan["not_this_day"])
+    if blocked:
+        out.append(f'<p class="visit-warn" role="note">{count(range(blocked))} can\'t go on {day_label(day)}: a stop is '
+                   "closed or doesn't take them that day. See “Not possible” below for the next confirmed date.</p>")
+    if plan["check_first"]:
+        verb = "needs" if len(plan["check_first"]) == 1 else "need"
+        out.append(f'<p class="visit-warn" role="note">{count(plan["check_first"])} {verb} checking first. '
+                   "See “Needs checking” below.</p>")
+    if any(s.get("status", {}).get("status") == "uncertain" for s in stops):
+        out.append('<p class="visit-warn" role="note">Holiday: DropDay doesn\'t have holiday hours for at least one stop. '
+                   "Call or check before you go.</p>")
+    checked, days_old = rules_checked(rules)
+    meta = f"Rules last checked {checked:%b} {checked.day}, {checked.year}."
+    compare = (' <a class="dd-jump" href="#compare">Compare towns</a>'
+               if not county_only and other_town(next((g for g, r in RULESETS.items() if r is rules), None)) else "")
+    out.append(f'<p class="meta">{meta} <a class="dd-jump" href="#town">Change town</a> '
+               f'<a class="dd-jump" href="#day">Change day</a>{compare}</p>')
+    if days_old > STALE_AFTER_DAYS:
+        out.append(f'<p class="visit-warn" role="note">These rules were checked {days_old} days ago and '
+                   "may be out of date. Check the sources before you go.</p>")
+    # The sign holds the headline lines ("when" sentences); warnings sit under it in their own color.
+    sign = [x for x in out[:notes_from]] + [x for x in out[notes_from:] if 'class="when"' in x]
+    rest = [x for x in out[notes_from:] if 'class="when"' not in x]
+    return '<header class="trip-head">' + "".join(sign) + "</div>" + "".join(rest) + "</header>"
+
+
+def format_plan(plan, rules=None):
+    rules = rules or RULES
+    day = plan["day"]
+    out = [summary_block(plan, rules)]
+    if plan["stops"]:
+        out.append('<div class="stops">' + "".join(
+            stop_block(n, stop, day, (n == 1 and len(plan["stops"]) > 1 and day is not None), rules)
+            for n, stop in enumerate(plan["stops"], 1)) + "</div>")
+    if plan["not_this_day"]:
+        entries = []
+        for stop in plan["not_this_day"]:
+            names = ", ".join(f"<strong>{item_name(e)}</strong>" for e in stop["items"])
+            next_day, status = stop["next_open"]
+            sure = stop["facility"].get("closures_checked", True)
+            nxt = (f"{'Next confirmed date' if sure else 'Next open day under regular hours'}: {day_label(next_day)}, "
+                   f"{times(status['hours'])}{'' if sure else ' (holiday closures not checked)'}."
+                   if next_day else "No confirmed date found in the next two months.")
+            entries.append(f"{names}: {esc(stop['facility']['name'])} ({esc(stop['status']['reason'])}). {nxt}")
+        out.append(f'<section class="not-today"><h3>{icon("calendar")}Not possible on {day_label(day)}</h3>'
+                   + bullet_list(entries)
+                   + '<p class="fix"><a class="dd-jump" href="#day">Pick another day</a></p></section>')
+    if plan["check_first"]:
+        entries = []
+        for e in plan["check_first"]:
+            extra = f" {esc(rules['fallback_contact'])}" if e["type"] == "none" else ""
+            kind = "" if e["item"] == "not_supported" else f' <span class="kind">({item_kind(e)})</span>'
+            fix = (f' <a class="dd-jump" href="#row-{e["row"]}">Change this item</a>' if e.get("row") is not None else "")
+            entries.append(f"<strong>{item_name(e)}</strong>{kind}. {esc(e['why'])}{extra}{fix}")
+        out.append(f'<section class="check-first"><h3>{icon("alert")}Needs checking before you go</h3>'
+                   "<p>DropDay didn't add these to your trip.</p>" + bullet_list(entries)
+                   + source_links([sid for e in plan["check_first"] for sid in e["sources"]], rules["sources"]) + "</section>")
+    if plan["home"]:
+        out.append(f'<section class="home"><h3>{icon("home")}No trip needed</h3>'
+                   + bullet_list(f"<strong>{item_name(e)}</strong> <span class=\"kind\">({item_kind(e)})</span>. {esc(e['why'])}"
+                                 for e in plan["home"])
+                   + source_links([sid for e in plan["home"] for sid in e["sources"]], rules["sources"]) + "</section>")
+    return '<div class="trip">' + "".join(out) + "</div>"
+
+
+def county_keys(entry):
+    """Which county accept-list keys a confirmed item maps to. [] means it isn't a county hazardous-waste item."""
+    return cp.keys_for(entry["item"], entry.get("detail"))
+
+
+def county_item_line(entry, program):
+    """What the county's own page says about one confirmed item. Never fills a gap with a guess."""
+    full = {**entry, "label": label(entry["item"])}
+    name = f'<strong>{item_name(full)}</strong> <span class="kind">({item_kind(full)})</span>'
+    keys = county_keys(entry)
+    if not keys:
+        return f"{name}: not a county hazardous-waste item. Check your town's rules in Recycle Coach."
+    names = pl.COUNTY_HHW["accept_keys"]
+    said = {k: program["accepts"].get(k) for k in keys}
+    notes = [program["accept_notes"][k] for k in keys if k in program["accept_notes"]]
+    empty_can = (entry["item"] == "aerosol_can" and (entry.get("detail") or "").startswith("Empty")
+                 and not program.get("takes_empty_cans"))  # only when the county's page says empty cans are taken
+    if empty_can:
+        verdict = '<span class="cty-ask">Empty cans aren\'t covered by the county\'s hazardous-waste list. Ask your town.</span>'
+    elif all(v is True for v in said.values()):
+        verdict = '<span class="cty-yes">The county lists this as accepted.</span>'
+    elif all(v is False for v in said.values()):
+        verdict = '<span class="cty-no">The county says not to bring this.</span>'
+    elif all(v is None for v in said.values()):
+        verdict = '<span class="cty-ask">The county page DropDay read doesn\'t say. Ask before you go.</span>'
+    else:
+        parts = [f"{names[k].lower()}: " + {True: "accepted", False: "not accepted", None: "not stated"}[v] for k, v in said.items()]
+        verdict = '<span class="cty-ask">It depends on the type (' + "; ".join(parts) + ").</span>"
+    return f"{name}: {verdict}" + "".join(f" {esc(n)}" for n in dict.fromkeys(notes))
+
+
+def county_block(geoid, confirmed):
+    """County household hazardous waste program for a town DropDay hasn't verified. County level only, and only
+    for a confirmed county (places.county_confirmed). Any other county returns "": nothing is shown."""
+    program = pl.county_program(geoid)
+    now = today()
+    if not pl.county_confirmed(program, now):
+        return ""
+    county = pl.TOWNS[geoid]["county"]
+    coming = [e for e in program["events"] if date.fromisoformat(e["date"]) >= now]
+    when = []
+    for e in coming:
+        day = date.fromisoformat(e["date"])
+        label_day = "Today" if day == now else f"{day_label(day)}, {day.year}"
+        when.append(f'<strong>{label_day}, {format_time(e["start"])}–{format_time(e["end"])}</strong>: {esc(e["place"])}, '
+                    f'{esc(e["address"])}. {link(directions_link(e["address"]), "Directions")}')
+    places = []
+    for site in program["sites"]:
+        line = f'<strong>{esc(site["name"])}</strong>, {esc(site["address"])}.'
+        if site.get("hours"):
+            line += f' {esc(site["hours"])}'
+        if site.get("note"):
+            line += f' {esc(site["note"])}'
+        places.append(line + f' {link(directions_link(site["address"]), "Directions")}')
+    out = [f'<section class="directory county"><h3>{icon("pin")}{esc(county)} hazardous waste drop-off</h3>',
+           f'<p class="cty-chip">County level only · checked {program["sources"][0]["last_checked"]}</p>',
+           f'<p>Run by {esc(program["run_by"])}. {esc(program["how"])}</p>']
+    if when:
+        out.append("<h4>Upcoming dates</h4>" + bullet_list(when))
+    if "facility" in program["kind"]:  # an events-only county's dated events already say where
+        out.append("<h4>Where</h4>" + bullet_list(places))
+    if program.get("dates_note"):
+        out.append(f'<p class="cty-small">{esc(program["dates_note"])}</p>')
+    if confirmed:
+        out.append("<h4>Your items</h4>" + bullet_list(county_item_line(c, program) for c in confirmed))
+    if program.get("more"):
+        out.append(f'<p class="cty-small">{esc(program["more"])}</p>')
+    if program["who"]:
+        out.append('<details class="fold" open><summary><h4>Who can use it</h4>'
+                   f'<span class="fold-n">{len(program["who"])} rule{"" if len(program["who"]) == 1 else "s"}</span></summary>'
+                   + bullet_list(esc(w) for w in program["who"]) + "</details>")
+    if program.get("phone"):
+        out.append(f'<p class="cty-small">Questions: {esc(program["phone"])}</p>')
+    sources = {str(i): src for i, src in enumerate(program["sources"])}
+    out.append(source_links(sources, sources) + "</section>")
+    return "".join(out)
+
+
+def directory_links(geoid):
+    """Where to check a town's own rules: NJDEP's Recycle Coach page and the county recycling coordinator."""
+    county, info = pl.county_info(geoid)
+    links = [f"{link(info['recycle_coach_url'], f'Recycle Coach for {county}')} (NJDEP): your town's recycling "
+             "rules and drop-off information.",
+             f"County recycling coordinator: {esc(info['coordinator_agency'])} (NJDEP list)."]
+    return (f'<section class="directory"><h3>{icon("book")}Where to check your town\'s rules</h3>' + bullet_list(links)
+            + source_links(["njdep_recycle_coach", "njdep_coordinators"], pl.STATEWIDE["sources"]) + "</section>")
+
+
+def format_directory(geoid, confirmed, day=None):
+    """Result for a town DropDay hasn't verified. In a county DropDay can plan (county_plan.plannable), a
+    county-level hazardous waste trip; otherwise the county's hazardous waste program (county level only).
+    Then the official directory. Never town stops or town hours."""
+    plan, county_rules = cp.build(geoid, RULES, confirmed, day, today())
+    if plan is not None:
+        trip = format_plan(plan, county_rules)
+        return trip[:-len("</div>")] + directory_links(geoid) + "</div>"
+    county, info = pl.county_info(geoid)
+    links = [f"{link(info['recycle_coach_url'], f'Recycle Coach for {county}')} (NJDEP): your town's recycling "
+             "rules and drop-off information.",
+             f"County recycling coordinator: {esc(info['coordinator_agency'])} (NJDEP list)."]
+    block = county_block(geoid, confirmed)
+    items = "" if block else ('<section class="home"><h3>' + icon("list") + "Your confirmed items</h3>" + bullet_list(
+        f"<strong>{item_name({**c, 'label': label(c['item'])})}</strong> "
+        f"<span class=\"kind\">({item_kind({**c, 'label': label(c['item'])})})</span>" for c in confirmed) + "</section>")
+    return ('<div class="trip"><header class="trip-head"><div class="sign sign-dir"><div class="sign-ctx">'
+            f'<p class="trip-where">{icon("pin")}{esc(pl.label(geoid))}</p></div><h2>Directory only</h2>'
+            f'<span class="sr-only" data-dd-announce="trip">Directory only for {esc(pl.label(geoid))}.</span></div>'
+            '<p class="visit-warn" role="note">DropDay hasn\'t verified trip planning for this town, so it won\'t '
+            "suggest town stops, town hours or a visit day. "
+            + ("Below is your county's hazardous waste drop-off, confirmed on the county's own page, then the official directory for everything else.</p>"
+               if block else "Use the official directory below.</p>")
+            + '<p class="meta"><a class="dd-jump" href="#town">Change town</a></p></header>'
+            + block
+            + f'<section class="directory"><h3>{icon("book")}Where to check your town\'s rules</h3>' + bullet_list(links) + "</section>"
+            + items
+            + source_links(["njdep_recycle_coach", "njdep_coordinators"], pl.STATEWIDE["sources"]) + "</div>")
+
+
+def compare_towns(texts, town, day_iso, *values):
+    """Same pile of stuff, same answers, same day, under two verified towns' rules, side by side."""
+    other = other_town(town)
+    confirmed, missing = confirm_items(texts, values)
+    if town not in RULESETS or not other or missing or not confirmed:
+        return ""
+    try:
+        day = parse_day(day_iso)
+    except ValueError:
+        return ""
+    cols = []
+    for geoid in (town, other):
+        rules = RULESETS[geoid]
+        plan = rl.build_plan(rules, confirmed, day, today())
+        stops = plan["stops"]
+        blocked = [e for s in plan["not_this_day"] for e in s["items"]]
+        routed = sum(len(s["items"]) for s in stops) + len(plan["home"])
+        total = routed + len(plan["check_first"]) + len(blocked)
+        names = lambda entries: ", ".join(item_name(e) for e in entries)
+        rows = [f'<li class="cmp-go"><span>Stop {n}: {esc(s["facility"]["name"])}</span>{names(s["items"])}</li>'
+                for n, s in enumerate(stops, 1)]
+        if plan["home"]:
+            rows.append(f'<li class="cmp-go"><span>No trip needed</span>{names(plan["home"])}</li>')
+        if blocked:
+            rows.append(f'<li class="cmp-ask"><span>Not possible that day</span>{names(blocked)}</li>')
+        if plan["check_first"]:
+            rows.append(f'<li class="cmp-ask"><span>Needs checking</span>{names(plan["check_first"])}</li>')
+        now = " cmp-now" if geoid == town else ""
+        shown = '<span class="cmp-flag">Shown above</span>' if geoid == town else ""
+        cols.append(f'<div class="cmp-col{now}"><p class="cmp-town">{esc(rules["town"]["name"])}{shown}</p>'
+                    f'<p class="cmp-big">{len(stops)} stop{"" if len(stops) == 1 else "s"}</p>'
+                    f'<p class="cmp-placed"><strong>{routed} of {count(range(total))} placed</strong></p>'
+                    f'<ul>{"".join(rows)}</ul></div>')
+    when = f"on {day_label(day)}" if day else "on any day (regular hours)"
+    return (f'<section class="compare">'
+            f'<p class="cmp-lede" data-dd-announce="compare">The same {count(confirmed)} and the same answers, {when}. '
+            "Every difference below comes from each town's official rules.</p>"
+            f'<div class="cmp-grid">{"".join(cols)}</div></section>')
+
+
+def trip_extras(plan_now, texts, town, day_iso, values):
+    """What sits under a plan: the checklist download and the compare-two-towns controls.
+    Returns updates for: download button, compare box, compare button, compare result, switch button."""
+    is_trip = bool(plan_now) and 'class="trip"' in plan_now and bool(live_rows(texts))
+    download = checklist_file(texts, town, day_iso, *values) if is_trip else gr.update(visible=False, value=None)
+    other = other_town(town) if town in RULESETS else None
+    can = bool(is_trip and other and not confirm_items(texts, values)[1])
+    label_other = pl.town_name(other) if other else ""
+    return [download, gr.update(visible=can),
+            gr.update(visible=True, value=f"Compare with {label_other}" if can else "Compare"),
+            "", gr.update(visible=False, value=f"Show {label_other}'s full plan" if can else "Show the full plan")]
+
+
+def after_plan(plan_now, texts, town, day_iso, *values):
+    return trip_extras(plan_now, texts, town, day_iso, values)
+
+
+def refresh_all(plan_now, texts, town, day_iso, *values):
+    """After a town, day or item change: re-plan a plan that's showing, then refresh what sits under it."""
+    new_plan = refresh_plan(plan_now, texts, town, day_iso, *values)
+    shown = new_plan if isinstance(new_plan, str) else plan_now
+    return [new_plan] + trip_extras(shown, texts, town, day_iso, values)
+
+
+def after_edit(plan_now, texts, town, day_iso, *values):
+    """After any change to the item rows: the review line, then the same refresh as a town or day change."""
+    return [review_status(texts, *values)] + refresh_all(plan_now, texts, town, day_iso, *values)
+
+
+def show_compare(texts, town, day_iso, *values):
+    """Outputs: the comparison, the "show the other town's plan" button, and the compare button
+    (hidden once its result is on the page; any later change brings it back)."""
+    result = compare_towns(texts, town, day_iso, *values)
+    return result, gr.update(visible=bool(result)), gr.update(visible=not result)
+
+
+def switch_town(town):
+    """Show the other verified town's full plan: same outputs as picking it in the town box."""
+    other = other_town(town)
+    return other, town_status(other), gr.update(visible=False, choices=[], value=None), gr.update(value=other)
+
+
+def plan_text(plan, rules=None):
+    """A plain-text checklist of the trip, to save or print."""
+    rules = rules or RULES
+    checked, _ = rules_checked(rules)
+    day = plan["day"]
+    out = [f"DropDay trip checklist: {rules['town']['name']}{' for ' + day_label(day) if day else ''} "
+           f"(made {today().isoformat()})",
+           f"Rules last checked {checked.isoformat()}. Hours can change: check the sources before you go.", ""]
+    if rules.get("scope") == cp.SCOPE:
+        out[2:2] = [f"COUNTY LEVEL ONLY: DropDay hasn't verified {rules['town']['name']}. This covers only the items "
+                    f"{rules['town']['county']}'s program lists as accepted at its year-round site. Check everything else "
+                    "with your town."]
+    if day and plan["day_windows"]:
+        start, end = plan["day_windows"][0]
+        out += [f"Go between {format_time(start)} and {format_time(end)}, when all stops are open.", ""]
+    elif plan["shared_windows"]:
+        out += ["Open at the same time (regular hours): "
+                + "; ".join(f"{d} {format_time(s)}-{format_time(e)}" for d, s, e in plan["shared_windows"]), ""]
+    for n, stop in enumerate(plan["stops"], 1):
+        f = stop["facility"]
+        out += [f"STOP {n}: {f['name']}"]
+        if day:
+            out += [f"{day_label(day)}: {times(stop['status']['hours'])} ({stop['status']['reason']})"]
+        elif "event_dates" in f:
+            when, status = next_event(stop)
+            out += [f"One-day event: {day_label(when)}, {times(status['hours'])}"]
+        else:
+            out += [f"Regular hours: {format_hours(f['regular_hours'])}"]
+        for e in stop["items"]:
+            out += [f"[ ] {e['text'] or e['label']} ({e['label']}{', ' + e['detail'].lower() if e.get('detail') else ''})"]
+            if day is None and e.get("only_dates") and e.get("next_date"):
+                when, status = e["next_date"]
+                out += [f"    Only on set days. Next: {day_label(when)}, {times(status['hours'])}"]
+        out += [f"Before you go: {b}" for b in f["eligibility"] + f["prep"]]
+        out += [f"Where: {f['address']} ({f['where']})"] + ([f"Phone: {f['phone']}"] if f["phone"] else [])
+        out += [f"Note: {note}" for note in f["schedule_notes"]] + [""]
+    if plan["not_this_day"]:
+        out += [f"NOT POSSIBLE ON {day_label(day).upper()}"]
+        for stop in plan["not_this_day"]:
+            next_day, status = stop["next_open"]
+            sure = stop["facility"].get("closures_checked", True)
+            nxt = (f"{'next confirmed date' if sure else 'next open day under regular hours (holiday closures not checked)'} "
+                   f"{day_label(next_day)}, {times(status['hours'])}" if next_day else "no date in 2 months")
+            out += [f"- {', '.join(e['text'] or e['label'] for e in stop['items'])}: {stop['facility']['name']} "
+                    f"({stop['status']['reason']}); {nxt}"]
+        out += [""]
+    if plan["check_first"]:
+        out += ["NEEDS CHECKING (not in this trip)"]
+        out += [f"- {e['text'] or e['label']}: {e['why']}" for e in plan["check_first"]]
+        if rules.get("scope") == cp.SCOPE or any(e["type"] == "none" for e in plan["check_first"]):
+            out += [rules["fallback_contact"]]
+        out += [""]
+    if plan["home"]:
+        out += ["NO TRIP NEEDED"] + [f"- {e['text'] or e['label']}: {e['why']}" for e in plan["home"]] + [""]
+    out += ["Sources:"] + [f"- {s['title']}: {s['url']}" for s in rules["sources"].values()]
+    return "\n".join(out) + "\n"
+
+
+def checklist_file(texts, town, day_iso, *values):
+    """Offer the trip as a downloadable text file once every item is confirmed (verified towns only)."""
+    confirmed, missing = confirm_items(texts, values) if live_rows(texts) else ([], ["empty"])
+    try:
+        day = parse_day(day_iso)
+    except ValueError:
+        missing = ["past day"]
+    if missing:
+        return gr.update(visible=False, value=None)
+    if town in RULESETS:
+        rules = RULESETS[town]
+        plan = rl.build_plan(rules, confirmed, day, today())
+    else:
+        plan, rules = cp.build(town, RULES, confirmed, day, today())
+        if plan is None:
+            return gr.update(visible=False, value=None)
+    path = Path(tempfile.mkdtemp(prefix="dropday-")) / "dropday-trip.txt"
+    path.write_text(plan_text(plan, rules), encoding="utf-8")
+    return gr.update(visible=True, value=str(path))
+
+
+def refresh_plan(plan_now, texts, town, day_iso, *values):
+    """Re-plan after a town or day change, but only if a plan (or its prompt) is already showing."""
+    if plan_now and ('class="trip"' in plan_now or "needs-more" in plan_now):
+        return make_plan(texts, town, day_iso, *values) if live_rows(texts) else PLAN_PLACEHOLDER
+    return gr.update()
+
+
+def refresh_checklist(plan_now, texts, town, day_iso, *values):
+    if live_rows(texts) and plan_now and 'class="trip"' in plan_now:
+        return checklist_file(texts, town, day_iso, *values)
+    return gr.update(visible=False, value=None)
+
+
+def about_markdown():
+    n_train = len(ml.load_examples(ml.TRAIN_CSV)[0])
+    towns = []
+    for rules in RULESETS.values():
+        sources = "\n".join(f"- [{s['title']}]({s['url']}), last checked {s['last_checked']}"
+                            for s in rules["sources"].values())
+        flags = "\n".join(f"- **{f['topic']}:** {f['detail']}" for f in rules["verification_flags"])
+        towns.append(f"**{rules['town']['name']}, {rules['town']['county']}: official sources**\n{sources}\n\n"
+                     f"**Flagged for verification**\n{flags}")
+    town_text = "\n\n".join(towns)
+    shown = [name for name, c in pl.COUNTY_HHW["counties"].items() if pl.county_confirmed(c, today())]
+    planned = planned_counties()
+    planned_text = (f"In the other towns of {', '.join(planned)}, it plans county-level drop-off trips: only the items the "
+                    "county program's own page lists as accepted at its year-round site, with its published hours, marked "
+                    '"County level only". Those towns\' own rules aren\'t verified.\n' if planned else "")
+    info_only = [n for n in shown if n not in planned]
+    county_text = (f'For towns in {", ".join(info_only)}, it also shows the county\'s hazardous waste drop-off, marked '
+                   '"County level only". A county is shown only when its official page gave the accepted items and a '
+                   "place with a time that is still ahead.\n" if info_only else "")
+    photo_text = ("Photo suggestions are off. Two pilot photo models exist, but neither has passed the phone-photo "
+                  "test yet, so a photo only adds a row that you label yourself. Photos are read on this computer and "
+                  "deleted right away." if PHOTO_MODEL is None else
+                  "A photo suggests one of six categories for you to confirm, using a model that passed the "
+                  "phone-photo test. Photos are read on this computer and deleted right away.")
+    extra = sum(len(ml.load_examples(ml.ROOT / e["path"])[0]) for e in CONFIG["settings"].get("extra_training", []))
+    built = ("TF-IDF word features plus small pretrained word embeddings, with logistic regression, trained on "
+             f"{n_train} starter phrases written for this project and {extra:,} item names from Toronto's public "
+             "Waste Wizard list") if extra else (
+             f"TF-IDF features + logistic regression, trained on {n_train} synthetic starter phrases written for this project")
+    return f"""
+**How it works.** A small machine-learning model ({built}) suggests what each line is. You confirm or
+correct every suggestion. Only then does DropDay look up the official rule for that item in your town. The
+model never decides where anything goes.
+
+**When DropDay asks instead of guessing.** It leaves the answer blank and shows one-tap choices when
+the model's top score is below {POLICY['min_score']}, when its top two guesses are look-alike items that score
+close together (like paper vs. plastic bags, or a battery vs. the device it came out of), when one line
+names several items, when a spray can doesn't say what's inside, and always for words that could mean two
+things ("bags", "sacks", "notebook", "oil"). These cutoffs were chosen on validation data, not test data.
+Paint and batteries always get a follow-up question, because the type changes where they go.
+The model score ranks the model's guesses. It is not the chance that the guess is right.
+
+**Where DropDay plans trips.** Verified towns: {", ".join(r["town"]["name"] for r in RULESETS.values())}.
+{planned_text}For every other New Jersey town it shows the official directory instead: NJDEP's Recycle Coach page and
+county recycling coordinator ([NJDEP list]({pl.STATEWIDE["sources"]["njdep_coordinators"]["url"]})).
+{county_text}Town and ZIP lookup uses Census 2020 data; Census ZIP areas approximate USPS ZIP codes.
+
+{town_text}
+
+**Photos.** {photo_text}
+
+{"**Data credit.** Contains information licensed under the Open Government Licence – Toronto (Waste Wizard item names, used to train the item model)." + chr(10) + chr(10) if extra else ""}**Privacy.** DropDay never asks for your home address, only a town or ZIP code. It only shows public facility addresses.
+"""
+
+
+# ---------- look: a local wayfinding guide (warm paper, one deep green, road-sign type) ----------
+
+THEME = gr.themes.Base(
+    primary_hue="green",
+    neutral_hue="stone",
+    font=[gr.themes.GoogleFont("Public Sans"), "system-ui", "sans-serif"],
+).set(
+    body_background_fill="#F3F0E8",
+    body_background_fill_dark="#161915",
+    background_fill_primary="#FFFDF8",
+    background_fill_primary_dark="#1F231E",
+    background_fill_secondary="#FFFDF8",
+    background_fill_secondary_dark="#1F231E",
+    block_background_fill="transparent",
+    block_background_fill_dark="transparent",
+    block_border_width="0px",
+    block_padding="0px",
+    block_border_color="#D9D2C3",
+    block_border_color_dark="#3A4037",
+    border_color_primary="#D9D2C3",
+    border_color_primary_dark="#3A4037",
+    body_text_color="#20241E",
+    body_text_color_dark="#ECEBE4",
+    body_text_color_subdued="#565B51",
+    body_text_color_subdued_dark="#B3B6AB",
+    block_label_text_color="#20241E",
+    block_label_text_color_dark="#ECEBE4",
+    block_title_text_color="#20241E",
+    block_title_text_color_dark="#ECEBE4",
+    block_title_text_weight="700",
+    block_title_text_size="1rem",
+    block_info_text_size="0.92rem",
+    input_background_fill="#FFFFFF",
+    input_background_fill_dark="#121411",
+    input_border_width="1px",
+    input_border_color="#918775",       # 3.54:1 against the input fill
+    input_border_color_dark="#747C70",  # 4.29:1
+    input_border_color_hover="#918775",
+    input_border_color_hover_dark="#747C70",
+    input_border_color_focus="#1D5B3A",
+    input_border_color_focus_dark="#8FCFA8",
+    input_radius="8px",
+    input_text_size="1.02rem",
+    color_accent="#1D5B3A",
+    color_accent_soft="#E4EEE6",
+    color_accent_soft_dark="#233A2B",
+    checkbox_background_color_selected="#1D5B3A",
+    checkbox_background_color_selected_dark="#2E7A51",
+    checkbox_border_color_selected="#1D5B3A",
+    checkbox_border_color_selected_dark="#2E7A51",
+    checkbox_label_background_fill="#FFFDF8",
+    checkbox_label_background_fill_dark="#1F231E",
+    checkbox_label_border_color="#918775",
+    checkbox_label_border_color_dark="#747C70",
+    button_primary_background_fill="#1D5B3A",
+    button_primary_background_fill_dark="#2E7A51",
+    button_primary_background_fill_hover="#164A2F",
+    button_primary_background_fill_hover_dark="#276A46",
+    button_primary_border_color="#1D5B3A",
+    button_primary_border_color_dark="#2E7A51",
+    button_primary_text_color="#FFFFFF",
+    button_primary_text_color_dark="#FFFFFF",
+    button_secondary_background_fill="#FFFDF8",
+    button_secondary_background_fill_dark="#1F231E",
+    button_secondary_background_fill_hover="#ECE8DE",
+    button_secondary_background_fill_hover_dark="#2A2F28",
+    button_secondary_border_color="#918775",
+    button_secondary_border_color_dark="#747C70",
+    button_secondary_text_color="#20241E",
+    button_secondary_text_color_dark="#ECEBE4",
+    button_large_radius="10px",
+    button_large_text_weight="700",
+    button_large_text_size="1.05rem",
+    button_small_radius="8px",
+    button_small_text_weight="600",
+    button_small_text_size="0.95rem",
+    button_small_padding="0.55rem 0.9rem",
+    link_text_color="#1D5B3A",
+    link_text_color_dark="#8FCFA8",
+    link_text_color_hover="#164A2F",
+    link_text_color_hover_dark="#B5E2C6",
+    button_border_width="1px",
+    block_radius="12px",
+    block_shadow="none",
+    block_shadow_dark="none",
+    layout_gap="14px",
+)
+
+# Overpass is an open typeface drawn from US highway-sign lettering: it carries the headings, stop
+# numbers and the trip "guide sign". Public Sans (the US Web Design System face) carries everything else.
+# Open in light mode unless the address asks for a theme (?__theme=dark still works, and the browser checks use it).
+# Gradio reads ?__theme= when it starts, before this script could change it, so a missing value means one quick
+# reload with ?__theme=light. The CSS rule "body:not(.dark)" below covers Gradio's own dark page background.
+LIGHT_FIRST = ("<script>(function(){var u=new URL(window.location.href);"
+               "if(!u.searchParams.has('__theme')){u.searchParams.set('__theme','light');"
+               "window.location.replace(u.toString());}})();</script>")
+HEAD = (LIGHT_FIRST + '<link rel="preconnect" href="https://fonts.googleapis.com">'
+        '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
+        '<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@700;800&display=swap" rel="stylesheet">')
+
+CSS = """
+/* Light mode stays light on a computer set to dark: Gradio's page style paints the body from the system setting. */
+html:not(.dark) body:not(.dark) { background: var(--body-background-fill) !important; color: var(--body-text-color) !important; }
+:root { --dd-surface: #FFFDF8; --dd-border: #D9D2C3; --dd-line: #918775; --dd-green: #1D5B3A; --dd-green-text: #1D5B3A;
+        --dd-green-soft: #E4EEE6; --dd-amber-bg: #FBEFD5; --dd-amber-text: #6B4700; --dd-amber-border: #C99A3E;
+        --dd-off-bg: #ECE8E0; --dd-off-text: #4D5149; --dd-muted: #565B51; --dd-focus: #1D5B3A;
+        --dd-sign: #1D5B3A; --dd-sign-soft: #D4E6DA; --dd-ink: #20241E;
+        --dd-display: "Overpass", "Public Sans", system-ui, sans-serif; }
+.dark { --dd-surface: #1F231E; --dd-border: #3A4037; --dd-line: #747C70; --dd-green: #2E7A51; --dd-green-text: #8FCFA8;
+        --dd-green-soft: #233A2B; --dd-amber-bg: #3A2F17; --dd-amber-text: #F2D28B; --dd-amber-border: #9A7A33;
+        --dd-off-bg: #2B2E29; --dd-off-text: #C9CBC2; --dd-muted: #B3B6AB; --dd-focus: #8FCFA8;
+        --dd-sign: #1F5A3C; --dd-sign-soft: #CFE5D7; --dd-ink: #ECEBE4; }
+.gradio-container { max-width: 760px !important; margin: 0 auto !important; padding: 0 0 3rem !important; }
+.gradio-container .main { padding: 1rem 1.25rem !important; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.ic { width: 1.15em; height: 1.15em; flex: none; vertical-align: -.2em; }
+
+/* Masthead: the product name, what it does, and exactly where it is verified. */
+.mast { padding: 1.5rem 0 .25rem; }
+.mast-brand { display: flex; align-items: center; gap: .55rem; margin: 0; font-family: var(--dd-display);
+              font-weight: 800; font-size: 1.3rem; letter-spacing: .005em; line-height: 1; }
+.mast-brand svg { width: 34px; height: 34px; flex: none; }
+.mast h1 { font-family: var(--dd-display); font-weight: 800; font-size: clamp(1.75rem, 6.2vw, 2.5rem); line-height: 1.08;
+           letter-spacing: -.012em; margin: 1.1rem 0 .55rem; max-width: 19ch; }
+.mast-cov { margin: 0; color: var(--dd-muted); font-size: 1rem; line-height: 1.5; max-width: 58ch; }
+
+/* The four steps are a real sequence, so each gets a numbered marker shaped like a small sign. */
+.step { margin-top: 1.9rem; padding-top: 1.6rem; border-top: 1px solid var(--dd-border); }
+.step-h { display: flex; align-items: center; gap: .65rem; }
+.step-h h2 { font-family: var(--dd-display); font-weight: 700; font-size: 1.4rem; line-height: 1.15; margin: 0; }
+.step-n { display: grid; place-items: center; flex: none; width: 2rem; height: 2rem; border-radius: 7px;
+          background: var(--dd-sign); color: #fff; font: 800 1.05rem/1 var(--dd-display); padding-top: .12em;
+          box-shadow: inset 0 0 0 2px var(--dd-sign), inset 0 0 0 3.5px rgba(255, 255, 255, .88); }
+.step-sub { margin: .3rem 0 0; color: var(--dd-muted); }
+/* Gradio wraps neighbouring fields in a tinted "form" box and clips each block; neither suits a plain form. */
+.form { background: transparent !important; border: 0 !important; box-shadow: none !important; gap: 14px !important; overflow: visible !important; }
+.step .block { overflow: visible !important; }
+.step .info-text { margin: .1rem 0 .45rem; }
+/* Message slots take no room until they hold a message. */
+#items-error:not(:has(.field-error)), #review-line:not(:has(.review)), #compare-result:not(:has(.compare)),
+#notice:not(:has(p)) { display: none !important; }
+/* Gradio draws list boxes with a fainter edge than text boxes; use the same 3:1 edge on both. */
+.step .wrap:has(> .wrap-inner) { border-color: var(--input-border-color) !important; }
+.secondary-actions { gap: .6rem !important; }
+.secondary-actions button { min-height: 44px; }
+button.primary { min-height: 52px; }
+#town input { font-weight: 600; }
+/* The list arrow sits on top of the text box's right end: keep long town names clear of it. */
+.step .wrap-inner input { padding-right: 1.75rem !important; text-overflow: ellipsis; }
+
+/* Coverage and readiness notes: a labelled chip, then one plain sentence. */
+.cov { display: flex; flex-wrap: wrap; align-items: baseline; gap: .35rem .6rem; }
+.cov p { margin: 0; flex: 1 1 16rem; color: var(--dd-muted); font-size: .97rem; }
+.cov p strong { color: var(--dd-ink); }
+.chip { display: inline-flex; align-items: center; gap: .3rem; font-weight: 700; font-size: .86rem; line-height: 1.2;
+        padding: .22rem .65rem .22rem .45rem; border-radius: 999px; border: 1px solid transparent; white-space: nowrap; }
+.chip .ic { vertical-align: 0; }
+.chip-ok { background: var(--dd-green-soft); color: var(--dd-green-text); border-color: var(--dd-green); }
+.chip-dir { background: var(--dd-off-bg); color: var(--dd-off-text); border-color: var(--dd-line); }
+.chip-ask { background: var(--dd-amber-bg); color: var(--dd-amber-text); border-color: var(--dd-amber-border); }
+#photo-path, #about { border: 1px solid var(--dd-border) !important; border-radius: 10px !important;
+                       background: var(--dd-surface) !important; padding: .1rem .95rem !important; }
+#photo-path .label-wrap, #about .label-wrap { min-height: 48px; align-items: center; font-weight: 600; font-size: 1rem; }
+#about { margin-top: 2rem; }
+#photo-path .label-wrap span, #about .label-wrap span { text-align: left; }
+footer { display: none !important; }  /* Gradio's own footer; DropDay's is below */
+.foot { margin: 1.4rem 0 0; color: var(--dd-muted); font-size: .9rem; line-height: 1.5; max-width: 62ch; }
+.step-h, #plan .sign { scroll-margin-top: 1rem; }
+.step-h h2:focus, #plan .sign h2:focus { outline: none; }  /* focused by script after it appears; not a control */
+#photo-ready { padding: .2rem 0 .5rem; }
+.trip-where { margin: 0; }
+
+/* Step 3: one row per item, with its status beside it. The left edge shows the state. */
+.field-error { display: flex; gap: .5rem; align-items: flex-start; margin: 0; padding: .55rem .75rem; border-radius: 8px;
+               background: var(--dd-amber-bg); color: var(--dd-amber-text); border-left: 4px solid var(--dd-amber-border); }
+.field-error .ic { margin-top: .15em; }
+.review { display: flex; gap: .5rem; align-items: flex-start; margin: 0; padding: .6rem .8rem; border-radius: 8px; font-size: 1rem; }
+.review .ic { margin-top: .15em; }
+.review-ok { background: var(--dd-green-soft); color: var(--dd-ink); }
+.review-ok .ic { color: var(--dd-green-text); }
+.review-ask { background: var(--dd-amber-bg); color: var(--dd-amber-text); }
+#notice p { margin: 0; color: var(--dd-muted); }
+.item-row { border: 1px solid var(--dd-border) !important; border-left: 5px solid var(--dd-line) !important;
+            border-radius: 12px !important; background: var(--dd-surface) !important; animation: dd-in 160ms ease-out; }
+.item-row .item-row, .item-row .styler { border: 0 !important; background: transparent !important; animation: none; }
+.item-row:has(.tag-ask) { border-left-color: var(--dd-amber-border) !important; }
+.item-row:has(.status-ok) { border-left-color: var(--dd-green) !important; }
+.item-row .block { background: transparent !important; }
+.item-row .block:not(.item-hint) { padding: .3rem 1rem .55rem !important; }
+.block.item-hint, .prose.item-hint { padding: 0 !important; }
+.item-hint .html-container { padding: .85rem 1rem .3rem !important; }
+#plan .html-container { padding: 0 !important; }
+.item-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .3rem .75rem; }
+.item-name { font-weight: 700; font-size: 1.08rem; margin: 0; overflow-wrap: anywhere; }
+.item-note { margin: .3rem 0 0; color: var(--dd-muted); }
+.tag { display: inline-block; font-size: .84rem; font-weight: 700; padding: .14rem .6rem; border-radius: 999px;
+       border: 1px solid transparent; white-space: nowrap; }
+.status-ok { font-size: .9rem; font-weight: 700; color: var(--dd-green-text); white-space: nowrap; }
+.tag-ask { background: var(--dd-amber-bg); color: var(--dd-amber-text); border-color: var(--dd-amber-border); }
+.tag-off { background: var(--dd-off-bg); color: var(--dd-off-text); }
+button.row-remove { align-self: flex-end; width: auto !important; min-width: 0 !important; flex: none !important;
+                    min-height: 44px; margin: 0 .35rem .2rem 0; padding: .4rem .7rem !important; border: 0 !important;
+                    background: transparent !important; color: var(--dd-muted) !important; font-weight: 600;
+                    text-decoration: underline; text-underline-offset: 3px; }
+button.row-remove:hover { color: var(--dd-ink) !important; }
+.add-row { align-items: flex-end !important; gap: .6rem !important; }
+.add-row button { min-height: 46px; }
+
+/* One-tap choices: the radio options look and act like large buttons */
+.quick-pick .wrap { gap: .5rem !important; }
+.quick-pick label { border: 1.5px solid var(--dd-green) !important; border-radius: 999px !important;
+                    background: var(--dd-surface) !important; min-height: 44px; padding: .45rem 1rem !important;
+                    font-weight: 600; cursor: pointer; }
+.quick-pick label:has(input:checked), .quick-pick label.selected { background: var(--dd-green) !important; color: #fff !important; }
+.quick-pick label:has(input:checked) span, .quick-pick label.selected span { color: #fff !important; }
+.quick-pick label:has(input:focus-visible) { outline: 3px solid var(--dd-focus); outline-offset: 2px; }
+/* Choice confirmed: the fill and edge ease for 120 ms. Gradio's own 0.2 s "all" transition turned the
+   text white before the fill arrived and delayed the focus outline. The text color switches in one step
+   at the point where the fill keeps it readable (about 60 ms in when selecting, 20 ms when clearing),
+   so it never fades through a low-contrast midpoint. Focus stays instant. */
+.quick-pick label, .quick-pick label span {
+  transition: background-color 120ms ease-out, border-color 120ms ease-out, color 20ms steps(1, end) !important; }
+.quick-pick label:has(input:checked), .quick-pick label:has(input:checked) span {
+  transition: background-color 120ms ease-out, border-color 120ms ease-out, color 60ms steps(1, end) !important; }
+.quick-pick input { position: absolute; opacity: 0; }
+/* The follow-up question (paint type, battery type): plain radio rows with a clear selected state. */
+.detail-q label { border-radius: 8px !important; min-height: 44px; }
+.detail-q label:has(input:checked) { border-color: var(--dd-green) !important; background: var(--dd-green-soft) !important;
+                                     box-shadow: inset 0 0 0 1px var(--dd-green); }
+
+/* Step 4: the trip. A green guide sign on top says where, when and how much is placed. */
+.trip { background: var(--dd-surface); border: 1px solid var(--dd-border); border-radius: 14px; padding: .5rem .5rem .4rem; }
+.sign { background: var(--dd-sign); color: #fff; border-radius: 10px; padding: 1rem 1.15rem 1.1rem;
+        box-shadow: inset 0 0 0 3px var(--dd-sign), inset 0 0 0 5px rgba(255, 255, 255, .88); }
+.sign-ctx { display: flex; flex-wrap: wrap; gap: .2rem 1.1rem; }
+.sign .trip-where, .sign .trip-day { display: flex; align-items: center; gap: .35rem; margin: 0; font-size: .95rem;
+                                     font-weight: 700; color: var(--dd-sign-soft); }
+#plan .sign h2 { font-family: var(--dd-display); font-weight: 800; font-size: clamp(1.45rem, 5vw, 1.95rem); line-height: 1.12;
+                 margin: .55rem 0 .4rem; color: #fff; }
+.sign .when, .sign .coverage { font-size: 1.05rem; margin: .3rem 0 0; color: #fff; }
+.sign .when strong, .sign .coverage strong { color: #fff; }
+.meter { display: inline-flex; gap: 3px; margin-right: .55rem; vertical-align: .08em; }
+.meter i { width: 14px; height: 9px; border-radius: 2px; background: #fff; }
+.meter i.off { background: transparent; box-shadow: inset 0 0 0 1.5px rgba(255, 255, 255, .8); }
+.sign-dir { background: var(--dd-off-bg); color: var(--dd-ink);
+            box-shadow: inset 0 0 0 3px var(--dd-off-bg), inset 0 0 0 5px var(--dd-line); }
+#plan .sign-dir h2, .sign-dir .trip-where { color: var(--dd-ink); }
+.trip-head .visit-warn { margin: .6rem .15rem 0; }
+#plan .trip-head .meta { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 1.1rem; margin: .55rem .6rem 0; }
+.meta, .muted, .sources, .visit-label, .why, .kind, .schedule-notes, .fold-n { color: var(--dd-muted); }
+.meta { font-size: .9rem; }
+a.dd-jump { display: inline-block; padding: .3rem 0; font-weight: 700; white-space: nowrap; }
+#plan li a.dd-jump { display: inline; padding: 0; }  /* inside a sentence: keep the line spacing even */
+.placeholder { margin: 0; padding: 1.1rem; text-align: center; color: var(--dd-muted);
+               border: 1.5px dashed var(--dd-line); border-radius: 12px; }
+#plan p { display: block; }  /* Gradio's prose styles can make paragraphs inline */
+#plan p, #plan li, .item-note, .cov p, .cmp-lede, .cmp-intro { line-height: 1.5; }
+#plan .sign .when, #plan .sign .coverage { line-height: 1.4; }
+.trip > .fold { margin: 1rem .6rem 0; }
+#plan .sign p, #plan .cov p, #plan .directions { display: flex; }
+#plan .sign .when, #plan .sign .coverage { display: block; }
+#plan li { font-size: 1rem; }
+#plan .schedule-notes li { font-size: .88rem; }
+/* Stops are a route: numbered markers joined by a line. */
+.stops { margin: 1.3rem .6rem 0; }
+.stop { position: relative; display: grid; grid-template-columns: 2.3rem minmax(0, 1fr); column-gap: .9rem; padding-bottom: 1.6rem; }
+.stop::before { content: ""; position: absolute; left: calc(1.15rem - 1px); top: 2.5rem; bottom: .2rem; width: 2px;
+                background: var(--dd-green); opacity: .35; }
+.stop:last-child { padding-bottom: .6rem; }
+.stop:last-child::before { display: none; }
+.stop-mark { display: grid; place-items: center; width: 2.3rem; height: 2.3rem; border-radius: 50%; background: var(--dd-green);
+             color: #fff; font: 800 1.1rem/1 var(--dd-display); padding-top: .12em; }
+.stop-num { margin: 0; font-size: .9rem; font-weight: 700; color: var(--dd-green-text); }
+#plan .stop h3 { font-family: var(--dd-display); font-weight: 700; font-size: 1.3rem; line-height: 1.25; margin: .05rem 0 .5rem; }
+#plan .stop h4, #plan .fold h4 { font-size: .98rem; margin: 1rem 0 .3rem; }
+.visit-time { font-size: 1.12rem; font-weight: 700; margin: 0; }
+.visit-label { font-size: .9rem; margin: .1rem 0 0; }
+.visit-warn { font-size: .95rem; margin: .35rem 0 0; padding: .45rem .65rem; border-left: 4px solid var(--dd-amber-border);
+              background: var(--dd-amber-bg); color: var(--dd-amber-text); border-radius: 4px; }
+.schedule-notes { font-size: .88rem; margin: .3rem 0 0; padding-left: 1.1rem; }
+#plan ul.bring { list-style: none; margin: .1rem 0 0; padding: 0; }
+#plan ul.before { margin: .1rem 0 .4rem; padding-left: 1.15rem; }
+#plan li + li { margin-top: .45rem; }
+.tick { display: flex; align-items: flex-start; gap: .65rem; cursor: pointer; padding: .2rem 0; }
+.tick input { flex: none; display: grid; place-content: center; width: 1.35rem; height: 1.35rem; margin: .1rem 0 0;
+              appearance: none; -webkit-appearance: none; cursor: pointer; border: 1.5px solid var(--dd-line) !important;
+              border-radius: 5px !important; background: var(--input-background-fill) !important; box-shadow: none !important; }
+.tick input:checked { background: var(--dd-green) !important; border-color: var(--dd-green) !important; }
+.tick input:checked::after { content: ""; width: .7rem; height: .38rem; border-left: 2.5px solid #fff;
+                             border-bottom: 2.5px solid #fff; transform: translateY(-18%) rotate(-45deg); }
+.tick input:checked + span > strong { text-decoration: line-through; color: var(--dd-muted); }
+.bring .why { display: block; font-size: .9rem; }
+.before.unknown li { color: var(--dd-amber-text); }
+#plan .addr { margin: 0; overflow-wrap: anywhere; font-size: 1rem; }
+.directions { align-items: center; gap: .35rem; margin: .4rem 0 0; font-weight: 700; color: var(--dd-green-text); }
+/* Folded detail: rules for the stop (open at first) and official sources (closed at first). */
+.fold { margin-top: .9rem; border-top: 1px solid var(--dd-border); }
+.fold summary { display: flex; align-items: center; gap: .6rem; min-height: 44px; cursor: pointer; list-style: none; }
+.fold summary::-webkit-details-marker { display: none; }
+#plan .fold summary h4 { margin: 0; }
+.fold-n { font-size: .88rem; }
+.fold summary::after { content: ""; margin-left: auto; margin-right: .35rem; width: .55rem; height: .55rem; border-right: 2px solid var(--dd-muted);
+                       border-bottom: 2px solid var(--dd-muted); transform: translateY(-25%) rotate(45deg);
+                       transition: transform 160ms ease-out; }
+.fold[open] summary::after { transform: translateY(15%) rotate(225deg); }
+.fold[open] > :not(summary) { animation: dd-in 160ms ease-out; }
+.sources { font-size: .88rem; margin: 0 0 .7rem; overflow-wrap: anywhere; }
+/* What isn't on the trip sits apart from the stops, each kind in its own block. */
+.not-today, .check-first, .home, .directory { margin: 1rem .15rem 0; padding: .9rem .95rem .5rem; border-radius: 10px;
+                                              border: 1px solid var(--dd-border); }
+.not-today, .check-first { background: var(--dd-amber-bg); border-color: var(--dd-amber-border); color: var(--dd-amber-text); }
+.not-today a, .check-first a { color: var(--dd-amber-text) !important; }
+.check-first .kind, .check-first .fold-n, .check-first .sources { color: var(--dd-amber-text); }
+.check-first .fold { border-top-color: var(--dd-amber-border); }
+.check-first .fold summary::after { border-color: var(--dd-amber-text); }
+#plan .not-today h3, #plan .check-first h3, #plan .home h3, #plan .directory h3, .compare h3 {
+  display: flex; align-items: center; gap: .45rem; font-family: var(--dd-display); font-weight: 700; font-size: 1.15rem; margin: 0 0 .3rem; }
+.not-today ul, .check-first ul, .home ul, .directory ul { padding-left: 1.15rem; margin: .2rem 0 .5rem; }
+.check-first > p, .fix { margin: 0 0 .3rem; }
+/* County hazardous-waste block for directory-only towns: plainly marked as county level. */
+.county { background: var(--dd-surface); }
+.county > p { margin: 0 0 .5rem; }
+#plan .county h4 { font-family: var(--dd-display); font-size: 1rem; margin: .7rem 0 .15rem; }
+.cty-chip { display: block; width: fit-content; max-width: 100%; font-size: .82rem; font-weight: 700; letter-spacing: .02em; padding: .1rem .55rem;
+            border: 1px solid var(--dd-border); border-radius: 999px; color: var(--dd-muted); }
+.cty-small { font-size: .92rem; color: var(--dd-muted); }
+.cty-yes { font-weight: 700; color: var(--dd-green-text); }
+.cty-no, .cty-ask { font-weight: 700; color: var(--dd-amber-text); }
+.needs-more { background: var(--dd-surface); border: 1px solid var(--dd-amber-border); border-left: 5px solid var(--dd-amber-border);
+              border-radius: 10px; padding: .9rem 1.1rem; }
+#plan .needs-more h2 { display: flex; align-items: center; gap: .45rem; font-family: var(--dd-display); font-size: 1.25rem; margin: 0 0 .3rem; }
+.needs-more h2 .ic { color: var(--dd-amber-text); }
+.needs-more ul { padding-left: 1.15rem; margin: .4rem 0 0; }
+#plan a, .compare a { color: var(--link-text-color); text-underline-offset: 2px; }
+#plan li a, #plan p a { padding-left: 0 !important; padding-right: 0 !important; }  /* Gradio pads links in lists */
+
+/* Same pile, two towns */
+.compare-box { border: 1px solid var(--dd-border) !important; border-radius: 14px !important; background: var(--dd-surface) !important;
+               padding: .95rem 1rem 1rem !important; }
+.compare-box .compare-box { border: 0 !important; padding: 0 !important; }  /* Gradio repeats the class on an inner div */
+.compare-box .styler { background: transparent !important; border: 0 !important; gap: .7rem !important; }
+.compare-box button { border: 1px solid var(--dd-line) !important; border-radius: 10px !important; min-height: 46px; }
+.cmp-intro { display: flex; align-items: center; gap: .45rem; margin: 0; font-family: var(--dd-display);
+             font-weight: 700; font-size: 1.15rem; }
+.compare-box, .compare-box .styler { overflow: visible !important; }
+.cmp-lede { margin: 0; color: var(--dd-muted); }
+.cmp-grid { display: grid; grid-template-columns: 1fr 1fr; gap: .75rem; margin-top: .8rem; }
+.cmp-col { border: 1px solid var(--dd-border); border-top: 5px solid var(--dd-line); border-radius: 10px; padding: .75rem .85rem .3rem; min-width: 0; }
+.cmp-now { border-top-color: var(--dd-green); }
+.cmp-town { display: flex; flex-wrap: wrap; align-items: center; gap: .3rem .5rem; margin: 0; font-weight: 700; }
+.cmp-flag { font-size: .78rem; font-weight: 700; padding: .08rem .5rem; border-radius: 999px; background: var(--dd-green-soft); color: var(--dd-green-text); }
+.cmp-big { font: 800 1.75rem/1.1 var(--dd-display); margin: .4rem 0 0; }
+.cmp-placed { margin: .1rem 0 .55rem; }
+.cmp-col ul { list-style: none; padding: 0; margin: 0; }
+.cmp-col li { padding: .5rem 0; border-top: 1px solid var(--dd-border); font-size: .96rem; overflow-wrap: anywhere; }
+.cmp-col li span { display: block; font-size: .84rem; font-weight: 700; color: var(--dd-green-text); }
+.cmp-col li.cmp-ask span { color: var(--dd-amber-text); }
+.cmp-col li.cmp-ask { background: var(--dd-amber-bg); margin: 0 -.85rem; padding: .5rem .85rem; color: var(--dd-amber-text); }
+
+a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible, summary:focus-visible {
+  outline: 3px solid var(--dd-focus) !important; outline-offset: 2px; transition: none !important; }
+/* A list box shows one ring around the whole field, not a second one around the text inside it. */
+.step .wrap:has(> .wrap-inner input:focus-visible) { outline: 3px solid var(--dd-focus); outline-offset: 2px; }
+.step .wrap > .wrap-inner input:focus-visible { outline: none !important; }
+/* A primary action that is working shows a spinner in place; nothing moves. */
+.dd-busy { pointer-events: none; }
+.dd-busy::before { content: ""; display: inline-block; width: 1em; height: 1em; margin-right: .55em; vertical-align: -.15em;
+                   border: 2.5px solid currentColor; border-right-color: transparent; border-radius: 50%;
+                   animation: dd-spin 700ms linear infinite; }
+@keyframes dd-spin { to { transform: rotate(360deg); } }
+@keyframes dd-in { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+@keyframes dd-flash { from { box-shadow: 0 0 0 4px var(--dd-focus); } to { box-shadow: 0 0 0 4px transparent; } }
+.dd-flash { animation: dd-flash 900ms ease-out; border-radius: 10px; }
+/* A different town's plan arrived: one 160 ms settle on the summary (town, stops, items placed,
+   "need checking"). Its text is already final; only opacity and 4 px of movement change. */
+@keyframes dd-arrive { from { opacity: .55; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+#plan .trip-head.dd-arrive { animation: dd-arrive 160ms ease-out; }
+@media (prefers-reduced-motion: reduce) {
+  .quick-pick label, .quick-pick label span,
+  .quick-pick label:has(input:checked), .quick-pick label:has(input:checked) span { transition: none !important; }
+  #plan .trip-head.dd-arrive { animation: none; }
+  .item-row, .fold[open] > :not(summary), .dd-flash { animation: none; }
+  .fold summary::after { transition: none; }
+  .dd-busy::before { animation: none; border-right-color: currentColor; opacity: .6; }
+}
+@media (max-width: 560px) {
+  .gradio-container .main { padding: .75rem 1rem !important; }
+  .mast { padding-top: 1.1rem; }
+  .step { margin-top: 1.5rem; padding-top: 1.3rem; }
+  .stops { margin: 1.2rem .35rem 0; }
+  .stop { grid-template-columns: 2rem minmax(0, 1fr); column-gap: .7rem; }
+  .stop::before { left: calc(1rem - 1px); top: 2.2rem; }
+  .stop-mark { width: 2rem; height: 2rem; font-size: 1rem; }
+  .sign { padding: .9rem .95rem 1rem; }
+  .cmp-grid { grid-template-columns: 1fr; }
+}
+"""
+
+# One small script. It never changes what the app decides; it only helps people follow it:
+# - announces town, review and trip updates to screen readers through one polite live region;
+# - shows a spinner on a primary button from the click until its result is on the page;
+# - makes "Answer it" / "Change this item" / "Change day" links scroll to the control and focus it;
+# - keeps keyboard focus on the page after a row is removed;
+# - selects a list box's settled text on focus, click or first key, so typing searches the list;
+# - marks the trip summary when a plan for a *different* town arrives. Gradio patches the plan's HTML
+#   in place, which drops our data-dd-seen flag, so each update is checked once. The class is removed
+#   and styles flushed before re-adding, so a rapid second switch restarts the effect (latest plan wins).
+JS = """
+() => {
+  const calm = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const live = document.createElement('div');
+  live.id = 'dd-live'; live.className = 'sr-only';
+  live.setAttribute('role', 'status'); live.setAttribute('aria-live', 'polite');
+  document.body.appendChild(live);
+  const said = {};
+  const ROWS = ':not(.item-row) > .item-row[id]';  // Gradio nests a second div with the same id and class
+  let ready = false;
+  setTimeout(() => { ready = true; }, 1500);  // don't read the starting page aloud
+
+  // After a step appears (item rows), bring its heading into view and put focus there, so the next
+  // Tab continues from that step. Does nothing when there are no rows to look at.
+  window.ddGo = (selector) => {
+    const step = document.querySelector(selector);
+    if (!step || !step.querySelector(ROWS)) return;
+    const head = step.querySelector('.step-h'), title = head && head.querySelector('h2');
+    if (!head) return;
+    head.scrollIntoView({behavior: calm.matches ? 'auto' : 'smooth', block: 'start'});
+    if (title) { title.setAttribute('tabindex', '-1'); title.focus({preventScroll: true}); }
+  };
+
+  // Bring something that just changed into view and put focus on its heading.
+  window.ddShow = (selector) => {
+    const el = document.querySelector(selector);
+    if (!el) return;
+    el.scrollIntoView({behavior: calm.matches ? 'auto' : 'smooth', block: 'start'});
+    const title = el.querySelector('h2');
+    if (title) { title.setAttribute('tabindex', '-1'); title.focus({preventScroll: true}); }
+  };
+
+  window.ddBusy = (id, on) => {
+    const b = document.getElementById(id);
+    if (!b) return;
+    b.classList.toggle('dd-busy', on);
+    b.setAttribute('aria-busy', on ? 'true' : 'false');
+  };
+
+  // List boxes (town, visit day, "What it is") show their current choice as text. While that text is
+  // a settled choice (not something being typed), focusing, clicking or typing selects all of it first,
+  // so typing searches the list instead of landing in the middle of the old text.
+  const LIST = '.step .wrap-inner input';
+  const settled = new WeakSet();
+  const isList = (el) => !!(el && el.matches && el.matches(LIST));
+  const pickAll = (box) => { if (document.activeElement === box) box.select(); };
+  document.addEventListener('focusin', (e) => {
+    if (isList(e.target)) { settled.add(e.target); setTimeout(() => pickAll(e.target), 0); }
+  });
+  // The town box keeps DropDay's "ask, don't guess" rule: Enter on a typed name that still matches
+  // several towns (and no arrow-key choice) hands the typed text to the app, which asks which town is
+  // meant, instead of taking whichever town the list happens to show first.
+  let arrowed = false;
+  document.addEventListener('input', (e) => { if (isList(e.target)) { settled.delete(e.target); arrowed = false; } });
+  document.addEventListener('keydown', (e) => {
+    const box = e.target;
+    if (!isList(box)) return;
+    if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { arrowed = true; return; }
+    if (e.key === 'Enter' || e.key === 'Escape') {
+      if (e.key === 'Enter' && box.closest('#town') && !settled.has(box) && !arrowed) {
+        const options = [...document.querySelectorAll('ul[class*=option] li')].filter((li) => li.offsetParent !== null);
+        if (options.length > 1) { e.preventDefault(); e.stopPropagation(); box.blur(); }
+      }
+      arrowed = false;
+      settled.add(box);
+      return;
+    }
+    if (e.key.length === 1 && !e.ctrlKey && !e.metaKey && !e.altKey && settled.has(box)) box.select();
+  }, true);
+
+  document.addEventListener('click', (e) => {
+    if (isList(e.target) && settled.has(e.target)) pickAll(e.target);
+    const busy = e.target.closest('#suggest-btn, #plan-btn, #compare-btn, #add-typed-btn');
+    if (busy) { window.ddBusy(busy.id, true); setTimeout(() => window.ddBusy(busy.id, false), 8000); }
+
+    const jump = e.target.closest('a.dd-jump');
+    if (jump) {
+      const target = document.querySelector(jump.getAttribute('href'));
+      if (target) {
+        e.preventDefault();
+        target.scrollIntoView({behavior: calm.matches ? 'auto' : 'smooth', block: 'center'});
+        // Land on what still needs an answer: the one-tap choices, then an unanswered question, then the list.
+        const question = target.querySelector('.detail-q');
+        const field = target.querySelector('.quick-pick input')
+          || (question && !question.querySelector('input:checked') && question.querySelector('input'))
+          || target.querySelector('input:not([type=hidden]):not([disabled]), textarea, select, button');
+        if (field) field.focus({preventScroll: true});
+        target.classList.remove('dd-flash'); void target.offsetWidth; target.classList.add('dd-flash');
+      }
+    }
+
+    // A removed row leaves the page, and keyboard focus with it. Move focus to the row that took its
+    // place (its Remove button, so several can be removed in a row), or to the add box when none is left.
+    const remove = e.target.closest('button.row-remove');
+    if (remove) {
+      const at = [...document.querySelectorAll(ROWS)].indexOf(remove.closest(ROWS));
+      setTimeout(() => {
+        const lost = !document.activeElement || document.activeElement === document.body || !document.activeElement.isConnected;
+        if (!lost) return;
+        const rows = [...document.querySelectorAll(ROWS)];
+        const next = rows[Math.min(at, rows.length - 1)];
+        const field = next ? next.querySelector('button.row-remove') : document.querySelector('#add-box textarea, #add-box input');
+        if (field) field.focus();
+      }, 400);
+    }
+  });
+
+  let lastTown = null;
+  new MutationObserver(() => {
+    document.querySelectorAll('[data-dd-announce]').forEach((el) => {
+      if (el.offsetParent === null && !el.classList.contains('sr-only')) return;
+      const key = el.dataset.ddAnnounce, text = el.textContent.replace(/\\s+/g, ' ').trim();
+      if (said[key] === text) return;
+      said[key] = text;
+      if (ready) live.textContent = text;
+    });
+    const head = document.querySelector('#plan .trip-head');
+    if (!head || head.dataset.ddSeen) return;
+    head.dataset.ddSeen = '1';
+    const town = (head.querySelector('.trip-where')?.textContent || '').trim();
+    head.classList.remove('dd-arrive');
+    if (lastTown !== null && town !== lastTown) { void head.offsetWidth; head.classList.add('dd-arrive'); }
+    lastTown = town;
+  }).observe(document.body, {childList: true, subtree: true, characterData: true, attributes: true, attributeFilter: ['data-dd-seen']});
+}
+"""
+
+MARK = ('<svg viewBox="0 0 40 40" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="9" fill="var(--dd-sign)"/>'
+        '<rect x="4.5" y="4.5" width="31" height="31" rx="6" fill="none" stroke="#fff" stroke-opacity=".9" stroke-width="1.6"/>'
+        '<path d="M20 10v14m-6-5.5 6 6 6-6M12 30h16" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" '
+        'stroke-linejoin="round"/></svg>')
+
+
+def planned_counties():
+    """Counties where DropDay plans county-level hazardous waste trips today."""
+    return [name for name, c in pl.COUNTY_HHW["counties"].items() if cp.plannable(c, today())]
+
+
+def masthead():
+    towns = [r["town"]["name"] for r in RULESETS.values()]
+    verified = " and ".join(f"<strong>{esc(t)}</strong>" for t in towns)
+    counties = [c.replace(" County", "") for c in planned_counties()]
+    named = ", ".join(counties[:-1]) + (" and " if len(counties) > 1 else "") + counties[-1] if counties else ""
+    county_line = (f"In towns across {esc(named)} {'counties' if len(counties) > 1 else 'County'}, it also plans "
+                   "county-level drop-off trips for hazardous waste, from the county's own pages; those towns' own "
+                   "rules aren't verified. " if counties else "")
+    return (f'<header class="mast"><p class="mast-brand">{MARK}DropDay</p>'
+            "<h1>Turn a pile of stuff into one verified drop-off trip.</h1>"
+            f'<p class="mast-cov">Trip planning is verified for {verified}. {county_line}Every other New Jersey town gets the '
+            "official directory, and DropDay says so.</p></header>")
+
+
+def step_heading(n, title, sub=""):
+    return (f'<div class="step-h"><span class="step-n" aria-hidden="true">{n}</span><h2>'
+            f'<span class="sr-only">Step {n} of 4: </span>{title}</h2></div>'
+            + (f'<p class="step-sub">{sub}</p>' if sub else ""))
+
+
+def photo_readiness():
+    """Says plainly whether a photo will suggest anything. Suggestions stay off until a photo model has
+    passed the phone-photo test and been approved (see photo.load_enabled_model)."""
+    if PHOTO_MODEL is None:
+        return (f'<div class="cov"><span class="chip chip-dir">{icon("camera")}Photo suggestions: off</span>'
+                "<p>Two pilot photo models are still being tested on phone photos, so DropDay won't guess from a "
+                "picture yet. A photo adds a row that <strong>you label yourself</strong>. It's read on this "
+                "computer and deleted right away.</p></div>")
+    return (f'<div class="cov"><span class="chip chip-ok">{icon("camera")}Photo suggestions: on</span>'
+            "<p>A photo only suggests a category for you to confirm. It's read on this computer and deleted "
+            "right away.</p></div>")
+
+
+def town_choices():
+    """Every New Jersey town, verified ones first and marked."""
+    verified = [(f"{pl.label(g)} (verified)", g) for g in RULESETS]
+    others = sorted(((pl.label(g), g) for g in pl.TOWNS if g not in RULESETS), key=lambda c: c[0])
+    return verified + others
+
+
+def plain(**kwargs):
+    """An HTML block without Gradio's own frame or padding."""
+    return gr.HTML(container=False, padding=False, js_on_load=None, **kwargs)
+
+
+def busy_off(elem_id, go=""):
+    """Client-side only: stop the button's spinner and, if asked, bring the next step into view."""
+    then = f" window.ddGo && window.ddGo('{go}');" if go else ""
+    return f"() => {{ window.ddBusy && window.ddBusy('{elem_id}', false);{then} }}"
+
+
+with gr.Blocks(title="DropDay", analytics_enabled=False) as demo:
+    rows_state = gr.State([])
+    town_state = gr.State(CHESTERFIELD)
+    quiet = {"show_progress": "hidden"}  # the buttons show their own working state (see JS)
+
+    plain(value=masthead(), elem_id="masthead")
+
+    with gr.Column(elem_classes="step"):
+        plain(value=step_heading(1, "Where are you?"))
+        town_dd = gr.Dropdown(town_choices(), value=CHESTERFIELD, label="Town or ZIP code (New Jersey)",
+                              allow_custom_value=True, filterable=True, elem_id="town",
+                              info="Start typing a town, or type a 5-digit ZIP code and press Enter. No street address needed.")
+        town_html = plain(value=town_status(CHESTERFIELD), elem_id="town-note")
+        town_pick = gr.Radio([], label="Which town do you mean?", visible=False, elem_classes="quick-pick")
+
+    with gr.Column(elem_classes="step"):
+        plain(value=step_heading(2, "What are you getting rid of?"))
+        items_box = gr.Textbox(label="Your items", info="One item per line, in your own words.",
+                               lines=4, placeholder=EXAMPLE, elem_id="items")
+        items_err = plain(elem_id="items-error")
+        suggest_btn = gr.Button("Suggest items", variant="primary", elem_id="suggest-btn")
+        with gr.Row(elem_classes="secondary-actions"):
+            example_btn = gr.Button("Load the two-town example", size="sm", min_width=150)
+            add_btn = gr.Button("Pick items from a list instead", size="sm", min_width=150)
+        with gr.Accordion("Add an item from a photo (optional)", open=False, elem_id="photo-path"):
+            plain(value=photo_readiness(), elem_id="photo-ready")
+            photo_in = gr.Image(label="One item per photo", sources=["upload", "webcam"], type="filepath",
+                                height=220, elem_id="photo", buttons=[],
+                                placeholder="Drop a photo here or click to upload. On a phone you can use the camera.")
+
+    with gr.Column(visible=False, elem_classes="step", elem_id="review") as step2:
+        plain(value=step_heading(3, "Check each item",
+                                 "DropDay suggests what each one is. You confirm it before any rule is looked up."))
+        review_html = plain(elem_id="review-line")
+        status_md = gr.Markdown(elem_id="notice")
+        groups, hints, dropdowns, radios, quicks, removes = [], [], [], [], [], []
+        for i in range(MAX_ITEMS):
+            with gr.Group(visible=False, elem_classes="item-row", elem_id=f"row-{i}") as group:
+                hint = gr.HTML(elem_classes="item-hint", js_on_load=None)
+                quick = gr.Radio([], label="Which one is it?", visible=False, elem_classes="quick-pick")
+                dropdown = gr.Dropdown(ITEM_CHOICES, value=None, label="What it is", interactive=True)
+                radio = gr.Radio([], label="Follow-up question", visible=False, elem_classes="detail-q")
+                remove = gr.Button("Remove this item", size="sm", elem_classes="row-remove")
+            groups.append(group)
+            hints.append(hint)
+            dropdowns.append(dropdown)
+            radios.append(radio)
+            quicks.append(quick)
+            removes.append(remove)
+        with gr.Row(elem_classes="add-row"):
+            add_box = gr.Textbox(label="Add another item", placeholder="for example: old towels", max_lines=1,
+                                 scale=4, elem_id="add-box")
+            add_typed_btn = gr.Button("Add", scale=1, min_width=90, elem_id="add-typed-btn")
+
+    with gr.Column(visible=False, elem_classes="step", elem_id="trip-step") as step3:
+        plain(value=step_heading(4, "Pick a day and get your plan"))
+        day_dd = gr.Dropdown(day_choices(), value="", label="Visit day", elem_id="day",
+                             info="Pick a day to check published closures and set-day items. Change it any time to compare.")
+        plan_btn = gr.Button("Make my trip plan", variant="primary", visible=False, elem_id="plan-btn")
+        plan_html = gr.HTML(PLAN_PLACEHOLDER, elem_id="plan", js_on_load=None)
+        with gr.Group(visible=False, elem_classes="compare-box", elem_id="compare") as compare_box:
+            plain(value=f'<p class="cmp-intro">{icon("swap")}Same pile, two towns</p>')
+            compare_btn = gr.Button("Compare", elem_id="compare-btn")
+            compare_html = plain(elem_id="compare-result")
+            switch_btn = gr.Button("Show the full plan", size="sm", visible=False)
+        download_btn = gr.DownloadButton("Download trip checklist", visible=False, size="sm")
+
+    with gr.Accordion("How DropDay works, sources, and what still needs checking", open=False, elem_id="about"):
+        gr.Markdown(about_markdown())
+    plain(value='<p class="foot">DropDay uses town and public facility addresses only and never asks for your home '
+                "address. Rules and hours can change, so check the official sources before you go. Built for Arbiter "
+                "Hacks V1 with Python, scikit-learn and Gradio.</p>")
+
+    row_outputs = ([rows_state, status_md, plan_html] + groups + hints + dropdowns + radios + quicks
+                   + [step2, step3, download_btn, plan_btn])
+    plan_inputs = [rows_state, town_state, day_dd] + dropdowns + radios
+    extras = [download_btn, compare_box, compare_btn, compare_html, switch_btn]
+    shown = [plan_html] + plan_inputs
+    edit_outputs = [review_html, plan_html] + extras
+
+    def edited(event):
+        """After any change to the rows: refresh the review line and a plan that is showing."""
+        return event.then(after_edit, shown, edit_outputs, **quiet)
+
+    edited(suggest_btn.click(items_feedback, items_box, items_err, **quiet
+                             ).then(suggest_items, items_box, row_outputs, **quiet)
+           ).then(None, None, None, js=busy_off("suggest-btn", go="#review"))
+    to_review = "() => { window.ddGo && window.ddGo('#review'); }"
+    edited(example_btn.click(load_example, None, [items_box, day_dd], **quiet
+                             ).then(lambda: "", None, items_err, **quiet
+                                    ).then(suggest_example, None, row_outputs, **quiet)).then(None, None, None, js=to_review)
+    edited(add_btn.click(add_item, rows_state, row_outputs, **quiet)).then(None, None, None, js=to_review)
+    for trigger in (add_typed_btn.click, add_box.submit):
+        edited(trigger(add_typed, [add_box, rows_state], row_outputs + [add_box], **quiet)
+               ).then(None, None, None, js=busy_off("add-typed-btn"))
+    # input = user-driven only (upload, camera capture, clear); clearing the box ourselves does not re-fire it
+    # The photo box shows Gradio's own "working" overlay while the picture is read.
+    edited(photo_in.input(add_photo, [photo_in, rows_state], row_outputs + [photo_in],
+                          show_progress="full", show_progress_on=[photo_in])
+           ).then(None, None, None, js="() => { window.ddGo && window.ddGo('#review'); }")
+    for i, (group, dropdown, radio, hint, quick, remove) in enumerate(zip(groups, dropdowns, radios, hints, quicks, removes)):
+        edited(dropdown.input(lambda item, texts, i=i: (detail_update(item), chosen_hint(texts, i, item, None),
+                                                        gr.update(value=None)),
+                              [dropdown, rows_state], [radio, hint, quick], **quiet))
+        edited(quick.input(lambda item, texts, i=i: (gr.update(value=item), detail_update(item),
+                                                     chosen_hint(texts, i, item, None)),
+                           [quick, rows_state], [dropdown, radio, hint], **quiet))
+        edited(radio.input(lambda detail, item, texts, i=i: chosen_hint(texts, i, item, detail),
+                           [radio, dropdown, rows_state], hint, **quiet))
+        edited(remove.click(lambda texts, i=i: remove_row(i, texts), rows_state,
+                            [rows_state, group, hint, dropdown, radio, quick, plan_btn, status_md], **quiet))
+
+    plan_btn.click(make_plan, plan_inputs, plan_html, **quiet
+                   ).then(after_plan, shown, extras, **quiet).then(None, None, None, js=busy_off("plan-btn"))
+    compare_btn.click(show_compare, plan_inputs, [compare_html, switch_btn, compare_btn], **quiet
+                      ).then(None, None, None, js=busy_off("compare-btn"))
+    # Changing the town or the day re-plans an existing trip, so the same items can be compared:
+    # same pile of stuff, two towns (or two days), two different plans.
+    town_outputs = [town_state, town_html, town_pick]
+    # always_last: a town or day entered while the previous one is still planning runs next, instead of
+    # being dropped (Gradio's default), so the plan always matches the latest town in the box.
+    latest = {"trigger_mode": "always_last", **quiet}
+    changes = [town_dd.input(on_town, town_dd, town_outputs + [town_dd], **latest),
+               town_pick.input(choose_town, town_pick, town_outputs, **latest
+                               ).then(lambda geoid: gr.update(value=geoid), town_state, town_dd, **quiet),
+               day_dd.input(lambda: None, None, None, **latest),
+               switch_btn.click(switch_town, town_state, town_outputs + [town_dd], **latest)]
+    refreshed = [change.then(refresh_all, shown, [plan_html] + extras, **quiet) for change in changes]
+    # "Show the other town's full plan" is pressed below the plan, so bring the new plan into view.
+    refreshed[-1].then(None, None, None, js="() => { window.ddShow && window.ddShow('#plan .sign'); }")
+    demo.load(lambda: gr.update(choices=day_choices()), None, day_dd)  # keep the day list current
+
+
+if __name__ == "__main__":
+    demo.launch(theme=THEME, css=CSS, js=JS, head=HEAD, favicon_path=str(Path(__file__).parent / "assets" / "dropday-mark.svg"))

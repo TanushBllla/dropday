@@ -1,0 +1,21 @@
+07:05:31 === v6 run ===
+07:05:35 [tests:v3_before] exit 0: Ran 115 tests in 3.062s | OK
+07:05:37 [R0] v3 CV top choice 0.8193 (saved 0.8193)
+07:05:39 [frame] 558 phrases (v3 441, v4 batch 61, v5 batch 40, v6 batch 16), 467 families
+07:05:41 [W0_v3_shipped] acc 0.755 cov 0.609 wrong 27.0 unsup->sup top 48.0 pre 14.0 dev clarify 0.604 suite fixed 16/43 safe 32/43
+07:05:42 [W1_v5_candidate] acc 0.789 cov 0.608 wrong 20.3 unsup->sup top 33.0 pre 7.7 dev clarify 0.911 suite fixed 29/43 safe 38/43
+07:05:42 [W2_v5cand+close0.4] acc 0.789 cov 0.569 wrong 15.3 unsup->sup top 33.0 pre 6.3 dev clarify 0.915 suite fixed 31/43 safe 42/43
+07:05:43 [W3_v5cand+close0.5] acc 0.789 cov 0.521 wrong 11.7 unsup->sup top 33.0 pre 5.3 dev clarify 0.922 suite fixed 30/43 safe 42/43
+07:05:43 [W4_v5cand+close0.6] acc 0.789 cov 0.486 wrong 10.3 unsup->sup top 33.0 pre 5.0 dev clarify 0.926 suite fixed 29/43 safe 42/43
+07:05:44 [W5_v6batch+close0.5] acc 0.790 cov 0.514 wrong 10.3 unsup->sup top 30.0 pre 4.0 dev clarify 0.919 suite fixed 30/43 safe 42/43
+07:05:44 [W6_v6batch+close0.6] acc 0.790 cov 0.481 wrong 9.0 unsup->sup top 30.0 pre 4.0 dev clarify 0.922 suite fixed 29/43 safe 42/43
+07:05:44 [W7_v3data+fixes+close0.5] acc 0.755 cov 0.548 wrong 20.0 unsup->sup top 48.0 pre 10.3 dev clarify 0.822 suite fixed 21/43 safe 38/43
+07:05:44 [eligible] W1_v5_candidate: NO - dev suite lines became unsafe: an old wine cooler fridge; used ziplock sandwich baggies; an empty cereal box
+07:05:44 [eligible] W2_v5cand+close0.4: yes
+07:05:44 [eligible] W3_v5cand+close0.5: NO - coverage 52.1% < v3 60.9% - 5
+07:05:44 [eligible] W4_v5cand+close0.6: NO - coverage 48.6% < v3 60.9% - 5
+07:05:44 [eligible] W5_v6batch+close0.5: NO - coverage 51.4% < v3 60.9% - 5
+07:05:44 [eligible] W6_v6batch+close0.6: NO - coverage 48.1% < v3 60.9% - 5
+07:05:44 [eligible] W7_v3data+fixes+close0.5: NO - coverage 54.8% < v3 60.9% - 5
+07:05:44 [freeze] FROZEN W2_v5cand+close0.4 at 2026-11-09T07:05:44 (542 phrases). v6 not read yet.
+07:05:45 [gate] {'G1 improvement on fresh v6': True, 'G2 zero newly risky outcomes': False, 'G3 coverage within 5 points': False, 'G4 demo unchanged': True} -> keep v3 (gate failed: G2 zero newly risky outcomes, G3 coverage within 5 points)

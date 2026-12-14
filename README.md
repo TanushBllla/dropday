@@ -1,0 +1,405 @@
+# DropDay
+
+DropDay turns a messy list of household items into one verified drop-off trip in New Jersey.
+You enter a town or ZIP code (never a street address) and type items in your own words
+("a dead Chromebook"). A small machine-learning model suggests what each one is, and you confirm
+or correct it. Then DropDay uses official township and county rules to group your items by facility.
+For each stop it shows the visit time, what to bring, eligibility, the address with a directions
+link, and its sources.
+
+**Coverage, three levels (as of 2026-12-14):**
+
+| Level | Where | What you get |
+|---|---|---|
+| **Verified town** | Chesterfield Township (Burlington County), Old Bridge Township (Middlesex County) | A full trip: every item, town and county stops, hours, closures, visit-day check |
+| **County level only** | The other 149 towns in Burlington, Monmouth, Ocean and Sussex counties | A trip for the **hazardous waste items** the county's year-round site lists as accepted, with hours, published closures and a visit-day check. Everything else goes to "Needs checking" |
+| **Directory only** | Every other NJ town | Official links (NJDEP Recycle Coach, county coordinator). In Camden and Morris it also shows the county's hazardous waste program, marked "County level only" |
+
+A town is never shown as verified unless its own rules file exists. County-level trips are built by
+`county_plan.py` from `data/nj/county_hhw.json` with the same planner as the verified towns. An item
+reaches a county stop only when the county's page lists it as accepted at that site; items the page
+refuses, doesn't mention, or takes only at one-day events stay out of the trip. Monmouth, Ocean and
+Sussex haven't published holiday hours on the pages DropDay read, so a federal holiday shows "holiday
+hours not published" instead of "open".
+
+The app opens in **light mode** (it adds `?__theme=light`); use `?__theme=dark` for dark mode.
+
+**County layer (added 2026-11-21, narrowed 2026-11-22).** `data/nj/county_hhw.json` has what each of
+the 21 counties' official hazardous waste pages said. The app shows a county only when it is
+**confirmed** (`places.county_confirmed`): the page gave an accepted-items list and a place with a
+time that is still ahead, meaning a year-round site with published hours or a dated event.
+- **Shown (6):** Burlington, Monmouth and Morris (year-round hazardous waste sites; Morris by
+  appointment), Camden (dated events Mar 20, Apr 17, May 15 and Jun 5, 2027), and Ocean and Sussex
+  (year-round county recycling centers that take some of these items; their hazardous waste events
+  have no 2027 date yet, and the block says so).
+- **Not shown (15):** their 2026 events had finished and no 2027 date was posted. All 15 were looked
+  at again on Nov 22, 2026. Towns there get the official directory only. The entries stay in the file
+  so a county appears by itself once a date is added.
+
+An item a confirmed county's page doesn't mention is shown as "doesn't say", never as accepted. A
+county drops off by itself after its last date (Camden after Jun 5, 2027). Re-check the county pages
+in early 2027, when most post new schedules.
+
+> **Same pile of stuff. Two NJ towns. Two different plans.** On Sat, Dec 12, the example list is
+> 2 stops in Chesterfield and 1 stop in Old Bridge. See [DEMO.md](DEMO.md).
+
+Built for Arbiter Hacks V1, Theme Track: Rethinking Waste.
+
+**The waste problem (draft Theme Track paragraph).** In Chesterfield, a "simple" cleanout is
+split across two places with different rules and hours. The township drop-off site takes
+electronics, plastic bags and textiles. The county hazardous waste facility in Florence takes
+oil-based paint, motor oil and chemicals. When people can't quickly work out where something
+goes, it ends up in the trash or the wrong recycling cart. Plastic bags in a cart, for example,
+mean the cart isn't collected. DropDay's goal is to get more items to the right place in one
+trip. Success is measured by how often people pick the correct facility and a correct shared
+opening time, and how long that takes, compared with using the official pages alone.
+See [VOLUNTEER-PROTOCOL.md](VOLUNTEER-PROTOCOL.md). It has not been run yet.
+For context: Chesterfield recycled 1,035,750 pounds of paper, cardboard, bottles and cans in 2025
+(Chesterfield 2026-27 Recycling Brochure). Submission notes are in [SUBMISSION.md](SUBMISSION.md).
+
+---
+
+## Run it on your Mac
+
+You need **Python 3.10 or newer**. The `python3` that ships with macOS is 3.9, which is too old for Gradio.
+
+1. Open **Terminal** and check for a newer Python:
+
+   ```bash
+   python3.12 --version
+   ```
+
+   If that says "command not found", install it with [Homebrew](https://brew.sh):
+
+   ```bash
+   brew install python@3.12
+   ```
+
+2. Go to this folder:
+
+   ```bash
+   cd ~/Documents/Codex/2026-10-31/gic-x20/outputs/DropDay
+   ```
+
+3. Create a virtual environment (a private Python just for this project) and turn it on:
+
+   ```bash
+   python3.12 -m venv .venv
+   ```
+
+   ```bash
+   source .venv/bin/activate
+   ```
+
+4. Install the two libraries DropDay uses:
+
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+5. Start the app:
+
+   ```bash
+   python app.py
+   ```
+
+   Open **http://127.0.0.1:7860** in your browser. Press `Ctrl+C` in Terminal to stop it.
+
+Next time, you only need steps 2, `source .venv/bin/activate`, and 5.
+
+### Try it
+
+The page has four steps: where you are, what you have, check each item, pick a day and get your plan.
+The town box starts on **Chesterfield Township**.
+
+1. Press **Load the two-town example**. It fills in "a dead Chromebook / the plastic bags my groceries
+   came in / half a can of paint", suggests each item, and sets the visit day to Old Bridge's next
+   published paint day. Each item gets a tag: **Matched**, **Needs one detail**, **Needs clarification**
+   or **Not covered yet**. The line above the rows counts how many are ready.
+2. Press **Make my trip plan** right away. DropDay says "Almost there" and lists what's missing.
+   **Answer it** takes you to the row. Pick **Oil-based** and the plan appears.
+3. The green sign at the top shows the town, the day, the number of stops and how many items are
+   placed. Each stop then shows the visit time, tick boxes for what to bring, the rules for that stop,
+   the address with directions, and its official sources (folded until you open them).
+4. Press **Compare with Old Bridge Township** under the plan. The same items and answers are shown
+   under both towns' rules, side by side. **Show Old Bridge Township's full plan** switches town.
+5. In step 3, type `bags` in **Add another item** and press Enter. DropDay doesn't guess: it shows
+   one-tap buttons ("Plastic bags" / "Cardboard or paper"), because those go to different places.
+   **Remove this item** takes a row off. The plan updates after either change.
+6. **Download trip checklist** saves a plain-text version for the drop-off site.
+7. Change the **Visit day** in step 4 (for example a normal Saturday, then a Saturday when the
+   township site has a published closure). Same items, two days, two different plans.
+8. In the town box, start typing a town and pick it from the list, or type a ZIP code and press Enter.
+   Try **08060** (a ZIP split across towns) or **Lawrence** (two towns share the name) to see DropDay
+   ask which one you mean, and **08648** for a *Directory only* town.
+
+You can also skip typing: press **Pick items from a list instead** and choose each item yourself.
+Pressing **Suggest items** again starts the list over, so use **Add another item** to keep your answers.
+
+## Train, evaluate and test
+
+```bash
+python train.py
+```
+
+```bash
+python evaluate.py
+```
+
+```bash
+python -m unittest -v
+```
+
+With the app running in another Terminal tab, this checks the page itself in headless Chrome
+(it needs Google Chrome installed):
+
+```bash
+python scripts/check_ui_flow.py /tmp/dropday-shots mobile light
+```
+
+- **`train.py`** compares candidate model settings and picks the "when to pre-fill" rule, using
+  grouped cross-validation on `data/train.csv` only. It saves the choice to `model_config.json`
+  and a report to `results/model_selection.md`. It takes about 10 seconds.
+- **`evaluate.py`** scores the keyword baseline, the original model and the new model on the same
+  test files. It shows separately what training and the app safeguards each changed, and applies
+  a ship-or-revert rule written before it was first run. The report goes to `results/evaluation.md`.
+- **`results/MODEL_REPORT.md`** is the plain-English version: what the model learned from, what
+  improved, what still fails, and what the numbers do and don't prove.
+- **`scripts/check_ui_flow.py`** runs the whole journey in a real browser at phone or desktop width,
+  in light or dark mode: empty input, suggestions, answering, removing and adding rows, the visit day,
+  the two-town comparison, a directory-only town, keyboard focus and screen-reader announcements.
+  It saves a screenshot at each stage and exits with an error if any check fails.
+
+The app itself re-fits the model from `data/train.csv` with the settings in `model_config.json`
+when it starts. That takes under a second and gives the same model every time.
+
+---
+
+## How it works
+
+| File | Job |
+|---|---|
+| `model.py` | The text classifier, the "ask instead of guess" checks, and the keyword baseline. It **only** says what an item is. |
+| `rules.py` | Looks up verified rules for **confirmed** items, checks a visit day, picks the fewest stops, finds shared opening windows. |
+| `places.py` | Finds a New Jersey town from a town name or ZIP code, and asks when it's ambiguous. No street addresses. |
+| `app.py` | The Gradio page: town → items → check each item → visit day and trip plan, plus the two-town comparison. |
+| `assets/dropday-mark.svg` | The small sign icon shown in the browser tab. |
+| `train.py` | Chooses model settings and the pre-fill rule with grouped cross-validation. |
+| `evaluate.py` | Reproducible comparison on fixed benchmarks. |
+| `model_config.json` | The shipped model's settings and pre-fill rule: v8 since 2026-11-21 (copied from `experiments/v8/candidate/`). |
+| `data/rules.json`, `data/rules_old_bridge.json` | One rules file per verified town: every facility, hour, closure, event date and rule, with its official source link and last-checked date. |
+| `data/nj/county_hhw.json` | What each county's official household hazardous waste page said (checked 2026-11-21; Monmouth, Ocean, Sussex and Somerset 2026-11-22). The app shows only confirmed counties. County level only. |
+| `data/nj/` | `towns.csv` and `zip_towns.csv` (565 NJ towns, 598 ZIP areas, from Census 2020 files) and `statewide.json` (all 21 counties' official directory links, and which towns are verified). |
+| `scripts/build_nj_lookup.py` | Rebuilds `towns.csv` and `zip_towns.csv` from the Census files. |
+| `scripts/check_ui_flow.py` | Browser check of the whole page (see above). `scripts/check_ui_motion.py` is the older motion-only check. |
+| `scripts/capture_demo_fallback.py` | Retakes the dated demo pictures for Sat, Dec 12. It saves nothing unless the page shows the demo's numbers. `scripts/headless.py` is the small Chrome driver it uses. |
+| `data/train.csv` | 441 labeled synthetic starter phrases (the `origin` column says which batch: v1, v2 or v3). |
+| `data/holdout_v3.csv`, `data/holdout_clarify_v3.csv` | The current fresh test set, hash-locked before v3 training. |
+| `data/holdout_v2.csv`, `data/test.csv` and the clarify files | Earlier test sets. Kept unchanged and now used as regression checks. |
+| `baseline/v1-2026-11-08/`, `baseline/v2-2026-11-08/`, `baseline/v3-2026-11-09/` | Frozen copies of earlier versions, for fair comparison and rollback (v3 was shipped until 2026-11-21). |
+| `experiments/v4/` | The v4 overnight experiment: staged batch, dev clarify lines, `run_v4.py`, per-configuration checkpoints, logs and the frozen (unshipped) candidate. |
+| `SUBMISSION.md` | Arbiter rules checklist, a draft Devpost write-up, and notes on past winners. |
+| `tests/` | `unittest` tests for the model, rules, opening windows, app flow and locked files. |
+| `VOLUNTEER-PROTOCOL.md`, `volunteer/` | How to collect real phrases and time trip planning, plus blank templates. |
+| `docs/screenshots/` | Before and after screenshots. `ui-2026-11-11/` is the current look (phone and desktop, light and dark). `county-2026-11-21/` and `county-2026-11-22/` show the county block. `demo-fallback-2026-11-22/` is the dated set to show if you record after Dec 12. `v4-checklist/` has the trip-checklist pass; `v5-two-towns/` has the second town, the town pickers and a directory-only page. |
+| `docs/NJ-EXPANSION-SCOPE.md` | Research and scope for New Jersey expansion: all-21-county fallback audit, Middlesex vs. Mercer, demo towns. |
+
+**The model.** A scikit-learn pipeline: TF-IDF features (word 1–2 grams plus character 2–4 grams,
+so typos like "chromebok" still match) feeding logistic regression (C=10). It outputs one of 11 labels:
+
+laptop · electronics · plastic_bags · paint · battery · motor_oil · household_chemicals ·
+textiles · yard_waste · cardboard_paper · not_supported
+
+The item list also has **Aerosol or spray can** (added 2026-11-09 from official pages). The model
+can't suggest it yet, because it has no training phrases for it, but anyone can pick it from the list,
+and a spray-can photo offers it.
+
+**When DropDay asks instead of guessing,** it leaves the answer blank and shows **one-tap
+buttons** with the likely answers:
+
+- **Low score:** the top score is below 0.4.
+- **Close call:** the top guess leads the second by less than 0.3.
+- **Look-alikes:** the top two guesses are a look-alike pair within 0.75. The pairs are plastic
+  bags ↔ paper, laptop ↔ paper notebooks, paint ↔ paint chemicals, and motor oil ↔ cooking oil
+  (not supported).
+- **Ambiguous words:** a line that's only an ambiguous word (**bags**, **sacks**, **notebook**, **oil**).
+
+Paint and batteries always ask for their type. Anything marked "Something else" or still unclear
+is listed under **Needs checking**, never in the trip.
+
+The cutoffs came from validation on the training data, never from a test set. The app shows a
+"model score", which ranks the model's guesses. It is **not** the chance that a guess is right.
+
+**Finding the town.** `places.py` matches a town name ("old bridge", "Chesterfield Twp") or a
+5-digit ZIP code. A ZIP picks one town only when that town holds at least 95% of the ZIP area's land;
+otherwise DropDay lists the towns (largest share first) and asks. Repeated names like "Lawrence" ask
+for the county. The app always shows which town it picked.
+
+**The rules.** After you confirm an item, `rules.py` looks it up in the chosen town's rules file. Each rule
+is one of four kinds:
+
+- `facility`: add it to a stop.
+- `home`: no trip needed, for example alkaline batteries in the trash or cardboard in the curbside cart.
+- `verify`: the official sources are unclear, so DropDay tells you who to call.
+- `none`: not supported, so DropDay shows the county recycling contact.
+
+**Opening windows.** For two or more stops, DropDay intersects their regular weekly hours.
+If the stops never overlap, it says so and lists each stop's hours separately.
+
+**Visit days and dated events.** With a visit day picked, DropDay checks each stop's published hours,
+closures and holidays, plus dated rules: one-day county events (Middlesex's Nov 15 drop-off day) and
+items taken only on set days (Old Bridge paint on the 2nd Saturday). When an item has more than one
+verified place, it picks the combination with the fewest stops open that day. Past events and
+holidays with no published hours are never shown as confirmed.
+
+## Shipped model: v8 (since 2026-11-21)
+
+The app now uses **v8**: the same TF-IDF features plus small pretrained word embeddings
+(potion-base-8M, MIT license, about 30 MB, downloaded on first run), trained on DropDay's 441 phrases and
+1,809 labeled item names from Toronto's public Waste Wizard list. It asks more often: look-alike items
+(a battery vs. the device it came from), lines naming several items, and spray cans that don't say what's
+inside all get one-tap choices.
+
+| | v3 | v8 |
+|---|---|---|
+| 239 Brisbane item names (scored once, never trained on): top choice right | 58% | 95% |
+| Brisbane: wrong pre-fills | 22 | 3 |
+| My older phrase sets (396): top choice right | 337 | 354 |
+| My older phrase sets: wrong pre-fills | 9 | 4 |
+
+**It shipped although it failed two of my pre-set checks**, which I'm stating plainly:
+- **G1:** it got 46 of the 49 covered Brisbane items right; the check needed 47.
+- **G4:** it pre-fills less often (257 vs 296 of 396 lines, past the 5-point limit), and 3 lines that v3
+  asked about are now wrong pre-fills: "used AAAs from the game controllers" → electronics,
+  "a pill bottle full of hearing aid cells" → not supported, "a wheelbarrow of hydrangea cuttings" → not supported.
+
+It shipped because it's far better on wording that DropDay's author didn't write, which is what real
+users type, and because the user still confirms every item before any rule is applied.
+Details: [results/v8_report.md](results/v8_report.md). To go back to v3, copy
+`baseline/v3-2026-11-09/model_config.json` over `model_config.json`.
+Still not tested on real people's phrases.
+
+## Earlier model results (v3, run on 2026-11-09)
+
+All phrases are **synthetic data written for this project**. None come from real users.
+Full details are in [results/MODEL_REPORT.md](results/MODEL_REPORT.md).
+
+**On the newest holdout (88 phrases, written and hash-locked before the v3 changes):**
+
+| | Top choice correct | Answers pre-filled | Wrong answers pre-filled |
+|---|---|---|---|
+| Keyword lookup | 63/88 | 69 | 6 |
+| Original model (v1) | 85/88 | 76 | 1 |
+| Previous app (v2) | 85/88 | 83 | 1 |
+| **Current app (v3)** | **85/88** | **78** | **0** |
+
+- **Tricky inputs** (ambiguous or unsupported, 17 fresh): handled safely 16/17. Keyword gets 12,
+  the original model 13, v2 15.
+- **What did the work:** the "ask when unsure" rule and the one-tap choices. The extra
+  training data didn't change the top choice on fresh phrases, though it fixed 2 and broke 0 on
+  the older test set (not statistically conclusive).
+- **Trade-off:** the app asks a little more often (78 of 88 pre-filled instead of 83).
+- **Still failing:**
+  - "cooking and motor oil" on one line → pre-filled as motor oil
+  - "spray cans" → pre-filled as chemicals
+  - "a bottle of used cooking oil" → pre-filled as motor oil (seen set)
+
+**v4 attempt (not shipped).** An overnight v4 run added targeted synthetic phrases and a "split
+this line" prompt for mixed lines. It improved the fresh tests (39/44 vs 38/44; tricky inputs 14/16
+vs 9/16) but made two new wrong pre-fills, so the pre-set gate kept v3. See
+[results/MORNING-REPORT-v4.md](results/MORNING-REPORT-v4.md).
+
+**v5 attempt (not shipped).** It added hard negatives, a split guard and a spray-can question, and
+scored a new holdout once. It was much better there (32 vs 22 of 40; tricky lines 16 vs 10 of 18),
+but it newly pre-filled a wine-cooler fridge as electronics, so the gate kept v3 again. See
+[results/v5_report.md](results/v5_report.md).
+
+**v6 attempt (not shipped).** It added one rule: when "not supported" and a real item score close
+together, ask instead of pre-filling. It beat v3 on a new holdout (36 vs 32 of 47; tricky lines 18 vs
+15 of 19) and fixed the v5 fridge case, but it pre-filled one new line as "Something else" and asked too
+often on two older sets, so the gate kept v3. See [results/v6_report.md](results/v6_report.md).
+
+**What this does and doesn't prove.** It shows the model beats keyword matching on the same
+phrases, and that the app asks instead of guessing when words are ambiguous. It doesn't show
+how DropDay does with real people's wording (one author wrote every phrase), or anything about
+real-world waste. The volunteer protocol is the next step for both.
+
+## Photos (suggestions are off)
+
+**What it does now.** In step 2, **Add an item from a photo** adds one item row per photo. The page
+says plainly that photo suggestions are off, so you label the row yourself.
+- You answer what a photo can't show: paint type, battery type, or whether a spray can is empty.
+- The town's official rules still plan the trip.
+- The photo is read on this computer and deleted right after.
+
+**Why suggestions are off.** Two pilot photo models exist, trained on 111 openly licensed photos.
+Neither has been tested on phone photos yet, and the app only uses a photo model that has passed that
+test and been approved. See [results/phone_batch_gate.md](results/phone_batch_gate.md).
+
+**Next steps:** how to collect the phone photos and what happens next: [PHOTO-DATA.md](PHOTO-DATA.md).
+
+## Sources and what still needs checking
+
+Chesterfield's rules were checked on **2026-11-08** against:
+
+- [Chesterfield 2026-27 Recycling Brochure](https://www.burlingtoncountynj.gov/DocumentCenter/View/6913/Chesterfield_2026-27?bidId=): drop-off site address, hours, closures, accepted items
+- [Burlington County Hazardous Waste](https://www.burlingtoncountynj.gov/346/Hazardous-Waste): facility address, hours, residency rules
+- [County acceptable items PDF](https://www.burlingtoncountynj.gov/DocumentCenter/View/6825) and [Unacceptable Items](https://www.burlingtoncountynj.gov/359/Unacceptable-Items)
+- [County battery guide PDF](https://www.burlingtoncountynj.gov/DocumentCenter/View/466)
+
+Old Bridge's rules were checked on **2026-11-09** against:
+
+- [Old Bridge Township: Recycling Center](https://www.oldbridge.com/page/recycling-center): address, hours, accepted items
+- [Middlesex County: Household Hazardous Waste Drop-off Days, 2026 schedule (PDF)](https://www.middlesexcountynj.gov/home/showpublisheddocument/9531/639071131240300000): event dates, residency, prep
+- [Middlesex County: 2026 Recycling and Solid Waste Guide (PDF)](https://www.middlesexcountynj.gov/home/showpublisheddocument/9707/639063985251330000): paint days, town drop-off eligibility
+- [Middlesex County: Reduce, Reuse, Recycle](https://www.middlesexcountynj.gov/recycle): plastic bags and film
+
+Town lookup and the statewide fallback (checked **2026-11-09**):
+[NJDEP County Recycling Coordinators](https://dep.nj.gov/dshw/rhwm/recycoor/county-recycling-coordinators/),
+[NJDEP Recycle Coach](https://dep.nj.gov/dshw/rhwm/recycle-coach/) (linked, not copied), and the
+[Census 2020 ZIP area to county subdivision file](https://www2.census.gov/geo/docs/maps-data/data/rel2020/zcta520/).
+
+Flagged in the app and in `data/rules.json`:
+
+- **Latex paint (updated 2026-11-09).** On a re-read, the county PDF lists latex paint under
+  "acceptable items", and says nearly empty cans can be dried and trashed. DropDay now routes latex
+  paint to the county facility and mentions the drying option.
+- **Aerosol cans that aren't empty.** The county says empty cans go in the trash and that its recycling
+  program doesn't take aerosol cans. Its hazardous waste list doesn't name them, so DropDay says to call 609-499-5200.
+- **County holidays.** The county page's Monday-holiday list is labeled 2024, so DropDay shows regular hours only.
+- **Township closures.** The brochure prints "Closed May 23 & 24" with no year. DropDay repeats it as printed.
+- **County PDF date.** The acceptable-items PDF file is named 2023, but its address and hours match the current page.
+
+Flagged in `data/rules_old_bridge.json`:
+
+- **Holiday hours.** Old Bridge publishes no holiday closures, and Middlesex says paint sites may close
+  on holidays and some holiday weekends. DropDay shows that warning on the stop.
+- **Plastic bags.** No verified drop-off in Old Bridge, so they go to *Needs checking* with the town's phone number.
+- **Empty aerosol cans.** The county's hazardous waste day doesn't take empty containers, and the guide doesn't
+  say where empty aerosol cans go, so they go to *Needs checking*.
+- **Brush and leaves (updated 2026-11-09).** Old Bridge has no residential drop-off. Leaves go curbside in paper
+  bags in season, and brush is picked up by appointment, so DropDay marks it as no trip needed.
+- **Paint days for other towns.** Middlesex doesn't say outright whether other towns' residents may use
+  Old Bridge's paint days, so DropDay only plans Old Bridge residents' trips there.
+
+## Limitations
+
+- Two verified towns. 149 more get county-level hazardous waste trips only; the rest get the official directory, not a trip plan.
+- Only 11 item types. Many real items (mattresses, appliances, light bulbs) get the fallback message.
+- Up to 8 items per plan. The tick boxes on a trip aren't saved: they clear when the plan is rebuilt.
+- The model has only seen synthetic phrases. Expect lower accuracy on real wording until volunteer phrases are added.
+- Dated events are entered for 2026 only (Middlesex's last county day is Nov 15; Old Bridge's last
+  paint day on file is Dec 12). After that, DropDay says it has no confirmed date. No drive times.
+- Census ZIP areas approximate postal ZIP codes, so DropDay always names the town it picked and lets you change it.
+- County sites require residency (Burlington: proof of residency; Middlesex: county residents only).
+  DropDay tells you this but can't check it.
+- Rules can change. Re-check the sources before a demo and update `last_checked` in the rules files.
+  The trip summary shows that date and warns once it's more than 90 days old.
+- English only.
+
+## Privacy
+
+DropDay never asks for or stores a home address: only a town name or ZIP code. It only shows public facility addresses.
+It runs on your computer, keeps no history, and has Gradio's usage analytics turned off.
+The page does load its two fonts (Public Sans and Overpass) from Google Fonts. Without internet it
+falls back to the computer's own fonts and everything still works.

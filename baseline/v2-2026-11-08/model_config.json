@@ -1,0 +1,27 @@
+{
+  "name": "v1",
+  "settings": {
+    "word_ngrams": [
+      1,
+      2
+    ],
+    "char_ngrams": [
+      2,
+      4
+    ],
+    "char_weight": 1.0,
+    "C": 10
+  },
+  "policy": {
+    "min_score": 0.55,
+    "min_margin": 0.0,
+    "ambiguous_terms": true
+  },
+  "chosen_on": "grouped 5-fold CV on data/train.csv (371 phrases), seeds [42, 43, 44]",
+  "validation": {
+    "top_choice_accuracy": 0.7727,
+    "preselect_rate": 0.5957,
+    "preselect_precision": 0.9563
+  },
+  "date": "2026-11-08"
+}

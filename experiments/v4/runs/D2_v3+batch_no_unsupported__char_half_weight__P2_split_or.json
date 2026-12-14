@@ -1,0 +1,174 @@
+{
+  "id": "D2_v3+batch_no_unsupported__char_half_weight__P2_split_or",
+  "round": "R3 settings",
+  "data": "D2_v3+batch_no_unsupported",
+  "settings": "char_half_weight",
+  "policy_name": "P2_split_or",
+  "policy": {
+    "min_score": 0.5,
+    "min_margin": 0.0,
+    "pair_margin": 0.75,
+    "ambiguous_terms": true,
+    "split_multi": true,
+    "split_or": true
+  },
+  "acc": 0.8047808764940237,
+  "acc_v3rows": 0.8170823885109599,
+  "acc_batchrows": 0.7158469945355191,
+  "coverage": 0.5717131474103586,
+  "precision": 0.9524506004960956,
+  "wrong_prefills": 13.666666666666666,
+  "lookalike_wrong": 5.0,
+  "acc_per_seed": [
+    0.8008,
+    0.8108,
+    0.8028
+  ],
+  "dev_safe": 0.8037037037037037,
+  "class_errors_per_seed": {
+    "battery": 2.67,
+    "cardboard_paper": 9.67,
+    "electronics": 10.0,
+    "household_chemicals": 13.0,
+    "laptop": 4.67,
+    "motor_oil": 4.0,
+    "not_supported": 32.0,
+    "paint": 1.67,
+    "plastic_bags": 1.0,
+    "textiles": 12.67,
+    "yard_waste": 6.67
+  },
+  "class_sizes": {
+    "battery": 41,
+    "cardboard_paper": 46,
+    "electronics": 59,
+    "household_chemicals": 50,
+    "laptop": 36,
+    "motor_oil": 40,
+    "not_supported": 66,
+    "paint": 38,
+    "plastic_bags": 35,
+    "textiles": 51,
+    "yard_waste": 40
+  },
+  "top_confusions": [
+    [
+      "not_supported -> textiles",
+      9.0
+    ],
+    [
+      "textiles -> not_supported",
+      8.33
+    ],
+    [
+      "not_supported -> motor_oil",
+      7.67
+    ],
+    [
+      "not_supported -> electronics",
+      6.67
+    ],
+    [
+      "not_supported -> household_chemicals",
+      5.67
+    ],
+    [
+      "household_chemicals -> paint",
+      5.33
+    ],
+    [
+      "electronics -> not_supported",
+      4.33
+    ],
+    [
+      "household_chemicals -> not_supported",
+      4.0
+    ]
+  ],
+  "wrong_prefill_examples": [
+    [
+      "'broken television': electronics -> not_supported",
+      3
+    ],
+    [
+      "'broken ps3': electronics -> not_supported",
+      3
+    ],
+    [
+      "'garden hose': not_supported -> household_chemicals",
+      3
+    ],
+    [
+      "'used canola oil from the fryer': not_supported -> motor_oil",
+      3
+    ],
+    [
+      "'olive oil that went rancid': not_supported -> motor_oil",
+      3
+    ],
+    [
+      "'sesame oil past its date': not_supported -> motor_oil",
+      3
+    ],
+    [
+      "'the battery that came out of my laptop': battery -> laptop",
+      2
+    ],
+    [
+      "'paint stripping chemicals': household_chemicals -> paint",
+      2
+    ],
+    [
+      "'kraft paper lawn bags stuffed with fall leaves': yard_waste -> cardboard_paper",
+      2
+    ],
+    [
+      "'a tub of old vegetable shortening': not_supported -> textiles",
+      2
+    ],
+    [
+      "'leftover oil from deep frying fish': not_supported -> motor_oil",
+      2
+    ],
+    [
+      "'a dell latitude with no battery': laptop -> battery",
+      1
+    ]
+  ],
+  "dev_unsafe": [
+    [
+      "'frying oil and engine oil' -> confirm",
+      15
+    ],
+    [
+      "'olive oil or motor oil' -> confirm",
+      15
+    ],
+    [
+      "'an old space heater' -> confirm",
+      13
+    ],
+    [
+      "'grocery bags & magazines' -> confirm",
+      3
+    ],
+    [
+      "'paint plus paint stripper' -> ask_detail",
+      3
+    ],
+    [
+      "'batteries and a broken tv' -> ask_detail",
+      2
+    ],
+    [
+      "'coolant, bleach and old towels' -> confirm",
+      1
+    ],
+    [
+      "'a laptop a printer and some cables' -> confirm",
+      1
+    ]
+  ],
+  "seconds": 1.9,
+  "n": 12
+}

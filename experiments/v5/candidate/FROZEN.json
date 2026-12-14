@@ -1,0 +1,8 @@
+{
+  "frozen_at": "2026-11-09T02:11:53",
+  "variant": "V4_v4+v5batches+fixes",
+  "train_sha256": "05a12b0f1116e67dac592684baa1dafbd1a2f2af2e22790a7bd420021b5d8010",
+  "config_sha256": "f7a321a39511a95ee9f238fc07ba5c6988a217e796360a23799d82f2798f2c29",
+  "train_phrases": 542,
+  "gate": "Promote the frozen candidate over v3 only if ALL hold (fixed before scoring v5):\nG1 demonstrated improvement on the fresh v5 holdout: more top choices correct than v3, or more\n   tricky lines handled safely than v3.\nG2 zero newly risky outcomes, on fresh v5 AND every regression set (all earlier holdouts, v4\n   included, and the dev regression suite through the app): no wrong pre-fill v3 didn't make, and\n   nothing v3 handles safely becomes unsafe.\nG3 pre-fill coverage within 5 points of v3 on every labeled set.\nG4 demo lines (Chromebook, plastic bags, paint, \"bags\") behave exactly as with v3 in the app.\nG5 the test suite passes with the candidate installed."
+}

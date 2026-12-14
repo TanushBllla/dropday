@@ -1,0 +1,17 @@
+02:11:39 === v5 run ===
+02:11:44 [tests:v3_before] exit 0: Ran 115 tests in 2.946s | OK
+02:11:46 [R0] v3 CV top choice 0.8193 (saved 0.8193)
+02:11:48 [frame] 542 phrases (v3 441, v4 batch 61, v5 batch 40), 452 families
+02:11:50 [V0_v3_shipped] acc 0.772 cov 0.616 wrong 24.7 unsup->sup top 41.7 pre 13.7 dev clarify 0.596 suite fixed 12/30 safe 21/30
+02:11:50 [V1_v3+split] acc 0.772 cov 0.614 wrong 24.7 unsup->sup top 41.7 pre 13.7 dev clarify 0.800 suite fixed 14/30 safe 23/30
+02:11:50 [V1b_v4_config15] acc 0.772 cov 0.561 wrong 18.3 unsup->sup top 41.7 pre 10.0 dev clarify 0.830 suite fixed 15/30 safe 24/30
+02:11:50 [V2_v3+split+fixes] acc 0.772 cov 0.610 wrong 22.7 unsup->sup top 41.7 pre 11.7 dev clarify 0.815 suite fixed 16/30 safe 25/30
+02:11:52 [V3_v5batch+fixes] acc 0.780 cov 0.599 wrong 22.0 unsup->sup top 31.3 pre 9.0 dev clarify 0.907 suite fixed 27/30 safe 30/30
+02:11:53 [V4_v4+v5batches+fixes] acc 0.802 cov 0.624 wrong 20.0 unsup->sup top 30.7 pre 8.3 dev clarify 0.937 suite fixed 26/30 safe 30/30
+02:11:53 [eligible] V1_v3+split: yes
+02:11:53 [eligible] V1b_v4_config15: NO - coverage 56.1% < v3 61.6% - 5
+02:11:53 [eligible] V2_v3+split+fixes: yes
+02:11:53 [eligible] V3_v5batch+fixes: yes
+02:11:53 [eligible] V4_v4+v5batches+fixes: yes
+02:11:53 [freeze] FROZEN V4_v4+v5batches+fixes at 2026-11-09T02:11:53 (542 phrases). v5 not read yet.
+02:11:54 [gate] {'G1 improvement on fresh v5': True, 'G2 zero newly risky outcomes': False, 'G3 coverage within 5 points': True, 'G4 demo unchanged': True} -> keep v3 (gate failed: G2 zero newly risky outcomes)

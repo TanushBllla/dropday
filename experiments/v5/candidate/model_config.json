@@ -1,0 +1,32 @@
+{
+  "name": "v1",
+  "settings": {
+    "word_ngrams": [
+      1,
+      2
+    ],
+    "char_ngrams": [
+      2,
+      4
+    ],
+    "char_weight": 1.0,
+    "C": 10
+  },
+  "policy": {
+    "min_score": 0.4,
+    "min_margin": 0.3,
+    "pair_margin": 0.75,
+    "ambiguous_terms": true,
+    "split_multi": true,
+    "split_or": true,
+    "split_guard": true,
+    "aerosol_check": true
+  },
+  "chosen_on": "grouped 5-fold CV on 542 phrases (v3 + v4 + v5 batches), seeds [42, 43, 44], plus the dev regression suite; variant V4_v4+v5batches+fixes",
+  "validation": {
+    "top_choice_accuracy": 0.802,
+    "preselect_rate": 0.6242,
+    "preselect_precision": 0.9409
+  },
+  "date": "2026-11-09"
+}
