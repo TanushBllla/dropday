@@ -109,6 +109,14 @@ class SussexTownTests(unittest.TestCase):
     def test_masthead_names_all_24(self):
         self.assertIn("all 24 Sussex County towns", app.masthead())
 
+    def test_banner_counts_every_verified_town(self):
+        band = app.hook_sign()
+        self.assertIn(f"{len(app.RULESETS)} NJ towns. Different plans.", band)
+        self.assertNotIn("Two NJ towns", band)
+        for name, detail in [("Sussex County", "all 24 towns"), ("Ocean County", "all 33 towns"),
+                             ("Burlington County", "35 towns"), ("Old Bridge Township", "Middlesex County")]:
+            self.assertIn(f"<span>{name}</span><small>{detail}</small>", band)
+
 
 if __name__ == "__main__":
     unittest.main()

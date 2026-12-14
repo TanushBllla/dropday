@@ -1694,6 +1694,16 @@ a.dd-jump { display: inline-block; padding: .3rem 0; font-weight: 700; white-spa
 .hook-towns p { border-radius: 6px; font: 300 clamp(1.15rem, 3.4vw, 1.6rem)/1.15 var(--dd-display); letter-spacing: -.02em;
                 min-width: 0; overflow-wrap: anywhere; }
 .hook-towns .ic { display: none; }
+/* The masthead band: one tile per verified area, in the mosaic's colours. */
+.hook-areas { grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr)); }
+.hook-areas p { flex-direction: column; align-items: flex-start; justify-content: space-between; gap: .35rem;
+                text-align: left; min-height: 5.2rem; }
+.hook-areas p + p { justify-content: space-between; text-align: left; }
+.hook-areas p:nth-child(4n+1) { background: #2BB7AE; }
+.hook-areas p:nth-child(4n+2) { background: var(--dd-lime); }
+.hook-areas p:nth-child(4n+3) { background: var(--dd-t4); }
+.hook-areas p:nth-child(4n+4) { background: var(--dd-t5); }
+.hook-areas small { font: 500 .9rem/1.2 var(--dd-body, inherit); letter-spacing: 0; opacity: .85; }
 /* Focus: lime ring inside the dark nav pill; rings inside item rows aren't clipped. */
 .mast-pill a:focus-visible { outline-color: var(--dd-lime) !important; }
 .item-row, .item-row[id] { overflow: visible !important; }
@@ -1988,19 +1998,32 @@ def planned_counties():
             and any(row["county"] == name and g not in RULESETS for g, row in pl.TOWNS.items())]
 
 
-def hook_sign(towns):
-    """The signature: a full-width black band with the hook, then one tile for each verified town."""
-    if len(towns) < 2:
+def coverage_tiles():
+    """(name, detail) per verified area: each county with several verified towns, then single towns by name."""
+    tiles = []
+    for county, towns in GROUPED.items():
+        every = len(towns) == sum(1 for row in pl.TOWNS.values() if row["county"] == county)
+        tiles.append((county, f"{'all ' if every else ''}{len(towns)} towns"))
+    tiles += [(r["town"]["name"], r["town"]["county"]) for r in RULESETS.values() if r["town"]["county"] not in GROUPED]
+    return tiles
+
+
+def hook_sign(_towns=None):
+    """The signature: a full-width black band with the hook, then one tile per verified area (all of them, not two)."""
+    if len(RULESETS) < 2:
         return ""
-    return hook_markup("Two NJ towns. Two different plans.", towns, " band", eyebrow="Same pile of stuff.")
+    tiles = "".join(f"<p><span>{esc(name)}</span><small>{esc(detail)}</small></p>" for name, detail in coverage_tiles())
+    return (f'<div class="hook band"><p class="eyebrow">Same pile of stuff.</p>'
+            f'<p class="hook-line">{len(RULESETS)} NJ towns. Different plans.</p>'
+            f'<div class="hook-towns hook-areas" aria-label="Where trip planning is verified">{tiles}</div></div>')
 
 
 def hook_markup(legend, towns, extra="", eyebrow=""):
     """The hook: an optional eyebrow, a legend, then one tile per town (the names are decoration; the legend says it)."""
     top = f'<p class="eyebrow">{eyebrow}</p>' if eyebrow else ""
-    return (f'<div class="hook{extra}">{top}<p class="hook-line">{legend}</p>'
-            f'<div class="hook-towns" aria-hidden="true"><p>{icon("up-left")}{esc(towns[0])}</p>'
-            f'<p>{esc(towns[1])}{icon("up-right")}</p></div></div>')
+    pair = (f'<div class="hook-towns" aria-hidden="true"><p>{icon("up-left")}{esc(towns[0])}</p>'
+            f'<p>{esc(towns[1])}{icon("up-right")}</p></div>') if len(towns) == 2 else ""
+    return f'<div class="hook{extra}">{top}<p class="hook-line">{legend}</p>{pair}</div>'
 
 
 # Decorative block mosaic (the reference's colours). A fixed pattern so the page looks the same on every load.
@@ -2153,7 +2176,7 @@ with gr.Blocks(title="DropDay", analytics_enabled=False) as demo:
         plan_btn = gr.Button("Make my trip plan", variant="primary", visible=False, elem_id="plan-btn")
         plan_html = gr.HTML(PLAN_PLACEHOLDER, elem_id="plan", js_on_load=None)
         with gr.Group(visible=False, elem_classes="compare-box", elem_id="compare") as compare_box:
-            plain(value=hook_markup(f'{icon("swap")}Same pile, two towns', HOOK_TOWNS,
+            plain(value=hook_markup(f'{icon("swap")}Same pile, two towns', [],  # the button names the other town
                                     " hook-sm cmp-intro"))
             compare_btn = gr.Button("Compare", elem_id="compare-btn")
             compare_html = plain(elem_id="compare-result")
