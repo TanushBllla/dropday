@@ -66,7 +66,8 @@ Township**. Change nothing else.
 
 **2:00–2:15 Verified vs. directory.**
 Type **08648** (Lawrence, Mercer County). "Two towns are verified. Every other New Jersey town gets
-**Directory only**: the official links, with no guessed stops or hours." Then type **Toms River**
+**Directory only**: the official links, with no guessed stops or hours. It still shows the county's
+hazardous waste program, and when the county hasn't posted 2027 dates it says so instead of guessing." Then type **Toms River**
 with the same pile: "In four counties DropDay can still plan the hazardous waste part at county
 level, from the county's own page. The paint and the Chromebook get a stop; the bags stay under
 Needs checking, because that's a town rule DropDay hasn't verified."

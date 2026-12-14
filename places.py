@@ -64,6 +64,19 @@ def county_confirmed(program, on):
     return open_site or any(date.fromisoformat(e["date"]) >= on for e in program["events"])
 
 
+def county_waiting(program, on):
+    """A county whose official page DropDay read, but which isn't confirmed on `on`: no year-round site with hours
+    and no dated event still ahead (or no item list). The app shows its program, rules and sources with a plain
+    "No upcoming dates posted yet", and never a date, time or place to go."""
+    return bool(program and program["sources"]) and not county_confirmed(program, on)
+
+
+def no_dates_line(on):
+    """What a waiting county says instead of a date. In December the new year's dates are usually still to come."""
+    return ("No upcoming dates posted yet. Check back in January." if on.month == 12
+            else "No upcoming dates posted yet. Check the county's page before you go.")
+
+
 def _base(text):
     words = re.sub(r"[^a-z0-9 ]", " ", text.lower()).split()
     words = [w for w in words if w not in TYPES + ("twp", "boro", "nj", "new", "jersey")] or words

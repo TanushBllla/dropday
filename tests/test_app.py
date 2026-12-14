@@ -274,8 +274,9 @@ class AppFlowTests(PinnedToday):
         self.assertIn("Directory only", plan)
         self.assertIn("Lawrence Township, Mercer County", plan)
         self.assertIn("Recycle Coach for Mercer County", plan)
-        self.assertIn("Use the official directory below", plan)
-        self.assertNotIn("County level only", plan)  # Mercer had no upcoming date, so its county program isn't shown
+        self.assertIn("Mercer County hazardous waste program", plan)  # no 2027 date posted: program, no date
+        self.assertIn("No upcoming dates posted yet", plan)
+        self.assertIn("Your confirmed items", plan)                   # MCIA's page gives no item list
         self.assertNotIn('<section class="stop">', plan)
         self.assertNotIn('class="visit-time"', plan)
         hidden = app.checklist_file(LIST, lawrence, "", *items("laptop", "plastic_bags", "paint"),

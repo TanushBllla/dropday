@@ -1,10 +1,10 @@
 {
-  "_about": "County household hazardous waste programs for all 21 New Jersey counties, read from each county's official page. DropDay shows a county's program to towns it hasn't verified only when the county is confirmed (places.county_confirmed): the page gave an accepted-items list and a place with a time that is still ahead, meaning a year-round site with published hours or a dated event. The other counties are kept here so new dates can be added, but the app doesn't show them. County-level information only: it doesn't cover a town's own drop-off site or curbside rules. An item missing from `accepts` means the page DropDay read doesn't say; it is never assumed.",
-  "checked": "2026-11-21",
+  "_about": "County household hazardous waste programs for all 21 New Jersey counties, read from each county's official page. A county is confirmed (places.county_confirmed) when the page gave an accepted-items list and a place with a time that is still ahead: a year-round site with published hours, or a dated event. Towns DropDay hasn't verified see a confirmed county's program with its dates. Every other county is shown as waiting (places.county_waiting): its program, rules and sources, with a plain 'No upcoming dates posted yet' and no date or time. County-level information only: it doesn't cover a town's own drop-off site or curbside rules. An item missing from `accepts` means the page DropDay read doesn't say; it is never assumed.",
+  "checked": "2026-12-14",
   "dates_cover": {
-    "from": "2026-11-21",
-    "through": "2027-05-31",
-    "note": "Every event date the county had published in this window is listed. Most counties had finished their 2026 events and not yet posted 2027."
+    "from": "2026-12-14",
+    "through": "2027-12-31",
+    "note": "Every hazardous waste event date the county had published in this window is listed. On Dec 14, 2026 only Atlantic and Camden had posted 2027 dates."
   },
   "accept_keys": {
     "paint_oil": "Oil-based paint",
@@ -21,7 +21,7 @@
     "Atlantic County": {
       "run_by": "Atlantic County Utilities Authority (ACUA)",
       "kind": "events",
-      "how": "One-day drop-off events during the year. No appointment is mentioned.",
+      "how": "One-day drop-off events on Saturdays during the year. Stay in your vehicle. No appointment is mentioned.",
       "sites": [
         {
           "name": "ACUA Haneman \"Fritz\" Environmental Park",
@@ -29,27 +29,88 @@
         }
       ],
       "event_hours": "8:00 AM–1:00 PM",
-      "events": [],
-      "dates_note": "The only date on ACUA's page was Sat, Nov 14, 2026, which has passed. No later date was posted.",
+      "events": [
+        {
+          "date": "2027-04-03",
+          "start": "08:00",
+          "end": "13:00",
+          "place": "ACUA Haneman \"Fritz\" Environmental Park",
+          "address": "6700 Delilah Road, Egg Harbor Township, NJ 08234",
+          "source": "https://www.acua.com/Services/Service-Directory/Hazardous-Waste-Disposal.aspx"
+        },
+        {
+          "date": "2027-05-01",
+          "start": "08:00",
+          "end": "13:00",
+          "place": "ACUA Haneman \"Fritz\" Environmental Park",
+          "address": "6700 Delilah Road, Egg Harbor Township, NJ 08234",
+          "source": "https://www.acua.com/Services/Service-Directory/Hazardous-Waste-Disposal.aspx"
+        },
+        {
+          "date": "2027-06-05",
+          "start": "08:00",
+          "end": "13:00",
+          "place": "ACUA Haneman \"Fritz\" Environmental Park",
+          "address": "6700 Delilah Road, Egg Harbor Township, NJ 08234",
+          "source": "https://www.acua.com/Services/Service-Directory/Hazardous-Waste-Disposal.aspx"
+        },
+        {
+          "date": "2027-07-10",
+          "start": "08:00",
+          "end": "13:00",
+          "place": "ACUA Haneman \"Fritz\" Environmental Park",
+          "address": "6700 Delilah Road, Egg Harbor Township, NJ 08234",
+          "source": "https://www.acua.com/Services/Service-Directory/Hazardous-Waste-Disposal.aspx"
+        },
+        {
+          "date": "2027-09-11",
+          "start": "08:00",
+          "end": "13:00",
+          "place": "ACUA Haneman \"Fritz\" Environmental Park",
+          "address": "6700 Delilah Road, Egg Harbor Township, NJ 08234",
+          "source": "https://www.acua.com/Services/Service-Directory/Hazardous-Waste-Disposal.aspx"
+        },
+        {
+          "date": "2027-11-06",
+          "start": "08:00",
+          "end": "13:00",
+          "place": "ACUA Haneman \"Fritz\" Environmental Park",
+          "address": "6700 Delilah Road, Egg Harbor Township, NJ 08234",
+          "source": "https://www.acua.com/Services/Service-Directory/Hazardous-Waste-Disposal.aspx"
+        }
+      ],
+      "dates_note": "No dates in December 2026. ACUA posted six 2027 dates, the first on Sat, Apr 3, 2027.",
       "who": [
         "Atlantic County residents only. Bring proof of residency, such as a driver's license or tax bill.",
-        "No commercial vehicles or business waste.",
-        "No container over 5 gallons. Up to 20 gallons or 200 lb per household."
+        "No commercial vehicles or commercial waste.",
+        "No container over 5 gallons. Up to 20 gallons or 200 lb dry weight per household.",
+        "Bring items in a throwaway box or container. Containers are not returned."
       ],
       "accepts": {
+        "paint_oil": true,
+        "paint_latex": false,
         "motor_oil": true,
         "household_chemicals": true,
-        "paint_latex": false
+        "spray_paint": true,
+        "battery_rechargeable": true,
+        "battery_lead_acid": true,
+        "electronics": false
       },
       "accept_notes": {
         "paint_latex": "ACUA says latex paint isn't hazardous: dry it out and put it in the regular trash.",
-        "aerosol_can": "ACUA's list names spray paint. It doesn't mention other aerosol cans."
+        "aerosol_can": "ACUA's list names spray paint. It doesn't mention other aerosol cans.",
+        "battery_rechargeable": "No batteries from hoverboards and no recalled batteries.",
+        "battery_lead_acid": "12-volt batteries for cars and boats.",
+        "household_chemicals": "Cleaning products, pesticides, weed killer, pool chemicals and similar items.",
+        "motor_oil": "ACUA lists fuels and motor oil. Large drums of oil or gas are not accepted."
       },
+      "phone": "ACUA 609-272-6950",
+      "more": "ACUA's page says Burlington County takes out-of-county hazardous waste by appointment for a fee if you can't wait.",
       "sources": [
         {
           "title": "ACUA: Hazardous Waste Disposal",
           "url": "https://www.acua.com/Services/Service-Directory/Hazardous-Waste-Disposal.aspx",
-          "last_checked": "2026-11-21"
+          "last_checked": "2026-12-14"
         }
       ]
     },
@@ -61,7 +122,7 @@
         {
           "name": "Bergen County Utilities Authority",
           "address": "98 Empire Blvd, Moonachie, NJ",
-          "note": "Enter from Empire Blvd only."
+          "note": "Enter from Empire Blvd only. No entry from Mehrhof Rd in Little Ferry."
         },
         {
           "name": "Bergen County Campgaw Mountain Reservation",
@@ -75,11 +136,13 @@
       ],
       "event_hours": "9:00 AM–3:00 PM",
       "events": [],
-      "dates_note": "All eight 2026 dates have passed (the last was Sat, Nov 14, 2026). No 2027 schedule was posted.",
+      "dates_note": "No 2027 dates were posted as of Dec 14, 2026. All eight 2026 dates have passed; the last was Sat, Nov 14, 2026.",
       "who": [
         "Bergen County residents only. ID required.",
+        "Free for Bergen County residents.",
         "No commercial vehicles or business waste.",
-        "No container over 5 gallons."
+        "No container over 5 gallons.",
+        "Stay in your vehicle. Staff take items from your trunk, and nothing is returned, including gas and motor oil containers."
       ],
       "accepts": {
         "paint_oil": true,
@@ -102,12 +165,12 @@
         {
           "title": "BCUA: Household Hazardous Waste",
           "url": "https://www.bcua.org/index.asp?SEC=B57513DC-5789-4617-8427-EB9D21DBD40A",
-          "last_checked": "2026-11-21"
+          "last_checked": "2026-12-14"
         },
         {
           "title": "BCUA: 2026 Household Hazardous Waste Collection Events (PDF)",
           "url": "https://bergenutilities.govoffice3.com/vertical/Sites/%7BF76805AC-71CD-427F-AD9B-9E08876F224A%7D/uploads/2026-HHW.pdf",
-          "last_checked": "2026-11-21"
+          "last_checked": "2026-12-14"
         }
       ]
     },
@@ -161,14 +224,18 @@
           "closed_after_monday_holiday": true,
           "schedule_notes": [
             "Closed Mondays, and on Tuesday after a Monday holiday.",
-            "Closures from the 2026/2027 holiday notice on the county's Hazardous Waste page (read 2026-12-14)."
+            "Closures from the 2026/2027 holiday notice (dated Nov 12, 2026) on the county's Hazardous Waste page, read 2026-12-14. Closed Thanksgiving Day, Nov 26, 2026. Only Household Hazardous Waste was closed Fri, Nov 27, 2026. Closed Christmas Day, Dec 25, 2026 and New Year's Day, Jan 1, 2027.",
+            "The notice says Sat, Dec 26, 2026 and Sat, Jan 2, 2027 have normal hours, 7:00 AM to 12:00 PM.",
+            "The notice says the complex closes at 3:00 PM on Dec 24, 2026 and at 4:00 PM on Dec 31, 2026. For holiday questions it gives 609-499-5300."
           ]
         }
       ],
       "events": [],
+      "dates_note": "This is a year-round facility. The county lists no dated collection events.",
       "who": [
         "Burlington County residents: free, no appointment. Bring proof of county residency.",
-        "No commercial vehicles, rental trucks or trailers."
+        "No commercial vehicles, rental trucks or trailers. Commercial vehicles include those with commercial plates or business logos.",
+        "Out-of-county residents and registered very small quantity generator businesses need an appointment (609-499-5200) and pay a fee."
       ],
       "accepts": {
         "paint_oil": true,
@@ -181,7 +248,10 @@
       },
       "accept_notes": {
         "battery_alkaline": "The county says alkaline batteries can go in the household trash.",
-        "aerosol_can": "The county's list doesn't name aerosol cans. Call before bringing one that isn't empty."
+        "aerosol_can": "The county says empty aerosol cans go in the regular trash, not recycling. Its hazardous waste list doesn't name aerosol cans. Call before bringing one that isn't empty.",
+        "paint_latex": "The county lists latex paint but says it is water based and not hazardous. If nearly empty, let it dry and put it in the trash with the lid off.",
+        "battery_lead_acid": "Scooter, car, truck, motorcycle, marine and laptop batteries.",
+        "battery_rechargeable": "Rechargeable batteries from cordless tools, toys, cell phones and tablets. Button batteries too."
       },
       "phone": "609-499-5200",
       "sources": [
@@ -193,12 +263,27 @@
         {
           "title": "Burlington County: Where to Dispose of Household Hazardous Waste (PDF)",
           "url": "https://www.burlingtoncountynj.gov/DocumentCenter/View/6825",
-          "last_checked": "2026-11-09"
+          "last_checked": "2026-12-14"
         },
         {
           "title": "Burlington County: Household Batteries guide (PDF)",
           "url": "https://www.burlingtoncountynj.gov/DocumentCenter/View/466",
-          "last_checked": "2026-11-09"
+          "last_checked": "2026-12-14"
+        },
+        {
+          "title": "Burlington County: Acceptable Items",
+          "url": "https://www.burlingtoncountynj.gov/358/Acceptable-Items",
+          "last_checked": "2026-12-14"
+        },
+        {
+          "title": "Burlington County: Unacceptable Items",
+          "url": "https://www.burlingtoncountynj.gov/359/Unacceptable-Items",
+          "last_checked": "2026-12-14"
+        },
+        {
+          "title": "Burlington County FAQ: Can aerosol cans be recycled?",
+          "url": "https://www.burlingtoncountynj.gov/Faq.aspx?QID=322",
+          "last_checked": "2026-12-14"
         }
       ]
     },
@@ -240,15 +325,33 @@
           "place": "Lindenwold Complex",
           "address": "2311 Egg Harbor Road, Lindenwold, NJ 08021",
           "source": "https://www.camdencounty.com/event/household-hazardous-waste-collection-12/"
+        },
+        {
+          "date": "2027-09-18",
+          "start": "08:30",
+          "end": "14:00",
+          "place": "Cherry Hill Public Works",
+          "address": "1 Perina Boulevard, Cherry Hill, NJ",
+          "source": "https://www.camdencounty.com/event/household-hazardous-waste-collection-13/"
+        },
+        {
+          "date": "2027-10-16",
+          "start": "08:30",
+          "end": "14:00",
+          "place": "Lindenwold Complex",
+          "address": "2311 Egg Harbor Road, Lindenwold, NJ 08021",
+          "source": "https://www.camdencounty.com/event/household-hazardous-waste-collection-14/"
         }
       ],
-      "dates_note": "The county's 2027 list also has Sat, Sep 18 (Cherry Hill) and Sat, Oct 16 (Lindenwold).",
+      "dates_note": "No events in December 2026. The county has posted six 2027 dates, starting Sat, Mar 20.",
       "who": [
         "Camden County residents only. Proof of residency required.",
-        "No businesses or commercial vehicles."
+        "No businesses or commercial vehicles.",
+        "Put materials in the rear cargo area of your vehicle."
       ],
       "accepts": {
         "paint_oil": true,
+        "spray_paint": true,
         "motor_oil": true,
         "household_chemicals": true,
         "battery_lead_acid": true,
@@ -256,14 +359,41 @@
       },
       "accept_notes": {
         "aerosol_can": "The county's list names spray paint. It doesn't mention other aerosol cans.",
+        "battery_lead_acid": "The county's list names car batteries.",
         "electronics": "The county says electronics are not accepted at these events."
       },
+      "more": "Medications, tires, smoke detectors and commercial waste are also not accepted. Call the county for the full list.",
       "phone": "(856) 858-5241",
       "sources": [
         {
-          "title": "Camden County: Household Hazardous Waste Collection Events – 2027",
+          "title": "Camden County: Household Hazardous Waste Collection (Mar 20, 2027)",
           "url": "https://www.camdencounty.com/event/household-hazardous-waste-collection-9/",
-          "last_checked": "2026-11-21"
+          "last_checked": "2026-12-14"
+        },
+        {
+          "title": "Camden County: Household Hazardous Waste Collection (Apr 17, 2027)",
+          "url": "https://www.camdencounty.com/event/household-hazardous-waste-collection-10/",
+          "last_checked": "2026-12-14"
+        },
+        {
+          "title": "Camden County: Household Hazardous Waste Collection (May 15, 2027)",
+          "url": "https://www.camdencounty.com/event/household-hazardous-waste-collection-11/",
+          "last_checked": "2026-12-14"
+        },
+        {
+          "title": "Camden County: Household Hazardous Waste Collection (Jun 5, 2027)",
+          "url": "https://www.camdencounty.com/event/household-hazardous-waste-collection-12/",
+          "last_checked": "2026-12-14"
+        },
+        {
+          "title": "Camden County: Household Hazardous Waste Collection (Sep 18, 2027)",
+          "url": "https://www.camdencounty.com/event/household-hazardous-waste-collection-13/",
+          "last_checked": "2026-12-14"
+        },
+        {
+          "title": "Camden County: Household Hazardous Waste Collection (Oct 16, 2027)",
+          "url": "https://www.camdencounty.com/event/household-hazardous-waste-collection-14/",
+          "last_checked": "2026-12-14"
         }
       ]
     },
@@ -274,10 +404,12 @@
       "sites": [],
       "event_hours": "8:00 AM–11:00 AM",
       "events": [],
-      "dates_note": "No date for 2027 was posted. CMCMUA says to check its home page as the day approaches.",
+      "dates_note": "No events in December 2026. No 2027 dates were posted as of Dec 14, 2026. CMCMUA says to check its home page as the day approaches.",
       "who": [
         "Household hazardous waste from Cape May County only.",
-        "Up to 12 gallons of liquid or 25 lb of dry waste per vehicle."
+        "Small amounts are free.",
+        "Up to 12 gallons of liquid or 25 lb of dry waste per vehicle.",
+        "No waste from regulated hazardous waste generators."
       ],
       "accepts": {
         "household_chemicals": true,
@@ -296,39 +428,61 @@
         "battery_alkaline": "CMCMUA says alkaline batteries can go in the regular trash.",
         "aerosol_can": "CMCMUA says an empty aerosol can may go in the regular trash."
       },
+      "phone": "609-465-9026",
       "sources": [
         {
           "title": "CMCMUA: Household Hazardous Waste Disposal Information",
           "url": "https://www.cmcmua.com/203/Household-Hazardous-Waste-Disposal-Infor",
-          "last_checked": "2026-11-21"
+          "last_checked": "2026-12-14"
         }
       ]
     },
     "Cumberland County": {
       "run_by": "The Authority (Cumberland County Improvement Authority)",
       "kind": "events",
-      "how": "Three household hazardous waste and document shredding events a year, in April, June and September. The page doesn't say where they're held.",
+      "how": "Three household hazardous waste and document shredding events a year, in April, June and September. The 2026 events were at the Cumberland County Solid Waste Complex, 169 Jesse Bridge Road, Millville.",
       "sites": [],
+      "event_hours": "8:00 AM–2:00 PM (2026 events)",
       "events": [],
-      "dates_note": "The 2026 dates (Apr 11, Jun 6, Sep 12) have passed. No 2027 dates were posted.",
+      "dates_note": "No events in December 2026. The 2026 dates (Apr 11, Jun 6, Sep 12) have passed. No 2027 dates were posted as of Dec 14, 2026.",
       "who": [
         "Cumberland County residents only. Free. ID required at registration.",
-        "No businesses, including home-based businesses."
+        "No businesses, including home-based businesses, and no non-profits or institutions.",
+        "Containers are not given back."
       ],
       "accepts": {
         "paint_oil": true,
+        "paint_latex": false,
         "motor_oil": true,
-        "paint_latex": false
+        "household_chemicals": true,
+        "battery_lead_acid": true,
+        "electronics": true
       },
       "accept_notes": {
-        "paint_latex": "Not accepted. The Authority says to dry latex paint out with kitty litter and put the can in the trash."
+        "paint_latex": "Not accepted. The Authority says to dry latex paint out with kitty litter and put the can in the trash.",
+        "paint_oil": "Up to 10 gallons per trip (2026 flyer).",
+        "motor_oil": "Up to 20 gallons per trip (2026 flyer).",
+        "household_chemicals": "Cleaning and garden chemicals: up to 10 gallons or 25 lb per trip (2026 flyer).",
+        "battery_lead_acid": "Car batteries: up to 6 per trip (2026 flyer).",
+        "electronics": "Up to 5 computers, laptops or accessories and 2 TVs or monitors per trip (2026 flyer)."
       },
+      "more": "Freon appliances, tires, wood and explosives are not accepted at these events.",
       "phone": "(856) 825-3700 ext. 1270",
       "sources": [
         {
           "title": "The Authority: Hazardous Waste",
           "url": "https://www.theauthoritynj.com/hazardous-waste",
-          "last_checked": "2026-11-21"
+          "last_checked": "2026-12-14"
+        },
+        {
+          "title": "The Authority: 2026 HHW and Document Shredding flyer (PDF)",
+          "url": "https://www.theauthoritynj.com/_files/ugd/0adc96_560611345f5a450788a07b40a6e88c72.pdf",
+          "last_checked": "2026-12-14"
+        },
+        {
+          "title": "The Authority: News",
+          "url": "https://www.theauthoritynj.com/news",
+          "last_checked": "2026-12-14"
         }
       ]
     },
@@ -344,16 +498,18 @@
       ],
       "event_hours": "8:30 AM–4:00 PM",
       "events": [],
-      "dates_note": "The date on ECUA's page was Sat, Oct 3, 2026, which has passed. No later date was posted.",
+      "dates_note": "The only date on ECUA's page is Sat, Oct 3, 2026, which has passed. No 2027 dates were posted as of Dec 14, 2026.",
       "who": [
         "Free to Essex County residents with proof of residency.",
-        "No commercial or industrial waste."
+        "No commercial or industrial waste.",
+        "No unlabeled or unidentified materials, and no empty containers."
       ],
       "accepts": {
         "paint_oil": true,
         "paint_latex": false,
         "motor_oil": true,
         "household_chemicals": true,
+        "spray_paint": true,
         "battery_rechargeable": true,
         "battery_lead_acid": true,
         "battery_alkaline": false
@@ -361,26 +517,31 @@
       "accept_notes": {
         "paint_latex": "ECUA lists latex paint as unacceptable.",
         "battery_alkaline": "ECUA lists household batteries (AA, AAA, C, D, 9V) as unacceptable.",
-        "aerosol_can": "ECUA's list names aerosol spray paints. It doesn't mention other aerosol cans."
+        "aerosol_can": "ECUA's list names aerosol spray paints. It doesn't mention other aerosol cans.",
+        "spray_paint": "ECUA lists aerosol spray paints as acceptable."
       },
+      "phone": "(973) 792-9060",
+      "more": "ECUA runs separate electronics recycling days. Electronics are not on the hazardous waste list.",
       "sources": [
         {
           "title": "ECUA: Household Hazardous Waste Collection",
           "url": "https://www.ecuanj.com/household-hazardous-waste-collection/",
-          "last_checked": "2026-11-21"
+          "last_checked": "2026-12-14"
         }
       ]
     },
     "Gloucester County": {
       "run_by": "Gloucester County Improvement Authority (GCIA), Office of Recycling",
       "kind": "events",
-      "how": "Four household special waste collection days a year, at the Gloucester County Solid Waste Complex and the Gloucester County Roads Department.",
+      "how": "Household special waste collection days at the Gloucester County Solid Waste Complex and the Gloucester County Roads Department. GCIA held four in 2025 and planned three for 2026.",
       "sites": [],
       "events": [],
-      "dates_note": "GCIA's page didn't list any dates when DropDay checked.",
+      "dates_note": "No events in December 2026. No 2027 dates were posted as of Dec 14, 2026.",
       "who": [
         "Gloucester County residents only.",
-        "No commercial businesses."
+        "No commercial businesses.",
+        "No house pickups. You must bring the waste to a collection day.",
+        "30- and 55-gallon containers need approval first."
       ],
       "accepts": {
         "paint_oil": true,
@@ -391,13 +552,22 @@
         "battery_lead_acid": true
       },
       "accept_notes": {
-        "paint_latex": "GCIA says no latex paint will be accepted."
+        "paint_latex": "GCIA says no latex paint will be accepted.",
+        "battery_rechargeable": "GCIA takes lithium, Ni-Cd and all rechargeable batteries on collection days.",
+        "battery_alkaline": "GCIA says non-rechargeable household batteries may go in the regular trash."
       },
+      "more": "Medical waste, smoke detectors, explosives, ammunition and asbestos are not accepted. GCIA says to contact its Office of Recycling if you need to get rid of waste between collection days.",
+      "phone": "(856) 478-6045",
       "sources": [
         {
           "title": "GCIA: Household Special Waste",
           "url": "https://www.gcianj.com/county-recycling/household-special-waste/",
-          "last_checked": "2026-11-21"
+          "last_checked": "2026-12-14"
+        },
+        {
+          "title": "GCIA: County Recycling Program Review",
+          "url": "https://www.gcianj.com/county-recycling/program-review/",
+          "last_checked": "2026-12-14"
         }
       ]
     },
@@ -408,7 +578,7 @@
       "sites": [],
       "event_hours": "9:00 AM–1:00 PM",
       "events": [],
-      "dates_note": "All eight 2026 dates have passed (the last was Sat, Oct 31, 2026). No 2027 calendar was posted.",
+      "dates_note": "All eight 2026 dates have passed (the last was Sat, Oct 31, 2026). No 2027 dates were posted as of Dec 14, 2026.",
       "who": [
         "Free to Hudson County residents.",
         "Businesses are not permitted."
@@ -425,80 +595,102 @@
       },
       "accept_notes": {
         "battery_alkaline": "HCIA says alkaline batteries should go in the regular trash.",
-        "electronics": "HCIA's list says approved electronic waste. Its guide has the list of approved items."
+        "electronics": "HCIA's list says approved electronic waste. Its guide has the list of approved items.",
+        "paint_latex": "HCIA accepts latex paint at collection days, or you can dry it in the can and put it in the trash."
       },
       "phone": "(201) 324-6222",
       "sources": [
         {
           "title": "HCIA: Household Hazardous Waste Items",
           "url": "https://hcia.org/hazardous-waste/what-is-hhw/",
-          "last_checked": "2026-11-21"
+          "last_checked": "2026-12-14"
         },
         {
           "title": "HCIA: 2026 Calendar of Events (PDF)",
           "url": "https://hcia.org/wp-content/uploads/2026/01/CalendarOfEvents2026V2.pdf",
-          "last_checked": "2026-11-21"
+          "last_checked": "2026-12-14"
+        },
+        {
+          "title": "HCIA: Calendar of Events",
+          "url": "https://hcia.org/recycling/calendar-of-events/",
+          "last_checked": "2026-12-14"
         }
       ]
     },
     "Hunterdon County": {
       "run_by": "Hunterdon County Solid Waste and Recycling Services",
       "kind": "events",
-      "how": "Clean-up days several times a year, rain or shine. No pre-registration.",
+      "how": "Clean-up days several times a year at the Route 12 County Complex, rain or shine. No pre-registration.",
       "sites": [
         {
           "name": "Route 12 County Complex",
-          "address": "314 State Route 12, Flemington, NJ 08822"
+          "address": "314 State Route 12, Flemington, NJ 08822",
+          "schedule_notes": [
+            "Put items in the rear of the vehicle.",
+            "No pour-offs. Items are unloaded as packed. Gas cans are not returned."
+          ]
         }
       ],
       "event_hours": "9:00 AM–1:00 PM",
-      "events": [
-        {
-          "date": "2026-11-21",
-          "start": "09:00",
-          "end": "13:00",
-          "place": "Route 12 County Complex",
-          "address": "314 State Route 12, Flemington, NJ 08822"
-        }
-      ],
-      "dates_note": "Sat, Nov 21, 2026 is the last date on the 2026 list. No 2027 dates were posted.",
+      "events": [],
+      "dates_note": "The 2026 dates (Mar 21, Jun 20, Nov 21) have passed. No 2027 dates were posted as of Dec 14, 2026.",
       "who": [
         "All Hunterdon County residents.",
         "Free up to 10 gallons or 80 lb. Above that, $4.00 per gallon and $3.00 per pound."
       ],
       "accepts": {
+        "paint_oil": true,
         "paint_latex": false,
+        "motor_oil": true,
+        "battery_rechargeable": true,
+        "battery_lead_acid": true,
         "electronics": false
       },
       "accept_notes": {
-        "paint_latex": "The county says water-based paints (latex and acrylic) are not accepted.",
+        "paint_oil": "Up to 10 gallons of oil-based paint per resident, free.",
+        "paint_latex": "The county says water-based paints (latex and acrylic) are not accepted. Dried-out latex paint can go in the trash.",
+        "motor_oil": "Accepted at clean-up days. Most gas stations and quick lubes also take it.",
+        "battery_rechargeable": "The county says batteries are always accepted at clean-up days. Rechargeable and lithium batteries must not go in the trash.",
+        "battery_lead_acid": "The county says batteries, including car and truck batteries, are always accepted at clean-up days. Most stores that sell car batteries also take them back.",
+        "battery_alkaline": "The county says alkaline batteries can go in the regular trash.",
         "electronics": "No computers or monitors. The county holds separate electronics days."
       },
-      "more": "The full list of accepted items is on the county's flyer, which DropDay couldn't read as text.",
+      "more": "Small empty 1 lb grill propane bottles and up to 80 lb of asbestos per resident are also accepted. Tires are not. The county's full item flyer was not linked as text.",
       "phone": "908-788-1351",
       "sources": [
         {
           "title": "Hunterdon County: Hazardous Waste Clean up Days",
           "url": "https://www.co.hunterdon.nj.us/287/Hazardous-Waste-Clean-up-Days",
-          "last_checked": "2026-11-21"
+          "last_checked": "2026-12-14"
+        },
+        {
+          "title": "Hunterdon County: Hazardous Wastes",
+          "url": "https://www.co.hunterdon.nj.us/290/Acceptable-Hazardous-Wastes",
+          "last_checked": "2026-12-14"
         }
       ]
     },
     "Mercer County": {
       "run_by": "Mercer County Improvement Authority (MCIA)",
       "kind": "events",
-      "how": "County household hazardous waste and e-waste days, listed on MCIA's Special Events page.",
+      "how": "Household hazardous waste and electronics days run by MCIA and listed on its Special Events page.",
       "sites": [],
       "events": [],
-      "dates_note": "The 2026 days (Mar 21, Jun 13, Sep 26) have passed. MCIA's Special Events page listed no upcoming day.",
+      "dates_note": "MCIA's home page still lists a September 2026 household hazardous waste and electronics event, which has passed. No 2027 dates were posted as of Dec 14, 2026.",
       "who": [],
       "accepts": {},
       "accept_notes": {},
+      "phone": "609-278-8100",
       "sources": [
         {
           "title": "MCIA: Special Events",
           "url": "https://mcianj.org/index.asp?SEC=A0ED2747-BDCB-4462-AC34-D0297A6D7C63",
-          "last_checked": "2026-11-21"
+          "last_checked": "2026-12-14"
+        },
+        {
+          "title": "MCIA: Home page (Upcoming Events)",
+          "url": "https://mcianj.org/",
+          "last_checked": "2026-12-14"
         }
       ]
     },
@@ -515,7 +707,7 @@
       ],
       "event_hours": "8:00 AM–2:00 PM",
       "events": [],
-      "dates_note": "All 2026 dates have passed (the last was Sun, Nov 15, 2026). The county's schedule link still pointed to the 2026 flyer.",
+      "dates_note": "All 2026 dates have passed (the last was Sun, Nov 15, 2026). DropDay could not open the county's page on Dec 14, 2026 to check for 2027 dates.",
       "who": [
         "Middlesex County residents only.",
         "Residential material and residential license plates only.",
@@ -552,6 +744,7 @@
       "run_by": "Monmouth County Reclamation Center",
       "kind": "facility",
       "how": "A year-round drop-off facility. No appointment needed. Stay in your vehicle with the items in the trunk.",
+      "short_name": "The Monmouth County Reclamation Center",
       "sites": [
         {
           "name": "Monmouth County Household Hazardous Waste Facility",
@@ -585,27 +778,29 @@
           },
           "schedule_notes": [
             "Closed Sundays, Mondays and Thursdays.",
-            "The county has a separate holiday schedule page, which DropDay hasn't read."
+            "The Reclamation Center's holiday page says it is closed Thanksgiving Day, Christmas Day and New Year's Day. That page has no year and doesn't say whether it covers the hazardous waste facility. Christmas Day 2026 and New Year's Day 2027 fall on Fridays, when the facility is normally open, so call first."
           ]
         }
       ],
       "events": [],
+      "dates_note": "This is a year-round facility. The county lists no dated collection events.",
       "who": [
         "Monmouth County residents only.",
-        "No rental vehicles or commercial license plates. No business waste.",
+        "No rental vehicles or commercial license plates. No business or commercial waste.",
         "Up to 20 gallons of liquid or 220 lb of dry material per visit. No liquid container over 5 gallons.",
-        "No package of solid material over 50 lb."
+        "No package of solid material over 50 lb.",
+        "The facility page lists no fee."
       ],
       "accepts": {
         "paint_oil": true,
         "paint_latex": false,
         "motor_oil": true,
         "household_chemicals": true,
+        "spray_paint": true,
         "battery_rechargeable": true,
         "battery_lead_acid": true,
         "battery_alkaline": false,
-        "electronics": false,
-        "spray_paint": true
+        "electronics": false
       },
       "accept_notes": {
         "aerosol_can": "The county's list names spray paint. It doesn't mention other aerosol cans.",
@@ -617,15 +812,19 @@
         {
           "title": "Monmouth County Reclamation Center: Household Hazardous Waste Facility",
           "url": "https://mcrcnj.com/household-hazardous-waste-facility/",
-          "last_checked": "2026-11-22"
+          "last_checked": "2026-12-14"
         },
         {
           "title": "Monmouth County Reclamation Center: Acceptable Wastes",
           "url": "https://mcrcnj.com/acceptable-wastes/",
-          "last_checked": "2026-11-22"
+          "last_checked": "2026-12-14"
+        },
+        {
+          "title": "Monmouth County Reclamation Center: Hours & Holiday Schedules",
+          "url": "https://mcrcnj.com/hours-holiday-schedules/",
+          "last_checked": "2026-12-14"
         }
-      ],
-      "short_name": "The Monmouth County Reclamation Center"
+      ]
     },
     "Morris County": {
       "run_by": "Morris County Municipal Utilities Authority (MCMUA)",
@@ -635,15 +834,25 @@
         {
           "name": "MCMUA Household Hazardous Waste Facility (Mount Olive transfer station)",
           "address": "168 Gold Mine Road, Flanders, NJ 07836",
-          "hours": "By appointment only: select Tuesday and Friday mornings 9:00–10:00 AM, and most Saturday mornings 9:00–10:00 AM.",
-          "note": "Book online at mcmua.com or call 973-829-8006."
+          "hours": "By appointment only: Tuesday and Friday 9:00–11:00 AM, and Saturday 8:00–10:00 AM. Material is not accepted without an appointment.",
+          "closures": [
+            "2026-12-25",
+            "2027-01-01"
+          ],
+          "schedule_notes": [
+            "Appointments are in the time slots available each day within these hours.",
+            "MCMUA's 2026 holiday schedule shows the transfer stations closed on Fri, Dec 25, 2026 and Fri, Jan 1, 2027."
+          ],
+          "note": "To book an appointment, call 973-829-8006."
         }
       ],
       "events": [],
-      "dates_note": "The 2026 one-day events (the last was Sat, Oct 24, 2026) have passed. No 2027 event schedule was posted.",
+      "dates_note": "MCMUA's page says the 2027 event schedule is coming soon. No 2027 dates were posted as of Dec 14, 2026.",
       "who": [
-        "Free for Morris County residents with residential waste. Proof of address is required at the one-day events.",
-        "No commercial vehicles at the one-day events."
+        "Free for Morris County residents delivering residential waste at the facility. BBQ-size propane cylinders cost $5 each; camping-size cylinders are free. Card or check only, no cash.",
+        "Proof of Morris County residency is required at one-day events (driver's license, lease, tax bill or another bill with a Morris County address).",
+        "Businesses are not permitted at one-day events. They must use the facility by appointment.",
+        "Keep materials in their original, labeled containers, no bigger than 5 gallons."
       ],
       "accepts": {
         "paint_oil": true,
@@ -653,30 +862,44 @@
         "aerosol_can": true,
         "battery_rechargeable": true,
         "battery_lead_acid": true,
-        "battery_alkaline": false
+        "battery_alkaline": false,
+        "electronics": true
       },
       "accept_notes": {
-        "paint_latex": "MCMUA lists latex paint as not accepted at its hazardous waste programs and says to dry it out and put it in the garbage. The same page mentions a $2.00 per pound fee if latex paint is delivered to the facility. It is never accepted at one-day events.",
+        "paint_latex": "MCMUA says liquid latex paint is not accepted at HHW. Dry it out and put it in the garbage.",
         "battery_alkaline": "MCMUA says alkaline batteries are not accepted: put them in the garbage.",
-        "battery_rechargeable": "Must fit in a box no bigger than 12 x 6 x 4 inches, so many e-bike batteries are too large.",
-        "electronics": "MCMUA says e-waste is not accepted at one-day hazardous waste events. The pages DropDay read don't say whether the appointment facility takes it. MCMUA has a separate electronics page."
+        "battery_rechargeable": "Must fit in a box no bigger than 12 x 6 x 4 inches. Lithium batteries over 300 Wh are not accepted, so many e-bike batteries are too large.",
+        "aerosol_can": "MCMUA says a can that still holds product is hazardous waste. Empty cans are not.",
+        "electronics": "The facility takes covered electronics (computers, laptops, monitors, TVs, tablets, desktop printers, fax machines) by appointment. One-day events do not take e-waste.",
+        "motor_oil": "MCMUA lists a 55-gallon limit for used motor oil.",
+        "household_chemicals": "MCMUA's item guide lists pesticides, solvents and pool chemicals as accepted. It has no entry for household cleaners."
       },
       "phone": "973-829-8006",
       "sources": [
         {
           "title": "MCMUA: Household Hazardous Waste",
           "url": "https://mcmua.com/sw_hhw.asp",
-          "last_checked": "2026-11-21"
+          "last_checked": "2026-12-14"
         },
         {
           "title": "MCMUA: Permanent HHW Facility",
-          "url": "https://mcmua.com/sw_hhw_pfac.asp",
-          "last_checked": "2026-11-21"
+          "url": "https://mcmua.com/solid-waste-recycling/household-hazardous-waste/permanent-facility/",
+          "last_checked": "2026-12-14"
         },
         {
-          "title": "MCMUA: 2026 HHW Disposal Day Schedule (PDF)",
-          "url": "https://mcmua.com/docs/2026_HHW_Schedule.pdf",
-          "last_checked": "2026-11-21"
+          "title": "MCMUA: One-Day Events",
+          "url": "https://mcmua.com/solid-waste-recycling/household-hazardous-waste/one-day-events/",
+          "last_checked": "2026-12-14"
+        },
+        {
+          "title": "MCMUA: HHW Item Guide",
+          "url": "https://mcmua.com/solid-waste-recycling/household-hazardous-waste/item-guide/",
+          "last_checked": "2026-12-14"
+        },
+        {
+          "title": "MCMUA: 2026 Transfer Station & Office Holiday Schedule (PDF)",
+          "url": "https://mcmua.com/docs/MCMUA%20TransferStation-Office%20Holiday%20Schedule.pdf",
+          "last_checked": "2026-12-14"
         }
       ]
     },
@@ -783,76 +1006,86 @@
         }
       ],
       "events": [],
-      "dates_note": "Hazardous waste collection events: the county says the 2026 program has concluded and to check back next year for dates and locations.",
+      "dates_note": "No 2027 dates were posted as of Dec 14, 2026. The county's page says this year's program has concluded and to check back next year for dates and locations. There are no events in December 2026.",
       "who": [
         "Ocean County residents only. No contractors, businesses, schools or municipalities.",
-        "Per resident per day: up to 20 paint cans, 20 spray cans, 5 gallons of motor oil and 5 gallons of antifreeze.",
-        "Motor oil can't be mixed with gas, water or antifreeze."
+        "Per resident per day at the recycling centers: up to 20 paint cans, 20 spray cans, 5 gallons of motor oil and 5 gallons of antifreeze.",
+        "Motor oil can't be mixed with gas, water or antifreeze.",
+        "Collection events need registration. Bring proof of residency, such as a driver's license or tax bill. Free.",
+        "At collection events: up to 200 lb of dry material and 20 gallons of liquid per household. No container over 5 gallons. Keep items in original containers, except oil and gasoline."
       ],
       "accepts": {
         "paint_oil": true,
         "paint_latex": true,
         "motor_oil": true,
         "aerosol_can": true,
+        "spray_paint": true,
         "battery_rechargeable": true,
         "battery_lead_acid": true,
         "battery_alkaline": false,
         "electronics": true
       },
       "takes_empty_cans": true,
+      "events_only": [
+        "household_chemicals"
+      ],
       "accept_notes": {
-        "paint_oil": "Stains, varnishes, polyurethanes and wood preservatives are not accepted at the centers.",
-        "aerosol_can": "The county takes full or empty spray cans, such as paint and bug spray.",
+        "paint_oil": "Stains, varnishes, polyurethanes and wood preservatives are not accepted at the centers. The county sends them to its hazardous waste collection events.",
+        "aerosol_can": "The county takes full or empty spray cans, such as paint, bug spray and finishes. Regular spray cans that belong in curbside recycling aren't taken.",
         "battery_alkaline": "The county says standard alkaline batteries may generally go in household trash.",
         "battery_rechargeable": "Tape the terminals or bag each battery.",
+        "battery_lead_acid": "Car and boat batteries.",
         "electronics": "TVs, computers, phones, scanners, DVD players and more.",
-        "household_chemicals": "The recycling centers' special waste list doesn't name household chemicals. The county's hazardous waste collection events take them, and no 2027 date is posted yet."
+        "household_chemicals": "The recycling centers' special waste list doesn't name household chemicals. The county's collection events take cleaning products, pool chemicals and pesticides, and no 2027 date is posted yet.",
+        "spray_paint": "The paint program takes latex, oil-based, spray and boat paints, full or empty."
       },
       "phone": "Northern center 732-367-0802, Southern center 609-978-0913",
       "sources": [
         {
+          "title": "Ocean County: Department of Solid Waste Management",
+          "url": "https://www.co.ocean.nj.us/OC/SolidWaste/frmHomeSW.aspx",
+          "last_checked": "2026-12-14"
+        },
+        {
           "title": "Ocean County: Paint Recycling Program",
           "url": "https://co.ocean.nj.us/OC/SolidWaste/frmRegContentSW.aspx?ID=790ae3d9-6585-4ed5-bc18-6352e31bceb4",
-          "last_checked": "2026-11-22"
+          "last_checked": "2026-12-14"
         },
         {
           "title": "Ocean County: Motor Oil & Filters",
           "url": "https://co.ocean.nj.us/OC/SolidWaste/frmRegContentSW.aspx?ID=df7862ea-f7d3-44d6-9fee-875a9a540371",
-          "last_checked": "2026-11-22"
+          "last_checked": "2026-12-14"
         },
         {
           "title": "Ocean County: Antifreeze",
           "url": "https://co.ocean.nj.us/OC/SolidWaste/frmRegContentSW.aspx?ID=FD9CDC40-D19B-452C-BB46-BDAA9B19DC07",
-          "last_checked": "2026-11-22"
+          "last_checked": "2026-12-14"
         },
         {
           "title": "Ocean County: Batteries (rechargeable)",
           "url": "https://co.ocean.nj.us/OC/SolidWaste/frmRegContentSW.aspx?ID=ba0b79eb-4627-4906-a7b5-805b5e9756cf",
-          "last_checked": "2026-11-22"
+          "last_checked": "2026-12-14"
         },
         {
           "title": "Ocean County: Car & Boat Batteries",
           "url": "https://co.ocean.nj.us/OC/SolidWaste/frmRegContentSW.aspx?ID=1ffd07dd-2ea3-45d9-8082-7638ec2df2a6",
-          "last_checked": "2026-11-22"
+          "last_checked": "2026-12-14"
         },
         {
           "title": "Ocean County: Electronics Recycling Program",
           "url": "https://co.ocean.nj.us/OC/SolidWaste/frmRegContentSW.aspx?ID=de526036-a6e4-4177-9de5-39bba8233a16",
-          "last_checked": "2026-11-22"
+          "last_checked": "2026-12-14"
         },
         {
           "title": "Ocean County: Aerosols",
           "url": "https://co.ocean.nj.us/OC/SolidWaste/frmRegContentSW.aspx?ID=43135996-305f-49c8-8f74-bbc63a95227a",
-          "last_checked": "2026-11-22"
+          "last_checked": "2026-12-14"
         },
         {
           "title": "Ocean County: Household Hazardous Waste Collection Program",
           "url": "https://co.ocean.nj.us/OC/SolidWaste/frmHHWP.aspx",
-          "last_checked": "2026-11-22"
+          "last_checked": "2026-12-14"
         }
-      ],
-      "events_only": [
-        "household_chemicals"
       ]
     },
     "Passaic County": {
@@ -861,7 +1094,7 @@
       "how": "One-day household hazardous waste collections.",
       "sites": [],
       "events": [],
-      "dates_note": "The latest collection on the county calendar was Sun, Sep 20, 2026 (7:30 AM–2:00 PM, Passaic County Community College, Wanaque Campus), which has passed. DropDay couldn't open the county's 2026 flyer, so it can't say whether a later date exists.",
+      "dates_note": "No 2027 dates could be confirmed as of Dec 14, 2026. The latest collection DropDay confirmed on the county calendar was Sun, Sep 20, 2026 (7:30 AM–2:00 PM, Passaic County Community College, Wanaque Campus), and it has passed. The county website blocked DropDay on Dec 14, 2026, so it can't say whether a later date was posted.",
       "who": [
         "Free for Passaic County residents. Proof of residency required."
       ],
@@ -883,20 +1116,46 @@
     "Salem County": {
       "run_by": "Salem County Improvement Authority (SCIA)",
       "kind": "events",
-      "how": "Household hazardous waste events listed on SCIA's home page. The listing doesn't say where they're held.",
+      "how": "Two collection days a year at the SCIA offices, 286 Welchville Road, Alloway. SCIA says they are held on the third Saturday of April and the third Saturday of October.",
       "sites": [],
       "event_hours": "8:00 AM–12:00 PM",
       "events": [],
-      "dates_note": "The 2026 events (Apr 18 and Oct 17) have passed. No 2027 dates were posted.",
-      "who": [],
-      "accepts": {},
-      "accept_notes": {},
+      "dates_note": "No events in December 2026. The 2026 events (Apr 18 and Oct 17) have passed. No 2027 dates were posted as of Dec 14, 2026.",
+      "who": [
+        "Free for Salem County residents.",
+        "Not for commercial or industrial waste."
+      ],
+      "accepts": {
+        "paint_oil": true,
+        "paint_latex": false,
+        "spray_paint": true,
+        "motor_oil": true,
+        "household_chemicals": true,
+        "battery_rechargeable": true
+      },
+      "accept_notes": {
+        "paint_latex": "SCIA lists latex paint as not accepted.",
+        "battery_rechargeable": "SCIA's list names lithium and Ni-Cd batteries.",
+        "battery_lead_acid": "SCIA's solid waste page says it accepts automotive batteries. It doesn't say where.",
+        "household_chemicals": "SCIA's list names household cleaners, pesticides, fertilizer and pool chemicals."
+      },
+      "more": "The accepted-items list is from SCIA's October 2026 event post. Medication, asbestos, explosives and unlabeled materials are not accepted.",
       "phone": "856-935-7900 ext. 16",
       "sources": [
         {
           "title": "Salem County Improvement Authority",
           "url": "https://scianj.com/",
-          "last_checked": "2026-11-21"
+          "last_checked": "2026-12-14"
+        },
+        {
+          "title": "SCIA: Solid Waste",
+          "url": "https://scianj.com/solid-waste/",
+          "last_checked": "2026-12-14"
+        },
+        {
+          "title": "SCIA: Household Hazardous Waste Collection (Oct 17, 2026)",
+          "url": "https://scianj.com/household-hazardous-waste-collection-2/",
+          "last_checked": "2026-12-14"
         }
       ]
     },
@@ -907,7 +1166,7 @@
       "sites": [],
       "event_hours": "9:00 AM–2:00 PM",
       "events": [],
-      "dates_note": "All five 2026 dates have passed (the last was Sat, Oct 17, 2026). No 2027 schedule was posted.",
+      "dates_note": "All five 2026 dates have passed (the last was Sat, Oct 17, 2026). DropDay could not open the county's page on Dec 14, 2026 to check for 2027 dates.",
       "who": [
         "Somerset County residents only. Bring proof of residency, such as a driver's license, lease or tax bill.",
         "No pre-registration. No businesses."
@@ -942,6 +1201,7 @@
     },
     "Sussex County": {
       "run_by": "Sussex County Municipal Utilities Authority (SCMUA)",
+      "short_name": "SCMUA",
       "kind": "facility_and_events",
       "how": "SCMUA's recycling center takes motor oil, antifreeze, rechargeable batteries, car batteries and electronics from residents all year. Paint and chemicals are taken only at two hazardous waste events a year.",
       "sites": [
@@ -1006,11 +1266,14 @@
           ]
         }
       ],
+      "event_hours": "The 2026 hazardous waste events ran 7:00 AM–2:00 PM.",
       "events": [],
-      "dates_note": "Hazardous waste events: SCMUA says the next one is in June 2027. No day was posted.",
+      "dates_note": "No 2027 dates were posted as of Dec 14, 2026. SCMUA's hazardous waste page says the next event is in June 2027 but gives no day. The 2026 events (Jun 6 and Nov 7) have passed.",
       "who": [
         "Sussex County residents only.",
-        "At the hazardous waste events: free up to 100 lb or 10 gallons, then $1.76 per pound."
+        "At the hazardous waste events: free up to 100 lb or 10 gallons, then $1.76 per pound.",
+        "No appointment needed. Events are held rain or shine.",
+        "No hazardous waste from commercial vehicles, schools or towns."
       ],
       "accepts": {
         "motor_oil": true,
@@ -1020,7 +1283,8 @@
         "battery_alkaline": false,
         "paint_latex": false,
         "paint_oil": false,
-        "household_chemicals": false
+        "household_chemicals": false,
+        "spray_paint": false
       },
       "accept_notes": {
         "motor_oil": "Free, up to 5 gallons per person. Pour it into the collection containers.",
@@ -1028,26 +1292,37 @@
         "battery_lead_acid": "Car batteries are taken at the Residents' Convenience Center for a fee ($0.0625 per pound).",
         "electronics": "TVs, computers and printers are free. Other electronics are $0.15 per pound, at the Residents' Convenience Area.",
         "battery_alkaline": "SCMUA says to put alkaline batteries in the trash.",
-        "paint_latex": "SCMUA says to dry it out with kitty litter and put the can in the trash.",
+        "paint_latex": "SCMUA says to dry it out with kitty litter and put the can in the trash. Latex paint is not taken at the hazardous waste event either.",
         "paint_oil": "SCMUA takes hazardous waste only at its two collection events a year. The next is in June 2027; no day was posted.",
-        "household_chemicals": "SCMUA takes hazardous waste only at its two collection events a year. The next is in June 2027; no day was posted."
+        "household_chemicals": "SCMUA takes hazardous waste only at its two collection events a year. The next is in June 2027; no day was posted.",
+        "spray_paint": "SCMUA lists spray-paint cans as hazardous waste, which it takes only at its two collection events a year. The next is in June 2027; no day was posted."
       },
       "phone": "(973) 579-6998",
+      "events_only": [
+        "paint_oil",
+        "household_chemicals",
+        "spray_paint"
+      ],
       "sources": [
         {
           "title": "SCMUA: Hazardous Waste",
           "url": "https://scmua.org/solid-waste/hazardous-waste/",
-          "last_checked": "2026-11-22"
+          "last_checked": "2026-12-14"
+        },
+        {
+          "title": "SCMUA: Recycling Events",
+          "url": "https://scmua.org/recycling/recycling-events/",
+          "last_checked": "2026-12-14"
         },
         {
           "title": "SCMUA: Visit Us",
           "url": "https://scmua.org/administration/visit-us/",
-          "last_checked": "2026-11-21"
+          "last_checked": "2026-12-14"
         },
         {
           "title": "SCMUA Recycling",
           "url": "https://scmua.org/recycling/scmua-recycling/",
-          "last_checked": "2026-11-22"
+          "last_checked": "2026-12-14"
         },
         {
           "title": "SCMUA: Facility Holiday Schedule (2026)",
@@ -1059,12 +1334,7 @@
           "url": "https://scmua.org/wp-content/uploads/2026/11/2027-HOLIDAY-SCHEDULE-11-18-26-web-REV.pdf",
           "last_checked": "2026-12-14"
         }
-      ],
-      "events_only": [
-        "paint_oil",
-        "household_chemicals"
-      ],
-      "short_name": "SCMUA"
+      ]
     },
     "Union County": {
       "run_by": "Union County Bureau of Recycling & Planning",
@@ -1073,9 +1343,11 @@
       "sites": [],
       "event_hours": "9:00 AM–2:00 PM",
       "events": [],
-      "dates_note": "All four 2026 dates have passed (the last was Sun, Oct 25, 2026). No 2027 schedule was posted.",
+      "dates_note": "All four 2026 dates have passed (the last was Sun, Oct 25, 2026). No 2027 dates were posted as of Dec 14, 2026.",
       "who": [
-        "No container over 5 gallons."
+        "No container over 5 gallons.",
+        "Only material in original or labeled containers. No empty or unlabeled containers.",
+        "Tires: limit 8 per household, no rims."
       ],
       "accepts": {
         "paint_oil": true,
@@ -1095,7 +1367,7 @@
         {
           "title": "Union County: Household Hazardous Waste",
           "url": "https://ucnj.org/recycling/household-special-waste/",
-          "last_checked": "2026-11-21"
+          "last_checked": "2026-12-14"
         }
       ]
     },
@@ -1110,7 +1382,7 @@
         }
       ],
       "events": [],
-      "dates_note": "No date was posted. PCFAWC says to check its website in early spring for the dates.",
+      "dates_note": "No 2027 dates were posted as of Dec 14, 2026. PCFAWC's recycling page says to check its website in early spring for the dates.",
       "who": [],
       "accepts": {
         "battery_rechargeable": true,
@@ -1125,19 +1397,24 @@
         {
           "title": "PCFAWC: Recycling",
           "url": "https://pcfawc.com/recycling/",
-          "last_checked": "2026-11-21"
+          "last_checked": "2026-12-14"
+        },
+        {
+          "title": "PCFAWC: Home",
+          "url": "https://pcfawc.com/",
+          "last_checked": "2026-12-14"
         },
         {
           "title": "PCFAWC: Contact",
           "url": "https://pcfawc.com/contact/",
-          "last_checked": "2026-11-21"
+          "last_checked": "2026-12-14"
         }
       ]
     }
   },
   "dates_rechecked": {
-    "on": "2026-11-22",
-    "note": "All 17 counties without an upcoming date were looked at again for 2027 hazardous waste dates. None had posted one."
+    "on": "2026-12-14",
+    "note": "All 21 counties were re-read on their official pages and each record was checked a second time. Passaic, Somerset and Middlesex blocked automated reading that day, so their records keep their November checks."
   },
   "_planning": "A site with `regular_hours` lets DropDay plan a county-level trip for the hazardous waste items the county lists as accepted (county_plan.py). Everything else in the pile goes to 'Needs checking'."
 }

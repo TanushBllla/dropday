@@ -15,6 +15,7 @@ from pathlib import Path
 from urllib.parse import quote_plus
 
 import county_plan as cp
+from before_after import ASSETS, before_after
 import gradio as gr
 
 import model as ml
@@ -402,9 +403,12 @@ def town_status(geoid):
                          "trip for the hazardous waste items your county's drop-off takes, and points you to the "
                          "official directory for everything else.")
     county_too = pl.county_confirmed(program, today())
+    waiting = pl.county_waiting(program, today())
     return town_note("dir", "Directory only", f"{name} DropDay hasn't verified this town yet. Instead of planning stops, it "
                      + ("shows your county's confirmed hazardous waste drop-off and points you to the official directory."
-                        if county_too else "points you to the official directory."))
+                        if county_too else
+                        "shows your county's hazardous waste program (no upcoming dates posted yet) and points you to the "
+                        "official directory." if waiting else "points you to the official directory."))
 
 
 def resolve_town(query):
@@ -771,10 +775,13 @@ def county_item_line(entry, program):
 
 
 def county_block(geoid, confirmed):
-    """County household hazardous waste program for a town DropDay hasn't verified. County level only, and only
-    for a confirmed county (places.county_confirmed). Any other county returns "": nothing is shown."""
+    """County household hazardous waste program for a town DropDay hasn't verified. County level only. A confirmed
+    county (places.county_confirmed) shows its dates or year-round site; a waiting one (places.county_waiting)
+    shows its program with "No upcoming dates posted yet" and no date, time or place. Otherwise ""."""
     program = pl.county_program(geoid)
     now = today()
+    if pl.county_waiting(program, now):
+        return county_waiting_block(geoid, program, confirmed, now)
     if not pl.county_confirmed(program, now):
         return ""
     county = pl.TOWNS[geoid]["county"]
@@ -818,6 +825,32 @@ def county_block(geoid, confirmed):
     return "".join(out)
 
 
+def county_waiting_block(geoid, program, confirmed, now):
+    """A county with no upcoming date: what it runs and its rules, from its own page, but nowhere to go yet."""
+    county = pl.TOWNS[geoid]["county"]
+    out = [f'<section class="directory county waiting"><h3>{icon("pin")}{esc(county)} hazardous waste program</h3>',
+           f'<p class="cty-chip"><span class="chip chip-dir">County level only</span> '
+           f'<span class="cty-date">checked {program["sources"][0]["last_checked"]}</span></p>',
+           f'<p class="cty-wait" role="note"><strong>{esc(pl.no_dates_line(now))}</strong></p>',
+           f'<p>Run by {esc(program["run_by"])}. {esc(program["how"])}</p>']
+    if program.get("dates_note") and not program["events"]:  # a county whose dates have all passed: its note is stale
+        out.append(f'<p class="cty-small">{esc(program["dates_note"])}</p>')
+    if confirmed and program["accepts"]:
+        out.append("<h4>What its page says about your items</h4>"
+                   + bullet_list(county_item_line(c, program) for c in confirmed))
+    if program.get("more"):
+        out.append(f'<p class="cty-small">{esc(program["more"])}</p>')
+    if program["who"]:
+        out.append('<details class="fold"><summary><h4>Who can use it</h4>'
+                   f'<span class="fold-n">{len(program["who"])} rule{"" if len(program["who"]) == 1 else "s"}</span></summary>'
+                   + bullet_list(esc(w) for w in program["who"]) + "</details>")
+    if program.get("phone"):
+        out.append(f'<p class="cty-small">Questions: {esc(program["phone"])}</p>')
+    sources = {str(i): src for i, src in enumerate(program["sources"])}
+    out.append(source_links(sources, sources) + "</section>")
+    return "".join(out)
+
+
 def directory_links(geoid):
     """Where to check a town's own rules: NJDEP's Recycle Coach page and the county recycling coordinator."""
     county, info = pl.county_info(geoid)
@@ -841,7 +874,9 @@ def format_directory(geoid, confirmed, day=None):
              "rules and drop-off information.",
              f"County recycling coordinator: {esc(info['coordinator_agency'])} (NJDEP list)."]
     block = county_block(geoid, confirmed)
-    items = "" if block else ('<section class="home"><h3>' + icon("list") + "Your confirmed items</h3>" + bullet_list(
+    program = pl.county_program(geoid)
+    waiting = pl.county_waiting(program, today())
+    items = "" if block and (not waiting or program["accepts"]) else ('<section class="home"><h3>' + icon("list") + "Your confirmed items</h3>" + bullet_list(
         f"<strong>{item_name({**c, 'label': label(c['item'])})}</strong> "
         f"<span class=\"kind\">({item_kind({**c, 'label': label(c['item'])})})</span>" for c in confirmed) + "</section>")
     return ('<div class="trip"><header class="trip-head"><div class="sign sign-dir"><div class="sign-ctx">'
@@ -849,7 +884,9 @@ def format_directory(geoid, confirmed, day=None):
             f'<span class="sr-only" data-dd-announce="trip">Directory only for {esc(pl.label(geoid))}.</span></div>'
             '<p class="visit-warn county-only" role="note">DropDay hasn\'t verified trip planning for this town, so it won\'t '
             "suggest town stops, town hours or a visit day. "
-            + ("Below is your county's hazardous waste drop-off, confirmed on the county's own page, then the official directory for everything else.</p>"
+            + ("Below is your county's hazardous waste program from its own page (it hasn't posted upcoming dates yet), "
+               "then the official directory for everything else.</p>" if waiting and block else
+               "Below is your county's hazardous waste drop-off, confirmed on the county's own page, then the official directory for everything else.</p>"
                if block else "Use the official directory below.</p>")
             + '<p class="meta"><a class="dd-jump" href="#town">Change town</a></p></header>'
             + block
@@ -1051,6 +1088,12 @@ def about_markdown():
     county_text = (f'For towns in {", ".join(info_only)}, it also shows the county\'s hazardous waste drop-off, marked '
                    '"County level only". A county is shown only when its official page gave the accepted items and a '
                    "place with a time that is still ahead.\n" if info_only else "")
+    waiting = [n for n, c in pl.COUNTY_HHW["counties"].items() if pl.county_waiting(c, today())]
+    county_text += (f"In the other {len(waiting)} counties ({', '.join(waiting)}), it shows the county's hazardous waste "
+                    "program and rules from its own page, with \"No upcoming dates posted yet\" and no date, time or place "
+                    "until the county posts one. All 21 counties were last read on "
+                    f"{pl.COUNTY_HHW['dates_rechecked']['on']}. {pl.COUNTY_HHW['dates_rechecked']['note'].split('. ', 1)[1]}\n"
+                    if waiting else "")
     photo_text = ("Photo suggestions are off. Two pilot photo models exist, but neither has passed the phone-photo "
                   "test yet, so a photo only adds a row that you label yourself. Photos are read on this computer and "
                   "deleted right away." if PHOTO_MODEL is None else
@@ -1464,6 +1507,9 @@ a.dd-jump { display: inline-block; padding: .3rem 0; font-weight: 700; white-spa
 #plan .stop h4, #plan .fold h4 { font-size: .98rem; margin: 1rem 0 .3rem; }
 .visit-time { font-size: 1.12rem; font-weight: 700; margin: 0; }
 .visit-label { font-size: .9rem; margin: .1rem 0 0; }
+.cty-wait { margin: .6rem 0; padding: .55rem .8rem; border-left: 4px solid var(--dd-amber-border); border-radius: 6px;
+            background: var(--dd-amber-bg); color: var(--dd-amber-text); }
+.cty-wait strong { color: inherit; }
 .visit-warn { font-size: .95rem; margin: .35rem 0 0; padding: .5rem .75rem; border-left: 4px solid var(--dd-amber-border);
               background: var(--dd-amber-bg); color: var(--dd-amber-text); border-radius: 10px; }
 .visit-warn.county-only { border-left-color: var(--dd-svc); background: var(--dd-svc-soft); color: var(--dd-ink); }
@@ -1550,6 +1596,29 @@ a.dd-jump { display: inline-block; padding: .3rem 0; font-weight: 700; white-spa
 .cmp-col li.cmp-ask span { color: var(--dd-amber-text); }
 .cmp-col li.cmp-ask { background: var(--dd-amber-bg); padding: .5rem .6rem; color: var(--dd-amber-text); border-left: 4px solid var(--dd-amber-border); }
 
+/* Before/after slider: the after picture sweeps in from the left as the handle moves right. */
+.ba { margin: 3rem 0 0; }
+.ba-h { font: 300 clamp(1.9rem, 5vw, 2.6rem)/1.1 var(--dd-display); letter-spacing: -.03em; margin: .55rem 0 1.1rem; text-wrap: balance; }
+.ba-stage { position: relative; aspect-ratio: 800 / 420; border-radius: 20px; overflow: hidden; background: #E4DED5;
+            user-select: none; -webkit-user-select: none; touch-action: pan-y; }
+.ba-before, .ba-after { position: absolute; inset: 0; }
+.ba-stage img { display: block; width: 100%; height: 100%; object-fit: cover; pointer-events: none; }
+.ba-after { clip-path: inset(0 calc(100% - var(--pos)) 0 0); }
+.ba-handle { position: absolute; top: 0; bottom: 0; left: var(--pos); width: 3px; margin-left: -1.5px; background: #141414; pointer-events: none; }
+.ba-handle::after { content: "‹ ›"; position: absolute; top: 50%; left: 50%; display: grid; place-items: center;
+                    width: 48px; height: 48px; margin: -24px 0 0 -24px; border-radius: 50%; background: var(--dd-lime);
+                    box-shadow: inset 0 0 0 2px #141414; color: #141414; font: 700 1.25rem/1 var(--dd-display); }
+.ba-tag { position: absolute; top: 14px; padding: .4rem .85rem; border-radius: 999px; font: 600 .9rem/1 var(--dd-display); pointer-events: none; }
+.ba-tag-after { left: 14px; background: var(--dd-lime); color: #141414 !important; box-shadow: inset 0 0 0 1.5px #141414; }
+.ba-tag-before { right: 14px; background: #262626; color: #FBF7F0 !important; }
+.ba-range { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: ew-resize;
+            -webkit-appearance: none; appearance: none; }
+.ba-stage:has(.ba-range:focus-visible) { outline: 3px solid var(--dd-focus); outline-offset: 3px; }
+.ba-cap { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem 1.4rem; margin-top: .9rem; }
+.ba-cap p { margin: 0; color: var(--dd-muted); line-height: 1.5; }
+.ba-cap strong { color: var(--dd-ink); }
+.ba-note { margin: .6rem 0 0; color: var(--dd-muted); font-size: .9rem; }
+@media (max-width: 560px) { .ba-cap { grid-template-columns: 1fr; } .ba-tag { top: 10px; font-size: .82rem; } }
 /* ---- Review fixes (2026-12-14) ---- */
 /* Information-only signs: ink text on mint. These must beat the white text rules for the verified sign. */
 #plan .sign.sign-svc h2, #plan .sign.sign-dir h2, #plan .sign.sign-svc .when, #plan .sign.sign-svc .coverage,
@@ -1633,7 +1702,8 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   .sign, .hook, .cmp-town, .stop-mark, .chip-ok, .band, .hook-towns p { background: none !important; color: #000 !important;
     border: 2px solid #000 !important; box-shadow: none !important; clip-path: none !important; }
   .sign *, .hook *, .cmp-town *, .band * { color: #000 !important; }
-  .mosaic, .how, .mast-pill { display: none !important; }
+  .mosaic, .how, .mast-pill, .ba-range, .ba-handle, .ba-before, .ba-tag { display: none !important; }
+  .ba-after { clip-path: none !important; }
   body, .gradio-container, .gradio-container * { color: #000 !important; }
   body, .gradio-container { background: #fff !important; }
   .band, .hook { padding-inline: 1rem !important; border-radius: 12px; }
@@ -1643,6 +1713,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 @media (forced-colors: active) {
   .sign, .hook, .cmp-town, .stop-mark, .chip, .how li, .hook-towns p, button.primary { border: 2px solid CanvasText; }
   .mosaic { display: none; }
+  .ba-handle { background: CanvasText; } .ba-stage { border: 2px solid CanvasText; }
   .meter i { forced-color-adjust: none; border: 1.5px solid CanvasText; }
   .meter i.on { background: CanvasText; }
   .band, .hook { padding-inline: 1rem; border: 2px solid CanvasText; border-radius: 12px; }
@@ -1734,6 +1805,14 @@ JS = """
   // meant, instead of taking whichever town the list happens to show first.
   let arrowed = false;
   document.addEventListener('input', (e) => { if (isList(e.target)) { settled.delete(e.target); arrowed = false; } });
+  // Before/after slider: the value is how much of the "after" picture shows, from the left.
+  document.addEventListener('input', (e) => {
+    const r = e.target;
+    if (!(r.classList && r.classList.contains('ba-range'))) return;
+    const v = Number(r.value);
+    r.closest('.ba-stage').style.setProperty('--pos', v + '%');
+    r.setAttribute('aria-valuetext', v >= 100 ? 'All after' : v <= 0 ? 'All before' : v + '% after');
+  });
   // An item's (or the visit day's) list closes when focus leaves it. (Its handler runs only on a real pick now, so nothing else
   // redraws the box on blur; without this its one-line list stayed open after Tab.)
   // Chrome lets Tab land on a scrollable box, and Gradio's open option list is one: Tab went there, Gradio then
@@ -1876,6 +1955,8 @@ def masthead():
     county_line = (f"In towns across {esc(named)} {'counties' if len(counties) > 1 else 'County'}, it also plans "
                    "county-level drop-off trips for hazardous waste, from the county's own pages; those towns' own "
                    "rules aren't verified. " if counties else "")
+    county_line += ("Every town in all 21 New Jersey counties gets its county's hazardous waste program, with dates "
+                    "only when the county has posted them. ")
     how = ('<ol class="how" aria-label="How it works">'
            "<li><span>1</span>Type your stuff in your own words</li>"
            "<li><span>2</span>Confirm what each item is</li>"
@@ -1887,9 +1968,9 @@ def masthead():
             "<h1>Turn a pile of stuff into one verified drop-off trip.</h1>"
             '<p class="mast-lede">Type what you want to get rid of. DropDay suggests what each thing is, you confirm it, '
             "and your town's official rules decide where it goes.</p>"
-            f'<p class="mast-cov">Trip planning is verified for {verified}. {county_line}Every other New Jersey town gets the '
+            f'<p class="mast-cov">Trip planning is verified for {verified}. {county_line}Everything else points to the '
             "official directory, and DropDay says so.</p>"
-            + mosaic() + how + hook_sign(towns) + "</header>")
+            + mosaic() + how + before_after() + hook_sign(towns) + "</header>")
 
 
 STEP_TILES = ("var(--dd-t2)", "var(--dd-t3)", "var(--dd-t4)", "var(--dd-t1)")
@@ -1931,6 +2012,8 @@ def busy_off(elem_id, go=""):
     then = f" window.ddGo && window.ddGo('{go}');" if go else ""
     return f"() => {{ window.ddBusy && window.ddBusy('{elem_id}', false);{then} }}"
 
+
+gr.set_static_paths(paths=[ASSETS])  # the before/after pictures
 
 with gr.Blocks(title="DropDay", analytics_enabled=False) as demo:
     rows_state = gr.State([])

@@ -59,11 +59,13 @@ Dec 12, 2026, because Old Bridge's 2026 paint days end then. After that, use the
   (added 2026-12-14). The trip covers only items the county's year-round site lists as accepted, with
   hours, published closures and a visit-day check, and is labeled "County level only". Everything else
   goes to "Needs checking" with the town's official links.
-- **County level, information only: 6 counties.** Burlington, Camden, Monmouth, Morris, Ocean and Sussex. A directory-only town there
-  also sees the county's household hazardous waste drop-off: where, when, who may use it, and which of
-  DropDay's items the county's page lists. A county is shown only when its official page gave the
-  accepted items and a place with a time that is still ahead. All 21 county pages were read on
-  Nov 21, 2026 and re-checked on Nov 22; the other 15 had no 2027 date posted, so they are not shown.
+- **County hazardous waste program: all 21 counties.** Every directory-only town also sees its
+  county's household hazardous waste program: who runs it, who may use it, and which of DropDay's
+  items the county's page lists. Dates or a site appear only for the 7 confirmed counties (Atlantic,
+  Burlington, Camden, Monmouth, Morris, Ocean, Sussex). The other 14 (Bergen, Cape May, Cumberland, Essex, Gloucester, Hudson, Hunterdon, Mercer, Middlesex, Passaic, Salem, Somerset, Union and Warren) had no 2027 date
+  posted, so they say "No upcoming dates posted yet. Check back in January." and give no date, time or
+  place. All 21 county pages were re-read on Dec 14, 2026 and checked a second time by a separate
+  agent; Passaic, Somerset and Middlesex blocked automated reading that day and keep their November checks.
 
 **Tagline:** Type your junk in your own words. Get one verified drop-off trip.
 
@@ -96,7 +98,7 @@ town, or two towns share a name, DropDay asks which one you mean.
    - one card per stop: address, directions, regular hours, what to bring, and the source with the date it was checked
    - a checklist you can download
 5. Anything it can't verify stays out of the trip, with a number to call. Towns DropDay hasn't
-   verified get a "Directory only" page with official links (plus the county's hazardous waste drop-off in six confirmed counties) instead of a guessed plan.
+   verified get a "Directory only" page with official links (plus the county's hazardous waste program in every county, with dates only where the county has posted them) instead of a guessed plan.
 
 **How we built it.**
 - **Stack:** Python, scikit-learn and Gradio. No paid APIs, accounts or GPU.

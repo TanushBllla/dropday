@@ -13,7 +13,7 @@ link, and its sources.
 |---|---|---|
 | **Verified town** | Chesterfield Township (Burlington County), Old Bridge Township (Middlesex County) | A full trip: every item, town and county stops, hours, closures, visit-day check |
 | **County level only** | The other 149 towns in Burlington, Monmouth, Ocean and Sussex counties | A trip for the **hazardous waste items** the county's year-round site lists as accepted, with hours, published closures and a visit-day check. Everything else goes to "Needs checking" |
-| **Directory only** | Every other NJ town | Official links (NJDEP Recycle Coach, county coordinator). In Camden and Morris it also shows the county's hazardous waste program, marked "County level only" |
+| **Directory only** | Every other NJ town | Official links (NJDEP Recycle Coach, county coordinator), plus the county's hazardous waste program, marked "County level only". In Atlantic, Camden and Morris it shows dates or the appointment site; in the other 14 counties it says "No upcoming dates posted yet" and gives no date, time or place |
 
 A town is never shown as verified unless its own rules file exists. County-level trips are built by
 `county_plan.py` from `data/nj/county_hhw.json` with the same planner as the verified towns. An item
@@ -24,21 +24,22 @@ hours not published" instead of "open".
 
 The app opens in **light mode** (it adds `?__theme=light`); use `?__theme=dark` for dark mode.
 
-**County layer (added 2026-11-21, narrowed 2026-11-22).** `data/nj/county_hhw.json` has what each of
-the 21 counties' official hazardous waste pages said. The app shows a county only when it is
-**confirmed** (`places.county_confirmed`): the page gave an accepted-items list and a place with a
-time that is still ahead, meaning a year-round site with published hours or a dated event.
-- **Shown (6):** Burlington, Monmouth and Morris (year-round hazardous waste sites; Morris by
-  appointment), Camden (dated events Mar 20, Apr 17, May 15 and Jun 5, 2027), and Ocean and Sussex
-  (year-round county recycling centers that take some of these items; their hazardous waste events
-  have no 2027 date yet, and the block says so).
-- **Not shown (15):** their 2026 events had finished and no 2027 date was posted. All 15 were looked
-  at again on Nov 22, 2026. Towns there get the official directory only. The entries stay in the file
-  so a county appears by itself once a date is added.
+**County layer (all 21 counties re-read 2026-12-14).** `data/nj/county_hhw.json` has what each of
+the 21 counties' official hazardous waste pages said, read by one agent per region and checked
+again by a second agent that re-opened every source and dropped anything it couldn't confirm.
+- **Confirmed (7)** (`places.county_confirmed`: an accepted-items list and a place with a time still
+  ahead): Burlington, Monmouth, Ocean and Sussex (year-round sites, planned as trips), Morris
+  (appointment only), Atlantic (ACUA, six 2027 dates from Apr 3) and Camden (six 2027 dates from Mar 20).
+- **Waiting (14)** (`places.county_waiting`): Bergen, Cape May, Cumberland, Essex, Gloucester, Hudson, Hunterdon, Mercer, Middlesex, Passaic, Salem, Somerset, Union and Warren. Their 2026 events are over and no 2027 date was
+  posted on Dec 14, 2026. Towns there see the county's program, rules and sources with "No upcoming
+  dates posted yet. Check back in January." (in December; later months say to check the county's
+  page). No date, time or place is shown until the county posts one.
+- Passaic, Somerset and Middlesex blocked automated reading on Dec 14, so their records keep their
+  November checks. Passaic and Mercer have no item list, so their item lines are left out.
 
-An item a confirmed county's page doesn't mention is shown as "doesn't say", never as accepted. A
-county drops off by itself after its last date (Camden after Jun 5, 2027). Re-check the county pages
-in early 2027, when most post new schedules.
+An item a county's page doesn't mention is shown as "doesn't say", never as accepted. A dated county
+moves to waiting by itself after its last date (Camden after Oct 16, 2027). Re-check the county pages
+in January 2027, when most post new schedules.
 
 > **Same pile of stuff. Two NJ towns. Two different plans.** On Sat, Dec 12, the example list is
 > 2 stops in Chesterfield and 1 stop in Old Bridge. See [DEMO.md](DEMO.md).
@@ -188,7 +189,7 @@ when it starts. That takes under a second and gives the same model every time.
 | `evaluate.py` | Reproducible comparison on fixed benchmarks. |
 | `model_config.json` | The shipped model's settings and pre-fill rule: v8 since 2026-11-21 (copied from `experiments/v8/candidate/`). |
 | `data/rules.json`, `data/rules_old_bridge.json` | One rules file per verified town: every facility, hour, closure, event date and rule, with its official source link and last-checked date. |
-| `data/nj/county_hhw.json` | What each county's official household hazardous waste page said (checked 2026-11-21; Monmouth, Ocean, Sussex and Somerset 2026-11-22). The app shows only confirmed counties. County level only. |
+| `data/nj/county_hhw.json` | What each county's official household hazardous waste page said (all 21 re-read 2026-12-14; Passaic, Somerset and Middlesex kept their November checks). Confirmed counties show dates; the rest show "No upcoming dates posted yet". County level only. |
 | `data/nj/` | `towns.csv` and `zip_towns.csv` (565 NJ towns, 598 ZIP areas, from Census 2020 files) and `statewide.json` (all 21 counties' official directory links, and which towns are verified). |
 | `scripts/build_nj_lookup.py` | Rebuilds `towns.csv` and `zip_towns.csv` from the Census files. |
 | `scripts/check_ui_flow.py` | Browser check of the whole page (see above). `scripts/check_ui_motion.py` is the older motion-only check. |

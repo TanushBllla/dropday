@@ -1,8 +1,30 @@
 # DropDay progress
 
-_Last updated: 2026-12-14 (county-level hazardous waste trips for 149 towns in 4 counties; light mode by default; county layer shows the 6 confirmed counties; county data for all 21 on file; v8 text model shipped by the owner's decision, v3 kept for rollback; pilot session checklist for one volunteer; photo suggestions still off). Hackathon deadline per the official rules page: Dec 20, 2026, 9:00 PM PST (Dec 21, 12:00 AM EST)._
+_Last updated: 2026-12-14 (all 21 counties re-read and shown: 7 with dates or sites, 14 "No upcoming dates posted yet"; before/after slider with AI pictures; county-level hazardous waste trips for 149 towns in 4 counties; light mode by default; county data for all 21 on file; v8 text model shipped by the owner's decision, v3 kept for rollback; pilot session checklist for one volunteer; photo suggestions still off). Hackathon deadline per the official rules page: Dec 20, 2026, 9:00 PM PST (Dec 21, 12:00 AM EST)._
 
-## Latest: county-level hazardous waste trips, light mode, holiday closures (2026-12-14)
+## Latest: all 21 counties, "no dates yet", before/after slider (2026-12-14, evening)
+
+Asked for: all 21 counties with dates after December, saying "no dates till Jan" where none are
+posted; and a before/after picture slider.
+- **County research:** 5 regional agents re-read every county's official page, then 5 separate
+  checkers re-opened every source. New: Atlantic (ACUA) posted six 2027 dates (Apr 3, May 1, Jun 5,
+  Jul 10, Sep 11, Nov 6); Camden added Sep 18 and Oct 16, 2027. No other county had a 2027 date.
+  Checkers fixed: Morris electronics wrongly listing phones and a non-existent online booking (call
+  instead), plus its Dec 25 / Jan 1 closures from MCMUA's PDF; Burlington's Thanksgiving note; a
+  guessed Gloucester township; three unconfirmed past Mercer dates; Ocean's phone numbers now sourced.
+  Passaic, Somerset and Middlesex blocked automated reading (HTTP 403) and keep their November checks.
+- **Waiting tier (`places.county_waiting`, `app.county_waiting_block`):** the 14 counties without a
+  date (Bergen, Cape May, Cumberland, Essex, Gloucester, Hudson, Hunterdon, Mercer, Middlesex, Passaic, Salem, Somerset, Union and Warren) now show their program, rules and sources with "No upcoming dates posted yet. Check
+  back in January." (December only; later months say to check the county's page). Never a date, time
+  or place. A dated county whose dates have all passed moves here and hides its stale dates note.
+- **Before/after slider (`before_after.py`):** two AI-generated pictures made in Figma (a messy curb,
+  then the same curb sorted into boxes), saved as `assets/before.jpg` and `assets/after.jpg` (1280x720,
+  about 310 KB each), labeled "Illustrations made with AI for this page". A real range input drives it
+  (keyboard, drag, screen readers).
+
+**Verified (2026-12-14, evening):** 220 unit tests pass.
+
+## Earlier: county-level hazardous waste trips, light mode, holiday closures (2026-12-14)
 
 - **County-level trips (`county_plan.py`):** unverified towns in Burlington, Monmouth, Ocean and Sussex
   (149 towns) get a real trip for the hazardous waste items the county's year-round site lists as
