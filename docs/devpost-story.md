@@ -19,6 +19,8 @@ A timed test with volunteers: each person plans the same disposal trips twice, o
 
 1. **Type your stuff in your own words**, one item per line, **or snap a photo** of each item (optional). Enter your New Jersey town or ZIP code, never a street address. If a ZIP covers several towns, DropDay asks which one.
 2. **Confirm what each item is.** A machine-learning model suggests the item. When it isn't sure, or a word could mean two things ("bags": plastic or paper?), it shows one-tap choices instead of guessing. Paint and batteries get a follow-up question, because the type changes where they go. A photo works the same way: it suggests one of seven kinds of item (laptop, plastic bags, cardboard or paper, paint, battery, spray can, clothes or shoes), and you confirm it. A spray can is never pre-filled, because a photo can't show what's inside or whether it's empty. Photos are read on the computer running DropDay and deleted right away.
+
+   **Phone camera by QR code:** at a desk, click the QR icon in the photo box and scan it with your phone. Each photo you take on the phone shows up on the computer as a new item a second or two later, with its suggestion. Each computer page gets its own pairing code, which expires after 30 minutes, and photos wait only in memory until the page picks them up.
 3. **Get one trip from official rules:**
    - stops with addresses, directions, hours and what to bring
    - an optional visit day, checked against published hours, closures and one-day events
@@ -47,10 +49,11 @@ Anything it can't verify stays out of the trip, with a number to call. The summa
 - **The model only names the item.** It never decides where anything goes. Each town's rules are a separate JSON file with source links and check dates, so adding a town means verifying its facts, not retraining.
 - **Model:** TF-IDF features plus small pretrained word embeddings, with logistic regression. It's trained on 441 phrases I wrote for the project and 1,809 labeled item names from Toronto's public Waste Wizard list.
 - **Photo model:** a frozen, pretrained image network (MobileNetV3 Small) turns each photo into features, and a scikit-learn logistic regression picks the item. It's trained on 9,168 photos from open datasets (Wikimedia Commons, Openverse, TrashNet, TrashBox, Kaggle and Roboflow sets). Every photo was looked at by one agent and checked again by a separate reviewer before training, with licenses and credits recorded for each one. It only pre-fills an item when its top score is at least 0.6 and well ahead of the next guess.
+- **Phone link:** the QR code (made with `segno`) opens a small phone page served by the same Gradio app, through a free temporary Gradio share link, so it works on Wi-Fi or cellular data. If that link can't be made, it falls back to the computer's Wi-Fi address. A timer on the computer page picks up waiting photos and runs them through the same photo model.
 - **Choosing settings:** grouped cross-validation, so paraphrases never leak between training and testing. The same method set when the app should ask instead of guess.
 - **Town lookup:** Census 2020 ZIP-to-town files for all 565 NJ municipalities.
 - **County data:** all 21 counties' official hazardous waste pages were read, then a second pass re-opened every source and dropped anything it couldn't confirm.
-- **Testing:** 250 unit tests, plus a browser check that runs the whole page at phone and desktop widths, in light and dark mode.
+- **Testing:** 255 unit tests, plus a browser check that runs the whole page at phone and desktop widths, in light and dark mode.
 
 ## Results (stated honestly)
 
