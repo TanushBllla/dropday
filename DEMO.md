@@ -139,6 +139,11 @@ The paint is under **Not possible on Sat, Dec 19**: Sussex County takes oil-base
 hazardous waste days, and DropDay names the next one, **Sat, Jun 5, 2027**, more than two months
 away. "It won't send you somewhere that isn't open."
 
+**Phone camera, if you want it.** Start the app with `python app.py --phone`. In step 2, click the
+QR-code icon next to Upload and Camera, scan it with your phone, and take a photo of the paint can. It shows up
+on the computer as "Photo 1" a second or two later. Film the computer screen and say "the photo came from my
+phone". Your phone and computer need to be on the same Wi-Fi.
+
 **Snap a photo instead of typing (about 20 seconds).** In step 2, under **Or snap a photo (optional)**,
 upload a phone photo of a paint can or a battery. It becomes a row named "Photo 1" with a suggestion, and
 DropDay still asks the paint or battery type.

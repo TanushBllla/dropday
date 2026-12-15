@@ -109,6 +109,14 @@ You need **Python 3.10 or newer**. The `python3` that ships with macOS is 3.9, w
 
 Next time, you only need steps 2, `source .venv/bin/activate`, and 5.
 
+**Use your phone's camera (optional).** Start the app with `python app.py --phone` instead. In step 2, the
+photo box gets a QR-code button next to Upload and Camera. Click it, scan the QR code with your phone (on the
+same Wi-Fi), and each photo you take appears on the computer as a new item a second or two later.
+- With `--phone`, the app listens on your home network (not just this computer), so anyone on the same Wi-Fi
+  could open it. Photos still need the pairing code in that page's QR code, which expires after 30 minutes.
+- A phone photo waits in the computer's memory until the page picks it up, and is never saved to disk.
+- macOS may ask whether Python can accept incoming connections. Allow it, or the phone can't connect.
+
 ### Try it
 
 The page has four steps: where you are, what you have, check each item, pick a day and get your plan.

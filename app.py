@@ -9,6 +9,8 @@ Run with:  python app.py
 """
 
 import html
+import os
+import time
 import tempfile
 from datetime import date, timedelta
 from pathlib import Path
@@ -19,6 +21,7 @@ from before_after import ASSETS, before_after
 import gradio as gr
 
 import model as ml
+import phone_link as phone
 import photo as ph
 import places as pl
 import rules as rl
@@ -392,12 +395,80 @@ def add_photo(path, texts):
     if img is None:
         return ([list(texts), "DropDay couldn't open that photo. Try a JPG or PNG, or type the item instead.",
                  gr.update()] + [gr.update()] * (5 * MAX_ITEMS + 4) + [gr.update(value=None)])
+    return add_image(img, texts) + [gr.update(value=None)]
+
+
+def add_image(img, texts, where="The photo"):
+    """One opened photo -> one new editable row with the photo's suggestion."""
     s = ph.suggest(PHOTO_MODEL, img)
-    del img
     name = f"Photo {sum(1 for t in texts if t and t.startswith('Photo ')) + 1}"
-    status = ("Check the photo's suggestion below and answer any questions. The photo has already been deleted. "
+    status = (f"Check the photo's suggestion below and answer any questions. {where} has already been deleted. "
               "Pressing **Make my trip plan** confirms the items as they're shown.")
-    return append_row(texts, name, photo_hint(s), s["preselect"], s["choices"], status) + [gr.update(value=None)]
+    return append_row(texts, name, photo_hint(s), s["preselect"], s["choices"], status)
+
+
+# ---------- phone camera link: a QR code on the computer, photos sent from the phone ----------
+
+PHONE_PORT = int(os.environ.get("GRADIO_SERVER_PORT", "7860"))
+
+
+def start_pairing():
+    """A pairing code and QR code for this computer page (phone mode only)."""
+    code = phone.new_code()
+    ip = phone.lan_address()
+    if ip is None:
+        return code, ('<div class="phone-card"><p>DropDay can\u2019t find this computer on a Wi-Fi network, so a phone '
+                      "can't reach it. Connect to Wi-Fi and reload the page.</p></div>")
+    url = f"http://{ip}:{PHONE_PORT}/phone?pair={code}"
+    return code, (f'<div class="phone-card"><div class="phone-qr" role="img" aria-label="QR code that opens the '
+                  f'phone camera page">{phone.qr_svg(url)}</div><div><p class="phone-h">{icon("camera")}Use your '
+                  "phone's camera</p><p>Scan this with your phone's camera. Your phone needs to be on the same Wi-Fi. "
+                  "Each photo you take shows up here as a new item a second or two later.</p>"
+                  f'<p class="phone-url">Or type <span>{esc(url)}</span></p></div></div>')
+
+
+def phone_poll(code):
+    """Timer tick: a new value only when a phone photo is waiting (so nothing else runs otherwise)."""
+    return time.time() if phone.waiting(code) else gr.skip()
+
+
+def pull_phone_photo(code, texts):
+    """Add the oldest waiting phone photo as a new row."""
+    img = phone.take(code)
+    if img is None:
+        return [gr.update()] * (3 + 5 * MAX_ITEMS + 4)
+    return add_image(img, texts, where="The phone photo")
+
+
+def phone_page_load(request: gr.Request):
+    code = request.query_params.get("pair", "") if request else ""
+    if phone.known(code):
+        msg = ('<p class="phone-ok">Connected to your computer.</p><p>Tap the box below and choose '
+               "<strong>Take Photo</strong>. One item per photo. Each photo goes to the item list on your computer.</p>")
+    else:
+        msg = ('<p class="field-error">This link has expired or isn\u2019t from this computer. Scan the QR code on the '
+               "computer again.</p>")
+    return code, msg
+
+
+def send_phone_photo(path, code, sent):
+    """Phone side: open the photo, hand it to the computer page, delete the upload."""
+    if not path:
+        return gr.update(), gr.update(), sent
+    try:
+        img = ph.load_image(path)
+    except Exception:
+        img = None
+    finally:
+        forget_upload(path)
+    if img is None:
+        return "<p class=\"field-error\">That photo couldn't be opened. Try again.</p>", gr.update(value=None), sent
+    if not phone.put(code, img):
+        return ('<p class="field-error">This link has expired, or too many photos are waiting. Scan the QR code on '
+                "the computer again.</p>"), gr.update(value=None), sent
+    sent += 1
+    return (f'<p class="phone-ok">Sent {sent} photo{"s" if sent > 1 else ""} to your computer.</p>'
+            "<p>Take another, or go back to the computer to check each item.</p>"), gr.update(value=None), sent
 
 
 # ---------- where: town or ZIP (New Jersey only, never a street address) ----------
@@ -1457,6 +1528,21 @@ footer { display: none !important; }  /* Gradio's own footer; DropDay's is below
 .step-h, #plan .sign { scroll-margin-top: 1rem; }
 .step-h h2:focus, #plan .sign h2:focus { outline: none; }  /* focused by script after it appears; not a control */
 #photo-ready { padding: .2rem 0 .5rem; }
+.phone-card { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.25rem; margin-top: .75rem;
+  padding: 1rem; border: 1.5px solid var(--dd-line); border-radius: 16px; }
+.phone-qr { flex: none; line-height: 0; border-radius: 8px; overflow: hidden; }
+.phone-qr svg { width: 168px; height: 168px; }
+.phone-card > div:last-child { flex: 1 1 14rem; }
+.phone-card p { margin: 0 0 .4rem; color: var(--dd-muted); font-size: .97rem; }
+.phone-card .phone-h { display: flex; align-items: center; gap: .4rem; color: var(--dd-ink); font-weight: 700; font-size: 1.05rem; }
+.phone-url span { color: var(--dd-ink); word-break: break-all; font-family: ui-monospace, Menlo, monospace; font-size: .85rem; }
+#phone-link:not(.open) { display: none !important; }
+.phone-card .phone-h:first-child { margin-top: 0; }
+.phone-mast { padding: 1.2rem 0 .4rem; }
+.phone-mast h1 { margin: .6rem 0 0; font: 300 2rem/1.15 var(--dd-display); letter-spacing: -.02em; }
+#phone-msg p, .phone-note { margin: 0 0 .5rem; font-size: 1rem; }
+.phone-ok { color: var(--dd-ink); font-weight: 700; }
+.phone-note { color: var(--dd-muted); margin-top: .75rem; }
 #photo-path { margin-top: 1.25rem; padding-top: 1.1rem !important; gap: .5rem !important; }
 .photo-h { margin: 0; font: 700 1.125rem/1.3 var(--dd-display); color: var(--dd-ink); }
 .photo-h span { font-weight: 400; color: var(--dd-muted); }
@@ -1730,7 +1816,7 @@ a.dd-jump { display: inline-block; padding: .3rem 0; font-weight: 700; white-spa
 ul[class*=option] li { font-size: var(--input-text-size) !important; }
 #photo [data-testid="block-label"], #photo label { font-size: 1rem !important; }
 /* The photo drop zone gets a visible edge (4.1:1). */
-#photo { border: 1.5px dashed var(--dd-line) !important; border-radius: 16px !important; }
+#photo, #phone-cam { border: 1.5px dashed var(--dd-line) !important; border-radius: 16px !important; }
 /* Eyebrows: regular weight at body size, as in the reference. */
 .mast-eyebrow, .eyebrow { font: 400 .95rem/1.4 var(--dd-display); letter-spacing: .02em; }
 /* The paint/battery question uses the same pills as the quick picks. */
@@ -1993,6 +2079,35 @@ JS = """
     if (lastTown !== null && town !== lastTown) { void head.offsetWidth; head.classList.add('dd-arrive'); }
     lastTown = town;
   }).observe(document.body, {childList: true, subtree: true, characterData: true, attributes: true, attributeFilter: ['data-dd-seen']});
+
+  // A third button in the photo box's icon row (after Upload and Camera): show the phone QR code.
+  // Gradio re-draws that row, so the button is put back whenever it goes missing.
+  const QR_ICON = '<svg viewBox="0 0 24 24" width="88%" height="88%" fill="currentColor" aria-hidden="true">'
+    + '<path d="M3 3h8v8H3zm2 2v4h4V5zm8-2h8v8h-8zm2 2v4h4V5zM3 13h8v8H3zm2 2v4h4v-4zm8-2h2v2h-2zm4 0h4v2h-4z'
+    + 'm-4 4h2v4h-2zm4 0h2v2h2v4h-4v-2h2v-2h-2zM6 6h2v2H6zm10 0h2v2h-2zM6 16h2v2H6z"/></svg>';
+  const addQrButton = () => {
+    const row = document.querySelector('#photo [data-testid="source-select"]');
+    const panel = document.querySelector('#phone-link');
+    if (!row || !panel || row.querySelector('.dd-qr')) return;
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'icon dd-qr ' + (row.querySelector('button')?.className || '').replace(/\bselected\b/, '');
+    btn.setAttribute('aria-label', 'Use your phone\u2019s camera (QR code)');
+    btn.setAttribute('title', 'Use your phone\u2019s camera');
+    btn.setAttribute('aria-controls', 'phone-link');
+    btn.setAttribute('aria-expanded', panel.classList.contains('open') ? 'true' : 'false');
+    btn.innerHTML = QR_ICON;
+    btn.addEventListener('click', (e) => {
+      e.preventDefault(); e.stopPropagation();
+      const open = !panel.classList.contains('open');
+      panel.classList.toggle('open', open);
+      btn.setAttribute('aria-expanded', String(open));
+      if (open) panel.scrollIntoView({behavior: calm.matches ? 'auto' : 'smooth', block: 'nearest'});
+    });
+    row.appendChild(btn);
+  };
+  new MutationObserver(addQrButton).observe(document.body, {childList: true, subtree: true});
+  addQrButton();
 }
 """
 
@@ -2160,6 +2275,15 @@ with gr.Blocks(title="DropDay", analytics_enabled=False) as demo:
             photo_in = gr.Image(label="One item per photo", sources=["upload", "webcam"], type="filepath",
                                 height=220, elem_id="photo", buttons=[],
                                 placeholder="Drop a photo here or click to upload. On a phone you can use the camera.")
+            if phone.ENABLED:
+                pair_state, phone_token = gr.State(""), gr.State(None)
+                phone_qr = plain(elem_id="phone-link")
+                phone_timer = gr.Timer(2)
+            else:
+                plain(value='<div class="phone-card"><p class="phone-h">' + icon("camera") + "Use your phone\u2019s "
+                            "camera</p><p>Start DropDay with <code>python app.py --phone</code>, and this shows a QR "
+                            "code. Scan it with a phone on the same Wi-Fi, and each photo you take appears here.</p></div>",
+                      elem_id="phone-link")
 
     with gr.Column(visible=False, elem_classes="step", elem_id="review") as step2:
         plain(value=step_heading(3, "Check each item",
@@ -2265,7 +2389,28 @@ with gr.Blocks(title="DropDay", analytics_enabled=False) as demo:
     # "Show the other town's full plan" is pressed below the plan, so bring the new plan into view.
     refreshed[-1].then(None, None, None, js="() => { window.ddShow && window.ddShow('#plan .sign'); }")
     demo.load(lambda: gr.update(choices=day_choices()), None, day_dd)  # keep the day list current
+    if phone.ENABLED:  # QR code -> phone page -> photo waits in memory -> this page adds it as a row
+        demo.load(start_pairing, None, [pair_state, phone_qr], **quiet)
+        phone_timer.tick(phone_poll, pair_state, phone_token, **quiet)
+        edited(phone_token.change(pull_phone_photo, [pair_state, rows_state], row_outputs, **quiet)
+               ).then(None, None, None, js=to_review)
+
+if phone.ENABLED:
+    with demo.route("Phone camera", "/phone", show_in_navbar=False):
+        phone_code, phone_sent = gr.State(""), gr.State(0)
+        plain(value=f'<header class="phone-mast"><p class="mast-brand">{MARK}DropDay</p>'
+                    "<h1>Send a photo to your computer</h1></header>")
+        phone_msg = plain(elem_id="phone-msg")
+        phone_cam = gr.Image(label="One item per photo", sources=["upload"], type="filepath", height=260,
+                             elem_id="phone-cam", buttons=[], placeholder="Tap here, then choose Take Photo.")
+        plain(value='<p class="phone-note">The photo goes to the computer that showed the QR code, over your Wi-Fi. '
+                    "DropDay reads it there and deletes it right away. You confirm every item on the computer.</p>")
+        demo.load(phone_page_load, None, [phone_code, phone_msg], **{"show_progress": "hidden"})
+        phone_cam.input(send_phone_photo, [phone_cam, phone_code, phone_sent], [phone_msg, phone_cam, phone_sent],
+                        show_progress="full", show_progress_on=[phone_cam])
 
 
 if __name__ == "__main__":
-    demo.launch(theme=THEME, css=CSS, js=JS, head=HEAD, favicon_path=str(Path(__file__).parent / "assets" / "dropday-mark.svg"))
+    # --phone: listen on the home network too, so a phone on the same Wi-Fi can open the QR code's page.
+    demo.launch(theme=THEME, css=CSS, js=JS, head=HEAD, favicon_path=str(Path(__file__).parent / "assets" / "dropday-mark.svg"),
+                server_name="0.0.0.0" if phone.ENABLED else None)
