@@ -110,12 +110,15 @@ You need **Python 3.10 or newer**. The `python3` that ships with macOS is 3.9, w
 Next time, you only need steps 2, `source .venv/bin/activate`, and 5.
 
 **Use your phone's camera (optional).** Start the app with `python app.py --phone` instead. In step 2, the
-photo box gets a QR-code button next to Upload and Camera. Click it, scan the QR code with your phone (on the
-same Wi-Fi), and each photo you take appears on the computer as a new item a second or two later.
-- With `--phone`, the app listens on your home network (not just this computer), so anyone on the same Wi-Fi
-  could open it. Photos still need the pairing code in that page's QR code, which expires after 30 minutes.
+photo box gets a QR-code button next to Upload and Camera. Click it, scan the QR code with your phone, and each
+photo you take appears on the computer as a new item a second or two later.
+- `--phone` asks Gradio for a free, temporary public link (`https://...gradio.live`, valid 72 hours, only while
+  the app runs), so the phone can be on Wi-Fi or cellular data. Anyone with that link could open the page; photos
+  also need the QR code's pairing code, which expires after 30 minutes. The first time, Gradio downloads its small
+  tunnel program (about 10 MB).
+- If Gradio can't make a link, the QR code uses this computer's Wi-Fi address instead, and the phone must be on
+  the same Wi-Fi. The panel says which one you're getting.
 - A phone photo waits in the computer's memory until the page picks it up, and is never saved to disk.
-- macOS may ask whether Python can accept incoming connections. Allow it, or the phone can't connect.
 
 ### Try it
 

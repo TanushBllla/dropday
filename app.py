@@ -415,15 +415,20 @@ PHONE_PORT = int(os.environ.get("GRADIO_SERVER_PORT", "7860"))
 def start_pairing():
     """A pairing code and QR code for this computer page (phone mode only)."""
     code = phone.new_code()
-    ip = phone.lan_address()
-    if ip is None:
+    if phone.public_url:  # Gradio share link: works from any network, and over https
+        url = f"{phone.public_url.rstrip('/')}/phone?pair={code}"
+        where = "It works on Wi-Fi or cellular data."
+    else:
+        ip = phone.lan_address()
+        url = f"http://{ip}:{PHONE_PORT}/phone?pair={code}" if ip else None
+        where = "Your phone needs to be on the same Wi-Fi as this computer."
+    if url is None:
         return code, ('<div class="phone-card"><p>DropDay can\u2019t find this computer on a Wi-Fi network, so a phone '
                       "can't reach it. Connect to Wi-Fi and reload the page.</p></div>")
-    url = f"http://{ip}:{PHONE_PORT}/phone?pair={code}"
     return code, (f'<div class="phone-card"><div class="phone-qr" role="img" aria-label="QR code that opens the '
                   f'phone camera page">{phone.qr_svg(url)}</div><div><p class="phone-h">{icon("camera")}Use your '
-                  "phone's camera</p><p>Scan this with your phone's camera. Your phone needs to be on the same Wi-Fi. "
-                  "Each photo you take shows up here as a new item a second or two later.</p>"
+                  "phone's camera</p><p>Scan this with your phone's camera. " + where + " Each photo you take shows up "
+                  "here as a new item a second or two later.</p>"
                   f'<p class="phone-url">Or type <span>{esc(url)}</span></p></div></div>')
 
 
@@ -2403,7 +2408,7 @@ if phone.ENABLED:
         phone_msg = plain(elem_id="phone-msg")
         phone_cam = gr.Image(label="One item per photo", sources=["upload"], type="filepath", height=260,
                              elem_id="phone-cam", buttons=[], placeholder="Tap here, then choose Take Photo.")
-        plain(value='<p class="phone-note">The photo goes to the computer that showed the QR code, over your Wi-Fi. '
+        plain(value='<p class="phone-note">The photo goes straight to the computer that showed the QR code. '
                     "DropDay reads it there and deletes it right away. You confirm every item on the computer.</p>")
         demo.load(phone_page_load, None, [phone_code, phone_msg], **{"show_progress": "hidden"})
         phone_cam.input(send_phone_photo, [phone_cam, phone_code, phone_sent], [phone_msg, phone_cam, phone_sent],
@@ -2411,6 +2416,17 @@ if phone.ENABLED:
 
 
 if __name__ == "__main__":
-    # --phone: listen on the home network too, so a phone on the same Wi-Fi can open the QR code's page.
-    demo.launch(theme=THEME, css=CSS, js=JS, head=HEAD, favicon_path=str(Path(__file__).parent / "assets" / "dropday-mark.svg"),
-                server_name="0.0.0.0" if phone.ENABLED else None)
+    options = dict(theme=THEME, css=CSS, js=JS, head=HEAD, favicon_path=str(Path(__file__).parent / "assets" / "dropday-mark.svg"))
+    if not phone.ENABLED:
+        demo.launch(**options)
+    else:
+        # --phone: try a temporary public Gradio link so the QR code works on any network. If Gradio can't make
+        # one, the app still listens on the home network, and the QR code uses this computer's Wi-Fi address.
+        try:
+            demo.launch(server_name="0.0.0.0", share=True, prevent_thread_lock=True, **options)
+        except Exception as err:
+            print(f"Couldn't make a public link ({err}). The QR code will use this computer's Wi-Fi address.", flush=True)
+            demo.launch(server_name="0.0.0.0", prevent_thread_lock=True, **options)
+        phone.public_url = demo.share_url
+        print(f"Phone link: {phone.public_url or 'same Wi-Fi only'}", flush=True)
+        demo.block_thread()
