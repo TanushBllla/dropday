@@ -4,7 +4,7 @@
 
 The video opens with that. One pile, one Saturday (**Sat, Dec 19, 2026**), two verified towns in
 two different counties: **Chesterfield** (Burlington County) and **Toms River** (Ocean County). The
-items stay the same, so every difference on screen comes from official local rules.
+items stay the same, so every difference on screen comes from official local policies.
 
 **Talk over the whole video.** Record your screen and your voice together, and say what you're doing
 and why it matters as you click. Don't read the screen word for word. You don't need to show your face.
@@ -21,7 +21,7 @@ drop-off is closed both days, so its trip drops to 1 of 4.
 
 Planned with the app's own planner on **2026-12-15** (simulated), for the same four lines and answers:
 
-| Sat, Dec 19 | Stops | Items placed (verified rules) | Go | Not placed |
+| Sat, Dec 19 | Stops | Items sorted | Go | Not placed |
 |---|---|---|---|---|
 | **Chesterfield (08515)** | **2** | **4 of 4** | 8:00 AM–12:00 PM, when both are open | none |
 | **Toms River (08753)** | **2** | **2 of 4** | 7:30 AM–3:00 PM, when both are open | **Both bag lines → "Needs checking"** |
@@ -34,8 +34,8 @@ Planned with the app's own planner on **2026-12-15** (simulated), for the same f
   don't list them. OneTrip names the stores the county points to (Stop & Shop) and the township's
   phone number instead of making up a drop-off.
 
-The "items placed" line sits right under the stop count. So Toms River's "2 stops" reads together
-with "2 of 4 items placed". It places fewer items because OneTrip **won't guess**, not because the
+The "items sorted" line sits right under the stop count. So Toms River's "2 stops" reads together
+with "2 of 4 items sorted". It places fewer items because OneTrip **won't guess**, not because the
 trip is easier.
 
 ## Script
@@ -44,8 +44,8 @@ trip is easier.
 "Same pile of stuff. Two New Jersey towns. Two different plans."
 
 **0:15–0:40 The pile (Chesterfield).**
-1. In step 1, click *Town or ZIP code*, type **08515** and press Enter. The note shows a **Verified town**
-   chip. "Just a ZIP. It never asks for a street address."
+1. In step 1, click *Town or ZIP code*, type **08515** and press Enter. The note shows a **Ready to plan**
+   chip. "Just a ZIP. A street address is optional."
 2. In step 2, type the pile, one per line:
    ```text
    a dead Chromebook
@@ -64,7 +64,7 @@ trip is easier.
 
 **1:00–1:30 The Chesterfield trip, and one official source.**
 In step 4, set **Visit day** to **Sat, Dec 19** and press **Make my trip plan**.
-- Read the sign: "**2 stops. 4 of 4 items placed.** Go between 8 and noon, when both are open."
+- Read the sign: "**2 stops. 4 of 4 items sorted.** Go between 8 and noon, when both are open."
 - On Stop 1 (Burlington County Household Hazardous Waste Facility), open **Official sources**: "Every
   stop links to the official page it came from, with the date it was checked."
 
@@ -72,7 +72,7 @@ In step 4, set **Visit day** to **Sat, Dec 19** and press **Make my trip plan**.
 Scroll back to step 1 (or click **Change town** under the sign). Type **08753** (Toms River) and press
 Enter. Change nothing else: the items, your answers and the visit day carry over, and the plan
 updates by itself.
-- "**Toms River: also 2 stops, but only 2 of 4 items placed.** The Chromebook goes to the township's
+- "**Toms River: also 2 stops, but only 2 of 4 items sorted.** The Chromebook goes to the township's
   own center, and the paint goes to the county's center in Lakewood."
 - Scroll to **Needs checking**: "Ocean County's centers don't list plastic bags, so OneTrip won't
   make up a drop-off. It tells you where the county says to take them, stores like Stop & Shop, and
@@ -81,14 +81,14 @@ updates by itself.
   ended Dec 12, so that side-by-side is weaker now.
 
 **2:00–2:15 How far it reaches.**
-"OneTrip has verified trip planning for 93 New Jersey towns: every town in Ocean and Sussex counties,
+"OneTrip plans full trips in 146 New Jersey towns: every town in Monmouth, Ocean and Sussex counties,
 35 of Burlington's 40, and Old Bridge." Then type **08648** (Lawrence, Mercer County): "Towns I
 haven't verified never get guessed town stops or hours. Most get **Directory only**: the official
 links, plus the county's hazardous waste program. When the county hasn't posted 2027 dates, it says
-so." Optionally type **Tinton Falls** (Monmouth County): "In some counties it can still plan the
-county's hazardous waste site from the county's own page. The paint gets a stop. The county says
-that site doesn't take the Chromebook, and the bags depend on town rules OneTrip hasn't verified, so
-they stay under Needs checking."
+so." Optionally type **Beverly** (Burlington County): "In some counties it can still plan the
+county's hazardous waste site from the county's own page. The paint gets a stop. The county's
+page doesn't say whether it takes the Chromebook, and the bags depend on town policies OneTrip doesn't cover
+yet, so they stay under Needs checking."
 
 **2:15–2:40 Under the hood (say it plainly).**
 - "The model only names the item, and you confirm it. Where it goes comes from a rules file per town,
@@ -151,6 +151,9 @@ OneTrip still asks the paint or battery type.
   tested on phone photos yet, so the app says so right here." Point at the amber **still in testing** chip.
 - **Do say:** it's a pretrained image network plus a scikit-learn logistic regression, trained on about
   9,100 reviewed photos in seven categories.
+- **Several items in one photo (optional):** a photo of, say, a laptop and a paint can side by side gives one row
+  for each. Items the trained model doesn't know (tires, bulbs, bottles) show up as one-tap choices. Say: "a published
+  detector finds the items, and I confirm each row." Don't call it tested on real piles: it was only tried on collages.
 - **Don't quote** 92.4% as real-world accuracy. Those test photos come from the same datasets as the
   training photos. Try your photo in the app before recording, and if it guesses wrong, show yourself
   correcting it: that's the point of the confirm step.

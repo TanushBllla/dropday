@@ -66,7 +66,7 @@ FILLER = {
 # Optional (policy "extra_terms"): more words that don't say what's inside. "spray cans" could be
 # paint, a chemical or an empty can; "grease" could be cooking or automotive.
 EXTRA_TERMS = {
-    "can": {"choices": ["paint", "household_chemicals"],
+    "can": {"choices": ["bottles_cans", "paint", "household_chemicals"],
             "neutral": {"spray", "aerosol", "empty", "metal", "tin", "rusty"}},
     "aerosol": {"choices": ["household_chemicals"], "neutral": {"spray", "empty", "can"}},
     "grease": {"choices": ["motor_oil"], "neutral": {"tub", "jar", "tube", "leftover"}},
@@ -302,6 +302,19 @@ def suggest(model, text, policy=None, top_n=3):
 
 # Baseline for the evaluation: the first keyword found wins. Most specific keywords come first.
 KEYWORDS = [
+    ("light bulb", "light_bulbs"),
+    ("lightbulb", "light_bulbs"),
+    ("propane", "propane_tank"),
+    ("tire", "tires"),
+    ("soda can", "bottles_cans"),
+    ("beer can", "bottles_cans"),
+    ("water bottle", "bottles_cans"),
+    ("glass bottle", "bottles_cans"),
+    ("glass jar", "bottles_cans"),
+    ("fridge", "metal_appliances"),
+    ("refrigerator", "metal_appliances"),
+    ("washing machine", "metal_appliances"),
+    ("scrap metal", "metal_appliances"),
     ("paint thinner", "household_chemicals"),
     ("plastic bag", "plastic_bags"),
     ("grocery bag", "plastic_bags"),

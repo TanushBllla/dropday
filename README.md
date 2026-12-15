@@ -1,26 +1,26 @@
 # OneTrip
 
 OneTrip turns a messy list of household items into one verified drop-off trip in New Jersey.
-You enter a town or ZIP code (never a street address) and type items in your own words
+You enter a town or ZIP code (a street address is optional and stays in your browser) and type items in your own words
 ("a dead Chromebook"). A small machine-learning model suggests what each one is, and you confirm
 or correct it. Then OneTrip uses official township and county rules to group your items by facility.
 For each stop it shows the visit time, what to bring, eligibility, the address with a directions
 link, and its sources.
 
-**Coverage, three levels (as of 2026-12-14):**
+**Coverage, three levels (as of 2026-12-15):**
 
 | Level | Where | What you get |
 |---|---|---|
-| **Verified town** | 93 towns: all 33 Ocean County towns, all 24 Sussex County towns, 35 of Burlington County's 40, and Old Bridge Township (Middlesex County) | A full trip: every item, town and county stops, hours, closures, visit-day check |
-| **County level only** | The other 58 towns, in Burlington and Monmouth counties | A trip for the **hazardous waste items** the county's year-round site lists as accepted, with hours, published closures and a visit-day check. Everything else goes to "Needs checking" |
+| **Verified town** | 146 towns: all 53 Monmouth County towns, all 33 Ocean County towns, all 24 Sussex County towns, 35 of Burlington County's 40, and Old Bridge Township (Middlesex County) | A full trip: every item, town and county stops, hours, closures, visit-day check |
+| **County level only** | The other 5 Burlington County towns (Beverly, Edgewater Park, New Hanover, Southampton, Washington) | A trip for the **hazardous waste items** the county's year-round site lists as accepted, with hours, published closures and a visit-day check. Everything else goes to "Needs checking" |
 | **Directory only** | Every other NJ town | Official links (NJDEP Recycle Coach, county coordinator), plus the county's hazardous waste program, marked "County level only". In Atlantic, Camden and Morris it shows dates or the appointment site; in the other 14 counties it says "No upcoming dates posted yet" and gives no date, time or place |
 
 A town is never shown as verified unless its own rules file exists. County-level trips are built by
 `county_plan.py` from `data/nj/county_hhw.json` with the same planner as the verified towns. An item
 reaches a county stop only when the county's page lists it as accepted at that site; items the page
-refuses, doesn't mention, or takes only at one-day events stay out of the trip. Monmouth, Ocean and
-Sussex haven't published holiday hours on the pages OneTrip read, so a federal holiday shows "holiday
-hours not published" instead of "open".
+refuses, doesn't mention, or takes only at one-day events stay out of the trip. Monmouth's hazardous
+waste site ("all Major Holidays") and Ocean's centers don't list their holiday dates, so near a holiday the
+plan says to call instead of promising "open".
 
 The app opens in **light mode** (it adds `?__theme=light`); use `?__theme=dark` for dark mode.
 
@@ -127,7 +127,7 @@ The town box starts on **Chesterfield Township**.
 
 1. Press **Load the two-town example**. It fills in "a dead Chromebook / the plastic bags my groceries
    came in / half a can of paint", suggests each item, and sets the visit day to Old Bridge's next
-   published paint day. Each item gets a tag: **Matched**, **Needs one detail**, **Needs clarification**
+   published paint day (none is posted after Dec 12, 2026, so for now it leaves the day open). Each item gets a tag: **Matched**, **Needs one detail**, **Needs clarification**
    or **Not covered yet**. The line above the rows counts how many are ready.
 2. Press **Make my trip plan** right away. OneTrip says "Almost there" and lists what's missing.
    **Answer it** takes you to the row. Pick **Oil-based** and the plan appears.
@@ -218,10 +218,17 @@ when it starts. That takes under a second and gives the same model every time.
 | `docs/NJ-EXPANSION-SCOPE.md` | Research and scope for New Jersey expansion: all-21-county fallback audit, Middlesex vs. Mercer, demo towns. |
 
 **The model.** A scikit-learn pipeline: TF-IDF features (word 1–2 grams plus character 2–4 grams,
-so typos like "chromebok" still match) feeding logistic regression (C=10). It outputs one of 11 labels:
+so typos like "chromebok" still match) feeding logistic regression (C=10). It outputs one of 16 labels:
 
 laptop · electronics · plastic_bags · paint · battery · motor_oil · household_chemicals ·
-textiles · yard_waste · cardboard_paper · not_supported
+textiles · yard_waste · cardboard_paper · bottles_cans · light_bulbs · tires · metal_appliances ·
+propane_tank · not_supported
+
+The last five item types were added on 2026-12-15 (v9, [results/v9_report.md](results/v9_report.md)).
+Their policies come from each town's own pages, read that day and re-checked against the quotes
+([data/new_items.json](data/new_items.json), built into every town by
+[scripts/new_items.py](scripts/new_items.py)). Where a town's pages don't answer, OneTrip uses the
+county's own answer if its pages say residents may bring the item, and otherwise says it doesn't know.
 
 The item list also has **Aerosol or spray can** (added 2026-11-09 from official pages). The model
 can't suggest it yet, because it has no training phrases for it, but anyone can pick it from the list,
@@ -265,9 +272,16 @@ items taken only on set days (Old Bridge paint on the 2nd Saturday). When an ite
 verified place, it picks the combination with the fewest stops open that day. Past events and
 holidays with no published hours are never shown as confirmed.
 
-## Shipped model: v8 (since 2026-11-21)
+## Shipped model: v9 (since 2026-12-15)
 
-The app now uses **v8**: the same TF-IDF features plus small pretrained word embeddings
+**v9** is v8 with the same settings and pre-fill rule, retrained with five more item types: 219 more phrases
+written for the project and Toronto rows relabelled where they're now one of the new items
+([results/v9_report.md](results/v9_report.md)). On 62 new test phrases locked before training it got 54 right and
+pre-filled 1 wrong. On the older test phrases it matched v8 (342 vs 346 of 387 right, 3 vs 4 wrong pre-fills), but on
+the Brisbane list it pre-filled 9 wrong against v8's 3, mostly glass bottles and oven dishes it now calls bottles
+and cans or metal. The table below compares v3 and v8.
+
+v8 (2026-11-21 to 2026-12-15) used the same TF-IDF features plus small pretrained word embeddings
 (potion-base-8M, MIT license, about 30 MB, downloaded on first run), trained on OneTrip's 441 phrases and
 1,809 labeled item names from Toronto's public Waste Wizard list. It asks more often: look-alike items
 (a battery vs. the device it came from), lines naming several items, and spray cans that don't say what's
@@ -339,12 +353,28 @@ real-world waste. The volunteer protocol is the next step for both.
 
 ## Photos (optional, still in testing)
 
-**What it does.** In step 2, under **Or snap a photo (optional)**, each photo adds one item row. OneTrip
-suggests what the item is, and you confirm or change it. Typing your items works just as well.
-- Seven kinds of item: laptop, plastic bags, cardboard or paper, paint, battery, spray can, clothes or shoes.
+**What it does.** In step 2, under **Or snap a photo (optional)**, a photo adds a row for each kind of item
+OneTrip sees in it. You confirm or change each row, and remove any that aren't there. Typing your items works just as well.
+- The trained photo model knows seven kinds of item: laptop, plastic bags, cardboard or paper, paint, battery, spray
+  can, clothes or shoes. With the optional detector, a photo can also offer the other kinds (bottles and cans, bulbs,
+  tires, metal, propane and more), as one-tap choices that are never filled in for you.
 - You answer what a photo can't show: paint type, battery type, or whether a spray can is empty. A spray can
   is never pre-filled.
 - The town's official rules still plan the trip. The photo is read on this computer and deleted right after.
+
+**Several items in one photo** ([detect.py](detect.py), [results/photo_multi_items.md](results/photo_multi_items.md)).
+A published open-vocabulary detector, OWLv2 (about 620 MB, Apache 2.0, not trained by OneTrip), finds the items; the
+seven-kind model below double-checks each part of the photo it knows. On 120 test collages of 2–4 items (345 items),
+it offered 240 items (the one-item-per-photo version offered 69) and filled in 120 rows, 10 of them wrong. About one
+row in four matched nothing and has to be removed. Collages aren't real photos of a pile, the thresholds were picked
+on those same collages, and it hasn't been tried on real multi-item phone photos. To turn it on, install
+`requirements-photo.txt` and download the model once:
+
+```bash
+.venv/bin/hf download google/owlv2-base-patch16-ensemble
+```
+
+Without it, a photo gives one row, as before.
 
 **How it works.** A pretrained image network (MobileNetV3 Small, frozen) turns the photo into features, and a
 scikit-learn logistic regression trained on 9,168 reviewed photos picks the item
@@ -420,7 +450,7 @@ Where the printed text isn't safe to plan from, OneTrip doesn't plan from it (`d
 - **Item-only hours:** Pemberton Borough and Pemberton Township are open 24/7 for paper and cans, but
   electronics (and in Pemberton Township, brush) are only taken in staffed hours, so those items get a
   stop with the staffed hours. North Hanover's brush stops at 4 PM and its Saturdays change by season.
-- **Unclear text:** Riverton's brush and textile line and Tabernacle's electronics are "check first".
+- **Unclear text:** Tabernacle's electronics are "check first". (Riverton's brush and textiles are planned since 2026-12-15, from the borough's own page.)
 - **County level only (5):** Beverly, Edgewater Park, New Hanover and Washington print no drop-off
   hours. Southampton's brochure and township website give different hours.
 
@@ -475,15 +505,35 @@ because its pages disagree (8 or 9), and Byram's "daylight hours" center isn't p
 disagree on the car battery fee ($0.15 or $0.0625 per pound) and the motor oil limit, and the plan says
 so. Built by `scripts/build_sussex_rules.py`; tested in `tests/test_sussex.py`.
 
+## Monmouth County towns (added 2026-12-15)
+
+All 53 Monmouth County towns are covered. Two county sites in Tinton Falls serve every county resident: the
+Household Hazardous Waste Facility (3211 Shafto Road) takes oil-based and spray paint, aerosol cans, chemicals,
+motor oil, and rechargeable and car batteries; the Reclamation Center (6000 Asbury Avenue) takes electronics. The
+county says dried latex paint and alkaline batteries go in the trash. So every town gets a trip, and a town's own
+drop-off replaces the county site only where the town's website lists the item with an address and weekly hours.
+
+OneTrip's own calls are in `dropday_decisions` in `data/monmouth/towns.json`. Items that only the county's town
+table lists stay "check first" (Lake Como, Spring Lake Heights). Yards that are closed or print no hours aren't
+planned (Eatontown, Farmingdale, Highlands, Monmouth Beach). Where two official pages disagree, only the hours both
+agree on are used (Atlantic Highlands, Belmar, Freehold Borough). Half days count as closed. Built by
+`scripts/build_monmouth_rules.py`; tested in `tests/test_monmouth.py`.
+
+The same day, the counties already covered were re-checked against the towns' own pages. That fixed lunch
+breaks, closures, shorter hours and residents-only rules in Burlington (for example Mount Laurel, Willingboro,
+Florence, Tabernacle), brush-only and leaves-only yards in Ocean, and curbside wording in Sussex.
+
 ## Limitations
 
-- 93 verified towns (33 in Ocean County, 24 in Sussex County, 35 in Burlington County, plus Old Bridge). 58 more get county-level hazardous waste trips only; the rest get the official directory, not a trip plan.
-- Burlington town hours come from each town's 2026-27 county-printed brochure. Most brochures print no closure dates, so holiday closures at town sites aren't known.
-- Only 11 item types. Many real items (mattresses, appliances, light bulbs) get the fallback message.
+- 146 verified towns (53 in Monmouth County, 33 in Ocean County, 24 in Sussex County, 35 in Burlington County, plus Old Bridge). 5 more get county-level hazardous waste trips only; the rest get the official directory, not a trip plan.
+- Burlington town hours come from each town's 2026-27 county-printed brochure, corrected on 2026-12-15 where the town's own website is stricter or newer. Most print no closure dates, so many town sites' holiday closures aren't known.
+- 16 item types. Many real items (mattresses, furniture, cooking oil, small appliances) get the fallback message.
+- For the five newest item types, 558 of the 1,168 town answers are "ask your town" because the town's pages
+  didn't say (or Old Bridge's site couldn't be read). Small propane cylinders use only the county's answer.
 - Up to 8 items per plan. The tick boxes on a trip aren't saved: they clear when the plan is rebuilt.
-- The model has only seen synthetic phrases. Expect lower accuracy on real wording until volunteer phrases are added.
-- Dated events are entered for 2026 only (Middlesex's last county day is Nov 15; Old Bridge's last
-  paint day on file is Dec 12). After that, OneTrip says it has no confirmed date. No drive times.
+- The model learned from phrases written for the project and Toronto's public item list, not from real users. Expect lower accuracy on real wording until volunteer phrases are added.
+- Middlesex and Old Bridge dated events are entered for 2026 only (last county day Nov 15, last paint day Dec 12).
+  Sussex's two 2027 hazardous waste days are entered. After that, OneTrip says it has no confirmed date. No drive times.
 - Census ZIP areas approximate postal ZIP codes, so OneTrip always names the town it picked and lets you change it.
 - County sites require residency (Burlington: proof of residency; Middlesex: county residents only).
   OneTrip tells you this but can't check it.
@@ -493,7 +543,7 @@ so. Built by `scripts/build_sussex_rules.py`; tested in `tests/test_sussex.py`.
 
 ## Privacy
 
-OneTrip never asks for or stores a home address: only a town name or ZIP code. It only shows public facility addresses.
+OneTrip needs only a town name or ZIP code. A street address is optional: the app receives just its ZIP code or town name, never stores it, and the full address goes to Google Maps only when you open directions.
 It runs on your computer, keeps no history, and has Gradio's usage analytics turned off.
 The page does load its two fonts (Public Sans and Overpass) from Google Fonts. Without internet it
 falls back to the computer's own fonts and everything still works.

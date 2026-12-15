@@ -72,7 +72,8 @@
       "sources": [
         "old_bridge_rc_page",
         "middlesex_guide_2026"
-      ]
+      ],
+      "closures_checked": false
     },
     "middlesex_hhw_day": {
       "name": "Middlesex County Household Hazardous Waste Drop-off Day",
@@ -128,7 +129,7 @@
     },
     {
       "topic": "Plastic bags",
-      "detail": "No verified drop-off for plastic bags in Old Bridge: the center lists cloth bags only, and the county says plastic bags and film don't go in recycling bins.",
+      "detail": "OneTrip found no drop-off for plastic bags in Old Bridge: the center lists cloth bags only, and the county says plastic bags and film don't go in recycling bins.",
       "source": "middlesex_recycle_page"
     },
     {
@@ -174,7 +175,7 @@
       "label": "Plastic bags",
       "route": {
         "type": "verify",
-        "why": "Old Bridge's recycling center lists reusable cloth bags, not plastic bags, and Middlesex says plastic bags and film don't belong in recycling bins. OneTrip has no verified drop-off for plastic bags in Old Bridge. Ask Old Bridge recycling: (732) 721-5600 ext. 6107.",
+        "why": "Old Bridge's recycling center lists reusable cloth bags, not plastic bags, and Middlesex says plastic bags and film don't belong in recycling bins. OneTrip has no confirmed drop-off for plastic bags in Old Bridge. Ask Old Bridge recycling: (732) 721-5600 ext. 6107.",
         "sources": [
           "old_bridge_rc_page",
           "middlesex_recycle_page"
@@ -263,7 +264,7 @@
             ]
           },
           "only_reason": "paint is accepted only on its 2nd-Saturday paint days",
-          "why": "Middlesex's paint program takes latex and oil-based paint. At Old Bridge's center that's the 2nd Saturday of the month, 8 AM–12 PM. Containers must be labeled; dried-out paint can go in the regular trash.",
+          "why": "Middlesex's paint program takes latex and oil-based paint. At Old Bridge's center that's the 2nd Saturday of the month, 8 AM–12 PM. Containers must be labeled; dried-out paint can go in the regular trash. Old Bridge hasn't posted its 2027 paint dates yet. Its page says paint days run on the 2nd Saturday all year, so call (732) 721-5600 ext. 6107 to confirm the next one.",
           "sources": [
             "old_bridge_rc_page",
             "middlesex_guide_2026"
@@ -357,7 +358,7 @@
             ]
           },
           "only_reason": "paint is accepted only on its 2nd-Saturday paint days",
-          "why": "Middlesex's paint program takes latex and oil-based paint. At Old Bridge's center that's the 2nd Saturday of the month, 8 AM–12 PM. Containers must be labeled; dried-out paint can go in the regular trash.",
+          "why": "Middlesex's paint program takes latex and oil-based paint. At Old Bridge's center that's the 2nd Saturday of the month, 8 AM–12 PM. Containers must be labeled; dried-out paint can go in the regular trash. Old Bridge hasn't posted its 2027 paint dates yet. Its page says paint days run on the 2nd Saturday all year, so call (732) 721-5600 ext. 6107 to confirm the next one.",
           "sources": [
             "old_bridge_rc_page",
             "middlesex_guide_2026"
@@ -451,7 +452,7 @@
             ]
           },
           "only_reason": "paint is accepted only on its 2nd-Saturday paint days",
-          "why": "Middlesex's paint program takes both latex and oil-based paint, so you don't need to know the type here. At Old Bridge's center that's the 2nd Saturday of the month, 8 AM–12 PM. Containers must be labeled.",
+          "why": "Middlesex's paint program takes both latex and oil-based paint, so you don't need to know the type here. At Old Bridge's center that's the 2nd Saturday of the month, 8 AM–12 PM. Containers must be labeled. Old Bridge hasn't posted its 2027 paint dates yet. Its page says paint days run on the 2nd Saturday all year, so call (732) 721-5600 ext. 6107 to confirm the next one.",
           "sources": [
             "old_bridge_rc_page",
             "middlesex_guide_2026"
@@ -483,7 +484,7 @@
         "Rechargeable, lithium-ion, or button cell": {
           "type": "facility",
           "facility": "old_bridge_rc",
-          "why": "Old Bridge's recycling center takes rechargeable batteries.",
+          "why": "Old Bridge's recycling center takes rechargeable batteries. Its list doesn't name button cells, so call (732) 721-5600 ext. 6107 about those first.",
           "prep": [
             "Bag each battery or tape its ends before you go."
           ],
@@ -673,7 +674,7 @@
             ]
           },
           "only_reason": "spray paint is accepted only on its 2nd-Saturday paint days",
-          "why": "Middlesex's paint program takes paint aerosols. At Old Bridge's center that's the 2nd Saturday of the month, 8 AM–12 PM. Containers must be labeled.",
+          "why": "Middlesex's paint program takes paint aerosols. At Old Bridge's center that's the 2nd Saturday of the month, 8 AM–12 PM. Containers must be labeled. Old Bridge hasn't posted its 2027 paint dates yet. Its page says paint days run on the 2nd Saturday all year, so call (732) 721-5600 ext. 6107 to confirm the next one.",
           "sources": [
             "old_bridge_rc_page",
             "middlesex_guide_2026"
@@ -706,11 +707,128 @@
         }
       }
     },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Old Bridge Township's policy for bottles and cans, so it won't guess. Call Old Bridge recycling at (732) 721-5600 ext. 6107.",
+        "sources": [
+          "old_bridge_rc_page"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "Old Bridge's recycling center takes fluorescent bulbs only on the 2nd Saturday of the month and hasn't posted its 2027 dates. Call Old Bridge recycling at (732) 721-5600 ext. 6107.",
+          "sources": [
+            "old_bridge_rc_page"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "Old Bridge's recycling center takes fluorescent bulbs only on the 2nd Saturday of the month and hasn't posted its 2027 dates. Call Old Bridge recycling at (732) 721-5600 ext. 6107.",
+          "sources": [
+            "old_bridge_rc_page"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Old Bridge Township's policy for LED and older-style bulbs, so it won't guess. Call Old Bridge recycling at (732) 721-5600 ext. 6107.",
+          "sources": [
+            "old_bridge_rc_page"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Old Bridge recycling at (732) 721-5600 ext. 6107.",
+          "sources": [
+            "old_bridge_rc_page"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Old Bridge Township's policy for car tires, so it won't guess. Call Old Bridge recycling at (732) 721-5600 ext. 6107.",
+        "sources": [
+          "old_bridge_rc_page"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "The recycling center takes appliances, but OneTrip hasn't seen whether that includes ones that cool. Call Old Bridge recycling at (732) 721-5600 ext. 6107.",
+          "sources": [
+            "old_bridge_rc_page"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "facility",
+          "facility": "old_bridge_rc",
+          "why": "Old Bridge Township Recycling Center takes large appliances.",
+          "sources": [
+            "old_bridge_rc_page"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "facility",
+          "facility": "old_bridge_rc",
+          "why": "Old Bridge Township Recycling Center takes scrap metal.",
+          "sources": [
+            "old_bridge_rc_page"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Old Bridge recycling at (732) 721-5600 ext. 6107.",
+          "sources": [
+            "old_bridge_rc_page"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "Middlesex County has taken propane tanks at its one-day hazardous waste events. No 2027 dates are posted yet. Call Old Bridge recycling at (732) 721-5600 ext. 6107.",
+          "sources": [
+            "old_bridge_rc_page"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Old Bridge Township sends these, so it won't guess. Never put one in the trash or recycling. Call Old Bridge recycling at (732) 721-5600 ext. 6107.",
+          "sources": [
+            "old_bridge_rc_page"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Old Bridge recycling at (732) 721-5600 ext. 6107.",
+          "sources": [
+            "old_bridge_rc_page"
+          ]
+        }
+      }
+    },
     "not_supported": {
       "label": "Something else (not listed)",
       "route": {
         "type": "none",
-        "why": "OneTrip doesn't have a verified rule for this item in Old Bridge yet, so it won't guess.",
+        "why": "OneTrip doesn't have a policy for this item in Old Bridge yet, so it won't guess.",
         "sources": [
           "middlesex_recycle_page"
         ]

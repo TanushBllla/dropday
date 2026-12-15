@@ -120,6 +120,31 @@ class PhotoTrainingTest(unittest.TestCase):
 class PhotoAppTest(unittest.TestCase):
     N = app.MAX_ITEMS
 
+    def setUp(self):   # the multi-item detector is tested in test_detect.py; keep these to one model
+        patcher = unittest.mock.patch.object(app.dt, "available", return_value=False)
+        patcher.start()
+        self.addCleanup(patcher.stop)
+
+    def several(self, texts):
+        rows = [{"status": "sure", "ranked": [("laptop", 0.9)], "preselect": "laptop", "choices": [], "count": 1},
+                {"status": "sure", "ranked": [("tires", 0.7)], "preselect": "tires", "choices": [], "count": 2},
+                {"status": "unsure", "ranked": [("paint", 0.4)], "preselect": None, "choices": ["paint", "not_supported"],
+                 "count": 1}]
+        with unittest.mock.patch.object(app.dt, "suggest", return_value=rows):
+            return app.add_photo(str(self.upload()), texts)
+
+    def test_one_photo_can_add_a_row_for_each_kind_of_item(self):
+        out = self.several(["old paint"])
+        self.assertEqual(out[0], ["old paint", "Photo 1, item 1", "Photo 1, item 2", "Photo 1, item 3"])
+        self.assertEqual([out[3 + 2 * self.N + i]["value"] for i in (1, 2, 3)], ["laptop", "tires", None])
+        self.assertIn("about 2 of these", out[3 + self.N + 2]["value"])
+        self.assertIn("saw 3 kinds of items", out[1])
+
+    def test_rows_that_dont_fit_are_reported(self):
+        out = self.several([f"item {k}" for k in range(self.N - 1)])
+        self.assertEqual(len(out[0]), self.N)
+        self.assertIn("2 more items in the photo didn't fit", out[1])
+
     def upload(self, color=(40, 40, 45)):
         tmp = Path(tempfile.mkdtemp())
         path = tmp / "upload.jpg"

@@ -17,7 +17,8 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from build_burlington_rules import eligibility, slug, usable  # noqa: E402  same town-site rules as Burlington
+import new_items  # noqa: E402
+from build_burlington_rules import add_county_options, add_item_notes, all_closures, closures_known, day_notes, eligibility, slug, usable  # noqa: E402  same town-site rules as Burlington
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
@@ -45,6 +46,8 @@ SOURCES = {
     "scmua_brochure_2027": ("SCMUA 2027 brochure (PDF)", "https://scmua.org/wp-content/uploads/2026/12/SCMUA2027-brochure-b.pdf"),
     "scmua_events_2027": ("SCMUA 2027 Recycling Event Schedule",
                           "https://scmua.org/wp-content/uploads/2026/12/2027-Recyclng-Event-Schedule-1-1-pdf.jpg"),
+    "scmua_hhw_flyer_2027": ("SCMUA Household Hazardous Waste Day flyer (June 5, 2027)",
+                             "https://scmua.org/wp-content/uploads/2026/12/HHW-Spring-2027-flyer.jpg"),
     "scmua_batteries": ("SCMUA battery recycling flyer (July 2026)", "https://scmua.org/wp-content/uploads/2026/07/Batteries-web-2026-July.png"),
 }
 ELIGIBILITY = [
@@ -78,7 +81,8 @@ FACILITIES = {
                       "schedule_notes": ["Two one-day events in 2027. No appointment needed. Free up to 100 lbs or 10 gallons; "
                                          "more is charged by weight (the web page says $1.76/lb, the June 2027 flyer $1.78/lb)."],
                       "eligibility_known": True, "eligibility": ["Sussex County residents only. Household waste only; no businesses."],
-                      "prep": [], "sources": ["scmua_hhw", "scmua_events_2027", "scmua_brochure_2027"]},
+                      "prep": ["Original or labeled containers only. No empty containers.",
+                               "Put everything in the rear cargo area and stay in your vehicle."], "sources": ["scmua_hhw", "scmua_events_2027", "scmua_brochure_2027", "scmua_hhw_flyer_2027"]},
 }
 
 TOWN_ITEMS = {"laptop": ("electronics", "computers or laptops"), "electronics": ("electronics", "TVs or other electronics"),
@@ -139,7 +143,7 @@ def county_items(base_items):
     for k in ("Spray paint, not empty", "Something else, not empty", "Not sure"):
         a[k] = fac("scmua_hhw_day", "SCMUA lists aerosols as household hazardous waste. " + hhw, ["scmua_brochure_2027", "scmua_hhw"])
     items["not_supported"]["route"] = {"type": "none", "sources": ["scmua_recycling"],
-                                       "why": "OneTrip doesn't have a verified rule for this item yet, so it won't guess."}
+                                       "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."}
     return items
 
 
@@ -150,7 +154,8 @@ def town_address(site, name):
     return addr
 
 
-def build(town, base):
+def build(town, base, recs):
+    new_items.offer(town, recs)
     rules = copy.deepcopy(base)
     name = town["name"]
     rules["region"] = f"{name}, Sussex County, NJ"
@@ -158,6 +163,7 @@ def build(town, base):
     contact = town.get("dpw_phone")
     rules["fallback_contact"] = (f"Check scmua.org, call SCMUA at {PHONE}"
                                  + (f", or ask {name} public works at {contact}" if contact else "") + ".")
+    ask = f"Ask {name} public works at {contact}." if contact else f"Ask {name}, or call SCMUA at {PHONE}."
     rules["sources"] = {k: {"title": t, "url": u, "last_checked": CHECKED} for k, (t, u) in SOURCES.items()}
     facilities = copy.deepcopy(FACILITIES)
     flags = [{"topic": "SCMUA", "detail": "Every Sussex County resident may use SCMUA's site in Lafayette, so OneTrip plans with it "
@@ -179,9 +185,9 @@ def build(town, base):
         notes = ([f"Hours as published: {site['hours_quote'].strip()}"] if site.get("hours_quote") else []) + list(site.get("schedule_notes") or [])
         facilities[fid] = {"name": site["name"], "address": town_address(site, name), "where": site.get("where") or "",
                            "regular_hours": site["regular_hours"], "phone": site.get("phone"), "sources": [sid],
-                           "schedule_notes": notes, "closures": sorted(site.get("closures") or []),
-                           "closures_checked": bool(site.get("closures")), "eligibility_known": bool(site.get("eligibility_known")),
-                           "eligibility": eligibility(site, "website"), "prep": []}
+                           "schedule_notes": notes, "closures": all_closures(site),
+                           "closures_checked": closures_known(site), "eligibility_known": bool(site.get("eligibility_known")),
+                           "eligibility": eligibility(site, "website"), "prep": [], **day_notes(site)}
         for key, ok in (site.get("accepts") or {}).items():
             if ok is True and key not in stops:
                 stops[key] = fid
@@ -208,11 +214,18 @@ def build(town, base):
         items["cardboard_paper"]["route"] = {
             "type": "facility", "facility": "newton_town_dropoff", "sources": facilities["newton_town_dropoff"]["sources"],
             "why": "Newton's curbside pickup doesn't take cardboard, magazines or junk mail; its Recycling Center does."}
+    elif cb is None:
+        items["cardboard_paper"]["route"]["why"] += f" {name}'s website doesn't mention curbside recycling. Ask the town or your hauler."
     else:
         items["cardboard_paper"]["route"]["why"] += (f" {name} doesn't run curbside recycling, so if you have a private hauler, "
                                                      "ask whether it takes cardboard.")
-    used = {r["facility"] for info in items.values() for r in (info["options"].values() if "options" in info else [info["route"]])
-            if r["type"] == "facility"}
+    add_item_notes(town, rules, [town_src] if town_src else [])
+    add_county_options(rules, base["items"])
+    rules["facilities"] = facilities
+    new_items.add(rules, "sussex", town["geoid"], recs, stops.get, ask)
+    items = rules["items"]
+    used = {o["facility"] for info in items.values() for r in (info["options"].values() if "options" in info else [info["route"]])
+            for o in [r, *r.get("alternatives", [])] if o["type"] == "facility"}
     rules["facilities"] = {k: v for k, v in facilities.items() if k in used}
     rules["verification_flags"] = flags
     return rules
@@ -226,8 +239,9 @@ def main():
     statewide_path = DATA / "nj" / "statewide.json"
     statewide = json.loads(statewide_path.read_text(encoding="utf-8"))
     verified = {g: f for g, f in statewide["verified_towns"].items() if not f.startswith("sussex/")}
+    recs = new_items.records()
     for town in towns:
-        rules = build(town, base)
+        rules = build(town, base, recs)
         (OUT / f"{town['geoid']}.json").write_text(json.dumps(rules, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
         verified[town["geoid"]] = f"sussex/{town['geoid']}.json"
     statewide["verified_towns"] = verified

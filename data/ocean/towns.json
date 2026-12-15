@@ -99,7 +99,7 @@
       "Hours come from the 2026 DPW sheet. The older web page (2024-10-24) says Mon-Fri 7AM to 12:30PM, closed 12:00-12:30, and Saturday 8AM to noon. The newer 2026 sheet is used.",
       "The facility may be closed on holidays. No dates are given.",
       "The 2024 web page says no entrance is allowed unless Public Works staff are present.",
-      "The 2024 web page says the site takes ONLY leaves, brush and commingled recyclables. That is why electronics, bags, textiles and car batteries are false.",
+      "An older (2024) page says the site takes only leaves, brush and commingled recyclables.",
       "Leaves must be dumped from bags into the leaf bins. Empty bags go in the receptacle marked 'Bags'.",
       "Computers, monitors and small electrical appliances are picked up Fridays by appointment. Call 609-698-0080 x120.",
       "Boat and auto batteries are collected curbside by appointment at no charge (2024 web page).",
@@ -109,7 +109,8 @@
      "closures_quote": null,
      "eligibility": [],
      "eligibility_known": false,
-     "phone": "609-698-0080 ext 120"
+     "phone": "609-698-0080 ext 120",
+     "closed_holidays": true
     }
    ],
    "plastic_bags_note": "The town lists plastic bags as unacceptable recycling items. It does not name a drop-off spot for them.",
@@ -213,7 +214,7 @@
      "item_hours": [],
      "hours_quote": "Recycling Center Hours of Operation Monday through Friday Noon to 3 pm Saturday 8:15 am to Noon 1 pm to 4 pm",
      "schedule_notes": [
-      "The page gives no full list of items the center takes. It names only logs/stumps, concrete and compact fluorescent bulbs, so the five accept keys are null.",
+      "The page gives no full list of items the center takes. It names only logs/stumps, concrete and compact fluorescent bulbs.",
       "Grass clippings are not taken at the center. Brush and leaves are not mentioned for the center."
      ],
      "closures": [
@@ -252,7 +253,7 @@
       "electronics": true,
       "plastic_bags": null,
       "textiles": null,
-      "yard_waste": true,
+      "yard_waste": "partial",
       "lead_acid_battery": null
      },
      "accepts_quote": "commingles, newspaper, cardboard, tires, junk mail, metal items and appliances, leaves, hard plastic, paint cans, shrink wrap, and electronics.",
@@ -297,8 +298,7 @@
      "item_hours": [],
      "hours_quote": "Monday to Friday: 6:30a.m. to 3:00 p.m. *Thanksgiving hours: November 26th, CLOSED. November 27th, 6:30AM-3:00PM* Saturday Hours: 8:00 a.m. to 12:00 noon. Sunday: CLOSED",
      "schedule_notes": [
-      "The two town pages disagree on weekday opening. The Recycling page says 6:30 a.m. The Sanitation & Recycling page (https://berkeleytownship.org/265/Sanitation-Recycling) says 'Monday through Friday, between 7 am and 3 pm.' The 7:00-15:00 window that both pages cover is recorded.",
-      "Thanksgiving note: closed November 26th and open 6:30AM-3:00PM November 27th. No year is printed, so it is not listed as a closure (the dates fit Thanksgiving 2026, now past).",
+      "The town's two pages disagree on weekday opening (6:30 or 7 AM). OneTrip uses 7 AM to 3 PM, when both agree it is open.",
       "Yard waste = leaves only. Brush is not listed."
      ],
      "closures": [],
@@ -316,7 +316,10 @@
    "unverified": "Whether the weekday opening time is 6:30 or 7:00 a.m. The two town pages disagree.",
    "dropday_decisions": [],
    "county_center": "north",
-   "dpw_phone_county_guide": "732-341-1022"
+   "dpw_phone_county_guide": "732-341-1022",
+   "item_notes": {
+    "yard_waste": "Berkeley Township's own center lists leaves but not brush."
+   }
   },
   {
    "geoid": "3402907420",
@@ -426,7 +429,10 @@
       "Use of the Brick Township Recycling Center is limited to residents; no contractors, landscapers, tree services, etc."
      ],
      "eligibility_known": true,
-     "phone": "732-451-4060"
+     "phone": "732-451-4060",
+     "unplanned_days": {
+      "Sat": "one Saturday a month"
+     }
     }
    ],
    "plastic_bags_note": null,
@@ -628,7 +634,11 @@
       "You must be in the vehicle if dumping at this site."
      ],
      "eligibility_known": true,
-     "phone": "732-928-1311"
+     "phone": "732-928-1311",
+     "prep": [
+      "No black bags: the township says you will be turned away with them."
+     ],
+     "closed_holidays": true
     },
     {
      "name": "Compost Station (Vista Center)",
@@ -698,7 +708,8 @@
       "Proper identification must be presented upon entry showing proof of residency."
      ],
      "eligibility_known": true,
-     "phone": "732-928-1311"
+     "phone": "732-928-1311",
+     "closed_holidays": true
     }
    ],
    "plastic_bags_note": "Recycling page: \"NO Plastic Bags Ever!\" for curbside recycling. The Transfer Station rejects black bags. No drop-off for bags is named.",
@@ -707,7 +718,12 @@
    "unverified": "The DPW office is at 10 Don Connor Blvd. The drop-off center is printed as 40 Don Connor Blvd. Tuesday-only battery hours versus all open hours are unclear. The Labor Day closure is stated only for the Transfer Station, not the Compost Station.",
    "dropday_decisions": [],
    "county_center": "north",
-   "dpw_phone_county_guide": "732-928-1311"
+   "dpw_phone_county_guide": "732-928-1311",
+   "item_notes": {
+    "electronics": "You must take all batteries out first.",
+    "laptop": "You must take all batteries out first.",
+    "yard_waste": "Brush can be up to 4 feet long and 4 inches thick."
+   }
   },
   {
    "geoid": "3402937380",
@@ -812,7 +828,10 @@
      ],
      "eligibility_known": true,
      "phone": "609-693-1100 ext. 2301",
-     "closures_note": "From the 2026 calendar. On Dec 24, 2026 the center is open only 7 AM-11 AM; OneTrip treats that day as closed rather than show the wrong hours."
+     "closures_note": "From the 2026 calendar. On Dec 24, 2026 the center is open only 7 AM-11 AM; OneTrip treats that day as closed rather than show the wrong hours.",
+     "short_days": {
+      "2026-12-24": "open 7-11 AM"
+     }
     }
    ],
    "plastic_bags_note": "The Recycling Center lists \"Plastic Bags\" under \"Things We Cannot Accept\". Leaves brought in bags must be emptied into the leaf pile.",
@@ -823,7 +842,10 @@
     "Dec 24, 2026 has short hours (7-11 AM), so OneTrip treats it as closed."
    ],
    "county_center": "south",
-   "dpw_phone_county_guide": "609-693-1100"
+   "dpw_phone_county_guide": "609-693-1100",
+   "item_notes": {
+    "yard_waste": "Brush can be up to 3 inches thick. No trees or stumps."
+   }
   },
   {
    "geoid": "3402937770",
@@ -941,7 +963,8 @@
      "closures_quote": null,
      "eligibility": [],
      "eligibility_known": false,
-     "phone": "732-905-3405"
+     "phone": "732-905-3405",
+     "closed_holidays": true
     }
    ],
    "plastic_bags_note": "Pamphlet: \"NO PLASTIC BAGS\" in curbside recycling. No drop-off for bags is named.",
@@ -968,7 +991,7 @@
       "electronics": null,
       "plastic_bags": null,
       "textiles": null,
-      "yard_waste": true,
+      "yard_waste": "partial",
       "lead_acid_battery": true
      },
      "accepts_quote": "Commingled glass, aluminum cans, tin cans, and plastic containers; Newspapers; Mixed paper; Corrugated cardboard; Motor oil, antifreeze, auto batteries, and household batteries; Used motor oil filters (oil must be drained from the filter); Telephone books; Concrete by appointment; Yard waste: yard clippings, brush, or tree stumps",
@@ -1022,7 +1045,11 @@
       "Concrete is taken by appointment only.",
       "The DPW page says the center also takes regular household waste from 7:00 AM to 2:45 PM every day, and bulky trash."
      ],
-     "closures": [],
+     "closures": [
+      "2026-12-25",
+      "2027-11-25",
+      "2027-12-25"
+     ],
      "closures_quote": "Scheduled Closures: Thanksgiving Day & Christmas Day only",
      "eligibility": [
       "Open to Lavallette residents only for standard recyclable drop-off.",
@@ -1040,7 +1067,10 @@
    "unverified": "No phone number is printed for the center itself; 732-793-7766 is the DPW number. Electronics, textiles and plastic bags are not mentioned for this site.",
    "dropday_decisions": [],
    "county_center": "north",
-   "dpw_phone_county_guide": "732-793-7766"
+   "dpw_phone_county_guide": "732-793-7766",
+   "item_notes": {
+    "yard_waste": "Lavallette's own center takes yard clippings, brush and tree stumps but doesn't name leaves."
+   }
   },
   {
    "geoid": "3402940560",
@@ -1103,9 +1133,10 @@
      "hours_quote": "Hours of Operation: Weekdays (except holidays) 7:00 am to 3:00 pm. Saturdays (except holidays) 7:00 am to 3:00 pm. Please be advised that the Recycling Center will stop accepting items at 2:45 p.m. to allow staff sufficient time to process materials prior to the 3:00 p.m. closing time.",
      "schedule_notes": [
       "Closed on holidays. The holidays are not listed.",
-      "Posted closing time is 3:00 pm, but items are not accepted after 2:45 pm. regular_hours uses 14:45.",
+      "The posted closing time is 3:00 PM, but items aren't accepted after 2:45 PM.",
       "Not accepted: bricks, block, dirt, asphalt (commercial waste).",
-      "Leaf compost and woodchips are offered to residents."
+      "Leaf compost and woodchips are offered to residents.",
+      "The township posts closures on leht.com shortly before each holiday, so check there around December 24 and 25."
      ],
      "closures": [],
      "closures_quote": "Weekdays (except holidays) ... Saturdays (except holidays)",
@@ -1115,7 +1146,8 @@
      ],
      "eligibility_known": true,
      "phone": "609-296-3600",
-     "item_hours": []
+     "item_hours": [],
+     "closed_holidays": true
     }
    ],
    "plastic_bags_note": "The 2026 schedules PDF says '*NO Plastic Bags' under curbside recycling. It does not say where bags go.",
@@ -1142,7 +1174,7 @@
       "electronics": true,
       "plastic_bags": false,
       "textiles": true,
-      "yard_waste": true,
+      "yard_waste": "partial",
       "lead_acid_battery": false
      },
      "accepts_quote": "Recycling Drop-Off Center will accept the following items. Please stop at the office before dropping off items. Appliances (pickups can be scheduled by appointment); Books (hard covers removed); Branches (no small brush or grass); Single Stream; Tires (Automotive); Commingled Bottles, Plastics, & Cans; Electronics; Textile Bin (clothes, shoes, textiles, purses, NO TOYS) See website for locations.; Mixed Paper, Newsprint, & Phone Books; Brown Paper Bags; Scrap Metal; Shrink Wrap; Aluminum Foil; Corrugated Cardboard (flattened); Chipboard (food/tissue boxes); Rigid Plastics (lawn furniture, playhouses, see full list on website); Margarine Tubs/Yogurt Containers; Microwave Containers. THE FOLLOWING ITEMS ARE NOT ACCEPTED: Adhesives; Automotive Waste* (Oil, Oil Filters, Antifreeze); Fire Extinguishers (household hazardous waste); Fluorescent Bulbs*; Gable-top Containers (Milk & Juice); Root Balls; Leaves*; Medical Supplies; Household Trash; Vinyl - PVC Products; Landscape Trays; Soiled Pizza Boxes; Paint, Stain, & Solvent Cans (full, partially full, or empty); Pesticides & Herbicides; Plastic Bags, Plastic Wrap; Propane Tanks (household hazardous waste); Shredded Paper; Automotive Batteries; Coolers",
@@ -1181,7 +1213,7 @@
      "hours_quote": "DROP-OFF CENTER HOURS OF OPERATION: Spring/Summer • Monday - Friday 8am - 3:30pm • Saturday & Sunday 8am - 12pm; Fall/Winter • Monday - Friday 8am - 2:30pm (2026 calendar). Web page: Recycling Drop-off Center Hours: Mon-Fri: 8am-2:30pm",
      "schedule_notes": [
       "Spring/Summer: Monday to Friday 8am to 3:30pm, plus Saturday and Sunday 8am to 12pm. The calendar does not give the season start or end dates.",
-      "Fall/Winter: Monday to Friday 8am to 2:30pm. regular_hours shows only Mon-Fri 8:00-14:30, which applies all year.",
+      "Fall and winter: Monday to Friday, 8 AM to 2:30 PM. OneTrip uses these hours all year.",
       "The calendar's shell-recycling flyer for the same DPW yard gives 'Monday - Friday, 8:00-2:30pm (fall/winter/summer); Saturday - Sunday, 8:00-12:00pm (summer)'.",
       "Branches only. No small brush, grass, root balls or leaves.",
       "Clean oyster and clam shells are taken in shell bins at the DPW yard."
@@ -1193,7 +1225,11 @@
      ],
      "eligibility_known": false,
      "phone": "609-361-6676",
-     "item_hours": []
+     "item_hours": [],
+     "unplanned_days": {
+      "Sat": "spring and summer only, 8 AM-noon",
+      "Sun": "spring and summer only, 8 AM-noon"
+     }
     }
    ],
    "plastic_bags_note": "Plastic bags and plastic wrap are not accepted at the drop-off center, and recycling in plastic bags will not be picked up curbside. The calendar does not say where bags go.",
@@ -1202,7 +1238,12 @@
    "unverified": "Sources conflict. (1) Electronics: the 2026 calendar lists Electronics as accepted and says residents can drop them off at 7910 Long Beach Blvd. But a July 1, 2016 notice still on the web page says the center will no longer take electronic waste. I used the 2026 calendar (true). (2) Automotive batteries: the web page drop-off list includes 'Automotive batteries', but the 2026 calendar lists them as NOT ACCEPTED and the web page sends auto batteries to the county center. I used false. (3) Spring/Summer date range is not stated. (4) No resident-only rule is stated for the center. (5) Holiday closures are not stated.",
    "dropday_decisions": [],
    "county_center": "south",
-   "dpw_phone_county_guide": "609-361-6676"
+   "dpw_phone_county_guide": "609-361-6676",
+   "item_notes": {
+    "yard_waste": "Long Beach Township's own drop-off takes branches only, not leaves or small brush.",
+    "electronics": "Only computers, TVs, monitors, laptops, printers and fax machines are named. An older notice on the town's page says it stopped taking electronics, so call 609-361-6676 first.",
+    "laptop": "An older notice on the town's page says it stopped taking electronics, so call 609-361-6676 first."
+   }
   },
   {
    "geoid": "3402943140",
@@ -1260,7 +1301,8 @@
      "schedule_notes": [
       "Closed Wednesday and Sunday.",
       "Motor oil must be checked by an employee.",
-      "Small amounts of construction debris may be taken to the center. Contractors may not bring business waste."
+      "Small amounts of construction debris may be taken to the center. Contractors may not bring business waste.",
+      "A 2024 notice had the center closing at 2 PM on weekdays from Memorial Day to Labor Day. No newer summer notice was found."
      ],
      "closures": [],
      "closures_quote": null,
@@ -1491,7 +1533,7 @@
      "item_hours": [],
      "hours_quote": "Homeowners may drop off leaves or recycling at the Borough Yard, Monday - Friday, 8 AM - 2 PM. Yard is also open for these items on select Saturdays, please refer to the Recycling Calendar for more information.",
      "schedule_notes": [
-      "Also open on select Saturdays listed in the borough Recycling Calendar (a 2027 calendar is shown in a viewer; the PDF could not be downloaded with curl).",
+      "Also open on select Saturdays listed in the borough's Recycling Calendar.",
       "Metal dumpster is available during normal business hours."
      ],
      "closures": [],
@@ -1501,7 +1543,10 @@
       "A metal recycling dumpster is provided at the borough yard for residents."
      ],
      "eligibility_known": true,
-     "phone": "732-240-0566"
+     "phone": "732-240-0566",
+     "unplanned_days": {
+      "Sat": "select Saturdays on the borough's calendar"
+     }
     }
    ],
    "plastic_bags_note": "Town site: Plastic Bags should be returned to local supermarkets as they are recycled by the store.",
@@ -1707,12 +1752,29 @@
      "item_hours": [],
      "hours_quote": "Drop-Off Center Hours 7 am to 11:30 am and 12:30 pm to 3:45 pm. The Recycling Center is completely closed on Sunday and closed for Bulk Drop off only on Monday and Wednesday.",
      "schedule_notes": [
-      "Hours are printed without days; Monday-Saturday is inferred from 'completely closed on Sunday'.",
+      "The page prints hours without days and says the center is closed on Sunday, so OneTrip plans Monday to Saturday.",
       "Bulk drop-off (fee; pay at Borough Hall for a coupon first) is not available Monday and Wednesday.",
       "Tree branches are picked up by appointment (732-899-0705), not listed as drop-off.",
       "The 2026 Municipal Holidays page closes DPW on listed holidays but does not say the drop-off center closes."
      ],
-     "closures": [],
+     "closures": [
+      "2026-12-24",
+      "2026-12-25",
+      "2027-01-01",
+      "2027-01-18",
+      "2027-02-15",
+      "2027-03-26",
+      "2027-05-31",
+      "2027-07-05",
+      "2027-09-06",
+      "2027-10-11",
+      "2027-11-02",
+      "2027-11-11",
+      "2027-11-25",
+      "2027-11-26",
+      "2027-12-23",
+      "2027-12-24"
+     ],
      "closures_quote": null,
      "eligibility": [
       "Paint program is for Ocean County residents and taxpayers only. The program is for homeowners only and paint will not be accepted from businesses such as paint contractors."
@@ -1725,7 +1787,9 @@
    "textiles_note": "Town site: Planet Aid drop boxes at the North end of the train station parking lot, 413 Arnold Avenue.",
    "notes": "Official site is pointpleasantbeach.gov. Electronics false: Public Works page says 'We no longer accept televisions or computers'. General eligibility for the center is not stated (only for paint). Leaves are collected curbside Oct 15 - Dec 31.",
    "unverified": "Exact operating days (Mon-Sat inferred). Whether brush/leaves are accepted at the center. Holiday closures of the center.",
-   "dropday_decisions": [],
+   "dropday_decisions": [
+    "The borough closes Public Works on its municipal holidays (December 24 and 25, January 1 and 18, and the rest of its 2027 list) but doesn't say whether the drop-off center closes too, so OneTrip treats those days as closed."
+   ],
    "county_center": "north",
    "dpw_phone_county_guide": "732-892-1118"
   },
@@ -1802,7 +1866,10 @@
       "Residents can also bring leaves directly to the Borough Recycling Center on Arthur Avenue, behind Stop & Shop, during posted operating hours."
      ],
      "eligibility_known": false,
-     "phone": "732-892-1287"
+     "phone": "732-892-1287",
+     "unplanned_days": {
+      "Sun": "March to December, 9-11:50 AM"
+     }
     }
    ],
    "plastic_bags_note": null,
@@ -1907,7 +1974,10 @@
       "Businesses, including motels, will not receive curbside pickup and must bring their recyclables to the center."
      ],
      "eligibility_known": false,
-     "phone": "732-793-0313"
+     "phone": "732-793-0313",
+     "unplanned_days": {
+      "Sun": "summer season only, 7 AM-noon"
+     }
     }
    ],
    "plastic_bags_note": null,
@@ -2231,7 +2301,8 @@
       "Vehicles can be no larger than a pickup truck; rental pickups must not exceed 8,000 pounds."
      ],
      "eligibility_known": true,
-     "phone": "732-255-1000, ext. 8103"
+     "phone": "732-255-1000, ext. 8103",
+     "closed_holidays": true
     }
    ],
    "plastic_bags_note": "Township Recycling Division and Non-Traditional Items pages: Plastic film (grocery) bags should be returned to local supermarkets. Do not place them in curbside recycling.",
@@ -2258,7 +2329,7 @@
       "electronics": true,
       "plastic_bags": null,
       "textiles": null,
-      "yard_waste": true,
+      "yard_waste": "partial",
       "lead_acid_battery": true
      },
      "accepts_quote": "Household rechargeable batteries (only rechargeable batteries are accepted as recyclable); Auto/marine batteries; Paint (water-based only); Shrink wrap; Computers, computer monitors and televisions; Rigid plastics (also accepted curbside on your regular trash day); Containers of used motor oil; Brush, shrubs, wood and carpet",
@@ -2351,7 +2422,10 @@
       "Residents must sign in upon arrival at the Yard and show proof of residency before disposing of any items."
      ],
      "eligibility_known": true,
-     "phone": "609-296-5058"
+     "phone": "609-296-5058",
+     "unplanned_days": {
+      "Sun": "May to November, 8 AM-2:45 PM"
+     }
     }
    ],
    "plastic_bags_note": "Borough page: Styrofoam and plastic bags are not recyclable material. Recyclables should NOT be placed in plastic bags. No drop-off location given.",
@@ -2360,7 +2434,10 @@
    "unverified": "Whether leaves (as opposed to brush) are taken at the yard. 2027 holiday closures not yet posted.",
    "dropday_decisions": [],
    "county_center": "south",
-   "dpw_phone_county_guide": "609-296-5058"
+   "dpw_phone_county_guide": "609-296-5058",
+   "item_notes": {
+    "yard_waste": "Tuckerton's own yard takes brush and shrubs but doesn't list leaves. Ask at 609-296-5058."
+   }
   }
  ]
 }

@@ -1,7 +1,9 @@
 """The app's button handlers, tested without starting a server. "Today" is pinned to 2026-11-09."""
 
 import copy
+import re
 import unittest
+from urllib.parse import parse_qs, urlsplit
 from datetime import date
 from unittest import mock
 
@@ -57,17 +59,27 @@ class AppFlowTests(PinnedToday):
 
         plan = app.make_plan(texts, CH, "", *items(*values), *items(None, None, "Oil-based"))
         self.assertIn("Your trip: 2 stops", plan)
-        self.assertIn("Both stops are open <strong>Tue 7:30 AM–3:00 PM; Thu 7:30 AM–3:00 PM; Sat 8:00 AM–12:00 PM</strong>", plan)
-        self.assertIn("Regular hours. Pick a visit day above", plan)
+        self.assertIn("<span>Tue 7:30 AM–3:00 PM</span><span>Thu 7:30 AM–3:00 PM</span><span>Sat 8:00 AM–12:00 PM</span>", plan)
+        self.assertIn("Regular hours. Pick a day above to check for closures.", plan)
         self.assertIn("checked 2026-", plan)
-        self.assertIn("Directions in Google Maps", plan)
+        self.assertIn("Directions to this stop", plan)
 
-    def test_stop_reads_time_then_bring_then_before_then_where_then_source(self):
+    def test_stop_reads_time_then_where_then_bring_then_need_to_know_then_details(self):
         plan = plan_for("2026-12-12")
-        stop = plan[plan.index('<section class="stop">'):plan.index("</li>", plan.index("<h4>Where</h4>"))]
-        order = [stop.index(x) for x in ('class="visit-time"', "<h4>Bring</h4>", "<h4>Before you go</h4>",
-                                         "<h4>Where</h4>", "Directions in Google Maps", 'class="sources"')]
+        stop = plan.split('<section class="stop">')[1]
+        order = [stop.index(x) for x in ('class="visit-time"', 'class="addr"', "Directions to this stop", "<h4>Bring</h4>",
+                                         "<h4>Good to know</h4>", "<h4>More details</h4>", 'class="sources"')]
         self.assertEqual(order, sorted(order))
+
+    def test_one_directions_link_holds_every_stop_and_no_start(self):
+        plan = plan_for("2026-12-12")
+        self.assertIn("Get directions to both stops", plan)
+        url = app.html.unescape(plan.split('class="route-go"')[1].split('href="')[1].split('"')[0])
+        query = parse_qs(urlsplit(url).query)
+        self.assertEqual(query["waypoints"], ["22000 Burlington-Columbus Rd, Florence, NJ 08518"])  # Stop 1
+        self.assertEqual(query["destination"], ["300 Bordentown-Chesterfield Rd, Chesterfield, NJ 08515"])  # Stop 2
+        self.assertNotIn("origin", query)  # the browser adds the start; the app never holds a home address
+        self.assertNotIn("route-go", plan_for_town(OB, "2026-12-12"))  # one stop: its own link is enough
 
     def test_verified_visit_day(self):
         plan = plan_for("2026-12-12")
@@ -76,9 +88,9 @@ class AppFlowTests(PinnedToday):
         # The stop that closes first is Stop 1, with a reason.
         self.assertLess(plan.index("Burlington County Household Hazardous Waste Facility"),
                         plan.index("Chesterfield Township Recycling Drop-off Site"))
-        self.assertIn("This stop closes first, so go here first.", plan)
+        self.assertIn("Go here first: it closes earlier.", plan)
         self.assertIn("Sat, Dec 12: 7:00 AM–12:00 PM", plan)
-        self.assertIn("Regular hours, no published closure that day", plan)
+        self.assertIn("Open that day. No closures posted.", plan)
 
     def test_same_items_two_days_two_plans(self):
         """The demo hook within current scope: same pile, same town, two verified days, two plans."""
@@ -93,7 +105,7 @@ class AppFlowTests(PinnedToday):
     def test_holiday_is_never_confirmed(self):
         plan = plan_for("2026-11-26")  # Thanksgiving: both places have a published closure
         self.assertIn("Not possible on Thu, Nov 26", plan)
-        self.assertNotIn("no published closure that day", plan)
+        self.assertNotIn("No closures posted", plan)
         self.assertNotIn("Your trip for Thu, Nov 26: 1 stop", plan)
 
     def test_closed_weekday_moves_items_to_next_opening(self):
@@ -159,7 +171,7 @@ class AppFlowTests(PinnedToday):
         ])
         self.assertEqual(plan["shared_windows"], [])
         text = app.format_plan(plan, app.RULES)
-        self.assertIn("No shared opening window", text)
+        self.assertIn("never open at the same time", text)
         self.assertIn("Mon 8:00 AM–10:00 AM", text)
         self.assertIn("Tue, Thu 7:30 AM–7:30 PM<br>Sat, Sun 8:00 AM–3:00 PM", text)
 
@@ -218,10 +230,10 @@ class AppFlowTests(PinnedToday):
 
     def test_summary_shows_count_and_rule_date(self):
         plan = app.make_plan(["a dead Chromebook", "an old mattress"], CH, "", *items("laptop", "not_supported"), *NO_DETAILS)
-        self.assertIn("<strong>1 of 2 items placed</strong> using verified local rules.", plan)
-        self.assertIn("Rules last checked Nov 8, 2026.", plan)
+        self.assertIn("<strong>1 of 2 items sorted</strong>", plan)
+        self.assertIn("Policies checked Nov 8, 2026.", plan)
         # Coverage sits right under the stop count, before the visit window.
-        self.assertLess(plan.index("1 stop</h2>"), plan.index("1 of 2 items placed"))
+        self.assertLess(plan.index("1 stop</h2>"), plan.index("1 of 2 items sorted"))
 
     def test_stale_rules_warning(self):
         original = copy.deepcopy(app.RULES["sources"])
@@ -286,7 +298,7 @@ class AppFlowTests(PinnedToday):
     def test_town_search_in_the_page(self):
         town, note, picker = app.resolve_town("08857")
         self.assertEqual(town, OB)
-        self.assertIn("verified trip planning", note)
+        self.assertIn("plan your whole trip here", note)
         town, note, picker = app.resolve_town("08060")
         self.assertIsNone(town)
         self.assertTrue(picker["visible"])
@@ -294,7 +306,19 @@ class AppFlowTests(PinnedToday):
         town, note, _ = app.resolve_town("Hogwarts")
         self.assertIsNone(town)
         self.assertIn("No New Jersey town", note)
-        self.assertIn("hasn't verified", app.choose_town("3402139510")[1])
+        self.assertIn("doesn't cover this town's own policies", app.choose_town("3402139510")[1])
+
+    def test_optional_address_sends_only_a_zip_or_town(self):
+        town, note, picker, box = app.on_address("08857", CH)
+        self.assertEqual((town, box["value"]), (OB, OB))
+        self.assertIn("Found from the ZIP code in your address", note)
+        town, note, picker, box = app.on_address("08060", CH)  # this ZIP covers five towns: ask, never guess
+        self.assertIsNone(town)
+        self.assertTrue(picker["visible"])
+        self.assertEqual(app.on_address("", CH)[0], CH)        # no ZIP or town in it: the picked town stays
+        self.assertEqual(app.on_address(None, CH)[0], CH)
+        self.assertIn("street address box", app.resolve_town("12 Test Lane")[1])
+        self.assertNotIn("name=", app.ADDRESS_BOX)             # plain HTML the app never receives
 
     def test_no_town_yet(self):
         self.assertIn("Choose your town", app.make_plan(LIST, None, "", *items("laptop"), *NO_DETAILS))
@@ -337,8 +361,8 @@ class MotionAndFocusTest(unittest.TestCase):
         self.assertIn("animation: none", reduced)
         self.assertIn("translateY(6px)", app.CSS)
 
-    def test_dark_focus_ring_is_lime(self):
-        self.assertIn("--dd-focus: #DDF781", app.CSS)
+    def test_dark_focus_ring_is_buff_gold(self):
+        self.assertIn("--dd-focus: #F0CF78", app.CSS)
         self.assertIn("outline: 3px solid var(--dd-focus) !important", app.CSS)
 
     def test_summary_highlight_only_on_town_change(self):
@@ -423,24 +447,77 @@ class PolishedJourneyTests(PinnedToday):
         self.assertIn("Chesterfield Township, Burlington County", sign)
         self.assertIn('class="trip-day"', sign)
         self.assertIn("Sat, Dec 12", sign)
-        self.assertIn("Any day (regular hours)", plan_for(""))
+        self.assertIn("Any day", plan_for(""))
         self.assertIn('href="#day"', plan)   # "Change day" next to the result
 
-    def test_rules_open_and_sources_folded(self):
+    def test_need_to_know_shows_and_details_fold(self):
         plan = plan_for("2026-12-12")
-        self.assertIn('<details class="fold" open><summary><h4>Before you go</h4>', plan)
+        seen = re.sub(r"<details.*?</details>", "", plan, flags=re.S)  # what shows before anything is opened
+        self.assertIn("Bring proof of county residency.", seen)
+        self.assertIn('<details class="fold more"><summary><h4>More details</h4>', plan)
         self.assertIn('<details class="fold"><summary><h4>Official sources</h4>', plan)
         self.assertEqual(plan.count('type="checkbox"'), 3)   # one tick box per item to bring
 
+    def test_folding_never_loses_a_policy_or_hides_one_people_must_see(self):
+        for town, rules in app.RULESETS.items():
+            for fid, f in rules["facilities"].items():
+                tape = "Tape the ends or bag each battery."
+                show, rest = app.need_to_know({"facility": f, "items": [{"prep": [tape]}]})
+                self.assertEqual(set(show + rest) - set(f["schedule_notes"]), set(f["eligibility"] + f["prep"] + [tape]), (town, fid))
+                self.assertIn(tape, show)
+                for line in rest:
+                    self.assertNotRegex(line.lower(), r"proof|\bid\b|license|sticker|required", (town, fid))
+
+    def test_no_stop_in_any_town_folds_what_gets_people_turned_away(self):
+        gate = re.compile(r"vehicle|truck|trailer|rental|rented|commercial|contractor", re.I)
+        trip = re.compile(r"^closed (on )?((all|every) )?holidays?|closed on every holiday|may be closed on holidays"
+                          r"|(trips|visits/loads) per (day|month)|\bcash\b", re.I)
+        seen = set()
+        for town, rules in app.RULESETS.items():
+            for fid, f in rules["facilities"].items():
+                stop = {"facility": f, "items": [{"item": i, "text": "", "label": i, "why": "", "sources": [], "prep": []}
+                                                 for i in ("paint", "battery")],
+                        "status": {"status": "open", "reason": "", "hours": [["08:00", "12:00"]]}}
+                page = app.stop_block(1, stop, date(2026, 12, 19), False, rules)
+                top = re.sub(r"<details.*?</details>", "", page, flags=re.S)
+                for line in [e for e in f["eligibility"] if gate.search(e)] + [
+                        n for n in f["schedule_notes"] if not n.startswith("Hours as") and (trip.search(n) or n.startswith("Lithium"))]:
+                    seen.add(line)
+                    self.assertIn(app.esc(line), top, (rules["town"]["name"], fid))
+                    self.assertEqual(page.count(f"<li>{app.esc(line)}</li>"), 1, (rules["town"]["name"], fid))
+        for part in ("No commercial vehicles (commercial plates", "Rented trucks", "cash or check", "Limit three (3) trips per day",
+                     "Only two visits/loads per month", "Closed on All Holidays", "Lithium batteries are not yet accepted"):
+            self.assertTrue(any(part in line for line in seen), part)
+
+    def test_notes_about_other_items_stay_folded(self):
+        for town, fid, part in (("Newton Town", "newton_town_dropoff", "Lithium"), ("Jackson Township", "county_special", "Paint, motor oil")):
+            rules = next(r for r in app.RULESETS.values() if r["town"]["name"] == town)
+            show, _ = app.need_to_know({"facility": rules["facilities"][fid], "items": [{"item": "laptop"}]})
+            self.assertFalse([x for x in show if x.startswith(part)], town)
+
+    def test_address_box_may_only_pass_on_real_town_names(self):
+        names = app.town_names()
+        self.assertTrue({"chesterfield", "chesterfield township", "old bridge", "old bridge township"} <= set(names))
+        for name in names:
+            self.assertIn(app.pl.search(name)["status"], ("found", "ambiguous"), name)
+        self.assertNotIn("__TOWN_NAMES__", app.JS)
+
+    def test_the_page_says_policies_and_does_not_lean_on_verified(self):
+        page = app.masthead() + app.town_status(CH) + app.FOOTER + plan_for("") + plan_for("2026-12-12")
+        words = re.sub(r"<[^>]+>", " ", page).lower()
+        self.assertNotIn("verified", words)
+        self.assertNotRegex(words, r"\brules?\b")
+        self.assertIn("turn a pile of stuff into one trip.", words)
+
     def test_coverage_notes_are_labelled(self):
-        self.assertIn("Verified town", app.town_status(CH))
+        self.assertIn("Ready to plan", app.town_status(CH))
         self.assertIn("Directory only", app.town_status("3402139510"))
         self.assertEqual(app.town_status(None), "")
 
     def test_town_box_takes_a_listed_town_a_zip_or_a_name(self):
         town, note, picker, box = app.on_town(OB)                       # chosen from the list
         self.assertEqual(town, OB)
-        self.assertIn("Verified town", note)
+        self.assertIn("Ready to plan", note)
         town, _, _, box = app.on_town("08857")                          # typed ZIP: the box shows the town
         self.assertEqual((town, box["value"]), (OB, OB))
         town, note, picker, _ = app.on_town("08060")                    # a ZIP shared by several towns
@@ -452,8 +529,7 @@ class PolishedJourneyTests(PinnedToday):
         self.assertIn("Town needed", app.on_town(None)[1])
         labels = dict((value, label) for label, value in app.town_choices())
         self.assertEqual(len(labels), len(app.pl.TOWNS))
-        self.assertTrue(labels[CH].endswith("(verified)"))
-        self.assertFalse(labels["3402139510"].endswith("(verified)"))
+        self.assertNotIn("verified", " ".join(labels.values()).lower())
 
     def test_same_pile_two_towns_side_by_side(self):
         texts = LIST + ["bags"]
@@ -462,10 +538,10 @@ class PolishedJourneyTests(PinnedToday):
         ch, ob = html.split('<div class="cmp-col')[1:]
         self.assertIn("Chesterfield Township", ch)
         self.assertIn("2 stops", ch)
-        self.assertIn("4 of 4 items placed", ch)
+        self.assertIn("4 of 4 items sorted", ch)
         self.assertIn("Old Bridge Township", ob)
         self.assertIn("1 stop<", ob)
-        self.assertIn("2 of 4 items placed", ob)
+        self.assertIn("2 of 4 items sorted", ob)
         self.assertIn("Needs checking", ob)
         self.assertIn("Sat, Dec 12", html)
         # Never for a town OneTrip hasn't verified, and never before every item is confirmed.

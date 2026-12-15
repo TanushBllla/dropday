@@ -4,3 +4,7 @@
 -r requirements.txt
 torch==2.15.0
 torchvision==0.29.2
+# Several items in one photo (detect.py). The app never downloads the detector itself; fetch it once with
+#   .venv/bin/hf download google/owlv2-base-patch16-ensemble     (about 620 MB, Apache 2.0)
+# Without it, a photo gives one item as before.
+transformers==5.27.1

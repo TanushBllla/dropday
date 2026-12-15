@@ -16,7 +16,7 @@ class LockedFileTests(unittest.TestCase):
     def test_authored_holdout_unchanged(self):
         for name in ("holdout_v2.csv", "holdout_clarify_v2.csv", "holdout_v3.csv", "holdout_clarify_v3.csv",
                      "holdout_v4.csv", "holdout_clarify_v4.csv", "holdout_v5.csv", "holdout_clarify_v5.csv",
-                     "holdout_v6.csv", "holdout_clarify_v6.csv"):
+                     "holdout_v6.csv", "holdout_clarify_v6.csv", "holdout_v9.csv"):
             self.assertEqual(evaluate.sha256(evaluate.DATA / name), self.locks[name], name)
 
     def test_v3_snapshot_unchanged(self):

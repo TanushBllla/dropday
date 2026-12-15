@@ -66,6 +66,21 @@
       "title": "Garbage & Recycling Information (Township of Ocean, Ocean County)",
       "url": "https://www.twpoceannj.gov/departments/garbage-and-recycling-information",
       "last_checked": "2026-12-14"
+    },
+    "ocean_bulbs": {
+      "title": "Ocean County: Fluorescent & LED bulbs",
+      "url": "https://www.co.ocean.nj.us/OC/SolidWaste/frmRegContentSW.aspx?ID=7badfeef-21cb-4e0c-a414-f1d61f8ad1e7",
+      "last_checked": "2026-12-15"
+    },
+    "ocean_tires": {
+      "title": "Ocean County: Tires",
+      "url": "https://www.co.ocean.nj.us/OC/SolidWaste/frmRegContentSW.aspx?ID=b90e93a3-28f7-4f94-9bb9-36db366be1f2",
+      "last_checked": "2026-12-15"
+    },
+    "ocean_appliances": {
+      "title": "Ocean County: Appliances",
+      "url": "https://www.co.ocean.nj.us/OC/SolidWaste/frmRegContentSW.aspx?ID=07fbdec0-d9d4-4ae0-b847-d93b53ed5c7a",
+      "last_checked": "2026-12-15"
     }
   },
   "facilities": {
@@ -300,7 +315,7 @@
         "sources": [
           "ocean_bags"
         ],
-        "why": "Ocean County says plastic bags and film aren't accepted in curbside recycling, and its recycling centers don't list them. Many grocery and big box stores take them back (the county names Stop & Shop). OneTrip has no verified drop-off with hours for them. Ask Ocean Township public works: 609-693-3302."
+        "why": "Ocean County says plastic bags and film aren't accepted in curbside recycling, and its recycling centers don't list them. Many grocery and big box stores take them back (the county names Stop & Shop). OneTrip has no confirmed drop-off with hours for them. Ask Ocean Township public works: 609-693-3302."
       }
     },
     "paint": {
@@ -474,6 +489,126 @@
         }
       }
     },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "home",
+        "why": "No trip needed: Ocean Township collects bottles and cans at the curb. Collected on Thursdays.",
+        "sources": [
+          "ocean_township_source_1"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "facility",
+          "facility": "county_special",
+          "why": "The county's recycling center takes up to 5 tubes, CFLs or LED bulbs a day, free. No broken ones.",
+          "sources": [
+            "ocean_bulbs"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "facility",
+          "facility": "county_special",
+          "why": "The county's recycling center takes up to 5 tubes, CFLs or LED bulbs a day, free. No broken ones.",
+          "sources": [
+            "ocean_bulbs"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "facility",
+          "facility": "county_special",
+          "why": "The county's recycling center takes LED bulbs, up to 5 a day, free. Its list doesn't mention old-style or halogen bulbs, so call first about those.",
+          "sources": [
+            "ocean_bulbs"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Ask Ocean Township public works: 609-693-3302.",
+          "sources": [
+            "ocean_bulbs"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "facility",
+        "facility": "county_special",
+        "why": "The county's recycling center takes up to 5 tires a day for $2 each, exact change. Rims off. No bicycle or motorcycle tires.",
+        "sources": [
+          "ocean_tires"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "home",
+          "why": "No trip needed: Ocean Township picks up fridges, freezers and other cooling appliances at the curb if you arrange it first. Fridges, freezers and air conditioners. Each one needs a $10 payment sticker.",
+          "sources": [
+            "ocean_township_source_1"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Ocean Township's policy for large appliances, so it won't guess. The county's centers don't take large appliances. It points to your town or a private scrap yard. Ask Ocean Township public works: 609-693-3302.",
+          "sources": [
+            "ocean_appliances"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "home",
+          "why": "No trip needed: Ocean Township picks up scrap metal at the curb if you arrange it first. Collected on the 2nd and 4th Wednesdays. Call 609-693-3302 ext. 238.",
+          "sources": [
+            "ocean_township_source_1"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Ask Ocean Township public works: 609-693-3302.",
+          "sources": [
+            "ocean_township_source_1",
+            "ocean_appliances"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "home",
+          "why": "No trip needed: Ocean Township picks up propane tanks at the curb if you arrange it first. Each tank needs a $5 payment sticker.",
+          "sources": [
+            "ocean_township_source_1"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Ocean Township sends these, so it won't guess. Never put one in the trash or recycling. Ask Ocean Township public works: 609-693-3302.",
+          "sources": [
+            "ocean_guide_2026"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Ask Ocean Township public works: 609-693-3302.",
+          "sources": [
+            "ocean_township_source_1"
+          ]
+        }
+      }
+    },
     "not_supported": {
       "label": "Something else (not listed)",
       "route": {
@@ -481,7 +616,7 @@
         "sources": [
           "ocean_guide_2026"
         ],
-        "why": "OneTrip doesn't have a verified rule for this item yet, so it won't guess."
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
       }
     }
   },

@@ -61,6 +61,31 @@
       "title": "Ocean County Household Hazardous Waste Program registration",
       "url": "https://www.co.ocean.nj.us/OC/SolidWaste/frmHHWP.aspx",
       "last_checked": "2026-12-14"
+    },
+    "ocean_bulbs": {
+      "title": "Ocean County: Fluorescent & LED bulbs",
+      "url": "https://www.co.ocean.nj.us/OC/SolidWaste/frmRegContentSW.aspx?ID=7badfeef-21cb-4e0c-a414-f1d61f8ad1e7",
+      "last_checked": "2026-12-15"
+    },
+    "ocean_tires": {
+      "title": "Ocean County: Tires",
+      "url": "https://www.co.ocean.nj.us/OC/SolidWaste/frmRegContentSW.aspx?ID=b90e93a3-28f7-4f94-9bb9-36db366be1f2",
+      "last_checked": "2026-12-15"
+    },
+    "ocean_propane": {
+      "title": "Ocean County: Propane tanks",
+      "url": "https://www.co.ocean.nj.us/OC/SolidWaste/frmRegContentSW.aspx?ID=a08f62e6-6751-45c5-9518-a4d3888c58a4",
+      "last_checked": "2026-12-15"
+    },
+    "mantoloking_borough_items_1": {
+      "title": "Mantoloking Borough: Recycling information",
+      "url": "https://www.mantoloking.org/DocumentCenter/View/1250/2025-2026-Garbage-and-Recycling-Flyer",
+      "last_checked": "2026-12-15"
+    },
+    "mantoloking_borough_items_2": {
+      "title": "Mantoloking Borough: Borough of Mantoloking Guide to Recycling",
+      "url": "https://www.mantoloking.org/DocumentCenter/View/1287/Borough-of-Mantoloking-Guide-to-Recycling",
+      "last_checked": "2026-12-15"
     }
   },
   "facilities": {
@@ -290,7 +315,7 @@
         "sources": [
           "ocean_bags"
         ],
-        "why": "Ocean County says plastic bags and film aren't accepted in curbside recycling, and its recycling centers don't list them. Many grocery and big box stores take them back (the county names Stop & Shop). OneTrip has no verified drop-off with hours for them. Ask Mantoloking Borough public works: 732-475-6983."
+        "why": "Ocean County says plastic bags and film aren't accepted in curbside recycling, and its recycling centers don't list them. Many grocery and big box stores take them back (the county names Stop & Shop). OneTrip has no confirmed drop-off with hours for them. Ask Mantoloking Borough public works: 732-475-6983."
       }
     },
     "paint": {
@@ -464,6 +489,129 @@
         }
       }
     },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "home",
+        "why": "No trip needed: Mantoloking Borough collects bottles and cans at the curb. Plastic bottles only, with a neck smaller than the body.",
+        "sources": [
+          "mantoloking_borough_items_1"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "facility",
+          "facility": "county_special",
+          "why": "The county's recycling center takes up to 5 tubes, CFLs or LED bulbs a day, free. No broken ones. The county's recycling centers take them, but its hazardous waste events do not.",
+          "sources": [
+            "ocean_bulbs",
+            "mantoloking_borough_items_2"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "facility",
+          "facility": "county_special",
+          "why": "The county's recycling center takes up to 5 tubes, CFLs or LED bulbs a day, free. No broken ones. The county's recycling centers take them, but its hazardous waste events do not.",
+          "sources": [
+            "ocean_bulbs",
+            "mantoloking_borough_items_2"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "home",
+          "why": "No trip needed: Mantoloking Borough says LED and older-style bulbs go in your household trash.",
+          "sources": [
+            "mantoloking_borough_items_1"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Ask Mantoloking Borough public works: 732-475-6983.",
+          "sources": [
+            "ocean_bulbs",
+            "mantoloking_borough_items_1"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "facility",
+        "facility": "county_special",
+        "why": "The county's recycling center takes up to 5 tires a day for $2 each, exact change. Rims off. No bicycle or motorcycle tires. Rims off, 13 inches or larger. $2 each, up to 5 a day.",
+        "sources": [
+          "ocean_tires",
+          "mantoloking_borough_items_1"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "home",
+          "why": "No trip needed: Mantoloking Borough picks up fridges, freezers and other cooling appliances at the curb if you arrange it first. 1st Thursday of odd-numbered months. A certified contractor must remove the Freon and tag the unit first. Take fridge doors off.",
+          "sources": [
+            "mantoloking_borough_items_1"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "home",
+          "why": "No trip needed: Mantoloking Borough picks up large appliances at the curb if you arrange it first. Goes out with bulk trash on the 1st Thursday of odd-numbered months.",
+          "sources": [
+            "mantoloking_borough_items_1"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "home",
+          "why": "No trip needed: Mantoloking Borough picks up scrap metal at the curb if you arrange it first. Goes out with bulk trash on the 1st Thursday of odd-numbered months. Grills without the propane tank and ladders are named.",
+          "sources": [
+            "mantoloking_borough_items_1"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Ask Mantoloking Borough public works: 732-475-6983.",
+          "sources": [
+            "mantoloking_borough_items_1"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "The borough does not take propane tanks. Take the tank off before you put a grill out. The county's centers don't list propane tanks. If your town doesn't take them, it says to ask a propane dealer or swap the tank at a store. Ask Mantoloking Borough public works: 732-475-6983.",
+          "sources": [
+            "mantoloking_borough_items_1",
+            "ocean_propane"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Mantoloking Borough sends these, so it won't guess. Never put one in the trash or recycling. Ask Mantoloking Borough public works: 732-475-6983.",
+          "sources": [
+            "ocean_guide_2026"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Ask Mantoloking Borough public works: 732-475-6983.",
+          "sources": [
+            "mantoloking_borough_items_1"
+          ]
+        }
+      }
+    },
     "not_supported": {
       "label": "Something else (not listed)",
       "route": {
@@ -471,7 +619,7 @@
         "sources": [
           "ocean_guide_2026"
         ],
-        "why": "OneTrip doesn't have a verified rule for this item yet, so it won't guess."
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
       }
     }
   },

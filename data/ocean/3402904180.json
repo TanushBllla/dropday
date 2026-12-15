@@ -66,6 +66,21 @@
       "title": "Public Works | Beachwood, NJ",
       "url": "https://www.beachwoodusa.com/222/Public-Works",
       "last_checked": "2026-12-14"
+    },
+    "ocean_bulbs": {
+      "title": "Ocean County: Fluorescent & LED bulbs",
+      "url": "https://www.co.ocean.nj.us/OC/SolidWaste/frmRegContentSW.aspx?ID=7badfeef-21cb-4e0c-a414-f1d61f8ad1e7",
+      "last_checked": "2026-12-15"
+    },
+    "ocean_tires": {
+      "title": "Ocean County: Tires",
+      "url": "https://www.co.ocean.nj.us/OC/SolidWaste/frmRegContentSW.aspx?ID=b90e93a3-28f7-4f94-9bb9-36db366be1f2",
+      "last_checked": "2026-12-15"
+    },
+    "ocean_propane": {
+      "title": "Ocean County: Propane tanks",
+      "url": "https://www.co.ocean.nj.us/OC/SolidWaste/frmRegContentSW.aspx?ID=a08f62e6-6751-45c5-9518-a4d3888c58a4",
+      "last_checked": "2026-12-15"
     }
   },
   "facilities": {
@@ -249,6 +264,72 @@
         "Paint, motor oil and antifreeze: residents only, no businesses or contractors. Up to 5 gallons of oil and 5 of antifreeze per day."
       ],
       "prep": []
+    },
+    "beachwood_borough_dropoff": {
+      "name": "Borough of Beachwood Recycling Convenience Center",
+      "address": "Pinewald Road, Beachwood, NJ",
+      "where": "Borough recycling center on Pinewald Road. No street number is printed on current town pages. The 2018 county directory gives 1700 Pinewald Rd. (lead only). The Public Works office is at 1150 Beachwood Boulevard.",
+      "regular_hours": {
+        "Mon": [
+          [
+            "12:00",
+            "15:00"
+          ]
+        ],
+        "Tue": [
+          [
+            "12:00",
+            "15:00"
+          ]
+        ],
+        "Wed": [
+          [
+            "12:00",
+            "15:00"
+          ]
+        ],
+        "Thu": [
+          [
+            "12:00",
+            "15:00"
+          ]
+        ],
+        "Fri": [
+          [
+            "12:00",
+            "15:00"
+          ]
+        ],
+        "Sat": [
+          [
+            "08:15",
+            "12:00"
+          ],
+          [
+            "13:00",
+            "16:00"
+          ]
+        ]
+      },
+      "phone": "732-286-6010",
+      "sources": [
+        "beachwood_borough_source_1"
+      ],
+      "schedule_notes": [
+        "Hours as published: Recycling Center Hours of Operation Monday through Friday Noon to 3 pm Saturday 8:15 am to Noon 1 pm to 4 pm",
+        "The page gives no full list of items the center takes. It names only logs/stumps, concrete and compact fluorescent bulbs.",
+        "Grass clippings are not taken at the center. Brush and leaves are not mentioned for the center."
+      ],
+      "closures": [
+        "2026-12-26"
+      ],
+      "closures_checked": true,
+      "eligibility_known": true,
+      "eligibility": [
+        "Proof of residency is required",
+        "No commercial vehicles, u-hauls, rental trucks/vans, rental trailers will be permitted access to the Recycling Center."
+      ],
+      "prep": []
     }
   },
   "verification_flags": [
@@ -295,7 +376,7 @@
         "sources": [
           "ocean_bags"
         ],
-        "why": "Ocean County says plastic bags and film aren't accepted in curbside recycling, and its recycling centers don't list them. Many grocery and big box stores take them back (the county names Stop & Shop). OneTrip has no verified drop-off with hours for them. Ask Beachwood Borough public works: 732-286-6010."
+        "why": "Ocean County says plastic bags and film aren't accepted in curbside recycling, and its recycling centers don't list them. Many grocery and big box stores take them back (the county names Stop & Shop). OneTrip has no confirmed drop-off with hours for them. Ask Beachwood Borough public works: 732-286-6010."
       }
     },
     "paint": {
@@ -469,6 +550,139 @@
         }
       }
     },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "home",
+        "why": "No trip needed: Beachwood Borough collects bottles and cans at the curb. Take the caps off.",
+        "sources": [
+          "beachwood_borough_source_1"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "facility",
+          "facility": "county_special",
+          "why": "The county's recycling center takes up to 5 tubes, CFLs or LED bulbs a day, free. No broken ones.",
+          "sources": [
+            "ocean_bulbs",
+            "beachwood_borough_source_1"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "facility",
+          "facility": "beachwood_borough_dropoff",
+          "why": "Borough of Beachwood Recycling Convenience Center takes CFLs. CFLs only. Long tubes are not on the borough's list.",
+          "sources": [
+            "beachwood_borough_source_1"
+          ],
+          "alternatives": [
+            {
+              "type": "facility",
+              "facility": "county_special",
+              "why": "The county's recycling center takes up to 5 tubes, CFLs or LED bulbs a day, free. No broken ones.",
+              "sources": [
+                "ocean_bulbs"
+              ],
+              "backup": true
+            }
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "facility",
+          "facility": "county_special",
+          "why": "The county's recycling center takes LED bulbs, up to 5 a day, free. Its list doesn't mention old-style or halogen bulbs, so call first about those.",
+          "sources": [
+            "ocean_bulbs"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Ask Beachwood Borough public works: 732-286-6010.",
+          "sources": [
+            "ocean_bulbs",
+            "beachwood_borough_source_1"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "facility",
+        "facility": "county_special",
+        "why": "The county's recycling center takes up to 5 tires a day for $2 each, exact change. Rims off. No bicycle or motorcycle tires. The borough refuses tires on bulk days and at its recycling center.",
+        "sources": [
+          "ocean_tires",
+          "beachwood_borough_source_1"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "home",
+          "why": "No trip needed: Beachwood Borough picks up fridges, freezers and other cooling appliances at the curb if you arrange it first. Bulk days only. Each one needs a $20 Freon tag from Public Works.",
+          "sources": [
+            "beachwood_borough_source_1"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "home",
+          "why": "No trip needed: Beachwood Borough picks up large appliances at the curb if you arrange it first. Bulk days only. Take the doors off.",
+          "sources": [
+            "beachwood_borough_source_1"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "home",
+          "why": "No trip needed: Beachwood Borough picks up scrap metal at the curb if you arrange it first. Bulk days only. Stack metal in a neat pile apart from other bulk items. Drain any fluids and take the seats off bicycles.",
+          "sources": [
+            "beachwood_borough_source_1"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Ask Beachwood Borough public works: 732-286-6010.",
+          "sources": [
+            "beachwood_borough_source_1"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Beachwood Borough's policy for propane tanks, so it won't guess. The county's centers don't list propane tanks. If your town doesn't take them, it says to ask a propane dealer or swap the tank at a store. Ask Beachwood Borough public works: 732-286-6010.",
+          "sources": [
+            "ocean_propane"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Beachwood Borough sends these, so it won't guess. Never put one in the trash or recycling. Ask Beachwood Borough public works: 732-286-6010.",
+          "sources": [
+            "ocean_guide_2026"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Ask Beachwood Borough public works: 732-286-6010.",
+          "sources": [
+            "ocean_propane"
+          ]
+        }
+      }
+    },
     "not_supported": {
       "label": "Something else (not listed)",
       "route": {
@@ -476,7 +690,7 @@
         "sources": [
           "ocean_guide_2026"
         ],
-        "why": "OneTrip doesn't have a verified rule for this item yet, so it won't guess."
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
       }
     }
   },

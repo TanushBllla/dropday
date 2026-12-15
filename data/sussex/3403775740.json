@@ -57,6 +57,11 @@
       "url": "https://scmua.org/wp-content/uploads/2026/12/2027-Recyclng-Event-Schedule-1-1-pdf.jpg",
       "last_checked": "2026-12-14"
     },
+    "scmua_hhw_flyer_2027": {
+      "title": "SCMUA Household Hazardous Waste Day flyer (June 5, 2027)",
+      "url": "https://scmua.org/wp-content/uploads/2026/12/HHW-Spring-2027-flyer.jpg",
+      "last_checked": "2026-12-14"
+    },
     "scmua_batteries": {
       "title": "SCMUA battery recycling flyer (July 2026)",
       "url": "https://scmua.org/wp-content/uploads/2026/07/Batteries-web-2026-July.png",
@@ -71,6 +76,11 @@
       "title": "Recycling - Vernon Township",
       "url": "https://vernontwp.com/index.php/services/recycling",
       "last_checked": "2026-12-14"
+    },
+    "scmua_rates_2027": {
+      "title": "SCMUA rate schedule (from December 1, 2026, PDF)",
+      "url": "https://scmua.org/wp-content/uploads/2026/11/SCMUA-FY27-FINAL-RATE-SCHEDULE-2027-12-1-26-SW-only.pdf",
+      "last_checked": "2026-12-15"
     }
   },
   "facilities": {
@@ -330,11 +340,15 @@
       "eligibility": [
         "Sussex County residents only. Household waste only; no businesses."
       ],
-      "prep": [],
+      "prep": [
+        "Original or labeled containers only. No empty containers.",
+        "Put everything in the rear cargo area and stay in your vehicle."
+      ],
       "sources": [
         "scmua_hhw",
         "scmua_events_2027",
-        "scmua_brochure_2027"
+        "scmua_brochure_2027",
+        "scmua_hhw_flyer_2027"
       ]
     }
   },
@@ -346,7 +360,7 @@
     },
     {
       "topic": "How OneTrip reads this town's pages",
-      "detail": "Vernon's own center doesn't list any item OneTrip plans for, and its page prints no street address, so trips use SCMUA.",
+      "detail": "Vernon's own center takes cardboard, paper, rechargeable batteries and used motor oil, but its page prints no street address, so OneTrip plans with SCMUA.",
       "source": "vernon_township_town"
     }
   ],
@@ -432,10 +446,11 @@
         "Rechargeable, lithium-ion, or button cell": {
           "type": "facility",
           "facility": "scmua_recycling",
-          "why": "SCMUA's Recycling Center takes household rechargeable batteries (under 300 watt-hours) free, including lithium-ion and cell phones. No e-bike batteries. Button cells go to the hazardous waste days instead (June 5 and November 6, 2027).",
+          "why": "SCMUA's Recycling Center takes household rechargeable batteries (under 300 watt-hours) free, including lithium-ion and cell phones. No e-bike batteries. Button cells go to the hazardous waste days instead (June 5 and November 6, 2027). Vernon's own recycling center also takes rechargeable batteries.",
           "sources": [
             "scmua_recycling",
-            "scmua_batteries"
+            "scmua_batteries",
+            "vernon_township_town"
           ],
           "prep": [
             "Tape the ends or bag each battery. Never put them in the trash or recycling bin."
@@ -464,10 +479,11 @@
       "route": {
         "type": "facility",
         "facility": "scmua_recycling",
-        "why": "SCMUA takes used motor oil and antifreeze free, up to 5 gallons (its web page says per person, its 2027 brochure per car per day).",
+        "why": "SCMUA takes used motor oil and antifreeze free, up to 5 gallons (its web page says per person, its 2027 brochure per car per day). Vernon's own recycling center also takes used motor oil, but not antifreeze.",
         "sources": [
           "scmua_recycling",
-          "scmua_brochure_2027"
+          "scmua_brochure_2027",
+          "vernon_township_town"
         ]
       }
     },
@@ -510,9 +526,10 @@
       "route": {
         "type": "facility",
         "facility": "scmua_recycling",
-        "why": "SCMUA's Recycling Center takes cardboard (no need to flatten), newspaper and mixed paper free. Vernon Township doesn't run curbside recycling, so if you have a private hauler, ask whether it takes cardboard.",
+        "why": "SCMUA's Recycling Center takes cardboard (no need to flatten), newspaper and mixed paper free. Vernon Township's website doesn't mention curbside recycling. Ask the town or your hauler. Vernon's own recycling center also takes this.",
         "sources": [
-          "scmua_recycling"
+          "scmua_recycling",
+          "vernon_township_town"
         ]
       }
     },
@@ -556,6 +573,146 @@
         }
       }
     },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "facility",
+        "facility": "scmua_recycling",
+        "why": "SCMUA's Recycling Center takes glass bottles, metal cans, and plastics marked 1, 2 or 5 free. Empty and clean, and kept apart from paper. Vernon Township has a drop-off that takes bottles and cans, but not with the same hours every week, so check before you go. Plastic containers #1 to #7 are fine.",
+        "sources": [
+          "scmua_recycling",
+          "scmua_brochure_2027",
+          "vernon_township_town"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "facility",
+          "facility": "scmua_convenience",
+          "why": "SCMUA takes unbroken fluorescent tubes: the first 10 are free, then $1.32 per pound. The township's own center refuses fluorescent tubes.",
+          "sources": [
+            "scmua_hhw",
+            "scmua_rates_2027",
+            "vernon_township_town"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "The township's own center refuses fluorescent tubes. Call SCMUA at 973-579-6998, and ask about CFLs too. SCMUA says to take CFLs to Home Depot or Lowe's. Call the store first. Ask Vernon Township public works at 973-764-3021.",
+          "sources": [
+            "vernon_township_town",
+            "scmua_hhw"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Vernon Township's policy for LED and older-style bulbs, so it won't guess. Ask Vernon Township public works at 973-764-3021.",
+          "sources": [
+            "scmua_recycling"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Ask Vernon Township public works at 973-764-3021.",
+          "sources": [
+            "scmua_hhw",
+            "vernon_township_town"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "facility",
+        "facility": "scmua_convenience",
+        "why": "SCMUA takes up to 4 car tires for $4.50 each, with or without rims. Cash or check.",
+        "sources": [
+          "scmua_faq",
+          "scmua_rates_2027"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "facility",
+          "facility": "scmua_convenience",
+          "why": "SCMUA takes them for a $10 refrigerant fee each, plus a charge by weight. Vernon Township has a drop-off that takes fridges, freezers and other cooling appliances, but not with the same hours every week, so check before you go. $10 for each appliance that needs Freon removed. Only refrigerators are named, so call 973-764-3021 about other cooling appliances.",
+          "sources": [
+            "scmua_faq",
+            "scmua_rates_2027",
+            "vernon_township_town"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "facility",
+          "facility": "scmua_convenience",
+          "why": "SCMUA takes large appliances. They're weighed on the main scale: $0.0625 per pound, $10 minimum. Vernon Township has a drop-off that takes large appliances, but not with the same hours every week, so check before you go.",
+          "sources": [
+            "scmua_faq",
+            "scmua_brochure_2027",
+            "vernon_township_town"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "facility",
+          "facility": "scmua_convenience",
+          "why": "SCMUA takes scrap metal for $0.15 per pound. Big loads are weighed on the truck scale instead ($10 minimum). Vernon Township has a drop-off that takes scrap metal, but not with the same hours every week, so check before you go.",
+          "sources": [
+            "scmua_bulk",
+            "scmua_brochure_2027",
+            "vernon_township_town"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Ask Vernon Township public works at 973-764-3021.",
+          "sources": [
+            "scmua_faq",
+            "scmua_bulk"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "facility",
+          "facility": "scmua_convenience",
+          "why": "SCMUA takes 20-pound grill tanks for a small charge by weight. The township's own center refuses propane tanks.",
+          "sources": [
+            "scmua_brochure_2027",
+            "scmua_faq",
+            "vernon_township_town"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "SCMUA's pages disagree about small cylinders: one takes them, another says 20-pound tanks only. Call (973) 579-6998 first.",
+          "sources": [
+            "scmua_faq",
+            "scmua_brochure_2027"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Ask Vernon Township public works at 973-764-3021.",
+          "sources": [
+            "scmua_brochure_2027",
+            "scmua_faq"
+          ]
+        }
+      }
+    },
     "not_supported": {
       "label": "Something else (not listed)",
       "route": {
@@ -563,7 +720,7 @@
         "sources": [
           "scmua_recycling"
         ],
-        "why": "OneTrip doesn't have a verified rule for this item yet, so it won't guess."
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
       }
     }
   },

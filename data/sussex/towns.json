@@ -148,7 +148,7 @@
    "official_name": "Frankford Township",
    "dpw_phone": "973-948-4230",
    "contact_source_url": "https://frankfordtownship.org/residents/recycling",
-   "curbside_cardboard": false,
+   "curbside_cardboard": null,
    "curbside_notes": "The recycling and public works pages do not mention any curbside recycling or garbage collection. The recycling page says lawn leaf bags are picked up in October and November and Christmas trees in January; residents contact the DPW at 973-948-4230 to schedule.",
    "plastic_bags_note": "The township says \"NO plastic bags or plastic wrap\" in recycling. It names no plastic-bag drop-off.",
    "sites": [
@@ -324,11 +324,11 @@
      "hours_quote": "The Recycling Center is located on the Veterans Way portion of Flora Avenue and is open on Wednesdays from 8AM— 12PM and on Saturdays between 8AM—4PM.",
      "schedule_notes": [
       "The 2026 calendar shows 'Recycling Center Open 8am-12pm' every Wednesday and '8am-4pm' every Saturday.",
-      "The top of the Garbage & Recycling web page says 'open on Wednesday, 9 AM to noon and on Saturday from 8 AM to 4 PM'. This conflicts with the 8AM Wednesday start in the lower block of the same page and in the 2026 calendar. I used 8:00 from the 2026 calendar.",
+      "The top of the Garbage & Recycling web page says 'open on Wednesday, 9 AM to noon and on Saturday from 8 AM to 4 PM'. This conflicts with the 8AM Wednesday start in the lower block of the same page and in the 2026 calendar. OneTrip plans from 9 AM, when both agree it is open.",
       "Leaves must be in biodegradable brown paper bags. Grass clippings are not accepted at the center.",
       "Tires take a fee, paid in advance at the Tax Collector's office at Borough Hall. 'Fees CANNOT be accepted at the Recycling Center.'",
       "Contractors may not dump construction debris at the Center.",
-      "The 2026 calendar does not show 'Recycling Center Open' on three days: Saturday July 4 (Fourth of July), Saturday July 11 (Hopatcong Day) and Wednesday November 11, 2026 (Veterans' Day). It never prints 'closed' for the center, so closures is left empty."
+      "The 2026 calendar didn't show the center open on July 4, July 11 or November 11, so call before going near a holiday."
      ],
      "closures": [],
      "closures_quote": null,
@@ -346,7 +346,10 @@
    "unverified": "Wednesday start time conflicts on the web page (9 AM vs 8AM). I used 8:00 per the 2026 calendar. The hauler is named both Roselle Disposal and Suburban Disposal, both at 973-227-7020. The '2026 Electronic Recycling Day' PDF (https://hopatcong.org/20260325135203806.pdf) is image-only, so I could not read its date.",
    "dropday_decisions": [
     "The borough's 2026 calendar says Wednesdays 8 AM-noon, but the top of its Garbage & Recycling page says 9 AM. OneTrip plans Wednesdays from 9 AM, the hours both agree on."
-   ]
+   ],
+   "item_notes": {
+    "yard_waste": "Brush up to 4 inches across only; take thicker branches to SCMUA."
+   }
   },
   {
    "geoid": "3403737440",
@@ -370,7 +373,7 @@
    "official_name": "Montague Township",
    "dpw_phone": "(973) 293-7616",
    "contact_source_url": "https://montaguenj.org/departments___services/recycling_php.php",
-   "curbside_cardboard": false,
+   "curbside_cardboard": null,
    "curbside_notes": "The township's recycling and DPW pages do not mention curbside recycling. Not stated.",
    "plastic_bags_note": "Montague Township does not accept plastic bags for recycling. The page names no other place for them.",
    "sites": [
@@ -415,8 +418,12 @@
    "notes": "Recycling Coordinator Ali Ricciardi, 973-293-7300 ext. 100 (township page; SCMUA's town contact list still names Lynda Familant). DPW office hours are 7:00 AM - 3:30 PM (office, not the drop-off). The DPW page prints the address as 2 Weider Road, Montague, NJ 07827. Electronics and brush/leaves are excluded from the bulky waste list at the center. For all other recycling needs the township sends residents to SCMUA, 34 South Route 94, Lafayette, Monday through Saturday 7:00 am to 2:00 pm, 973-579-6998. A BookDrop bin for books is at the DPW.",
    "unverified": "Two township pages disagree on the schedule. The recycling page and the home page news item say every Saturday 8:30 AM to 12:30 PM (NEW SCHEDULE). The DPW page (https://montaguenj.org/departments___services/department_of_public_works_(dpw).php) says 1st and 3rd Saturday. None of the pages is dated. electronics=false and yard_waste=false come from the bulky waste exclusion list at this center.",
    "dropday_decisions": [
-    "Montague's own center (Saturdays 8:30 AM-12:30 PM) doesn't list any item OneTrip plans for, so trips use SCMUA."
-   ]
+    "Montague's own center (Saturdays 8:30 AM-12:30 PM) takes cardboard, newspaper and used motor oil. OneTrip plans with SCMUA, which takes everything in one stop."
+   ],
+   "item_notes": {
+    "cardboard_paper": "Montague's own center (2 Weider Road, Saturdays 8:30 AM-12:30 PM) also takes flattened cardboard and newspaper tied in bundles.",
+    "motor_oil": "Montague's own center (2 Weider Road, Saturdays 8:30 AM-12:30 PM) also takes used motor oil, but doesn't list antifreeze."
+   }
   },
   {
    "geoid": "3403751930",
@@ -623,7 +630,10 @@
    "unverified": "Street number of the DPW yard on Smith Street. Whether the center closes on holidays that fall on a Wednesday or Saturday in 2026-27.",
    "dropday_decisions": [
     "The borough prints no street number for its DPW yard, so OneTrip gives the street (Smith Street). The weekly 2026 'Recycling' calendar entries end Dec 30, 2026; the standing resident page still lists Wednesday and Saturday hours."
-   ]
+   ],
+   "item_notes": {
+    "motor_oil": "Stanhope's own Smith Street yard also takes motor oil and antifreeze in closed plastic containers, Wednesdays and Saturdays 8 AM-4 PM."
+   }
   },
   {
    "geoid": "3403770890",
@@ -685,8 +695,11 @@
    "notes": "The page prints no phone for the center, only an email. 973-383-8722 is the DPW (919 Middleville Road). 'Large batteries' are listed as recyclable but car batteries are not named, so lead_acid_battery is null. Motor oil is not taken since the 8/3/26 notice; no later notice found.",
    "unverified": "Which holidays the center closes on in 2026-27. Whether 'large batteries' means car batteries. Whether motor oil collection has resumed.",
    "dropday_decisions": [
-    "Stillwater's own center (weekends 9 AM-2 PM) doesn't list any item OneTrip plans for, so trips use SCMUA."
-   ]
+    "Stillwater's own center (weekends 9 AM-2 PM) takes cardboard and paper. OneTrip plans with SCMUA, which takes everything in one stop."
+   ],
+   "item_notes": {
+    "cardboard_paper": "Stillwater's own center (944 Fairview Lake Road, weekends 9 AM-2 PM) also takes this."
+   }
   },
   {
    "geoid": "3403771670",
@@ -710,7 +723,7 @@
    "official_name": "Vernon Township",
    "dpw_phone": "973-764-3021",
    "contact_source_url": "https://vernontwp.com/index.php/services/recycling",
-   "curbside_cardboard": false,
+   "curbside_cardboard": null,
    "curbside_notes": "The township website does not describe municipal curbside recycling or say who collects it.",
    "plastic_bags_note": null,
    "sites": [
@@ -782,8 +795,13 @@
    "notes": "Hours confirmed on the undated recycling page and the July 27, 2026 notice. 973-764-3021 is printed for both the recycling center and the Director of Public Works. No 2026-27 holiday closure notices found in the township blog. Car batteries are listed as accepted at SCMUA for a fee, so lead_acid_battery is null for the Vernon center.",
    "unverified": "Who provides curbside recycling. Location of the clothing donation bins. Holiday closures for Dec 2026 and Jan 2027.",
    "dropday_decisions": [
-    "Vernon's own center doesn't list any item OneTrip plans for, and its page prints no street address, so trips use SCMUA."
-   ]
+    "Vernon's own center takes cardboard, paper, rechargeable batteries and used motor oil, but its page prints no street address, so OneTrip plans with SCMUA."
+   ],
+   "item_notes": {
+    "cardboard_paper": "Vernon's own recycling center also takes this.",
+    "motor_oil": "Vernon's own recycling center also takes used motor oil, but not antifreeze.",
+    "battery|Rechargeable, lithium-ion, or button cell": "Vernon's own recycling center also takes rechargeable batteries."
+   }
   },
   {
    "geoid": "3403776640",
@@ -792,7 +810,7 @@
    "official_name": "Walpack Township",
    "dpw_phone": null,
    "contact_source_url": "http://www.twp.walpack.nj.us/",
-   "curbside_cardboard": false,
+   "curbside_cardboard": null,
    "curbside_notes": "The township website does not mention garbage or recycling collection.",
    "plastic_bags_note": null,
    "sites": [],
@@ -807,7 +825,7 @@
    "official_name": "Wantage Township",
    "dpw_phone": "973-875-5148",
    "contact_source_url": "https://wantagetwp.com/departments/publicworks/",
-   "curbside_cardboard": false,
+   "curbside_cardboard": null,
    "curbside_notes": "The township website does not describe curbside recycling or who provides it.",
    "plastic_bags_note": "Wantage's SCMUA page: 'plastic bags are NOT accepted. These can be recycled at most supermarkets.' Clean Communities page: 'RECYCLE your disposable bags by bringing them to your local retailer.'",
    "sites": [],

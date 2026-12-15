@@ -57,6 +57,11 @@
       "url": "https://scmua.org/wp-content/uploads/2026/12/2027-Recyclng-Event-Schedule-1-1-pdf.jpg",
       "last_checked": "2026-12-14"
     },
+    "scmua_hhw_flyer_2027": {
+      "title": "SCMUA Household Hazardous Waste Day flyer (June 5, 2027)",
+      "url": "https://scmua.org/wp-content/uploads/2026/12/HHW-Spring-2027-flyer.jpg",
+      "last_checked": "2026-12-14"
+    },
     "scmua_batteries": {
       "title": "SCMUA battery recycling flyer (July 2026)",
       "url": "https://scmua.org/wp-content/uploads/2026/07/Batteries-web-2026-July.png",
@@ -66,6 +71,16 @@
       "title": "Franklin Borough recycling page",
       "url": "https://franklinborough.org/index.php/departments/public-works/public-works-road-department",
       "last_checked": "2026-12-14"
+    },
+    "scmua_rates_2027": {
+      "title": "SCMUA rate schedule (from December 1, 2026, PDF)",
+      "url": "https://scmua.org/wp-content/uploads/2026/11/SCMUA-FY27-FINAL-RATE-SCHEDULE-2027-12-1-26-SW-only.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "franklin_borough_items_1": {
+      "title": "Franklin Borough: Garbage recycling",
+      "url": "https://franklinborough.org/index.php/departments/public-works/garbage-recycling",
+      "last_checked": "2026-12-15"
     }
   },
   "facilities": {
@@ -325,11 +340,15 @@
       "eligibility": [
         "Sussex County residents only. Household waste only; no businesses."
       ],
-      "prep": [],
+      "prep": [
+        "Original or labeled containers only. No empty containers.",
+        "Put everything in the rear cargo area and stay in your vehicle."
+      ],
       "sources": [
         "scmua_hhw",
         "scmua_events_2027",
-        "scmua_brochure_2027"
+        "scmua_brochure_2027",
+        "scmua_hhw_flyer_2027"
       ]
     }
   },
@@ -545,6 +564,129 @@
         }
       }
     },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "home",
+        "why": "No trip needed: Franklin Borough collects bottles and cans at the curb. Every other Wednesday, out by 6:30 a.m. Use the reusable recycling container, not plastic or paper bags.",
+        "sources": [
+          "franklin_borough_items_1"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "facility",
+          "facility": "scmua_convenience",
+          "why": "SCMUA takes unbroken fluorescent tubes: the first 10 are free, then $1.32 per pound.",
+          "sources": [
+            "scmua_hhw",
+            "scmua_rates_2027"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Franklin Borough's policy for CFLs, so it won't guess. SCMUA says to take CFLs to Home Depot or Lowe's. Call the store first. Ask Franklin Borough public works at 973-827-9849.",
+          "sources": [
+            "scmua_hhw"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Franklin Borough's policy for LED and older-style bulbs, so it won't guess. Ask Franklin Borough public works at 973-827-9849.",
+          "sources": [
+            "scmua_recycling"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Ask Franklin Borough public works at 973-827-9849.",
+          "sources": [
+            "scmua_hhw"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "facility",
+        "facility": "scmua_convenience",
+        "why": "SCMUA takes up to 4 car tires for $4.50 each, with or without rims. Cash or check.",
+        "sources": [
+          "scmua_faq",
+          "scmua_rates_2027"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "home",
+          "why": "No trip needed: Franklin Borough picks up fridges, freezers and other cooling appliances at the curb if you arrange it first. Only refrigerators are named. Call Blue Diamond at 973-598-9800 and ask about other cooling appliances and whether Freon must be removed first.",
+          "sources": [
+            "franklin_borough_items_1"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "home",
+          "why": "No trip needed: Franklin Borough picks up large appliances at the curb if you arrange it first. Call Blue Diamond at 973-598-9800.",
+          "sources": [
+            "franklin_borough_items_1"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "home",
+          "why": "No trip needed: Franklin Borough picks up scrap metal at the curb if you arrange it first. Household items only. Call Blue Diamond at 973-598-9800.",
+          "sources": [
+            "franklin_borough_items_1"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Ask Franklin Borough public works at 973-827-9849.",
+          "sources": [
+            "franklin_borough_items_1"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "facility",
+          "facility": "scmua_convenience",
+          "why": "SCMUA takes 20-pound grill tanks for a small charge by weight.",
+          "sources": [
+            "scmua_brochure_2027",
+            "scmua_faq"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "SCMUA's pages disagree about small cylinders: one takes them, another says 20-pound tanks only. Call (973) 579-6998 first.",
+          "sources": [
+            "scmua_faq",
+            "scmua_brochure_2027"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Ask Franklin Borough public works at 973-827-9849.",
+          "sources": [
+            "scmua_brochure_2027",
+            "scmua_faq"
+          ]
+        }
+      }
+    },
     "not_supported": {
       "label": "Something else (not listed)",
       "route": {
@@ -552,7 +694,7 @@
         "sources": [
           "scmua_recycling"
         ],
-        "why": "OneTrip doesn't have a verified rule for this item yet, so it won't guess."
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
       }
     }
   },

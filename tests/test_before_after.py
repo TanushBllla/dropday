@@ -16,7 +16,8 @@ class BeforeAfterTest(unittest.TestCase):
         self.assertEqual(html.count('role="img"'), 2)
 
     def test_says_the_pictures_are_ai_made(self):
-        self.assertIn("Illustrations made with AI", before_after())
+        import app  # the credit line sits in the footer, as one line (no caption under the picture)
+        self.assertIn("illustrations made with AI", app.FOOTER)
 
 
 if __name__ == "__main__":

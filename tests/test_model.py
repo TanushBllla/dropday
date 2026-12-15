@@ -10,6 +10,10 @@ import train
 
 CONFIG = ml.load_config()
 ROOT = Path(__file__).resolve().parents[1]
+# Older phrases whose right answer changed in v9 because OneTrip now covers the item (results/v9_report.md).
+with open(ROOT / "data" / "label_changes_v9.csv", newline="", encoding="utf-8") as _f:
+    RELABELLED_V9 = {r["text"]: r["label_v9"] for r in csv.DictReader(_f)}
+RELABELLED_V9["a 20 lb propane tank"] = "propane_tank"   # clarify_cases.csv: was "unsupported" before propane was added
 RULES = rl.load()
 
 
@@ -32,6 +36,7 @@ class TrainingDataTests(unittest.TestCase):
     def test_original_phrases_kept_as_they_were(self):
         v1_texts, v1_labels = ml.load_examples(evaluate.BASELINE / "train.csv")
         v1_rows = [(r["text"], r["label"]) for r in self.rows if r["origin"] == "synthetic_starter_v1"]
+        v1_labels = [RELABELLED_V9.get(t, label) for t, label in zip(v1_texts, v1_labels)]
         self.assertEqual(v1_rows, list(zip(v1_texts, v1_labels)))
 
     def test_no_training_phrase_copies_an_evaluation_phrase(self):
@@ -142,6 +147,10 @@ class SuggestTests(unittest.TestCase):
 
     def test_original_clarify_cases_stay_safe(self):
         for case in evaluate.read_clarify(evaluate.DATA / "clarify_cases.csv"):
+            if case["text"] in RELABELLED_V9:   # now a covered item: it must not be pre-filled as anything else
+                s = self.suggest(case["text"])
+                self.assertIn(s["label"] if s["preselect"] else None, (None, RELABELLED_V9[case["text"]]), case["text"])
+                continue
             self.assertIn(self.action(case["text"]), case["safe_actions"].split("|"), case["text"])
 
     def test_old_rule_had_no_ambiguity_check(self):
@@ -223,10 +232,10 @@ class MultiItemTests(unittest.TestCase):
 
 
 class ConfigTests(unittest.TestCase):
-    def test_shipped_config_is_the_scored_v8(self):
-        """The shipped settings and pre-fill rule are exactly the ones scored in results/v8_report.md."""
-        scored = json.loads((ROOT / "experiments" / "v8" / "candidate" / "model_config.json").read_text())
-        self.assertEqual(CONFIG["name"], "v8")
+    def test_shipped_config_is_the_scored_v9(self):
+        """The shipped settings and pre-fill rule are exactly the ones scored in results/v9_report.md."""
+        scored = json.loads((ROOT / "experiments" / "v9" / "config_v9.json").read_text())
+        self.assertEqual(CONFIG["name"], "v9")
         self.assertEqual(CONFIG["settings"], scored["settings"])
         self.assertEqual(CONFIG["policy"], scored["policy"])
 
@@ -291,3 +300,11 @@ class KeywordBaselineTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class V9Tests(unittest.TestCase):
+    def test_v9_kept_v8_settings_except_its_training_files(self):
+        v8 = json.loads((ROOT / "experiments" / "v8" / "candidate" / "model_config.json").read_text())
+        self.assertEqual(CONFIG["policy"], v8["policy"])
+        self.assertEqual({k: v for k, v in CONFIG["settings"].items() if k != "extra_training"},
+                         {k: v for k, v in v8["settings"].items() if k != "extra_training"})

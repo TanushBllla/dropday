@@ -66,6 +66,26 @@
       "title": "Lavallette Recycling Information, Recycling Center Hours (Borough of Lavallette, Public Works > Recycling)",
       "url": "https://www.lavallette.org/dpw/recycling.html",
       "last_checked": "2026-12-14"
+    },
+    "ocean_bulbs": {
+      "title": "Ocean County: Fluorescent & LED bulbs",
+      "url": "https://www.co.ocean.nj.us/OC/SolidWaste/frmRegContentSW.aspx?ID=7badfeef-21cb-4e0c-a414-f1d61f8ad1e7",
+      "last_checked": "2026-12-15"
+    },
+    "ocean_tires": {
+      "title": "Ocean County: Tires",
+      "url": "https://www.co.ocean.nj.us/OC/SolidWaste/frmRegContentSW.aspx?ID=b90e93a3-28f7-4f94-9bb9-36db366be1f2",
+      "last_checked": "2026-12-15"
+    },
+    "ocean_propane": {
+      "title": "Ocean County: Propane tanks",
+      "url": "https://www.co.ocean.nj.us/OC/SolidWaste/frmRegContentSW.aspx?ID=a08f62e6-6751-45c5-9518-a4d3888c58a4",
+      "last_checked": "2026-12-15"
+    },
+    "lavallette_borough_items_1": {
+      "title": "Lavallette Borough: Cleanup",
+      "url": "https://www.lavallette.org/dpw/cleanup.html",
+      "last_checked": "2026-12-15"
     }
   },
   "facilities": {
@@ -118,6 +138,66 @@
       ],
       "schedule_notes": [
         "The Southern Recycling Center (379 Haywood Rd, Manahawkin) takes the same items with the same hours.",
+        "The county lists holiday closures without years (its FAQ), and the two centers' lists differ, so OneTrip can't promise holiday dates. Call 732-506-5047 before going on a holiday."
+      ],
+      "closures": [],
+      "closures_checked": false,
+      "eligibility_known": true,
+      "eligibility": [
+        "Ocean County residents and taxpayers. Saturdays are residents only, no commercial use.",
+        "Paint, motor oil and antifreeze: residents only, no businesses or contractors. Up to 5 gallons of oil and 5 of antifreeze per day."
+      ],
+      "prep": []
+    },
+    "county_brush": {
+      "name": "Ocean County Northern Recycling Center (Brush & Leaves)",
+      "address": "535 South Oberlin Ave, Lakewood, NJ",
+      "where": "Residential brush and leaves drop-off",
+      "regular_hours": {
+        "Mon": [
+          [
+            "07:30",
+            "15:00"
+          ]
+        ],
+        "Tue": [
+          [
+            "07:30",
+            "15:00"
+          ]
+        ],
+        "Wed": [
+          [
+            "07:30",
+            "15:00"
+          ]
+        ],
+        "Thu": [
+          [
+            "07:30",
+            "15:00"
+          ]
+        ],
+        "Fri": [
+          [
+            "07:30",
+            "15:00"
+          ]
+        ],
+        "Sat": [
+          [
+            "07:30",
+            "15:00"
+          ]
+        ]
+      },
+      "phone": "732-506-5047",
+      "sources": [
+        "ocean_guide_2026",
+        "ocean_leaves"
+      ],
+      "schedule_notes": [
+        "Brush under 4 inches across and unbagged leaves only. No grass clippings, weeds, vines, stumps or bamboo.",
         "The county lists holiday closures without years (its FAQ), and the two centers' lists differ, so OneTrip can't promise holiday dates. Call 732-506-5047 before going on a holiday."
       ],
       "closures": [],
@@ -248,8 +328,12 @@
         "Concrete is taken by appointment only.",
         "The DPW page says the center also takes regular household waste from 7:00 AM to 2:45 PM every day, and bulky trash."
       ],
-      "closures": [],
-      "closures_checked": false,
+      "closures": [
+        "2026-12-25",
+        "2027-11-25",
+        "2027-12-25"
+      ],
+      "closures_checked": true,
       "eligibility_known": true,
       "eligibility": [
         "Open to Lavallette residents only for standard recyclable drop-off.",
@@ -303,7 +387,7 @@
         "sources": [
           "ocean_bags"
         ],
-        "why": "Ocean County says plastic bags and film aren't accepted in curbside recycling, and its recycling centers don't list them. Many grocery and big box stores take them back (the county names Stop & Shop). OneTrip has no verified drop-off with hours for them. Ask Lavallette Borough public works: 732-793-7766."
+        "why": "Ocean County says plastic bags and film aren't accepted in curbside recycling, and its recycling centers don't list them. Many grocery and big box stores take them back (the county names Stop & Shop). OneTrip has no confirmed drop-off with hours for them. Ask Lavallette Borough public works: 732-793-7766."
       }
     },
     "paint": {
@@ -369,7 +453,18 @@
           "sources": [
             "lavallette_borough_source_1"
           ],
-          "why": "Lavallette Borough's own drop-off takes car batteries. The county's special waste drop-off also takes them."
+          "why": "Lavallette Borough's own drop-off takes car batteries. The county's special waste drop-off also takes them.",
+          "alternatives": [
+            {
+              "type": "facility",
+              "facility": "county_special",
+              "why": "The county's special waste drop-off takes auto batteries.",
+              "sources": [
+                "ocean_guide_2026"
+              ],
+              "backup": true
+            }
+          ]
         },
         "Not sure": {
           "type": "verify",
@@ -420,9 +515,11 @@
       "label": "Brush or leaves",
       "route": {
         "type": "facility",
-        "facility": "lavallette_borough_dropoff",
-        "why": "Lavallette Borough's own drop-off takes brush or leaves. The county's recycling centers take them too.",
+        "facility": "county_brush",
+        "why": "The county takes brush (under 4 inches across) and unbagged leaves from residents. Lavallette's own center takes yard clippings, brush and tree stumps but doesn't name leaves.",
         "sources": [
+          "ocean_guide_2026",
+          "ocean_leaves",
           "lavallette_borough_source_1"
         ]
       }
@@ -476,6 +573,128 @@
         }
       }
     },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "home",
+        "why": "No trip needed: Lavallette Borough collects bottles and cans at the curb. You can also bring them to the Lavallette Recycling Center.",
+        "sources": [
+          "lavallette_borough_source_1"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "facility",
+          "facility": "county_special",
+          "why": "The county's recycling center takes up to 5 tubes, CFLs or LED bulbs a day, free. No broken ones.",
+          "sources": [
+            "ocean_bulbs"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "facility",
+          "facility": "county_special",
+          "why": "The county's recycling center takes up to 5 tubes, CFLs or LED bulbs a day, free. No broken ones.",
+          "sources": [
+            "ocean_bulbs"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "facility",
+          "facility": "county_special",
+          "why": "The county's recycling center takes LED bulbs, up to 5 a day, free. Its list doesn't mention old-style or halogen bulbs, so call first about those.",
+          "sources": [
+            "ocean_bulbs"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Ask Lavallette Borough public works: 732-793-7766.",
+          "sources": [
+            "ocean_bulbs"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "facility",
+        "facility": "county_special",
+        "why": "The county's recycling center takes up to 5 tires a day for $2 each, exact change. Rims off. No bicycle or motorcycle tires.",
+        "sources": [
+          "ocean_tires"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "facility",
+          "facility": "lavallette_borough_dropoff",
+          "why": "Lavallette Recycling Center takes fridges, freezers and other cooling appliances. Air conditioners only, $15 each. Ask about fridges and freezers. For curb pickup, add $5 and call 732-793-7766 for an appointment.",
+          "sources": [
+            "lavallette_borough_items_1"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "facility",
+          "facility": "lavallette_borough_dropoff",
+          "why": "Lavallette Recycling Center takes large appliances. $15 each. For curb pickup, add $5 and call 732-793-7766 for an appointment.",
+          "sources": [
+            "lavallette_borough_items_1"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "facility",
+          "facility": "lavallette_borough_dropoff",
+          "why": "Lavallette Recycling Center takes scrap metal. Gas grills only, $10 each. Ask about other scrap metal. For curb pickup, add $5 and call 732-793-7766 for an appointment.",
+          "sources": [
+            "lavallette_borough_items_1"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Ask Lavallette Borough public works: 732-793-7766.",
+          "sources": [
+            "lavallette_borough_items_1"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Lavallette Borough's policy for propane tanks, so it won't guess. The county's centers don't list propane tanks. If your town doesn't take them, it says to ask a propane dealer or swap the tank at a store. Ask Lavallette Borough public works: 732-793-7766.",
+          "sources": [
+            "ocean_propane"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Lavallette Borough sends these, so it won't guess. Never put one in the trash or recycling. Ask Lavallette Borough public works: 732-793-7766.",
+          "sources": [
+            "ocean_guide_2026"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Ask Lavallette Borough public works: 732-793-7766.",
+          "sources": [
+            "ocean_propane"
+          ]
+        }
+      }
+    },
     "not_supported": {
       "label": "Something else (not listed)",
       "route": {
@@ -483,7 +702,7 @@
         "sources": [
           "ocean_guide_2026"
         ],
-        "why": "OneTrip doesn't have a verified rule for this item yet, so it won't guess."
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
       }
     }
   },

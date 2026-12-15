@@ -26,8 +26,8 @@ Checked against the official pages on 2026-11-09
 | Criterion | Points | What OneTrip shows | Gap |
 |---|---|---|---|
 | Impact on the waste problem | 35 | Routes items people commonly misplace (plastic bags, electronics, paint, oil, batteries) to verified places. It also keeps unsure or unsupported items out of the plan, and shows "X of Y items placed" next to the stop count | No measured impact yet. Run Part B of [VOLUNTEER-PROTOCOL.md](VOLUNTEER-PROTOCOL.md); the results table below stays blank until then |
-| Technical execution | 25 | A trained text classifier, grouped cross-validation, locked holdouts, a keyword baseline, significance tests, 247 unit tests (model, rules, visit days, 93 verified towns, town lookup, multi-item lines, an app-level regression suite, locked files, the Part B summary, the page's interactions), and a browser check that runs the whole page at phone and desktop widths. v4, v5 and v6 models were tried and held back by a pre-set promotion gate (results/v6_report.md) | OneTrip's own training and test phrases were written by me. Later rounds (v7, v8) were tested on city-written item lists (Toronto, Brisbane) that I labeled, and v3 got 54–58% there. v8 got 95% on Brisbane and is now shipped, although it missed two pre-set checks narrowly (stated in the write-up). Real phrases from people (Part A) are still needed |
-| Feasibility | 20 | Real facilities and hours, source links with check dates, a warning when the rules get stale, a downloadable checklist, and free local hosting. Each town's rules are one JSON file; adding a town means verifying its facts, not retraining. Unverified NJ towns get the official county directory | 93 towns verified, in three whole counties plus Old Bridge. Not deployed (on purpose). Say how you would host it, for example on a free Hugging Face Space |
+| Technical execution | 25 | A trained text classifier, grouped cross-validation, locked holdouts, a keyword baseline, significance tests, 318 unit tests (model, rules, the five newest item types in every town, several items per photo, visit days, 146 verified towns, town lookup, multi-item lines, an app-level regression suite, locked files, the Part B summary, the page's interactions), and a browser check that runs the whole page at phone and desktop widths. v4, v5 and v6 models were tried and held back by a pre-set promotion gate (results/v6_report.md) | OneTrip's own training and test phrases were written by me. Later rounds (v7, v8) were tested on city-written item lists (Toronto, Brisbane) that I labeled, and v3 got 54–58% there. v8 got 95% on Brisbane and shipped, although it missed two pre-set checks narrowly (stated in the write-up). v9 (shipped 2026-12-15) adds five item types and does worse on Brisbane's unchanged rows (88% right, 9 wrong pre-fills against v8's 3). Real phrases from people (Part A) are still needed |
+| Feasibility | 20 | Real facilities and hours, source links with check dates, a warning when the rules get stale, a downloadable checklist, and free local hosting. Each town's rules are one JSON file; adding a town means verifying its facts, not retraining. Unverified NJ towns get the official county directory | 146 towns verified: all of Monmouth, Ocean and Sussex counties, 35 of Burlington's 40, and Old Bridge. Not deployed (on purpose). Say how you would host it, for example on a free Hugging Face Space |
 | Presentation and demo clarity | 20 | Demo script rehearsed in both towns on 2026-11-09 and again on 2026-11-11 with the new page: a four-step journey that works on a phone, and a side-by-side "same pile, two towns" comparison. Dated screenshot fallback retaken with the new page on 2026-11-11, plain-English reports | Record the video Dec 15–19 |
 
 There are also **Best ML Usage** and **Best Pitch** prizes in the Theme Track. The measured
@@ -43,14 +43,15 @@ Saturday, Dec 19, 2026. Planned with the app's planner on 2026-12-15:
 | Sat, Dec 19 | Stops | Items placed with verified rules |
 |---|---|---|
 | Chesterfield Township (Burlington County) | 2 | 4 of 4 |
-| Toms River Township (Ocean County) | 2 | 2 of 4: both bag lines go to "Needs checking", because Ocean County's centers don't take plastic bags |
+| Toms River Township (Ocean County) | 2 | 2 of 4: both bag lines go to "Needs checking", because Ocean County's centers don't list plastic bags |
 
 Toms River places fewer items because OneTrip refuses to guess, not because the trip is easier. The
 app shows the item count next to the stop count so that's visible. Script: [DEMO.md](DEMO.md). Record
 Dec 15–19 with Sat, Dec 19 as the visit day; on Dec 20, use "Any day" (same counts).
 
 **Coverage, stated plainly:**
-- **Verified trip planning: 93 towns.** All 33 Ocean County towns (county recycling centers from the
+- **Verified trip planning: 146 towns.** All 53 Monmouth County towns (the county's two Tinton Falls sites,
+  plus town drop-offs where the town lists the item with an address and weekly hours), all 33 Ocean County towns (county recycling centers from the
   county's 2026 guide, plus each town's own drop-off where it publishes an address and weekly hours),
   all 24 Sussex County towns (SCMUA's Lafayette site and its two 2027 hazardous waste days, plus town drop-offs),
   35 of Burlington County's 40 towns (from each town's official 2026-27 brochure), and Old Bridge.
@@ -58,7 +59,7 @@ Dec 15–19 with Sat, Dec 19 as the visit day; on Dec 20, use "Any day" (same co
   eligibility come from official sources with check dates.
 - **Directory only: every other NJ town.** ZIP and town lookup covers all 565 NJ municipalities, but
   these towns get links to the official county directory and coordinator, never town stops or town hours.
-- **County-level hazardous waste trips: 58 towns** in Burlington and Monmouth counties
+- **County-level hazardous waste trips: 5 towns** in Burlington County
   (added 2026-12-14). The trip covers only items the county's year-round site lists as accepted, with
   hours, published closures and a visit-day check, and is labeled "County level only". Everything else
   goes to "Needs checking" with the town's official links.
@@ -70,7 +71,7 @@ Dec 15–19 with Sat, Dec 19 as the visit day; on Dec 20, use "Any day" (same co
   place. All 21 county pages were re-read on Dec 14, 2026 and checked a second time by a separate
   agent; Passaic, Somerset and Middlesex blocked automated reading that day and keep their November checks.
 
-**Tagline:** Type your junk in your own words. Get one verified drop-off trip.
+**Tagline:** Type your junk in your own words. Get one drop-off trip.
 
 **Theme Track: the waste problem and how we'd measure it.** Chesterfield Township recycled
 1,035,750 pounds of paper, cardboard, bottles and cans in 2025, saving $52,979 in landfill
@@ -84,7 +85,7 @@ turns a messy list into one verified trip. We'll measure success with a timed te
 plan the same trips with the official pages and with OneTrip, and we compare how many pick the
 correct facility and a time both stops are open, and how long it takes.
 
-**What it does.** You enter your New Jersey town or ZIP code (never a street address) and type
+**What it does.** You enter your New Jersey town or ZIP code (a street address is optional) and type
 what you're getting rid of, one item per line, in your own words. If a ZIP covers more than one
 town, or two towns share a name, OneTrip asks which one you mean.
 1. A machine-learning model suggests what each item is.
@@ -94,8 +95,8 @@ town, or two towns share a name, OneTrip asks which one you mean.
 4. Once you confirm, OneTrip uses your town's official township and county rules to build the trip:
    - an optional visit day, checked against published hours, closure dates, one-day county events
      and items taken only on set days (like Old Bridge's 2nd-Saturday paint day). When an item has
-     more than one verified place, OneTrip picks the fewest stops open that day. A stop closed that
-     day moves its items to "not possible", with the next confirmed date. Past events and holidays
+     more than one listed place, OneTrip picks the fewest stops open that day. When a town's own site is
+     closed that day, the county site steps in if it takes the item. Otherwise a closed stop moves its items to "not possible", with the next confirmed date. Past events and holidays
      without published hours are never shown as confirmed.
    - a summary with the number of stops, how many of your items it could place, and the times all stops are open
    - one card per stop: address, directions, regular hours, what to bring, and the source with the date it was checked
@@ -110,14 +111,14 @@ town, or two towns share a name, OneTrip asks which one you mean.
   with source links and check dates.
 - **Town lookup:** Census 2020 ZIP-to-town files for all 565 NJ towns, plus NJDEP's county
   directory for the statewide fallback.
-- **Training data:** 441 labeled phrases, all synthetic starter data written for the project.
+- **Training data:** 660 phrases written for the project (219 added on 2026-12-15 for five new item types), plus 1,784 labeled item names from Toronto's public Waste Wizard list. The shipped model is v9 (results/v9_report.md).
 - **How settings were chosen:** grouped cross-validation, so paraphrases never leak across splits.
   It also picked when the app should ask instead of guess.
 - **How it was tested:** against a keyword baseline and the earlier model versions, on test sets
   that were hash-locked before each round of training.
 
-**Results. Every test phrase here was written by me, not collected from real people.**
-- **The shipped model (v3) vs. keyword matching**, on 88 phrases hash-locked before v3 was trained:
+**Results. These test phrases were written by me, not collected from real people.**
+- **An earlier model (v3) vs. keyword matching**, on 88 phrases hash-locked before v3 was trained:
   the right item for 85 of 88 vs. 63 of 88. Of the answers the app pre-filled, 78 of 78 were correct.
   It asked instead of guessing on 16 of 17 tricky inputs.
 - **Caveat:** I wrote that test set after seeing the previous version's mistakes, so it's authored
@@ -129,7 +130,7 @@ town, or two towns share a name, OneTrip asks which one you mean.
 - **Independent wording check (2026-11-09).** Item names written by two city waste departments
   (Toronto's open Waste Wizard list, Brisbane's CC BY list), labeled by me before scoring:
 
-  | Test | v3 (shipped) right | v3 wrong pre-fills |
+  | Test | v3 (earlier) right | v3 wrong pre-fills |
   |---|---|---|
   | 905 Toronto names | 54% | 101 |
   | 239 Brisbane names | 58% | 22 |
@@ -160,7 +161,7 @@ town, or two towns share a name, OneTrip asks which one you mean.
 **What's next.**
 1. Collect anonymous phrases from volunteers, keeping some people completely out of training.
 2. Run the timed trip-planning test.
-3. Add more item types (appliances, light bulbs, cooking oil).
+3. Add more item types (cooking oil, furniture, small appliances). Bottles and cans, light bulbs, tires, scrap metal and appliances, and propane tanks were added on 2026-12-15.
 4. Verify more towns, starting with other Middlesex towns that share the county's programs.
 5. Show townships how to update their rules file.
 
