@@ -1,6 +1,6 @@
 ## Same pile of stuff. Two NJ towns. Two different plans.
 
-Take one pile: a dead Chromebook, the plastic bags your groceries came in, and half a can of oil-based paint. In **Chesterfield Township** that's a 2-stop trip: the township drop-off and the county hazardous waste facility. In **Old Bridge Township** it's a different trip, with different places, hours and rules, and the bags go to "Needs checking" because Old Bridge doesn't list a plastic-bag drop-off. DropDay plans both from each town's official rules, and it says plainly when something can't be verified.
+Take one pile: a dead Chromebook, the plastic bags your groceries came in, and half a can of oil-based paint, planned for the same Saturday. In **Chesterfield** (Burlington County) that's a 2-stop trip that places all 4 items: the township drop-off and the county hazardous waste facility. In **Toms River** (Ocean County) it's a different 2-stop trip with different places and hours, and the bags go to "Needs checking" because the county's centers don't list a plastic-bag drop-off. DropDay plans both from each town's official rules, and it says plainly when something can't be verified.
 
 ## Inspiration
 
@@ -17,8 +17,8 @@ A timed test with volunteers: each person plans the same disposal trips twice, o
 
 ## What it does
 
-1. **Type your stuff in your own words**, one item per line. Enter your New Jersey town or ZIP code, never a street address. If a ZIP covers several towns, DropDay asks which one.
-2. **Confirm what each item is.** A machine-learning model suggests the item. When it isn't sure, or a word could mean two things ("bags": plastic or paper?), it shows one-tap choices instead of guessing. Paint and batteries get a follow-up question, because the type changes where they go.
+1. **Type your stuff in your own words**, one item per line, **or snap a photo** of each item (optional). Enter your New Jersey town or ZIP code, never a street address. If a ZIP covers several towns, DropDay asks which one.
+2. **Confirm what each item is.** A machine-learning model suggests the item. When it isn't sure, or a word could mean two things ("bags": plastic or paper?), it shows one-tap choices instead of guessing. Paint and batteries get a follow-up question, because the type changes where they go. A photo works the same way: it suggests one of seven kinds of item (laptop, plastic bags, cardboard or paper, paint, battery, spray can, clothes or shoes), and you confirm it. A spray can is never pre-filled, because a photo can't show what's inside or whether it's empty. Photos are read on the computer running DropDay and deleted right away.
 3. **Get one trip from official rules:**
    - stops with addresses, directions, hours and what to bring
    - an optional visit day, checked against published hours, closures and one-day events
@@ -46,16 +46,18 @@ Anything it can't verify stays out of the trip, with a number to call. The summa
 - **Stack:** Python, scikit-learn and Gradio. No paid APIs, accounts or GPU.
 - **The model only names the item.** It never decides where anything goes. Each town's rules are a separate JSON file with source links and check dates, so adding a town means verifying its facts, not retraining.
 - **Model:** TF-IDF features plus small pretrained word embeddings, with logistic regression. It's trained on 441 phrases I wrote for the project and 1,809 labeled item names from Toronto's public Waste Wizard list.
+- **Photo model:** a frozen, pretrained image network (MobileNetV3 Small) turns each photo into features, and a scikit-learn logistic regression picks the item. It's trained on 9,126 photos from open datasets (Wikimedia Commons, Openverse, TrashNet, TrashBox, Kaggle and Roboflow sets). Every photo was looked at by one agent and checked again by a separate reviewer before training, with licenses and credits recorded for each one. It only pre-fills an item when its top score is at least 0.6 and well ahead of the next guess.
 - **Choosing settings:** grouped cross-validation, so paraphrases never leak between training and testing. The same method set when the app should ask instead of guess.
 - **Town lookup:** Census 2020 ZIP-to-town files for all 565 NJ municipalities.
 - **County data:** all 21 counties' official hazardous waste pages were read, then a second pass re-opened every source and dropped anything it couldn't confirm.
-- **Testing:** 247 unit tests, plus a browser check that runs the whole page at phone and desktop widths, in light and dark mode.
+- **Testing:** 250 unit tests, plus a browser check that runs the whole page at phone and desktop widths, in light and dark mode.
 
 ## Results (stated honestly)
 
 - **Wording I didn't write:** 239 item names from Brisbane's public waste list, scored once and never trained on. The shipped model (v8) picked the right item for 95%. The earlier model (v3) got 58%. Wrong pre-filled answers dropped from 22 to 3.
 - **Shipped despite two missed checks:** v8 missed two of my pre-set promotion checks narrowly. It got 46 of 49 covered Brisbane items right where the check needed 47, and on my own older phrase sets it asks more often. I shipped it anyway because it's far better on outside wording, and the user still confirms every item before any rule is applied.
 - **Earlier versions held back:** three models (v4–v6) were held back by promotion rules written before testing.
+- **Photos: promising, not yet tested on phone photos.** The photo model got 92.7% of 1,825 held-out photos right (balanced accuracy 90.4%). Those photos come from the same datasets as the training photos, so that number is optimistic. It hasn't been tested on real phone photos yet, and the app says so ("still in testing") next to the photo box. Paint (205 photos) and spray cans (447) are its thinnest categories.
 - **Not tested with real people yet.** The timed volunteer test (official pages vs. DropDay) is written but hasn't been run, so there are no user results to report.
 
 ## Challenges
@@ -71,7 +73,8 @@ A trip planner is only as good as its sources. The most useful thing DropDay doe
 ## What's next
 
 1. Run the timed trip-planning test with volunteers: official pages vs. DropDay.
-2. Collect real people's phrases, keeping some people completely out of training.
-3. Verify more towns, starting with other Middlesex towns that share the county's programs.
-4. Re-check county pages in January 2027, when most post new schedules.
-5. Show townships how to update their own rules file.
+2. Test the photo model on real phone photos (the test and pass rules are already written and locked), and collect more photos of paint cans and spray cans.
+3. Collect real people's phrases, keeping some people completely out of training.
+4. Verify more towns, starting with other Middlesex towns that share the county's programs.
+5. Re-check county pages in January 2027, when most post new schedules.
+6. Show townships how to update their own rules file.

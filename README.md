@@ -346,7 +346,7 @@ photos yet.** The owner chose to turn it on before that test, and the app says s
 phone-photo test still runs once photos arrive: [results/phone_batch_gate.md](results/phone_batch_gate.md).
 Data sources and licenses: [PHOTO-DATA.md](PHOTO-DATA.md).
 
-**Running it.** It needs PyTorch and torchvision (in `requirements.txt`). The model file stays on this
+**Running it.** It needs PyTorch and torchvision: `pip install -r requirements-photo.txt` (about 640 MB). Without them the app still runs, and photos are labelled by hand. The model file stays on this
 computer (`models/` is gitignored): run `python experiments/photo/run_mobilenet_v2.py` after merging photos,
 and the app uses it only when `models/photo_enabled.json` names it with a matching SHA-256. Without that
 file, photos still work but you label them yourself.

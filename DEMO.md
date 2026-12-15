@@ -139,12 +139,16 @@ The paint is under **Not possible on Sat, Dec 19**: Sussex County takes oil-base
 hazardous waste days, and DropDay names the next one, **Sat, Jun 5, 2027**, more than two months
 away. "It won't send you somewhere that isn't open."
 
-**Photo instead of words (optional, about 15 seconds).** In step 2, open **Add an item from a photo** and
-upload a photo of a battery. It becomes a row named "Photo 1".
-- **Say it plainly:** "Photo suggestions are switched off until they pass a test on real phone photos, so
-  I pick the item myself." Pick **Battery**, then **Rechargeable**.
-- **Don't quote** the 18/22 Commons pilot as accuracy. It's an exploratory test on internet photos,
-  not on phone photos.
+**Snap a photo instead of typing (about 20 seconds).** In step 2, under **Or snap a photo (optional)**,
+upload a phone photo of a paint can or a battery. It becomes a row named "Photo 1" with a suggestion, and
+DropDay still asks the paint or battery type.
+- **Say it plainly:** "Photos are optional. The photo model only suggests, I confirm it, and it hasn't been
+  tested on phone photos yet, so the app says so right here." Point at the amber **still in testing** chip.
+- **Do say:** it's a pretrained image network plus a scikit-learn logistic regression, trained on about
+  9,100 reviewed photos in seven categories.
+- **Don't quote** 92.7% as real-world accuracy. Those test photos come from the same datasets as the
+  training photos. Try your photo in the app before recording, and if it guesses wrong, show yourself
+  correcting it: that's the point of the confirm step.
 
 **Ambiguous ZIP:** **07860** spans eight towns (seven in Sussex, one in Warren), so DropDay asks which one. **Lawrence** asks
 for the county, because two NJ towns share the name.
