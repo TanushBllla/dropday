@@ -16,6 +16,7 @@ from PIL import Image, ImageOps
 ROOT = Path(__file__).parent
 MODEL_PATH = ROOT / "models" / "photo_model.joblib"
 FEATURE_VERSION = "color-edge-v1"
+MOBILENET_VERSION = "mobilenet-v3-small-imagenet1k-v1-l2"  # candidate v2 (experiments/photo/run_mobilenet_v2.py)
 
 # Photo classes -> what the app suggests. A spray can is never pre-filled: the photo can't show
 # what's inside or whether it's empty, so the person picks it and the rules ask those questions.
@@ -70,7 +71,30 @@ def load_model(path=MODEL_PATH):
         return None
     import joblib
     bundle = joblib.load(path)
-    return bundle if bundle.get("feature_version") == FEATURE_VERSION else None
+    return bundle if bundle.get("feature_version") in (FEATURE_VERSION, MOBILENET_VERSION) else None
+
+
+_ENCODER = None
+
+
+def mobilenet_features(img):
+    """Frozen MobileNetV3 Small (ImageNet) features, L2-normalized, exactly as candidate v2 was trained.
+    Needs PyTorch + torchvision; the weights (about 10 MB) download once, then it works offline."""
+    global _ENCODER
+    import torch
+    from torchvision.models import MobileNet_V3_Small_Weights, mobilenet_v3_small
+    if _ENCODER is None:
+        weights = MobileNet_V3_Small_Weights.IMAGENET1K_V1
+        _ENCODER = (weights.transforms(), mobilenet_v3_small(weights=weights).eval())
+    transform, encoder = _ENCODER
+    with torch.inference_mode():
+        x = encoder.avgpool(encoder.features(transform(img.convert("RGB"))[None])).flatten(1).numpy()[0]
+    return x / (np.linalg.norm(x) or 1.0)
+
+
+def vectorize(bundle, img):
+    """The feature vector the bundle's model was trained on."""
+    return mobilenet_features(img) if bundle.get("feature_version") == MOBILENET_VERSION else features(img)
 
 
 ENABLED_PATH = ROOT / "models" / "photo_enabled.json"
@@ -99,7 +123,7 @@ def suggest(bundle, img):
     """Ranked photo classes and what the app should do with them. Never final: the person confirms."""
     if bundle is None:
         return {"status": "no_model", "ranked": [], "preselect": None, "choices": []}
-    probs = bundle["model"].predict_proba(features(img)[None, :])[0]
+    probs = bundle["model"].predict_proba(vectorize(bundle, img)[None, :])[0]
     ranked = sorted(zip(bundle["model"].classes_, probs), key=lambda p: -p[1])
     (top, p1), (second, p2) = ranked[0], ranked[1]
     if top == "spray_can":

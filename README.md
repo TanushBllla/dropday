@@ -326,19 +326,30 @@ phrases, and that the app asks instead of guessing when words are ambiguous. It 
 how DropDay does with real people's wording (one author wrote every phrase), or anything about
 real-world waste. The volunteer protocol is the next step for both.
 
-## Photos (suggestions are off)
+## Photos (optional, still in testing)
 
-**What it does now.** In step 2, **Add an item from a photo** adds one item row per photo. The page
-says plainly that photo suggestions are off, so you label the row yourself.
-- You answer what a photo can't show: paint type, battery type, or whether a spray can is empty.
-- The town's official rules still plan the trip.
-- The photo is read on this computer and deleted right after.
+**What it does.** In step 2, under **Or snap a photo (optional)**, each photo adds one item row. DropDay
+suggests what the item is, and you confirm or change it. Typing your items works just as well.
+- Seven kinds of item: laptop, plastic bags, cardboard or paper, paint, battery, spray can, clothes or shoes.
+- You answer what a photo can't show: paint type, battery type, or whether a spray can is empty. A spray can
+  is never pre-filled.
+- The town's official rules still plan the trip. The photo is read on this computer and deleted right after.
 
-**Why suggestions are off.** Two pilot photo models exist, trained on 111 openly licensed photos.
-Neither has been tested on phone photos yet, and the app only uses a photo model that has passed that
-test and been approved. See [results/phone_batch_gate.md](results/phone_batch_gate.md).
+**How it works.** A pretrained image network (MobileNetV3 Small, frozen) turns the photo into features, and a
+scikit-learn logistic regression trained on 9,126 reviewed photos picks the item
+([experiments/photo/run_mobilenet_v2.py](experiments/photo/run_mobilenet_v2.py)). It pre-fills only when its
+top score is at least 0.6 and 0.25 ahead of the next guess; otherwise it offers one-tap choices.
 
-**Next steps:** how to collect the phone photos and what happens next: [PHOTO-DATA.md](PHOTO-DATA.md).
+**How good it is, honestly.** 92.7% of 1,825 held-out photos right (balanced accuracy 90.4%), but those photos
+come from the same datasets as the training photos, so that's optimistic. **It hasn't been tested on phone
+photos yet.** The owner chose to turn it on before that test, and the app says so next to the photo box. The
+phone-photo test still runs once photos arrive: [results/phone_batch_gate.md](results/phone_batch_gate.md).
+Data sources and licenses: [PHOTO-DATA.md](PHOTO-DATA.md).
+
+**Running it.** It needs PyTorch and torchvision (in `requirements.txt`). The model file stays on this
+computer (`models/` is gitignored): run `python experiments/photo/run_mobilenet_v2.py` after merging photos,
+and the app uses it only when `models/photo_enabled.json` names it with a matching SHA-256. Without that
+file, photos still work but you label them yourself.
 
 ## Sources and what still needs checking
 

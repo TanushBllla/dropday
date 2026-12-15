@@ -26,7 +26,14 @@ import rules as rl
 CONFIG = ml.load_config()  # settings and pre-fill rule chosen by train.py
 MODEL = ml.train(settings=CONFIG["settings"])
 POLICY = CONFIG["policy"]
-PHOTO_MODEL = ph.load_enabled_model()  # None (manual selection) until a model passes the phone-photo test
+PHOTO_MODEL = ph.load_enabled_model()  # None (manual selection) unless models/photo_enabled.json names a model
+if PHOTO_MODEL is not None:  # load the image network now, so the first photo isn't slow
+    from PIL import Image as _Image
+    try:
+        ph.vectorize(PHOTO_MODEL, _Image.new("RGB", (64, 64)))
+    except Exception as err:  # e.g. PyTorch isn't installed: photos still work, labelled by hand
+        print(f"Photo suggestions are off: {err}")
+        PHOTO_MODEL = None
 CHESTERFIELD, OLD_BRIDGE = "3400512670", "3402354705"  # Census town ids
 RULESETS = {geoid: rl.load(rl.DATA / name) for geoid, name in pl.STATEWIDE["verified_towns"].items()}
 RULES = RULESETS[CHESTERFIELD]  # item labels and questions are the same in every town's rules (tested)
@@ -1155,11 +1162,15 @@ def about_markdown():
                     "until the county posts one. All 21 counties were last read on "
                     f"{pl.COUNTY_HHW['dates_rechecked']['on']}. {pl.COUNTY_HHW['dates_rechecked']['note'].split('. ', 1)[1]}\n"
                     if waiting else "")
-    photo_text = ("Photo suggestions are off. Two pilot photo models exist, but neither has passed the phone-photo "
-                  "test yet, so a photo only adds a row that you label yourself. Photos are read on this computer and "
-                  "deleted right away." if PHOTO_MODEL is None else
-                  "A photo suggests one of seven categories for you to confirm, using a model that passed the "
-                  "phone-photo test. Photos are read on this computer and deleted right away.")
+    photo_text = ("Photo suggestions are off, so a photo only adds a row that you label yourself. Photos are read on "
+                  "this computer and deleted right away." if PHOTO_MODEL is None else
+                  "A photo suggests one of seven kinds of item (laptop, plastic bags, cardboard or paper, paint, battery, "
+                  "spray can, clothes or shoes) for you to confirm. It uses a pretrained image network (MobileNetV3 "
+                  "Small) with a scikit-learn logistic regression trained on 9,126 reviewed photos from open datasets. "
+                  "It got 92.7% of 1,825 held-out photos right, but those came from the same datasets, so that number "
+                  "is optimistic. **It hasn't been tested on phone photos yet**, which is why it only suggests: you "
+                  "confirm every item, a spray can is never pre-filled, and the town's rules still decide the trip. "
+                  "Photos are read on this computer and deleted right away.")
     extra = sum(len(ml.load_examples(ml.ROOT / e["path"])[0]) for e in CONFIG["settings"].get("extra_training", []))
     built = ("TF-IDF word features plus small pretrained word embeddings, with logistic regression, trained on "
              f"{n_train} starter phrases written for this project and {extra:,} item names from Toronto's public "
@@ -1446,6 +1457,9 @@ footer { display: none !important; }  /* Gradio's own footer; DropDay's is below
 .step-h, #plan .sign { scroll-margin-top: 1rem; }
 .step-h h2:focus, #plan .sign h2:focus { outline: none; }  /* focused by script after it appears; not a control */
 #photo-ready { padding: .2rem 0 .5rem; }
+#photo-path { margin-top: 1.25rem; padding-top: 1.1rem !important; gap: .5rem !important; }
+.photo-h { margin: 0; font: 700 1.125rem/1.3 var(--dd-display); color: var(--dd-ink); }
+.photo-h span { font-weight: 400; color: var(--dd-muted); }
 .trip-where { margin: 0; }
 
 /* Step 3: one row per item, with its status beside it. The left edge shows the state. */
@@ -2058,7 +2072,7 @@ def masthead():
     county_line += ("Every town in all 21 New Jersey counties gets its county's hazardous waste program, with dates "
                     "only when the county has posted them. ")
     how = ('<ol class="how" aria-label="How it works">'
-           "<li><span>1</span>Type your stuff in your own words</li>"
+           "<li><span>1</span>Type your stuff, or snap a photo</li>"
            "<li><span>2</span>Confirm what each item is</li>"
            "<li><span>3</span>Get one trip from official rules</li></ol>")
     bar = ('<nav class="mast-bar" aria-label="DropDay"><div class="mast-pill">'
@@ -2066,7 +2080,7 @@ def masthead():
     return (f'<a class="skip" href="#town">Skip to Step 1: your town</a>'
             f'<header class="mast">{bar}<p class="mast-eyebrow">New Jersey household drop-off planner</p>'
             "<h1>Turn a pile of stuff into one verified drop-off trip.</h1>"
-            '<p class="mast-lede">Type what you want to get rid of. DropDay suggests what each thing is, you confirm it, '
+            '<p class="mast-lede">Type what you want to get rid of, or snap a photo of it. DropDay suggests what each thing is, you confirm it, '
             "and your town's official rules decide where it goes.</p>"
             f'<p class="mast-cov">Trip planning is verified for {verified}. {county_line}Everything else points to the '
             "official directory, and DropDay says so.</p>"
@@ -2087,11 +2101,12 @@ def photo_readiness():
     passed the phone-photo test and been approved (see photo.load_enabled_model)."""
     if PHOTO_MODEL is None:
         return (f'<div class="cov"><span class="chip chip-off">{icon("camera")}Photo suggestions: off</span>'
-                "<p>Two pilot photo models are still being tested on phone photos, so DropDay won't guess from a "
-                "picture yet. A photo adds a row that <strong>you label yourself</strong>. It's read on this "
+                "<p>DropDay won't guess from a picture right now. A photo adds a row that "
+                "<strong>you label yourself</strong>. It's read on this "
                 "computer and deleted right away.</p></div>")
-    return (f'<div class="cov"><span class="chip chip-ok">{icon("camera")}Photo suggestions: on</span>'
-            "<p>A photo only suggests a category for you to confirm. It's read on this computer and deleted "
+    return (f'<div class="cov"><span class="chip chip-ask">{icon("camera")}Photo suggestions: on, still in testing</span>'
+            "<p>One item per photo. DropDay suggests what it is and <strong>you confirm it</strong>. It hasn't been "
+            "tested on phone photos yet, so check each suggestion. The photo is read on this computer and deleted "
             "right away.</p></div>")
 
 
@@ -2139,7 +2154,8 @@ with gr.Blocks(title="DropDay", analytics_enabled=False) as demo:
         with gr.Row(elem_classes="secondary-actions"):
             example_btn = gr.Button("Load the two-town example", size="sm", min_width=150)
             add_btn = gr.Button("Pick items from a list instead", size="sm", min_width=150)
-        with gr.Accordion("Add an item from a photo (optional)", open=False, elem_id="photo-path"):
+        with gr.Column(elem_id="photo-path"):
+            plain(value='<h3 class="photo-h">Or snap a photo <span>(optional)</span></h3>')
             plain(value=photo_readiness(), elem_id="photo-ready")
             photo_in = gr.Image(label="One item per photo", sources=["upload", "webcam"], type="filepath",
                                 height=220, elem_id="photo", buttons=[],

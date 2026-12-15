@@ -167,6 +167,27 @@ class PhotoAppTest(unittest.TestCase):
         self.assertFalse(bad.exists())
         self.assertIn("couldn't open that photo", out[1])
 
+    def test_mobilenet_bundles_load_and_use_their_own_features(self):
+        import joblib
+        tmp = Path(tempfile.mkdtemp())
+        for version in (photo.FEATURE_VERSION, photo.MOBILENET_VERSION):
+            joblib.dump({"model": None, "feature_version": version}, tmp / "m.joblib")
+            self.assertIsNotNone(photo.load_model(tmp / "m.joblib"))
+        joblib.dump({"model": None, "feature_version": "something-else"}, tmp / "m.joblib")
+        self.assertIsNone(photo.load_model(tmp / "m.joblib"))
+        img = Image.new("RGB", (80, 60), (10, 20, 30))
+        with unittest.mock.patch.object(photo, "mobilenet_features", return_value=np.ones(3)) as mn:
+            self.assertEqual(photo.vectorize({"feature_version": photo.MOBILENET_VERSION}, img).tolist(), [1, 1, 1])
+            self.assertEqual(photo.vectorize({"feature_version": photo.FEATURE_VERSION}, img).shape,
+                             photo.features(img).shape)
+            mn.assert_called_once()
+
+    def test_photo_on_is_labelled_as_still_in_testing(self):
+        with unittest.mock.patch.object(app, "PHOTO_MODEL", {"feature_version": photo.MOBILENET_VERSION}):
+            self.assertIn("still in testing", app.photo_readiness())
+            self.assertIn("hasn't been tested on phone photos", app.photo_readiness())
+            self.assertIn("tested on phone photos yet", app.about_markdown())
+
     def test_features_are_fixed_length(self):
         a = photo.features(Image.new("RGB", (300, 200), (10, 20, 30)))
         b = photo.features(Image.new("RGB", (50, 80), (200, 20, 30)))

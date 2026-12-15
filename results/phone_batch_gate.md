@@ -33,13 +33,13 @@ applied as percentages of whatever in-scope photos a model is scored on.
 
 | Model | File | SHA-256 |
 |---|---|---|
-| MobileNetV3 Small candidate v2 | `models/photo_model_mobilenet_v2.joblib` | `a0ce8d2669f27e375694cd2d6d5cd0135173365f997d0f20e3984e7b11f7de9a` |
+| MobileNetV3 Small candidate v2 | `models/photo_model_mobilenet_v2.joblib` | `016b28fe1f8e53d8bc25bd50938bb787b2f805bcc8eae8ba0e9a301e5e646b76` |
 
-- Same feature extractor as the November pilot, with a new logistic regression trained on 8,757 reviewed photos in
+- Same feature extractor as the November pilot, with a new logistic regression trained on 9,126 reviewed photos in
   seven classes ([photo_mobilenet_v2.md](photo_mobilenet_v2.md)).
 - Most of those photos are web-collected images from Kaggle, Hugging Face, Roboflow and TrashBox sets, used by
   the owner's choice; the rest are CC0/CC BY/CC BY-SA photos from Openverse, Wikimedia Commons and Open Images.
-- Its held-out score (93.5%, 47 wrong pre-fills of 1,563) comes from test photos drawn from the same datasets, so
+- Its held-out score (92.7%, 64 wrong pre-fills of 1,631) comes from test photos drawn from the same datasets, so
   it doesn't count here. It is scored on batch 01 once, under the same pass rules, alongside the two pilots.
 - If v2 is retrained before batch 01 arrives (for example, after more spray-can photos), this row is replaced
   with the new fingerprint first. After batch 01 exists, it isn't.
@@ -85,3 +85,12 @@ can and whether it's empty.
 
 **Limits of this test.** Two people and twelve items is a small check of new cameras and rooms, not
 proof that it works for everyone. The report will say so.
+
+**Addendum 3, 2026-12-14: v2 is turned on in the app before the phone-photo test, by the owner's choice.**
+
+- `models/photo_enabled.json` names `photo_model_mobilenet_v2.joblib` with the SHA-256 above, so the app
+  suggests an item from a photo. This is an exception to the rule that a model is turned on only after passing.
+- The app labels it plainly ("Photo suggestions: on, still in testing" and "It hasn't been tested on phone photos
+  yet"). The person confirms every item, spray cans are never pre-filled, and the rules still decide the trip.
+- Nothing above changes: batch 01 is still scored once, under the same pass rules, and the result is reported
+  as it comes out. If v2 fails, the owner decides whether to turn it off (delete `models/photo_enabled.json`).

@@ -179,7 +179,7 @@ sent it to the county hazardous waste facility. Old Bridge sent it to the townsh
 
 Same item, two NJ towns, two different verified plans.
 
-## Photo set v2 (2026-12-14): 8,757 reviewed photos
+## Photo set v2 (2026-12-14): 9,126 reviewed photos
 
 Agents gathered photos from open sources and from datasets the owner downloaded, then an independent reviewer
 looked at every photo (and re-checked licenses for the open sources) before anything was merged
@@ -192,9 +192,9 @@ looked at every photo (and re-checked licenses for the open sources) before anyt
 | cardboard_paper | 1,910 |
 | battery | 1,539 |
 | laptop | 812 |
-| plastic_bags | 672 |
-| spray_can | 271 |
-| paint | 78 |
+| plastic_bags | 738 |
+| spray_can | 447 |
+| paint | 205 |
 
 **Where they came from, and on what terms** (the `permission` column in the manifest):
 
@@ -206,7 +206,7 @@ looked at every photo (and re-checked licenses for the open sources) before anyt
   keep their copyright. Used by the owner's choice for this non-commercial hackathon project:
   - Kaggle "Garbage Classification (12 classes) ENHANCED" (Hubert Hamelin, based on Mostafa Mohamed's set) and its
     Hugging Face re-upload (waste-garbage-management-dataset);
-  - Roboflow Universe "spray" (object-detection-practice-dgcci), "spray can" v3 (openimages) and
+  - Roboflow Universe "spray" (object-detection-practice-dgcci), "spray can" v3 (openimages), the paint-can and aerosol-can classes of "WasteDetection16" v5 (datamodel-fhfwy; mostly stock and product shots), the paint-container and plastic-bag classes of "Waste Detection Dataset 1" (waste-detection-exuar), "Paint Cans2" (ihaveyourattention), "Paint" latex cans (Ethan Lash), and
     "plastic-multiclass" v4 (engineer-bi8td; capped at 60 photos because it reuses a few dozen bag cut-outs);
   - TrashBox (no license file). Please cite: N. V. Kumsetty, A. B. Nekkare, S. K. S. and A. Kumar M.,
     "TrashBox: Trash Detection and Classification using Quantum Transfer Learning," 31st FRUCT Conference, 2022.
@@ -217,8 +217,8 @@ Dataset" (download behind a bot check), and several Kaggle sets with non-commerc
 didn't download.
 
 **Candidate v2** (`experiments/photo/run_mobilenet_v2.py`, results in
-[results/photo_mobilenet_v2.md](results/photo_mobilenet_v2.md)): 93.5% top choice right on 1,751 held-out photos
-(balanced accuracy 91.3%), 47 wrong pre-fills of 1,563. Those test photos come from the same datasets as the
+[results/photo_mobilenet_v2.md](results/photo_mobilenet_v2.md)): 92.7% top choice right on 1,825 held-out photos
+(balanced accuracy 90.4%), 64 wrong pre-fills of 1,631. Those test photos come from the same datasets as the
 training photos, so the number is optimistic. v2 is frozen in [results/phone_batch_gate.md](results/phone_batch_gate.md)
-and, like the two pilots, stays off until it passes the phone-photo test and the owner approves turning it on.
-Paint (78 photos) and spray cans (271) are the thinnest classes.
+and the owner turned it on in the app on 2026-12-14, before the phone-photo test, labelled as still in testing (gate addendum 3).
+Paint (205 photos; 40 of 47 test photos right) and spray cans (447) are still the thinnest classes.
