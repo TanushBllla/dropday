@@ -42,7 +42,7 @@ MODELS = {  # frozen before batch 01 existed (results/phone_batch_gate.md)
                                 "58a202c70eb848cf2779dab442f3360f260b9280e01a220b85c4b63dc6641694"),
     # Added 2026-12-14, before any phone photo existed (see the addendum in results/phone_batch_gate.md).
     "MobileNetV3 Small candidate v2": ("models/photo_model_mobilenet_v2.joblib",
-                                       "016b28fe1f8e53d8bc25bd50938bb787b2f805bcc8eae8ba0e9a301e5e646b76"),
+                                       "d9bc019f79dadb13732185606e1709c99505cd309a7ea4453bc4aed0e40d562e"),
 }
 PHOTO_EXT = {".jpg", ".jpeg", ".png", ".heic", ".heif", ".webp"}
 

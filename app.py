@@ -1166,8 +1166,8 @@ def about_markdown():
                   "this computer and deleted right away." if PHOTO_MODEL is None else
                   "A photo suggests one of seven kinds of item (laptop, plastic bags, cardboard or paper, paint, battery, "
                   "spray can, clothes or shoes) for you to confirm. It uses a pretrained image network (MobileNetV3 "
-                  "Small) with a scikit-learn logistic regression trained on 9,126 reviewed photos from open datasets. "
-                  "It got 92.7% of 1,825 held-out photos right, but those came from the same datasets, so that number "
+                  "Small) with a scikit-learn logistic regression trained on 9,168 reviewed photos from open datasets. "
+                  "It got 92.4% of 1,833 held-out photos right, but those came from the same datasets, so that number "
                   "is optimistic. **It hasn't been tested on phone photos yet**, which is why it only suggests: you "
                   "confirm every item, a spray can is never pre-filled, and the town's rules still decide the trip. "
                   "Photos are read on this computer and deleted right away.")

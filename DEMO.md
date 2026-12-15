@@ -146,7 +146,7 @@ DropDay still asks the paint or battery type.
   tested on phone photos yet, so the app says so right here." Point at the amber **still in testing** chip.
 - **Do say:** it's a pretrained image network plus a scikit-learn logistic regression, trained on about
   9,100 reviewed photos in seven categories.
-- **Don't quote** 92.7% as real-world accuracy. Those test photos come from the same datasets as the
+- **Don't quote** 92.4% as real-world accuracy. Those test photos come from the same datasets as the
   training photos. Try your photo in the app before recording, and if it guesses wrong, show yourself
   correcting it: that's the point of the confirm step.
 

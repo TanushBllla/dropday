@@ -336,11 +336,11 @@ suggests what the item is, and you confirm or change it. Typing your items works
 - The town's official rules still plan the trip. The photo is read on this computer and deleted right after.
 
 **How it works.** A pretrained image network (MobileNetV3 Small, frozen) turns the photo into features, and a
-scikit-learn logistic regression trained on 9,126 reviewed photos picks the item
+scikit-learn logistic regression trained on 9,168 reviewed photos picks the item
 ([experiments/photo/run_mobilenet_v2.py](experiments/photo/run_mobilenet_v2.py)). It pre-fills only when its
 top score is at least 0.6 and 0.25 ahead of the next guess; otherwise it offers one-tap choices.
 
-**How good it is, honestly.** 92.7% of 1,825 held-out photos right (balanced accuracy 90.4%), but those photos
+**How good it is, honestly.** 92.4% of 1,833 held-out photos right (balanced accuracy 89.0%), but those photos
 come from the same datasets as the training photos, so that's optimistic. **It hasn't been tested on phone
 photos yet.** The owner chose to turn it on before that test, and the app says so next to the photo box. The
 phone-photo test still runs once photos arrive: [results/phone_batch_gate.md](results/phone_batch_gate.md).

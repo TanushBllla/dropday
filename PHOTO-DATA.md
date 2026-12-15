@@ -179,7 +179,7 @@ sent it to the county hazardous waste facility. Old Bridge sent it to the townsh
 
 Same item, two NJ towns, two different verified plans.
 
-## Photo set v2 (2026-12-14): 9,126 reviewed photos
+## Photo set v2 (2026-12-14): 9,168 reviewed photos
 
 Agents gathered photos from open sources and from datasets the owner downloaded, then an independent reviewer
 looked at every photo (and re-checked licenses for the open sources) before anything was merged
@@ -193,7 +193,7 @@ looked at every photo (and re-checked licenses for the open sources) before anyt
 | battery | 1,539 |
 | laptop | 812 |
 | plastic_bags | 738 |
-| spray_can | 447 |
+| spray_can | 489 |
 | paint | 205 |
 
 **Where they came from, and on what terms** (the `permission` column in the manifest):
@@ -217,8 +217,13 @@ Dataset" (download behind a bot check), and several Kaggle sets with non-commerc
 didn't download.
 
 **Candidate v2** (`experiments/photo/run_mobilenet_v2.py`, results in
-[results/photo_mobilenet_v2.md](results/photo_mobilenet_v2.md)): 92.7% top choice right on 1,825 held-out photos
-(balanced accuracy 90.4%), 64 wrong pre-fills of 1,631. Those test photos come from the same datasets as the
+[results/photo_mobilenet_v2.md](results/photo_mobilenet_v2.md)): 92.4% top choice right on 1,833 held-out photos
+(balanced accuracy 89.0%), 71 wrong pre-fills of 1,640. Those test photos come from the same datasets as the
 training photos, so the number is optimistic. v2 is frozen in [results/phone_batch_gate.md](results/phone_batch_gate.md)
 and the owner turned it on in the app on 2026-12-14, before the phone-photo test, labelled as still in testing (gate addendum 3).
-Paint (205 photos; 40 of 47 test photos right) and spray cans (447) are still the thinnest classes.
+Paint (205 photos; 32 of 41 test photos right) and spray cans (489) are still the thinnest classes.
+
+The last retrain added 42 Wikimedia Commons spray-can photos. Its score is a little lower than the run before
+(92.7%, balanced 90.4%), but that comes from a different random test split, not from the new photos: trained with
+and without them and scored on the same test photos, the two models were within one photo of each other (1,694 vs
+1,695 of 1,833 right; 71 vs 72 wrong pre-fills). The new photos were kept because they're real-world shots.

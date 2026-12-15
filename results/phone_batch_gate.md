@@ -33,13 +33,13 @@ applied as percentages of whatever in-scope photos a model is scored on.
 
 | Model | File | SHA-256 |
 |---|---|---|
-| MobileNetV3 Small candidate v2 | `models/photo_model_mobilenet_v2.joblib` | `016b28fe1f8e53d8bc25bd50938bb787b2f805bcc8eae8ba0e9a301e5e646b76` |
+| MobileNetV3 Small candidate v2 | `models/photo_model_mobilenet_v2.joblib` | `d9bc019f79dadb13732185606e1709c99505cd309a7ea4453bc4aed0e40d562e` |
 
-- Same feature extractor as the November pilot, with a new logistic regression trained on 9,126 reviewed photos in
+- Same feature extractor as the November pilot, with a new logistic regression trained on 9,168 reviewed photos in
   seven classes ([photo_mobilenet_v2.md](photo_mobilenet_v2.md)).
 - Most of those photos are web-collected images from Kaggle, Hugging Face, Roboflow and TrashBox sets, used by
   the owner's choice; the rest are CC0/CC BY/CC BY-SA photos from Openverse, Wikimedia Commons and Open Images.
-- Its held-out score (92.7%, 64 wrong pre-fills of 1,631) comes from test photos drawn from the same datasets, so
+- Its held-out score (92.4%, 71 wrong pre-fills of 1,640) comes from test photos drawn from the same datasets, so
   it doesn't count here. It is scored on batch 01 once, under the same pass rules, alongside the two pilots.
 - If v2 is retrained before batch 01 arrives (for example, after more spray-can photos), this row is replaced
   with the new fingerprint first. After batch 01 exists, it isn't.
