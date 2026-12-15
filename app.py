@@ -1531,7 +1531,7 @@ footer { display: none !important; }  /* Gradio's own footer; DropDay's is below
 .phone-card { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.25rem; margin-top: .75rem;
   padding: 1rem; border: 1.5px solid var(--dd-line); border-radius: 16px; }
 .phone-qr { flex: none; line-height: 0; border-radius: 8px; overflow: hidden; }
-.phone-qr svg { width: 168px; height: 168px; }
+.phone-qr svg { display: block; width: 200px; height: 200px; }
 .phone-card > div:last-child { flex: 1 1 14rem; }
 .phone-card p { margin: 0 0 .4rem; color: var(--dd-muted); font-size: .97rem; }
 .phone-card .phone-h { display: flex; align-items: center; gap: .4rem; color: var(--dd-ink); font-weight: 700; font-size: 1.05rem; }

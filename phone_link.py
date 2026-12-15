@@ -84,4 +84,4 @@ def lan_address():
 def qr_svg(url):
     """An inline SVG QR code for the URL (dark modules on white, so phone cameras read it in dark mode too)."""
     import segno
-    return segno.make(url, error="m").svg_inline(scale=6, border=3, dark="#1C1A17", light="#FFFFFF")
+    return segno.make(url, error="m").svg_inline(scale=6, border=4, omitsize=True, dark="#000000", light="#FFFFFF")
