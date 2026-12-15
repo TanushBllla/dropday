@@ -1158,7 +1158,7 @@ def about_markdown():
     photo_text = ("Photo suggestions are off. Two pilot photo models exist, but neither has passed the phone-photo "
                   "test yet, so a photo only adds a row that you label yourself. Photos are read on this computer and "
                   "deleted right away." if PHOTO_MODEL is None else
-                  "A photo suggests one of six categories for you to confirm, using a model that passed the "
+                  "A photo suggests one of seven categories for you to confirm, using a model that passed the "
                   "phone-photo test. Photos are read on this computer and deleted right away.")
     extra = sum(len(ml.load_examples(ml.ROOT / e["path"])[0]) for e in CONFIG["settings"].get("extra_training", []))
     built = ("TF-IDF word features plus small pretrained word embeddings, with logistic regression, trained on "

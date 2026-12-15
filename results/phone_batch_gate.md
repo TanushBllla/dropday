@@ -22,6 +22,28 @@ Both were trained only on 111 Wikimedia Commons photos. The pre-fill rule stays 
 
 How to collect it: [volunteer/phone-photo-request.md](../volunteer/phone-photo-request.md).
 
+**Addendum, 2026-12-14 (still before any phone photo exists):** a seventh class, `textiles` (clothes
+and shoes), was added. Batch 01 is now 24 photos per person: seven classes × three angles, plus three
+out-of-scope items (a houseplant or fruit, a mug, a water bottle; the shoe moved into `textiles`). The two
+pilots above were trained without textiles, so when they are scored, textiles photos count as
+out-of-scope for them (rule P2: they must not be pre-filled). The pass rules are unchanged and are
+applied as percentages of whatever in-scope photos a model is scored on.
+
+**Addendum 2, 2026-12-14 (still before any phone photo exists): a third model is frozen.**
+
+| Model | File | SHA-256 |
+|---|---|---|
+| MobileNetV3 Small candidate v2 | `models/photo_model_mobilenet_v2.joblib` | `a0ce8d2669f27e375694cd2d6d5cd0135173365f997d0f20e3984e7b11f7de9a` |
+
+- Same feature extractor as the November pilot, with a new logistic regression trained on 8,757 reviewed photos in
+  seven classes ([photo_mobilenet_v2.md](photo_mobilenet_v2.md)).
+- Most of those photos are web-collected images from Kaggle, Hugging Face, Roboflow and TrashBox sets, used by
+  the owner's choice; the rest are CC0/CC BY/CC BY-SA photos from Openverse, Wikimedia Commons and Open Images.
+- Its held-out score (93.5%, 47 wrong pre-fills of 1,563) comes from test photos drawn from the same datasets, so
+  it doesn't count here. It is scored on batch 01 once, under the same pass rules, alongside the two pilots.
+- If v2 is retrained before batch 01 arrives (for example, after more spray-can photos), this row is replaced
+  with the new fingerprint first. After batch 01 exists, it isn't.
+
 ## Order of steps
 
 1. **Labels first.** One label per item, decided from the item itself.

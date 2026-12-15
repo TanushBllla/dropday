@@ -26,6 +26,7 @@ PHOTO_CLASSES = {
     "paint": "paint",
     "battery": "battery",
     "spray_can": None,
+    "textiles": "textiles",  # clothes and shoes (added 2026-12-14)
 }
 SPRAY_CHOICES = ["aerosol_can", "not_supported"]
 MIN_SCORE, MIN_MARGIN = 0.6, 0.25  # pre-fill only when clearly ahead; otherwise one-tap choices

@@ -32,7 +32,7 @@
 
 ## What the photo can and can't do
 
-- It **suggests** one of six categories. Everything else stays with the person and the rules:
+- It **suggests** one of seven categories (textiles added 2026-12-14). Everything else stays with the person and the rules:
 
   | Photo class | What the app does |
   |---|---|
@@ -42,6 +42,7 @@
   | `paint` | Suggests *Paint*, then always asks oil-based or latex |
   | `battery` | Suggests *Battery*, then always asks which kind |
   | `spray_can` | Never picks an item. Asks what's in it and whether it's empty |
+  | `textiles` | Suggests *Clothes, linens, or other textiles* (added 2026-12-14) |
 
 - It only pre-fills when the top guess is clearly ahead (score ≥ 0.6 and 0.25 ahead of the next).
   Otherwise it shows one-tap choices.
@@ -53,10 +54,10 @@
 ## Phone-photo test (batch 01): next step
 
 **What to collect.** Two people (A and B), each with their own items:
-- for each of the six classes, one item photographed from three angles;
-- plus a shoe, a mug and a plastic water bottle as out-of-scope checks.
+- for each of the seven classes, one item photographed from three angles;
+- plus a houseplant or fruit, a mug and a plastic water bottle as out-of-scope checks.
 
-That's 21 photos each, 42 in total. Photos are numbered A01–A21 and B01–B21, and every angle of an
+That's 24 photos each, 48 in total. Photos are numbered A01–A24 and B01–B24, and every angle of an
 item shares one item ID (for example `A-battery`).
 
 **How it runs:**
@@ -78,7 +79,7 @@ The script won't train until **every** class has:
   get their own source.
 
 **That minimum only proves the pipeline runs.** For a test result worth quoting, aim for about
-**8 items per class × 4–5 photos each, from 4+ people**. That's about 200 photos across the six classes.
+**8 items per class × 4–5 photos each, from 4+ people**. That's about 230 photos across the seven classes.
 
 ## How to take the photos
 
@@ -127,7 +128,7 @@ Copy `photos/manifest_template.csv` to `photos/manifest.csv` and add one row per
 | Column | Example |
 |---|---|
 | `file` | `images/paint_03_b.jpg` (relative to `photos/`) |
-| `label` | one of the six classes above |
+| `label` | one of the seven classes above |
 | `item_id` | `paint_03` (the same for every photo of that physical item) |
 | `source` | `phone_A`, `P05_phone`, `wikimedia` (who or which camera) |
 | `permission`, `permission_note` | see above |
@@ -177,3 +178,47 @@ Checked on 2026-11-09 with a rechargeable battery, alongside the three example t
 sent it to the county hazardous waste facility. Old Bridge sent it to the township recycling center.
 
 Same item, two NJ towns, two different verified plans.
+
+## Photo set v2 (2026-12-14): 8,757 reviewed photos
+
+Agents gathered photos from open sources and from datasets the owner downloaded, then an independent reviewer
+looked at every photo (and re-checked licenses for the open sources) before anything was merged
+(`experiments/photo/merge_gathered.py`). The photos, the manifest and the model stay on this computer
+(`photos/images/`, `photos/manifest.csv` and `models/` are gitignored).
+
+| Class | Photos |
+|---|---:|
+| textiles | 3,475 |
+| cardboard_paper | 1,910 |
+| battery | 1,539 |
+| laptop | 812 |
+| plastic_bags | 672 |
+| spray_can | 271 |
+| paint | 78 |
+
+**Where they came from, and on what terms** (the `permission` column in the manifest):
+
+- **Open licenses** (`cc0`, `public_domain`, `cc_by`, `cc_by_sa`): Wikimedia Commons, Openverse (Flickr and
+  others), Open Images V7 (per-image CC BY 2.0), TrashNet (G. Thung and M. Yang, MIT, photos taken by the
+  authors), and GIZ Data Lab's e-waste dataset (CC BY 4.0). Each row names the author and links the page.
+- **`cc_by_nc_sa`**: Kaggle "Custom Waste classification dataset" (Wasif Mahmood). Non-commercial only.
+- **`kaggle_web`**: images the dataset uploaders collected from the web; the original photographers are unknown and
+  keep their copyright. Used by the owner's choice for this non-commercial hackathon project:
+  - Kaggle "Garbage Classification (12 classes) ENHANCED" (Hubert Hamelin, based on Mostafa Mohamed's set) and its
+    Hugging Face re-upload (waste-garbage-management-dataset);
+  - Roboflow Universe "spray" (object-detection-practice-dgcci), "spray can" v3 (openimages) and
+    "plastic-multiclass" v4 (engineer-bi8td; capped at 60 photos because it reuses a few dozen bag cut-outs);
+  - TrashBox (no license file). Please cite: N. V. Kumsetty, A. B. Nekkare, S. K. S. and A. Kumar M.,
+    "TrashBox: Trash Detection and Classification using Quantum Transfer Learning," 31st FRUCT Conference, 2022.
+
+**Checked and not used:** Roboflow "GARBAGE CLASSIFICATION 3" (only cardboard and paper, already covered),
+"Spray Paint Robot Dataset" (no spray cans in it: it labels painting targets), the Mendeley "Recyclable Waste Image
+Dataset" (download behind a bot check), and several Kaggle sets with non-commercial or unclear terms that the owner
+didn't download.
+
+**Candidate v2** (`experiments/photo/run_mobilenet_v2.py`, results in
+[results/photo_mobilenet_v2.md](results/photo_mobilenet_v2.md)): 93.5% top choice right on 1,751 held-out photos
+(balanced accuracy 91.3%), 47 wrong pre-fills of 1,563. Those test photos come from the same datasets as the
+training photos, so the number is optimistic. v2 is frozen in [results/phone_batch_gate.md](results/phone_batch_gate.md)
+and, like the two pilots, stays off until it passes the phone-photo test and the owner approves turning it on.
+Paint (78 photos) and spray cans (271) are the thinnest classes.

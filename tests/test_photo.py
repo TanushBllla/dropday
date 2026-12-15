@@ -17,7 +17,8 @@ import train_photos
 
 ROOT = Path(__file__).resolve().parent.parent
 COLORS = {"laptop": (40, 40, 45), "plastic_bags": (235, 235, 230), "cardboard_paper": (170, 120, 70),
-          "paint": (60, 90, 170), "battery": (200, 160, 30), "spray_can": (190, 40, 40)}
+          "paint": (60, 90, 170), "battery": (200, 160, 30), "spray_can": (190, 40, 40),
+          "textiles": (120, 60, 140)}
 SOURCES = ["phone_a", "phone_b", "phone_c"]
 
 

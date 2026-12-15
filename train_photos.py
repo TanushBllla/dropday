@@ -4,7 +4,10 @@
     python train_photos.py --group item        # only if you can't get 3+ sources yet (reported)
 
 Rules this script enforces (see PHOTO-DATA.md):
-- every photo row needs a permission (own_photo, consented, cc0, cc_by, cc_by_sa, public_domain) and a note
+- every photo row needs a permission (own_photo, consented, cc0, cc_by, cc_by_sa, public_domain, cc_by_nc_sa) and a note
+  (cc_by_nc_sa: the Kaggle "Custom Waste" battery and paper photos the owner chose to use; non-commercial only.
+  kaggle_web: the Kaggle "Garbage Classification 12 ENHANCED" clothes, shoes and battery photos the owner chose
+  to use; collected from the web by the uploaders, original photographers unknown, copyright stays with them)
   saying who consented or the license/author;
 - the volunteer reference photos (photos/reference/) never enter training, validation or test, matched
   by file fingerprint, not just by name;
@@ -27,7 +30,7 @@ import photo
 
 ROOT = Path(__file__).parent
 PHOTOS = ROOT / "photos"
-PERMISSIONS = {"own_photo", "consented", "cc0", "cc_by", "cc_by_sa", "public_domain"}
+PERMISSIONS = {"own_photo", "consented", "cc0", "cc_by", "cc_by_sa", "public_domain", "cc_by_nc_sa", "kaggle_web"}
 COLUMNS = ["file", "label", "item_id", "source", "permission", "permission_note",
            "camera", "lighting", "background", "notes"]
 MIN_IMAGES_PER_CLASS = 12

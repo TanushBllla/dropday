@@ -40,6 +40,9 @@ MODELS = {  # frozen before batch 01 existed (results/phone_batch_gate.md)
                          "8b0cc97ba79fdeed8f5eac5d677158f7342f771d526a160b3828a5beff4ba526"),
     "MobileNetV3 Small pilot": ("models/photo_model_mobilenet_pilot.joblib",
                                 "58a202c70eb848cf2779dab442f3360f260b9280e01a220b85c4b63dc6641694"),
+    # Added 2026-12-14, before any phone photo existed (see the addendum in results/phone_batch_gate.md).
+    "MobileNetV3 Small candidate v2": ("models/photo_model_mobilenet_v2.joblib",
+                                       "a0ce8d2669f27e375694cd2d6d5cd0135173365f997d0f20e3984e7b11f7de9a"),
 }
 PHOTO_EXT = {".jpg", ".jpeg", ".png", ".heic", ".heif", ".webp"}
 
@@ -228,7 +231,11 @@ def score(batch, report):
         except ImportError:
             sections += [f"## {name}: not scored", "", "- PyTorch/torchvision aren't available in this Python.", ""]
             continue
-        results = [{**r, **decide(classes, p)} for r, p in zip(rows, probs)]
+        # A class the model was never trained on (textiles, for the two November pilots) can't be its top
+        # choice, so for that model those photos count as out of scope: it must not pre-fill them.
+        known = set(classes)
+        results = [{**r, "label": r["label"] if r["label"] in known else "out_of_scope", **decide(classes, p)}
+                   for r, p in zip(rows, probs)]
         lines, verdicts[name] = model_section(name, results)
         sections += lines + [""]
     n_in = sum(r["label"] != "out_of_scope" for r in rows)
