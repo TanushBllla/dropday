@@ -5,7 +5,7 @@ checked a second time against the brochure). The county parts (hazardous waste f
 rules) are the same for every town and come from Chesterfield's verified rules file, data/rules.json.
 
 A town item goes to the town's drop-off site only when the brochure lists it there and the site has hours
-that apply every week. Anything else is "verify": DropDay says the brochure doesn't list it and who to ask.
+that apply every week. Anything else is "verify": OneTrip says the brochure doesn't list it and who to ask.
 
 Usage: python scripts/build_burlington_rules.py   (writes data/burlington/<geoid>.json and updates
 data/nj/statewide.json's verified_towns)
@@ -19,7 +19,7 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 OUT = DATA / "burlington"
 CHESTERFIELD = "3400512670"
-TOWN_ITEMS = {  # DropDay item -> (brochure accept key, plain name for messages)
+TOWN_ITEMS = {  # OneTrip item -> (brochure accept key, plain name for messages)
     "laptop": ("electronics", "computers or laptops"),
     "electronics": ("electronics", "TVs or other electronics"),
     "plastic_bags": ("plastic_bags", "plastic bags"),
@@ -106,15 +106,15 @@ def build(town, base):
         if not site.get("city_printed"):
             flags.append({"topic": f"{site['name']} address",
                           "detail": f"The brochure prints \"{site['address_printed'].strip()}\" without a town name. "
-                                    f"DropDay adds {facility['address'].split(', ', 1)[1]} for directions.",
+                                    f"OneTrip adds {facility['address'].split(', ', 1)[1]} for directions.",
                           "source": brochure})
         if not usable(site):
             flags.append({"topic": f"{site['name']} hours",
-                          "detail": "The brochure gives no hours that apply every week, so DropDay doesn't plan "
+                          "detail": "The brochure gives no hours that apply every week, so OneTrip doesn't plan "
                                     "stops there. Items it takes are shown as 'check first'.",
                           "source": brochure})
     for decision in town.get("dropday_decisions") or []:
-        flags.append({"topic": "How DropDay reads this brochure", "detail": decision, "source": brochure})
+        flags.append({"topic": "How OneTrip reads this brochure", "detail": decision, "source": brochure})
     rules["facilities"] = facilities
     rules["verification_flags"] = flags
 
@@ -144,7 +144,7 @@ def build(town, base):
                    f"{name}'s brochure doesn't list them at a town drop-off; it points to burlcorecycles.com or "
                    "(609) 499-1001 for recycling options.")
         else:
-            why = f"{name}'s 2026-27 recycling brochure doesn't list a drop-off for {plain}, so DropDay won't guess. {ask}"
+            why = f"{name}'s 2026-27 recycling brochure doesn't list a drop-off for {plain}, so OneTrip won't guess. {ask}"
             if item == "plastic_bags":
                 why += " Keep them out of your curbside cart: carts with plastic bags will not be collected."
         items[item]["route"] = {"type": "verify", "why": why, "sources": [brochure]}

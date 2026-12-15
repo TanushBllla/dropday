@@ -1,4 +1,4 @@
-"""DropDay photo suggestions: a small local image classifier that only *suggests* an item category.
+"""OneTrip photo suggestions: a small local image classifier that only *suggests* an item category.
 
 The person always confirms or corrects it, and answers what a photo can't show (paint type, battery
 type, whether a spray can is empty). Official town rules still decide the trip. Photos are read in

@@ -1,4 +1,4 @@
-"""Rebuild DropDay's New Jersey town and ZIP lookup from official Census 2020 files.
+"""Rebuild OneTrip's New Jersey town and ZIP lookup from official Census 2020 files.
 
 Run:  python scripts/build_nj_lookup.py
 

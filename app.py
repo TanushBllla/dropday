@@ -1,9 +1,9 @@
-"""DropDay web app (Gradio Blocks).
+"""OneTrip web app (Gradio Blocks).
 
 Flow: add items -> the model suggests what each one is -> the user confirms or
 corrects it (and answers follow-up questions like paint type) -> the verified
 rules for the person's town (data/rules*.json) build a trip plan grouped by facility.
-Towns DropDay hasn't verified get the official directory instead (data/nj/statewide.json).
+Towns OneTrip hasn't verified get the official directory instead (data/nj/statewide.json).
 
 Run with:  python app.py
 """
@@ -181,22 +181,22 @@ def row_hint(text, s):
     if s["reason"] == "aerosol":
         return row_card(heading, "clarify", "What's in the can, and is it empty? Spray paint is <strong>Paint</strong>. "
                         "Bug spray, cleaners and other chemicals are <strong>Household chemicals</strong>. "
-                        "For an empty can or anything else, pick <strong>Something else</strong>: DropDay has no "
+                        "For an empty can or anything else, pick <strong>Something else</strong>: OneTrip has no "
                         "verified local rule for empty spray cans, so it will tell you who to ask.")
     if s["reason"] == "unsupported_close":
         item = next(c for c in s["choices"] if c != "not_supported")
-        return row_card(heading, "clarify", f"DropDay can't tell if this is <strong>{esc(label(item))}</strong> or something "
+        return row_card(heading, "clarify", f"OneTrip can't tell if this is <strong>{esc(label(item))}</strong> or something "
                         "it doesn't cover yet. Tap the one that fits: if it's neither, pick <strong>Something else</strong>.")
     if s["reason"] in ("lookalike_pair", "small_margin"):
         first, second = (f"<strong>{esc(label(c))}</strong>" for c in s["choices"][:2])
-        return row_card(heading, "clarify", f"DropDay can't tell if this is {first} or {second}. Tap the one that fits.")
+        return row_card(heading, "clarify", f"OneTrip can't tell if this is {first} or {second}. Tap the one that fits.")
     if not s["preselect"]:
-        return row_card(heading, "clarify", "DropDay won't guess this one. Tap the closest match, or choose from the full list.")
+        return row_card(heading, "clarify", "OneTrip won't guess this one. Tap the closest match, or choose from the full list.")
     if s["label"] == "not_supported":
-        return row_card(heading, "unsupported", f"This looks like something DropDay doesn't cover yet ({score}). Pick an item below if it's one of these.")
+        return row_card(heading, "unsupported", f"This looks like something OneTrip doesn't cover yet ({score}). Pick an item below if it's one of these.")
     if rl.question(RULES, s["label"]):
-        return row_card(heading, "detail", f"DropDay suggests {best} ({score}). Answer the question below so it knows where this goes.")
-    return row_card(heading, "matched", f"DropDay suggests {best} ({score}). Change it below if that's wrong.")
+        return row_card(heading, "detail", f"OneTrip suggests {best} ({score}). Answer the question below so it knows where this goes.")
+    return row_card(heading, "matched", f"OneTrip suggests {best} ({score}). Change it below if that's wrong.")
 
 
 def chosen_hint(texts, i, item_id, detail):
@@ -205,15 +205,15 @@ def chosen_hint(texts, i, item_id, detail):
     if not item_id:
         return row_card(heading, "clarify", "Choose what it is below.")
     if item_id == "not_supported":
-        return row_card(heading, "unsupported", "DropDay won't add this to your trip. It will tell you who to ask instead.")
+        return row_card(heading, "unsupported", "OneTrip won't add this to your trip. It will tell you who to ask instead.")
     if rl.question(RULES, item_id) and not detail:
-        return row_card(heading, "detail", f"You chose <strong>{esc(label(item_id))}</strong>. Answer the question below so DropDay knows where this goes.")
+        return row_card(heading, "detail", f"You chose <strong>{esc(label(item_id))}</strong>. Answer the question below so OneTrip knows where this goes.")
     chosen = label(item_id) + (f" ({detail.lower()})" if detail else "")
     return row_card(heading, "ready", f"You chose <strong>{esc(chosen)}</strong>.")
 
 
 def quick_update(choices):
-    """One-tap buttons with the likely answers. Shown only when DropDay asks instead of guessing."""
+    """One-tap buttons with the likely answers. Shown only when OneTrip asks instead of guessing."""
     if not choices:
         return gr.update(visible=False, value=None, choices=[])
     if "not_supported" not in choices:
@@ -252,7 +252,7 @@ def suggest_items(text):
     status = ("Check each item and answer any questions. Pressing **Make my trip plan** "
               "confirms the items as they're shown.")
     if len(lines) > MAX_ITEMS:
-        status = f"DropDay plans up to {MAX_ITEMS} items at a time, so only the first {MAX_ITEMS} are below. " + status
+        status = f"OneTrip plans up to {MAX_ITEMS} items at a time, so only the first {MAX_ITEMS} are below. " + status
         lines = lines[:MAX_ITEMS]
     suggestions = [ml.suggest(MODEL, line, POLICY) for line in lines]
     hints = [row_hint(line, s) for line, s in zip(lines, suggestions)]
@@ -279,7 +279,7 @@ def append_row(texts, text, hint, value, choices, status):
         i = free[0]
         texts[i] = text
     else:
-        return row_noop(texts, f"DropDay plans up to {MAX_ITEMS} items at a time. Remove one to add another.")
+        return row_noop(texts, f"OneTrip plans up to {MAX_ITEMS} items at a time. Remove one to add another.")
     updates = [[gr.update()] * MAX_ITEMS for _ in range(5)]
     updates[0][i] = gr.update(visible=True)
     updates[1][i] = gr.update(value=hint(texts, i))
@@ -353,11 +353,11 @@ def photo_hint(s):
         retry = ("Or type a description in step 1 and press <strong>Suggest items</strong> "
                  "(that starts the list over).")
         if s["status"] == "no_model":
-            return row_card(heading, "clarify", "Photo suggestions aren't turned on yet, so DropDay won't guess from "
+            return row_card(heading, "clarify", "Photo suggestions aren't turned on yet, so OneTrip won't guess from "
                             "the photo. Choose what it is below. " + retry)
         if s["status"] == "spray_can":
             return row_card(heading, "clarify", "This looks like a spray can. A photo can't show what's in it or "
-                            "whether it's empty, so tap <strong>Aerosol or spray can</strong> below and DropDay "
+                            "whether it's empty, so tap <strong>Aerosol or spray can</strong> below and OneTrip "
                             "will ask.")
         score = f"photo score {s['ranked'][0][1]:.2f}"  # a ranking score, not a chance of being right
         if s["status"] == "sure":
@@ -367,7 +367,7 @@ def photo_hint(s):
                                 "the type, so answer the question below. Change it if that's wrong.")
             return row_card(heading, "matched", f"The photo looks like {best} ({score}). Change it below if that's wrong.")
         options = " or ".join(f"<strong>{esc(label(c))}</strong>" for c in s["choices"]) or "something else"
-        return row_card(heading, "clarify", f"DropDay isn't sure from the photo. It might be {options}. Tap the one "
+        return row_card(heading, "clarify", f"OneTrip isn't sure from the photo. It might be {options}. Tap the one "
                         "that fits, or choose from the full list. " + retry)
     return hint
 
@@ -393,7 +393,7 @@ def add_photo(path, texts):
     finally:
         forget_upload(path)
     if img is None:
-        return ([list(texts), "DropDay couldn't open that photo. Try a JPG or PNG, or type the item instead.",
+        return ([list(texts), "OneTrip couldn't open that photo. Try a JPG or PNG, or type the item instead.",
                  gr.update()] + [gr.update()] * (5 * MAX_ITEMS + 4) + [gr.update(value=None)])
     return add_image(img, texts) + [gr.update(value=None)]
 
@@ -423,7 +423,7 @@ def start_pairing():
         url = f"http://{ip}:{PHONE_PORT}/phone?pair={code}" if ip else None
         where = "Your phone needs to be on the same Wi-Fi as this computer."
     if url is None:
-        return code, ('<div class="phone-card"><p>DropDay can\u2019t find this computer on a Wi-Fi network, so a phone '
+        return code, ('<div class="phone-card"><p>OneTrip can\u2019t find this computer on a Wi-Fi network, so a phone '
                       "can't reach it. Connect to Wi-Fi and reload the page.</p></div>")
     return code, (f'<div class="phone-card"><div class="phone-qr" role="img" aria-label="QR code that opens the '
                   f'phone camera page">{phone.qr_svg(url)}</div><div><p class="phone-h">{icon("camera")}Use your '
@@ -490,16 +490,16 @@ def town_status(geoid):
         return ""
     name = f"<strong>{esc(pl.label(geoid))}.</strong>"
     if pl.is_verified(geoid):
-        return town_note("ok", "Verified town", f"{name} DropDay has verified trip planning here: "
+        return town_note("ok", "Verified town", f"{name} OneTrip has verified trip planning here: "
                          "stops, hours and visit days come from official local rules.")
     program = pl.county_program(geoid)
     if cp.plannable(program, today()):
-        return town_note("dir", "County level only", f"{name} DropDay hasn't verified this town yet. It can plan a "
+        return town_note("dir", "County level only", f"{name} OneTrip hasn't verified this town yet. It can plan a "
                          "trip for the hazardous waste items your county's drop-off takes, and points you to the "
                          "official directory for everything else.")
     county_too = pl.county_confirmed(program, today())
     waiting = pl.county_waiting(program, today())
-    return town_note("dir", "Directory only", f"{name} DropDay hasn't verified this town yet. Instead of planning stops, it "
+    return town_note("dir", "Directory only", f"{name} OneTrip hasn't verified this town yet. Instead of planning stops, it "
                      + ("shows your county's confirmed hazardous waste drop-off and points you to the official directory."
                         if county_too else
                         "shows your county's hazardous waste program (no upcoming dates posted yet) and points you to the "
@@ -625,7 +625,7 @@ def make_plan(texts, town, day_iso, *values):
     if not live_rows(texts):
         return '<p class="placeholder">Add at least one item first.</p>'
     if not town:
-        return needs_more("Choose your town", "Pick your town in step 1 so DropDay knows which local rules apply. "
+        return needs_more("Choose your town", "Pick your town in step 1 so OneTrip knows which local rules apply. "
                           '<a class="dd-jump" href="#town">Go to the town box</a>')
     try:
         day = parse_day(day_iso)
@@ -634,7 +634,7 @@ def make_plan(texts, town, day_iso, *values):
                           '<a class="dd-jump" href="#day">Go to the visit day</a>')
     confirmed, missing = confirm_items(texts, values)
     if missing:
-        return needs_more("Almost there", "DropDay needs one more answer for these items. Your other answers are kept.", missing)
+        return needs_more("Almost there", "OneTrip needs one more answer for these items. Your other answers are kept.", missing)
     if town not in RULESETS:
         return format_directory(town, confirmed, day)
     rules = RULESETS[town]
@@ -693,7 +693,7 @@ def visit_block(stop, day, first):
         reason = status["reason"]
         out += f'<p class="visit-warn" role="note">{esc(reason[:1].upper() + reason[1:])}. Call or check before you go.</p>'
     elif not f.get("closures_checked", True):
-        out += ('<p class="visit-warn" role="note">Regular hours. DropDay hasn\'t checked this site\'s holiday '
+        out += ('<p class="visit-warn" role="note">Regular hours. OneTrip hasn\'t checked this site\'s holiday '
                 "closures, so call or check before you go.</p>")
     else:
         kind = "Scheduled one-day event." if "event_dates" in f else "Regular hours, no published closure that day."
@@ -753,7 +753,7 @@ def summary_block(plan, rules):
            f'<span class="sr-only" data-dd-announce="trip">{esc(said)}</span>']
     notes_from = len(out)  # everything after this is a notice, shown under the sign
     if county_only:
-        out.append(f'<p class="visit-warn county-only" role="note"><strong>County level only.</strong> DropDay hasn\'t '
+        out.append(f'<p class="visit-warn county-only" role="note"><strong>County level only.</strong> OneTrip hasn\'t '
                    f"verified {esc(rules['town']['name'])}. This trip covers only the items "
                    f"{esc(rules['town']['county'])}'s program lists as accepted at its year-round site. Your town's own drop-off site and "
                    "curbside rules aren't checked here, so everything else is under “Needs checking”.</p>")
@@ -793,7 +793,7 @@ def summary_block(plan, rules):
         out.append(f'<p class="visit-warn" role="note">{count(plan["check_first"])} {verb} checking first. '
                    "See “Needs checking” below.</p>")
     if any(s.get("status", {}).get("status") == "uncertain" for s in stops):
-        out.append('<p class="visit-warn" role="note">Holiday: DropDay doesn\'t have holiday hours for at least one stop. '
+        out.append('<p class="visit-warn" role="note">Holiday: OneTrip doesn\'t have holiday hours for at least one stop. '
                    "Call or check before you go.</p>")
     checked, days_old = rules_checked(rules)
     meta = f"Rules last checked {checked:%b} {checked.day}, {checked.year}."
@@ -839,7 +839,7 @@ def format_plan(plan, rules=None):
             fix = (f' <a class="dd-jump" href="#row-{e["row"]}">Change this item</a>' if e.get("row") is not None else "")
             entries.append(f"<strong>{item_name(e)}</strong>{kind}. {esc(e['why'])}{extra}{fix}")
         out.append(f'<section class="check-first"><h3>{icon("alert")}Needs checking before you go</h3>'
-                   "<p>DropDay didn't add these to your trip.</p>" + bullet_list(entries)
+                   "<p>OneTrip didn't add these to your trip.</p>" + bullet_list(entries)
                    + source_links([sid for e in plan["check_first"] for sid in e["sources"]], rules["sources"]) + "</section>")
     if plan["home"]:
         out.append(f'<section class="home"><h3>{icon("home")}No trip needed</h3>'
@@ -873,7 +873,7 @@ def county_item_line(entry, program):
     elif all(v is False for v in said.values()):
         verdict = '<span class="cty-no">The county says not to bring this.</span>'
     elif all(v is None for v in said.values()):
-        verdict = '<span class="cty-ask">The county page DropDay read doesn\'t say. Ask before you go.</span>'
+        verdict = '<span class="cty-ask">The county page OneTrip read doesn\'t say. Ask before you go.</span>'
     else:
         parts = [f"{names[k].lower()}: " + {True: "accepted", False: "not accepted", None: "not stated"}[v] for k, v in said.items()]
         verdict = '<span class="cty-ask">It depends on the type (' + "; ".join(parts) + ").</span>"
@@ -881,7 +881,7 @@ def county_item_line(entry, program):
 
 
 def county_block(geoid, confirmed):
-    """County household hazardous waste program for a town DropDay hasn't verified. County level only. A confirmed
+    """County household hazardous waste program for a town OneTrip hasn't verified. County level only. A confirmed
     county (places.county_confirmed) shows its dates or year-round site; a waiting one (places.county_waiting)
     shows its program with "No upcoming dates posted yet" and no date, time or place. Otherwise ""."""
     program = pl.county_program(geoid)
@@ -968,7 +968,7 @@ def directory_links(geoid):
 
 
 def format_directory(geoid, confirmed, day=None):
-    """Result for a town DropDay hasn't verified. In a county DropDay can plan (county_plan.plannable), a
+    """Result for a town OneTrip hasn't verified. In a county OneTrip can plan (county_plan.plannable), a
     county-level hazardous waste trip; otherwise the county's hazardous waste program (county level only).
     Then the official directory. Never town stops or town hours."""
     plan, county_rules = cp.build(geoid, RULES, confirmed, day, today())
@@ -988,7 +988,7 @@ def format_directory(geoid, confirmed, day=None):
     return ('<div class="trip"><header class="trip-head"><div class="sign sign-dir"><div class="sign-ctx">'
             f'<p class="trip-where">{icon("pin")}{esc(pl.label(geoid))}</p></div><h2>Directory only</h2>'
             f'<span class="sr-only" data-dd-announce="trip">Directory only for {esc(pl.label(geoid))}.</span></div>'
-            '<p class="visit-warn county-only" role="note">DropDay hasn\'t verified trip planning for this town, so it won\'t '
+            '<p class="visit-warn county-only" role="note">OneTrip hasn\'t verified trip planning for this town, so it won\'t '
             "suggest town stops, town hours or a visit day. "
             + ("Below is your county's hazardous waste program from its own page (it hasn't posted upcoming dates yet), "
                "then the official directory for everything else.</p>" if waiting and block else
@@ -1088,11 +1088,11 @@ def plan_text(plan, rules=None):
     rules = rules or RULES
     checked, _ = rules_checked(rules)
     day = plan["day"]
-    out = [f"DropDay trip checklist: {rules['town']['name']}{' for ' + day_label(day) if day else ''} "
+    out = [f"OneTrip trip checklist: {rules['town']['name']}{' for ' + day_label(day) if day else ''} "
            f"(made {today().isoformat()})",
            f"Rules last checked {checked.isoformat()}. Hours can change: check the sources before you go.", ""]
     if rules.get("scope") == cp.SCOPE:
-        out[2:2] = [f"COUNTY LEVEL ONLY: DropDay hasn't verified {rules['town']['name']}. This covers only the items "
+        out[2:2] = [f"COUNTY LEVEL ONLY: OneTrip hasn't verified {rules['town']['name']}. This covers only the items "
                     f"{rules['town']['county']}'s program lists as accepted at its year-round site. Check everything else "
                     "with your town."]
     if day and plan["day_windows"]:
@@ -1157,7 +1157,7 @@ def checklist_file(texts, town, day_iso, *values):
         plan, rules = cp.build(town, RULES, confirmed, day, today())
         if plan is None:
             return gr.update(visible=False, value=None)
-    path = Path(tempfile.mkdtemp(prefix="dropday-")) / "dropday-trip.txt"
+    path = Path(tempfile.mkdtemp(prefix="onetrip-")) / "onetrip-trip.txt"
     path.write_text(plan_text(plan, rules), encoding="utf-8")
     return gr.update(visible=True, value=str(path))
 
@@ -1203,7 +1203,7 @@ def about_markdown():
     for geoid in OCEAN[1:]:
         rules = RULESETS[geoid]
         own = [s for k, s in rules["sources"].items() if not k.startswith("ocean_")]
-        flags = [f for f in rules["verification_flags"] if f["topic"].startswith("How DropDay")]
+        flags = [f for f in rules["verification_flags"] if f["topic"].startswith("How OneTrip")]
         line = f"- **{rules['town']['name']}:** " + (", ".join(f"[{s['title']}]({s['url']}), checked {s['last_checked']}" for s in own)
                                                     or "no town drop-off; county centers only")
         ocean.append(line + "".join(f"\n  - {f['detail']}" for f in flags))
@@ -1214,7 +1214,7 @@ def about_markdown():
     for geoid in SUSSEX[1:]:
         rules = RULESETS[geoid]
         own = [s for k, s in rules["sources"].items() if not k.startswith("scmua_")]
-        flags = [f for f in rules["verification_flags"] if f["topic"].startswith("How DropDay")]
+        flags = [f for f in rules["verification_flags"] if f["topic"].startswith("How OneTrip")]
         line = f"- **{rules['town']['name']}:** " + (", ".join(f"[{s['title']}]({s['url']}), checked {s['last_checked']}" for s in own)
                                                     or "no town page found; SCMUA only")
         sussex.append(line + "".join(f"\n  - {f['detail']}" for f in flags))
@@ -1254,10 +1254,10 @@ def about_markdown():
              f"TF-IDF features + logistic regression, trained on {n_train} synthetic starter phrases written for this project")
     return f"""
 **How it works.** A small machine-learning model ({built}) suggests what each line is. You confirm or
-correct every suggestion. Only then does DropDay look up the official rule for that item in your town. The
+correct every suggestion. Only then does OneTrip look up the official rule for that item in your town. The
 model never decides where anything goes.
 
-**When DropDay asks instead of guessing.** It leaves the answer blank and shows one-tap choices when
+**When OneTrip asks instead of guessing.** It leaves the answer blank and shows one-tap choices when
 the model's top score is below {POLICY['min_score']}, when its top two guesses are look-alike items that score
 close together (like paper vs. plastic bags, or a battery vs. the device it came out of), when one line
 names several items, when a spray can doesn't say what's inside, and always for words that could mean two
@@ -1265,7 +1265,7 @@ things ("bags", "sacks", "notebook", "oil"). These cutoffs were chosen on valida
 Paint and batteries always get a follow-up question, because the type changes where they go.
 The model score ranks the model's guesses. It is not the chance that the guess is right.
 
-**Where DropDay plans trips.** Verified towns: {verified_towns_text()}.
+**Where OneTrip plans trips.** Verified towns: {verified_towns_text()}.
 {planned_text}For every other New Jersey town it shows the official directory instead: NJDEP's Recycle Coach page and
 county recycling coordinator ([NJDEP list]({pl.STATEWIDE["sources"]["njdep_coordinators"]["url"]})).
 {county_text}Town and ZIP lookup uses Census 2020 data; Census ZIP areas approximate USPS ZIP codes.
@@ -1274,7 +1274,7 @@ county recycling coordinator ([NJDEP list]({pl.STATEWIDE["sources"]["njdep_coord
 
 **Photos.** {photo_text}
 
-{"**Data credit.** Contains information licensed under the Open Government Licence – Toronto (Waste Wizard item names, used to train the item model)." + chr(10) + chr(10) if extra else ""}**Privacy.** DropDay never asks for your home address, only a town or ZIP code. It only shows public facility addresses.
+{"**Data credit.** Contains information licensed under the Open Government Licence – Toronto (Waste Wizard item names, used to train the item model)." + chr(10) + chr(10) if extra else ""}**Privacy.** OneTrip never asks for your home address, only a town or ZIP code. It only shows public facility addresses.
 """
 
 
@@ -1527,7 +1527,7 @@ button.primary:not(.dd-busy)::after { content: ""; width: 1em; height: 1em; marg
 #photo-path .label-wrap, #about .label-wrap { min-height: 48px; align-items: center; font-weight: 600; font-size: 1rem; }
 #about { margin-top: 4rem; border-bottom: 0 !important; }
 #photo-path .label-wrap span, #about .label-wrap span { text-align: left; }
-footer { display: none !important; }  /* Gradio's own footer; DropDay's is below */
+footer { display: none !important; }  /* Gradio's own footer; OneTrip's is below */
 .foot { margin: 3rem 0 0; padding: 2.4rem max(0px, calc(100% - 62ch)) 3rem 0; color: #B8B0A6; font-size: .95rem; line-height: 1.6; }
 .foot strong { display: block; margin-bottom: .5rem; color: #FBF7F0; font: 300 1.6rem/1.2 var(--dd-display); letter-spacing: -.02em; }
 .step-h, #plan .sign { scroll-margin-top: 1rem; }
@@ -1976,7 +1976,7 @@ JS = """
   document.addEventListener('focusin', (e) => {
     if (isList(e.target)) { settled.add(e.target); setTimeout(() => pickAll(e.target), 0); }
   });
-  // The town box keeps DropDay's "ask, don't guess" rule: Enter on a typed name that still matches
+  // The town box keeps OneTrip's "ask, don't guess" rule: Enter on a typed name that still matches
   // several towns (and no arrow-key choice) hands the typed text to the app, which asks which town is
   // meant, instead of taking whichever town the list happens to show first.
   let arrowed = false;
@@ -2127,7 +2127,7 @@ def join_and(names):
 
 
 def planned_counties():
-    """Counties where DropDay plans county-level hazardous waste trips today, for at least one town that isn't verified."""
+    """Counties where OneTrip plans county-level hazardous waste trips today, for at least one town that isn't verified."""
     return [name for name, c in pl.COUNTY_HHW["counties"].items() if cp.plannable(c, today())
             and any(row["county"] == name and g not in RULESETS for g, row in pl.TOWNS.items())]
 
@@ -2195,15 +2195,15 @@ def masthead():
            "<li><span>1</span>Type your stuff, or snap a photo</li>"
            "<li><span>2</span>Confirm what each item is</li>"
            "<li><span>3</span>Get one trip from official rules</li></ol>")
-    bar = ('<nav class="mast-bar" aria-label="DropDay"><div class="mast-pill">'
-           f'<p class="mast-brand">{MARK}DropDay</p><a href="#town">Plan a trip</a><a href="#about">Sources</a></div></nav>')
+    bar = ('<nav class="mast-bar" aria-label="OneTrip"><div class="mast-pill">'
+           f'<p class="mast-brand">{MARK}OneTrip</p><a href="#town">Plan a trip</a><a href="#about">Sources</a></div></nav>')
     return (f'<a class="skip" href="#town">Skip to Step 1: your town</a>'
             f'<header class="mast">{bar}<p class="mast-eyebrow">New Jersey household drop-off planner</p>'
             "<h1>Turn a pile of stuff into one verified drop-off trip.</h1>"
-            '<p class="mast-lede">Type what you want to get rid of, or snap a photo of it. DropDay suggests what each thing is, you confirm it, '
+            '<p class="mast-lede">Type what you want to get rid of, or snap a photo of it. OneTrip suggests what each thing is, you confirm it, '
             "and your town's official rules decide where it goes.</p>"
             f'<p class="mast-cov">Trip planning is verified for {verified}. {county_line}Everything else points to the '
-            "official directory, and DropDay says so.</p>"
+            "official directory, and OneTrip says so.</p>"
             + mosaic() + how + before_after() + hook_sign(towns) + "</header>")
 
 
@@ -2221,11 +2221,11 @@ def photo_readiness():
     passed the phone-photo test and been approved (see photo.load_enabled_model)."""
     if PHOTO_MODEL is None:
         return (f'<div class="cov"><span class="chip chip-off">{icon("camera")}Photo suggestions: off</span>'
-                "<p>DropDay won't guess from a picture right now. A photo adds a row that "
+                "<p>OneTrip won't guess from a picture right now. A photo adds a row that "
                 "<strong>you label yourself</strong>. It's read on this "
                 "computer and deleted right away.</p></div>")
     return (f'<div class="cov"><span class="chip chip-ask">{icon("camera")}Photo suggestions: on, still in testing</span>'
-            "<p>One item per photo. DropDay suggests what it is and <strong>you confirm it</strong>. It hasn't been "
+            "<p>One item per photo. OneTrip suggests what it is and <strong>you confirm it</strong>. It hasn't been "
             "tested on phone photos yet, so check each suggestion. The photo is read on this computer and deleted "
             "right away.</p></div>")
 
@@ -2250,7 +2250,7 @@ def busy_off(elem_id, go=""):
 
 gr.set_static_paths(paths=[ASSETS])  # the before/after pictures
 
-with gr.Blocks(title="DropDay", analytics_enabled=False) as demo:
+with gr.Blocks(title="OneTrip", analytics_enabled=False) as demo:
     rows_state = gr.State([])
     town_state = gr.State(CHESTERFIELD)
     quiet = {"show_progress": "hidden"}  # the buttons show their own working state (see JS)
@@ -2286,13 +2286,13 @@ with gr.Blocks(title="DropDay", analytics_enabled=False) as demo:
                 phone_timer = gr.Timer(2)
             else:
                 plain(value='<div class="phone-card"><p class="phone-h">' + icon("camera") + "Use your phone\u2019s "
-                            "camera</p><p>Start DropDay with <code>python app.py --phone</code>, and this shows a QR "
+                            "camera</p><p>Start OneTrip with <code>python app.py --phone</code>, and this shows a QR "
                             "code. Scan it with a phone on the same Wi-Fi, and each photo you take appears here.</p></div>",
                       elem_id="phone-link")
 
     with gr.Column(visible=False, elem_classes="step", elem_id="review") as step2:
         plain(value=step_heading(3, "Check each item",
-                                 "DropDay suggests what each one is. You confirm it before any rule is looked up."))
+                                 "OneTrip suggests what each one is. You confirm it before any rule is looked up."))
         review_html = plain(elem_id="review-line")
         status_md = gr.Markdown(elem_id="notice")
         groups, hints, dropdowns, radios, quicks, removes = [], [], [], [], [], []
@@ -2328,9 +2328,9 @@ with gr.Blocks(title="DropDay", analytics_enabled=False) as demo:
             switch_btn = gr.Button("Show the full plan", size="sm", visible=False)
         download_btn = gr.DownloadButton("Download trip checklist", visible=False, size="sm")
 
-    with gr.Accordion("How DropDay works, sources, and what still needs checking", open=False, elem_id="about"):
+    with gr.Accordion("How OneTrip works, sources, and what still needs checking", open=False, elem_id="about"):
         gr.Markdown(about_markdown())
-    plain(value='<p class="foot band"><strong>Check before you go.</strong>DropDay uses town and public facility addresses '
+    plain(value='<p class="foot band"><strong>Check before you go.</strong>OneTrip uses town and public facility addresses '
                 "only and never asks for your home address. Rules and hours can change, so check the official sources "
                 "before you go. Built for Arbiter Hacks V1 with Python, scikit-learn and Gradio.</p>")
 
@@ -2403,13 +2403,13 @@ with gr.Blocks(title="DropDay", analytics_enabled=False) as demo:
 if phone.ENABLED:
     with demo.route("Phone camera", "/phone", show_in_navbar=False):
         phone_code, phone_sent = gr.State(""), gr.State(0)
-        plain(value=f'<header class="phone-mast"><p class="mast-brand">{MARK}DropDay</p>'
+        plain(value=f'<header class="phone-mast"><p class="mast-brand">{MARK}OneTrip</p>'
                     "<h1>Send a photo to your computer</h1></header>")
         phone_msg = plain(elem_id="phone-msg")
         phone_cam = gr.Image(label="One item per photo", sources=["upload"], type="filepath", height=260,
                              elem_id="phone-cam", buttons=[], placeholder="Tap here, then choose Take Photo.")
         plain(value='<p class="phone-note">The photo goes straight to the computer that showed the QR code. '
-                    "DropDay reads it there and deletes it right away. You confirm every item on the computer.</p>")
+                    "OneTrip reads it there and deletes it right away. You confirm every item on the computer.</p>")
         demo.load(phone_page_load, None, [phone_code, phone_msg], **{"show_progress": "hidden"})
         phone_cam.input(send_phone_photo, [phone_cam, phone_code, phone_sent], [phone_msg, phone_cam, phone_sent],
                         show_progress="full", show_progress_on=[phone_cam])

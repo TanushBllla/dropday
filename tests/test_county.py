@@ -260,7 +260,7 @@ class CountyTripTests(unittest.TestCase):
         html = plan("Tinton Falls", ["paint"], ["Oil-based"])
         self.assertIn("County-level drop-off trip: 1 stop", html)
         self.assertIn("County level only.", html)
-        self.assertIn("DropDay hasn't verified Tinton Falls Borough", html)
+        self.assertIn("OneTrip hasn't verified Tinton Falls Borough", html)
         self.assertIn("using the county program's official pages (county level only)", html)
         self.assertNotIn("using verified local rules", html)
         self.assertNotIn("Compare towns", html)
@@ -294,7 +294,7 @@ class CountyTripTests(unittest.TestCase):
 
     def test_holiday_without_posted_hours_is_never_confirmed(self):
         html = plan("Toms River", ["motor_oil"], [], "2027-01-01")                  # Ocean: holiday hours not read
-        self.assertIn("DropDay doesn't have holiday hours for this day", html)
+        self.assertIn("OneTrip doesn't have holiday hours for this day", html)
         self.assertNotIn("no published closure that day", html)
 
     def test_empty_spray_can_only_where_the_page_says_so(self):

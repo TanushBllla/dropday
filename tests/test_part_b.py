@@ -38,8 +38,8 @@ class PartBSummaryTest(unittest.TestCase):
         self.assertEqual((got["Official pages"]["people"], got["Official pages"]["places"]), (2, 4))
         self.assertEqual(got["Official pages"]["timeouts"], 1)
         self.assertEqual(got["Official pages"]["median"], 450)
-        self.assertEqual((got["DropDay"]["places"], got["DropDay"]["time_ok"], got["DropDay"]["timeouts"]), (5, 2, 0))
-        self.assertIn("| DropDay | 2 | 5 of 6 | 2 of 2 | 1:48 | 0 of 2 |", pb.table(summary))
+        self.assertEqual((got["OneTrip"]["places"], got["OneTrip"]["time_ok"], got["OneTrip"]["timeouts"]), (5, 2, 0))
+        self.assertIn("| OneTrip | 2 | 5 of 6 | 2 of 2 | 1:48 | 0 of 2 |", pb.table(summary))
 
     def test_no_rows_reports_nothing(self):
         self.assertEqual(pb.summarize([]), [])

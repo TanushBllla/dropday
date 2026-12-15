@@ -65,7 +65,7 @@ def county_confirmed(program, on):
 
 
 def county_waiting(program, on):
-    """A county whose official page DropDay read, but which isn't confirmed on `on`: no year-round site with hours
+    """A county whose official page OneTrip read, but which isn't confirmed on `on`: no year-round site with hours
     and no dated event still ahead (or no item list). The app shows its program, rules and sources with a plain
     "No upcoming dates posted yet", and never a date, time or place to go."""
     return bool(program and program["sources"]) and not county_confirmed(program, on)

@@ -1,4 +1,4 @@
-# DropDay New Jersey expansion: research and scope
+# OneTrip New Jersey expansion: research and scope
 
 _Research done 2026-11-09 (Burlington and Chesterfield facts last checked 2026-11-08). No app code was changed during the research; the build updates below came after._
 
@@ -39,7 +39,7 @@ next regular opening.
     passed, and no later date is published.
 - **Every county gets an official fallback today.** NJDEP bought Recycle Coach for the whole state,
   and all 21 county pages on dep.nj.gov load and embed it. NJDEP also lists each county's recycling
-  coordinator agency. DropDay can link to both, and mark the area "directory only", for any New
+  coordinator agency. OneTrip can link to both, and mark the area "directory only", for any New
   Jersey town it hasn't verified.
 - **Town-or-ZIP search is feasible** with the Census 2020 ZIP-area to municipality file. It must
   confirm the town:
@@ -58,12 +58,12 @@ next regular opening.
 | Official county and town pages | Read directly for Burlington, Middlesex (county site, 2026 schedule flyer, 2026 Recycling and Solid Waste Guide) and Mercer (MCIA), plus Old Bridge Township. The rest of the 21 counties got a reachability check only (section 4) |
 | Census 2020 relationship file [`tab20_zcta520_cousub20_natl.txt`](https://www2.census.gov/geo/docs/maps-data/data/rel2020/zcta520/) | Downloaded, then filtered to New Jersey (state code 34) |
 
-The Recycle Coach widget is a script-driven commercial app. **DropDay should link to it, not
+The Recycle Coach widget is a script-driven commercial app. **OneTrip should link to it, not
 scrape it.** Using its data directly would need permission from NJDEP or Recycle Coach.
 
 ## 2. Verified coverage
 
-### 2a. Burlington County / Chesterfield (already in DropDay, checked 2026-11-08)
+### 2a. Burlington County / Chesterfield (already in OneTrip, checked 2026-11-08)
 
 | Stop | Schedule type | Hours (as published) | Accepted (relevant items) | Who can use it | ID / fees | Prep | Source |
 |---|---|---|---|---|---|---|---|
@@ -84,7 +84,7 @@ scrape it.** Using its data directly would need permission from NJDEP or Recycle
 
 | Stop | Schedule type | Published dates | Accepted | Who can use it | Status for a Dec 2026 demo |
 |---|---|---|---|---|---|
-| MCIA hazardous-waste and e-waste day: Dempster Fire Training School, 350 Lawrence Station Rd, Lawrence Twp 08648 | One-day events | Mar 21, Jun 13, Sep 26, 2026, 8am–2pm. **All past** | HHW (motor oil, antifreeze, oil-based paint, thinner, pesticides, car batteries, propane, CFLs and more) and electronics (computers, TVs, printers and more) | "Mercer County residents only. ID required" | **No upcoming county date published.** DropDay must show "next date not published", never Sep 26. On Nov 9, MCIA's own homepage still lists the September event under "Upcoming Events". |
+| MCIA hazardous-waste and e-waste day: Dempster Fire Training School, 350 Lawrence Station Rd, Lawrence Twp 08648 | One-day events | Mar 21, Jun 13, Sep 26, 2026, 8am–2pm. **All past** | HHW (motor oil, antifreeze, oil-based paint, thinner, pesticides, car batteries, propane, CFLs and more) and electronics (computers, TVs, printers and more) | "Mercer County residents only. ID required" | **No upcoming county date published.** OneTrip must show "next date not published", never Sep 26. On Nov 9, MCIA's own homepage still lists the September event under "Upcoming Events". |
 
 Source: [MCIA Special Events](https://mcianj.org/index.asp?SEC=A0ED2747-BDCB-4462-AC34-D0297A6D7C63) (the schedule is an image on the page).
 
@@ -124,7 +124,7 @@ Every county has the statewide fallback: NJDEP's Recycle Coach county page (HTTP
 embedded, checked 2026-11-09) and the coordinator agency from NJDEP's October 2026 list. The
 county page column shows what I could confirm about each county's own hazardous-waste page.
 
-| County | Coordinator agency (NJDEP list) | NJDEP Recycle Coach page | County HHW page check (2026-11-09) | DropDay tier at demo time |
+| County | Coordinator agency (NJDEP list) | NJDEP Recycle Coach page | County HHW page check (2026-11-09) | OneTrip tier at demo time |
 |---|---|---|---|---|
 | Atlantic | Atlantic County Utilities Authority | [atlantic](https://dep.nj.gov/dshw/rhwm/recycle-coach/atlantic/) ✓ | acua.com/hhw: reachable, not parsed | Directory only |
 | Bergen | Bergen County Utilities Authority | [bergen](https://dep.nj.gov/dshw/rhwm/recycle-coach/bergen/) ✓ | 2026 HHW PDF linked from bcua.org: reachable, not parsed | Directory only |
@@ -175,8 +175,8 @@ official county pages, so none appear above as facts.
    - days whose hours or holiday status are unknown: shown as "regular hours; holiday hours not
      published" and not counted as confirmed on a holiday such as Thanksgiving
    - appointment-only stops as walk-ins
-   - drive times, which DropDay doesn't have
-5. **Directory-only areas:** show a clear "DropDay hasn't verified this county yet" panel, with the
+   - drive times, which OneTrip doesn't have
+5. **Directory-only areas:** show a clear "OneTrip hasn't verified this county yet" panel, with the
    NJDEP Recycle Coach county link, the coordinator agency, and the official county page if confirmed.
    No stops are shown.
 6. **Each stop card shows:**
@@ -242,7 +242,7 @@ Nov 15, the same run must show that event as past.
    move to "check first" because Old Bridge only lists cloth bags. "Same list, different town,
    different trip, every fact linked to the town's own page."
 4. **1:30–1:55 Honesty.** Type 08648 (Lawrence, Mercer): "Mercer's events this year have passed, so
-   DropDay sends you to the official directory instead of showing an old date." Then 08060: it asks which town.
+   OneTrip sends you to the official directory instead of showing an old date." Then 08060: it asks which town.
 5. **1:55–2:30 Under the hood.** The ML evaluation (existing numbers); the schedule tests (2nd-Saturday
    dates match Old Bridge's published list); past events are never shown.
 6. **2:30–3:00 Impact plan.** The timed volunteer comparison below.
@@ -287,7 +287,7 @@ Extends Part B of [VOLUNTEER-PROTOCOL.md](../VOLUNTEER-PROTOCOL.md).
 - **Methods, counterbalanced:**
   - **A.** Official pages only: county and town pages linked above.
   - **B.** NJDEP Recycle Coach for that county.
-  - **C.** DropDay.
+  - **C.** OneTrip.
   - Each volunteer does two methods on different towns.
 - **Measures:**
   - time to a final written plan (stop at 10 minutes)
@@ -302,7 +302,7 @@ Extends Part B of [VOLUNTEER-PROTOCOL.md](../VOLUNTEER-PROTOCOL.md).
   |---|---|---|---|---|---|
   | Official pages | | | | | |
   | Recycle Coach | | | | | |
-  | DropDay | | | | | |
+  | OneTrip | | | | | |
 
 **Rubric fit:**
 - **Impact (35):** the measured comparison above, run on real towns.

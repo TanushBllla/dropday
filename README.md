@@ -1,9 +1,9 @@
-# DropDay
+# OneTrip
 
-DropDay turns a messy list of household items into one verified drop-off trip in New Jersey.
+OneTrip turns a messy list of household items into one verified drop-off trip in New Jersey.
 You enter a town or ZIP code (never a street address) and type items in your own words
 ("a dead Chromebook"). A small machine-learning model suggests what each one is, and you confirm
-or correct it. Then DropDay uses official township and county rules to group your items by facility.
+or correct it. Then OneTrip uses official township and county rules to group your items by facility.
 For each stop it shows the visit time, what to bring, eligibility, the address with a directions
 link, and its sources.
 
@@ -19,7 +19,7 @@ A town is never shown as verified unless its own rules file exists. County-level
 `county_plan.py` from `data/nj/county_hhw.json` with the same planner as the verified towns. An item
 reaches a county stop only when the county's page lists it as accepted at that site; items the page
 refuses, doesn't mention, or takes only at one-day events stay out of the trip. Monmouth, Ocean and
-Sussex haven't published holiday hours on the pages DropDay read, so a federal holiday shows "holiday
+Sussex haven't published holiday hours on the pages OneTrip read, so a federal holiday shows "holiday
 hours not published" instead of "open".
 
 The app opens in **light mode** (it adds `?__theme=light`); use `?__theme=dark` for dark mode.
@@ -43,7 +43,7 @@ in January 2027, when most post new schedules.
 
 > **Same pile of stuff. Two NJ towns. Two different plans.** On Sat, Dec 19, the example list is
 > 2 stops and 4 of 4 items placed in Chesterfield, and 2 stops but only 2 of 4 in Toms River, where
-> DropDay won't guess where plastic bags go. See [DEMO.md](DEMO.md).
+> OneTrip won't guess where plastic bags go. See [DEMO.md](DEMO.md).
 
 Built for Arbiter Hacks V1, Theme Track: Rethinking Waste.
 
@@ -52,7 +52,7 @@ split across two places with different rules and hours. The township drop-off si
 electronics, plastic bags and textiles. The county hazardous waste facility in Florence takes
 oil-based paint, motor oil and chemicals. When people can't quickly work out where something
 goes, it ends up in the trash or the wrong recycling cart. Plastic bags in a cart, for example,
-mean the cart isn't collected. DropDay's goal is to get more items to the right place in one
+mean the cart isn't collected. OneTrip's goal is to get more items to the right place in one
 trip. Success is measured by how often people pick the correct facility and a correct shared
 opening time, and how long that takes, compared with using the official pages alone.
 See [VOLUNTEER-PROTOCOL.md](VOLUNTEER-PROTOCOL.md). It has not been run yet.
@@ -80,7 +80,7 @@ You need **Python 3.10 or newer**. The `python3` that ships with macOS is 3.9, w
 2. Go to this folder:
 
    ```bash
-   cd ~/Documents/Codex/2026-10-31/gic-x20/outputs/DropDay
+   cd ~/Documents/Codex/2026-10-31/gic-x20/outputs/OneTrip
    ```
 
 3. Create a virtual environment (a private Python just for this project) and turn it on:
@@ -93,7 +93,7 @@ You need **Python 3.10 or newer**. The `python3` that ships with macOS is 3.9, w
    source .venv/bin/activate
    ```
 
-4. Install the two libraries DropDay uses:
+4. Install the two libraries OneTrip uses:
 
    ```bash
    pip install -r requirements.txt
@@ -129,21 +129,21 @@ The town box starts on **Chesterfield Township**.
    came in / half a can of paint", suggests each item, and sets the visit day to Old Bridge's next
    published paint day. Each item gets a tag: **Matched**, **Needs one detail**, **Needs clarification**
    or **Not covered yet**. The line above the rows counts how many are ready.
-2. Press **Make my trip plan** right away. DropDay says "Almost there" and lists what's missing.
+2. Press **Make my trip plan** right away. OneTrip says "Almost there" and lists what's missing.
    **Answer it** takes you to the row. Pick **Oil-based** and the plan appears.
 3. The green sign at the top shows the town, the day, the number of stops and how many items are
    placed. Each stop then shows the visit time, tick boxes for what to bring, the rules for that stop,
    the address with directions, and its official sources (folded until you open them).
 4. Press **Compare with Old Bridge Township** under the plan. The same items and answers are shown
    under both towns' rules, side by side. **Show Old Bridge Township's full plan** switches town.
-5. In step 3, type `bags` in **Add another item** and press Enter. DropDay doesn't guess: it shows
+5. In step 3, type `bags` in **Add another item** and press Enter. OneTrip doesn't guess: it shows
    one-tap buttons ("Plastic bags" / "Cardboard or paper"), because those go to different places.
    **Remove this item** takes a row off. The plan updates after either change.
 6. **Download trip checklist** saves a plain-text version for the drop-off site.
 7. Change the **Visit day** in step 4 (for example a normal Saturday, then a Saturday when the
    township site has a published closure). Same items, two days, two different plans.
 8. In the town box, start typing a town and pick it from the list, or type a ZIP code and press Enter.
-   Try **08060** (a ZIP split across towns) or **Lawrence** (two towns share the name) to see DropDay
+   Try **08060** (a ZIP split across towns) or **Lawrence** (two towns share the name) to see OneTrip
    ask which one you mean, and **08648** for a *Directory only* town.
 
 You can also skip typing: press **Pick items from a list instead** and choose each item yourself.
@@ -227,7 +227,7 @@ The item list also has **Aerosol or spray can** (added 2026-11-09 from official 
 can't suggest it yet, because it has no training phrases for it, but anyone can pick it from the list,
 and a spray-can photo offers it.
 
-**When DropDay asks instead of guessing,** it leaves the answer blank and shows **one-tap
+**When OneTrip asks instead of guessing,** it leaves the answer blank and shows **one-tap
 buttons** with the likely answers:
 
 - **Low score:** the top score is below 0.4.
@@ -245,7 +245,7 @@ The cutoffs came from validation on the training data, never from a test set. Th
 
 **Finding the town.** `places.py` matches a town name ("old bridge", "Chesterfield Twp") or a
 5-digit ZIP code. A ZIP picks one town only when that town holds at least 95% of the ZIP area's land;
-otherwise DropDay lists the towns (largest share first) and asks. Repeated names like "Lawrence" ask
+otherwise OneTrip lists the towns (largest share first) and asks. Repeated names like "Lawrence" ask
 for the county. The app always shows which town it picked.
 
 **The rules.** After you confirm an item, `rules.py` looks it up in the chosen town's rules file. Each rule
@@ -253,13 +253,13 @@ is one of four kinds:
 
 - `facility`: add it to a stop.
 - `home`: no trip needed, for example alkaline batteries in the trash or cardboard in the curbside cart.
-- `verify`: the official sources are unclear, so DropDay tells you who to call.
-- `none`: not supported, so DropDay shows the county recycling contact.
+- `verify`: the official sources are unclear, so OneTrip tells you who to call.
+- `none`: not supported, so OneTrip shows the county recycling contact.
 
-**Opening windows.** For two or more stops, DropDay intersects their regular weekly hours.
+**Opening windows.** For two or more stops, OneTrip intersects their regular weekly hours.
 If the stops never overlap, it says so and lists each stop's hours separately.
 
-**Visit days and dated events.** With a visit day picked, DropDay checks each stop's published hours,
+**Visit days and dated events.** With a visit day picked, OneTrip checks each stop's published hours,
 closures and holidays, plus dated rules: one-day county events (Middlesex's Nov 15 drop-off day) and
 items taken only on set days (Old Bridge paint on the 2nd Saturday). When an item has more than one
 verified place, it picks the combination with the fewest stops open that day. Past events and
@@ -268,7 +268,7 @@ holidays with no published hours are never shown as confirmed.
 ## Shipped model: v8 (since 2026-11-21)
 
 The app now uses **v8**: the same TF-IDF features plus small pretrained word embeddings
-(potion-base-8M, MIT license, about 30 MB, downloaded on first run), trained on DropDay's 441 phrases and
+(potion-base-8M, MIT license, about 30 MB, downloaded on first run), trained on OneTrip's 441 phrases and
 1,809 labeled item names from Toronto's public Waste Wizard list. It asks more often: look-alike items
 (a battery vs. the device it came from), lines naming several items, and spray cans that don't say what's
 inside all get one-tap choices.
@@ -286,7 +286,7 @@ inside all get one-tap choices.
   asked about are now wrong pre-fills: "used AAAs from the game controllers" → electronics,
   "a pill bottle full of hearing aid cells" → not supported, "a wheelbarrow of hydrangea cuttings" → not supported.
 
-It shipped because it's far better on wording that DropDay's author didn't write, which is what real
+It shipped because it's far better on wording that OneTrip's author didn't write, which is what real
 users type, and because the user still confirms every item before any rule is applied.
 Details: [results/v8_report.md](results/v8_report.md). To go back to v3, copy
 `baseline/v3-2026-11-09/model_config.json` over `model_config.json`.
@@ -334,12 +334,12 @@ often on two older sets, so the gate kept v3. See [results/v6_report.md](results
 
 **What this does and doesn't prove.** It shows the model beats keyword matching on the same
 phrases, and that the app asks instead of guessing when words are ambiguous. It doesn't show
-how DropDay does with real people's wording (one author wrote every phrase), or anything about
+how OneTrip does with real people's wording (one author wrote every phrase), or anything about
 real-world waste. The volunteer protocol is the next step for both.
 
 ## Photos (optional, still in testing)
 
-**What it does.** In step 2, under **Or snap a photo (optional)**, each photo adds one item row. DropDay
+**What it does.** In step 2, under **Or snap a photo (optional)**, each photo adds one item row. OneTrip
 suggests what the item is, and you confirm or change it. Typing your items works just as well.
 - Seven kinds of item: laptop, plastic bags, cardboard or paper, paint, battery, spray can, clothes or shoes.
 - You answer what a photo can't show: paint type, battery type, or whether a spray can is empty. A spray can
@@ -386,36 +386,36 @@ Town lookup and the statewide fallback (checked **2026-11-09**):
 Flagged in the app and in `data/rules.json`:
 
 - **Latex paint (updated 2026-11-09).** On a re-read, the county PDF lists latex paint under
-  "acceptable items", and says nearly empty cans can be dried and trashed. DropDay now routes latex
+  "acceptable items", and says nearly empty cans can be dried and trashed. OneTrip now routes latex
   paint to the county facility and mentions the drying option.
 - **Aerosol cans that aren't empty.** The county says empty cans go in the trash and that its recycling
-  program doesn't take aerosol cans. Its hazardous waste list doesn't name them, so DropDay says to call 609-499-5200.
-- **County holidays.** The county page's Monday-holiday list is labeled 2024, so DropDay shows regular hours only.
-- **Township closures.** The brochure prints "Closed May 23 & 24" with no year. DropDay repeats it as printed.
+  program doesn't take aerosol cans. Its hazardous waste list doesn't name them, so OneTrip says to call 609-499-5200.
+- **County holidays.** The county page's Monday-holiday list is labeled 2024, so OneTrip shows regular hours only.
+- **Township closures.** The brochure prints "Closed May 23 & 24" with no year. OneTrip repeats it as printed.
 - **County PDF date.** The acceptable-items PDF file is named 2023, but its address and hours match the current page.
 
 Flagged in `data/rules_old_bridge.json`:
 
 - **Holiday hours.** Old Bridge publishes no holiday closures, and Middlesex says paint sites may close
-  on holidays and some holiday weekends. DropDay shows that warning on the stop.
+  on holidays and some holiday weekends. OneTrip shows that warning on the stop.
 - **Plastic bags.** No verified drop-off in Old Bridge, so they go to *Needs checking* with the town's phone number.
 - **Empty aerosol cans.** The county's hazardous waste day doesn't take empty containers, and the guide doesn't
   say where empty aerosol cans go, so they go to *Needs checking*.
 - **Brush and leaves (updated 2026-11-09).** Old Bridge has no residential drop-off. Leaves go curbside in paper
-  bags in season, and brush is picked up by appointment, so DropDay marks it as no trip needed.
+  bags in season, and brush is picked up by appointment, so OneTrip marks it as no trip needed.
 - **Paint days for other towns.** Middlesex doesn't say outright whether other towns' residents may use
-  Old Bridge's paint days, so DropDay only plans Old Bridge residents' trips there.
+  Old Bridge's paint days, so OneTrip only plans Old Bridge residents' trips there.
 
 ## Burlington County towns (added 2026-12-14)
 
-Burlington County prints a 2026-27 recycling brochure for every town. DropDay downloaded all 39
+Burlington County prints a 2026-27 recycling brochure for every town. OneTrip downloaded all 39
 (besides Chesterfield's) from the county's Document Center. Ten agents read them: five extracted
 each town's drop-off site (address, hours, accepted items, who may use it), and five separate
 checkers re-read every PDF page and fixed or removed anything they couldn't confirm. Checkers made
 about 20 corrections, for example a phone number that belonged to a different box, "closed Sunday"
 claims the brochure doesn't make, and electronics notes that didn't say what they were taken to say.
 
-Where the printed text isn't safe to plan from, DropDay doesn't plan from it (`dropday_decisions` in
+Where the printed text isn't safe to plan from, OneTrip doesn't plan from it (`dropday_decisions` in
 `data/burlington/towns.json`):
 - **Item-only hours:** Pemberton Borough and Pemberton Township are open 24/7 for paper and cans, but
   electronics (and in Pemberton Township, brush) are only taken in staffed hours, so those items get a
@@ -443,12 +443,12 @@ looked for newer ones (they found a newer 2026 hours sheet for Barnegat, dropped
 that only a 2023 PDF supported, and added a missed Jackson closure). A town stop replaces the county
 center for an item only when the town lists it there with a street address and weekly hours.
 
-DropDay's own calls (`dropday_decisions` in `data/ocean/towns.json`): Seaside Park's seasonal hours and
+OneTrip's own calls (`dropday_decisions` in `data/ocean/towns.json`): Seaside Park's seasonal hours and
 2025 closure list aren't planned; Sunday hours in Tuckerton and Point Pleasant are seasonal and left out;
 Lacey's short Dec 24 hours count as closed; South Toms River (no street address), Ship Bottom (by
 appointment), Lakehurst (2nd and 4th Saturdays) and Ocean Township (no hours) use the county centers.
 Bay Head's website blocked automated reading, so its trips use the county centers too. County sources
-disagree on a few things, and DropDay says so instead of picking: holiday closures (listed without years),
+disagree on a few things, and OneTrip says so instead of picking: holiday closures (listed without years),
 the clothing bins' hours (it uses the narrower Mon-Sat 7:30 AM-7 PM), and alkaline batteries (trash is
 allowed, Staples also takes them). Chemicals go to "Needs checking": the county takes them only at
 events, and no 2027 dates are posted. Built by `scripts/build_ocean_rules.py`; tested in
@@ -459,7 +459,7 @@ events, and no 2027 dates are posted. Built by `scripts/build_ocean_rules.py`; t
 All 24 Sussex County towns are verified. Every Sussex County resident may use SCMUA's Solid Waste & Recycling
 Facility in Lafayette (Mon-Sat 7 AM-2 PM), and SCMUA's own pages say what it takes: laptops, TVs and
 other electronics, rechargeable and car batteries, motor oil, plastic bags, clothing, cardboard, brush and
-leaves. Its 2026 holiday page and 2027 holiday PDF give dated closures, so DropDay checks visit days
+leaves. Its 2026 holiday page and 2027 holiday PDF give dated closures, so OneTrip checks visit days
 against them. Oil-based paint, spray paint, full aerosols and chemicals are taken only at SCMUA's two
 household hazardous waste days (Saturday, June 5 and Saturday, November 6, 2027). Those are more than
 60 days away, so a plan today puts them under "Needs checking" with the date. Latex paint is dried and
@@ -469,7 +469,7 @@ Four agents read each town's own site and four checkers re-opened every source. 
 only where the town lists the item with an address and weekly hours: Hopatcong (electronics, brush and
 leaves), Newton (electronics, plastic bags, cardboard, car batteries) and Stanhope (brush and leaves, car
 batteries). Cardboard stays home in the 15 towns with curbside paper pickup; elsewhere it goes to SCMUA,
-or to Newton's center (Newton's curbside doesn't take cardboard). DropDay's own calls are in
+or to Newton's center (Newton's curbside doesn't take cardboard). OneTrip's own calls are in
 `dropday_decisions` in `data/sussex/towns.json`. For example, Hopatcong's Wednesday hours start at 9 AM
 because its pages disagree (8 or 9), and Byram's "daylight hours" center isn't planned. SCMUA's pages
 disagree on the car battery fee ($0.15 or $0.0625 per pound) and the motor oil limit, and the plan says
@@ -483,17 +483,17 @@ so. Built by `scripts/build_sussex_rules.py`; tested in `tests/test_sussex.py`.
 - Up to 8 items per plan. The tick boxes on a trip aren't saved: they clear when the plan is rebuilt.
 - The model has only seen synthetic phrases. Expect lower accuracy on real wording until volunteer phrases are added.
 - Dated events are entered for 2026 only (Middlesex's last county day is Nov 15; Old Bridge's last
-  paint day on file is Dec 12). After that, DropDay says it has no confirmed date. No drive times.
-- Census ZIP areas approximate postal ZIP codes, so DropDay always names the town it picked and lets you change it.
+  paint day on file is Dec 12). After that, OneTrip says it has no confirmed date. No drive times.
+- Census ZIP areas approximate postal ZIP codes, so OneTrip always names the town it picked and lets you change it.
 - County sites require residency (Burlington: proof of residency; Middlesex: county residents only).
-  DropDay tells you this but can't check it.
+  OneTrip tells you this but can't check it.
 - Rules can change. Re-check the sources before a demo and update `last_checked` in the rules files.
   The trip summary shows that date and warns once it's more than 90 days old.
 - English only.
 
 ## Privacy
 
-DropDay never asks for or stores a home address: only a town name or ZIP code. It only shows public facility addresses.
+OneTrip never asks for or stores a home address: only a town name or ZIP code. It only shows public facility addresses.
 It runs on your computer, keeps no history, and has Gradio's usage analytics turned off.
 The page does load its two fonts (Public Sans and Overpass) from Google Fonts. Without internet it
 falls back to the computer's own fonts and everything still works.

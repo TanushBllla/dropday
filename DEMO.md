@@ -1,4 +1,4 @@
-# DropDay demo script (2–3 minutes)
+# OneTrip demo script (2–3 minutes)
 
 > **Same pile of stuff. Two NJ towns. Two different plans.**
 
@@ -31,11 +31,11 @@ Planned with the app's own planner on **2026-12-15** (simulated), for the same f
 - **Toms River:** the Chromebook goes to the Toms River Township Recycling Convenience Center. The
   paint goes to the Ocean County Northern Recycling Center in Lakewood. The bags go to "Needs
   checking": Ocean County says plastic bags aren't accepted in curbside recycling, and its centers
-  don't list them. DropDay names the stores the county points to (Stop & Shop) and the township's
+  don't list them. OneTrip names the stores the county points to (Stop & Shop) and the township's
   phone number instead of making up a drop-off.
 
 The "items placed" line sits right under the stop count. So Toms River's "2 stops" reads together
-with "2 of 4 items placed". It places fewer items because DropDay **won't guess**, not because the
+with "2 of 4 items placed". It places fewer items because OneTrip **won't guess**, not because the
 trip is easier.
 
 ## Script
@@ -57,7 +57,7 @@ trip is easier.
    dead Chromebook is a laptop."
 
 **0:40–1:00 One clarification.**
-- On **"bags"**: "This could be plastic or paper, and they go to different places, so DropDay asks
+- On **"bags"**: "This could be plastic or paper, and they go to different places, so OneTrip asks
   instead of guessing." Tap **Plastic bags**.
 - On the paint, pick **Oil-based**.
   Answer these *after* suggesting, because pressing Suggest items again starts the list over.
@@ -74,28 +74,28 @@ Enter. Change nothing else: the items, your answers and the visit day carry over
 updates by itself.
 - "**Toms River: also 2 stops, but only 2 of 4 items placed.** The Chromebook goes to the township's
   own center, and the paint goes to the county's center in Lakewood."
-- Scroll to **Needs checking**: "Ocean County's centers don't list plastic bags, so DropDay won't
+- Scroll to **Needs checking**: "Ocean County's centers don't list plastic bags, so OneTrip won't
   make up a drop-off. It tells you where the county says to take them, stores like Stop & Shop, and
   gives you the township's number."
 - Don't use the **Compare towns** button for this: it compares with Old Bridge, whose paint days
   ended Dec 12, so that side-by-side is weaker now.
 
 **2:00–2:15 How far it reaches.**
-"DropDay has verified trip planning for 93 New Jersey towns: every town in Ocean and Sussex counties,
+"OneTrip has verified trip planning for 93 New Jersey towns: every town in Ocean and Sussex counties,
 35 of Burlington's 40, and Old Bridge." Then type **08648** (Lawrence, Mercer County): "Towns I
 haven't verified never get guessed town stops or hours. Most get **Directory only**: the official
 links, plus the county's hazardous waste program. When the county hasn't posted 2027 dates, it says
 so." Optionally type **Tinton Falls** (Monmouth County): "In some counties it can still plan the
 county's hazardous waste site from the county's own page. The paint gets a stop. The county says
-that site doesn't take the Chromebook, and the bags depend on town rules DropDay hasn't verified, so
+that site doesn't take the Chromebook, and the bags depend on town rules OneTrip hasn't verified, so
 they stay under Needs checking."
 
 **2:15–2:40 Under the hood (say it plainly).**
 - "The model only names the item, and you confirm it. Where it goes comes from a rules file per town,
   with sources and check dates."
 - "I tested it on 239 item names from Brisbane's public waste list that it never trained on. It was
-  right 95% of the time, mostly because it now spots things DropDay doesn't cover. My earlier model
-  got 58%. On the items DropDay does cover, it went from 86% to 94%."
+  right 95% of the time, mostly because it now spots things OneTrip doesn't cover. My earlier model
+  got 58%. On the items OneTrip does cover, it went from 86% to 94%."
 - "It failed two of the checks I set for myself before shipping it: one by a single item, and one
   because it fills in answers less often than the old model. I explain both in the README. It still
   hasn't been tested on real people's wording. That's the next test."
@@ -112,7 +112,7 @@ Fill this **only** from `python scripts/summarize_part_b.py` after real sessions
 | Method | People (n) | Correct destinations | Valid visit time | Median time | Timeouts (10 min) |
 |---|---|---|---|---|---|
 | Official pages | | | | | |
-| DropDay | | | | | |
+| OneTrip | | | | | |
 
 ## Before recording: checklist
 
@@ -136,7 +136,7 @@ them as the demo; the live app works for the Dec 19 plan above.
 **A third county (Sussex), about 15 seconds.** Switch the town to **Newton** with the same pile and
 Sat, Dec 19. Newton's own Recycling Center takes the Chromebook and both bag lines (1 stop, 3 of 4).
 The paint is under **Not possible on Sat, Dec 19**: Sussex County takes oil-based paint only at its
-hazardous waste days, and DropDay names the next one, **Sat, Jun 5, 2027**, more than two months
+hazardous waste days, and OneTrip names the next one, **Sat, Jun 5, 2027**, more than two months
 away. "It won't send you somewhere that isn't open."
 
 **Phone camera, if you want it.** Start the app with `python app.py --phone`. In step 2, click the
@@ -146,7 +146,7 @@ phone". Your phone and computer need to be on the same Wi-Fi.
 
 **Snap a photo instead of typing (about 20 seconds).** In step 2, under **Or snap a photo (optional)**,
 upload a phone photo of a paint can or a battery. It becomes a row named "Photo 1" with a suggestion, and
-DropDay still asks the paint or battery type.
+OneTrip still asks the paint or battery type.
 - **Say it plainly:** "Photos are optional. The photo model only suggests, I confirm it, and it hasn't been
   tested on phone photos yet, so the app says so right here." Point at the amber **still in testing** chip.
 - **Do say:** it's a pretrained image network plus a scikit-learn logistic regression, trained on about
@@ -155,5 +155,5 @@ DropDay still asks the paint or battery type.
   training photos. Try your photo in the app before recording, and if it guesses wrong, show yourself
   correcting it: that's the point of the confirm step.
 
-**Ambiguous ZIP:** **07860** spans eight towns (seven in Sussex, one in Warren), so DropDay asks which one. **Lawrence** asks
+**Ambiguous ZIP:** **07860** spans eight towns (seven in Sussex, one in Warren), so OneTrip asks which one. **Lawrence** asks
 for the county, because two NJ towns share the name.

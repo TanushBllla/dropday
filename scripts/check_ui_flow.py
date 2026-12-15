@@ -1,4 +1,4 @@
-"""Run DropDay's whole journey in headless Chrome and check that the page really responds.
+"""Run OneTrip's whole journey in headless Chrome and check that the page really responds.
 
 Usage (the app must be running on port 7860):
     python scripts/check_ui_flow.py OUT_DIR mobile|desktop light|dark [--reduced]
@@ -189,7 +189,7 @@ try:
     shot("2-review")
     no_sideways("review")
 
-    # Plan too early: DropDay asks, and the link takes the keyboard to the row.
+    # Plan too early: OneTrip asks, and the link takes the keyboard to the row.
     busy = js("(() => { const b = document.querySelector('#plan-btn'); b.click(); "
               "return b.getAttribute('aria-busy') + '/' + b.classList.contains('dd-busy'); })()")
     check("primary button shows a working state at once", busy == "true/true", busy)
@@ -324,7 +324,7 @@ try:
     wait("document.querySelector('#plan .needs-more')", "the plan waiting for a town")
     check("no plan is shown until the town is chosen", "Choose your town" in text_of("#plan"), text_of("#plan")[:80])
 
-    # A town DropDay hasn't verified: directory only, and it says so. Typed key by key into a box
+    # A town OneTrip hasn't verified: directory only, and it says so. Typed key by key into a box
     # that already shows text: the first key replaces the old text.
     js("document.querySelector('#town input').focus()")
     time.sleep(0.3)

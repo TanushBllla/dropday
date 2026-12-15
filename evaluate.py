@@ -1,4 +1,4 @@
-"""Reproducible evaluation of DropDay's item suggester.
+"""Reproducible evaluation of OneTrip's item suggester.
 
 Run:  python evaluate.py      (after python train.py)
 
@@ -159,7 +159,7 @@ def main():
     systems, policies, config = build_systems()
     train_texts, _ = ml.load_examples(ml.TRAIN_CSV)
     locks = locked_hashes()
-    lines = [f"# DropDay model evaluation ({date.today().isoformat()})", ""]
+    lines = [f"# OneTrip model evaluation ({date.today().isoformat()})", ""]
 
     labeled = {
         "holdout_v3.csv (fresh: authored, locked before v3 training)": ml.load_examples(DATA / "holdout_v3.csv"),

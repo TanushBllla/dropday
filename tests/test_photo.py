@@ -1,5 +1,5 @@
 """Photo path checks. The images here are generated shapes, made only to exercise the code: they say
-nothing about how well DropDay recognizes real photos, and no model trained here is kept."""
+nothing about how well OneTrip recognizes real photos, and no model trained here is kept."""
 import csv
 import random
 import shutil

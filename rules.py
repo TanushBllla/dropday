@@ -1,4 +1,4 @@
-"""DropDay's disposal rules: verified local facts, kept separate from the model.
+"""OneTrip's disposal rules: verified local facts, kept separate from the model.
 
 Every fact lives in a rules file (data/rules.json for Chesterfield, data/rules_old_bridge.json for
 Old Bridge) with a link to its official source and the date it was last checked. This module only
@@ -70,9 +70,9 @@ def visit_status(rules, facility_id, day):
         if not hours:
             return {"status": "closed", "reason": f"not open on {DAY_NAMES[day.weekday()]}s", "hours": []}
         open_reason = ("regular hours, no published closure that day" if facility.get("closures_checked", True)
-                       else "regular hours; DropDay hasn't checked this site's holiday closures")
+                       else "regular hours; OneTrip hasn't checked this site's holiday closures")
     if iso in holidays:
-        return {"status": "uncertain", "reason": f"{holidays[iso]}: DropDay doesn't have holiday hours for this day",
+        return {"status": "uncertain", "reason": f"{holidays[iso]}: OneTrip doesn't have holiday hours for this day",
                 "hours": hours}
     return {"status": "open", "reason": open_reason, "hours": hours}
 
@@ -117,10 +117,10 @@ def build_plan(rules, confirmed, day=None, today=None):
       stops: facilities to visit, each with the items to bring (and, with a day, its status)
       not_this_day: with a day, items whose stops are closed then, with the next confirmed opening
       home: items that need no trip (trash or curbside cart)
-      check_first: items DropDay won't route (unverified, unsupported, or no upcoming date)
+      check_first: items OneTrip won't route (unverified, unsupported, or no upcoming date)
       shared_windows: without a day, weekly times when every regular-hours stop is open
       day_windows: with a day, times that day when every stop is open (None if one stop)
-    With a day, each item may use its main stop or a listed alternative; DropDay picks the
+    With a day, each item may use its main stop or a listed alternative; OneTrip picks the
     combination with the fewest stops open that day.
     """
     today = today or date.today()
@@ -166,7 +166,7 @@ def _plan_any_day(rules, plan, facility_lines, today):
                 when = date.fromisoformat(later[0]).strftime("%A, %B %-d, %Y")
                 note = f"The next {facility['name']} is {when}, more than 60 days away. Check back closer to the date."
             else:
-                note = f"DropDay found no upcoming date for the {facility['name']}."
+                note = f"OneTrip found no upcoming date for the {facility['name']}."
             plan["check_first"].append({**line, "type": "verify", "why": f"{line['why']} {note}"})
             continue
         stops.setdefault(chosen["facility"], []).append(chosen)

@@ -244,7 +244,7 @@ class AppFlowTests(PinnedToday):
         self.assertIn("Open at the same time (regular hours): Tue 7:30 AM-3:00 PM", text)
         dated = app.checklist_file(texts, CH, "2026-11-28", *items("laptop", "paint"), *items(None, "Oil-based"))
         dated_text = app.Path(dated["value"]).read_text(encoding="utf-8")
-        self.assertIn("DropDay trip checklist: Chesterfield Township for Sat, Nov 28", dated_text)
+        self.assertIn("OneTrip trip checklist: Chesterfield Township for Sat, Nov 28", dated_text)
         self.assertIn("NOT POSSIBLE ON SAT, NOV 28", dated_text)
 
     def test_same_pile_two_towns_two_plans(self):
@@ -468,7 +468,7 @@ class PolishedJourneyTests(PinnedToday):
         self.assertIn("2 of 4 items placed", ob)
         self.assertIn("Needs checking", ob)
         self.assertIn("Sat, Dec 12", html)
-        # Never for a town DropDay hasn't verified, and never before every item is confirmed.
+        # Never for a town OneTrip hasn't verified, and never before every item is confirmed.
         self.assertEqual(app.compare_towns(texts, "3402139510", "2026-12-12", *args), "")
         self.assertEqual(app.compare_towns(texts, CH, "2026-12-12", *self.answers(["laptop", None, "paint"])), "")
 

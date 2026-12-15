@@ -1,4 +1,4 @@
-"""Drive headless Chrome over --remote-debugging-pipe (stdlib only) to check DropDay's motion and focus.
+"""Drive headless Chrome over --remote-debugging-pipe (stdlib only) to check OneTrip's motion and focus.
 
 Usage: python scripts/check_ui_motion.py OUT_DIR light|dark [--reduced]   (app must be running on port 7860)
 Prints a JSON report; saves screenshots into OUT_DIR.

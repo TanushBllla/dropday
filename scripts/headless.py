@@ -1,4 +1,4 @@
-"""A very small headless-Chrome driver (standard library only) for DropDay's page scripts.
+"""A very small headless-Chrome driver (standard library only) for OneTrip's page scripts.
 
 It talks to Chrome over --remote-debugging-pipe, so no port is opened and nothing is installed.
 Needs Google Chrome in /Applications.

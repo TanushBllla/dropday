@@ -1,4 +1,4 @@
-"""The before/after slider on DropDay's front page: one pile thrown out together, then the same pile sorted for a trip.
+"""The before/after slider on OneTrip's front page: one pile thrown out together, then the same pile sorted for a trip.
 
 The two pictures (assets/before.jpg, assets/after.jpg) are AI-generated illustrations made for this project in
 Figma, not photos of a real place. They show the app's own example pile (a Chromebook, plastic bags, half a can of

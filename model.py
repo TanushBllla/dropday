@@ -1,4 +1,4 @@
-"""DropDay's item suggester: a TF-IDF + logistic regression text classifier.
+"""OneTrip's item suggester: a TF-IDF + logistic regression text classifier.
 
 The model only suggests WHAT an item is ("a dead Chromebook" -> laptop).
 It never decides where an item goes. The user confirms the suggestion first,
@@ -38,7 +38,7 @@ CANDIDATES = {
 # The original pre-selection rule: pre-fill the dropdown when the top score is at least 0.5.
 V1_POLICY = {"min_score": 0.5, "min_margin": 0.0, "ambiguous_terms": False}
 
-# Words that name two different things DropDay handles differently. When a line is only
+# Words that name two different things OneTrip handles differently. When a line is only
 # this word (plus filler or words that don't settle it), the app always asks.
 AMBIGUOUS_TERMS = {
     "bag": {"choices": ["plastic_bags", "cardboard_paper"],

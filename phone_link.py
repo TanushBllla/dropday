@@ -1,6 +1,6 @@
 """Phone camera link: the computer shows a QR code, the phone opens a small page and sends photos back.
 
-Only on when DropDay is started with `python app.py --phone` (or DROPDAY_PHONE=1). Then the app asks Gradio for a
+Only on when OneTrip is started with `python app.py --phone` (or ONETRIP_PHONE=1). Then the app asks Gradio for a
 temporary public link (https://...gradio.live, 72 hours, only while the app runs), so a phone on any network can
 reach it. If Gradio can't make one, it falls back to the home network: the phone must be on the same Wi-Fi. Each computer page gets its own random pairing code;
 a photo sent with that code waits here, in memory, until that page picks it up (about two seconds), and is
@@ -13,7 +13,7 @@ import sys
 import threading
 import time
 
-ENABLED = "--phone" in sys.argv or os.environ.get("DROPDAY_PHONE") == "1"
+ENABLED = "--phone" in sys.argv or (os.environ.get("ONETRIP_PHONE") or os.environ.get("DROPDAY_PHONE")) == "1"
 TTL = 30 * 60  # seconds a pairing code stays valid
 MAX_WAITING = 12  # photos waiting for one computer page
 MAX_SIDE = 1024  # photos are shrunk before they wait

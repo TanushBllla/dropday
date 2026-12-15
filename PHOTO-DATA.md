@@ -1,4 +1,4 @@
-# DropDay photo suggestions: status and how to collect photos
+# OneTrip photo suggestions: status and how to collect photos
 
 ## Status (2026-11-09)
 
@@ -105,7 +105,7 @@ Each row in the manifest needs a `permission` and a `permission_note`. Rows with
 | `consented` | Someone else took it and agreed | `P05 agreed verbally on 2026-11-14 to use for training; items only` |
 | `cc0`, `public_domain`, `cc_by`, `cc_by_sa` | Openly licensed images | `CC BY 4.0, Jane Doe, https://commons.wikimedia.org/wiki/File:...` |
 
-**What to say when asking someone:** "Can I use your photos of these items to train DropDay's photo
+**What to say when asking someone:** "Can I use your photos of these items to train OneTrip's photo
 suggestions? Only the items, no people. They stay on my computer. You can say no, or ask me to delete
 them later." If they're under 18, follow your school's rules.
 
@@ -165,7 +165,7 @@ network, fine-tuned on your photos, is usually much better with little data. It 
 The pilot in `experiments/photo/run_mobilenet_pilot.py` uses the published MobileNetV3 Small image
 features and trains a local classifier on top. It uses the same grouped split as the baseline.
 Install PyTorch and Torchvision in a separate environment or package directory for this experiment.
-Run the script from the DropDay folder with that environment available.
+Run the script from the OneTrip folder with that environment available.
 
 ## Demo hook, with photos
 

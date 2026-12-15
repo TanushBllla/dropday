@@ -1,4 +1,4 @@
-"""County-level trip planning for hazardous waste, in towns DropDay hasn't verified.
+"""County-level trip planning for hazardous waste, in towns OneTrip hasn't verified.
 
 A county qualifies when it is confirmed (places.county_confirmed) and at least one of its sites in
 data/nj/county_hhw.json has structured `regular_hours`. For a town in such a county, this module builds a
@@ -32,7 +32,7 @@ def keys_for(item, detail):
 
 
 def plannable(program, on):
-    """Whether DropDay can plan county-level trips for this county on the date `on`."""
+    """Whether OneTrip can plan county-level trips for this county on the date `on`."""
     return (pl.county_confirmed(program, on) and "facility" in program["kind"]
             and any(site.get("regular_hours") for site in program["sites"]))
 
@@ -40,11 +40,11 @@ def plannable(program, on):
 def _route(item, detail, program, county, site_ids, source_ids):
     """One item's route at county level. Never routes an item the county's page doesn't list as accepted."""
     if item == "not_supported":
-        return {"type": "none", "why": "DropDay doesn't have a rule for this item, so it won't guess.", "sources": []}
+        return {"type": "none", "why": "OneTrip doesn't have a rule for this item, so it won't guess.", "sources": []}
     keys = keys_for(item, detail)
     if not keys:
         return {"type": "verify", "sources": [],
-                "why": "This isn't a county hazardous waste item, so DropDay doesn't plan it at county level. "
+                "why": "This isn't a county hazardous waste item, so OneTrip doesn't plan it at county level. "
                        "Check your town's rules in Recycle Coach."}
     if item == "aerosol_can" and (detail or "").startswith("Spray paint") and "spray_paint" in program["accepts"]:
         keys = ["spray_paint"]                       # the county's list names spray paint itself
@@ -67,7 +67,7 @@ def _route(item, detail, program, county, site_ids, source_ids):
     elif all(v is False for v in said.values()):
         why = f"{who}'s page says not to bring this." + notes
     elif all(v is None for v in said.values()):
-        why = f"The {county} page DropDay read doesn't say whether this is accepted. Ask before you go." + notes
+        why = f"The {county} page OneTrip read doesn't say whether this is accepted. Ask before you go." + notes
     else:
         parts = [f"{names[k].lower()}: " + {True: "accepted", False: "not accepted", None: "not stated"}[v]
                  for k, v in said.items()]
@@ -99,7 +99,7 @@ def county_rules(geoid, base, on):
             "name": site["name"], "address": site["address"], "where": f"Run by {program['run_by']}",
             "regular_hours": site["regular_hours"], "phone": program.get("phone", ""), "sources": source_ids,
             "schedule_notes": notes, "closures": list(site.get("closures", [])),
-            # Without a published closure list from the county, DropDay can't call any day a confirmed opening.
+            # Without a published closure list from the county, OneTrip can't call any day a confirmed opening.
             "closures_checked": bool(site.get("closures")),
             "closed_after_monday_holiday": site.get("closed_after_monday_holiday", False),
             "eligibility_known": True, "eligibility": eligibility, "prep": []}

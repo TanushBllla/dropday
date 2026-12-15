@@ -1,6 +1,6 @@
 # Phone-photo request (batch 01)
 
-**What this is for.** A test of DropDay's photo suggestions on real phone photos, run before
+**What this is for.** A test of OneTrip's photo suggestions on real phone photos, run before
 suggestions are turned on. These photos are **not** used for training until after the test.
 
 **Who.**
@@ -38,7 +38,7 @@ suggestions are turned on. These photos are **not** used for training until afte
 | A24 | `A-other3` | a plastic water bottle | 1 |
 
 **Why these other items:**
-- A22–A24 are **out of scope**: DropDay's photo model doesn't cover them. The test checks that it
+- A22–A24 are **out of scope**: OneTrip's photo model doesn't cover them. The test checks that it
   asks instead of confidently picking one of the seven.
 - A water bottle is a deliberate look-alike for plastic bags.
 

@@ -12,7 +12,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-METHODS = {"official": "Official pages", "dropday": "DropDay"}
+METHODS = {"official": "Official pages", "dropday": "OneTrip"}
 
 
 def read_rows(paths):

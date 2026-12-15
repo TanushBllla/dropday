@@ -1,6 +1,6 @@
-# DropDay
+# OneTrip
 
-DropDay is a beginner-built project for Arbiter Hacks V1’s Rethinking Waste track. It turns a list of household items into a verified disposal trip plan for Chesterfield Township, NJ.
+OneTrip is a beginner-built project for Arbiter Hacks V1’s Rethinking Waste track. It turns a list of household items into a verified disposal trip plan for Chesterfield Township, NJ.
 
 - First build: read `BUILD-PROMPT.md` when asked to build the app. For later tasks, inspect the existing implementation and use `PROGRESS.md` if it exists.
 - Use Python, scikit-learn, and Gradio. Keep the implementation simple and explain how to run it on macOS.

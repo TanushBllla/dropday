@@ -139,7 +139,7 @@ def county_items(base_items):
     for k in ("Spray paint, not empty", "Something else, not empty", "Not sure"):
         a[k] = fac("scmua_hhw_day", "SCMUA lists aerosols as household hazardous waste. " + hhw, ["scmua_brochure_2027", "scmua_hhw"])
     items["not_supported"]["route"] = {"type": "none", "sources": ["scmua_recycling"],
-                                       "why": "DropDay doesn't have a verified rule for this item yet, so it won't guess."}
+                                       "why": "OneTrip doesn't have a verified rule for this item yet, so it won't guess."}
     return items
 
 
@@ -160,7 +160,7 @@ def build(town, base):
                                  + (f", or ask {name} public works at {contact}" if contact else "") + ".")
     rules["sources"] = {k: {"title": t, "url": u, "last_checked": CHECKED} for k, (t, u) in SOURCES.items()}
     facilities = copy.deepcopy(FACILITIES)
-    flags = [{"topic": "SCMUA", "detail": "Every Sussex County resident may use SCMUA's site in Lafayette, so DropDay plans with it "
+    flags = [{"topic": "SCMUA", "detail": "Every Sussex County resident may use SCMUA's site in Lafayette, so OneTrip plans with it "
               "for every town.", "source": "scmua_recycling"}]
     town_src = None
     if town.get("contact_source_url"):
@@ -186,7 +186,7 @@ def build(town, base):
             if ok is True and key not in stops:
                 stops[key] = fid
     for d in town.get("dropday_decisions") or []:
-        flags.append({"topic": "How DropDay reads this town's pages", "detail": d, "source": town_src or "scmua_in_your_town"})
+        flags.append({"topic": "How OneTrip reads this town's pages", "detail": d, "source": town_src or "scmua_in_your_town"})
     items = rules["items"]
     for item, (key, plain) in TOWN_ITEMS.items():
         if key in stops:

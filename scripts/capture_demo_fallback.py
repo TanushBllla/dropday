@@ -113,7 +113,7 @@ try:
     page.wait("document.querySelector('#review-line .review')", "the review line")
     expect("2 items still need an answer" in page.text("#review-line"),
            f"Expected two items to need an answer. The page shows: {page.text('#review-line')!r}.")
-    plan_for = f"Captured from the local DropDay app on {stamp}."
+    plan_for = f"Captured from the local OneTrip app on {stamp}."
     frame("1-clarification-bags-and-paint", "#row-2", "#row-3", plan_for)
 
     # One clarification and one detail, then the visit day.
@@ -133,7 +133,7 @@ try:
               "Chesterfield's plan")
     check_plan("Chesterfield Township")
     page.click("[...document.querySelectorAll('#plan .stop')][0].querySelector('details.fold:not([open]) summary')")
-    caption = f"Captured from the local DropDay app on {stamp}. Trip planned for {VISIT}, 2026."
+    caption = f"Captured from the local OneTrip app on {stamp}. Trip planned for {VISIT}, 2026."
     frame("2-chesterfield-dec12-2-stops-4-of-4-with-source", "#plan .sign", "#plan .stop", caption, below=0)  # Stop 2 starts right under Stop 1
     whole_page("full-chesterfield-dec12", caption)
 
@@ -162,7 +162,7 @@ try:
     frame("5-old-bridge-dec12-bags-need-checking", "#plan .check-first", "#plan .check-first", caption)
     whole_page("full-old-bridge-dec12", caption)
 
-    # A town DropDay hasn't verified.
+    # A town OneTrip hasn't verified.
     page.type_into("#town input", DIRECTORY_ZIP)
     time.sleep(0.4)
     page.enter()

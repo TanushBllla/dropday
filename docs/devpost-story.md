@@ -1,6 +1,6 @@
 ## Same pile of stuff. Two NJ towns. Two different plans.
 
-Take one pile: a dead Chromebook, the plastic bags your groceries came in, and half a can of oil-based paint, planned for the same Saturday. In **Chesterfield** (Burlington County) that's a 2-stop trip that places all 4 items: the township drop-off and the county hazardous waste facility. In **Toms River** (Ocean County) it's a different 2-stop trip with different places and hours, and the bags go to "Needs checking" because the county's centers don't list a plastic-bag drop-off. DropDay plans both from each town's official rules, and it says plainly when something can't be verified.
+Take one pile: a dead Chromebook, the plastic bags your groceries came in, and half a can of oil-based paint, planned for the same Saturday. In **Chesterfield** (Burlington County) that's a 2-stop trip that places all 4 items: the township drop-off and the county hazardous waste facility. In **Toms River** (Ocean County) it's a different 2-stop trip with different places and hours, and the bags go to "Needs checking" because the county's centers don't list a plastic-bag drop-off. OneTrip plans both from each town's official rules, and it says plainly when something can't be verified.
 
 ## Inspiration
 
@@ -9,16 +9,16 @@ The curbside cart is the easy part. Chesterfield recycled 1,035,750 pounds of pa
 - Oil-based paint, motor oil, chemicals and rechargeable batteries go to the county hazardous waste facility.
 - The two places have different hours, and the rules are spread across a printed brochure and several county pages.
 
-So these items end up in the trash or the wrong cart, and a cart with plastic bags in it isn't collected at all. DropDay turns a messy list into one verified trip.
+So these items end up in the trash or the wrong cart, and a cart with plastic bags in it isn't collected at all. OneTrip turns a messy list into one verified trip.
 
 ## How we'd measure success
 
-A timed test with volunteers: each person plans the same disposal trips twice, once with the official pages and once with DropDay. We compare how many pick the correct place for every item, how many pick a time when every stop is actually open, and how long it takes. The protocol and answer key are written; the sessions haven't been run yet.
+A timed test with volunteers: each person plans the same disposal trips twice, once with the official pages and once with OneTrip. We compare how many pick the correct place for every item, how many pick a time when every stop is actually open, and how long it takes. The protocol and answer key are written; the sessions haven't been run yet.
 
 ## What it does
 
-1. **Type your stuff in your own words**, one item per line, **or snap a photo** of each item (optional). Enter your New Jersey town or ZIP code, never a street address. If a ZIP covers several towns, DropDay asks which one.
-2. **Confirm what each item is.** A machine-learning model suggests the item. When it isn't sure, or a word could mean two things ("bags": plastic or paper?), it shows one-tap choices instead of guessing. Paint and batteries get a follow-up question, because the type changes where they go. A photo works the same way: it suggests one of seven kinds of item (laptop, plastic bags, cardboard or paper, paint, battery, spray can, clothes or shoes), and you confirm it. A spray can is never pre-filled, because a photo can't show what's inside or whether it's empty. Photos are read on the computer running DropDay and deleted right away.
+1. **Type your stuff in your own words**, one item per line, **or snap a photo** of each item (optional). Enter your New Jersey town or ZIP code, never a street address. If a ZIP covers several towns, OneTrip asks which one.
+2. **Confirm what each item is.** A machine-learning model suggests the item. When it isn't sure, or a word could mean two things ("bags": plastic or paper?), it shows one-tap choices instead of guessing. Paint and batteries get a follow-up question, because the type changes where they go. A photo works the same way: it suggests one of seven kinds of item (laptop, plastic bags, cardboard or paper, paint, battery, spray can, clothes or shoes), and you confirm it. A spray can is never pre-filled, because a photo can't show what's inside or whether it's empty. Photos are read on the computer running OneTrip and deleted right away.
 
    **Phone camera by QR code:** at a desk, click the QR icon in the photo box and scan it with your phone. Each photo you take on the phone shows up on the computer as a new item a second or two later, with its suggestion. Each computer page gets its own pairing code, which expires after 30 minutes, and photos wait only in memory until the page picks them up.
 3. **Get one trip from official rules:**
@@ -40,7 +40,7 @@ Anything it can't verify stays out of the trip, with a number to call. The summa
 - **County-level hazardous waste trips: 58 more towns** in Burlington and Monmouth counties. These cover only items the county's year-round site lists as accepted, and are labeled "County level only".
 - **All 21 NJ counties:** every other town sees its county's hazardous waste program from the county's own page.
   - Atlantic, Camden and Morris show their 2027 dates or appointment site.
-  - The 14 counties that haven't posted 2027 dates say "No upcoming dates posted yet. Check back in January." DropDay never guesses a date, time or place.
+  - The 14 counties that haven't posted 2027 dates say "No upcoming dates posted yet. Check back in January." OneTrip never guesses a date, time or place.
 - **Every NJ town** gets links to the official directory (NJDEP Recycle Coach and the county coordinator).
 
 ## How we built it
@@ -61,21 +61,21 @@ Anything it can't verify stays out of the trip, with a number to call. The summa
 - **Shipped despite two missed checks:** v8 missed two of my pre-set promotion checks narrowly. It got 46 of 49 covered Brisbane items right where the check needed 47, and on my own older phrase sets it asks more often. I shipped it anyway because it's far better on outside wording, and the user still confirms every item before any rule is applied.
 - **Earlier versions held back:** three models (v4–v6) were held back by promotion rules written before testing.
 - **Photos: promising, not yet tested on phone photos.** The photo model got 92.4% of 1,833 held-out photos right (balanced accuracy 89.0%). Those photos come from the same datasets as the training photos, so that number is optimistic. It hasn't been tested on real phone photos yet, and the app says so ("still in testing") next to the photo box. Paint (205 photos) and spray cans (489) are its thinnest categories.
-- **Not tested with real people yet.** The timed volunteer test (official pages vs. DropDay) is written but hasn't been run, so there are no user results to report.
+- **Not tested with real people yet.** The timed volunteer test (official pages vs. OneTrip) is written but hasn't been run, so there are no user results to report.
 
 ## Challenges
 
 - Making the app admit uncertainty without asking about everything.
-- Keeping every claim tied to an official source. For example, no official page says where an empty aerosol can goes in Old Bridge, so DropDay sends it to "Needs checking" instead of guessing.
-- County pages publish dates at different times. Most hadn't posted 2027 dates in December, so DropDay shows the program and says plainly that dates aren't posted yet.
+- Keeping every claim tied to an official source. For example, no official page says where an empty aerosol can goes in Old Bridge, so OneTrip sends it to "Needs checking" instead of guessing.
+- County pages publish dates at different times. Most hadn't posted 2027 dates in December, so OneTrip shows the program and says plainly that dates aren't posted yet.
 
 ## What we learned
 
-A trip planner is only as good as its sources. The most useful thing DropDay does is refuse to guess: it plans what's verified, and it says what isn't.
+A trip planner is only as good as its sources. The most useful thing OneTrip does is refuse to guess: it plans what's verified, and it says what isn't.
 
 ## What's next
 
-1. Run the timed trip-planning test with volunteers: official pages vs. DropDay.
+1. Run the timed trip-planning test with volunteers: official pages vs. OneTrip.
 2. Test the photo model on real phone photos (the test and pass rules are already written and locked), and collect more photos of paint cans and spray cans.
 3. Collect real people's phrases, keeping some people completely out of training.
 4. Verify more towns, starting with other Middlesex towns that share the county's programs.

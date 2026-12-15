@@ -1,13 +1,13 @@
 # Volunteer protocol
 
-Two small studies DropDay hasn't run yet. Both use blank templates in `volunteer/`.
+Two small studies OneTrip hasn't run yet. Both use blank templates in `volunteer/`.
 Don't fill in results until the sessions actually happen.
 
 **Printable kit:** `volunteer/session-kit.pdf` (8 pages: checklist, code sheet, Part A form, Part B tasks,
 official links, answer key, timing record, and CSV steps). Edit `volunteer/session-kit.html` and re-print if anything changes.
 
 - **Part A** collects real, anonymous descriptions so the model can learn from real wording, and be tested on people it never learned from.
-- **Part B** times how long it takes to plan a correct trip with DropDay vs. the official pages.
+- **Part B** times how long it takes to plan a correct trip with OneTrip vs. the official pages.
   This is the evidence for the 35-point "impact on the waste problem" criterion.
 
 ## Ground rules for both parts
@@ -37,7 +37,7 @@ official links, answer key, timing record, and CSV steps). Edit `volunteer/sessi
    | `participant_code` | P01 |
    | `split` | `train` or `holdout` (from step 1) |
    | `item_shown` | What you showed, for example "paper grocery bag" |
-   | `label` | The DropDay label for that item, for example `cardboard_paper`, decided from the item and not from their words |
+   | `label` | The OneTrip label for that item, for example `cardboard_paper`, decided from the item and not from their words |
    | `phrase` | Their exact words |
    | `date` | YYYY-MM-DD |
    | `notes` | Anything unusual. Leave it blank otherwise. |
@@ -81,7 +81,7 @@ official links, answer key, timing record, and CSV steps). Edit `volunteer/sessi
 
 These are text descriptions. They are separate from the photo dataset in [PHOTO-DATA.md](PHOTO-DATA.md), and the reference photos never go into photo training.
 
-## Part B: time correct trip planning (DropDay vs. official pages)
+## Part B: time correct trip planning (OneTrip vs. official pages)
 
 **Who:** 6–10 volunteers, ideally people who didn't take part in Part A.
 
@@ -92,10 +92,10 @@ These are text descriptions. They are separate from the photo dataset in [PHOTO-
 
 **Steps**
 
-1. Half the group does List A with the official pages, then List B with DropDay. The other half
-   does List A with DropDay, then List B with the official pages.
+1. Half the group does List A with the official pages, then List B with OneTrip. The other half
+   does List A with OneTrip, then List B with the official pages.
 2. **Official pages method:** give them only the source links from README.md.
-   **DropDay method:** give them the running app.
+   **OneTrip method:** give them the running app.
 3. Ask them to write down, for each item, where to take it, plus one day and time when every stop on their list is open.
 4. Time each attempt from "go" until they say "done". Stop at 10 minutes.
 5. Score with the answer key below. Record each attempt in `volunteer/timing_template.csv` (save a dated copy).
@@ -115,7 +115,7 @@ A correct shared time for both lists: Tue or Thu 7:30 AM–3:00 PM, or Sat 8:00 
 
 **What to report:** for each method, the median time, the total places right (out of 3 per person),
 and how many people got a correct shared time. Report what you measured and nothing more.
-This test shows whether DropDay helps people plan a correct trip. It doesn't show that anyone
+This test shows whether OneTrip helps people plan a correct trip. It doesn't show that anyone
 recycled more or that less waste went to landfill. Measuring that would take a follow-up.
 
 **Results** (blank until the test is run):
@@ -123,4 +123,4 @@ recycled more or that less waste went to landfill. Measuring that would take a f
 | Method | People | Median time | Places right (total) | Shared time right |
 |---|---|---|---|---|
 | Official pages | | | | |
-| DropDay | | | | |
+| OneTrip | | | | |

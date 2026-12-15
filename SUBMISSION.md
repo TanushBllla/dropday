@@ -18,15 +18,15 @@ Checked against the official pages on 2026-11-09
 | **Demo video, 2–3 minutes, on YouTube or Vimeo** (missing it = ineligible) | **To do.** Script in [DEMO.md](DEMO.md) |
 | Written description: what it does, how you built it, what's next | Draft below |
 | Theme Track paragraph: the waste problem and how you'd measure success | Draft below |
-| Deadline | **Dec 20, 2026, 9:00 PM PST** (Dec 21, 12:00 AM EST). Submissions opened Oct 20, 2026; DropDay was started Nov 8, 2026 |
+| Deadline | **Dec 20, 2026, 9:00 PM PST** (Dec 21, 12:00 AM EST). Submissions opened Oct 20, 2026; OneTrip was started Nov 8, 2026 |
 | Late submissions are not judged | Aim to submit a few days early |
 
 **Theme Track scoring (100 points):**
 
-| Criterion | Points | What DropDay shows | Gap |
+| Criterion | Points | What OneTrip shows | Gap |
 |---|---|---|---|
 | Impact on the waste problem | 35 | Routes items people commonly misplace (plastic bags, electronics, paint, oil, batteries) to verified places. It also keeps unsure or unsupported items out of the plan, and shows "X of Y items placed" next to the stop count | No measured impact yet. Run Part B of [VOLUNTEER-PROTOCOL.md](VOLUNTEER-PROTOCOL.md); the results table below stays blank until then |
-| Technical execution | 25 | A trained text classifier, grouped cross-validation, locked holdouts, a keyword baseline, significance tests, 247 unit tests (model, rules, visit days, 93 verified towns, town lookup, multi-item lines, an app-level regression suite, locked files, the Part B summary, the page's interactions), and a browser check that runs the whole page at phone and desktop widths. v4, v5 and v6 models were tried and held back by a pre-set promotion gate (results/v6_report.md) | DropDay's own training and test phrases were written by me. Later rounds (v7, v8) were tested on city-written item lists (Toronto, Brisbane) that I labeled, and v3 got 54–58% there. v8 got 95% on Brisbane and is now shipped, although it missed two pre-set checks narrowly (stated in the write-up). Real phrases from people (Part A) are still needed |
+| Technical execution | 25 | A trained text classifier, grouped cross-validation, locked holdouts, a keyword baseline, significance tests, 247 unit tests (model, rules, visit days, 93 verified towns, town lookup, multi-item lines, an app-level regression suite, locked files, the Part B summary, the page's interactions), and a browser check that runs the whole page at phone and desktop widths. v4, v5 and v6 models were tried and held back by a pre-set promotion gate (results/v6_report.md) | OneTrip's own training and test phrases were written by me. Later rounds (v7, v8) were tested on city-written item lists (Toronto, Brisbane) that I labeled, and v3 got 54–58% there. v8 got 95% on Brisbane and is now shipped, although it missed two pre-set checks narrowly (stated in the write-up). Real phrases from people (Part A) are still needed |
 | Feasibility | 20 | Real facilities and hours, source links with check dates, a warning when the rules get stale, a downloadable checklist, and free local hosting. Each town's rules are one JSON file; adding a town means verifying its facts, not retraining. Unverified NJ towns get the official county directory | 93 towns verified, in three whole counties plus Old Bridge. Not deployed (on purpose). Say how you would host it, for example on a free Hugging Face Space |
 | Presentation and demo clarity | 20 | Demo script rehearsed in both towns on 2026-11-09 and again on 2026-11-11 with the new page: a four-step journey that works on a phone, and a side-by-side "same pile, two towns" comparison. Dated screenshot fallback retaken with the new page on 2026-11-11, plain-English reports | Record the video Dec 15–19 |
 
@@ -45,7 +45,7 @@ Saturday, Dec 19, 2026. Planned with the app's planner on 2026-12-15:
 | Chesterfield Township (Burlington County) | 2 | 4 of 4 |
 | Toms River Township (Ocean County) | 2 | 2 of 4: both bag lines go to "Needs checking", because Ocean County's centers don't take plastic bags |
 
-Toms River places fewer items because DropDay refuses to guess, not because the trip is easier. The
+Toms River places fewer items because OneTrip refuses to guess, not because the trip is easier. The
 app shows the item count next to the stop count so that's visible. Script: [DEMO.md](DEMO.md). Record
 Dec 15–19 with Sat, Dec 19 as the visit day; on Dec 20, use "Any day" (same counts).
 
@@ -63,7 +63,7 @@ Dec 15–19 with Sat, Dec 19 as the visit day; on Dec 20, use "Any day" (same co
   hours, published closures and a visit-day check, and is labeled "County level only". Everything else
   goes to "Needs checking" with the town's official links.
 - **County hazardous waste program: all 21 counties.** Every directory-only town also sees its
-  county's household hazardous waste program: who runs it, who may use it, and which of DropDay's
+  county's household hazardous waste program: who runs it, who may use it, and which of OneTrip's
   items the county's page lists. Dates or a site appear only for the 7 confirmed counties (Atlantic,
   Burlington, Camden, Monmouth, Morris, Ocean, Sussex). The other 14 (Bergen, Cape May, Cumberland, Essex, Gloucester, Hudson, Hunterdon, Mercer, Middlesex, Passaic, Salem, Somerset, Union and Warren) had no 2027 date
   posted, so they say "No upcoming dates posted yet. Check back in January." and give no date, time or
@@ -79,28 +79,28 @@ disposal fees (Burlington County, *Chesterfield 2026-27 Recycling Brochure*). Th
 to the township drop-off site. Oil-based paint, motor oil, chemicals and rechargeable batteries
 go to the county hazardous waste facility in Florence. The two have different hours. The rules
 are spread across a printed brochure and several county pages, so these items often end up in
-the trash or the wrong cart, and a cart with plastic bags in it isn't collected at all. DropDay
+the trash or the wrong cart, and a cart with plastic bags in it isn't collected at all. OneTrip
 turns a messy list into one verified trip. We'll measure success with a timed test: volunteers
-plan the same trips with the official pages and with DropDay, and we compare how many pick the
+plan the same trips with the official pages and with OneTrip, and we compare how many pick the
 correct facility and a time both stops are open, and how long it takes.
 
 **What it does.** You enter your New Jersey town or ZIP code (never a street address) and type
 what you're getting rid of, one item per line, in your own words. If a ZIP covers more than one
-town, or two towns share a name, DropDay asks which one you mean.
+town, or two towns share a name, OneTrip asks which one you mean.
 1. A machine-learning model suggests what each item is.
 2. When it isn't sure, or a word could mean two things ("bags": plastic or paper?), it shows
    one-tap choices instead of guessing.
 3. Paint and batteries get a follow-up question, because the type changes where they go.
-4. Once you confirm, DropDay uses your town's official township and county rules to build the trip:
+4. Once you confirm, OneTrip uses your town's official township and county rules to build the trip:
    - an optional visit day, checked against published hours, closure dates, one-day county events
      and items taken only on set days (like Old Bridge's 2nd-Saturday paint day). When an item has
-     more than one verified place, DropDay picks the fewest stops open that day. A stop closed that
+     more than one verified place, OneTrip picks the fewest stops open that day. A stop closed that
      day moves its items to "not possible", with the next confirmed date. Past events and holidays
      without published hours are never shown as confirmed.
    - a summary with the number of stops, how many of your items it could place, and the times all stops are open
    - one card per stop: address, directions, regular hours, what to bring, and the source with the date it was checked
    - a checklist you can download
-5. Anything it can't verify stays out of the trip, with a number to call. Towns DropDay hasn't
+5. Anything it can't verify stays out of the trip, with a number to call. Towns OneTrip hasn't
    verified get a "Directory only" page with official links (plus the county's hazardous waste program in every county, with dates only where the county has posted them) instead of a guessed plan.
 
 **How we built it.**
@@ -150,12 +150,12 @@ town, or two towns share a name, DropDay asks which one you mean.
 | Method | People (n) | Correct destinations | Valid visit time | Median time | Timeouts (10 min) |
 |---|---|---|---|---|---|
 | Official pages | | | | | |
-| DropDay | | | | | |
+| OneTrip | | | | | |
 
 **Challenges.**
 - Making the app admit uncertainty without asking about everything.
 - Keeping every claim tied to an official source. For example, no official page says where an empty
-  aerosol can goes in Old Bridge, so DropDay sends that line to "Needs checking" instead of guessing.
+  aerosol can goes in Old Bridge, so OneTrip sends that line to "Needs checking" instead of guessing.
 
 **What's next.**
 1. Collect anonymous phrases from volunteers, keeping some people completely out of training.
@@ -164,7 +164,7 @@ town, or two towns share a name, DropDay asks which one you mean.
 4. Verify more towns, starting with other Middlesex towns that share the county's programs.
 5. Show townships how to update their rules file.
 
-## 3. What past winners did, and what DropDay borrows
+## 3. What past winners did, and what OneTrip borrows
 
 Arbiter Hacks V1 is the first Arbiter event. Its gallery isn't published, so there are no past
 Arbiter winners. These are winners of similar waste-app hackathons:
@@ -183,9 +183,9 @@ Arbiter winners. These are winners of similar waste-app hackathons:
 - A clear "what's next".
 - None of these write-ups reported tested accuracy.
 
-**Applied to DropDay:**
+**Applied to OneTrip:**
 - **A sourced local statistic** in the pitch: Chesterfield's 2025 recycling totals.
-- **Local destinations already in the app**, which was RecycLENS's roadmap item. DropDay does multiple items and real sites today.
+- **Local destinations already in the app**, which was RecycLENS's roadmap item. OneTrip does multiple items and real sites today.
 - **A "what this trip does" summary:** verified destinations, X of Y items.
 - **Deployability touches:** a stale-rules warning and a downloadable checklist.
 - **The evaluation story:** the measured ML evaluation is the differentiator for Best ML Usage. Lead with it in the video.

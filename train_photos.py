@@ -1,4 +1,4 @@
-"""Train DropDay's photo suggester from consented or licensed photos, and report honestly.
+"""Train OneTrip's photo suggester from consented or licensed photos, and report honestly.
 
     python train_photos.py                     # photos/manifest.csv -> models/photo_model.joblib
     python train_photos.py --group item        # only if you can't get 3+ sources yet (reported)
@@ -185,7 +185,7 @@ def train(rows):
 
 
 def write_report(path, rows, rejected, mode, outcome, extra):
-    lines = [f"# DropDay photo model report ({date.today().isoformat()})", "",
+    lines = [f"# OneTrip photo model report ({date.today().isoformat()})", "",
              f"**Outcome: {outcome}**", "",
              f"Split mode: `{mode}` (train, validation and test never share a physical item"
              + (" or a source)." if mode == "item+source" else "; sources may be shared, so test is easier than real use)."),

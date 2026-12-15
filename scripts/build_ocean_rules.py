@@ -53,7 +53,7 @@ CENTER_ELIGIBILITY = [
     "Ocean County residents and taxpayers. Saturdays are residents only, no commercial use.",
     "Paint, motor oil and antifreeze: residents only, no businesses or contractors. Up to 5 gallons of oil and 5 of antifreeze per day.",
 ]
-HOLIDAY_NOTE = ("The county lists holiday closures without years (its FAQ), and the two centers' lists differ, so DropDay "
+HOLIDAY_NOTE = ("The county lists holiday closures without years (its FAQ), and the two centers' lists differ, so OneTrip "
                 "can't promise holiday dates. Call 732-506-5047 before going on a holiday.")
 
 
@@ -74,7 +74,7 @@ FACILITIES = {
         "dropoff": center("Ocean County Northern Recycling Center (Resident Drop-off)", "601 New Hampshire Ave, Lakewood, NJ 08701",
                           "Resident recyclables drop-off area, clothing donation bins", DROPOFF_HOURS,
                           ["ocean_guide_2026", "ocean_facilities", "ocean_clothing"],
-                          ["The county's clothing page calls these areas '24-hour'; DropDay uses the narrower Mon-Sat 7:30 AM-7 PM "
+                          ["The county's clothing page calls these areas '24-hour'; OneTrip uses the narrower Mon-Sat 7:30 AM-7 PM "
                            "printed in the 2026 guide and on the Facilities page."]),
     },
     "south": {
@@ -85,7 +85,7 @@ FACILITIES = {
                           "Resident recyclables drop-off area, clothing donation bins. The Facilities page gives 350 Haywood Rd; "
                           "the 2026 guide lists the center at 379 Haywood Rd.", DROPOFF_HOURS,
                           ["ocean_guide_2026", "ocean_facilities", "ocean_clothing"],
-                          ["The county's clothing page calls these areas '24-hour'; DropDay uses the narrower Mon-Sat 7:30 AM-7 PM "
+                          ["The county's clothing page calls these areas '24-hour'; OneTrip uses the narrower Mon-Sat 7:30 AM-7 PM "
                            "printed in the 2026 guide and on the Facilities page."]),
     },
 }
@@ -110,7 +110,7 @@ def county_items(base_items):
     items["plastic_bags"]["route"] = {
         "type": "verify", "sources": ["ocean_bags"],
         "why": "Ocean County says plastic bags and film aren't accepted in curbside recycling, and its recycling centers don't list "
-               "them. Many grocery and big box stores take them back (the county names Stop & Shop). DropDay has no verified "
+               "them. Many grocery and big box stores take them back (the county names Stop & Shop). OneTrip has no verified "
                "drop-off with hours for them."}
     paint = "The county takes latex, oil-based, boat and spray paint at its special waste drop-off (residents only, up to 20 gallons a day)."
     items["paint"]["options"] = {k: fac("county_special", paint, ["ocean_guide_2026", "ocean_paint"]) for k in items["paint"]["options"]}
@@ -146,7 +146,7 @@ def county_items(base_items):
     aer = "The county takes aerosol cans at its special waste drop-off. Never put pressurized cans in your recycling bin."
     items["aerosol_can"]["options"] = {k: fac("county_special", aer, ["ocean_guide_2026"]) for k in items["aerosol_can"]["options"]}
     items["not_supported"]["route"] = {"type": "none", "sources": ["ocean_guide_2026"],
-                                       "why": "DropDay doesn't have a verified rule for this item yet, so it won't guess."}
+                                       "why": "OneTrip doesn't have a verified rule for this item yet, so it won't guess."}
     return items
 
 
@@ -170,7 +170,7 @@ def build(town, base):
     rules["sources"] = {k: {"title": t, "url": u, "last_checked": CHECKED} for k, (t, u) in SOURCES.items()}
     side = FACILITIES[town["county_center"]]
     facilities = {f"county_{k}": copy.deepcopy(v) for k, v in side.items()}
-    flags = [{"topic": "Ocean County centers", "detail": f"DropDay plans with the {'Southern' if town['county_center'] == 'south' else 'Northern'} "
+    flags = [{"topic": "Ocean County centers", "detail": f"OneTrip plans with the {'Southern' if town['county_center'] == 'south' else 'Northern'} "
               "Recycling Center, the nearer of the two. Both are open to every Ocean County resident and take the same items.",
               "source": "ocean_facilities"},
              {"topic": "County holiday hours", "detail": HOLIDAY_NOTE, "source": "ocean_faq"}]
@@ -202,7 +202,7 @@ def build(town, base):
                 if stops.get(key) == fid:
                     stops[key] = xid
     for d in town.get("dropday_decisions") or []:
-        flags.append({"topic": "How DropDay reads this town's pages", "detail": d,
+        flags.append({"topic": "How OneTrip reads this town's pages", "detail": d,
                       "source": next((k for k in rules["sources"] if k.startswith(slug(name))), "ocean_facilities")})
     items = rules["items"]
     for item, (key, plain) in TOWN_ITEMS.items():

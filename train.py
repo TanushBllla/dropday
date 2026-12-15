@@ -1,4 +1,4 @@
-"""Choose DropDay's model settings and pre-selection rule, using the training data only.
+"""Choose OneTrip's model settings and pre-selection rule, using the training data only.
 
 Run:  python train.py
 
@@ -127,7 +127,7 @@ def main():
     groups = phrase_families(texts)
     sizes = np.bincount(np.unique(groups, return_inverse=True)[1])
     lines = [
-        f"# DropDay model selection ({date.today().isoformat()})",
+        f"# OneTrip model selection ({date.today().isoformat()})",
         "",
         f"Training data: {len(texts)} phrases in data/train.csv, {len(set(labels))} labels.",
         f"Phrase families (similarity >= {FAMILY_SIMILARITY}): {len(sizes)} families, largest has {sizes.max()} phrases.",
