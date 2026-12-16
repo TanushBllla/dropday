@@ -1,0 +1,446 @@
+{
+  "region": "South River Borough, Middlesex County, NJ",
+  "town": {
+    "name": "South River Borough",
+    "county": "Middlesex County",
+    "geoid": "3402369420"
+  },
+  "fallback_contact": "Check https://www.middlesexcountynj.gov/recycle, call Middlesex County Division of Solid Waste Management at 732-745-4170, or ask South River Borough at 732-257-9051, or use the free Recycle Coach app.",
+  "sources": {
+    "middlesex_recycle_page": {
+      "title": "Middlesex County: Reduce, Reuse, Recycle",
+      "url": "https://www.middlesexcountynj.gov/recycle",
+      "last_checked": "2026-12-15"
+    },
+    "middlesex_hhw_2026_pdf": {
+      "title": "Middlesex County: Household Hazardous Waste Drop-off Days, 2026 schedule (PDF)",
+      "url": "https://www.middlesexcountynj.gov/home/showpublisheddocument/9531/639071131240300000",
+      "last_checked": "2026-12-15"
+    },
+    "mcua_sw_about": {
+      "title": "MCUA Solid Waste Division: About the Division",
+      "url": "https://www.mcua.com/solid-waste-division/about-the-division",
+      "last_checked": "2026-12-15"
+    },
+    "mcua_sw_fact_sheet": {
+      "title": "MCUA Solid Waste Fact Sheet",
+      "url": "https://www.mcua.com/solid-waste-division/solid-waste-fact-sheet",
+      "last_checked": "2026-12-15"
+    },
+    "mcua_sw_hours_pdf": {
+      "title": "MCUA Solid Waste Division Operating Hours (PDF)",
+      "url": "https://www.mcua.com/solid-waste-division/applications-forms/15-solid-waste-division-operating-hours/file",
+      "last_checked": "2026-12-15"
+    },
+    "mcua_sw_policies_pdf": {
+      "title": "MCUA Solid Waste Division Policies and Procedures for the Middlesex County Landfill (PDF, with 2026 rate schedule)",
+      "url": "https://www.mcua.com/solid-waste-division/applications-forms/12-solid-waste-division-policies-and-procedures/file",
+      "last_checked": "2026-12-15"
+    },
+    "south_river_borough_town": {
+      "title": "South River Borough: recycling and public works",
+      "url": "https://www.southrivernj.org/385/Recycling-and-Garbage-Information",
+      "last_checked": "2026-12-15"
+    },
+    "south_river_borough_source_1": {
+      "title": "South River Borough: Public Works",
+      "url": "https://www.southrivernj.org/245/Public-Works",
+      "last_checked": "2026-12-15"
+    },
+    "south_river_borough_items_1": {
+      "title": "South River Borough: Recycling information",
+      "url": "https://www.southrivernj.org/DocumentCenter/View/2312/2026-Calendar-and-Recycling-Guide-PDF",
+      "last_checked": "2026-12-15"
+    },
+    "south_river_borough_items_2": {
+      "title": "South River Borough: Bulk Pickup Information",
+      "url": "https://www.southrivernj.org/248/Bulk-Pickup-Information",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "County website blocked",
+      "detail": "middlesexcountynj.gov refused every request on 2026-12-15 (HTTP 403 Access Denied), with curl and WebFetch. Nothing on the county site could be re-checked today.",
+      "source": "middlesex_recycle_page"
+    },
+    {
+      "topic": "No 2027 drop-off dates",
+      "detail": "All 2026 hazardous waste drop-off days have passed (last was Sun, Nov 15, 2026). No 2027 dates were found.",
+      "source": "middlesex_hhw_2026_pdf"
+    },
+    {
+      "topic": "Hazardous waste only at events",
+      "detail": "No year-round county hazardous waste facility was found. The county uses one-day drop-off events.",
+      "source": "middlesex_hhw_2026_pdf"
+    },
+    {
+      "topic": "County landfill is for haulers, not a resident drop-off",
+      "detail": "The MCUA runs the Middlesex County Landfill on Edgeboro Road, East Brunswick (scales Mon-Fri 7 AM-3 PM, Sat 7 AM-noon). Its pages describe tipping fees for authorized vehicles and approved haulers. They do not describe a resident drop-off. Hazardous waste is not allowed there.",
+      "source": "mcua_sw_policies_pdf"
+    },
+    {
+      "topic": "Paint drop-off program not checked",
+      "detail": "A county page titled 'Middlesex County Residential Paint Drop-off Program' exists (seen in search results) but was blocked. Its sites and hours are unknown.",
+      "source": "middlesex_recycle_page"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "Gas tanks are banned at the Recycling Center and no other place is named, so propane is 'ask'.",
+      "source": "south_river_borough_town"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "The borough's holiday list has no Saturdays left in 2026-27, and it doesn't say the Recycling Center closes on holidays, so no closures are listed.",
+      "source": "south_river_borough_town"
+    }
+  ],
+  "facilities": {
+    "south_river_borough_dropoff": {
+      "name": "South River DPW Recycling Center",
+      "address": "9 Ivan Way, South River, NJ",
+      "where": "At the Public Works Yard.",
+      "regular_hours": {
+        "Sat": [
+          [
+            "08:00",
+            "12:00"
+          ]
+        ]
+      },
+      "phone": "732-257-9051",
+      "sources": [
+        "south_river_borough_source_1"
+      ],
+      "schedule_notes": [
+        "Hours as published: Public Works page: \"The Recycling Center Hours - Saturday's - 8:00am to 12:00pm\". 2026 guide: \"Recycling Center Drop-Off 9 Ivan Way, South River, NJ Every Saturday 8:00am to 12:00pm\". Electronics Disposal page: \"Electronics Drop-Off : Saturdays, 8 am to 12 pm, Public Works Yard, 9 Ivan Way\""
+      ],
+      "closures": [],
+      "closures_checked": false,
+      "eligibility_known": true,
+      "eligibility": [
+        "Electronics: South River residents.",
+        "Used motor oil: 5-gallon limit per visit.",
+        "Anyone leaving paint, gas tanks, tires, concrete or garbage will get a summons from the Code Enforcement Officer."
+      ],
+      "prep": []
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "facility",
+        "facility": "south_river_borough_dropoff",
+        "why": "South River DPW Recycling Center takes computers or laptops. Saturdays 8 AM to noon only. Computers, laptops, monitors and TVs only.",
+        "sources": [
+          "south_river_borough_source_1",
+          "south_river_borough_town"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "facility",
+        "facility": "south_river_borough_dropoff",
+        "why": "South River DPW Recycling Center takes TVs or other electronics.",
+        "sources": [
+          "south_river_borough_source_1"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip could not open the county's pages to check plastic bags. Check your town's recycling guide. Ask South River Borough at 732-257-9051.",
+        "sources": [
+          "middlesex_recycle_page"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "The county's drop-off days take oil-based paint, but all 2026 dates have passed and no 2027 dates were found. Call 732-745-4170. Ask South River Borough at 732-257-9051.",
+          "sources": [
+            "middlesex_hhw_2026_pdf"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "The county's drop-off days took latex paint in 2026, but no 2027 dates were found. Call 732-745-4170. Ask South River Borough at 732-257-9051.",
+          "sources": [
+            "middlesex_hhw_2026_pdf"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. The county's drop-off days take oil-based paint, but all 2026 dates have passed and no 2027 dates were found. Call 732-745-4170. The county's drop-off days took latex paint in 2026, but no 2027 dates were found. Call 732-745-4170. Ask South River Borough at 732-257-9051.",
+          "sources": [
+            "middlesex_hhw_2026_pdf"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "home",
+          "why": "No trip needed: middlesex County says alkaline batteries can go in the regular trash.",
+          "sources": [
+            "middlesex_recycle_page"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "The county's drop-off days take rechargeable batteries, but no 2027 dates were found. Call 732-745-4170. Ask South River Borough at 732-257-9051.",
+          "sources": [
+            "middlesex_hhw_2026_pdf"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "The county's drop-off days take car batteries, but no 2027 dates were found. Call 732-745-4170. Ask South River Borough at 732-257-9051.",
+          "sources": [
+            "middlesex_hhw_2026_pdf"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. No trip needed: middlesex County says alkaline batteries can go in the regular trash. The county's drop-off days take rechargeable batteries, but no 2027 dates were found. Call 732-745-4170. The county's drop-off days take car batteries, but no 2027 dates were found. Call 732-745-4170. Ask South River Borough at 732-257-9051.",
+          "sources": [
+            "middlesex_recycle_page",
+            "middlesex_hhw_2026_pdf"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "facility",
+        "facility": "south_river_borough_dropoff",
+        "why": "South River DPW Recycling Center takes used motor oil.",
+        "sources": [
+          "south_river_borough_source_1"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "The county's drop-off days take household chemicals, but no 2027 dates were found. Call 732-745-4170. Ask South River Borough at 732-257-9051.",
+        "sources": [
+          "middlesex_hhw_2026_pdf"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip could not open the county's pages to check clothing and textiles. Check your town's recycling guide. Ask South River Borough at 732-257-9051.",
+        "sources": [
+          "middlesex_recycle_page"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "Yard waste is handled by each town. Check your town's schedule. Ask South River Borough at 732-257-9051. Brush and leaves are picked up at the curb every Monday (except holidays). The Recycling Center takes grass clippings.",
+        "sources": [
+          "middlesex_recycle_page",
+          "south_river_borough_town"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "home",
+        "sources": [
+          "south_river_borough_town"
+        ],
+        "why": "No trip needed: South River Borough collects paper and cardboard at the curb. Flatten boxes, keep paper clean and dry, and never bag recyclables. Check the town's schedule for your day."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The county's drop-off days do not take empty containers. OneTrip could not check what the county says to do with empty aerosol cans. Ask South River Borough at 732-257-9051.",
+          "sources": [
+            "middlesex_hhw_2026_pdf"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "OneTrip could not open the county's pages to check whether the drop-off days take full spray paint cans. Call 732-745-4170. Ask South River Borough at 732-257-9051.",
+          "sources": [
+            "middlesex_recycle_page"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "OneTrip could not open the county's pages to check whether the drop-off days take full aerosol cans. Call 732-745-4170. Ask South River Borough at 732-257-9051.",
+          "sources": [
+            "middlesex_recycle_page"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. OneTrip could not open the county's pages to check whether the drop-off days take full spray paint cans. Call 732-745-4170. OneTrip could not open the county's pages to check whether the drop-off days take full aerosol cans. Call 732-745-4170. Ask South River Borough at 732-257-9051.",
+          "sources": [
+            "middlesex_recycle_page"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "home",
+        "why": "No trip needed: South River Borough collects bottles and cans at the curb. Bottles and cans go loose in the blue 95-gallon recycling cart, collected every other Thursday (north) or Friday (south) by the county (MCIA).",
+        "sources": [
+          "south_river_borough_items_1"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find South River Borough's policy for fluorescent tubes, so it won't guess. Ask South River Borough at 732-257-9051.",
+          "sources": [
+            "south_river_borough_town"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find South River Borough's policy for CFLs, so it won't guess. Ask South River Borough at 732-257-9051.",
+          "sources": [
+            "south_river_borough_town"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find South River Borough's policy for LED and older-style bulbs, so it won't guess. Ask South River Borough at 732-257-9051.",
+          "sources": [
+            "south_river_borough_town"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Ask South River Borough at 732-257-9051.",
+          "sources": [
+            "south_river_borough_town"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "The Recycling Center does not take tires. The borough guide points residents to Middlesex County Division of Solid Waste Management programs, which include tires. Ask South River Borough at 732-257-9051.",
+        "sources": [
+          "south_river_borough_items_1"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "home",
+          "why": "No trip needed: South River Borough picks up fridges, freezers and other cooling appliances at the curb if you arrange it first. Refrigerators and freezers can go in a scheduled bulk pickup; disposal must follow federal policies on refrigerant removal and doors must be removed. Call 732-257-9051.",
+          "sources": [
+            "south_river_borough_items_2"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "home",
+          "why": "No trip needed: South River Borough picks up large appliances at the curb if you arrange it first. Book a bulk pickup with Public Works (online or 732-257-9051); pickups are Fridays, first come first served, up to 4 a year. Remove all appliance doors.",
+          "sources": [
+            "south_river_borough_items_2"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find South River Borough's policy for scrap metal, so it won't guess. Ask South River Borough at 732-257-9051.",
+          "sources": [
+            "south_river_borough_town"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Ask South River Borough at 732-257-9051.",
+          "sources": [
+            "south_river_borough_items_2",
+            "south_river_borough_town"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find South River Borough's policy for propane tanks, so it won't guess. Ask South River Borough at 732-257-9051.",
+          "sources": [
+            "south_river_borough_town"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where South River Borough sends these, so it won't guess. Never put one in the trash or recycling. Ask South River Borough at 732-257-9051.",
+          "sources": [
+            "middlesex_recycle_page"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Ask South River Borough at 732-257-9051.",
+          "sources": [
+            "south_river_borough_town"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "middlesex_recycle_page"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

@@ -1,0 +1,454 @@
+{
+  "region": "Jamesburg Borough, Middlesex County, NJ",
+  "town": {
+    "name": "Jamesburg Borough",
+    "county": "Middlesex County",
+    "geoid": "3402334890"
+  },
+  "fallback_contact": "Check https://www.middlesexcountynj.gov/recycle, call Middlesex County Division of Solid Waste Management at 732-745-4170, or ask Jamesburg Borough at 732.521.3335, or use the free Recycle Coach app.",
+  "sources": {
+    "middlesex_recycle_page": {
+      "title": "Middlesex County: Reduce, Reuse, Recycle",
+      "url": "https://www.middlesexcountynj.gov/recycle",
+      "last_checked": "2026-12-15"
+    },
+    "middlesex_hhw_2026_pdf": {
+      "title": "Middlesex County: Household Hazardous Waste Drop-off Days, 2026 schedule (PDF)",
+      "url": "https://www.middlesexcountynj.gov/home/showpublisheddocument/9531/639071131240300000",
+      "last_checked": "2026-12-15"
+    },
+    "mcua_sw_about": {
+      "title": "MCUA Solid Waste Division: About the Division",
+      "url": "https://www.mcua.com/solid-waste-division/about-the-division",
+      "last_checked": "2026-12-15"
+    },
+    "mcua_sw_fact_sheet": {
+      "title": "MCUA Solid Waste Fact Sheet",
+      "url": "https://www.mcua.com/solid-waste-division/solid-waste-fact-sheet",
+      "last_checked": "2026-12-15"
+    },
+    "mcua_sw_hours_pdf": {
+      "title": "MCUA Solid Waste Division Operating Hours (PDF)",
+      "url": "https://www.mcua.com/solid-waste-division/applications-forms/15-solid-waste-division-operating-hours/file",
+      "last_checked": "2026-12-15"
+    },
+    "mcua_sw_policies_pdf": {
+      "title": "MCUA Solid Waste Division Policies and Procedures for the Middlesex County Landfill (PDF, with 2026 rate schedule)",
+      "url": "https://www.mcua.com/solid-waste-division/applications-forms/12-solid-waste-division-policies-and-procedures/file",
+      "last_checked": "2026-12-15"
+    },
+    "jamesburg_borough_town": {
+      "title": "Jamesburg Borough: recycling and public works",
+      "url": "https://www.jamesburgborough.org/departments/public_works/index.php",
+      "last_checked": "2026-12-15"
+    },
+    "jamesburg_borough_source_1": {
+      "title": "Public Works - Borough of Jamesburg",
+      "url": "https://www.jamesburgborough.org/departments/public_works/index.php",
+      "last_checked": "2026-12-15"
+    },
+    "jamesburg_borough_items_1": {
+      "title": "Jamesburg Borough: Curbside recycling schedule",
+      "url": "https://www.jamesburgborough.org/departments/public_works/curbside_recycling_schedule.php",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "County website blocked",
+      "detail": "middlesexcountynj.gov refused every request on 2026-12-15 (HTTP 403 Access Denied), with curl and WebFetch. Nothing on the county site could be re-checked today.",
+      "source": "middlesex_recycle_page"
+    },
+    {
+      "topic": "No 2027 drop-off dates",
+      "detail": "All 2026 hazardous waste drop-off days have passed (last was Sun, Nov 15, 2026). No 2027 dates were found.",
+      "source": "middlesex_hhw_2026_pdf"
+    },
+    {
+      "topic": "Hazardous waste only at events",
+      "detail": "No year-round county hazardous waste facility was found. The county uses one-day drop-off events.",
+      "source": "middlesex_hhw_2026_pdf"
+    },
+    {
+      "topic": "County landfill is for haulers, not a resident drop-off",
+      "detail": "The MCUA runs the Middlesex County Landfill on Edgeboro Road, East Brunswick (scales Mon-Fri 7 AM-3 PM, Sat 7 AM-noon). Its pages describe tipping fees for authorized vehicles and approved haulers. They do not describe a resident drop-off. Hazardous waste is not allowed there.",
+      "source": "mcua_sw_policies_pdf"
+    },
+    {
+      "topic": "Paint drop-off program not checked",
+      "detail": "A county page titled 'Middlesex County Residential Paint Drop-off Program' exists (seen in search results) but was blocked. Its sites and hours are unknown.",
+      "source": "middlesex_recycle_page"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "No street number is printed; the Public Works page only says 'Located at the end of Duane Street', so that is used as the address.",
+      "source": "jamesburg_borough_town"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "'All appliances' was not used for refrigerators or AC units, because coolant appliances are not named.",
+      "source": "jamesburg_borough_town"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "Hours agree on three borough pages (Public Works, Garbage Collection, 2026 leaf schedule), so they are used.",
+      "source": "jamesburg_borough_town"
+    }
+  ],
+  "facilities": {
+    "jamesburg_borough_dropoff": {
+      "name": "Jamesburg Recycling Center (Department of Public Works)",
+      "address": "end of Duane Street, Jamesburg, NJ",
+      "where": "Located at the end of Duane Street",
+      "regular_hours": {
+        "Wed": [
+          [
+            "07:00",
+            "15:00"
+          ]
+        ],
+        "Sat": [
+          [
+            "08:00",
+            "12:00"
+          ]
+        ]
+      },
+      "phone": "732.521.3335",
+      "sources": [
+        "jamesburg_borough_source_1"
+      ],
+      "schedule_notes": [
+        "Hours as published: Jamesburg Recycling Center Hours: Wednesday: 7:00 am – 3:00 pm; Saturdays: 8:00 am – 12:00 Noon",
+        "Brush, appliances and Christmas trees are drop-off only (no pickup), during normal Recycling Center hours."
+      ],
+      "closures": [],
+      "closures_checked": false,
+      "eligibility_known": false,
+      "eligibility": [
+        "NO CONTRACTORS OR DUMP TRUCKS ALLOWED."
+      ],
+      "prep": []
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "facility",
+        "facility": "jamesburg_borough_dropoff",
+        "why": "Jamesburg Recycling Center (Department of Public Works) takes computers or laptops.",
+        "sources": [
+          "jamesburg_borough_source_1"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "facility",
+        "facility": "jamesburg_borough_dropoff",
+        "why": "Jamesburg Recycling Center (Department of Public Works) takes TVs or other electronics.",
+        "sources": [
+          "jamesburg_borough_source_1"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip could not open the county's pages to check plastic bags. Check your town's recycling guide. Ask Jamesburg Borough at 732.521.3335.",
+        "sources": [
+          "middlesex_recycle_page"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "The county's drop-off days take oil-based paint, but all 2026 dates have passed and no 2027 dates were found. Call 732-745-4170. Ask Jamesburg Borough at 732.521.3335.",
+          "sources": [
+            "middlesex_hhw_2026_pdf"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "The county's drop-off days took latex paint in 2026, but no 2027 dates were found. Call 732-745-4170. Ask Jamesburg Borough at 732.521.3335.",
+          "sources": [
+            "middlesex_hhw_2026_pdf"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. The county's drop-off days take oil-based paint, but all 2026 dates have passed and no 2027 dates were found. Call 732-745-4170. The county's drop-off days took latex paint in 2026, but no 2027 dates were found. Call 732-745-4170. Ask Jamesburg Borough at 732.521.3335.",
+          "sources": [
+            "middlesex_hhw_2026_pdf"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "home",
+          "why": "No trip needed: middlesex County says alkaline batteries can go in the regular trash.",
+          "sources": [
+            "middlesex_recycle_page"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "The county's drop-off days take rechargeable batteries, but no 2027 dates were found. Call 732-745-4170. Ask Jamesburg Borough at 732.521.3335.",
+          "sources": [
+            "middlesex_hhw_2026_pdf"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "facility",
+          "facility": "jamesburg_borough_dropoff",
+          "why": "Jamesburg Recycling Center (Department of Public Works) takes car batteries.",
+          "sources": [
+            "jamesburg_borough_source_1"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. No trip needed: middlesex County says alkaline batteries can go in the regular trash. The county's drop-off days take rechargeable batteries, but no 2027 dates were found. Call 732-745-4170. The county's drop-off days take car batteries, but no 2027 dates were found. Call 732-745-4170. Ask Jamesburg Borough at 732.521.3335.",
+          "sources": [
+            "middlesex_recycle_page",
+            "middlesex_hhw_2026_pdf"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "facility",
+        "facility": "jamesburg_borough_dropoff",
+        "why": "Jamesburg Recycling Center (Department of Public Works) takes used motor oil.",
+        "sources": [
+          "jamesburg_borough_source_1"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "The county's drop-off days take household chemicals, but no 2027 dates were found. Call 732-745-4170. Ask Jamesburg Borough at 732.521.3335.",
+        "sources": [
+          "middlesex_hhw_2026_pdf"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip could not open the county's pages to check clothing and textiles. Check your town's recycling guide. Ask Jamesburg Borough at 732.521.3335.",
+        "sources": [
+          "middlesex_recycle_page"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "facility",
+        "facility": "jamesburg_borough_dropoff",
+        "why": "Jamesburg Recycling Center (Department of Public Works) takes brush, leaves and grass clippings. Leaves and grass in biodegradable bags or dumped loose in the pile; no plastic bags.",
+        "sources": [
+          "jamesburg_borough_source_1",
+          "jamesburg_borough_town"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "home",
+        "sources": [
+          "jamesburg_borough_town"
+        ],
+        "why": "No trip needed: Jamesburg Borough collects paper and cardboard at the curb. Flatten boxes, keep paper clean and dry, and never bag recyclables. Check the town's schedule for your day."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The county's drop-off days do not take empty containers. OneTrip could not check what the county says to do with empty aerosol cans. Ask Jamesburg Borough at 732.521.3335.",
+          "sources": [
+            "middlesex_hhw_2026_pdf"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "OneTrip could not open the county's pages to check whether the drop-off days take full spray paint cans. Call 732-745-4170. Ask Jamesburg Borough at 732.521.3335.",
+          "sources": [
+            "middlesex_recycle_page"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "OneTrip could not open the county's pages to check whether the drop-off days take full aerosol cans. Call 732-745-4170. Ask Jamesburg Borough at 732.521.3335.",
+          "sources": [
+            "middlesex_recycle_page"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. OneTrip could not open the county's pages to check whether the drop-off days take full spray paint cans. Call 732-745-4170. OneTrip could not open the county's pages to check whether the drop-off days take full aerosol cans. Call 732-745-4170. Ask Jamesburg Borough at 732.521.3335.",
+          "sources": [
+            "middlesex_recycle_page"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "home",
+        "why": "No trip needed: Jamesburg Borough collects bottles and cans at the curb. Bottles and cans go in the single curbside recycling container every other week. They are also taken at the Recycling Center. No bags.",
+        "sources": [
+          "jamesburg_borough_items_1"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Jamesburg Borough's policy for fluorescent tubes, so it won't guess. Ask Jamesburg Borough at 732.521.3335.",
+          "sources": [
+            "jamesburg_borough_town"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Jamesburg Borough's policy for CFLs, so it won't guess. Ask Jamesburg Borough at 732.521.3335.",
+          "sources": [
+            "jamesburg_borough_town"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Jamesburg Borough's policy for LED and older-style bulbs, so it won't guess. Ask Jamesburg Borough at 732.521.3335.",
+          "sources": [
+            "jamesburg_borough_town"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Ask Jamesburg Borough at 732.521.3335.",
+          "sources": [
+            "jamesburg_borough_town"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "facility",
+        "facility": "jamesburg_borough_dropoff",
+        "why": "Jamesburg Recycling Center takes car tires. Tires are on the list of items accepted at the Recycling Center.",
+        "sources": [
+          "jamesburg_borough_town"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Jamesburg Borough's policy for fridges, freezers and other cooling appliances, so it won't guess. Ask Jamesburg Borough at 732.521.3335.",
+          "sources": [
+            "jamesburg_borough_town"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "facility",
+          "facility": "jamesburg_borough_dropoff",
+          "why": "Jamesburg Recycling Center takes large appliances. All appliances are accepted at the Recycling Center. There is no appliance pickup; drop off during normal hours.",
+          "sources": [
+            "jamesburg_borough_town"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "facility",
+          "facility": "jamesburg_borough_dropoff",
+          "why": "Jamesburg Recycling Center takes scrap metal. All metal goods are accepted at the Recycling Center.",
+          "sources": [
+            "jamesburg_borough_town"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Ask Jamesburg Borough at 732.521.3335.",
+          "sources": [
+            "jamesburg_borough_town"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Jamesburg Borough's policy for propane tanks, so it won't guess. Ask Jamesburg Borough at 732.521.3335.",
+          "sources": [
+            "jamesburg_borough_town"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Jamesburg Borough sends these, so it won't guess. Never put one in the trash or recycling. Ask Jamesburg Borough at 732.521.3335.",
+          "sources": [
+            "middlesex_recycle_page"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Ask Jamesburg Borough at 732.521.3335.",
+          "sources": [
+            "jamesburg_borough_town"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "middlesex_recycle_page"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

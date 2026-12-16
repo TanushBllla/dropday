@@ -31,13 +31,12 @@ A timed test with volunteers: each person plans the same disposal trips twice, o
 Anything it can't confirm stays out of the trip, with a number to call. The summary shows "X of Y items placed" next to the stop count, so a shorter trip never hides a gap.
 
 **Coverage, stated plainly:**
-- **Full trip planning: 146 towns.**
-  - **All 53 Monmouth County towns:** the county's two Tinton Falls sites (hazardous waste and electronics), plus each town's own drop-off wherever the town lists the item with an address and weekly hours.
-  - **All 33 Ocean County towns:** the county's two recycling centers (from its 2026 guide), plus each town's own drop-off wherever the town publishes an address and weekly hours.
-  - **All 24 Sussex County towns:** the county utility's (SCMUA's) Lafayette site, its two 2027 hazardous waste days, and town drop-offs in Hopatcong, Newton and Stanhope.
+- **Full trip planning: 534 of New Jersey's 565 towns, in all 21 counties.**
+  - **All 53 Monmouth, 33 Ocean and 24 Sussex County towns,** with county sites plus each town's own drop-off wherever the town lists the item with an address and weekly hours.
   - **35 of Burlington County's 40 towns,** each from its official 2026-27 recycling brochure. The other 5 print no hours or conflicting hours, so they stay at county level instead of guessing.
-  - **Old Bridge Township.**
-  - Every fact was read by one agent, then re-checked against the source by another.
+  - **387 towns in the other 17 counties,** added on Dec 15. Here about 70% of item answers are still "Needs checking": most counties haven't posted 2027 hazardous waste dates, and many town drop-offs open only on set Saturdays or by appointment. OneTrip says so instead of guessing.
+  - **26 towns are left out** because their websites blocked automated reading. They get the official directory.
+  - Every fact was read by one agent, then re-checked against the source by another, and a final audit re-read every planned town stop.
 - **County-level hazardous waste trips: 5 more towns** in Burlington County. These cover only items the county's year-round site lists as accepted, and are labeled "County level only".
 - **All 21 NJ counties:** every other town sees its county's hazardous waste program from the county's own page.
   - Atlantic, Camden and Morris show their 2027 dates or appointment site.
@@ -55,7 +54,7 @@ Anything it can't confirm stays out of the trip, with a number to call. The summ
 - **Choosing settings:** grouped cross-validation, so paraphrases never leak between training and testing. The same method set when the app should ask instead of guess.
 - **Town lookup:** Census 2020 ZIP-to-town files for all 565 NJ municipalities.
 - **County data:** all 21 counties' official hazardous waste pages were read, then a second pass re-opened every source and dropped anything it couldn't confirm.
-- **Testing:** 318 unit tests, plus a browser check that runs the whole page at phone and desktop widths, in light and dark mode.
+- **Testing:** 332 unit tests, plus a browser check that runs the whole page at phone and desktop widths, in light and dark mode.
 
 ## Results (stated honestly)
 

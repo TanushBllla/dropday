@@ -1,0 +1,17 @@
+{
+  "_about": "Corrections from the 2026-12-15 sanity audit: an auditor read every planned town stop against the town's own words, and a second reader tried to refute each fix. Only fixes that survived are here. scripts/build_county_rules.py applies them.",
+  "checked": "2026-12-15",
+  "fixes": [
+    {
+      "geoid": "3400726820",
+      "town": "Gloucester City",
+      "action": "verify_item",
+      "facility": "gloucester_city_dropoff",
+      "items": [
+        "yard_waste"
+      ],
+      "why": "On weekdays the Public Works yard at the end of Brick Street only takes stumps and tree parts over 5 inches across. Branches and brush go to the first-Saturday drop-off (9 am to 1 pm). Call Public Works at (856) 456-0781 before bringing yard waste.",
+      "evidence": "The planned why text says: 'takes stumps and tree parts over 5 inches across on weekdays; branches and brush only at the first-Saturday drop-off'. The accepts_quote lists branches and brush only under '[First Saturday:]'. The weekly hours used (Mon-Thu 8:00-14:30) are not first-Saturday hours."
+    }
+  ]
+}

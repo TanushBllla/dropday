@@ -48,7 +48,7 @@ BY_COUNTY = {}  # county -> its verified towns, by name
 for _g in sorted(RULESETS, key=lambda g: RULESETS[g]["town"]["name"]):
     BY_COUNTY.setdefault(RULESETS[_g]["town"]["county"], []).append(_g)
 BURLINGTON = BY_COUNTY.get("Burlington County", [])
-GROUPED = dict(sorted(((c, t) for c, t in BY_COUNTY.items() if len(t) > 1), key=lambda ct: -len(ct[1])))  # counties listed as a count, not by name
+GROUPED = dict(sorted(((c, t) for c, t in BY_COUNTY.items() if len(t) > 2), key=lambda ct: -len(ct[1])))  # counties listed as a count; 1-2 towns are named
 MAX_ITEMS = 8
 ITEM_CHOICES = [(info["label"], item_id) for item_id, info in RULES["items"].items()]
 EXAMPLE = "a dead Chromebook\nthe plastic bags my groceries came in\nhalf a can of paint"

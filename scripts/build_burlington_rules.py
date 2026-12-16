@@ -68,7 +68,9 @@ def add_county_options(rules, county):
                  else [(info["route"], county[item]["route"])])
         for route, fallback in pairs:
             if route["type"] == fallback["type"] == "facility" and route["facility"] != fallback["facility"]:
-                route["alternatives"] = [{**copy.deepcopy(fallback), "backup": True}]
+                sites = [fallback, *fallback.get("alternatives", [])]   # a county program held at several sites
+                route["alternatives"] = [{**{k: v for k, v in copy.deepcopy(o).items() if k != "alternatives"}, "backup": True}
+                                         for o in sites]
 
 
 def add_item_notes(town, rules, sources):

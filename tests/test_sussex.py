@@ -114,7 +114,7 @@ class SussexTownTests(unittest.TestCase):
         self.assertIn(f"{len(app.RULESETS)} NJ towns. Different plans.", band)
         self.assertNotIn("Two NJ towns", band)
         for name, detail in [("Sussex County", "all 24 towns"), ("Ocean County", "all 33 towns"), ("Monmouth County", "all 53 towns"),
-                             ("Burlington County", "35 towns"), ("Old Bridge Township", "Middlesex County")]:
+                             ("Burlington County", "35 towns"), ("Middlesex County", f"{len(app.BY_COUNTY['Middlesex County'])} towns")]:
             self.assertIn(f"<span>{name}</span><small>{detail}</small>", band)
 
 

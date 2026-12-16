@@ -85,7 +85,8 @@ class BurlingtonTownTests(unittest.TestCase):
         n = len(BURL & set(app.RULESETS))
         self.assertGreater(n, 2)
         self.assertIn(f"{n} Burlington County towns", app.masthead())
-        self.assertIn("Old Bridge Township", app.masthead())
+        middlesex = len(app.BY_COUNTY["Middlesex County"])
+        self.assertIn(f"{middlesex} Middlesex County towns", app.masthead())
 
 
 if __name__ == "__main__":

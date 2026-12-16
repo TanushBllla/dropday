@@ -11,9 +11,9 @@ link, and its sources.
 
 | Level | Where | What you get |
 |---|---|---|
-| **Verified town** | 146 towns: all 53 Monmouth County towns, all 33 Ocean County towns, all 24 Sussex County towns, 35 of Burlington County's 40, and Old Bridge Township (Middlesex County) | A full trip: every item, town and county stops, hours, closures, visit-day check |
-| **County level only** | The other 5 Burlington County towns (Beverly, Edgewater Park, New Hanover, Southampton, Washington) | A trip for the **hazardous waste items** the county's year-round site lists as accepted, with hours, published closures and a visit-day check. Everything else goes to "Needs checking" |
-| **Directory only** | Every other NJ town | Official links (NJDEP Recycle Coach, county coordinator), plus the county's hazardous waste program, marked "County level only". In Atlantic, Camden and Morris it shows dates or the appointment site; in the other 14 counties it says "No upcoming dates posted yet" and gives no date, time or place |
+| **Verified town** | 534 of New Jersey's 565 towns, in all 21 counties: every town in Atlantic, Cumberland, Gloucester, Hunterdon, Monmouth, Ocean, Passaic, Salem and Sussex counties, and most towns in the other 12 | A full trip: every item, town and county stops, hours, closures, visit-day check |
+| **County level only** | 5 Burlington County towns (Beverly, Edgewater Park, New Hanover, Southampton, Washington) | A trip for the **hazardous waste items** the county's year-round site lists as accepted, with hours, published closures and a visit-day check. Everything else goes to "Needs checking" |
+| **Directory only** | 26 towns whose own websites blocked automated reading (listed under "The other 17 counties" below) | Official links (NJDEP Recycle Coach, county coordinator), plus the county's hazardous waste program, marked "County level only". Where the county has posted no upcoming date it says "No upcoming dates posted yet" and gives no date, time or place |
 
 A town is never shown as verified unless its own rules file exists. County-level trips are built by
 `county_plan.py` from `data/nj/county_hhw.json` with the same planner as the verified towns. An item
@@ -144,7 +144,7 @@ The town box starts on **Chesterfield Township**.
    township site has a published closure). Same items, two days, two different plans.
 8. In the town box, start typing a town and pick it from the list, or type a ZIP code and press Enter.
    Try **08060** (a ZIP split across towns) or **Lawrence** (two towns share the name) to see OneTrip
-   ask which one you mean, and **08648** for a *Directory only* town.
+   ask which one you mean, and **08619** (Hamilton, Mercer County, whose website blocked research) for a *Directory only* town.
 
 You can also skip typing: press **Pick items from a list instead** and choose each item yourself.
 Pressing **Suggest items** again starts the list over, so use **Add another item** to keep your answers.
@@ -200,7 +200,7 @@ when it starts. That takes under a second and gives the same model every time.
 | `train.py` | Chooses model settings and the pre-fill rule with grouped cross-validation. |
 | `evaluate.py` | Reproducible comparison on fixed benchmarks. |
 | `model_config.json` | The shipped model's settings and pre-fill rule: v8 since 2026-11-21 (copied from `experiments/v8/candidate/`). |
-| `data/rules.json`, `data/rules_old_bridge.json`, `data/burlington/*.json` | One rules file per verified town: every facility, hour, closure, event date and rule, with its official source link and last-checked date. The Burlington files are built by `scripts/build_burlington_rules.py` from `data/burlington/towns.json` (see "Burlington County towns" below). |
+| `data/rules.json`, `data/rules_old_bridge.json`, `data/rules_sayreville.json`, `data/burlington/*.json` | One rules file per verified town: every facility, hour, closure, event date and rule, with its official source link and last-checked date. The Burlington files are built by `scripts/build_burlington_rules.py` from `data/burlington/towns.json` (see "Burlington County towns" below). |
 | `data/nj/county_hhw.json` | What each county's official household hazardous waste page said (all 21 re-read 2026-12-14; Passaic, Somerset and Middlesex kept their November checks). Confirmed counties show dates; the rest show "No upcoming dates posted yet". County level only. |
 | `data/nj/` | `towns.csv` and `zip_towns.csv` (565 NJ towns, 598 ZIP areas, from Census 2020 files) and `statewide.json` (all 21 counties' official directory links, and which towns are verified). |
 | `scripts/build_nj_lookup.py` | Rebuilds `towns.csv` and `zip_towns.csv` from the Census files. |
@@ -523,12 +523,68 @@ The same day, the counties already covered were re-checked against the towns' ow
 breaks, closures, shorter hours and residents-only rules in Burlington (for example Mount Laurel, Willingboro,
 Florence, Tabernacle), brush-only and leaves-only yards in Ocean, and curbside wording in Sussex.
 
+## Sayreville Borough (added 2026-12-15)
+
+Old Bridge's neighbour in Middlesex County. Its Fort Grumpy Recycling Center (3750 Bordentown Ave) takes computers
+and TVs, rechargeable and car batteries, clothes, brush and leaves, tires (up to 4), scrap metal and appliances
+(fridges with the doors off), for Sayreville residents with proof of residency. OneTrip plans Mondays and Fridays,
+7:30 AM to 12:55 PM (when the gate closes). The 1st and 3rd Saturdays aren't planned, because the borough changes them in April
+and July without posting the dates. Christmas and New Year's Day are closed. Other holidays say "call first",
+because the borough hasn't posted its holiday dates. Paint stays "check first": the county lists a 1st-Friday
+Sayreville paint drop-off, but the borough's guide says Fort Grumpy doesn't take paint. The sources are the borough's
+Fort Grumpy, Sanitation and Recycling Information pages, plus the guide booklet they point to (still the 2025 edition;
+its 2025 closure dates aren't used). The same day, all five county-level Burlington towns were re-read on their own
+websites. None publishes weekly clock hours for its drop-off, and Southampton's two current sources still disagree,
+so they stay at county level. Built by `scripts/build_sayreville_rules.py`, then `scripts/new_items.py`; tested in
+`tests/test_sayreville.py`.
+
+## The other 17 counties (added 2026-12-15)
+
+Every remaining county was added the same day: Atlantic, Bergen, Camden, Cape May, Cumberland, Essex, Gloucester,
+Hudson, Hunterdon, Mercer, Middlesex, Morris, Passaic, Salem, Somerset, Union and Warren (387 new towns).
+
+How each county was done:
+
+1. One researcher read the county's own pages (utility authority, solid waste or hazardous waste program) and wrote
+   down each county site, its hours, its 2027 dates if posted, and what it takes, with a quote and link for each.
+2. Researchers read every town's own website, about 10 towns each: drop-off sites, weekly hours, holiday closures,
+   who may use them, and what they take, again with quotes.
+3. A second reader re-opened the sources for every county and town record and corrected or removed what didn't hold
+   up (for example a Saturday the county's 2026 rules say is closed, or hours that only one old flyer gives).
+4. `scripts/import_county_research.py` turns the checked research into `data/<county>/county.json` and `towns.json`;
+   `scripts/build_county_rules.py <county>` builds one rules file per town, adds the item answers from
+   `data/new_items.json`, and applies `data/<county>/fixes.json`.
+5. A final sanity audit read every planned town stop against the research quotes, and a second reader tried to refute
+   each proposed fix. Only fixes that survived went into `fixes.json`.
+6. `tests/test_counties.py` checks every county folder: real sources and facilities, valid times, no past dates,
+   and that a trip with every item plans on a weekday and a Saturday in January 2027 without a closed stop.
+
+What it means for a resident: 309 of the 387 new towns get at least one planned stop, but about 70% of item answers in
+these towns are "Needs checking". Most counties haven't posted their 2027 hazardous waste or electronics dates yet,
+and many towns' drop-offs open only on certain Saturdays or by appointment. OneTrip doesn't guess those dates.
+
+Rules followed while building:
+
+- A site with no weekly hours (appointment only, "1st Saturday", seasonal) is never planned; its items say what to check.
+- If a town's sources disagree on hours, only the hours they all agree on are used.
+- A county event program that moves between sites (Camden County's hazardous waste days) becomes one stop per site,
+  each with only its own dates, so the plan always names the right address for the chosen day.
+- Items a town only picks up at the curb are "No trip needed", not a stop.
+
+Left out (no trip plan, directory only), because the town's own website blocked every automated read and nothing was
+guessed instead: Closter, Ho-Ho-Kus, Leonia, Norwood and River Vale (Bergen); Audubon, Magnolia, Mount Ephraim,
+Oaklyn, Pine Valley and Voorhees (Camden); West Cape May (Cape May); Maplewood and Millburn (Essex); Weehawken
+(Hudson); Hamilton (Mercer); Highland Park and Monroe (Middlesex); Washington Township (Morris); Franklin and
+Watchung (Somerset); Fanwood and Scotch Plains (Union); Belvidere, Frelinghuysen and Lopatcong (Warren).
+
 ## Limitations
 
-- 146 verified towns (53 in Monmouth County, 33 in Ocean County, 24 in Sussex County, 35 in Burlington County, plus Old Bridge). 5 more get county-level hazardous waste trips only; the rest get the official directory, not a trip plan.
+- 534 verified towns out of 565. 5 Burlington towns get county-level hazardous waste trips only; 26 towns whose sites blocked automated reading get the official directory, not a trip plan.
+- In the 17 counties added on 2026-12-15, about 70% of item answers are "Needs checking", mostly because counties haven't posted 2027 dates and many town drop-offs open only on set Saturdays or by appointment.
+- Town research for those counties was done by AI research agents reading official websites, each record re-checked by a second agent. It was not checked by phone with each town.
 - Burlington town hours come from each town's 2026-27 county-printed brochure, corrected on 2026-12-15 where the town's own website is stricter or newer. Most print no closure dates, so many town sites' holiday closures aren't known.
 - 16 item types. Many real items (mattresses, furniture, cooking oil, small appliances) get the fallback message.
-- For the five newest item types, 558 of the 1,168 town answers are "ask your town" because the town's pages
+- For the five newest item types, 2,064 of the 4,272 town answers are "ask your town" because the town's pages
   didn't say (or Old Bridge's site couldn't be read). Small propane cylinders use only the county's answer.
 - Up to 8 items per plan. The tick boxes on a trip aren't saved: they clear when the plan is rebuilt.
 - The model learned from phrases written for the project and Toronto's public item list, not from real users. Expect lower accuracy on real wording until volunteer phrases are added.

@@ -1,0 +1,29 @@
+{
+  "_about": "Corrections from the 2026-12-15 sanity audit: an auditor read every planned town stop against the town's own words, and a second reader tried to refute each fix. Only fixes that survived are here. scripts/build_county_rules.py applies them.",
+  "checked": "2026-12-15",
+  "fixes": [
+    {
+      "geoid": "3402345900",
+      "town": "Middlesex Borough",
+      "action": "verify_item",
+      "facility": "middlesex_borough_dropoff",
+      "items": [
+        "paint|Latex or water-based"
+      ],
+      "why": "The Recycling Center takes paint only on the first Saturday of the month, not on its other open days. Call Middlesex Borough Public Works to confirm the next paint day before you go.",
+      "evidence": "Middlesex Borough research accepts_quote: \"Paint (ONLY THE 1ST SATURDAY OF THE MONTH)\"; schedule_notes: \"Paint is taken only on the first Saturday of the month.\" The plan still routes latex paint to the center's weekly Tue-Sat hours."
+    },
+    {
+      "geoid": "3402368790",
+      "town": "South Brunswick Township",
+      "action": "verify_item",
+      "facility": "south_brunswick_township_dropoff",
+      "items": [
+        "light_bulbs|Fluorescent tube",
+        "light_bulbs|Compact fluorescent (CFL, the spiral kind)"
+      ],
+      "why": "The South Brunswick Recycling Center takes fluorescent tubes and CFLs only on the 2nd Saturday of the month, 10 AM to 2 PM, not during its regular weekly hours. Bring proof that you live in South Brunswick, and check the date with South Brunswick Public Works before you go.",
+      "evidence": "South Brunswick Special Recycling page (accepts_quote): \"fluorescent bulbs and tubes may be brought to the recycling center every 2nd Saturday of the month from 10AM to 2PM.\" The why text itself also says this. The plan still schedules them at the Mon-Sat 9-4 weekly hours."
+    }
+  ]
+}

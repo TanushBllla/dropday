@@ -55,7 +55,7 @@ class DirectoryTests(unittest.TestCase):
     def test_labels(self):
         self.assertEqual(pl.label(OLD_BRIDGE), "Old Bridge Township, Middlesex County")
         self.assertTrue(pl.is_verified(CHESTERFIELD))
-        self.assertFalse(pl.is_verified("3402139510"))  # Lawrence Township, Mercer
+        self.assertFalse(pl.is_verified("3402129310"))  # Hamilton Township, Mercer: its site blocked our readers
 
 
 if __name__ == "__main__":

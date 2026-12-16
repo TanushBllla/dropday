@@ -26,8 +26,8 @@ Checked against the official pages on 2026-11-09
 | Criterion | Points | What OneTrip shows | Gap |
 |---|---|---|---|
 | Impact on the waste problem | 35 | Routes items people commonly misplace (plastic bags, electronics, paint, oil, batteries) to verified places. It also keeps unsure or unsupported items out of the plan, and shows "X of Y items placed" next to the stop count | No measured impact yet. Run Part B of [VOLUNTEER-PROTOCOL.md](VOLUNTEER-PROTOCOL.md); the results table below stays blank until then |
-| Technical execution | 25 | A trained text classifier, grouped cross-validation, locked holdouts, a keyword baseline, significance tests, 318 unit tests (model, rules, the five newest item types in every town, several items per photo, visit days, 146 verified towns, town lookup, multi-item lines, an app-level regression suite, locked files, the Part B summary, the page's interactions), and a browser check that runs the whole page at phone and desktop widths. v4, v5 and v6 models were tried and held back by a pre-set promotion gate (results/v6_report.md) | OneTrip's own training and test phrases were written by me. Later rounds (v7, v8) were tested on city-written item lists (Toronto, Brisbane) that I labeled, and v3 got 54–58% there. v8 got 95% on Brisbane and shipped, although it missed two pre-set checks narrowly (stated in the write-up). v9 (shipped 2026-12-15) adds five item types and does worse on Brisbane's unchanged rows (88% right, 9 wrong pre-fills against v8's 3). Real phrases from people (Part A) are still needed |
-| Feasibility | 20 | Real facilities and hours, source links with check dates, a warning when the rules get stale, a downloadable checklist, and free local hosting. Each town's rules are one JSON file; adding a town means verifying its facts, not retraining. Unverified NJ towns get the official county directory | 146 towns verified: all of Monmouth, Ocean and Sussex counties, 35 of Burlington's 40, and Old Bridge. Not deployed (on purpose). Say how you would host it, for example on a free Hugging Face Space |
+| Technical execution | 25 | A trained text classifier, grouped cross-validation, locked holdouts, a keyword baseline, significance tests, 332 unit tests (model, rules, the five newest item types in every town, several items per photo, visit days, 534 verified towns, a sanity check of every county folder, town lookup, multi-item lines, an app-level regression suite, locked files, the Part B summary, the page's interactions), and a browser check that runs the whole page at phone and desktop widths. v4, v5 and v6 models were tried and held back by a pre-set promotion gate (results/v6_report.md) | OneTrip's own training and test phrases were written by me. Later rounds (v7, v8) were tested on city-written item lists (Toronto, Brisbane) that I labeled, and v3 got 54–58% there. v8 got 95% on Brisbane and shipped, although it missed two pre-set checks narrowly (stated in the write-up). v9 (shipped 2026-12-15) adds five item types and does worse on Brisbane's unchanged rows (88% right, 9 wrong pre-fills against v8's 3). Real phrases from people (Part A) are still needed |
+| Feasibility | 20 | Real facilities and hours, source links with check dates, a warning when the rules get stale, a downloadable checklist, and free local hosting. Each town's rules are one JSON file; adding a town means verifying its facts, not retraining. Unverified NJ towns get the official county directory | 534 of 565 towns verified, in all 21 counties; about 70% of item answers in the 17 newest counties are still "Needs checking" until counties post 2027 dates, and Old Bridge and Sayreville (Middlesex County). Not deployed (on purpose). Say how you would host it, for example on a free Hugging Face Space |
 | Presentation and demo clarity | 20 | Demo script rehearsed in both towns on 2026-11-09 and again on 2026-11-11 with the new page: a four-step journey that works on a phone, and a side-by-side "same pile, two towns" comparison. Dated screenshot fallback retaken with the new page on 2026-11-11, plain-English reports | Record the video Dec 15–19 |
 
 There are also **Best ML Usage** and **Best Pitch** prizes in the Theme Track. The measured
@@ -50,15 +50,15 @@ app shows the item count next to the stop count so that's visible. Script: [DEMO
 Dec 15–19 with Sat, Dec 19 as the visit day; on Dec 20, use "Any day" (same counts).
 
 **Coverage, stated plainly:**
-- **Verified trip planning: 146 towns.** All 53 Monmouth County towns (the county's two Tinton Falls sites,
-  plus town drop-offs where the town lists the item with an address and weekly hours), all 33 Ocean County towns (county recycling centers from the
-  county's 2026 guide, plus each town's own drop-off where it publishes an address and weekly hours),
-  all 24 Sussex County towns (SCMUA's Lafayette site and its two 2027 hazardous waste days, plus town drop-offs),
-  35 of Burlington County's 40 towns (from each town's official 2026-27 brochure), and Old Bridge.
-  Every fact was read by one agent and checked a second time by another. Stops, hours, closures and
-  eligibility come from official sources with check dates.
-- **Directory only: every other NJ town.** ZIP and town lookup covers all 565 NJ municipalities, but
-  these towns get links to the official county directory and coordinator, never town stops or town hours.
+- **Verified trip planning: 534 of New Jersey's 565 towns.** All 53 Monmouth County towns (the county's two Tinton Falls sites,
+  plus town drop-offs where the town lists the item with an address and weekly hours), all 33 Ocean County towns,
+  all 24 Sussex County towns, 35 of Burlington County's 40 towns (from each town's official 2026-27 brochure), and,
+  added on 2026-12-15, 387 towns in the other 17 counties. Every fact was read by one agent and checked a second time
+  by another, and a final audit re-read every planned town stop. Stops, hours, closures and eligibility come from
+  official sources with check dates. In the 17 newest counties about 70% of item answers are "Needs checking",
+  because most counties haven't posted 2027 dates and many town drop-offs open only on set Saturdays or by appointment.
+- **Directory only: 26 towns** whose own websites blocked automated reading (listed in the README). They get links to
+  the official county directory and coordinator, never town stops or town hours.
 - **County-level hazardous waste trips: 5 towns** in Burlington County
   (added 2026-12-14). The trip covers only items the county's year-round site lists as accepted, with
   hours, published closures and a visit-day check, and is labeled "County level only". Everything else

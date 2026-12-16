@@ -162,7 +162,7 @@ try:
     shot("1-start")
     no_sideways("start")
     check("masthead names the covered towns",
-          "Burlington County towns" in text_of(".mast-cov") and "Old Bridge Township" in text_of(".mast-cov"),
+          "Burlington County towns" in text_of(".mast-cov") and "Middlesex County towns" in text_of(".mast-cov"),
           text_of(".mast-cov")[:120])
     check("town shows a coverage chip", "Ready to plan" in text_of("#town-note"), text_of("#town-note")[:80])
     check("photo readiness is stated", js("document.querySelector('#photo-path') !== null"))
@@ -328,12 +328,12 @@ try:
     # that already shows text: the first key replaces the old text.
     js("document.querySelector('#town input').focus()")
     time.sleep(0.3)
-    type_keys("Cherry Hill")
+    type_keys("Voorhees")
     time.sleep(0.5)
-    check("typing a town replaces the one shown", js("document.querySelector('#town input').value") == "Cherry Hill",
+    check("typing a town replaces the one shown", js("document.querySelector('#town input').value") == "Voorhees",
           js("document.querySelector('#town input').value"))
     check("the town list narrows as you type",
-          js("(l => l.length >= 1 && l.every(li => li.innerText.toLowerCase().includes('cherry hill')))"
+          js("(l => l.length >= 1 && l.every(li => li.innerText.toLowerCase().includes('voorhees')))"
              "([...document.querySelectorAll('ul[class*=option] li')].filter(li => li.offsetParent !== null))"),
           js("[...document.querySelectorAll('ul[class*=option] li')].filter(li => li.offsetParent !== null)"
              ".map(li => li.innerText.trim()).slice(0, 4).join(' | ')"))

@@ -15,7 +15,7 @@ county's on 2026-12-15 and checked by a second reader. A record's "mode" decides
 For the last three, OneTrip uses the county's site when the county's own pages say residents may bring the item there.
 Otherwise the item goes to "Needs checking". Nothing is guessed.
 
-Usage: python scripts/new_items.py   (adds the items to data/rules.json and data/rules_old_bridge.json; run it before
+Usage: python scripts/new_items.py   (adds the items to data/rules.json, data/rules_old_bridge.json and data/rules_sayreville.json; run it before
 the county builders, which copy their item list from data/rules.json)
 """
 import copy
@@ -199,7 +199,7 @@ COUNTY = {
 
 
 def county_route(county, kind, option=None):
-    table = COUNTY[county]
+    table = COUNTY.get(county, {})   # a county with no entry: only the town's own answer counts
     if kind == "fluorescent" and kind not in table:
         kind = "tube" if option == TUBE else "cfl"
     return copy.deepcopy(table.get(kind))
@@ -294,7 +294,7 @@ def town_route(rules, county, name, kind, option, rec, stop, ask):
 def add(rules, county, geoid, recs, stop_of, ask):
     """Add the five items to a town's rules. `stop_of(kind)` gives the facility id of a town stop, or None."""
     name = rules["town"]["name"]
-    for sid, (title, url) in COUNTY_SOURCES[county].items():
+    for sid, (title, url) in COUNTY_SOURCES.get(county, {}).items():
         rules["sources"].setdefault(sid, {"title": title, "url": url, "last_checked": CHECKED})
     if county == "burlington":
         rules["facilities"]["county_complex"] = copy.deepcopy(COMPLEX)
@@ -316,7 +316,7 @@ def add(rules, county, geoid, recs, stop_of, ask):
     rules["items"] = {**items, **out, "not_supported": rules["items"]["not_supported"]}
     used = {s for info in rules["items"].values() for r in (info["options"].values() if "options" in info else [info["route"]])
             for o in [r, *r.get("alternatives", [])] for s in o["sources"]}
-    new = set(COUNTY_SOURCES[county]) - {"county_unacceptable_page"}
+    new = set(COUNTY_SOURCES.get(county, {})) - {"county_unacceptable_page"}
     facility_sources = {s for f in rules["facilities"].values() for s in f["sources"]}
     rules["sources"] = {k: v for k, v in rules["sources"].items() if k not in new or k in used | facility_sources}
 
@@ -325,14 +325,15 @@ def main():
     recs = records()
     for path, county, depot, ask in (
             ("rules.json", "burlington", "chesterfield_depot", "Call Burlington County recycling at (609) 499-1001."),
-            ("rules_old_bridge.json", "middlesex", "old_bridge_rc", "Call Old Bridge recycling at (732) 721-5600 ext. 6107.")):
+            ("rules_old_bridge.json", "middlesex", "old_bridge_rc", "Call Old Bridge recycling at (732) 721-5600 ext. 6107."),
+            ("rules_sayreville.json", "middlesex", "sayreville_fort_grumpy", "Call Sayreville recycling at (732) 390-7008.")):
         rules = json.loads((DATA / path).read_text(encoding="utf-8"))
         geoid = rules["town"]["geoid"] if "town" in rules else "3400512670"
         rules.setdefault("town", {"name": "Chesterfield Township", "county": "Burlington County", "geoid": geoid})
         town = recs.get(geoid, {})
         add(rules, county, geoid, recs, lambda kind: depot if town.get(kind, {}).get("mode") == "dropoff" else None, ask)
         (DATA / path).write_text(json.dumps(rules, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-    print("added the new items to data/rules.json and data/rules_old_bridge.json")
+    print("added the new items to data/rules.json, data/rules_old_bridge.json and data/rules_sayreville.json")
 
 
 if __name__ == "__main__":

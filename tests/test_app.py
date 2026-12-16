@@ -280,18 +280,18 @@ class AppFlowTests(PinnedToday):
         self.assertIn("Only on set days.</strong> Next: Sat, Nov 14, 8:00 AM–12:00 PM", plan)
 
     def test_directory_only_town(self):
-        lawrence = "3402139510"
-        plan = app.make_plan(LIST, lawrence, "2026-12-12", *items("laptop", "plastic_bags", "paint"),
+        hamilton = "3402129310"
+        plan = app.make_plan(LIST, hamilton, "2026-12-12", *items("laptop", "plastic_bags", "paint"),
                              *items(None, None, "Oil-based"))
         self.assertIn("Directory only", plan)
-        self.assertIn("Lawrence Township, Mercer County", plan)
+        self.assertIn("Hamilton Township, Mercer County", plan)
         self.assertIn("Recycle Coach for Mercer County", plan)
         self.assertIn("Mercer County hazardous waste program", plan)  # no 2027 date posted: program, no date
         self.assertIn("No upcoming dates posted yet", plan)
         self.assertIn("Your confirmed items", plan)                   # MCIA's page gives no item list
         self.assertNotIn('<section class="stop">', plan)
         self.assertNotIn('class="visit-time"', plan)
-        hidden = app.checklist_file(LIST, lawrence, "", *items("laptop", "plastic_bags", "paint"),
+        hidden = app.checklist_file(LIST, hamilton, "", *items("laptop", "plastic_bags", "paint"),
                                     *items(None, None, "Oil-based"))
         self.assertFalse(hidden["visible"])
 
@@ -306,7 +306,7 @@ class AppFlowTests(PinnedToday):
         town, note, _ = app.resolve_town("Hogwarts")
         self.assertIsNone(town)
         self.assertIn("No New Jersey town", note)
-        self.assertIn("doesn't cover this town's own policies", app.choose_town("3402139510")[1])
+        self.assertIn("doesn't cover this town's own policies", app.choose_town("3402129310")[1])
 
     def test_optional_address_sends_only_a_zip_or_town(self):
         town, note, picker, box = app.on_address("08857", CH)
@@ -511,7 +511,7 @@ class PolishedJourneyTests(PinnedToday):
 
     def test_coverage_notes_are_labelled(self):
         self.assertIn("Ready to plan", app.town_status(CH))
-        self.assertIn("Directory only", app.town_status("3402139510"))
+        self.assertIn("Directory only", app.town_status("3402129310"))
         self.assertEqual(app.town_status(None), "")
 
     def test_town_box_takes_a_listed_town_a_zip_or_a_name(self):
@@ -545,7 +545,7 @@ class PolishedJourneyTests(PinnedToday):
         self.assertIn("Needs checking", ob)
         self.assertIn("Sat, Dec 12", html)
         # Never for a town OneTrip hasn't verified, and never before every item is confirmed.
-        self.assertEqual(app.compare_towns(texts, "3402139510", "2026-12-12", *args), "")
+        self.assertEqual(app.compare_towns(texts, "3402129310", "2026-12-12", *args), "")
         self.assertEqual(app.compare_towns(texts, CH, "2026-12-12", *self.answers(["laptop", None, "paint"])), "")
 
     def test_compare_is_offered_only_under_a_verified_trip(self):
@@ -554,8 +554,8 @@ class PolishedJourneyTests(PinnedToday):
         self.assertTrue(box["visible"])
         self.assertEqual(button["value"], "Compare with Old Bridge Township")
         self.assertTrue(download["visible"])
-        directory = app.make_plan(LIST, "3402139510", "", *args)
-        self.assertFalse(app.trip_extras(directory, LIST, "3402139510", "", args)[1]["visible"])
+        directory = app.make_plan(LIST, "3402129310", "", *args)
+        self.assertFalse(app.trip_extras(directory, LIST, "3402129310", "", args)[1]["visible"])
         self.assertFalse(app.trip_extras(app.PLAN_PLACEHOLDER, LIST, CH, "", args)[1]["visible"])
         other, note, _, box = app.switch_town(CH)
         self.assertEqual((other, box["value"]), (OB, OB))

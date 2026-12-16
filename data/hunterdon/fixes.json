@@ -1,0 +1,29 @@
+{
+  "_about": "Corrections from the 2026-12-15 sanity audit: an auditor read every planned town stop against the town's own words, and a second reader tried to refute each fix. Only fixes that survived are here. scripts/build_county_rules.py applies them.",
+  "checked": "2026-12-15",
+  "fixes": [
+    {
+      "geoid": "3401924870",
+      "town": "Franklin Township",
+      "action": "verify_item",
+      "facility": "franklin_township_dropoff",
+      "items": [
+        "metal_appliances|Fridge, freezer, AC, or dehumidifier"
+      ],
+      "why": "Franklin Township takes air conditioners and dehumidifiers only on its Saturday Clean-Up days (four a year, 8 am to noon), not during the yard's weekday hours. Fridges and freezers need a seal showing the Freon was removed. Call Public Works for the next Clean-Up date before you go.",
+      "evidence": "Planned item's own why text: 'Only on the Saturday Clean-Up days (4 a year, 8 am to noon): air conditioners and dehumidifiers are taken.' The researchers' decision says: 'Appliances with coolant are marked drop-off only because the township's 2026 Clean-Up Day notices say air conditioners and dehumidifiers are taken on Clean-Up days... These are not weekly hours.' The stop is planned on the DPW yard's weekly Mon-Thu 7:00-3:30 hours (data/hunterdon/towns.json)."
+    },
+    {
+      "geoid": "3401937065",
+      "town": "Kingwood Township",
+      "action": "verify_item",
+      "facility": "kingwood_township_dropoff",
+      "items": [
+        "metal_appliances|Fridge, freezer, AC, or dehumidifier",
+        "metal_appliances|Washer, dryer, stove, or dishwasher"
+      ],
+      "why": "Kingwood takes appliances only on its Saturday Clean-Up Days (9 am to noon), with a free resident permit from the Municipal Building, not at the weekday metal dumpster. Fridges, freezers and ACs also need proof the Freon was removed. The 2027 dates are not posted yet, so check with the township first.",
+      "evidence": "Why texts: fridge 'Only on Clean-Up Days, and only with certification that the Freon was removed'; washer 'Only on the Saturday Clean-Up Days (9 a.m.-12 p.m.) with a free resident permit'. Schedule note: 2026 Clean-Up dates were April 11 to October 17, and '2027 dates are not posted yet.' Decision: 'Appliances are marked drop-off on Clean-Up Days only... these are not weekly hours. The weekday metal dumpster is not assumed to...' The stops are planned on the dumpster's weekday 7:00-2:30 hours (data/hunterdon/towns.json)."
+    }
+  ]
+}

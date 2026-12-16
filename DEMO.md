@@ -81,9 +81,9 @@ updates by itself.
   ended Dec 12, so that side-by-side is weaker now.
 
 **2:00–2:15 How far it reaches.**
-"OneTrip plans full trips in 146 New Jersey towns: every town in Monmouth, Ocean and Sussex counties,
-35 of Burlington's 40, and Old Bridge." Then type **08648** (Lawrence, Mercer County): "Towns I
-haven't verified never get guessed town stops or hours. Most get **Directory only**: the official
+"OneTrip plans full trips in 534 of New Jersey's 565 towns, in all 21 counties." Then type **08619** (Hamilton,
+Mercer County): "Towns I couldn't verify never get guessed town stops or hours. Hamilton's website blocked my
+research, so it gets **Directory only**: the official
 links, plus the county's hazardous waste program. When the county hasn't posted 2027 dates, it says
 so." Optionally type **Beverly** (Burlington County): "In some counties it can still plan the
 county's hazardous waste site from the county's own page. The paint gets a stop. The county's

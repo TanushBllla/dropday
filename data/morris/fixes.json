@@ -1,0 +1,40 @@
+{
+  "_about": "Corrections from the 2026-12-15 sanity audit: an auditor read every planned town stop against the town's own words, and a second reader tried to refute each fix. Only fixes that survived are here. scripts/build_county_rules.py applies them.",
+  "checked": "2026-12-15",
+  "fixes": [
+    {
+      "geoid": "3402750130",
+      "town": "Netcong Borough",
+      "action": "verify_item",
+      "facility": "netcong_borough_dropoff",
+      "items": [
+        "metal_appliances|Pipes, pots, tools, or other metal"
+      ],
+      "why": "Netcong's Recycling Center takes scrap metal only on the third Friday of each month, not during its regular Wednesday and Saturday hours. Call Public Works at 973-347-6664 to confirm the next scrap metal day.",
+      "evidence": "accepts_quote (netcong.org/recycling): \"Scrap Metal, including allumin, tin, steel, cast iron (third fridays of each month only)\". The planned why text itself says \"on the third Friday of each month only, not during regular hours\", but the stop is planned in the Wed 8-12 / Sat 8-16 hours because item_hours is empty."
+    },
+    {
+      "geoid": "3402750130",
+      "town": "Netcong Borough",
+      "action": "verify_item",
+      "facility": "netcong_borough_dropoff",
+      "items": [
+        "metal_appliances|Fridge, freezer, AC, or dehumidifier",
+        "metal_appliances|Washer, dryer, stove, or dishwasher"
+      ],
+      "why": "Netcong lists appliances at its Recycling Center but does not say whether they are taken during regular hours or only on scrap metal days (third Fridays). Call Public Works at 973-347-6664 before bringing one.",
+      "evidence": "towns.json unverified: \"Whether appliances are accepted during regular hours or only on scrap metal Fridays\". The why text says \"Call DPW (973-347-6664) to confirm the drop-off day, since scrap metal is only taken on third Fridays.\""
+    },
+    {
+      "geoid": "3402750130",
+      "town": "Netcong Borough",
+      "action": "verify_item",
+      "facility": "netcong_borough_dropoff",
+      "items": [
+        "plastic_bags"
+      ],
+      "why": "Netcong took plastic bags and film for a time-limited Trex bench challenge announced in September 2025, which may have ended. Call Borough Hall or Public Works at 973-347-6664 to ask whether bags are still collected.",
+      "evidence": "dropday_decisions: \"Plastic bags are marked accepted because of the borough's Trex Recycling Challenge (flyer from September 2025). The challenge has a 1,000 lb goal and may end.\" unverified: \"whether the Trex plastic film challenge is still running\"."
+    }
+  ]
+}
