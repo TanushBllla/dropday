@@ -1,0 +1,512 @@
+{
+  "region": "Milan township, Erie County, OH",
+  "town": {
+    "name": "Milan township",
+    "county": "Erie County, OH",
+    "geoid": "3904350148",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.eriecounty.oh.gov/SolidWasteDistrict.aspx, call Erie County Solid Waste Management District at (419) 433-7303.",
+  "sources": {
+    "oh_erie_swd": {
+      "title": "Erie County Solid Waste District / Recycling",
+      "url": "https://www.eriecounty.oh.gov/SolidWasteDistrict.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "oh_erie_dropoff": {
+      "title": "Erie County: Recycling Drop-Off Locations",
+      "url": "https://www.eriecounty.oh.gov/DropOffLocations.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "oh_erie_rules": {
+      "title": "Erie County Recycling Rules (drop-off do and do not list)",
+      "url": "https://filecabinet9.eschoolview.com/48D1DF08-A331-4FC0-B509-BA6699BFA512/92a37a10-43b9-47aa-9889-14ac7b9a3aa8.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "oh_erie_brochure": {
+      "title": "Erie County Solid Waste Management District recycling brochure",
+      "url": "https://filecabinet9.eschoolview.com/153FF18E-F95F-4344-AE18-B2AE93FA872A/4cabe757-948e-449f-aa13-17162e6f8336.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "oh_erie_curbside": {
+      "title": "Erie County: Curbside Recycling",
+      "url": "https://www.eriecounty.oh.gov/CurbsideRecycling.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "oh_erie_hhw": {
+      "title": "Erie County: Household Hazardous Wastes",
+      "url": "https://www.eriecounty.oh.gov/HouseholdHazardousWastes.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "oh_erie_hhw_form": {
+      "title": "Erie County October 9, 2027 HHW registration form (lists accepted materials)",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSf9wcIalJ3Sjq1xk53bCc6HiSgXxt7Yr2cEObo_8MkXbX8AmQ/viewform",
+      "last_checked": "2026-12-15"
+    },
+    "oh_erie_nonhaz": {
+      "title": "Erie County: Household Non-Hazardous Waste",
+      "url": "https://www.eriecounty.oh.gov/HouseholdNon-HazardousWaste.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "oh_erie_electronics": {
+      "title": "Erie County: Electronics (includes batteries, cell phones, computers)",
+      "url": "https://www.eriecounty.oh.gov/Electronics.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "oh_erie_organics": {
+      "title": "Erie County: Organics (yard waste)",
+      "url": "https://www.eriecounty.oh.gov/Organics.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "oh_erie_landfill": {
+      "title": "Erie County Landfill Division (hours and holidays)",
+      "url": "https://www.eriecounty.oh.gov/Landfill.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "oh_erie_contact": {
+      "title": "Erie County Solid Waste District: Contact",
+      "url": "https://www.eriecounty.oh.gov/Contact.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "oh_epa_hhw_guide": {
+      "title": "Ohio EPA: Handling Household Hazardous Waste",
+      "url": "https://dam.assets.ohio.gov/image/upload/epa.ohio.gov/Portals/41/p2/HouseholdHW.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "oh_epa_state_plan_2001": {
+      "title": "Ohio EPA: State Solid Waste Management Plan (2001), restrictions on yard waste",
+      "url": "https://dam.assets.ohio.gov/image/upload/epa.ohio.gov/Portals/34/document/general/2001_state_plan.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "oh_epa_swmd_contacts": {
+      "title": "Ohio EPA: solid waste management district contacts",
+      "url": "https://dam.assets.ohio.gov/image/upload/epa.ohio.gov/Portals/34/document/general/swmd_contacts.pdf",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "2027 HHW collection is far off",
+      "detail": "The next household hazardous waste collection is Saturday, October 9, 2027, 1-3 PM. Registration is required. Before then, call (419) 433-7303 about hazardous items. Latex paint is not accepted.",
+      "source": "oh_erie_hhw"
+    },
+    {
+      "topic": "No posted hours for drop-off bins",
+      "detail": "The county posts no hours for its recycling bins at the landfill or Groton Township. Only the landfill's own hours are posted, and it is unclear whether the bins follow them. Because of this, no item is routed to the bin sites.",
+      "source": "oh_erie_dropoff"
+    },
+    {
+      "topic": "Margaretta Township drop-off closed",
+      "detail": "The Margaretta Township garage recycling drop-off closed on September 30, 2026. The county's brochure still lists it.",
+      "source": "oh_erie_swd"
+    },
+    {
+      "topic": "Sandusky drop-off is city-only",
+      "detail": "The Sandusky Services Center drop-off (1024 Cement Ave) is for City of Sandusky residents only.",
+      "source": "oh_erie_dropoff"
+    },
+    {
+      "topic": "Landfill address differs",
+      "detail": "The county shows the landfill as 10101 Hoover Rd on the drop-off page and brochure, 10102 Hoover Rd on the landfill and hazardous waste pages, and 10105 Hoover Rd on the Margaretta closing notice. All are the same landfill in Milan; check the address before you go.",
+      "source": "oh_erie_landfill"
+    },
+    {
+      "topic": "Holiday closures not dated",
+      "detail": "The landfill lists holiday closures by name only (New Year's Day, Memorial Day, Independence Day, Labor Day, Thanksgiving, Christmas), not as dates.",
+      "source": "oh_erie_landfill"
+    },
+    {
+      "topic": "No state paint or e-waste program found",
+      "detail": "No Ohio statewide paint program or household electronics landfill ban was found in the Ohio EPA sources fetched. The Ohio EPA household hazardous waste guide is dated April 2015 and the yard waste ruling comes from the 2001 state plan.",
+      "source": "oh_epa_hhw_guide"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Erie County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "oh_erie_swd"
+    }
+  ],
+  "facilities": {
+    "erie_hhw_collection": {
+      "name": "Erie County Household Hazardous Waste Collection (annual one-day event)",
+      "address": "Erie County Landfill, 10102 Hoover Rd, Milan, OH 44846",
+      "where": "Annual one-day collection at the landfill.",
+      "regular_hours": {},
+      "phone": "(419) 433-7303",
+      "sources": [
+        "oh_erie_hhw",
+        "oh_erie_swd",
+        "oh_erie_hhw_form"
+      ],
+      "schedule_notes": [
+        "Saturday, October 9, 2027, 1 PM to 3 PM. Registration is required using the county's online form.",
+        "The 2026 collection (October 10, 2026) has passed."
+      ],
+      "closures": [],
+      "closures_checked": false,
+      "eligibility_known": true,
+      "eligibility": [
+        "Erie County Solid Waste District residents only. No businesses."
+      ],
+      "prep": [
+        "Register on the county's Google form first. It asks which materials you bring and which township, village or city you live in.",
+        "Latex paint is not accepted at this event.",
+        "The form lists: oil-based paint, cleaners, pesticides and herbicides, fertilizers, fluorescent bulbs, propane tanks, paint thinner, mercury, reactives, tar, solvents, aerosols, acids and bases, fuels and oils, antifreeze, fire extinguishers, light ballasts."
+      ],
+      "event_dates": {
+        "2027-10-09": [
+          [
+            "13:00",
+            "15:00"
+          ]
+        ]
+      }
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "Erie County does not run an electronics drop-off. Its Electronics page lists Staples (5500 Milan Rd, Sandusky, 419-626-8077), Best Buy (4210 Milan Rd, Sandusky, 419-621-1877) and the Goodwill Dollar Store (419 W. Market St, Sandusky) for computers, laptops and printers. The brochure says Best Buy takes tube TVs 32 inches and under and flat screens 50 inches and under; Veolia (North Jackson) and Ohio Drop Off Recycling Center (Columbus) take old tube TVs, and the county says to call for prices. Call first. Erase your data yourself. Ohio EPA says to use hazardous waste collection days or store e-waste programs instead of landfills. Call Erie County Solid Waste Management District at (419) 433-7303.",
+        "sources": [
+          "oh_erie_electronics",
+          "oh_erie_brochure",
+          "oh_epa_hhw_guide"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "Erie County does not run an electronics drop-off. Its Electronics page lists Staples (5500 Milan Rd, Sandusky, 419-626-8077), Best Buy (4210 Milan Rd, Sandusky, 419-621-1877) and the Goodwill Dollar Store (419 W. Market St, Sandusky) for computers, laptops and printers. The brochure says Best Buy takes tube TVs 32 inches and under and flat screens 50 inches and under; Veolia (North Jackson) and Ohio Drop Off Recycling Center (Columbus) take old tube TVs, and the county says to call for prices. Call first. Erase your data yourself. Ohio EPA says to use hazardous waste collection days or store e-waste programs instead of landfills. Call Erie County Solid Waste Management District at (419) 433-7303.",
+        "sources": [
+          "oh_erie_electronics",
+          "oh_erie_brochure",
+          "oh_epa_hhw_guide"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The county does not take plastic bags in its drop-off bins. Its brochure says to take them to Walmart (Sandusky), Kroger (Sandusky) or Giant Eagle (Vermilion). Those are stores, so OneTrip cannot confirm hours. Call Erie County Solid Waste Management District at (419) 433-7303.",
+        "sources": [
+          "oh_erie_rules",
+          "oh_erie_brochure"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "facility",
+          "facility": "erie_hhw_collection",
+          "why": "Oil-based paint, varnish and paint thinner are household hazardous waste. The county takes them at its one-day collection on Saturday, October 9, 2027, 1-3 PM at the Erie County Landfill. You must register online first, and only Erie County residents may use it. For small amounts, the county also says oil-based paint can be hardened with sawdust or cat litter and put in the trash.",
+          "sources": [
+            "oh_erie_hhw",
+            "oh_erie_hhw_form",
+            "oh_erie_swd"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "home",
+          "why": "No trip needed: the county says to dry latex paint out (kitty litter, sawdust or plaster of paris), then put the can and the dried paint in the trash. Latex paint will not be accepted at the 2027 hazardous waste collection.",
+          "sources": [
+            "oh_erie_hhw",
+            "oh_erie_swd"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. Oil-based paint, varnish and paint thinner are household hazardous waste. The county takes them at its one-day collection on Saturday, October 9, 2027, 1-3 PM at the Erie County Landfill. You must register online first, and only Erie County residents may use it. For small amounts, the county also says oil-based paint can be hardened with sawdust or cat litter and put in the trash. No trip needed: the county says to dry latex paint out (kitty litter, sawdust or plaster of paris), then put the can and the dried paint in the trash. Latex paint will not be accepted at the 2027 hazardous waste collection. Call Erie County Solid Waste Management District at (419) 433-7303.",
+          "sources": [
+            "oh_erie_hhw",
+            "oh_erie_hhw_form",
+            "oh_erie_swd"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "home",
+          "why": "No trip needed: ohio EPA says single-use batteries can go in the household trash if you cannot recycle them. Never burn them or open them. The county also lists dry-cell drop-offs such as Huron Ace Hardware (402 Cleveland Rd E, 419-433-4797), if you would rather recycle.",
+          "sources": [
+            "oh_epa_hhw_guide",
+            "oh_erie_electronics"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "The county's lists do not say which of its small-battery sites take rechargeable or lithium batteries. Cell phones go to Best Buy (4210 Milan Rd) or Staples (5500 Milan Rd). Ohio EPA says to use the Call2Recycle store locator at call2recycle.org. OneTrip cannot pick a store for you. Never put lithium batteries in a recycling bin. Call Erie County Solid Waste Management District at (419) 433-7303.",
+          "sources": [
+            "oh_erie_electronics",
+            "oh_erie_brochure",
+            "oh_epa_hhw_guide"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "Ohio law bars vehicle lead-acid batteries from landfills, so they must be recycled. Retailers that sell them usually take an old one when you buy a new one. The county also lists places that take them without a purchase: Bob's Auto Wrecking (12602 St. Rt. 13, Milan, 419-499-2005), Firestone (4320 Milan Rd, Sandusky, 419-871-0095), Galloway Brothers (2717 Old Railroad, Sandusky, 419-626-8492) and others. Some limit amounts or charge a fee, so call first. Call Erie County Solid Waste Management District at (419) 433-7303.",
+          "sources": [
+            "oh_epa_hhw_guide",
+            "oh_erie_electronics"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. No trip needed: ohio EPA says single-use batteries can go in the household trash if you cannot recycle them. Never burn them or open them. The county also lists dry-cell drop-offs such as Huron Ace Hardware (402 Cleveland Rd E, 419-433-4797), if you would rather recycle. The county's lists do not say which of its small-battery sites take rechargeable or lithium batteries. Cell phones go to Best Buy (4210 Milan Rd) or Staples (5500 Milan Rd). Ohio EPA says to use the Call2Recycle store locator at call2recycle.org. OneTrip cannot pick a store for you. Never put lithium batteries in a recycling bin. Ohio law bars vehicle lead-acid batteries from landfills, so they must be recycled. Retailers that sell them usually take an old one when you buy a new one. The county also lists places that take them without a purchase: Bob's Auto Wrecking (12602 St. Rt. 13, Milan, 419-499-2005), Firestone (4320 Milan Rd, Sandusky, 419-871-0095), Galloway Brothers (2717 Old Railroad, Sandusky, 419-626-8492) and others. Some limit amounts or charge a fee, so call first. Call Erie County Solid Waste Management District at (419) 433-7303.",
+          "sources": [
+            "oh_epa_hhw_guide",
+            "oh_erie_electronics",
+            "oh_erie_brochure"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "Erie County lists shops that take used motor oil, such as Advance Auto Parts (2238 Campbell St, Sandusky, 419-624-8950), Griff's Engine & Machine (710 Erie St, Sandusky, 419-625-0783) and Bob's Auto Wrecking (12602 St. Rt. 13, Milan, 419-499-2005). The county warns that some limit the amount or charge a fee, so call first. Ohio EPA says to pour used oil into a sealed container and never mix it with other fluids. Call Erie County Solid Waste Management District at (419) 433-7303.",
+        "sources": [
+          "oh_erie_hhw",
+          "oh_erie_brochure",
+          "oh_epa_hhw_guide"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "facility",
+        "facility": "erie_hhw_collection",
+        "why": "The county takes cleaners, pesticides, fertilizers, solvents, acids and bases, antifreeze and fire extinguishers at its one-day collection on Saturday, October 9, 2027, 1-3 PM at the Erie County Landfill, 10102 Hoover Rd, Milan. You must register online first. Only Erie County residents may use it, and no businesses. Antifreeze is also taken at Firestone (4320 Milan Rd, Sandusky, 419-871-0095).",
+        "sources": [
+          "oh_erie_hhw",
+          "oh_erie_hhw_form",
+          "oh_erie_swd"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The county lists Salvation Army (3333 Columbus Ave, Sandusky, 419-626-3862), Sandusky Goodwill (924 E. Perkins Ave, 419-625-2910), Huron Goodwill (422 Cleveland Rd, 419-433-7542) and Goodwill Dollar Store (419 W. Market St, Sandusky) for clothing. It posts no hours, so call before you go. Call Erie County Solid Waste Management District at (419) 433-7303.",
+        "sources": [
+          "oh_erie_nonhaz",
+          "oh_erie_brochure"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "The county lists Barnes Nursery Compost Facility, 1630 Camp Rd, Huron (419-433-5525) and says to call for rates and hours. Ohio EPA's 2001 state plan says Ohio bans source-separated yard waste from landfills, so do not bag it with your trash. Call Erie County Solid Waste Management District at (419) 433-7303.",
+        "sources": [
+          "oh_erie_organics",
+          "oh_epa_state_plan_2001"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "oh_erie_curbside",
+          "oh_erie_dropoff",
+          "oh_erie_rules",
+          "oh_erie_brochure"
+        ],
+        "why": "OneTrip couldn't confirm Milan township's curbside pickup for paper and cardboard. Call Erie County Solid Waste Management District at (419) 433-7303."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The county's recycling policies accept only food and beverage cans, and say non-food cans cannot go in its drop-off bins. They do not say what to do with empty aerosol cans. Ask the county at (419) 433-7303 or your trash hauler. Call Erie County Solid Waste Management District at (419) 433-7303.",
+          "sources": [
+            "oh_erie_rules"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "facility",
+          "facility": "erie_hhw_collection",
+          "why": "The county's 2027 hazardous waste registration form lists aerosols as accepted. The collection is Saturday, October 9, 2027, 1-3 PM at the Erie County Landfill, with online registration required and Erie County residents only. For a small can, the county also says to spray out the paint outdoors into a cardboard box, let it dry, and put the empty can in the trash.",
+          "sources": [
+            "oh_erie_hhw_form",
+            "oh_erie_hhw",
+            "oh_erie_swd"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "facility",
+          "facility": "erie_hhw_collection",
+          "why": "The county's 2027 hazardous waste registration form lists aerosols as accepted. The collection is Saturday, October 9, 2027, 1-3 PM at the Erie County Landfill, with online registration required and Erie County residents only.",
+          "sources": [
+            "oh_erie_hhw_form",
+            "oh_erie_hhw",
+            "oh_erie_swd"
+          ]
+        },
+        "Not sure": {
+          "type": "facility",
+          "facility": "erie_hhw_collection",
+          "why": "The county's 2027 hazardous waste registration form lists aerosols as accepted. The collection is Saturday, October 9, 2027, 1-3 PM at the Erie County Landfill, with online registration required and Erie County residents only. For a small can, the county also says to spray out the paint outdoors into a cardboard box, let it dry, and put the empty can in the trash.",
+          "sources": [
+            "oh_erie_hhw_form",
+            "oh_erie_hhw",
+            "oh_erie_swd"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Milan township's policy for bottles and cans, so it won't guess. Call Erie County Solid Waste Management District at (419) 433-7303.",
+        "sources": [
+          "oh_erie_swd"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Milan township's policy for fluorescent tubes, so it won't guess. Call Erie County Solid Waste Management District at (419) 433-7303.",
+          "sources": [
+            "oh_erie_swd"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Milan township's policy for CFLs, so it won't guess. Call Erie County Solid Waste Management District at (419) 433-7303.",
+          "sources": [
+            "oh_erie_swd"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Milan township's policy for LED and older-style bulbs, so it won't guess. Call Erie County Solid Waste Management District at (419) 433-7303.",
+          "sources": [
+            "oh_erie_swd"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Erie County Solid Waste Management District at (419) 433-7303.",
+          "sources": [
+            "oh_erie_swd"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Milan township's policy for car tires, so it won't guess. Call Erie County Solid Waste Management District at (419) 433-7303.",
+        "sources": [
+          "oh_erie_swd"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Milan township's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Erie County Solid Waste Management District at (419) 433-7303.",
+          "sources": [
+            "oh_erie_swd"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Milan township's policy for large appliances, so it won't guess. Call Erie County Solid Waste Management District at (419) 433-7303.",
+          "sources": [
+            "oh_erie_swd"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Milan township's policy for scrap metal, so it won't guess. Call Erie County Solid Waste Management District at (419) 433-7303.",
+          "sources": [
+            "oh_erie_swd"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Erie County Solid Waste Management District at (419) 433-7303.",
+          "sources": [
+            "oh_erie_swd"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Milan township's policy for propane tanks, so it won't guess. Call Erie County Solid Waste Management District at (419) 433-7303.",
+          "sources": [
+            "oh_erie_swd"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Milan township sends these, so it won't guess. Never put one in the trash or recycling. Call Erie County Solid Waste Management District at (419) 433-7303.",
+          "sources": [
+            "oh_erie_swd"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Erie County Solid Waste Management District at (419) 433-7303.",
+          "sources": [
+            "oh_erie_swd"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "oh_erie_swd"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

@@ -1,0 +1,385 @@
+{
+  "region": "District 9 area, Caddo Parish, LA",
+  "town": {
+    "name": "District 9 area",
+    "county": "Caddo Parish, LA",
+    "geoid": "2201795371",
+    "area": true
+  },
+  "fallback_contact": "Check https://deq.louisiana.gov/recycling, call Louisiana Department of Environmental Quality (602 North 5th St, Baton Rouge) at 225-219-3070.",
+  "sources": {
+    "la_deq_recycling": {
+      "title": "LDEQ Recycling Programs and Information",
+      "url": "https://deq.louisiana.gov/recycling",
+      "last_checked": "2026-12-15"
+    },
+    "la_deq_resources": {
+      "title": "LDEQ Recycling Resources and Recyclers (local and parish recycling links)",
+      "url": "https://deq.louisiana.gov/page/recycling-resources-and-recyclers",
+      "last_checked": "2026-12-15"
+    },
+    "la_deq_scr13": {
+      "title": "LDEQ report: A Study of Strategies to Increase Plastic Recycling in Louisiana (SCR 13), sections 8.1-8.2",
+      "url": "https://www.deq.louisiana.gov/assets/images/Pages/Land/Recycling/SCR13ReportFINAL.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "la_lsu_hhw": {
+      "title": "Safe Storage of Household Hazardous Waste (LSU AgCenter, funded through LDEQ, hosted by LDEQ)",
+      "url": "https://deq.louisiana.gov/assets/docs/Water/Pub2994-K-NPS-Household-Hazardous-Waste.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "la_deq_mrfs": {
+      "title": "LDEQ Recycling Collection Centers and MRFs (Recycling Basics)",
+      "url": "https://deq.louisiana.gov/page/recycling-collection-centers-and-mrfs",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No statewide HHW program",
+      "detail": "LDEQ says Household Hazardous Waste collection days are set up by local municipalities. No statewide list of sites or dates was found.",
+      "source": "la_deq_scr13"
+    },
+    {
+      "topic": "State landfill bans",
+      "detail": "A 2007 state-hosted guide says Louisiana bans household lead-acid batteries, small sealed lead-acid batteries, used oil and whole waste tires from municipal landfills. No newer LDEQ page confirming this was found.",
+      "source": "la_lsu_hhw"
+    },
+    {
+      "topic": "No statewide paint, e-waste or thermostat program found",
+      "detail": "No official Louisiana page for PaintCare, an electronics takeback law or a thermostat program was found on LDEQ pages.",
+      "source": "la_deq_recycling"
+    },
+    {
+      "topic": "Old source",
+      "detail": "The household hazardous waste storage guide is dated 2007; the SCR 13 report is dated March 2023.",
+      "source": "la_lsu_hhw"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Louisiana's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "la_deq_recycling"
+    }
+  ],
+  "facilities": {},
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "LDEQ says electronics are a universal waste that retailers and local household hazardous waste collection days take, but it lists no statewide drop-off site. Ask your parish or city, or the store that sold it, or start at the LDEQ Recycling Resources and Recyclers page. Call Louisiana Department of Environmental Quality (602 North 5th St, Baton Rouge) at 225-219-3070.",
+        "sources": [
+          "la_deq_scr13",
+          "la_deq_resources"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "LDEQ says electronics are a universal waste that retailers and local household hazardous waste collection days take, but it lists no statewide drop-off site. Ask your parish or city, or the store that sold it, or start at the LDEQ Recycling Resources and Recyclers page. Call Louisiana Department of Environmental Quality (602 North 5th St, Baton Rouge) at 225-219-3070.",
+        "sources": [
+          "la_deq_scr13",
+          "la_deq_resources"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "LDEQ's recycling basics page says flexible plastics like grocery bags cannot be recycled in the bin. Ask your city or parish, or a store, if anyone takes them. Call Louisiana Department of Environmental Quality (602 North 5th St, Baton Rouge) at 225-219-3070.",
+        "sources": [
+          "la_deq_mrfs"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "LDEQ pages list no statewide drop-off for oil-based paint. LDEQ lists no statewide household hazardous waste site and says local municipalities set up collection days, so check your city or parish (start at the LDEQ Recycling Resources and Recyclers page). Call Louisiana Department of Environmental Quality (602 North 5th St, Baton Rouge) at 225-219-3070.",
+          "sources": [
+            "la_deq_scr13",
+            "la_lsu_hhw"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "A state-hosted guide says leftover paint can be dried in its can and thrown out only 'if local regulations permit'. Check with your parish or city first. Lead-based or mercury paints are hazardous waste. Call Louisiana Department of Environmental Quality (602 North 5th St, Baton Rouge) at 225-219-3070.",
+          "sources": [
+            "la_lsu_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. LDEQ pages list no statewide drop-off for oil-based paint. LDEQ lists no statewide household hazardous waste site and says local municipalities set up collection days, so check your city or parish (start at the LDEQ Recycling Resources and Recyclers page). A state-hosted guide says leftover paint can be dried in its can and thrown out only 'if local regulations permit'. Check with your parish or city first. Lead-based or mercury paints are hazardous waste. Call Louisiana Department of Environmental Quality (602 North 5th St, Baton Rouge) at 225-219-3070.",
+          "sources": [
+            "la_deq_scr13",
+            "la_lsu_hhw"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "The state pages do not say alkaline batteries may go in the trash everywhere. Ask your parish or city. Call Louisiana Department of Environmental Quality (602 North 5th St, Baton Rouge) at 225-219-3070.",
+          "sources": [
+            "la_deq_scr13",
+            "la_lsu_hhw"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "LDEQ says batteries are a universal waste that retailers and local collection days take. Lithium-ion batteries are a fire risk, so do not put them in trash or recycling bins. Ask your parish or city, or a battery retailer. Call Louisiana Department of Environmental Quality (602 North 5th St, Baton Rouge) at 225-219-3070.",
+          "sources": [
+            "la_deq_scr13"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "A 2007 state-hosted guide says Louisiana bans lead-acid batteries (including small sealed lead-acid batteries) from municipal landfills. Take them to a local recycling center, an auto repair shop or a battery retailer, and check with them first. Call Louisiana Department of Environmental Quality (602 North 5th St, Baton Rouge) at 225-219-3070.",
+          "sources": [
+            "la_lsu_hhw",
+            "la_deq_scr13"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. The state pages do not say alkaline batteries may go in the trash everywhere. Ask your parish or city. LDEQ says batteries are a universal waste that retailers and local collection days take. Lithium-ion batteries are a fire risk, so do not put them in trash or recycling bins. Ask your parish or city, or a battery retailer. A 2007 state-hosted guide says Louisiana bans lead-acid batteries (including small sealed lead-acid batteries) from municipal landfills. Take them to a local recycling center, an auto repair shop or a battery retailer, and check with them first. Call Louisiana Department of Environmental Quality (602 North 5th St, Baton Rouge) at 225-219-3070.",
+          "sources": [
+            "la_deq_scr13",
+            "la_lsu_hhw"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "A 2007 state-hosted guide says Louisiana bans used oil from municipal landfills and that many auto repair shops and recycling centers take it. LDEQ also says retailers of oil act as collection sites. Call first, since items vary by city and parish. Call Louisiana Department of Environmental Quality (602 North 5th St, Baton Rouge) at 225-219-3070.",
+        "sources": [
+          "la_lsu_hhw",
+          "la_deq_scr13"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "LDEQ lists no statewide household hazardous waste site and says local municipalities set up collection days, so check your city or parish (start at the LDEQ Recycling Resources and Recyclers page). Never dump or burn chemicals, or pour them down storm drains. Call Louisiana Department of Environmental Quality (602 North 5th St, Baton Rouge) at 225-219-3070.",
+        "sources": [
+          "la_deq_scr13",
+          "la_lsu_hhw"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The state pages do not cover textiles. Ask your city or parish, or donate usable items. Call Louisiana Department of Environmental Quality (602 North 5th St, Baton Rouge) at 225-219-3070.",
+        "sources": [
+          "la_deq_resources"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "The state pages do not cover yard waste. Ask your city or parish for pickup policies. Call Louisiana Department of Environmental Quality (602 North 5th St, Baton Rouge) at 225-219-3070.",
+        "sources": [
+          "la_deq_resources"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "la_deq_mrfs",
+          "la_deq_resources"
+        ],
+        "why": "OneTrip couldn't confirm District 9 area's curbside pickup for paper and cardboard. Call Louisiana Department of Environmental Quality (602 North 5th St, Baton Rouge) at 225-219-3070."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The state pages do not say what to do with empty aerosol cans, and local recycling lists differ (for example, Acadia Parish's list says no aerosol cans). Ask your city or parish. Call Louisiana Department of Environmental Quality (602 North 5th St, Baton Rouge) at 225-219-3070.",
+          "sources": [
+            "la_deq_resources"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "LDEQ lists no statewide drop-off for spray paint. LDEQ lists no statewide household hazardous waste site and says local municipalities set up collection days, so check your city or parish (start at the LDEQ Recycling Resources and Recyclers page). Call Louisiana Department of Environmental Quality (602 North 5th St, Baton Rouge) at 225-219-3070.",
+          "sources": [
+            "la_deq_scr13"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "LDEQ lists no statewide drop-off for aerosols that are not empty. LDEQ lists no statewide household hazardous waste site and says local municipalities set up collection days, so check your city or parish (start at the LDEQ Recycling Resources and Recyclers page). Call Louisiana Department of Environmental Quality (602 North 5th St, Baton Rouge) at 225-219-3070.",
+          "sources": [
+            "la_deq_scr13"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. LDEQ lists no statewide drop-off for spray paint. LDEQ lists no statewide household hazardous waste site and says local municipalities set up collection days, so check your city or parish (start at the LDEQ Recycling Resources and Recyclers page). LDEQ lists no statewide drop-off for aerosols that are not empty. LDEQ lists no statewide household hazardous waste site and says local municipalities set up collection days, so check your city or parish (start at the LDEQ Recycling Resources and Recyclers page). Call Louisiana Department of Environmental Quality (602 North 5th St, Baton Rouge) at 225-219-3070.",
+          "sources": [
+            "la_deq_scr13"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find District 9 area's policy for bottles and cans, so it won't guess. Call Louisiana Department of Environmental Quality (602 North 5th St, Baton Rouge) at 225-219-3070.",
+        "sources": [
+          "la_deq_resources"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 9 area's policy for fluorescent tubes, so it won't guess. Call Louisiana Department of Environmental Quality (602 North 5th St, Baton Rouge) at 225-219-3070.",
+          "sources": [
+            "la_deq_resources"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 9 area's policy for CFLs, so it won't guess. Call Louisiana Department of Environmental Quality (602 North 5th St, Baton Rouge) at 225-219-3070.",
+          "sources": [
+            "la_deq_resources"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 9 area's policy for LED and older-style bulbs, so it won't guess. Call Louisiana Department of Environmental Quality (602 North 5th St, Baton Rouge) at 225-219-3070.",
+          "sources": [
+            "la_deq_resources"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Louisiana Department of Environmental Quality (602 North 5th St, Baton Rouge) at 225-219-3070.",
+          "sources": [
+            "la_deq_resources"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find District 9 area's policy for car tires, so it won't guess. Call Louisiana Department of Environmental Quality (602 North 5th St, Baton Rouge) at 225-219-3070.",
+        "sources": [
+          "la_deq_resources"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 9 area's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Louisiana Department of Environmental Quality (602 North 5th St, Baton Rouge) at 225-219-3070.",
+          "sources": [
+            "la_deq_resources"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 9 area's policy for large appliances, so it won't guess. Call Louisiana Department of Environmental Quality (602 North 5th St, Baton Rouge) at 225-219-3070.",
+          "sources": [
+            "la_deq_resources"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 9 area's policy for scrap metal, so it won't guess. Call Louisiana Department of Environmental Quality (602 North 5th St, Baton Rouge) at 225-219-3070.",
+          "sources": [
+            "la_deq_resources"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Louisiana Department of Environmental Quality (602 North 5th St, Baton Rouge) at 225-219-3070.",
+          "sources": [
+            "la_deq_resources"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 9 area's policy for propane tanks, so it won't guess. Call Louisiana Department of Environmental Quality (602 North 5th St, Baton Rouge) at 225-219-3070.",
+          "sources": [
+            "la_deq_resources"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where District 9 area sends these, so it won't guess. Never put one in the trash or recycling. Call Louisiana Department of Environmental Quality (602 North 5th St, Baton Rouge) at 225-219-3070.",
+          "sources": [
+            "la_deq_recycling"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Louisiana Department of Environmental Quality (602 North 5th St, Baton Rouge) at 225-219-3070.",
+          "sources": [
+            "la_deq_resources"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "la_deq_recycling"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

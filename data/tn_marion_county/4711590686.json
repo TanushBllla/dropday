@@ -1,0 +1,426 @@
+{
+  "region": "District 4 area, Marion County, TN",
+  "town": {
+    "name": "District 4 area",
+    "county": "Marion County, TN",
+    "geoid": "4711590686",
+    "area": true
+  },
+  "fallback_contact": "Check https://marioncountytn.net/contact, call Marion County Landfill (county solid waste office) at 423-942-8011.",
+  "sources": {
+    "tn_marion_contact": {
+      "title": "Marion County, TN: Contact page (lists convenience centers and landfill phone)",
+      "url": "https://marioncountytn.net/contact",
+      "last_checked": "2026-12-15"
+    },
+    "tn_marion_cc_pdf": {
+      "title": "Marion County Convenience Centers: hours and locations (PDF)",
+      "url": "https://marioncountytn.net/s/Marion-County-Convenience-Centers-zrsr.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "tn_tdec_hhw": {
+      "title": "TDEC Household Hazardous Waste Program",
+      "url": "https://www.tn.gov/environment/program-areas/solid-waste/materials-management/hhw-program.html",
+      "last_checked": "2026-12-15"
+    },
+    "tn_tdec_hhw_2026": {
+      "title": "TDEC 2026 Household Hazardous Waste Schedule (PDF)",
+      "url": "https://www.tn.gov/content/dam/tn/environment/solid-waste/documents/materials-management/remediated/mm-hhw-collections/2026-hhw-events.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "tn_tdec_bopae": {
+      "title": "TDEC Household Batteries, Oil, Paint, Antifreeze, and Electronics (BOPAE)",
+      "url": "https://www.tn.gov/environment/program-areas/solid-waste/materials-management/bopae.html",
+      "last_checked": "2026-12-15"
+    },
+    "tn_tdec_mercury": {
+      "title": "TDEC Mercury Product Disposal Control Act",
+      "url": "https://www.tn.gov/environment/program-areas/solid-waste/hw/mercury-product-disposal-control-act.html",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "Hours change with the season",
+      "detail": "The county sheet gives a winter schedule (Nov 1 to Mar 1: Mon, Tue, Thu, Sat 7 a.m. to 5 p.m.; Fri noon to 6 p.m.; Sun 1 to 6 p.m.) and a summer schedule (Mar 1 to Nov 1: Mon, Tue, Thu, Sat 8 a.m. to 6 p.m.; Fri 1 to 5 p.m.; Sun 1 to 6 p.m.). All centers are closed Wednesday. Hours change with the season, so OneTrip does not schedule trips from them.",
+      "source": "tn_marion_cc_pdf"
+    },
+    {
+      "topic": "Old hours sheet",
+      "detail": "The convenience center sheet is marked 'Revised 06/19/2019'. It is the only hours file the county contact page links, and nothing current confirms it. Call a center to confirm before you go.",
+      "source": "tn_marion_cc_pdf"
+    },
+    {
+      "topic": "No accepted-items list",
+      "detail": "The county pages give only hours, addresses and phone numbers for the 9 convenience centers. They do not list which items each center takes.",
+      "source": "tn_marion_contact"
+    },
+    {
+      "topic": "No 2026 hazardous waste event for Marion County",
+      "detail": "TDEC's 2026 mobile household hazardous waste schedule has no Marion County date. No 2027 schedule is posted yet.",
+      "source": "tn_tdec_hhw_2026"
+    },
+    {
+      "topic": "Holiday closures",
+      "detail": "The county posts no 2026 or 2027 holiday closure dates for the convenience centers. Call before a holiday.",
+      "source": "tn_marion_cc_pdf"
+    },
+    {
+      "topic": "Landfill",
+      "detail": "The county contact page lists a Marion County Landfill at 423-942-8011 but gives no address, hours or accepted items, so it is not listed as a facility.",
+      "source": "tn_marion_contact"
+    },
+    {
+      "topic": "Latex paint and alkaline batteries",
+      "detail": "Dried latex paint and alkaline batteries may go in the regular trash under TDEC guidance. Wet latex paint may not go in a landfill, and lithium batteries of any kind must not go in the trash.",
+      "source": "tn_tdec_bopae"
+    },
+    {
+      "topic": "Year-round TDEC containers",
+      "detail": "TDEC says seven temporary household hazardous waste containers across the state are open year-round to all Tennessee residents. The page listing them could not be opened, so no site is given.",
+      "source": "tn_tdec_hhw"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Marion County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "tn_marion_contact"
+    }
+  ],
+  "facilities": {},
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "The county pages do not list what the convenience centers accept, so we cannot say they take TVs or computers. TDEC says to contact your local solid waste department about electronics. Call the Marion County Landfill office at 423-942-8011 or a convenience center, such as Jasper at 423-942-0477. Call Marion County Landfill (county solid waste office) at 423-942-8011.",
+        "sources": [
+          "tn_marion_cc_pdf",
+          "tn_tdec_hhw",
+          "tn_tdec_bopae"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "The county pages do not list what the convenience centers accept, so we cannot say they take TVs or computers. TDEC says to contact your local solid waste department about electronics. Call the Marion County Landfill office at 423-942-8011 or a convenience center, such as Jasper at 423-942-0477. Call Marion County Landfill (county solid waste office) at 423-942-8011.",
+        "sources": [
+          "tn_marion_cc_pdf",
+          "tn_tdec_hhw",
+          "tn_tdec_bopae"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "No Marion County or TDEC page we found says what to do with plastic bags. Call the Marion County Landfill office at 423-942-8011 or a convenience center, such as Jasper at 423-942-0477. Call Marion County Landfill (county solid waste office) at 423-942-8011.",
+        "sources": [
+          "tn_marion_cc_pdf"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "TDEC says oil-based paint is hazardous and cannot go in the trash. Use it up, give it away, or take it to a county paint collection facility if there is one. Marion County pages list none, and TDEC mobile events no longer take paint. Call the Marion County Landfill office at 423-942-8011 or a convenience center, such as Jasper at 423-942-0477. Call Marion County Landfill (county solid waste office) at 423-942-8011.",
+          "sources": [
+            "tn_tdec_bopae",
+            "tn_tdec_hhw",
+            "tn_marion_cc_pdf"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "home",
+          "why": "No trip needed: TDEC says wet latex paint may not go in a landfill. Use it up or give it away first. Otherwise dry it at home with kitty litter, sawdust or shredded paper, then put it in your regular garbage.",
+          "sources": [
+            "tn_tdec_bopae",
+            "tn_tdec_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. TDEC says oil-based paint is hazardous and cannot go in the trash. Use it up, give it away, or take it to a county paint collection facility if there is one. Marion County pages list none, and TDEC mobile events no longer take paint. Call the Marion County Landfill office at 423-942-8011 or a convenience center, such as Jasper at 423-942-0477. No trip needed: TDEC says wet latex paint may not go in a landfill. Use it up or give it away first. Otherwise dry it at home with kitty litter, sawdust or shredded paper, then put it in your regular garbage. Call Marion County Landfill (county solid waste office) at 423-942-8011.",
+          "sources": [
+            "tn_tdec_bopae",
+            "tn_tdec_hhw",
+            "tn_marion_cc_pdf"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "home",
+          "why": "No trip needed: TDEC says alkaline batteries sold after May 13, 1996 have no mercury added and may go in the regular trash. Tape the ends of batteries over 9 volts, and 6 and 9-volt batteries.",
+          "sources": [
+            "tn_tdec_bopae",
+            "tn_tdec_hhw"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "TDEC says Ni-Cd, Ni-MH and lithium-ion batteries must be recycled, and lithium batteries of any kind must not go in the trash or recycling bin. TDEC points to Earth911 and Call2Recycle (www.call2recycle.org) to find a drop-off. Those list stores that OneTrip cannot pick for you. Marion County pages do not list batteries. Tape the terminals first. Call Marion County Landfill (county solid waste office) at 423-942-8011.",
+          "sources": [
+            "tn_tdec_bopae",
+            "tn_tdec_hhw",
+            "tn_marion_cc_pdf"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "TDEC says lead-acid batteries cannot go in the trash and can be recycled at almost all auto parts stores and county convenience centers. Marion County's pages do not say whether its centers take them. Call the Marion County Landfill office at 423-942-8011 or a convenience center, such as Jasper at 423-942-0477. Call Marion County Landfill (county solid waste office) at 423-942-8011.",
+          "sources": [
+            "tn_tdec_bopae",
+            "tn_marion_cc_pdf"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. No trip needed: TDEC says alkaline batteries sold after May 13, 1996 have no mercury added and may go in the regular trash. Tape the ends of batteries over 9 volts, and 6 and 9-volt batteries. TDEC says Ni-Cd, Ni-MH and lithium-ion batteries must be recycled, and lithium batteries of any kind must not go in the trash or recycling bin. TDEC points to Earth911 and Call2Recycle (www.call2recycle.org) to find a drop-off. Those list stores that OneTrip cannot pick for you. Marion County pages do not list batteries. Tape the terminals first. TDEC says lead-acid batteries cannot go in the trash and can be recycled at almost all auto parts stores and county convenience centers. Marion County's pages do not say whether its centers take them. Call the Marion County Landfill office at 423-942-8011 or a convenience center, such as Jasper at 423-942-0477. Call Marion County Landfill (county solid waste office) at 423-942-8011.",
+          "sources": [
+            "tn_tdec_bopae",
+            "tn_tdec_hhw",
+            "tn_marion_cc_pdf"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "TDEC says to take used oil to a used oil collection center, which takes up to 5 gallons a day from households. The Marion County pages do not say which of its centers take oil. TDEC has a map of collection sites on its BOPAE page. Call the Marion County Landfill office at 423-942-8011 or a convenience center, such as Jasper at 423-942-0477. Call Marion County Landfill (county solid waste office) at 423-942-8011.",
+        "sources": [
+          "tn_tdec_bopae",
+          "tn_marion_cc_pdf"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "Marion County lists no year-round chemical drop-off. TDEC's free mobile hazardous waste events take household chemicals from any Tennessee household, but its 2026 schedule shows no Marion County event and TDEC posts the next schedule in the new year. Check TDEC's event page. Call Marion County Landfill (county solid waste office) at 423-942-8011.",
+        "sources": [
+          "tn_tdec_hhw",
+          "tn_tdec_hhw_2026",
+          "tn_marion_cc_pdf"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "No Marion County or TDEC page we found lists clothing or textiles. Call the Marion County Landfill office at 423-942-8011 or a convenience center, such as Jasper at 423-942-0477. Call Marion County Landfill (county solid waste office) at 423-942-8011.",
+        "sources": [
+          "tn_marion_cc_pdf"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "No Marion County page we found says where yard waste goes. Call the Marion County Landfill office at 423-942-8011 or a convenience center, such as Jasper at 423-942-0477. Call Marion County Landfill (county solid waste office) at 423-942-8011.",
+        "sources": [
+          "tn_marion_cc_pdf"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "tn_marion_cc_pdf",
+          "tn_marion_contact"
+        ],
+        "why": "OneTrip couldn't confirm District 4 area's curbside pickup for paper and cardboard. Call Marion County Landfill (county solid waste office) at 423-942-8011."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "TDEC's hazardous waste events do not take empty containers of any kind. No Marion County page says what to do with empty aerosol cans. Call the Marion County Landfill office at 423-942-8011 or a convenience center, such as Jasper at 423-942-0477. Call Marion County Landfill (county solid waste office) at 423-942-8011.",
+          "sources": [
+            "tn_tdec_hhw",
+            "tn_marion_cc_pdf"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "TDEC says its mobile hazardous waste events accept aerosols and compressed gas from households. No Marion County event is on TDEC's 2026 schedule, and Marion County pages do not list aerosols. Call the Marion County Landfill office at 423-942-8011 or a convenience center, such as Jasper at 423-942-0477. Call Marion County Landfill (county solid waste office) at 423-942-8011.",
+          "sources": [
+            "tn_tdec_hhw",
+            "tn_tdec_hhw_2026",
+            "tn_marion_cc_pdf"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "TDEC says its mobile hazardous waste events accept aerosols and compressed gas from households. No Marion County event is on TDEC's 2026 schedule, and Marion County pages do not list aerosols. Call the Marion County Landfill office at 423-942-8011 or a convenience center, such as Jasper at 423-942-0477. Call Marion County Landfill (county solid waste office) at 423-942-8011.",
+          "sources": [
+            "tn_tdec_hhw",
+            "tn_tdec_hhw_2026",
+            "tn_marion_cc_pdf"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. TDEC says its mobile hazardous waste events accept aerosols and compressed gas from households. No Marion County event is on TDEC's 2026 schedule, and Marion County pages do not list aerosols. Call the Marion County Landfill office at 423-942-8011 or a convenience center, such as Jasper at 423-942-0477. Call Marion County Landfill (county solid waste office) at 423-942-8011.",
+          "sources": [
+            "tn_tdec_hhw",
+            "tn_tdec_hhw_2026",
+            "tn_marion_cc_pdf"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find District 4 area's policy for bottles and cans, so it won't guess. Call Marion County Landfill (county solid waste office) at 423-942-8011.",
+        "sources": [
+          "tn_tdec_bopae"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 4 area's policy for fluorescent tubes, so it won't guess. Call Marion County Landfill (county solid waste office) at 423-942-8011.",
+          "sources": [
+            "tn_tdec_bopae"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 4 area's policy for CFLs, so it won't guess. Call Marion County Landfill (county solid waste office) at 423-942-8011.",
+          "sources": [
+            "tn_tdec_bopae"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 4 area's policy for LED and older-style bulbs, so it won't guess. Call Marion County Landfill (county solid waste office) at 423-942-8011.",
+          "sources": [
+            "tn_tdec_bopae"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Marion County Landfill (county solid waste office) at 423-942-8011.",
+          "sources": [
+            "tn_tdec_bopae"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find District 4 area's policy for car tires, so it won't guess. Call Marion County Landfill (county solid waste office) at 423-942-8011.",
+        "sources": [
+          "tn_tdec_bopae"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 4 area's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Marion County Landfill (county solid waste office) at 423-942-8011.",
+          "sources": [
+            "tn_tdec_bopae"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 4 area's policy for large appliances, so it won't guess. Call Marion County Landfill (county solid waste office) at 423-942-8011.",
+          "sources": [
+            "tn_tdec_bopae"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 4 area's policy for scrap metal, so it won't guess. Call Marion County Landfill (county solid waste office) at 423-942-8011.",
+          "sources": [
+            "tn_tdec_bopae"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Marion County Landfill (county solid waste office) at 423-942-8011.",
+          "sources": [
+            "tn_tdec_bopae"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 4 area's policy for propane tanks, so it won't guess. Call Marion County Landfill (county solid waste office) at 423-942-8011.",
+          "sources": [
+            "tn_tdec_bopae"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where District 4 area sends these, so it won't guess. Never put one in the trash or recycling. Call Marion County Landfill (county solid waste office) at 423-942-8011.",
+          "sources": [
+            "tn_marion_contact"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Marion County Landfill (county solid waste office) at 423-942-8011.",
+          "sources": [
+            "tn_tdec_bopae"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "tn_marion_contact"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

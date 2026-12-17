@@ -1,0 +1,246 @@
+{
+ "_about": "Liberty County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Liberty County",
+ "state": "FL",
+ "sources": {
+  "fl_liberty_landfill": {
+   "title": "Liberty County BOCC: Landfill - Transfer Station",
+   "url": "https://libertycountyfl.org/departments/landfill-transfer/",
+   "date": "undated web page (site updated 2026)"
+  },
+  "fl_liberty_holidays": {
+   "title": "Liberty County BOCC: Holiday Schedule 2026 (county offices)",
+   "url": "https://libertycountyfl.org/about/holiday-schedule/",
+   "date": "2026"
+  },
+  "fl_dep_hhw_contacts": {
+   "title": "DEP: Florida Household Hazardous Waste Collection and Management Contacts",
+   "url": "https://floridadep.gov/sites/default/files/HHW_County_Contact_List_Oct2026.pdf",
+   "date": "October 2026"
+  },
+  "fl_dep_hhw": {
+   "title": "DEP: Household Hazardous Waste",
+   "url": "https://floridadep.gov/waste/permitting-compliance-assistance/content/household-hazardous-waste",
+   "date": "last modified 2026-08-26"
+  },
+  "fl_dep_electronics": {
+   "title": "DEP: Electronics Waste",
+   "url": "https://floridadep.gov/waste/permitting-compliance-assistance/content/electronics-waste",
+   "date": "undated web page"
+  },
+  "fl_dep_battery": {
+   "title": "DEP: Battery Fact Sheet 2024",
+   "url": "https://floridadep.gov/sites/default/files/Battery%20Fact%20Sheet-2024%20ver.pdf",
+   "date": "2024"
+  },
+  "fl_dep_swcontacts": {
+   "title": "DEP: County Solid Waste Contacts 2025",
+   "url": "https://floridadep.gov/sites/default/files/County%20Solid%20Waste%20Contacts-2025.pdf",
+   "date": "2025"
+  }
+ },
+ "facilities": {
+  "liberty_landfill": {
+   "name": "Liberty County Landfill - Transfer Station",
+   "address": "14549 NW Dempsey Barron Rd., Bristol, FL 32321",
+   "where": "Dempsey Barron Rd., Bristol",
+   "phone": "850-756-2509",
+   "sources": [
+    "fl_liberty_landfill"
+   ],
+   "regular_hours": {
+    "Fri": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Open Friday and Saturday, 8 AM to 4 PM, per the county page.",
+    "Cash or check only.",
+    "Fees: $100 per ton; $10 for 200 lbs or less.",
+    "Hazardous waste is taken only on the annual Hazardous Waste Amnesty Day (date will be posted)."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Residents only: bring a driver's license or a utility bill or mailing showing the property address where the waste comes from."
+   ],
+   "prep": [
+    "Bring cash or a check.",
+    "Bring proof of address.",
+    "Do not bring household garbage, yard debris, or hazardous waste."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "facility",
+   "facility": "liberty_landfill",
+   "why": "The county landfill and transfer station lists TVs, monitors, copiers, printers and similar electronics. It charges fees: TVs 19 inch or less $6, over 19 inch $18, monitors $4.50, printers $4, copiers $28. Laptops are not named, so ask first. Florida has no state electronics ban, but DEP strongly urges recycling.",
+   "sources": [
+    "fl_liberty_landfill",
+    "fl_dep_electronics"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages do not say anything about plastic bag drop-off. Ask the county solid waste office at 850-643-2215.",
+   "sources": [
+    "fl_liberty_landfill"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county landfill page lists clothing and shoes as household trash it does not accept. It does not name a textile drop-off. Ask the county solid waste office at 850-643-2215.",
+   "sources": [
+    "fl_liberty_landfill"
+   ]
+  },
+  "yard_waste": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county landfill says it is not permitted to accept or store trees, limbs or bushes. A small amount mixed into a construction debris load is allowed. Call 850-643-2215 to ask where yard debris may go.",
+   "sources": [
+    "fl_liberty_landfill"
+   ]
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county landfill says it does not take this except on its yearly Hazardous Waste Amnesty Day, and no date is posted. Call the county solid waste office at 850-643-2215 for the date.",
+   "sources": [
+    "fl_liberty_landfill"
+   ]
+  },
+  "paint_latex": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county landfill lists paint as hazardous waste it takes only on its yearly Amnesty Day, and no date is posted. The state pages checked do not say whether dried latex paint can go in the trash. Call 850-643-2215.",
+   "sources": [
+    "fl_liberty_landfill",
+    "fl_dep_hhw"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "home",
+   "facility": null,
+   "why": "Under state law and rules, the Florida DEP says alkaline batteries (AA, AAA, C, D, 9-volt) can be thrown in the trash.",
+   "sources": [
+    "fl_dep_battery"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "verify",
+   "facility": null,
+   "why": "The DEP says to take rechargeable and lithium batteries to a store that takes them back or to your county household hazardous waste program. The county landfill takes batteries only on its yearly Amnesty Day, with no date posted. Call2Recycle (https://www.call2recycle.org) lists store drop-offs; OneTrip cannot pick a store for you.",
+   "sources": [
+    "fl_dep_battery",
+    "fl_liberty_landfill",
+    "fl_dep_hhw"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "verify",
+   "facility": null,
+   "why": "The DEP says stores that sell car, boat and truck batteries must take back old ones when you buy a new one. Ask the seller. The county landfill does not take batteries except on its yearly Amnesty Day.",
+   "sources": [
+    "fl_dep_battery",
+    "fl_liberty_landfill"
+   ]
+  },
+  "motor_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county landfill lists used oil as hazardous waste it takes only on its yearly Amnesty Day, and no date is posted. Call 850-643-2215.",
+   "sources": [
+    "fl_liberty_landfill"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county landfill says it does not take this except on its yearly Hazardous Waste Amnesty Day, and no date is posted. Call the county solid waste office at 850-643-2215 for the date.",
+   "sources": [
+    "fl_liberty_landfill",
+    "fl_dep_hhw"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages checked do not say how to handle empty aerosol cans. Ask the county solid waste office at 850-643-2215.",
+   "sources": [
+    "fl_liberty_landfill"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county landfill says it does not take this except on its yearly Hazardous Waste Amnesty Day, and no date is posted. Call the county solid waste office at 850-643-2215 for the date. Spray paint is paint.",
+   "sources": [
+    "fl_liberty_landfill"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county landfill says it does not take this except on its yearly Hazardous Waste Amnesty Day, and no date is posted. Call the county solid waste office at 850-643-2215 for the date.",
+   "sources": [
+    "fl_liberty_landfill"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "verify",
+   "facility": null,
+   "why": "No state or county page checked describes curbside paper or cardboard recycling for Liberty County. The county landfill says it accepts cardboard (open Friday and Saturday), but that is for loads, so confirm at 850-756-2509.",
+   "sources": [
+    "fl_liberty_landfill"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "Hazardous waste amnesty day",
+   "detail": "The county landfill takes household hazardous waste (paint, batteries, bulbs, oil, pesticides, pool chemicals) only on an annual Amnesty Day. No date is posted on the county page as of 2026-12-16, so no 2027 date is known.",
+   "source": "fl_liberty_landfill"
+  },
+  {
+   "topic": "Landfill open two days a week",
+   "detail": "Friday and Saturday only, 8 AM to 4 PM. The county's 2026 holiday list covers county offices (it includes Dec 25, 2026); the page does not say if the landfill closes on holidays. Call 850-756-2509.",
+   "source": "fl_liberty_holidays"
+  },
+  {
+   "topic": "State HHW contact",
+   "detail": "DEP's October 2026 list shows Liberty County has a cooperative agreement with host county Okaloosa for household hazardous waste; contact Jim Reece, 850-609-6168. The county landfill page does not mention it, so confirm with the county before relying on it.",
+   "source": "fl_dep_hhw_contacts"
+  },
+  {
+   "topic": "Mercury bulbs",
+   "detail": "The DEP battery and HHW pages checked do not state a household bulb rule, so none is given here. The county lists fluorescent bulbs among items taken only on Amnesty Day.",
+   "source": "fl_liberty_landfill"
+  }
+ ],
+ "contact": {
+  "name": "Liberty County Solid Waste (Cole Maloy, Solid Waste Director)",
+  "phone": "850-643-2215",
+  "url": "https://libertycountyfl.org/departments/landfill-transfer/"
+ },
+ "directory": {
+  "title": "Florida DEP: Household Hazardous Waste (every county has a program)",
+  "url": "https://floridadep.gov/waste/permitting-compliance-assistance/content/household-hazardous-waste",
+  "agency": "Florida Department of Environmental Protection"
+ },
+ "unverified": "Not found on official pages: Amnesty Day date, curbside recycling or hauler service in Liberty County, whether laptops are accepted at the landfill, textile and plastic bag drop-offs, household bulb rules, used oil and latex paint rules. No state product-stewardship program (PaintCare, thermostats) was checked. Okaloosa cooperative HHW arrangement not confirmed by the county.",
+ "layer_only": true
+}

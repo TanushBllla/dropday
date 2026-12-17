@@ -1,0 +1,446 @@
+{
+  "region": "Piney township, Carroll County, AR",
+  "town": {
+    "name": "Piney township",
+    "county": "Carroll County, AR",
+    "geoid": "0501592898",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.adeq.state.ar.us/poa/recycling/, call Arkansas DEQ main line (recycling information) at 501-682-0744.",
+  "sources": {
+    "ar_deq_hhw": {
+      "title": "DEQ: Household Hazardous Waste Collection Centers",
+      "url": "https://www.adeq.state.ar.us/poa/recycling/hazwaste.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "ar_deq_ewaste": {
+      "title": "DEQ: E-waste Collection Centers (data search, Carroll County RSWMD)",
+      "url": "https://www.adeq.state.ar.us/poa/recycling/ewaste.aspx?D_District=CAC",
+      "last_checked": "2026-12-15"
+    },
+    "ar_deq_electronics": {
+      "title": "DEQ: Electronics Reuse and Recycling",
+      "url": "https://www.adeq.state.ar.us/poa/recycling/electronics.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "ar_deq_universal": {
+      "title": "DEQ: Universal Hazardous Wastes",
+      "url": "https://www.adeq.state.ar.us/hazwaste/enforcement/universal.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "ar_deq_rswmd": {
+      "title": "DEQ: Regional Solid Waste Management Districts",
+      "url": "https://www.adeq.state.ar.us/sw/programs/rswmd.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "ar_deq_recycling": {
+      "title": "DEQ: Recycling Information",
+      "url": "https://www.adeq.state.ar.us/poa/recycling/",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "County and city websites not reached",
+      "detail": "The Carroll County and Eureka Springs websites refused or failed our requests (403 and 520 errors), so hours and accepted items come only from DEQ pages.",
+      "source": "ar_deq_hhw"
+    },
+    {
+      "topic": "Hours and eligibility unconfirmed",
+      "detail": "DEQ lists 8 am to 4 pm Monday to Friday and says to check in at the office, but gives no holiday closures, residency policies or accepted-item list for the site.",
+      "source": "ar_deq_hhw"
+    },
+    {
+      "topic": "No event dates",
+      "detail": "No one-day collection events for 2027 were found.",
+      "source": "ar_deq_hhw"
+    },
+    {
+      "topic": "E-waste not banned",
+      "detail": "DEQ may ban e-waste from landfills but the ban has not been put in place, unless a local landfill restricts it.",
+      "source": "ar_deq_electronics"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Carroll County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "ar_deq_hhw"
+    }
+  ],
+  "facilities": {
+    "ar_carroll_swa_transfer": {
+      "name": "Carroll County Solid Waste Authority & Transfer Station (Eureka Springs Recycling Center)",
+      "address": "3190 East Van Buren, Eureka Springs, AR (ZIP not listed by the state)",
+      "where": "Carroll County RSWMD recycling and household hazardous waste site, east Van Buren, Eureka Springs.",
+      "regular_hours": {
+        "Mon": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "Tue": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "Wed": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "Thu": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "Fri": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ]
+      },
+      "phone": "(479) 253-2727 or (870) 423-7156",
+      "sources": [
+        "ar_deq_hhw",
+        "ar_deq_ewaste"
+      ],
+      "schedule_notes": [
+        "The state household hazardous waste list gives 8 am to 4 pm Monday to Friday and says you must check in at the office for assistance.",
+        "The state pages are undated and do not say whether the hours hold all year or include a lunch break. Call first."
+      ],
+      "closures": [],
+      "closures_checked": false,
+      "eligibility_known": false,
+      "eligibility": [
+        "The state pages do not say who may use this site. DEQ's e-waste listing says it takes residential sources. Confirm Carroll County residency policies by phone."
+      ],
+      "prep": [
+        "Check in at the office when you arrive.",
+        "Keep chemicals in their original labeled containers."
+      ]
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "facility",
+        "facility": "ar_carroll_swa_transfer",
+        "why": "DEQ's e-waste list shows the Eureka Springs Recycling Center takes desktops, laptops, monitors, televisions and other electronics from residential sources. Arkansas has not put its landfill ban on e-waste into effect, so DEQ says you may still put it in household trash unless your local landfill restricts it, but recycling is encouraged.",
+        "sources": [
+          "ar_deq_ewaste",
+          "ar_deq_electronics",
+          "ar_deq_hhw"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "facility",
+        "facility": "ar_carroll_swa_transfer",
+        "why": "DEQ's e-waste list shows the Eureka Springs Recycling Center takes desktops, laptops, monitors, televisions and other electronics from residential sources. Arkansas has not put its landfill ban on e-waste into effect, so DEQ says you may still put it in household trash unless your local landfill restricts it, but recycling is encouraged.",
+        "sources": [
+          "ar_deq_ewaste",
+          "ar_deq_electronics",
+          "ar_deq_hhw"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The state pages do not say where Carroll County residents can take plastic bags. Ask the county center at (479) 253-2727 or (870) 423-7156. Call Arkansas DEQ main line (recycling information) at 501-682-0744.",
+        "sources": [
+          "ar_deq_rswmd"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "The state lists Carroll County Solid Waste Authority & Transfer Station in Eureka Springs as the county's household hazardous waste center, but its list does not say whether this item is accepted. Call (479) 253-2727 or (870) 423-7156 before you go. Arkansas has no statewide paint program that we found on official pages. Call Arkansas DEQ main line (recycling information) at 501-682-0744.",
+          "sources": [
+            "ar_deq_hhw"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "The state lists Carroll County Solid Waste Authority & Transfer Station in Eureka Springs as the county's household hazardous waste center, but its list does not say whether this item is accepted. Call (479) 253-2727 or (870) 423-7156 before you go. We found no state page saying dried latex paint may go in the trash. Call Arkansas DEQ main line (recycling information) at 501-682-0744.",
+          "sources": [
+            "ar_deq_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. The state lists Carroll County Solid Waste Authority & Transfer Station in Eureka Springs as the county's household hazardous waste center, but its list does not say whether this item is accepted. Call (479) 253-2727 or (870) 423-7156 before you go. Arkansas has no statewide paint program that we found on official pages. The state lists Carroll County Solid Waste Authority & Transfer Station in Eureka Springs as the county's household hazardous waste center, but its list does not say whether this item is accepted. Call (479) 253-2727 or (870) 423-7156 before you go. We found no state page saying dried latex paint may go in the trash. Call Arkansas DEQ main line (recycling information) at 501-682-0744.",
+          "sources": [
+            "ar_deq_hhw"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "The state pages do not say how to dispose of alkaline batteries. DEQ says household centers may take household batteries. Call (479) 253-2727 or (870) 423-7156. Call Arkansas DEQ main line (recycling information) at 501-682-0744.",
+          "sources": [
+            "ar_deq_hhw"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "DEQ lists nickel-cadmium and small sealed lead-acid batteries as universal wastes that must go to recycling when handled by businesses, and its page does not say what households should do. DEQ says household hazardous waste centers take household batteries, but the county center is not confirmed to take rechargeable or lithium ones. Call (479) 253-2727 or (870) 423-7156. Call Arkansas DEQ main line (recycling information) at 501-682-0744.",
+          "sources": [
+            "ar_deq_universal",
+            "ar_deq_hhw"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "DEQ says small sealed lead-acid batteries are universal wastes. Larger lead-acid batteries are only mentioned in a rule reference, and the pages do not say whether the county center takes car batteries. Call (479) 253-2727 or (870) 423-7156. Call Arkansas DEQ main line (recycling information) at 501-682-0744.",
+          "sources": [
+            "ar_deq_universal",
+            "ar_deq_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. The state pages do not say how to dispose of alkaline batteries. DEQ says household centers may take household batteries. Call (479) 253-2727 or (870) 423-7156. DEQ lists nickel-cadmium and small sealed lead-acid batteries as universal wastes that must go to recycling when handled by businesses, and its page does not say what households should do. DEQ says household hazardous waste centers take household batteries, but the county center is not confirmed to take rechargeable or lithium ones. Call (479) 253-2727 or (870) 423-7156. DEQ says small sealed lead-acid batteries are universal wastes. Larger lead-acid batteries are only mentioned in a rule reference, and the pages do not say whether the county center takes car batteries. Call (479) 253-2727 or (870) 423-7156. Call Arkansas DEQ main line (recycling information) at 501-682-0744.",
+          "sources": [
+            "ar_deq_hhw",
+            "ar_deq_universal"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "DEQ says household hazardous waste centers take used oil, but it does not confirm this site does. Call (479) 253-2727 or (870) 423-7156. Call Arkansas DEQ main line (recycling information) at 501-682-0744.",
+        "sources": [
+          "ar_deq_hhw"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "DEQ says household hazardous waste centers take cleaners, solvents, herbicides and pesticides in original labeled containers. The county center in Eureka Springs is the one listed for Carroll County. Call (479) 253-2727 or (870) 423-7156 to confirm what it takes. Call Arkansas DEQ main line (recycling information) at 501-682-0744.",
+        "sources": [
+          "ar_deq_hhw"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The state pages we read do not say where Carroll County residents can donate or recycle textiles. Ask the county center at (479) 253-2727 or (870) 423-7156, or a local charity shop. Call Arkansas DEQ main line (recycling information) at 501-682-0744.",
+        "sources": [
+          "ar_deq_rswmd"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "The state pages we could reach do not say how Carroll County handles yard waste. Ask your city or the county district. Call Arkansas DEQ main line (recycling information) at 501-682-0744.",
+        "sources": [
+          "ar_deq_rswmd"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "ar_deq_rswmd"
+        ],
+        "why": "OneTrip couldn't confirm Piney township's curbside pickup for paper and cardboard. Call Arkansas DEQ main line (recycling information) at 501-682-0744."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The state pages do not say how to dispose of empty aerosol cans. Ask the county center at (479) 253-2727 or (870) 423-7156. Call Arkansas DEQ main line (recycling information) at 501-682-0744.",
+          "sources": [
+            "ar_deq_rswmd"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "The state lists Carroll County Solid Waste Authority & Transfer Station in Eureka Springs as the county's household hazardous waste center, but its list does not say whether this item is accepted. Call (479) 253-2727 or (870) 423-7156 before you go. Call Arkansas DEQ main line (recycling information) at 501-682-0744.",
+          "sources": [
+            "ar_deq_hhw"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "The state lists Carroll County Solid Waste Authority & Transfer Station in Eureka Springs as the county's household hazardous waste center, but its list does not say whether this item is accepted. Call (479) 253-2727 or (870) 423-7156 before you go. Call Arkansas DEQ main line (recycling information) at 501-682-0744.",
+          "sources": [
+            "ar_deq_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. The state lists Carroll County Solid Waste Authority & Transfer Station in Eureka Springs as the county's household hazardous waste center, but its list does not say whether this item is accepted. Call (479) 253-2727 or (870) 423-7156 before you go. Call Arkansas DEQ main line (recycling information) at 501-682-0744.",
+          "sources": [
+            "ar_deq_hhw"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Piney township's policy for bottles and cans, so it won't guess. Call Arkansas DEQ main line (recycling information) at 501-682-0744.",
+        "sources": [
+          "ar_deq_rswmd"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Piney township's policy for fluorescent tubes, so it won't guess. Call Arkansas DEQ main line (recycling information) at 501-682-0744.",
+          "sources": [
+            "ar_deq_rswmd"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Piney township's policy for CFLs, so it won't guess. Call Arkansas DEQ main line (recycling information) at 501-682-0744.",
+          "sources": [
+            "ar_deq_rswmd"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Piney township's policy for LED and older-style bulbs, so it won't guess. Call Arkansas DEQ main line (recycling information) at 501-682-0744.",
+          "sources": [
+            "ar_deq_rswmd"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Arkansas DEQ main line (recycling information) at 501-682-0744.",
+          "sources": [
+            "ar_deq_rswmd"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Piney township's policy for car tires, so it won't guess. Call Arkansas DEQ main line (recycling information) at 501-682-0744.",
+        "sources": [
+          "ar_deq_rswmd"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Piney township's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Arkansas DEQ main line (recycling information) at 501-682-0744.",
+          "sources": [
+            "ar_deq_rswmd"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Piney township's policy for large appliances, so it won't guess. Call Arkansas DEQ main line (recycling information) at 501-682-0744.",
+          "sources": [
+            "ar_deq_rswmd"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Piney township's policy for scrap metal, so it won't guess. Call Arkansas DEQ main line (recycling information) at 501-682-0744.",
+          "sources": [
+            "ar_deq_rswmd"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Arkansas DEQ main line (recycling information) at 501-682-0744.",
+          "sources": [
+            "ar_deq_rswmd"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Piney township's policy for propane tanks, so it won't guess. Call Arkansas DEQ main line (recycling information) at 501-682-0744.",
+          "sources": [
+            "ar_deq_rswmd"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Piney township sends these, so it won't guess. Never put one in the trash or recycling. Call Arkansas DEQ main line (recycling information) at 501-682-0744.",
+          "sources": [
+            "ar_deq_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Arkansas DEQ main line (recycling information) at 501-682-0744.",
+          "sources": [
+            "ar_deq_rswmd"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "ar_deq_hhw"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

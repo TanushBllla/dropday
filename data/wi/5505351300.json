@@ -1,0 +1,443 @@
+{
+  "region": "Merrillan village, Jackson County, WI",
+  "town": {
+    "name": "Merrillan village",
+    "county": "Jackson County, WI",
+    "geoid": "5505351300",
+    "area": true
+  },
+  "fallback_contact": "Check https://dnr.wisconsin.gov/topic/Recycling, call WI DNR Waste & Materials Management (E-Cycle Wisconsin) at 608-590-7506.",
+  "sources": {
+    "wi_dnr_banned": {
+      "title": "What to recycle in Wisconsin (WI DNR)",
+      "url": "https://dnr.wisconsin.gov/topic/Recycling/Banned.html",
+      "last_checked": "2026-12-15"
+    },
+    "wi_dnr_hhw": {
+      "title": "Household hazardous waste (WI DNR)",
+      "url": "https://dnr.wisconsin.gov/topic/Waste/HouseholdHW.html",
+      "last_checked": "2026-12-15"
+    },
+    "wi_dnr_ecycle": {
+      "title": "How to recycle electronics in Wisconsin (WI DNR)",
+      "url": "https://dnr.wisconsin.gov/topic/Ecycle/Electronics.html",
+      "last_checked": "2026-12-15"
+    },
+    "wi_dnr_ecycle_prog": {
+      "title": "E-Cycle Wisconsin program information (WI DNR)",
+      "url": "https://dnr.wisconsin.gov/topic/Ecycle/Wisconsin.html",
+      "last_checked": "2026-12-15"
+    },
+    "wi_dnr_batteries": {
+      "title": "Proper handling of used batteries (WI DNR)",
+      "url": "https://dnr.wisconsin.gov/topic/Recycling/batteries.html",
+      "last_checked": "2026-12-15"
+    },
+    "wi_dnr_oil": {
+      "title": "Recycling motor oil, oil filters and other automotive products (WI DNR)",
+      "url": "https://dnr.wisconsin.gov/topic/Recycling/oil.html",
+      "last_checked": "2026-12-15"
+    },
+    "wi_dnr_bags": {
+      "title": "Reducing, reusing and recycling plastic bags and wrap (WI DNR)",
+      "url": "https://dnr.wisconsin.gov/topic/Recycling/bags.html",
+      "last_checked": "2026-12-15"
+    },
+    "wi_dnr_bulbs": {
+      "title": "Recycling light bulbs (WI DNR)",
+      "url": "https://dnr.wisconsin.gov/topic/Recycling/bulbs.html",
+      "last_checked": "2026-12-15"
+    },
+    "wi_dnr_ru": {
+      "title": "Responsible unit recycling programs (WI DNR)",
+      "url": "https://dnr.wisconsin.gov/topic/Recycling/RU.html",
+      "last_checked": "2026-12-15"
+    },
+    "wi_datcp_cleansweep": {
+      "title": "Clean Sweep Collections list (WI DATCP)",
+      "url": "https://datcp.wi.gov/Documents/CleanSweepSchedule.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "wi_datcp_cleansweep_page": {
+      "title": "Clean Sweep program (WI DATCP)",
+      "url": "https://datcp.wi.gov/Pages/Programs_Services/CleanSweep.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "wi_ecycle_locator": {
+      "title": "E-Cycle Wisconsin collection sites and mail-back programs (WI DNR locator)",
+      "url": "https://wisconsindnr.shinyapps.io/EcycleCollectorSite/",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No statewide drop-off site",
+      "detail": "Wisconsin has no single site open to every resident. Drop-off is run by each county or town, by E-Cycle Wisconsin collectors, and by Clean Sweep.",
+      "source": "wi_dnr_hhw"
+    },
+    {
+      "topic": "Trash bans",
+      "detail": "State law bans electronics, major appliances, lead-acid batteries, used oil, oil filters, tires, yard waste, and many recyclable containers and papers from the trash.",
+      "source": "wi_dnr_banned"
+    },
+    {
+      "topic": "Clean Sweep",
+      "detail": "The DATCP list shows which counties, cities and villages host household hazardous waste collections. The list says to check the local coordinator for dates, times, pre-registration, fees and accepted materials. No 2027 dates were read.",
+      "source": "wi_datcp_cleansweep"
+    },
+    {
+      "topic": "Paint",
+      "detail": "No Wisconsin paint drop-off program was found on the DNR pages read. Latex paint may be dried and trashed.",
+      "source": "wi_dnr_hhw"
+    },
+    {
+      "topic": "Light bulbs",
+      "detail": "The DNR says Wisconsin has no legal requirement for households to recycle mercury bulbs, but it encourages it. Check with your county recycling program for local policies.",
+      "source": "wi_dnr_bulbs"
+    },
+    {
+      "topic": "E-Cycle rule",
+      "detail": "The DNR held a public hearing on proposed new E-Cycle policies on May 28, 2026. Program details may change.",
+      "source": "wi_dnr_ecycle_prog"
+    },
+    {
+      "topic": "E-Cycle eligibility",
+      "detail": "E-Cycle Wisconsin covers households and K-12 schools. Businesses are not eligible for the program.",
+      "source": "wi_dnr_ecycle_prog"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Wisconsin's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "wi_dnr_banned"
+    }
+  ],
+  "facilities": {},
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "Wisconsin bans TVs, computers, laptops, tablets, monitors and cellphones from the trash. The DNR's E-Cycle Wisconsin program lists registered collection sites and free mail-back programs for households. Use the DNR locator at https://wisconsindnr.shinyapps.io/EcycleCollectorSite/ and call ahead about hours and fees. Call WI DNR Waste & Materials Management (E-Cycle Wisconsin) at 608-590-7506.",
+        "sources": [
+          "wi_dnr_ecycle",
+          "wi_dnr_ecycle_prog",
+          "wi_ecycle_locator"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "Wisconsin bans TVs, computers, laptops, tablets, monitors and cellphones from the trash. The DNR's E-Cycle Wisconsin program lists registered collection sites and free mail-back programs for households. Use the DNR locator at https://wisconsindnr.shinyapps.io/EcycleCollectorSite/ and call ahead about hours and fees. Call WI DNR Waste & Materials Management (E-Cycle Wisconsin) at 608-590-7506.",
+        "sources": [
+          "wi_dnr_ecycle",
+          "wi_dnr_ecycle_prog",
+          "wi_ecycle_locator"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The DNR says do not put plastic bags and wrap in curbside recycling. Clean, dry bags and film can go to store drop-off sites; the DNR links the PlasticFilmRecycling.org locator. Call WI DNR Waste & Materials Management (E-Cycle Wisconsin) at 608-590-7506.",
+        "sources": [
+          "wi_dnr_bags"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "Oil-based paint is household hazardous waste. The DNR says to take it to a collection site and keep it sealed. We found no Wisconsin paint drop-off program on the DNR pages. Check the DATCP Clean Sweep list and your county solid waste office. Call ahead about dates and fees. Call WI DNR Waste & Materials Management (E-Cycle Wisconsin) at 608-590-7506.",
+          "sources": [
+            "wi_dnr_hhw",
+            "wi_datcp_cleansweep"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "home",
+          "why": "No trip needed: the DNR says to dry latex paint until it is solid, then put it in the trash. Never pour household hazardous waste into a septic system or storm drain.",
+          "sources": [
+            "wi_dnr_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. Oil-based paint is household hazardous waste. The DNR says to take it to a collection site and keep it sealed. We found no Wisconsin paint drop-off program on the DNR pages. Check the DATCP Clean Sweep list and your county solid waste office. Call ahead about dates and fees. No trip needed: the DNR says to dry latex paint until it is solid, then put it in the trash. Never pour household hazardous waste into a septic system or storm drain. Call WI DNR Waste & Materials Management (E-Cycle Wisconsin) at 608-590-7506.",
+          "sources": [
+            "wi_dnr_hhw",
+            "wi_datcp_cleansweep"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "home",
+          "why": "No trip needed: the DNR says alkaline batteries may be put in the trash. Never put them in curbside recycling.",
+          "sources": [
+            "wi_dnr_batteries",
+            "wi_dnr_banned"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "The DNR says households are not required to recycle batteries, but non-alkaline batteries in the trash or curbside bins can start fires. Never put them in curbside recycling. Find a drop-off at The Battery Network (batterynetwork.org) or call 1-877-2-RECYCLE. Tape the ends or bag each battery for storage. Call WI DNR Waste & Materials Management (E-Cycle Wisconsin) at 608-590-7506.",
+          "sources": [
+            "wi_dnr_batteries"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "Wisconsin bans lead-acid (car) batteries from the trash. The DNR says you may bring one to any Wisconsin retailer that sells them, during normal hours. It is free if you buy a new battery. Otherwise the retailer may charge up to $3. Call the store first. Call WI DNR Waste & Materials Management (E-Cycle Wisconsin) at 608-590-7506.",
+          "sources": [
+            "wi_dnr_batteries",
+            "wi_dnr_banned",
+            "wi_dnr_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. No trip needed: the DNR says alkaline batteries may be put in the trash. Never put them in curbside recycling. The DNR says households are not required to recycle batteries, but non-alkaline batteries in the trash or curbside bins can start fires. Never put them in curbside recycling. Find a drop-off at The Battery Network (batterynetwork.org) or call 1-877-2-RECYCLE. Tape the ends or bag each battery for storage. Wisconsin bans lead-acid (car) batteries from the trash. The DNR says you may bring one to any Wisconsin retailer that sells them, during normal hours. It is free if you buy a new battery. Otherwise the retailer may charge up to $3. Call the store first. Call WI DNR Waste & Materials Management (E-Cycle Wisconsin) at 608-590-7506.",
+          "sources": [
+            "wi_dnr_batteries",
+            "wi_dnr_banned",
+            "wi_dnr_hhw"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "Wisconsin bans used motor oil and oil filters from landfills. The DNR says state law requires stores that sell engine oil to either take used oil back or post the nearest collection site. Ask where you buy oil, or call your county. Call WI DNR Waste & Materials Management (E-Cycle Wisconsin) at 608-590-7506.",
+        "sources": [
+          "wi_dnr_oil",
+          "wi_dnr_banned"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "The DNR says pesticides, weed killers, solvents, pool chemicals and similar products should go to a collection site or event. DNR points to the DATCP Clean Sweep list and your county or town solid waste office. Call ahead about dates, hours and fees. Call WI DNR Waste & Materials Management (E-Cycle Wisconsin) at 608-590-7506.",
+        "sources": [
+          "wi_dnr_hhw",
+          "wi_datcp_cleansweep"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The DNR says textiles do not go in curbside bins because they jam recycling equipment. It suggests nonprofits like Goodwill or St. Vincent de Paul, and says many accept textiles. Call the site first. Call WI DNR Waste & Materials Management (E-Cycle Wisconsin) at 608-590-7506.",
+        "sources": [
+          "wi_dnr_banned"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "Wisconsin bans grass, leaves, garden debris and brush under six inches from the trash. These may go to an approved compost facility. Ask your town's recycling program (listed at https://dnr.wisconsin.gov/topic/Recycling/RU.html) about pickup or a drop-off site. Call WI DNR Waste & Materials Management (E-Cycle Wisconsin) at 608-590-7506.",
+        "sources": [
+          "wi_dnr_banned",
+          "wi_dnr_ru"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "wi_dnr_banned",
+          "wi_dnr_ru"
+        ],
+        "why": "OneTrip couldn't confirm Merrillan village's curbside pickup for paper and cardboard. Call WI DNR Waste & Materials Management (E-Cycle Wisconsin) at 608-590-7506."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The DNR says once completely emptied, hazard containers may go in the regular trash. But it does not name aerosol cans in that line, and it lists aerosol cans under take it to a collection site. Call your local recycling program about empty cans. Call WI DNR Waste & Materials Management (E-Cycle Wisconsin) at 608-590-7506.",
+          "sources": [
+            "wi_dnr_hhw"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "The DNR lists aerosol cans with products to take to a household hazardous waste collection. Keep the can sealed and ask your county or Clean Sweep site. Call WI DNR Waste & Materials Management (E-Cycle Wisconsin) at 608-590-7506.",
+          "sources": [
+            "wi_dnr_hhw",
+            "wi_datcp_cleansweep"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "The DNR lists aerosol cans with products to take to a household hazardous waste collection. Keep the can sealed and ask your county or Clean Sweep site. Call WI DNR Waste & Materials Management (E-Cycle Wisconsin) at 608-590-7506.",
+          "sources": [
+            "wi_dnr_hhw",
+            "wi_datcp_cleansweep"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. The DNR lists aerosol cans with products to take to a household hazardous waste collection. Keep the can sealed and ask your county or Clean Sweep site. Call WI DNR Waste & Materials Management (E-Cycle Wisconsin) at 608-590-7506.",
+          "sources": [
+            "wi_dnr_hhw",
+            "wi_datcp_cleansweep"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Merrillan village's policy for bottles and cans, so it won't guess. Call WI DNR Waste & Materials Management (E-Cycle Wisconsin) at 608-590-7506.",
+        "sources": [
+          "wi_dnr_ru"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Merrillan village's policy for fluorescent tubes, so it won't guess. Call WI DNR Waste & Materials Management (E-Cycle Wisconsin) at 608-590-7506.",
+          "sources": [
+            "wi_dnr_ru"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Merrillan village's policy for CFLs, so it won't guess. Call WI DNR Waste & Materials Management (E-Cycle Wisconsin) at 608-590-7506.",
+          "sources": [
+            "wi_dnr_ru"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Merrillan village's policy for LED and older-style bulbs, so it won't guess. Call WI DNR Waste & Materials Management (E-Cycle Wisconsin) at 608-590-7506.",
+          "sources": [
+            "wi_dnr_ru"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call WI DNR Waste & Materials Management (E-Cycle Wisconsin) at 608-590-7506.",
+          "sources": [
+            "wi_dnr_ru"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Merrillan village's policy for car tires, so it won't guess. Call WI DNR Waste & Materials Management (E-Cycle Wisconsin) at 608-590-7506.",
+        "sources": [
+          "wi_dnr_ru"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Merrillan village's policy for fridges, freezers and other cooling appliances, so it won't guess. Call WI DNR Waste & Materials Management (E-Cycle Wisconsin) at 608-590-7506.",
+          "sources": [
+            "wi_dnr_ru"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Merrillan village's policy for large appliances, so it won't guess. Call WI DNR Waste & Materials Management (E-Cycle Wisconsin) at 608-590-7506.",
+          "sources": [
+            "wi_dnr_ru"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Merrillan village's policy for scrap metal, so it won't guess. Call WI DNR Waste & Materials Management (E-Cycle Wisconsin) at 608-590-7506.",
+          "sources": [
+            "wi_dnr_ru"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call WI DNR Waste & Materials Management (E-Cycle Wisconsin) at 608-590-7506.",
+          "sources": [
+            "wi_dnr_ru"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Merrillan village's policy for propane tanks, so it won't guess. Call WI DNR Waste & Materials Management (E-Cycle Wisconsin) at 608-590-7506.",
+          "sources": [
+            "wi_dnr_ru"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Merrillan village sends these, so it won't guess. Never put one in the trash or recycling. Call WI DNR Waste & Materials Management (E-Cycle Wisconsin) at 608-590-7506.",
+          "sources": [
+            "wi_dnr_banned"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call WI DNR Waste & Materials Management (E-Cycle Wisconsin) at 608-590-7506.",
+          "sources": [
+            "wi_dnr_ru"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "wi_dnr_banned"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

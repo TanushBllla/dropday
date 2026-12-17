@@ -1,0 +1,604 @@
+{
+  "region": "Sugarloaf township, Luzerne County, PA",
+  "town": {
+    "name": "Sugarloaf township",
+    "county": "Luzerne County, PA",
+    "geoid": "4207975064",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.luzernecounty.org/324/Recycling-Department, call Luzerne County Recycling Office at 1-800-821-7654.",
+  "sources": {
+    "pa_lz_county_recycling": {
+      "title": "Luzerne County Recycling Department (home page, includes electronics vendor hours and Nov 2026 municipal notes)",
+      "url": "https://www.luzernecounty.org/324/Recycling-Department",
+      "last_checked": "2026-12-15"
+    },
+    "pa_lz_vendors": {
+      "title": "Luzerne County: Local Electronics Recycling Vendors (Goodwill of NEPA)",
+      "url": "https://www.luzernecounty.org/1045/Local-Electronics-Recycling-Vendors",
+      "last_checked": "2026-12-15"
+    },
+    "pa_lz_goodwill_list": {
+      "title": "Goodwill Industries of NEPA: Electronic items accepted flyer",
+      "url": "https://goodwillnepa.org/wp-content/uploads/2026/07/Reworld-Electronics-List-for-Stores-Flyer.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "pa_lz_hard_list": {
+      "title": "Luzerne County Hard to Recycle Items List, 2025 update (pages 1-9)",
+      "url": "https://www.luzernecounty.org/919/Residential-Recycling-Guide",
+      "last_checked": "2026-12-15"
+    },
+    "pa_lz_hazleton_oil": {
+      "title": "Hazleton Oil & Environmental HHW Days flyer (2025 calendar year)",
+      "url": "https://www.luzernecounty.org/DocumentCenter/View/44390/Hazleton-Oil-HHW-2025-flyer",
+      "last_checked": "2026-12-15"
+    },
+    "pa_lz_hhw_page": {
+      "title": "Luzerne County: Household Hazardous Waste Items",
+      "url": "https://www.luzernecounty.org/1507/Household-Hazardous-Waste-Items",
+      "last_checked": "2026-12-15"
+    },
+    "pa_lz_mixed_chart": {
+      "title": "Luzerne County Mixed Recycling Chart",
+      "url": "https://www.luzernecounty.org/DocumentCenter/View/46985/Mixed-Recycling-Chart",
+      "last_checked": "2026-12-15"
+    },
+    "pa_lz_swmp2021": {
+      "title": "Luzerne County Municipal Waste Management Plan Update",
+      "url": "https://www.luzernecounty.org/DocumentCenter/View/28388/Luzerne-County-SWMP-Update-November-2021-ID-2495191",
+      "last_checked": "2026-12-15"
+    },
+    "pa_lz_dep_ecoll": {
+      "title": "PA DEP: Electronics Recycling Collection Programs",
+      "url": "https://pa.gov/agencies/dep/programs-and-services/waste-programs/recycling-in-pennsylvania/electronics-recycling/electronics-collection-programs.html",
+      "last_checked": "2026-12-15"
+    },
+    "pa_lz_dep_hhw": {
+      "title": "PA DEP: HHW Collection Programs",
+      "url": "https://pa.gov/agencies/dep/programs-and-services/waste-programs/solid-waste-programs/hazardous-waste-program/household/hhw-collection-programs.html",
+      "last_checked": "2026-12-15"
+    },
+    "pa_lz_dep_cdra2026": {
+      "title": "PA DEP: 2026 CDRA Collection Sites",
+      "url": "https://files.dep.state.pa.us/Waste/Recycling/RecyclingPortalFiles/Electronics/2026_Collection_Sites.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "pa_lz_dep_resid": {
+      "title": "PA DEP: Recycling and Disposal (residents)",
+      "url": "https://www.pa.gov/agencies/dep/residents/recycling-and-disposal",
+      "last_checked": "2026-12-15"
+    },
+    "pa_lz_goodwill_locations": {
+      "title": "Goodwill Industries of NEPA: store locations and hours",
+      "url": "https://goodwillnepa.org/locations/",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No county household hazardous waste facility",
+      "detail": "The county plan says no facility in Luzerne County accepts all household hazardous waste. The only HHW option the county lists is Hazleton Oil & Environmental, by appointment, $75.",
+      "source": "pa_lz_swmp2021"
+    },
+    {
+      "topic": "No 2026 or 2027 HHW dates posted",
+      "detail": "The Hazleton Oil flyer on the county site covers 2025 only. DEP's HHW list has no Luzerne County entries.",
+      "source": "pa_lz_hazleton_oil"
+    },
+    {
+      "topic": "Electronics events are town events",
+      "detail": "DEP lists 2026 Luzerne electronics events run by towns (Bear Creek, Hazleton, Pittston, Dupont, Duryea, Hanover, Jenkins, Newport, Pittston Twp). All are residents-only and all dates are past. No 2027 dates posted.",
+      "source": "pa_lz_dep_ecoll"
+    },
+    {
+      "topic": "No county events posted",
+      "detail": "The county page shows no published events for the current month. Recent town events were not open to everyone.",
+      "source": "pa_lz_county_recycling"
+    },
+    {
+      "topic": "Retail hours",
+      "detail": "Goodwill hours match Goodwill's own site. Best Buy and Staples hours are only as printed on the county page. Holiday closures are not posted for any of them.",
+      "source": "pa_lz_vendors"
+    },
+    {
+      "topic": "State paint fact sheet unreadable",
+      "detail": "The county links a DEP leftover paint fact sheet (2520-BO-DEP5838), but the file could not be opened here. No latex-paint trash rule is stated.",
+      "source": "pa_lz_hhw_page"
+    },
+    {
+      "topic": "Staples address",
+      "detail": "The county page says 435 Arena Hub Plaza. The DEP 2026 list says 453 Arena Hub Plz. Call 570-824-8304 to confirm.",
+      "source": "pa_lz_dep_cdra2026"
+    },
+    {
+      "topic": "State paint fact sheet blocked",
+      "detail": "The DEP leftover paint fact sheet linked by the county (dated 5/22/2026) would not open here (the state server returned a form page), so no trash rule for dried latex paint is stated.",
+      "source": "pa_lz_hhw_page"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Luzerne County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "pa_lz_county_recycling"
+    }
+  ],
+  "facilities": {
+    "pa_lz_goodwill_edwardsville": {
+      "name": "Goodwill of NEPA, Edwardsville",
+      "address": "26A Gateway Plaza, Edwardsville, PA 18704",
+      "where": "Goodwill retail store",
+      "regular_hours": {
+        "Mon": [
+          [
+            "09:00",
+            "20:00"
+          ]
+        ],
+        "Tue": [
+          [
+            "09:00",
+            "20:00"
+          ]
+        ],
+        "Wed": [
+          [
+            "09:00",
+            "20:00"
+          ]
+        ],
+        "Thu": [
+          [
+            "09:00",
+            "20:00"
+          ]
+        ],
+        "Fri": [
+          [
+            "09:00",
+            "20:00"
+          ]
+        ],
+        "Sat": [
+          [
+            "09:00",
+            "20:00"
+          ]
+        ],
+        "Sun": [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ]
+      },
+      "phone": "570-283-0557",
+      "sources": [
+        "pa_lz_vendors",
+        "pa_lz_goodwill_list",
+        "pa_lz_goodwill_locations"
+      ],
+      "schedule_notes": [
+        "Store hours match both the Luzerne County vendors page and Goodwill's own locations page (Mon-Sat 9am-8pm, Sun noon-5pm). Holiday hours are not posted. Call before you go."
+      ],
+      "closures": [],
+      "closures_checked": false,
+      "eligibility_known": true,
+      "eligibility": [
+        "No residency rule is posted. The county page calls the electronics recycling free."
+      ],
+      "prep": [
+        "Accepted: computers (laptop, desktop), TVs and monitors (flat screen, CRT), cell phones, tablets, keyboards, mice, printers, networking gear.",
+        "Not accepted: loose batteries, bulbs, smoke detectors, appliances, hazardous household waste, or any device with a damaged, swollen or leaking battery."
+      ]
+    },
+    "pa_lz_bestbuy_wb": {
+      "name": "Best Buy, Wilkes-Barre",
+      "address": "449 Arena Hub Plaza, Wilkes-Barre, PA 18702",
+      "where": "Retail store",
+      "regular_hours": {
+        "Mon": [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        "Tue": [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        "Wed": [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        "Thu": [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        "Fri": [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        "Sat": [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        "Sun": [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ]
+      },
+      "phone": "570-819-0719",
+      "sources": [
+        "pa_lz_county_recycling",
+        "pa_lz_hard_list"
+      ],
+      "schedule_notes": [
+        "Hours as printed on the county recycling page. The county page gives no ZIP; 18702 is the ZIP the DEP 2026 list gives for Arena Hub Plaza."
+      ],
+      "closures": [],
+      "closures_checked": false,
+      "eligibility_known": true,
+      "eligibility": [
+        "Open to anyone."
+      ],
+      "prep": [
+        "TVs and monitors up to 49 inches only; limit two per day. Best Buy brands (Dynex, Insignia) are free; other brands cost $29.99 each, refunded as a $30 Best Buy gift card.",
+        "County guide also lists rechargeable (NiCd, lithium) and non-rechargeable batteries here. Call first about limits."
+      ]
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "facility",
+        "facility": "pa_lz_goodwill_edwardsville",
+        "why": "Pennsylvania law (the Covered Device Recycling Act) bars computers, TVs and similar devices from municipal waste facilities, so do not put them in the trash. The county lists Goodwill stores that take computers, laptops, TVs, monitors, phones and tablets for free. Other Goodwill stores in Hanover Township, Hazleton and Pittston also take them. Best Buy (TVs and monitors up to 49 inches, fee for most brands) and Staples in Wilkes-Barre also take electronics. Brenner Recycling in Hazleton (570-454-8706) also takes computers, mice, keyboards and printers; fees may apply and no hours are posted.",
+        "sources": [
+          "pa_lz_vendors",
+          "pa_lz_goodwill_list",
+          "pa_lz_dep_ecoll",
+          "pa_lz_county_recycling"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "facility",
+        "facility": "pa_lz_goodwill_edwardsville",
+        "why": "Pennsylvania law (the Covered Device Recycling Act) bars computers, TVs and similar devices from municipal waste facilities, so do not put them in the trash. The county lists Goodwill stores that take computers, laptops, TVs, monitors, phones and tablets for free. Other Goodwill stores in Hanover Township, Hazleton and Pittston also take them. Best Buy (TVs and monitors up to 49 inches, fee for most brands) and Staples in Wilkes-Barre also take electronics. Brenner Recycling in Hazleton (570-454-8706) also takes computers, mice, keyboards and printers; fees may apply and no hours are posted.",
+        "sources": [
+          "pa_lz_vendors",
+          "pa_lz_goodwill_list",
+          "pa_lz_dep_ecoll",
+          "pa_lz_county_recycling"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The county list names stores with bag drop-off bins inside the front door, such as Lowe's, Price Chopper, Redner's, Walmart, Wegmans and Weis. Store hours are not on the county page. Call the store or ask the county recycling hotline at 1-800-821-7654. Call Luzerne County Recycling Office at 1-800-821-7654.",
+        "sources": [
+          "pa_lz_hard_list"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "The county pages do not list a regular paint drop-off. Hazleton Oil & Environmental takes latex or oil paint (up to 15 cans) at HHW Days by appointment for $75. The only posted flyer is for 2025. Call 570-929-1793. Call Luzerne County Recycling Office at 1-800-821-7654.",
+          "sources": [
+            "pa_lz_hazleton_oil",
+            "pa_lz_hhw_page"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "The county says no Luzerne County site takes all household hazardous waste. Hazleton Oil & Environmental takes latex paint (up to 15 cans) by appointment for $75, but only a 2025 flyer is posted. The state's leftover paint fact sheet could not be read, so we cannot say whether dried latex paint may go in the trash. Call 570-929-1793 or the county hotline. Call Luzerne County Recycling Office at 1-800-821-7654.",
+          "sources": [
+            "pa_lz_hazleton_oil",
+            "pa_lz_hhw_page",
+            "pa_lz_swmp2021"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. The county pages do not list a regular paint drop-off. Hazleton Oil & Environmental takes latex or oil paint (up to 15 cans) at HHW Days by appointment for $75. The only posted flyer is for 2025. Call 570-929-1793. The county says no Luzerne County site takes all household hazardous waste. Hazleton Oil & Environmental takes latex paint (up to 15 cans) by appointment for $75, but only a 2025 flyer is posted. The state's leftover paint fact sheet could not be read, so we cannot say whether dried latex paint may go in the trash. Call 570-929-1793 or the county hotline. Call Luzerne County Recycling Office at 1-800-821-7654.",
+          "sources": [
+            "pa_lz_hazleton_oil",
+            "pa_lz_hhw_page",
+            "pa_lz_swmp2021"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "facility",
+          "facility": "pa_lz_bestbuy_wb",
+          "why": "The county's Hard to Recycle list puts non-rechargeable batteries at Best Buy, Lowe's (Wilkes-Barre, Edwardsville, Hazleton) and Staples. The list heading is 'Rechargeable - NiCad or Lithium / Non Rechargeable', so call to confirm alkaline are taken. The county pages do not say whether alkaline may go in the trash.",
+          "sources": [
+            "pa_lz_hard_list",
+            "pa_lz_county_recycling"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "facility",
+          "facility": "pa_lz_bestbuy_wb",
+          "why": "The county list names Best Buy (Wilkes-Barre), Staples (Wilkes-Barre) and Lowe's (Wilkes-Barre, Edwardsville, Hazleton) for NiCad and lithium batteries. Do not bring a swollen, leaking or damaged battery. Goodwill will not take loose batteries.",
+          "sources": [
+            "pa_lz_hard_list",
+            "pa_lz_county_recycling",
+            "pa_lz_goodwill_list"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "The county lists Auto Zone (any branch), Brenner Recycling in Hazleton, and Tractor Supply (core exchange only). No hours are posted. County plan cites state law (Act 101, section 1510(c)): a store that sells car batteries must take back an old one for each new one you buy. Call Luzerne County Recycling Office at 1-800-821-7654.",
+          "sources": [
+            "pa_lz_hard_list",
+            "pa_lz_swmp2021"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. The county's Hard to Recycle list puts non-rechargeable batteries at Best Buy, Lowe's (Wilkes-Barre, Edwardsville, Hazleton) and Staples. The list heading is 'Rechargeable - NiCad or Lithium / Non Rechargeable', so call to confirm alkaline are taken. The county pages do not say whether alkaline may go in the trash. The county list names Best Buy (Wilkes-Barre), Staples (Wilkes-Barre) and Lowe's (Wilkes-Barre, Edwardsville, Hazleton) for NiCad and lithium batteries. Do not bring a swollen, leaking or damaged battery. Goodwill will not take loose batteries. The county lists Auto Zone (any branch), Brenner Recycling in Hazleton, and Tractor Supply (core exchange only). No hours are posted. County plan cites state law (Act 101, section 1510(c)): a store that sells car batteries must take back an old one for each new one you buy. Call Luzerne County Recycling Office at 1-800-821-7654.",
+          "sources": [
+            "pa_lz_hard_list",
+            "pa_lz_county_recycling",
+            "pa_lz_goodwill_list",
+            "pa_lz_swmp2021"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "The county lists Auto Zone (any branch), McCarthy Tire in Hazle Township, and Tractor Supply (core exchange only). Limits and fees may apply and no hours are posted. Hazleton Oil & Environmental (570-929-1793) takes waste oil up to 15 gallons by appointment. Call Luzerne County Recycling Office at 1-800-821-7654.",
+        "sources": [
+          "pa_lz_hard_list",
+          "pa_lz_hazleton_oil"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "The county plan says no Luzerne County site takes all household hazardous waste. Hazleton Oil & Environmental holds HHW Days by appointment ($75, exact cash) and took gas, antifreeze, kerosene, paint, aerosols and oil filters in 2025. No 2026 or 2027 dates are posted. Call 570-929-1793. The county list also says to dilute chlorine with water 25:1, and to dilute pesticides that are meant to be diluted or harden oil-based ones with clay cat litter and then put them in the regular trash (per PADEP, as printed by the county). Call Luzerne County Recycling Office at 1-800-821-7654.",
+        "sources": [
+          "pa_lz_swmp2021",
+          "pa_lz_hazleton_oil",
+          "pa_lz_dep_hhw",
+          "pa_lz_hard_list"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The county pages we found do not give a textile drop-off site. The county plan mentions mail-back programs such as Give Back Box. Call the county recycling hotline at 1-800-821-7654. Call Luzerne County Recycling Office at 1-800-821-7654.",
+        "sources": [
+          "pa_lz_swmp2021",
+          "pa_lz_county_recycling"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "The county list names Earth Conservancy in Nanticoke (570-823-3445) for free leaf and yard waste drop-off. The 2021 county plan gives its address as 461 West Kirmar Parkway. No hours are posted, so call first. Your town may also collect yard waste. Call Luzerne County Recycling Office at 1-800-821-7654.",
+        "sources": [
+          "pa_lz_hard_list",
+          "pa_lz_swmp2021"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "pa_lz_mixed_chart",
+          "pa_lz_swmp2021"
+        ],
+        "why": "OneTrip couldn't confirm Sugarloaf township's curbside pickup for paper and cardboard. Call Luzerne County Recycling Office at 1-800-821-7654."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The county list sends aerosol cans to Hazleton Oil & Environmental (570-929-1793), by appointment. Whether empty cans can go in curbside recycling depends on your town. Ask your town or the county hotline at 1-800-821-7654. Call Luzerne County Recycling Office at 1-800-821-7654.",
+          "sources": [
+            "pa_lz_hard_list",
+            "pa_lz_hazleton_oil"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "Hazleton Oil & Environmental took up to 15 aerosol cans per appointment in 2025 ($75). The county has not posted 2026 or 2027 dates. Call 570-929-1793. Call Luzerne County Recycling Office at 1-800-821-7654.",
+          "sources": [
+            "pa_lz_hazleton_oil",
+            "pa_lz_hard_list"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "Hazleton Oil & Environmental took up to 15 aerosol cans per appointment in 2025 ($75). No 2026 or 2027 dates are posted. Call 570-929-1793. Call Luzerne County Recycling Office at 1-800-821-7654.",
+          "sources": [
+            "pa_lz_hazleton_oil",
+            "pa_lz_hard_list"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. Hazleton Oil & Environmental took up to 15 aerosol cans per appointment in 2025 ($75). The county has not posted 2026 or 2027 dates. Call 570-929-1793. Hazleton Oil & Environmental took up to 15 aerosol cans per appointment in 2025 ($75). No 2026 or 2027 dates are posted. Call 570-929-1793. Call Luzerne County Recycling Office at 1-800-821-7654.",
+          "sources": [
+            "pa_lz_hazleton_oil",
+            "pa_lz_hard_list"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Sugarloaf township's policy for bottles and cans, so it won't guess. Call Luzerne County Recycling Office at 1-800-821-7654.",
+        "sources": [
+          "pa_lz_dep_resid"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Sugarloaf township's policy for fluorescent tubes, so it won't guess. Call Luzerne County Recycling Office at 1-800-821-7654.",
+          "sources": [
+            "pa_lz_dep_resid"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Sugarloaf township's policy for CFLs, so it won't guess. Call Luzerne County Recycling Office at 1-800-821-7654.",
+          "sources": [
+            "pa_lz_dep_resid"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Sugarloaf township's policy for LED and older-style bulbs, so it won't guess. Call Luzerne County Recycling Office at 1-800-821-7654.",
+          "sources": [
+            "pa_lz_dep_resid"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Luzerne County Recycling Office at 1-800-821-7654.",
+          "sources": [
+            "pa_lz_dep_resid"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Sugarloaf township's policy for car tires, so it won't guess. Call Luzerne County Recycling Office at 1-800-821-7654.",
+        "sources": [
+          "pa_lz_dep_resid"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Sugarloaf township's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Luzerne County Recycling Office at 1-800-821-7654.",
+          "sources": [
+            "pa_lz_dep_resid"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Sugarloaf township's policy for large appliances, so it won't guess. Call Luzerne County Recycling Office at 1-800-821-7654.",
+          "sources": [
+            "pa_lz_dep_resid"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Sugarloaf township's policy for scrap metal, so it won't guess. Call Luzerne County Recycling Office at 1-800-821-7654.",
+          "sources": [
+            "pa_lz_dep_resid"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Luzerne County Recycling Office at 1-800-821-7654.",
+          "sources": [
+            "pa_lz_dep_resid"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Sugarloaf township's policy for propane tanks, so it won't guess. Call Luzerne County Recycling Office at 1-800-821-7654.",
+          "sources": [
+            "pa_lz_dep_resid"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Sugarloaf township sends these, so it won't guess. Never put one in the trash or recycling. Call Luzerne County Recycling Office at 1-800-821-7654.",
+          "sources": [
+            "pa_lz_county_recycling"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Luzerne County Recycling Office at 1-800-821-7654.",
+          "sources": [
+            "pa_lz_dep_resid"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "pa_lz_county_recycling"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

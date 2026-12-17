@@ -1,0 +1,337 @@
+{
+ "_about": "Washington County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Washington County",
+ "state": "NC",
+ "sources": {
+  "wc_landfill": {
+   "title": "Washington County NC - Landfill Services",
+   "url": "https://washconc.org/landfill/",
+   "date": "undated web page"
+  },
+  "wc_swm_plan": {
+   "title": "Washington County Solid Waste Management Plan Three-Year Update (draft)",
+   "url": "https://washconc.org/wp-content/uploads/2022/04/Washington-County-SWM-Plan-Update-11-08-12-DRAFT.pdf",
+   "date": "November 2012"
+  },
+  "nc_deq_banned": {
+   "title": "NC DEQ - North Carolina Landfill Disposal Bans",
+   "url": "https://deq.nc.gov/conservation/recycling/banned-materials",
+   "date": "undated web page (lists items effective Dec 1, 2026)"
+  },
+  "nc_deq_hhw": {
+   "title": "NC DEQ - Household Hazardous Waste",
+   "url": "https://www.deq.nc.gov/about/divisions/waste-management/solid-waste-section/household-hazardous-waste",
+   "date": "undated web page"
+  },
+  "nc_deq_hhw_perm": {
+   "title": "NC DEQ - Permanent Household Hazardous Waste Collection Facilities",
+   "url": "https://deq.nc.gov/about/divisions/waste-management/hhw/permanent-collection-facilities",
+   "date": "undated web page"
+  },
+  "nc_deq_hhw_temp": {
+   "title": "NC DEQ - Temporary HHW Collection Events list",
+   "url": "https://edocs.deq.nc.gov/WasteManagement/0/edoc/1261223/Temp_HHW_Collection_Events.pdf",
+   "date": "2026-11-16"
+  },
+  "nc_deq_batteries": {
+   "title": "NC DEQ - Lithium-Ion Batteries",
+   "url": "https://www.deq.nc.gov/batteries",
+   "date": "undated web page"
+  },
+  "nc_deq_battery_pr": {
+   "title": "NC DEQ press release - Lithium-ion batteries banned from disposal",
+   "url": "https://www.deq.nc.gov/news/press-releases/2026/12/01/lithium-ion-batteries-banned-disposal-skip-bin-turn-your-batteries",
+   "date": "2026-12-01"
+  },
+  "nc_deq_lead": {
+   "title": "NC DEQ - Lead Acid Batteries",
+   "url": "https://www.deq.nc.gov/about/divisions/waste-management/solid-waste-section/special-wastes-and-alternative-handling/batteries",
+   "date": "undated web page"
+  },
+  "nc_deq_recycle_right": {
+   "title": "NC DEQ - Recycle Right and Special Recyclables",
+   "url": "https://www.deq.nc.gov/about/divisions/environmental-assistance-and-customer-service/recycling-and-materials-management/recycle-right",
+   "date": "undated web page"
+  },
+  "nc_deq_lgcontacts": {
+   "title": "NC DEQ - Local Solid Waste Programs (local government recycling and solid waste contacts)",
+   "url": "https://www.deq.nc.gov/recycling/lgcontacts",
+   "date": "undated web page"
+  }
+ },
+ "facilities": {
+  "wc_landfill_roper": {
+   "name": "Washington County Landfill",
+   "address": "718 Landfill Road (S.R. 718, off Mackeys Road / N.C. Hwy 308), Roper, NC 27970",
+   "where": "County landfill off N.C. Hwy 308 (Mackeys Road). Weigh in at the scale before 4:00 pm.",
+   "phone": "252-505-7055",
+   "sources": [
+    "wc_landfill",
+    "wc_swm_plan"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "08:30",
+      "12:00"
+     ],
+     [
+      "13:00",
+      "16:30"
+     ]
+    ],
+    "Tue": [
+     [
+      "08:30",
+      "12:00"
+     ],
+     [
+      "13:00",
+      "16:30"
+     ]
+    ],
+    "Wed": [
+     [
+      "08:30",
+      "12:00"
+     ],
+     [
+      "13:00",
+      "16:30"
+     ]
+    ],
+    "Thu": [
+     [
+      "08:30",
+      "12:00"
+     ],
+     [
+      "13:00",
+      "16:30"
+     ]
+    ],
+    "Fri": [
+     [
+      "08:30",
+      "12:00"
+     ],
+     [
+      "13:00",
+      "16:30"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Also open the first Saturday of each month with the same hours (8:30-12:00 and 1:00-4:30).",
+    "Closed the 2nd, 3rd and 4th Saturdays, Sundays and major holidays.",
+    "Customers must be on the scale before 4:00 pm to dump before closing.",
+    "The county page says the landfill has no working land line; call 252-505-7055.",
+    "The ZIP comes from the county's 2012 solid waste plan, which prints the landfill address as 718 Landfill Road, Roper, NC 27970."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Only material generated in Washington County is accepted.",
+    "Residents or residential property owners who pay the annual solid waste user fee may bring 1 ton a year of leaf, limb and construction debris at no charge. Other loads are charged.",
+    "No mixed loads.",
+    "The county page does not say whether electronics are charged a fee. The free 1 ton a year covers only leaf, limb and construction debris. Ask when you call 252-505-7055."
+   ],
+   "prep": [
+    "Accepts yard waste, electronics (TVs, radios, computers, monitors), white goods, tires (5 per household per year, rims off), construction debris and clean fill.",
+    "Does NOT accept household garbage, paint, solvents, motor oil, antifreeze, farm chemicals, batteries or propane tanks."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "facility",
+   "facility": "wc_landfill_roper",
+   "why": "The Washington County Landfill page lists televisions, radios, computers and monitors as accepted electronics. NC state law bans computers and TVs from landfills, so do not put them in the trash. Open weekdays and the first Saturday of the month. The page does not say if there is a fee for electronics.",
+   "sources": [
+    "wc_landfill",
+    "nc_deq_banned"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county and state pages we checked do not say where to take plastic bags. Call the county landfill at 252-505-7055 or check your town's recycling rules.",
+   "sources": [
+    "wc_landfill",
+    "nc_deq_lgcontacts"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county and state pages we checked do not list a textile drop-off. Call the county landfill at 252-505-7055 before a trip.",
+   "sources": [
+    "wc_landfill"
+   ]
+  },
+  "yard_waste": {
+   "route": "facility",
+   "facility": "wc_landfill_roper",
+   "why": "The landfill page lists yard waste (limbs, leaves, pine straw, stumps) as accepted. County residents who pay the solid waste user fee get 1 ton a year of leaf and limb at no charge. NC law bans yard trash from landfills.",
+   "sources": [
+    "wc_landfill",
+    "nc_deq_banned"
+   ]
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county landfill does not take paint. The state does not give a drop-off for oil-based paint, and Washington County has no household hazardous waste program on the state's list. Call 252-505-7055 or NC DEQ at 919-707-8142.",
+   "sources": [
+    "wc_landfill",
+    "nc_deq_hhw_perm",
+    "nc_deq_hhw"
+   ]
+  },
+  "paint_latex": {
+   "route": "home",
+   "facility": null,
+   "why": "The NC DEQ household hazardous waste page says paint can be allowed to air dry and mixed with kitty litter, so no trip is needed. The county landfill does not take liquid paint. Check with the landfill if unsure.",
+   "sources": [
+    "nc_deq_hhw",
+    "wc_landfill"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county landfill does not take batteries, and the state pages we read do not say how to dispose of alkaline batteries. Call 252-505-7055 or NC DEQ at 919-707-8142.",
+   "sources": [
+    "wc_landfill",
+    "nc_deq_batteries"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "verify",
+   "facility": null,
+   "why": "Lithium-ion batteries are banned from NC landfills as of Dec 1, 2026. Never put them in the trash or recycling. NC DEQ says to take them to a participating store or a local government drop-off site. The county landfill does not take batteries. Find a site at https://batterysafe.nc.gov or the battery locator on https://www.deq.nc.gov/batteries.",
+   "sources": [
+    "nc_deq_batteries",
+    "nc_deq_battery_pr",
+    "nc_deq_banned",
+    "wc_landfill"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "verify",
+   "facility": null,
+   "why": "Lead-acid batteries are banned from NC landfills. State law makes battery retailers accept them when you buy a new battery. The county landfill does not take batteries; call 252-505-7055 for other options.",
+   "sources": [
+    "nc_deq_lead",
+    "nc_deq_banned",
+    "wc_landfill"
+   ]
+  },
+  "motor_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "Used oil is banned from NC landfills and the county landfill does not take motor oil. The county's 2012 plan said residents use local auto parts dealers or garages; call 252-505-7055 to confirm a current site.",
+   "sources": [
+    "nc_deq_banned",
+    "wc_landfill",
+    "wc_swm_plan"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "Washington County is not on the state's list of permanent household hazardous waste sites, and the county landfill does not take it. Call the county at 252-505-7055 or NC DEQ at 919-707-8142 about collection events.",
+   "sources": [
+    "nc_deq_hhw_perm",
+    "nc_deq_hhw_temp",
+    "wc_landfill"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county and state pages we read do not say how to handle empty aerosol cans. Call the landfill at 252-505-7055.",
+   "sources": [
+    "wc_landfill",
+    "nc_deq_hhw"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "Washington County is not on the state's list of permanent household hazardous waste sites, and the county landfill does not take it. Call 252-505-7055 for options.",
+   "sources": [
+    "nc_deq_hhw_perm",
+    "wc_landfill"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "Washington County is not on the state's list of permanent household hazardous waste sites, and the county landfill does not take it. Call 252-505-7055 for options.",
+   "sources": [
+    "nc_deq_hhw_perm",
+    "wc_landfill"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county landfill page says cardboard, paper, plastic bottles and aluminum cans must be recycled under state rules and are not allowed in the landfill. How you recycle them at home depends on your town's curbside service; ask the county or your town.",
+   "sources": [
+    "wc_landfill",
+    "nc_deq_banned"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "No household hazardous waste program",
+   "detail": "Washington County is not on NC DEQ's list of permanent HHW sites, and no county HHW event appears on the state's temporary events list dated 2026-11-16. The county's 2012 plan said it had no HHW collection.",
+   "source": "nc_deq_hhw_perm"
+  },
+  {
+   "topic": "No convenience centers found",
+   "detail": "The county pages list one drop-off site, the landfill. We found no staffed convenience centers or recycling centers on county pages. Curbside service was described only in a 2012 plan.",
+   "source": "wc_landfill"
+  },
+  {
+   "topic": "First Saturday only",
+   "detail": "The landfill is open the first Saturday of each month, not every week, so Saturday hours are left out of its weekly schedule.",
+   "source": "wc_landfill"
+  },
+  {
+   "topic": "Holiday closures not dated",
+   "detail": "The landfill says it is closed on major holidays but gives no dates.",
+   "source": "wc_landfill"
+  },
+  {
+   "topic": "Lithium-ion battery ban",
+   "detail": "Lithium-ion batteries are banned from NC landfills as of Dec 1, 2026.",
+   "source": "nc_deq_battery_pr"
+  },
+  {
+   "topic": "County page is undated and one source is old",
+   "detail": "The landfill page has no date. The solid waste plan is from November 2012 and is only used for background.",
+   "source": "wc_swm_plan"
+  },
+  {
+   "topic": "No current curbside or convenience-center page",
+   "detail": "The county's department list has only the Landfill page and a Submit a Trash Request form. The county Solid Waste Ordinance on its site is from April 2022. Curbside details exist only in the 2012 plan.",
+   "source": "wc_landfill"
+  }
+ ],
+ "contact": {
+  "name": "NC DEQ Recycling and Materials Management (general assistance)",
+  "phone": "919-707-8142",
+  "url": "https://www.deq.nc.gov/about/divisions/environmental-assistance-and-customer-service/recycling/deacs-recycling-staff"
+ },
+ "directory": {
+  "title": "Local Solid Waste Programs (NC DEQ local government recycling and solid waste contacts)",
+  "url": "https://www.deq.nc.gov/recycling/lgcontacts",
+  "agency": "NC DEQ"
+ },
+ "unverified": "Not confirmed: current curbside trash and recycling for county, Roper, Creswell and Plymouth (only a 2012 plan describes it); holiday closure dates, and whether the landfill charges for electronics; where to take alkaline batteries, motor oil, textiles, plastic bags and aerosols; how DEQ's tabbed electronics page lists Washington County. The DEQ electronics page content did not load in text form. NC has no PaintCare program found on state pages. Landfill ZIP 27970 is from the 2012 plan only.",
+ "layer_only": true
+}

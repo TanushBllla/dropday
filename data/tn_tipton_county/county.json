@@ -1,0 +1,266 @@
+{
+ "_about": "Tipton County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Tipton County",
+ "state": "TN",
+ "sources": {
+  "tn_tipton_landfill": {
+   "title": "Tipton County Public Works - Landfill (hours, permits, holiday closings)",
+   "url": "https://tiptonco.com/departments/public_works/landfill/index.php",
+   "date": "undated web page (lists 2026-27 permit year and closings through Jan 2028)"
+  },
+  "tn_tipton_rules": {
+   "title": "Tipton County Landfill - Rules & Regulations (trash, recycling list, fees)",
+   "url": "https://tiptonco.com/departments/public_works/landfill/rules_and_regulations/index.php",
+   "date": "undated web page"
+  },
+  "tn_tipton_publicworks": {
+   "title": "Tipton County Public Works",
+   "url": "https://tiptonco.com/departments/public_works/index.php",
+   "date": "undated web page (mentions Dec 2026 closure)"
+  },
+  "tn_tdec_hhw": {
+   "title": "TDEC Household Hazardous Waste Program (HHW) (blocked, 403; not relied on)",
+   "url": "https://www.tn.gov/environment/sw-mm-household-hazardous-waste-program.html",
+   "date": "undated web page"
+  }
+ },
+ "facilities": {
+  "tn_tipton_landfill_center": {
+   "name": "Tipton County Landfill, Convenience Center and Recycling Center",
+   "address": "9051 Highway 51 S, Brighton, TN 38011",
+   "where": "Tipton County Public Works landfill site in Brighton. The county runs a convenience center and a recycling center at the same location.",
+   "phone": "901-837-5907",
+   "sources": [
+    "tn_tipton_landfill",
+    "tn_tipton_rules"
+   ],
+   "regular_hours": {
+    "Tue": [
+     [
+      "06:30",
+      "17:30"
+     ]
+    ],
+    "Wed": [
+     [
+      "06:30",
+      "17:30"
+     ]
+    ],
+    "Thu": [
+     [
+      "06:30",
+      "17:30"
+     ]
+    ],
+    "Fri": [
+     [
+      "06:30",
+      "17:30"
+     ]
+    ],
+    "Sat": [
+     [
+      "06:30",
+      "17:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Closed every Sunday and Monday.",
+    "These are the landfill's posted hours. The county page does not give separate hours for the recycling center, which is at the same location."
+   ],
+   "closures": [
+    "2026-12-24",
+    "2026-12-25",
+    "2027-01-01",
+    "2027-03-26",
+    "2027-11-11",
+    "2027-11-25",
+    "2027-11-26",
+    "2027-12-24",
+    "2027-12-25",
+    "2028-01-01"
+   ],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "Only waste that comes from Tipton County is accepted.",
+    "Recycling drop-off needs no fee or permit.",
+    "Trash, yard waste and brush need the annual permit ($35, July 1 to June 30, sold to Tipton County residents with two proofs of address) or a $5 one-day pass bought at the landfill or Public Works office."
+   ],
+   "prep": [
+    "Take recyclables out of containers and bags.",
+    "Cover or tarp your load.",
+    "Drive 10 mph and follow the attendant's directions."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "facility",
+   "facility": "tn_tipton_landfill_center",
+   "why": "The county recycling center lists computers, monitors, keyboards and television sets under electronics, with no fee or permit stated on its recycling list.",
+   "sources": [
+    "tn_tipton_rules"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county recycling center says no plastic bags of any type. No official Tipton County page lists a bag drop-off, so call 901-837-5907.",
+   "sources": [
+    "tn_tipton_rules"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "No official Tipton County or state page found lists clothing or textile drop-off. Call Public Works at 901-837-5900.",
+   "sources": [
+    "tn_tipton_rules"
+   ]
+  },
+  "yard_waste": {
+   "route": "facility",
+   "facility": "tn_tipton_landfill_center",
+   "why": "The county landfill takes leaves, brush and grass clippings. You need the annual permit or a $5 one-day pass, and the waste must come from Tipton County.",
+   "sources": [
+    "tn_tipton_landfill",
+    "tn_tipton_rules"
+   ]
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county landfill and convenience center do not accept paint. Call Public Works at 901-837-5900 or the county hazardous waste pickup line at 901-476-0254 to ask about oil-based paint.",
+   "sources": [
+    "tn_tipton_rules"
+   ]
+  },
+  "paint_latex": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county landfill and convenience center do not accept paint. Call Public Works at 901-837-5900 to ask how to dispose of latex paint.",
+   "sources": [
+    "tn_tipton_rules"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county page only says used batteries may be put on its pallets and does not name alkaline types. Call 901-837-5907 before you go.",
+   "sources": [
+    "tn_tipton_rules"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county page only says used batteries may be put on its pallets and does not name rechargeable or lithium types. Call 901-837-5907 before you go.",
+   "sources": [
+    "tn_tipton_rules"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "facility",
+   "facility": "tn_tipton_landfill_center",
+   "why": "The county landfill says used batteries may be placed on its designated pallets. The page does not name lead acid batteries, so call 901-837-5907 if unsure.",
+   "sources": [
+    "tn_tipton_rules"
+   ]
+  },
+  "motor_oil": {
+   "route": "facility",
+   "facility": "tn_tipton_landfill_center",
+   "why": "The landfill has two large containers for used motor, transmission, hydraulic and cooking oil, with a bin next to them for empty oil containers. No fee or permit is stated for recycling.",
+   "sources": [
+    "tn_tipton_rules"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "The landfill and convenience center cannot take household hazardous waste such as cleaners or lawn chemicals. Tipton County Clean Community holds a hazardous waste pickup twice a year. Call 901-476-0254 for the next date.",
+   "sources": [
+    "tn_tipton_rules"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "No official page found says what to do with empty aerosol cans. The county lists clean empty food cans as metal. Call 901-837-5907 to ask about aerosol cans.",
+   "sources": [
+    "tn_tipton_rules"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county does not take hazardous waste or paint at its landfill. Call 901-476-0254 about the twice-a-year hazardous waste pickup.",
+   "sources": [
+    "tn_tipton_rules"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county does not take hazardous waste at its landfill. Call 901-476-0254 about the twice-a-year hazardous waste pickup.",
+   "sources": [
+    "tn_tipton_rules"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "facility",
+   "facility": "tn_tipton_landfill_center",
+   "why": "The county recycling center takes clean, dry, flattened cardboard, clean newspapers and inserts, and white office paper. The county page does not mention curbside pickup. Cardboard bins are also at Haddad's in Munford and by the Water Plant Tower in Covington.",
+   "sources": [
+    "tn_tipton_rules"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "No 2027 hazardous waste event dates posted",
+   "detail": "The county says Tipton County Clean Community holds a hazardous waste pickup twice a year. No 2027 date was found on county pages. Call 901-476-0254.",
+   "source": "tn_tipton_rules"
+  },
+  {
+   "topic": "Permit needed for trash and yard waste",
+   "detail": "Landfill and convenience center entry needs the annual permit or a $5 day pass, with proof of Tipton County residence. Recycling drop-off needs no permit.",
+   "source": "tn_tipton_rules"
+  },
+  {
+   "topic": "Tipton County residents only",
+   "detail": "The landfill only accepts materials that originate in Tipton County.",
+   "source": "tn_tipton_landfill"
+  },
+  {
+   "topic": "Single county site",
+   "detail": "Only one county site (Brighton, south end of the county) was found. No other convenience centers are listed on the county pages.",
+   "source": "tn_tipton_landfill"
+  },
+  {
+   "topic": "Public Works closure",
+   "detail": "The Public Works office is closed Dec 21 to Jan 4. The landfill's own closures are Dec 24-25, 2026 and Jan 1, 2027.",
+   "source": "tn_tipton_publicworks"
+  },
+  {
+   "topic": "State pages not confirmed",
+   "detail": "The TDEC household hazardous waste page returned 403 to both researcher and checker, so no state rule about trash disposal of paint or batteries is relied on.",
+   "source": "tn_tdec_hhw"
+  }
+ ],
+ "contact": {
+  "name": "Tipton County Public Works (landfill, 901-837-5907)",
+  "phone": "901-837-5900",
+  "url": "https://tiptonco.com/departments/public_works/index.php"
+ },
+ "directory": {
+  "title": "Tennessee Household Hazardous Waste Program",
+  "url": "https://www.tn.gov/environment/sw-mm-household-hazardous-waste-program.html",
+  "agency": "Tennessee Department of Environment and Conservation (TDEC)"
+ },
+ "unverified": "TDEC HHW event schedule and BOPAE pages returned 403 or 404, so no 2027 event dates or statewide paint/electronics program pages were read. The Keep Tipton County Beautiful page returned 404. Hazardous waste pickup phone 901-476-0254 comes from the county rules page. Recycling center hours are assumed to match the landfill's posted hours. No separate fee list for electronics was found on the current county pages. Checker: county pages re-read 2026-12-16 and match; TDEC page also 403, so all claims attributed to it were removed.",
+ "layer_only": true
+}

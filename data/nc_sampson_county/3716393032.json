@@ -1,0 +1,594 @@
+{
+  "region": "South Clinton township, Sampson County, NC",
+  "town": {
+    "name": "South Clinton township",
+    "county": "Sampson County, NC",
+    "geoid": "3716393032",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.sampsoncountync.gov/My-Property/Property-and-Land-Management/Solid-Waste-and-Recycling, call Sampson County Environmental Health / Solid Waste (Administrative Assistant) at 910-592-4675 ext. 4907.",
+  "sources": {
+    "nc_sampson_sw": {
+      "title": "Sampson County Solid Waste and Recycling",
+      "url": "https://www.sampsoncountync.gov/My-Property/Property-and-Land-Management/Solid-Waste-and-Recycling",
+      "last_checked": "2026-12-15"
+    },
+    "nc_sampson_sites": {
+      "title": "Sampson County Convenience Site Locations",
+      "url": "https://www.sampsoncountync.gov/My-Property/Property-and-Land-Management/Solid-Waste-and-Recycling/Convenience-Site-Locations",
+      "last_checked": "2026-12-15"
+    },
+    "nc_sampson_landfill": {
+      "title": "Sampson County Landfill",
+      "url": "https://www.sampsoncountync.gov/My-Property/Property-and-Land-Management/Solid-Waste-and-Recycling/Sampson-County-Landfill",
+      "last_checked": "2026-12-15"
+    },
+    "nc_sampson_diff": {
+      "title": "Landfill vs. Convenience Sites: What's the difference",
+      "url": "https://www.sampsoncountync.gov/My-Property/Property-and-Land-Management/Solid-Waste-and-Recycling/Landfill-vs.-Convenience-Sites-Whats-the-difference",
+      "last_checked": "2026-12-15"
+    },
+    "nc_deq_bans": {
+      "title": "North Carolina Landfill Disposal Bans (NC DEQ)",
+      "url": "https://www.deq.nc.gov/north-carolina-landfill-disposal-bans",
+      "last_checked": "2026-12-15"
+    },
+    "nc_deq_batteries": {
+      "title": "Batteries (NC DEQ)",
+      "url": "https://www.deq.nc.gov/batteries",
+      "last_checked": "2026-12-15"
+    },
+    "nc_deq_hhw": {
+      "title": "Household Hazardous Waste (NC DEQ Solid Waste Section)",
+      "url": "https://www.deq.nc.gov/about/divisions/waste-management/solid-waste-section/special-wastes-and-alternative-handling/household-hazardous-waste",
+      "last_checked": "2026-12-15"
+    },
+    "nc_deq_hhw_perm": {
+      "title": "Permanent HHW Collection Facilities (NC DEQ)",
+      "url": "https://deq.nc.gov/about/divisions/waste-management/solid-waste-section/special-wastes-and-alternative-handling/household-hazardous-waste/permanent-household-hazardous-waste-collection-facilities",
+      "last_checked": "2026-12-15"
+    },
+    "nc_deq_hhw_events": {
+      "title": "Temporary HHW Collection Events (NC DEQ)",
+      "url": "https://edocs.deq.nc.gov/WasteManagement/0/edoc/1261223/Temp_HHW_Collection_Events.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "nc_deq_lgcontacts": {
+      "title": "Local Solid Waste Programs (NC DEQ)",
+      "url": "https://www.deq.nc.gov/recycling/lgcontacts",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "Who may use convenience sites",
+      "detail": "One county page says the 12 sites are for residents outside municipal limits; another says 'Sampson County residents only'. Town residents should call 910-423-4122 first.",
+      "source": "nc_sampson_sw"
+    },
+    {
+      "topic": "Electronics sites",
+      "detail": "Only the Ingold and Spivey's Corner sites take electronics and white goods.",
+      "source": "nc_sampson_sw"
+    },
+    {
+      "topic": "No household hazardous waste program",
+      "detail": "Sampson is not on the NC DEQ permanent HHW list and no Sampson event is on the 2026-11-16 temporary event list. No 2027 event dates posted.",
+      "source": "nc_deq_hhw_perm"
+    },
+    {
+      "topic": "Lithium-ion ban",
+      "detail": "NC banned lithium-ion batteries from landfill disposal starting 2026-12-01.",
+      "source": "nc_deq_bans"
+    },
+    {
+      "topic": "Holiday dates",
+      "detail": "The county lists closure holidays by name only; dates here were worked out from the calendar. Easter Sunday 2027 is 2027-03-28. Landfill holidays are not listed.",
+      "source": "nc_sampson_sites"
+    },
+    {
+      "topic": "Site hours",
+      "detail": "Giddensville is open Tue, Thu and Sat only. Snow Hill is open Mon-Sat 8-5 and Sun 2-6. Other sites are closed Thursday.",
+      "source": "nc_sampson_sites"
+    },
+    {
+      "topic": "Mercury bulbs",
+      "detail": "The state bans fluorescent lights and mercury thermostats only from C&D landfills; the county pages do not list them.",
+      "source": "nc_deq_bans"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Sampson County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "nc_sampson_sw"
+    }
+  ],
+  "facilities": {
+    "sampson_ingold": {
+      "name": "Sampson County Convenience Site: Ingold",
+      "address": "950 Ezzell Rd, Clinton, NC 28328",
+      "where": "Staffed county drop-off site run by Waste Industries (GFL).",
+      "regular_hours": {
+        "Mon": [
+          [
+            "07:00",
+            "11:00"
+          ],
+          [
+            "12:30",
+            "17:30"
+          ]
+        ],
+        "Tue": [
+          [
+            "07:00",
+            "11:00"
+          ],
+          [
+            "12:30",
+            "17:30"
+          ]
+        ],
+        "Wed": [
+          [
+            "07:00",
+            "11:00"
+          ],
+          [
+            "12:30",
+            "17:30"
+          ]
+        ],
+        "Fri": [
+          [
+            "07:00",
+            "11:00"
+          ],
+          [
+            "12:30",
+            "17:30"
+          ]
+        ],
+        "Sat": [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        "Sun": [
+          [
+            "14:00",
+            "18:00"
+          ]
+        ]
+      },
+      "phone": "910-423-4122",
+      "sources": [
+        "nc_sampson_sites",
+        "nc_sampson_sw",
+        "nc_sampson_diff"
+      ],
+      "schedule_notes": [
+        "Hours as printed on the county page. Closed on New Year's Day, Easter Sunday, Memorial Day, July 4th, Labor Day, Thanksgiving Day and Christmas Day."
+      ],
+      "closures": [
+        "2026-12-25",
+        "2027-01-01",
+        "2027-03-28",
+        "2027-05-31",
+        "2027-07-04",
+        "2027-09-06",
+        "2027-11-25",
+        "2027-12-25"
+      ],
+      "closures_checked": true,
+      "eligibility_known": true,
+      "eligibility": [
+        "County pages disagree: one says the 12 sites are for residents who live outside municipal boundaries; another says strictly for Sampson County residents. People living inside a town should call GFL at 910-423-4122 first.",
+        "Household waste and recyclables only. No commercial use."
+      ],
+      "prep": [
+        "Take household garbage, bulky waste, newspaper/magazines, cardboard, aluminum cans, glass bottles and jars, plastic bottles and jugs, and metal cans.",
+        "This site also takes electronics (computers, TVs, home office equipment) and white goods."
+      ]
+    },
+    "sampson_landfill": {
+      "name": "Sampson County Landfill",
+      "address": "7434 Roseboro Hwy, Roseboro, NC 28382",
+      "where": "About 8 miles west of Clinton and 4 miles east of Roseboro on Highway 24.",
+      "regular_hours": {
+        "Mon": [
+          [
+            "06:00",
+            "17:00"
+          ]
+        ],
+        "Tue": [
+          [
+            "06:00",
+            "17:00"
+          ]
+        ],
+        "Wed": [
+          [
+            "06:00",
+            "17:00"
+          ]
+        ],
+        "Thu": [
+          [
+            "06:00",
+            "17:00"
+          ]
+        ],
+        "Fri": [
+          [
+            "06:00",
+            "17:00"
+          ]
+        ],
+        "Sat": [
+          [
+            "06:00",
+            "12:00"
+          ]
+        ]
+      },
+      "phone": "910-525-4132",
+      "sources": [
+        "nc_sampson_landfill",
+        "nc_sampson_sw",
+        "nc_sampson_diff"
+      ],
+      "schedule_notes": [
+        "Weekday and Saturday hours from the landfill page. The county page does not list holiday closures; call before a holiday.",
+        "Landfill page lists free disposal only for household waste; it does not say whether residents pay for yard waste or tires beyond five. Call 910-525-4132."
+      ],
+      "closures": [],
+      "closures_checked": false,
+      "eligibility_known": true,
+      "eligibility": [
+        "Sampson County residents may dispose of household waste for free. Commercial and agricultural waste has a fee.",
+        "Construction and demolition debris free disposal is for residential use only."
+      ],
+      "prep": [
+        "Yard waste (grass, limbs), scrap tires (up to five at a time; more need a scrap tire certification form from Environmental Health) and furniture go here.",
+        "Stop at the scale house to weigh in and get required safety gear."
+      ]
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "facility",
+        "facility": "sampson_ingold",
+        "why": "The county takes computers, TVs and home office equipment (generally anything with a cord) only at the Ingold and Spivey's Corner convenience sites. These sites are for residents outside town limits; town residents should ask their town or call 910-423-4122. NC bans computers and TVs from landfills. Also accepted at: Spivey's Corner.",
+        "sources": [
+          "nc_sampson_sw",
+          "nc_deq_bans"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "facility",
+        "facility": "sampson_ingold",
+        "why": "The county takes computers, TVs and home office equipment (generally anything with a cord) only at the Ingold and Spivey's Corner convenience sites. These sites are for residents outside town limits; town residents should ask their town or call 910-423-4122. NC bans computers and TVs from landfills. Also accepted at: Spivey's Corner.",
+        "sources": [
+          "nc_sampson_sw",
+          "nc_deq_bans"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The county page does not list plastic bags among its accepted recyclables, and no bag drop-off is listed. Call GFL at 910-423-4122. Call Sampson County Environmental Health / Solid Waste (Administrative Assistant) at 910-592-4675 ext. 4907.",
+        "sources": [
+          "nc_sampson_sw"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "The county pages do not mention paint, and Sampson County is not on the state list of permanent hazardous waste sites. Call the county at 910-592-4675 ext. 4907 or the landfill at 910-525-4132 before bringing oil-based paint. Call Sampson County Environmental Health / Solid Waste (Administrative Assistant) at 910-592-4675 ext. 4907.",
+          "sources": [
+            "nc_sampson_sw",
+            "nc_sampson_landfill",
+            "nc_deq_hhw_perm"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "The state's household hazardous waste page says to let paint air dry and mix it with litter, but it does not say outright that dried latex paint can go in the trash. The county pages do not mention paint. Call 910-592-4675 ext. 4907. Call Sampson County Environmental Health / Solid Waste (Administrative Assistant) at 910-592-4675 ext. 4907.",
+          "sources": [
+            "nc_deq_hhw",
+            "nc_sampson_sw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. The county pages do not mention paint, and Sampson County is not on the state list of permanent hazardous waste sites. Call the county at 910-592-4675 ext. 4907 or the landfill at 910-525-4132 before bringing oil-based paint. The state's household hazardous waste page says to let paint air dry and mix it with litter, but it does not say outright that dried latex paint can go in the trash. The county pages do not mention paint. Call 910-592-4675 ext. 4907. Call Sampson County Environmental Health / Solid Waste (Administrative Assistant) at 910-592-4675 ext. 4907.",
+          "sources": [
+            "nc_sampson_sw",
+            "nc_sampson_landfill",
+            "nc_deq_hhw_perm",
+            "nc_deq_hhw"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "Neither the county nor the state pages we read say how to dispose of alkaline batteries. Ask 910-592-4675 ext. 4907. Call Sampson County Environmental Health / Solid Waste (Administrative Assistant) at 910-592-4675 ext. 4907.",
+          "sources": [
+            "nc_sampson_sw",
+            "nc_deq_batteries"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "NC banned lithium-ion batteries from landfills on December 1, 2026, and the state says never to put rechargeables in trash or recycling. Use a store drop-off from the Battery Network locator or ask the county. The county pages do not list a battery drop-off. Call Sampson County Environmental Health / Solid Waste (Administrative Assistant) at 910-592-4675 ext. 4907.",
+          "sources": [
+            "nc_deq_batteries",
+            "nc_deq_bans",
+            "nc_sampson_sw"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "NC bans lead-acid batteries from landfills. The county pages do not say where to take them. Call 910-592-4675 ext. 4907. Call Sampson County Environmental Health / Solid Waste (Administrative Assistant) at 910-592-4675 ext. 4907.",
+          "sources": [
+            "nc_deq_bans",
+            "nc_sampson_sw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. Neither the county nor the state pages we read say how to dispose of alkaline batteries. Ask 910-592-4675 ext. 4907. NC banned lithium-ion batteries from landfills on December 1, 2026, and the state says never to put rechargeables in trash or recycling. Use a store drop-off from the Battery Network locator or ask the county. The county pages do not list a battery drop-off. NC bans lead-acid batteries from landfills. The county pages do not say where to take them. Call 910-592-4675 ext. 4907. Call Sampson County Environmental Health / Solid Waste (Administrative Assistant) at 910-592-4675 ext. 4907.",
+          "sources": [
+            "nc_sampson_sw",
+            "nc_deq_batteries",
+            "nc_deq_bans"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "The county says to take used motor oil to local auto parts stores; it names no store or hours. NC bans used oil from landfills. Call Sampson County Environmental Health / Solid Waste (Administrative Assistant) at 910-592-4675 ext. 4907.",
+        "sources": [
+          "nc_sampson_sw",
+          "nc_deq_bans"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "Sampson County is not on the NC list of permanent household hazardous waste sites and no Sampson event is on the 2026-11-16 event list. The county pages do not list household chemicals. Call 910-592-4675 ext. 4907. Call Sampson County Environmental Health / Solid Waste (Administrative Assistant) at 910-592-4675 ext. 4907.",
+        "sources": [
+          "nc_deq_hhw_perm",
+          "nc_deq_hhw_events",
+          "nc_sampson_sw"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The county and state pages we read do not say where to take clothing or textiles. Call the county solid waste office at 910-592-4675 ext. 4907. Call Sampson County Environmental Health / Solid Waste (Administrative Assistant) at 910-592-4675 ext. 4907.",
+        "sources": [
+          "nc_sampson_sw"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "facility",
+        "facility": "sampson_landfill",
+        "why": "The county says grass and limbs go to the Sampson County Landfill. NC bans yard trash from municipal landfill disposal. The county pages do not say if residents pay a fee for yard waste, or whether the convenience sites take it. Call 910-525-4132.",
+        "sources": [
+          "nc_sampson_sw",
+          "nc_sampson_diff",
+          "nc_deq_bans"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "nc_sampson_sw",
+          "nc_sampson_sites"
+        ],
+        "why": "OneTrip couldn't confirm South Clinton township's curbside pickup for paper and cardboard. Call Sampson County Environmental Health / Solid Waste (Administrative Assistant) at 910-592-4675 ext. 4907."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The county's recyclable list does not include aerosol cans. Ask GFL at 910-423-4122 if empty ones are accepted. Call Sampson County Environmental Health / Solid Waste (Administrative Assistant) at 910-592-4675 ext. 4907.",
+          "sources": [
+            "nc_sampson_sw"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "The county pages do not mention spray paint cans and Sampson has no hazardous waste site listed. Call 910-592-4675 ext. 4907. Call Sampson County Environmental Health / Solid Waste (Administrative Assistant) at 910-592-4675 ext. 4907.",
+          "sources": [
+            "nc_sampson_sw",
+            "nc_deq_hhw_perm"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "The county pages do not mention aerosol cans with product left and Sampson has no hazardous waste site listed. Call 910-592-4675 ext. 4907. Call Sampson County Environmental Health / Solid Waste (Administrative Assistant) at 910-592-4675 ext. 4907.",
+          "sources": [
+            "nc_sampson_sw",
+            "nc_deq_hhw_perm"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. The county pages do not mention spray paint cans and Sampson has no hazardous waste site listed. Call 910-592-4675 ext. 4907. The county pages do not mention aerosol cans with product left and Sampson has no hazardous waste site listed. Call 910-592-4675 ext. 4907. Call Sampson County Environmental Health / Solid Waste (Administrative Assistant) at 910-592-4675 ext. 4907.",
+          "sources": [
+            "nc_sampson_sw",
+            "nc_deq_hhw_perm"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find South Clinton township's policy for bottles and cans, so it won't guess. Call Sampson County Environmental Health / Solid Waste (Administrative Assistant) at 910-592-4675 ext. 4907.",
+        "sources": [
+          "nc_deq_lgcontacts"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find South Clinton township's policy for fluorescent tubes, so it won't guess. Call Sampson County Environmental Health / Solid Waste (Administrative Assistant) at 910-592-4675 ext. 4907.",
+          "sources": [
+            "nc_deq_lgcontacts"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find South Clinton township's policy for CFLs, so it won't guess. Call Sampson County Environmental Health / Solid Waste (Administrative Assistant) at 910-592-4675 ext. 4907.",
+          "sources": [
+            "nc_deq_lgcontacts"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find South Clinton township's policy for LED and older-style bulbs, so it won't guess. Call Sampson County Environmental Health / Solid Waste (Administrative Assistant) at 910-592-4675 ext. 4907.",
+          "sources": [
+            "nc_deq_lgcontacts"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Sampson County Environmental Health / Solid Waste (Administrative Assistant) at 910-592-4675 ext. 4907.",
+          "sources": [
+            "nc_deq_lgcontacts"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find South Clinton township's policy for car tires, so it won't guess. Call Sampson County Environmental Health / Solid Waste (Administrative Assistant) at 910-592-4675 ext. 4907.",
+        "sources": [
+          "nc_deq_lgcontacts"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find South Clinton township's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Sampson County Environmental Health / Solid Waste (Administrative Assistant) at 910-592-4675 ext. 4907.",
+          "sources": [
+            "nc_deq_lgcontacts"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find South Clinton township's policy for large appliances, so it won't guess. Call Sampson County Environmental Health / Solid Waste (Administrative Assistant) at 910-592-4675 ext. 4907.",
+          "sources": [
+            "nc_deq_lgcontacts"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find South Clinton township's policy for scrap metal, so it won't guess. Call Sampson County Environmental Health / Solid Waste (Administrative Assistant) at 910-592-4675 ext. 4907.",
+          "sources": [
+            "nc_deq_lgcontacts"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Sampson County Environmental Health / Solid Waste (Administrative Assistant) at 910-592-4675 ext. 4907.",
+          "sources": [
+            "nc_deq_lgcontacts"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find South Clinton township's policy for propane tanks, so it won't guess. Call Sampson County Environmental Health / Solid Waste (Administrative Assistant) at 910-592-4675 ext. 4907.",
+          "sources": [
+            "nc_deq_lgcontacts"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where South Clinton township sends these, so it won't guess. Never put one in the trash or recycling. Call Sampson County Environmental Health / Solid Waste (Administrative Assistant) at 910-592-4675 ext. 4907.",
+          "sources": [
+            "nc_sampson_sw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Sampson County Environmental Health / Solid Waste (Administrative Assistant) at 910-592-4675 ext. 4907.",
+          "sources": [
+            "nc_deq_lgcontacts"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "nc_sampson_sw"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

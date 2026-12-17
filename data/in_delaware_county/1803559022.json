@@ -1,0 +1,536 @@
+{
+  "region": "Perry township, Delaware County, IN",
+  "town": {
+    "name": "Perry township",
+    "county": "Delaware County, IN",
+    "geoid": "1803559022",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.eciswd.org/, call East Central Indiana Solid Waste District at 765-640-2535.",
+  "sources": {
+    "in_idem_swmd": {
+      "title": "IDEM: Solid Waste Management Districts",
+      "url": "https://www.in.gov/idem/recycle/solid-waste-management-districts",
+      "last_checked": "2026-12-15"
+    },
+    "in_idem_hhw": {
+      "title": "IDEM: Household Hazardous Wastes",
+      "url": "https://www.in.gov/idem/health/household-hazardous-wastes",
+      "last_checked": "2026-12-15"
+    },
+    "in_idem_ewaste": {
+      "title": "IDEM: Electronic Waste (items banned from household disposal)",
+      "url": "https://www.in.gov/idem/recycle/electronic-waste",
+      "last_checked": "2026-12-15"
+    },
+    "in_idem_ecycle": {
+      "title": "IDEM: Indiana E-Cycle",
+      "url": "https://www.in.gov/idem/recycle/indiana-e-cycle",
+      "last_checked": "2026-12-15"
+    },
+    "in_idem_ecycle_collectors": {
+      "title": "IDEM: Indiana Registered E-Cycle Collectors by County",
+      "url": "https://www.in.gov/dA/1de523f66c/ewaste_collectors_list.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "in_eciswd_home": {
+      "title": "East Central Indiana Solid Waste District (serves Delaware, Grant, Madison counties)",
+      "url": "https://www.eciswd.org/",
+      "last_checked": "2026-12-15"
+    },
+    "in_eciswd_delaware": {
+      "title": "ECISWD: Delaware County page (ECR address and hours graphic, assets/Del.png)",
+      "url": "https://www.eciswd.org/delaware-county.html",
+      "last_checked": "2026-12-15"
+    },
+    "in_eciswd_green_guide": {
+      "title": "ECISWD Where to Take It (Green Guide)",
+      "url": "https://www.eciswd.org/assets/2025_Updated_Green_guide.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "in_eciswd_meds": {
+      "title": "ECISWD: Expired Medications",
+      "url": "https://www.eciswd.org/expired-medications.html",
+      "last_checked": "2026-12-15"
+    },
+    "in_msd_hhw": {
+      "title": "Muncie Sanitary District: Household Hazardous Waste",
+      "url": "https://www.munciesanitary.org/departments/recycling/household-hazardous-waste/",
+      "last_checked": "2026-12-15"
+    },
+    "in_msd_recycling": {
+      "title": "Muncie Sanitary District: Recycling (curbside opt-in)",
+      "url": "https://www.munciesanitary.org/departments/recycling/",
+      "last_checked": "2026-12-15"
+    },
+    "in_msd_tires": {
+      "title": "Muncie Sanitary District: Tires",
+      "url": "https://www.munciesanitary.org/departments/recycling/tires/",
+      "last_checked": "2026-12-15"
+    },
+    "in_msd_techwaste": {
+      "title": "Muncie Sanitary District: Technology and Electronic Waste",
+      "url": "https://www.munciesanitary.org/departments/recycling/technology-waste/",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "Which district",
+      "detail": "Delaware County is served by the East Central Indiana Solid Waste District (with Grant and Madison counties). Its Delaware County page says it is being updated and points to the Muncie Sanitary District site. The district office is at 2031 Mounds Rd, Anderson, 765-640-2535.",
+      "source": "in_eciswd_delaware"
+    },
+    {
+      "topic": "Saturday hours differ",
+      "detail": "The district graphic says Saturday 8 to 11:30 a.m.; the Muncie Sanitary District electronics page says 8 a.m. to noon. OneTrip uses 11:30.",
+      "source": "in_msd_techwaste"
+    },
+    {
+      "topic": "No holiday closure dates",
+      "detail": "No closure dates are posted on the pages read.",
+      "source": "in_eciswd_delaware"
+    },
+    {
+      "topic": "No one-day events",
+      "detail": "No 2027 event dates or drop-off bin schedule were found. The guide mentions monthly drop-off bins but the Delaware County list was only a picture or missing.",
+      "source": "in_eciswd_green_guide"
+    },
+    {
+      "topic": "Untrusted district page",
+      "detail": "The district's special-waste page on eciswd.org shows unrelated gambling spam instead of waste information. It was ignored.",
+      "source": "in_eciswd_home"
+    },
+    {
+      "topic": "Facility name",
+      "detail": "The facility is listed with the Muncie Sanitary District and the district. Both agencies publish its address and phone.",
+      "source": "in_msd_hhw"
+    },
+    {
+      "topic": "Mercury bulbs",
+      "detail": "The district guide lists CFLs and fluorescent tubes (home use only) at East Central Recycling. No Indiana page read bans them from household trash.",
+      "source": "in_eciswd_green_guide"
+    },
+    {
+      "topic": "No paint program",
+      "detail": "No Indiana statewide paint stewardship program with drop-off sites was found on the pages read.",
+      "source": "in_idem_hhw"
+    },
+    {
+      "topic": "Tires",
+      "detail": "Free for up to 6 car or light-truck tires a year at East Central Recycling, off the rim, with an address tied to the tires. Fees apply after six.",
+      "source": "in_msd_tires"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Delaware County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "in_idem_swmd"
+    }
+  ],
+  "facilities": {
+    "in_ecr_muncie": {
+      "name": "East Central Recycling (Muncie Sanitary District, with the East Central Indiana Solid Waste District)",
+      "address": "701 E. Centennial Avenue, Muncie, IN 47303",
+      "where": "Muncie, Delaware County",
+      "regular_hours": {
+        "Mon": [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        "Tue": [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        "Wed": [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        "Thu": [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        "Fri": [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        "Sat": [
+          [
+            "08:00",
+            "11:30"
+          ]
+        ]
+      },
+      "phone": "765-282-1900",
+      "sources": [
+        "in_eciswd_delaware",
+        "in_eciswd_green_guide",
+        "in_msd_hhw",
+        "in_idem_ecycle_collectors",
+        "in_msd_techwaste",
+        "in_msd_tires"
+      ],
+      "schedule_notes": [
+        "Hours come from the district's Delaware County page graphic: Monday to Friday 8 a.m. to 5 p.m., Saturday 8 a.m. to 11:30 a.m. The Muncie Sanitary District electronics page says Saturday 8 a.m. to noon. OneTrip uses the earlier close. Call 765-282-1900 to confirm.",
+        "No holiday closure dates are posted on the pages read. Call before going near a holiday."
+      ],
+      "closures": [],
+      "closures_checked": false,
+      "eligibility_known": true,
+      "eligibility": [
+        "Free for all Delaware County residents, as long as the waste was made at a home.",
+        "Not open to commercial, industrial or agricultural businesses."
+      ],
+      "prep": [
+        "Keep products in their original containers with labels on.",
+        "Do not mix chemicals.",
+        "Tires: up to 6 car or light-truck tires a year, off the rim, free, with an address tied to the tires. Over 6 costs $5 off the rim or $7 on the rim each (Muncie Sanitary District tire page)."
+      ]
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "facility",
+        "facility": "in_ecr_muncie",
+        "why": "Indiana law bans TVs, computer monitors, computers (desktops, laptops, tablets) and peripherals such as printers from household trash. East Central Recycling takes electronics free during business hours, says the Muncie Sanitary District. Best Buy, Staples and Goodwill in Muncie are also on the state list.",
+        "sources": [
+          "in_idem_ewaste",
+          "in_idem_ecycle_collectors",
+          "in_eciswd_green_guide",
+          "in_msd_techwaste"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "facility",
+        "facility": "in_ecr_muncie",
+        "why": "Indiana law bans TVs, computer monitors, computers (desktops, laptops, tablets) and peripherals such as printers from household trash. East Central Recycling takes electronics free during business hours, says the Muncie Sanitary District. Best Buy, Staples and Goodwill in Muncie are also on the state list.",
+        "sources": [
+          "in_idem_ewaste",
+          "in_idem_ecycle_collectors",
+          "in_eciswd_green_guide",
+          "in_msd_techwaste"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The district guide says many stores take plastic bags, such as Meijer, Target and Kohl's, near the entrance or customer service desk. It does not list a Delaware County drop-off site, so OneTrip cannot pick a store for you. Call East Central Indiana Solid Waste District at 765-640-2535.",
+        "sources": [
+          "in_eciswd_green_guide"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "facility",
+          "facility": "in_ecr_muncie",
+          "why": "The district guide lists paint products (no latex) at East Central Recycling. Do not pour paint down a drain or put liquid paint in the trash.",
+          "sources": [
+            "in_eciswd_green_guide",
+            "in_idem_hhw"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "home",
+          "why": "No trip needed: east Central Recycling's listing says no latex paint. IDEM says paint should only go in the trash when completely dry. Let leftover latex paint dry out, for example with clay cat litter, then put it in the trash. Habitat ReStores may take full, usable cans, so call first.",
+          "sources": [
+            "in_eciswd_green_guide",
+            "in_idem_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. The district guide lists paint products (no latex) at East Central Recycling. Do not pour paint down a drain or put liquid paint in the trash. No trip needed: east Central Recycling's listing says no latex paint. IDEM says paint should only go in the trash when completely dry. Let leftover latex paint dry out, for example with clay cat litter, then put it in the trash. Habitat ReStores may take full, usable cans, so call first. Call East Central Indiana Solid Waste District at 765-640-2535.",
+          "sources": [
+            "in_eciswd_green_guide",
+            "in_idem_hhw"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "The district guide lists car batteries and rechargeable, button and lithium batteries at East Central Recycling but does not mention regular alkaline batteries. Indiana's pages do not say whether alkaline batteries may go in the trash. Call 765-282-1900. Call East Central Indiana Solid Waste District at 765-640-2535.",
+          "sources": [
+            "in_eciswd_green_guide",
+            "in_idem_hhw"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "facility",
+          "facility": "in_ecr_muncie",
+          "why": "The district guide lists rechargeable, button cell and lithium-ion batteries at East Central Recycling in Muncie.",
+          "sources": [
+            "in_eciswd_green_guide"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "facility",
+          "facility": "in_ecr_muncie",
+          "why": "Indiana law bars lead-acid car batteries from landfills. East Central Recycling takes automotive batteries. Stores that sell them must also take your old one when you buy a new one.",
+          "sources": [
+            "in_idem_hhw",
+            "in_eciswd_green_guide"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. The district guide lists car batteries and rechargeable, button and lithium batteries at East Central Recycling but does not mention regular alkaline batteries. Indiana's pages do not say whether alkaline batteries may go in the trash. Call 765-282-1900. The district guide lists rechargeable, button cell and lithium-ion batteries at East Central Recycling in Muncie. Indiana law bars lead-acid car batteries from landfills. East Central Recycling takes automotive batteries. Stores that sell them must also take your old one when you buy a new one. Call East Central Indiana Solid Waste District at 765-640-2535.",
+          "sources": [
+            "in_eciswd_green_guide",
+            "in_idem_hhw"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "facility",
+        "facility": "in_ecr_muncie",
+        "why": "The district guide lists automotive fluids at East Central Recycling. IDEM says used oil, filters and antifreeze can be recycled, and many oil change shops take used oil.",
+        "sources": [
+          "in_eciswd_green_guide",
+          "in_idem_hhw"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "facility",
+        "facility": "in_ecr_muncie",
+        "why": "East Central Recycling is the household hazardous waste site for all Delaware County residents. Its list includes cleaners, solvents, pesticides, pool chemicals, fertilizer and gasoline. It is for home waste only, not businesses.",
+        "sources": [
+          "in_msd_hhw",
+          "in_eciswd_green_guide"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The district guide lists Goodwill (1413 E. 29th St. and 5035 W. Hessler Rd., Muncie) and Muncie Mission (400 W. Memorial Dr.) for clothing. Those are charities, not county sites, and no hours were checked. Call first. Call East Central Indiana Solid Waste District at 765-640-2535.",
+        "sources": [
+          "in_eciswd_green_guide"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "facility",
+        "facility": "in_ecr_muncie",
+        "why": "The district guide lists East Central Recycling in Muncie for composting and live Christmas trees. The pages read do not say which yard materials it takes or any limits, so call 765-282-1900 first. Check your town hall for seasonal drop-offs too.",
+        "sources": [
+          "in_eciswd_green_guide"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "in_eciswd_green_guide",
+          "in_msd_recycling"
+        ],
+        "why": "OneTrip couldn't confirm Perry township's curbside pickup for paper and cardboard. Call East Central Indiana Solid Waste District at 765-640-2535."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "No page read says what to do with empty aerosol cans. Muncie curbside recycling is opt-in, and it is not confirmed whether it takes empty cans. Call Muncie Sanitary District at 765-747-4742 or the district at 765-640-2535. Call East Central Indiana Solid Waste District at 765-640-2535.",
+          "sources": [
+            "in_msd_recycling",
+            "in_eciswd_green_guide"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "facility",
+          "facility": "in_ecr_muncie",
+          "why": "East Central Recycling is the household hazardous waste site and the Muncie Sanitary District's hazardous product list includes aerosols and paint. Bring cans that still have contents there.",
+          "sources": [
+            "in_msd_hhw"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "facility",
+          "facility": "in_ecr_muncie",
+          "why": "East Central Recycling is the household hazardous waste site and its product list includes aerosols, such as hair spray, cleaners and insect spray. Bring cans that still have contents there.",
+          "sources": [
+            "in_msd_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "facility",
+          "facility": "in_ecr_muncie",
+          "why": "East Central Recycling is the household hazardous waste site and the Muncie Sanitary District's hazardous product list includes aerosols and paint. Bring cans that still have contents there.",
+          "sources": [
+            "in_msd_hhw"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Perry township's policy for bottles and cans, so it won't guess. Call East Central Indiana Solid Waste District at 765-640-2535.",
+        "sources": [
+          "in_idem_swmd"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Perry township's policy for fluorescent tubes, so it won't guess. Call East Central Indiana Solid Waste District at 765-640-2535.",
+          "sources": [
+            "in_idem_swmd"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Perry township's policy for CFLs, so it won't guess. Call East Central Indiana Solid Waste District at 765-640-2535.",
+          "sources": [
+            "in_idem_swmd"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Perry township's policy for LED and older-style bulbs, so it won't guess. Call East Central Indiana Solid Waste District at 765-640-2535.",
+          "sources": [
+            "in_idem_swmd"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call East Central Indiana Solid Waste District at 765-640-2535.",
+          "sources": [
+            "in_idem_swmd"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Perry township's policy for car tires, so it won't guess. Call East Central Indiana Solid Waste District at 765-640-2535.",
+        "sources": [
+          "in_idem_swmd"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Perry township's policy for fridges, freezers and other cooling appliances, so it won't guess. Call East Central Indiana Solid Waste District at 765-640-2535.",
+          "sources": [
+            "in_idem_swmd"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Perry township's policy for large appliances, so it won't guess. Call East Central Indiana Solid Waste District at 765-640-2535.",
+          "sources": [
+            "in_idem_swmd"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Perry township's policy for scrap metal, so it won't guess. Call East Central Indiana Solid Waste District at 765-640-2535.",
+          "sources": [
+            "in_idem_swmd"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call East Central Indiana Solid Waste District at 765-640-2535.",
+          "sources": [
+            "in_idem_swmd"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Perry township's policy for propane tanks, so it won't guess. Call East Central Indiana Solid Waste District at 765-640-2535.",
+          "sources": [
+            "in_idem_swmd"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Perry township sends these, so it won't guess. Never put one in the trash or recycling. Call East Central Indiana Solid Waste District at 765-640-2535.",
+          "sources": [
+            "in_idem_swmd"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call East Central Indiana Solid Waste District at 765-640-2535.",
+          "sources": [
+            "in_idem_swmd"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "in_idem_swmd"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

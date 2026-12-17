@@ -1,0 +1,166 @@
+{
+ "_about": "Arizona's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Arizona",
+ "state": "AZ",
+ "sources": {
+  "az_adeq_hhw": {
+   "title": "ADEQ Household Hazardous Waste (HHW)",
+   "url": "https://azdeq.gov/household-hazardous-waste-hhw",
+   "date": "undated web page (read via search excerpt; azdeq.gov returned 403 to direct fetch)"
+  },
+  "az_adeq_toolkit": {
+   "title": "ADEQ Recycling Toolkit",
+   "url": "https://azdeq.gov/recycling-toolkit-community-resources",
+   "date": "undated web page (read via search excerpt only)"
+  },
+  "az_adeq_battery": {
+   "title": "ADEQ consumer battery guide",
+   "url": "https://static.azdeq.gov/wpd/hazwaste/battery_consumer.pdf",
+   "date": "PDF revised March 2025 (per search excerpt; page itself returned 403)"
+  }
+ },
+ "facilities": {},
+ "items": {
+  "electronics": {
+   "route": "verify",
+   "facility": null,
+   "why": "We could not confirm a statewide electronics program. Check your city or county household hazardous waste or solid waste office for a site and date.",
+   "sources": [
+    "az_adeq_toolkit",
+    "az_adeq_hhw"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "The state pages we could read do not say. Ask your local trash and recycling provider.",
+   "sources": []
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "The state pages we could read do not say. Ask your local solid waste office.",
+   "sources": []
+  },
+  "yard_waste": {
+   "route": "verify",
+   "facility": null,
+   "why": "The state pages we could read do not say. Ask your town or county.",
+   "sources": []
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "ADEQ lists paint with HHW items taken at local HHW events. Arizona has no statewide household hazardous waste drop-off site. ADEQ says collection is run by your own town, city, or county. Call your local solid waste office or check the ADEQ page for contacts.",
+   "sources": [
+    "az_adeq_toolkit",
+    "az_adeq_hhw"
+   ]
+  },
+  "paint_latex": {
+   "route": "verify",
+   "facility": null,
+   "why": "ADEQ lists paint with HHW items taken at local HHW events, but we found no current state rule on drying latex paint for the trash. Ask your local solid waste office.",
+   "sources": [
+    "az_adeq_toolkit"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "home",
+   "facility": null,
+   "why": "ADEQ says not to put batteries in the trash or recycling, except alkaline batteries. Alkaline batteries may go in the household trash.",
+   "sources": [
+    "az_adeq_battery"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "verify",
+   "facility": null,
+   "why": "ADEQ says not to put these in the trash or recycling. Take them to a battery collection site or an HHW site. ADEQ suggests Call2Recycle, Earth911, or the ADEQ HHW page. Damaged batteries: call your local waste provider.",
+   "sources": [
+    "az_adeq_battery",
+    "az_adeq_toolkit"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "verify",
+   "facility": null,
+   "why": "ADEQ says car lead-acid batteries go to battery recycling locations. We found no single statewide site. Ask where you bought one, or your local HHW program.",
+   "sources": [
+    "az_adeq_battery"
+   ]
+  },
+  "motor_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "We could not confirm a statewide used-oil list. Call an auto parts store or your local solid waste office to ask where to take used oil.",
+   "sources": []
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "Arizona has no statewide household hazardous waste drop-off site. ADEQ says collection is run by your own town, city, or county. Call your local solid waste office or check the ADEQ page for contacts.",
+   "sources": [
+    "az_adeq_hhw"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "The state pages we could read do not say. Ask your local recycling provider.",
+   "sources": []
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "Not-empty spray paint is household hazardous waste. Arizona has no statewide household hazardous waste drop-off site. ADEQ says collection is run by your own town, city, or county. Call your local solid waste office or check the ADEQ page for contacts.",
+   "sources": [
+    "az_adeq_hhw"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "Not-empty aerosols can be household hazardous waste. Arizona has no statewide household hazardous waste drop-off site. ADEQ says collection is run by your own town, city, or county. Call your local solid waste office or check the ADEQ page for contacts.",
+   "sources": [
+    "az_adeq_hhw"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "verify",
+   "facility": null,
+   "why": "The state pages we could read do not say what curbside takes. Ask your trash and recycling provider.",
+   "sources": []
+  }
+ },
+ "flags": [
+  {
+   "topic": "No statewide HHW site",
+   "detail": "ADEQ does not run HHW collection. Local towns, cities, and counties do.",
+   "source": "az_adeq_hhw"
+  },
+  {
+   "topic": "Official pages blocked",
+   "detail": "azdeq.gov, call2recycle.org returned 403 to direct fetch, so ADEQ facts come from search excerpts of the official pages and should be rechecked.",
+   "source": "az_adeq_hhw"
+  },
+  {
+   "topic": "No PaintCare in Arizona",
+   "detail": "Arizona did not appear on the PaintCare states page we fetched (paintcare.org/states), so no statewide paint program was found.",
+   "source": "az_adeq_toolkit"
+  }
+ ],
+ "contact": {
+  "name": "ADEQ Recycling Coordinator",
+  "phone": "602-771-5613",
+  "url": "https://azdeq.gov/household-hazardous-waste-hhw"
+ },
+ "directory": {
+  "title": "ADEQ Household Hazardous Waste (HHW)",
+  "url": "https://azdeq.gov/household-hazardous-waste-hhw",
+  "agency": "Arizona Department of Environmental Quality"
+ },
+ "unverified": "ADEQ pages were 403 to curl and WebFetch; facts rely on search excerpts. No e-waste, mercury, or paint stewardship law confirmed. No facilities listed. Checker 2026-12-16: azdeq.gov, static.azdeq.gov and call2recycle.org still 403 to curl and WebFetch; a web search excerpt supports the alkaline-in-trash and take-other-batteries-to-collection statements. paintcare.org/states page lists no Arizona (checked).",
+ "layer_only": true,
+ "light": true
+}

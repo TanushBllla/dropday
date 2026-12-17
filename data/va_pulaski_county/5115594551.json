@@ -1,0 +1,470 @@
+{
+  "region": "Massie district, Pulaski County, VA",
+  "town": {
+    "name": "Massie district",
+    "county": "Pulaski County, VA",
+    "geoid": "5115594551",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.pulaskicounty.org/utilities-psa.html, call Pulaski County Public Service Authority at 540-674-8720.",
+  "sources": {
+    "va_pu_psa": {
+      "title": "Pulaski County Public Service Authority",
+      "url": "https://www.pulaskicounty.org/utilities-psa.html",
+      "last_checked": "2026-12-15"
+    },
+    "va_pu_cc_hours": {
+      "title": "Convenience Center Locations and Hours",
+      "url": "https://www.pulaskicounty.org/documents/psa/convenience-center-hours-2023.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "va_pu_recycle_sign": {
+      "title": "Convenience Center Recycling Guidelines (sign photo)",
+      "url": "https://www.pulaskicounty.org/documents/psa/recycling-guidelines.jpeg",
+      "last_checked": "2026-12-15"
+    },
+    "va_nrra_home": {
+      "title": "New River Resource Authority home page",
+      "url": "https://newriverresourceauthority.org/",
+      "last_checked": "2026-12-15"
+    },
+    "va_nrra_hhw": {
+      "title": "NRRA Hazardous Waste Day",
+      "url": "https://newriverresourceauthority.org/hazardous-waste-day/",
+      "last_checked": "2026-12-15"
+    },
+    "va_pu_xmas": {
+      "title": "Christmas Tree Drop-off Sites",
+      "url": "https://www.pulaskicounty.org/documents/psa/christmas-dropoff.pdf",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "Fairlawn center",
+      "detail": "Fairlawn Convenience Center (7791 Mason St, Fairlawn) hours in the county PDF are unclear (winter weekday opening printed as 1:00 a.m.; summer weekdays 3-7 p.m.), so it is not used for routing. Saturday 8-5 at both.",
+      "source": "va_pu_cc_hours"
+    },
+    {
+      "topic": "Hazardous waste",
+      "detail": "NRRA Hazardous Waste Day was Aug 1, 2026, by appointment only (540-674-1677). No 2027 date posted.",
+      "source": "va_nrra_hhw"
+    },
+    {
+      "topic": "Curbside",
+      "detail": "County PSA provides weekly curbside trash in unincorporated areas. Towns of Pulaski and Dublin run their own service (Dublin trash is by the Town).",
+      "source": "va_pu_psa"
+    },
+    {
+      "topic": "NRRA landfill",
+      "detail": "NRRA (7100 Cloyds Mountain Rd, Dublin) lists Mon-Fri 7am-4pm, but its page does not say what households may bring, so it is not routed.",
+      "source": "va_nrra_home"
+    },
+    {
+      "topic": "State site blocked",
+      "detail": "Virginia DEQ pages returned 403, so state law on items such as electronics, mercury and batteries could not be checked.",
+      "source": "va_pu_psa"
+    },
+    {
+      "topic": "Other drop sites",
+      "detail": "The county Christmas tree drop-off list names a Dora Highway large item drop site and recycling center plus Belspring, Draper, Snowville and Hiwassee sites. No hours are posted, so none are routed.",
+      "source": "va_pu_xmas"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Pulaski County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "va_pu_psa"
+    }
+  ],
+  "facilities": {
+    "va_pu_dublin_cc": {
+      "name": "Pulaski County Dublin Convenience Center",
+      "address": "5570 Utility Lane, Dublin, VA 24084",
+      "where": "County Garage off Bagging Plant Rd, about 1 mile from the Cleburne Blvd intersection.",
+      "regular_hours": {
+        "Mon": [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        "Tue": [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        "Wed": [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        "Thu": [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        "Fri": [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        "Sat": [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ]
+      },
+      "phone": "540-674-8720",
+      "sources": [
+        "va_pu_cc_hours",
+        "va_pu_recycle_sign",
+        "va_pu_psa"
+      ],
+      "schedule_notes": [
+        "Hours come from a county PDF named 2023; no newer county page was found. The PDF gives Dublin the same hours in summer and winter.",
+        "Closed on county holidays; the county did not list dates.",
+        "The phone number is the county Public Service Authority office line; the county pages list no separate number for the center."
+      ],
+      "closures": [],
+      "closures_checked": false,
+      "eligibility_known": false,
+      "eligibility": [
+        "County convenience center listed on the county website; no residency limit is posted."
+      ],
+      "prep": [
+        "Take no hazardous materials.",
+        "Brush must be under 6 inches across.",
+        "Recycling: empty, unbagged, boxes flattened."
+      ]
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "The county recycling sign says no electronics at the convenience centers and to take them to MRSWA (Montgomery Regional Solid Waste Authority). We could not check MRSWA's own page or Virginia's policies (the state agency site refused us), so call the county first: 540-674-8720. Call Pulaski County Public Service Authority at 540-674-8720.",
+        "sources": [
+          "va_pu_recycle_sign"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "The county recycling sign says no electronics at the convenience centers and to take them to MRSWA (Montgomery Regional Solid Waste Authority). We could not check MRSWA's own page or Virginia's policies (the state agency site refused us), so call the county first: 540-674-8720. Call Pulaski County Public Service Authority at 540-674-8720.",
+        "sources": [
+          "va_pu_recycle_sign"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The county recycling sign says no plastic bags in the recycling bins; return them to a retailer. We found no official list of retailers. Call Pulaski County Public Service Authority at 540-674-8720.",
+        "sources": [
+          "va_pu_recycle_sign"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "The county convenience centers take no hazardous materials. The New River Resource Authority held a regional Hazardous Waste Day on Aug 1, 2026 by appointment (call 540-674-1677). No 2027 date is posted, so call before you go. Call Pulaski County Public Service Authority at 540-674-8720.",
+          "sources": [
+            "va_pu_cc_hours",
+            "va_nrra_hhw"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "The county convenience centers take no hazardous materials. The New River Resource Authority held a regional Hazardous Waste Day on Aug 1, 2026 by appointment (call 540-674-1677). No 2027 date is posted, so call before you go. We did not find an official county or state page on throwing out dried latex paint. Call Pulaski County Public Service Authority at 540-674-8720.",
+          "sources": [
+            "va_pu_cc_hours",
+            "va_nrra_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. The county convenience centers take no hazardous materials. The New River Resource Authority held a regional Hazardous Waste Day on Aug 1, 2026 by appointment (call 540-674-1677). No 2027 date is posted, so call before you go. The county convenience centers take no hazardous materials. The New River Resource Authority held a regional Hazardous Waste Day on Aug 1, 2026 by appointment (call 540-674-1677). No 2027 date is posted, so call before you go. We did not find an official county or state page on throwing out dried latex paint. Call Pulaski County Public Service Authority at 540-674-8720.",
+          "sources": [
+            "va_pu_cc_hours",
+            "va_nrra_hhw"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "No official county or state page found that says whether alkaline batteries may go in the trash. The county convenience centers take no hazardous materials. The New River Resource Authority held a regional Hazardous Waste Day on Aug 1, 2026 by appointment (call 540-674-1677). No 2027 date is posted, so call before you go. Call Pulaski County Public Service Authority at 540-674-8720.",
+          "sources": [
+            "va_pu_cc_hours",
+            "va_nrra_hhw"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "The county convenience centers take no hazardous materials. The New River Resource Authority held a regional Hazardous Waste Day on Aug 1, 2026 by appointment (call 540-674-1677). No 2027 date is posted, so call before you go. Retail battery drop-offs (like Call2Recycle) are not county sites; we could not check a state list. Call Pulaski County Public Service Authority at 540-674-8720.",
+          "sources": [
+            "va_pu_cc_hours",
+            "va_nrra_hhw"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "The county convenience centers take no hazardous materials. The New River Resource Authority held a regional Hazardous Waste Day on Aug 1, 2026 by appointment (call 540-674-1677). No 2027 date is posted, so call before you go. Call Pulaski County Public Service Authority at 540-674-8720.",
+          "sources": [
+            "va_pu_cc_hours",
+            "va_nrra_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. No official county or state page found that says whether alkaline batteries may go in the trash. The county convenience centers take no hazardous materials. The New River Resource Authority held a regional Hazardous Waste Day on Aug 1, 2026 by appointment (call 540-674-1677). No 2027 date is posted, so call before you go. The county convenience centers take no hazardous materials. The New River Resource Authority held a regional Hazardous Waste Day on Aug 1, 2026 by appointment (call 540-674-1677). No 2027 date is posted, so call before you go. Retail battery drop-offs (like Call2Recycle) are not county sites; we could not check a state list. The county convenience centers take no hazardous materials. The New River Resource Authority held a regional Hazardous Waste Day on Aug 1, 2026 by appointment (call 540-674-1677). No 2027 date is posted, so call before you go. Call Pulaski County Public Service Authority at 540-674-8720.",
+          "sources": [
+            "va_pu_cc_hours",
+            "va_nrra_hhw"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "The county convenience centers do not list motor oil and take no hazardous materials. We found no official oil drop-off. Call 540-674-8720. Call Pulaski County Public Service Authority at 540-674-8720.",
+        "sources": [
+          "va_pu_cc_hours"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "The county convenience centers take no hazardous materials. The New River Resource Authority held a regional Hazardous Waste Day on Aug 1, 2026 by appointment (call 540-674-1677). No 2027 date is posted, so call before you go. Call Pulaski County Public Service Authority at 540-674-8720.",
+        "sources": [
+          "va_pu_cc_hours",
+          "va_nrra_hhw"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The county recycling sign says no clothing or toys in the bins; use donation programs. No official donation site is listed. Call Pulaski County Public Service Authority at 540-674-8720.",
+        "sources": [
+          "va_pu_recycle_sign"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "facility",
+        "facility": "va_pu_dublin_cc",
+        "why": "The county lists brush under 6 inches across as accepted at its convenience centers. Dublin is open Mon-Sat. The Fairlawn center (7791 Mason St) also takes it but has varying weekday hours.",
+        "sources": [
+          "va_pu_cc_hours",
+          "va_pu_recycle_sign"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "va_pu_cc_hours",
+          "va_pu_recycle_sign"
+        ],
+        "why": "OneTrip couldn't confirm Massie district's curbside pickup for paper and cardboard. Call Pulaski County Public Service Authority at 540-674-8720."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "No official page found on empty aerosol cans. The county sign lists steel and tin cans (empty) for recycling but does not mention aerosols. Ask the county: 540-674-8720. Call Pulaski County Public Service Authority at 540-674-8720.",
+          "sources": [
+            "va_pu_recycle_sign"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "The county convenience centers take no hazardous materials. The New River Resource Authority held a regional Hazardous Waste Day on Aug 1, 2026 by appointment (call 540-674-1677). No 2027 date is posted, so call before you go. Call Pulaski County Public Service Authority at 540-674-8720.",
+          "sources": [
+            "va_pu_cc_hours",
+            "va_nrra_hhw"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "The county convenience centers take no hazardous materials. The New River Resource Authority held a regional Hazardous Waste Day on Aug 1, 2026 by appointment (call 540-674-1677). No 2027 date is posted, so call before you go. Call Pulaski County Public Service Authority at 540-674-8720.",
+          "sources": [
+            "va_pu_cc_hours",
+            "va_nrra_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. The county convenience centers take no hazardous materials. The New River Resource Authority held a regional Hazardous Waste Day on Aug 1, 2026 by appointment (call 540-674-1677). No 2027 date is posted, so call before you go. Call Pulaski County Public Service Authority at 540-674-8720.",
+          "sources": [
+            "va_pu_cc_hours",
+            "va_nrra_hhw"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Massie district's policy for bottles and cans, so it won't guess. Call Pulaski County Public Service Authority at 540-674-8720.",
+        "sources": [
+          "va_pu_psa"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Massie district's policy for fluorescent tubes, so it won't guess. Call Pulaski County Public Service Authority at 540-674-8720.",
+          "sources": [
+            "va_pu_psa"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Massie district's policy for CFLs, so it won't guess. Call Pulaski County Public Service Authority at 540-674-8720.",
+          "sources": [
+            "va_pu_psa"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Massie district's policy for LED and older-style bulbs, so it won't guess. Call Pulaski County Public Service Authority at 540-674-8720.",
+          "sources": [
+            "va_pu_psa"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Pulaski County Public Service Authority at 540-674-8720.",
+          "sources": [
+            "va_pu_psa"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Massie district's policy for car tires, so it won't guess. Call Pulaski County Public Service Authority at 540-674-8720.",
+        "sources": [
+          "va_pu_psa"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Massie district's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Pulaski County Public Service Authority at 540-674-8720.",
+          "sources": [
+            "va_pu_psa"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Massie district's policy for large appliances, so it won't guess. Call Pulaski County Public Service Authority at 540-674-8720.",
+          "sources": [
+            "va_pu_psa"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Massie district's policy for scrap metal, so it won't guess. Call Pulaski County Public Service Authority at 540-674-8720.",
+          "sources": [
+            "va_pu_psa"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Pulaski County Public Service Authority at 540-674-8720.",
+          "sources": [
+            "va_pu_psa"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Massie district's policy for propane tanks, so it won't guess. Call Pulaski County Public Service Authority at 540-674-8720.",
+          "sources": [
+            "va_pu_psa"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Massie district sends these, so it won't guess. Never put one in the trash or recycling. Call Pulaski County Public Service Authority at 540-674-8720.",
+          "sources": [
+            "va_pu_psa"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Pulaski County Public Service Authority at 540-674-8720.",
+          "sources": [
+            "va_pu_psa"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "va_pu_psa"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

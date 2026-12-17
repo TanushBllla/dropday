@@ -57,7 +57,7 @@ def status(name):
 
 class CountyDataTests(unittest.TestCase):
     def test_every_nj_county_has_an_entry(self):
-        self.assertEqual(set(COUNTIES), {row["county"] for row in pl.TOWNS.values()})
+        self.assertEqual(set(COUNTIES), {row["county"] for row in pl.TOWNS.values() if row["state"] == "NJ"})
         self.assertEqual(len(COUNTIES), 21)
 
     def test_every_entry_names_its_official_source(self):
@@ -246,7 +246,7 @@ class CountyBlockTests(unittest.TestCase):
     def test_every_county_renders_the_right_kind_of_result(self):
         seen, shown, trips = set(), set(), set()
         for geoid, row in pl.TOWNS.items():
-            if row["county"] in seen or pl.is_verified(geoid):
+            if row["county"] in seen or pl.is_verified(geoid) or row["state"] != "NJ":   # the county layer is New Jersey's
                 continue
             seen.add(row["county"])
             html = app.format_directory(geoid, [{"text": "old paint", "item": "paint", "detail": "Oil-based", "row": 0}])

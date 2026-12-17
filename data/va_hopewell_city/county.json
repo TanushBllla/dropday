@@ -1,0 +1,325 @@
+{
+ "_about": "Hopewell city's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Hopewell city",
+ "state": "VA",
+ "sources": {
+  "va_hopewell_ccc": {
+   "title": "City of Hopewell: Citizen's Convenience Center",
+   "url": "https://www.hopewellva.gov/548/Citizens-Convenience-Center",
+   "date": "undated web page (site footer 2026)"
+  },
+  "va_hopewell_fees": {
+   "title": "Citizen's Convenience Center fees and accepted items (PDF)",
+   "url": "https://www.hopewellva.gov/DocumentCenter/View/473",
+   "date": "March 2025"
+  },
+  "va_hopewell_pw": {
+   "title": "City of Hopewell: Public Works",
+   "url": "https://www.hopewellva.gov/234/Public-Works",
+   "date": "undated web page"
+  },
+  "va_hopewell_leaf": {
+   "title": "City of Hopewell: Leaf Disposal Options (PDF)",
+   "url": "https://www.hopewellva.gov/DocumentCenter/View/279",
+   "date": "undated PDF"
+  },
+  "va_cvwma_hopewell": {
+   "title": "CVWMA: City of Hopewell",
+   "url": "https://cvwma.com/cvwma-locations/hopewell/",
+   "date": "undated web page (current 2026)"
+  },
+  "va_cvwma_trash": {
+   "title": "CVWMA: Residential Trash Collection, City of Hopewell",
+   "url": "https://cvwma.com/programs/trash-programs/residential-refuse-collection/residential-trash-collection-city-of-hopewell/",
+   "date": "undated web page"
+  },
+  "va_cvwma_what": {
+   "title": "CVWMA: What to Recycle",
+   "url": "https://cvwma.com/programs/residential-recycling/what-to-recycle/",
+   "date": "undated web page"
+  },
+  "va_cvwma_other": {
+   "title": "CVWMA: Additional Programs (batteries, paint, textiles)",
+   "url": "https://cvwma.com/programs/other-cvwma-programs-2/",
+   "date": "undated web page"
+  },
+  "va_cvwma_elec": {
+   "title": "CVWMA: Electronics Recycling",
+   "url": "https://cvwma.com/programs/electronics-recycling/",
+   "date": "undated web page"
+  },
+  "va_cvwma_drop": {
+   "title": "CVWMA: Drop-off Recycling",
+   "url": "https://cvwma.com/programs/drop-off-recycling/",
+   "date": "undated web page"
+  },
+  "va_cvwma_events": {
+   "title": "CVWMA: Events calendar",
+   "url": "https://cvwma.com/events/",
+   "date": "checked 2026-12-16"
+  },
+  "va_cvwma_hol": {
+   "title": "CVWMA: Holiday Collection Calendar",
+   "url": "https://cvwma.com/programs/holiday-collection-calendar/",
+   "date": "2026-27 holidays"
+  },
+  "va_cvwma_wizard": {
+   "title": "CVWMA: Recycling Wizard",
+   "url": "https://cvwma.com/recycling-wizard/",
+   "date": "undated web page"
+  }
+ },
+ "facilities": {
+  "hopewell_ccc": {
+   "name": "Citizen's Convenience Center",
+   "address": "507 Station Street, Hopewell, VA 23860",
+   "where": "Next to the Animal Shelter",
+   "phone": null,
+   "sources": [
+    "va_hopewell_ccc",
+    "va_hopewell_fees",
+    "va_cvwma_hopewell"
+   ],
+   "regular_hours": {
+    "Tue": [
+     [
+      "12:30",
+      "15:30"
+     ]
+    ],
+    "Wed": [
+     [
+      "12:30",
+      "15:30"
+     ]
+    ],
+    "Fri": [
+     [
+      "12:30",
+      "15:30"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:00",
+      "16:30"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Closed on observed city holidays and in bad weather; hours may be extended after severe weather.",
+    "The city sponsors quarterly clean-up weeks with fees waived and longer hours.",
+    "Hours match both the city page and CVWMA's Hopewell page. The center's own phone number is not published; the Public Works number 804-541-2295 is listed only for leaf vacuum scheduling."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Only City of Hopewell residents, for waste from property inside city limits. No businesses or contractors."
+   ],
+   "prep": [
+    "Fees by vehicle: car $3, pickup/SUV $10, single-axle trailer $10, dual-axle trailer $35 (brush and yard waste: free for cars, pickups and single-axle trailers, $10 for dual-axle trailers).",
+    "Not accepted: food waste, liquids, paint, wet cell batteries, vehicle parts, hazardous products, concrete, large stumps and logs.",
+    "Refrigerators, freezers and air conditioners need freon removal tagged by a licensed technician ($10 fee)."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "verify",
+   "facility": null,
+   "why": "CVWMA says never put electronics in curbside or drop-off recycling and to use a collection event or a reputable recycler. Hopewell's convenience center does not list electronics. CVWMA's contractor Securis holds an e-cycling event on the first Saturday of each month at 8419 Glazebrook Ave., Henrico, open to all Central Virginia residents (fees apply); confirm the date and hours on cvwma.com/events or at 804-340-0900.",
+   "sources": [
+    "va_cvwma_elec",
+    "va_cvwma_hopewell",
+    "va_hopewell_fees",
+    "va_cvwma_events"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "Plastic bags are not accepted in Hopewell's curbside or drop-off recycling. CVWMA says many grocery and big-box stores take them back; use the store drop-off locator at bagandfilmrecycling.org.",
+   "sources": [
+    "va_cvwma_what"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "CVWMA says Goodwill of Central Virginia has textile bins at several area convenience centers, but Hopewell's own convenience center page does not list textiles. Check with Goodwill or CVWMA before you go.",
+   "sources": [
+    "va_cvwma_other",
+    "va_hopewell_fees"
+   ]
+  },
+  "yard_waste": {
+   "route": "facility",
+   "facility": "hopewell_ccc",
+   "why": "The Citizen's Convenience Center takes yard and garden waste, leaves, pine needles and brush up to 6 inches wide, at no charge for cars and pickups. Bagged leaves and bundled brush can also go at the curb if you request bulky pickup by 2 p.m. the business day before trash day (804-340-0900). The city also offers a leaf vacuum service for a fee in November through January: call Public Works at 804-541-2295.",
+   "sources": [
+    "va_hopewell_fees",
+    "va_cvwma_trash",
+    "va_hopewell_leaf",
+    "va_cvwma_hopewell"
+   ]
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "Hopewell's convenience center and trash service do not take paint or other liquids. CVWMA has a Safe Garage program at some member sites, but no Hopewell site is listed. Call CVWMA at 804-340-0900.",
+   "sources": [
+    "va_hopewell_fees",
+    "va_cvwma_trash",
+    "va_cvwma_other"
+   ]
+  },
+  "paint_latex": {
+   "route": "verify",
+   "facility": null,
+   "why": "Hopewell's convenience center does not accept paint, and the pages I found do not say whether dried latex paint may go in the trash. Call CVWMA at 804-340-0900 before you decide.",
+   "sources": [
+    "va_hopewell_fees",
+    "va_cvwma_other"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "home",
+   "facility": null,
+   "why": "CVWMA says common alkaline batteries can be thrown in the trash. Never put batteries in curbside recycling.",
+   "sources": [
+    "va_cvwma_other",
+    "va_cvwma_what"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "facility",
+   "facility": "hopewell_ccc",
+   "why": "Hopewell's fee sheet (March 2025) lists rechargeable batteries among the materials the Citizen's Convenience Center collects for recycling. A vehicle fee may apply if you bring other waste; call Public Works to confirm before a trip with only batteries. CVWMA says no batteries of any kind may go in curbside or drop-off recycling. Hopewell residents only.",
+   "sources": [
+    "va_hopewell_fees",
+    "va_cvwma_other",
+    "va_cvwma_what"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "verify",
+   "facility": null,
+   "why": "The convenience center does not accept wet cell (car) batteries. CVWMA says it has lead-acid battery programs but does not name a Hopewell site. Ask a retailer or call CVWMA at 804-340-0900.",
+   "sources": [
+    "va_hopewell_fees",
+    "va_cvwma_other"
+   ]
+  },
+  "motor_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "Motor oil is not accepted in Hopewell trash or at the convenience center. CVWMA says to pour used oil into a container and return it to an auto parts store; call the store first.",
+   "sources": [
+    "va_cvwma_trash",
+    "va_hopewell_fees",
+    "va_cvwma_what"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "Hopewell trash and the convenience center do not take hazardous waste, and I found no Hopewell household hazardous waste site or day. Call CVWMA at 804-340-0900.",
+   "sources": [
+    "va_cvwma_trash",
+    "va_hopewell_fees",
+    "va_cvwma_events"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "CVWMA says aerosol cans are not accepted in recycling. The pages I found do not say how to dispose of empty ones. Call CVWMA at 804-340-0900.",
+   "sources": [
+    "va_cvwma_what"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "Aerosol cans are not accepted in recycling, and the convenience center takes no paint or hazardous products. No Hopewell site for spray paint is listed. Call CVWMA at 804-340-0900.",
+   "sources": [
+    "va_cvwma_what",
+    "va_hopewell_fees"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "Aerosol cans are not accepted in recycling, and the convenience center takes no hazardous products. No Hopewell site is listed. Call CVWMA at 804-340-0900.",
+   "sources": [
+    "va_cvwma_what",
+    "va_hopewell_fees"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "home",
+   "facility": null,
+   "why": "Put clean cardboard and mixed paper in your green recycling cart with the yellow lid; flatten boxes. Shredded paper and gift wrap are not accepted. Free drop-off containers are also at Fire Station #2 (3400 Virginia St.) and on City Point Road.",
+   "sources": [
+    "va_cvwma_hopewell",
+    "va_cvwma_what",
+    "va_cvwma_drop"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "Hopewell is an independent city",
+   "detail": "Trash and recycling are run by the Central Virginia Waste Management Authority (CVWMA) for Hopewell. The city runs the convenience center.",
+   "source": "va_cvwma_hopewell"
+  },
+  {
+   "topic": "No 2027 event dates",
+   "detail": "No Hopewell electronics or hazardous waste event is posted on the CVWMA calendar. The only posted events are in Richmond and Chesterfield County.",
+   "source": "va_cvwma_events"
+  },
+  {
+   "topic": "Convenience center holiday closures",
+   "detail": "The center closes on observed holidays and in bad weather but no dates are published.",
+   "source": "va_hopewell_fees"
+  },
+  {
+   "topic": "State agency pages blocked",
+   "detail": "The Virginia DEQ website returned 403 (blocked), so no state law on electronics, paint or hazardous waste was confirmed. CVWMA's electronics page links the Virginia Computer Recovery and Recycling Act.",
+   "source": "va_cvwma_elec"
+  },
+  {
+   "topic": "Drop-off address mismatch",
+   "detail": "CVWMA's Hopewell page lists the City Point Road recycling container at 114 E. City Point Road; its drop-off list says 135 W. City Point Road. Fire Station #2 is at 3400 Virginia St. No hours are given for these containers.",
+   "source": "va_cvwma_drop"
+  },
+  {
+   "topic": "Recycling Wizard unreadable",
+   "detail": "CVWMA's Recycling Wizard loads results by script and could not be read, so item acceptance was taken from static pages only.",
+   "source": "va_cvwma_wizard"
+  },
+  {
+   "topic": "Bulky pickup",
+   "detail": "Furniture, mattresses and appliances can be collected at the curb free (pickup-truck load) if requested by 2 p.m. the business day before trash day: 804-340-0900.",
+   "source": "va_cvwma_trash"
+  },
+  {
+   "topic": "Monthly e-cycling event outside Hopewell",
+   "detail": "Securis holds an electronics event on the first Saturday of each month at 8419 Glazebrook Ave., Henrico, open to all Central Virginia residents. Fees apply. Hours are not posted on the page.",
+   "source": "va_cvwma_hopewell"
+  }
+ ],
+ "contact": {
+  "name": "Central Virginia Waste Management Authority (CVWMA)",
+  "phone": "804-340-0900",
+  "url": "https://cvwma.com/cvwma-locations/hopewell/"
+ },
+ "directory": {
+  "title": "CVWMA Recycling Wizard (look up what to recycle where you live)",
+  "url": "https://cvwma.com/recycling-wizard/",
+  "agency": "Central Virginia Waste Management Authority"
+ },
+ "unverified": "Virginia DEQ pages returned 403, so state rules were not checked. CVWMA Recycling Wizard results and paint and hazardous waste options for Hopewell were not readable. Drop-off container hours and the convenience center's own phone and holiday closure dates are not published.",
+ "layer_only": true
+}

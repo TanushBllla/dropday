@@ -1,0 +1,402 @@
+{
+  "region": "District 1 area, Madison County, MS",
+  "town": {
+    "name": "District 1 area",
+    "county": "Madison County, MS",
+    "geoid": "2808990405",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.mdeq.ms.gov/land/waste-division/solid-waste-management-programs/, call MDEQ Solid Waste / Recycling (Jennifer Wells) at (601) 961-5739.",
+  "sources": {
+    "ms_mdeq_madison_dir": {
+      "title": "MDEQ Recycling Directory: Madison County",
+      "url": "https://www.mdeq.ms.gov/land/waste-division/solid-waste-management-programs/recycling/recycling-directory/madison-county/",
+      "last_checked": "2026-12-15"
+    },
+    "ms_mdeq_ewaste": {
+      "title": "MDEQ Electronic Waste: Local Government Collection Programs",
+      "url": "https://www.mdeq.ms.gov/land/waste-division/solid-waste-management-programs/electronic-waste/local-government-collection-programs/",
+      "last_checked": "2026-12-15"
+    },
+    "ms_mdeq_batteries": {
+      "title": "MDEQ Recycling FAQs: Batteries",
+      "url": "https://www.mdeq.ms.gov/land/waste-division/solid-waste-management-programs/recycling/faqs/batteries/",
+      "last_checked": "2026-12-15"
+    },
+    "ms_ridgeland_hhw": {
+      "title": "City of Ridgeland: Household Hazardous Waste (Madison County HHW Day)",
+      "url": "https://www.ridgelandms.org/city-departments/public-works/environmental-services/household-hazardous-waste/",
+      "last_checked": "2026-12-15"
+    },
+    "ms_ridgeland_flyer_2025": {
+      "title": "2025 Madison County Household Hazardous Waste Day flyer",
+      "url": "https://www.ridgelandms.org/wp-content/uploads/2025/02/2025-Household-Hazardous-Waste-Day.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "ms_madison_co_contacts": {
+      "title": "Madison County Contact Numbers",
+      "url": "https://www.madison-co.com/files/Madison-County-Contact-Numbers.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "ms_jackson_hhw": {
+      "title": "City of Jackson: Household Hazardous Waste",
+      "url": "https://www.jacksonms.gov/documents/household-hazardous-waste/",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No county solid waste page",
+      "detail": "The Madison County website and its contact list show no solid waste, recycling or landfill office. Collection is run by cities (Madison, Ridgeland, Canton). Residents outside the cities should ask the Board of Supervisors at (601) 855-5500.",
+      "source": "ms_madison_co_contacts"
+    },
+    {
+      "topic": "Yearly hazardous waste day",
+      "detail": "Madison County Household Hazardous Waste Day is held once a year, free to county residents. The last posted one was March 15, 2025 at Northpark, Ridgeland, 8 a.m. to noon. No 2027 date is posted yet. Re-check in early 2027.",
+      "source": "ms_ridgeland_flyer_2025"
+    },
+    {
+      "topic": "Not on the 2025 list",
+      "detail": "The 2025 flyer says it did not take air conditioners, refrigerators, washers, dryers, mowers, grills, medical waste or thermostats. It listed light bulbs as unacceptable in one list and fluorescent bulbs as acceptable in another.",
+      "source": "ms_ridgeland_flyer_2025"
+    },
+    {
+      "topic": "Jackson Environmental Service Center not confirmed",
+      "detail": "Jackson's page says its household hazardous waste service is for residents only (of Jackson). MDEQ calls Jackson Metro a tri-county site (Hinds, Madison, Rankin) but no official page we read gives hours or says Madison County residents outside Jackson may use it, so it is not listed as a facility.",
+      "source": "ms_jackson_hhw"
+    },
+    {
+      "topic": "Private recycler",
+      "detail": "MDEQ lists Allen Recycling, 522 Industrial Drive, Canton, MS 39046, (601) 214-4188, 7am-4pm Mon-Fri, for cardboard, mixed paper, plastics 1-2 and aluminum cans. It is a private business, so it is not listed as a facility.",
+      "source": "ms_mdeq_madison_dir"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Madison County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "ms_mdeq_madison_dir"
+    }
+  ],
+  "facilities": {},
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "Mississippi lists no permanent e-waste drop-off for Madison County. The yearly Madison County Household Hazardous Waste Day took computers, laptops and TVs in 2025, but no 2027 date is posted. Call Ridgeland Public Works at (601) 853-2027. Call MDEQ Solid Waste / Recycling (Jennifer Wells) at (601) 961-5739.",
+        "sources": [
+          "ms_mdeq_ewaste",
+          "ms_ridgeland_hhw",
+          "ms_ridgeland_flyer_2025"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "Mississippi lists no permanent e-waste drop-off for Madison County. The yearly Madison County Household Hazardous Waste Day took computers, laptops and TVs in 2025, but no 2027 date is posted. Call Ridgeland Public Works at (601) 853-2027. Call MDEQ Solid Waste / Recycling (Jennifer Wells) at (601) 961-5739.",
+        "sources": [
+          "ms_mdeq_ewaste",
+          "ms_ridgeland_hhw",
+          "ms_ridgeland_flyer_2025"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "MDEQ's county list says Ridgeland's curbside recycling does not want plastic bags. It does not say where Madison County residents can take bags. Ask your city or county. Call MDEQ Solid Waste / Recycling (Jennifer Wells) at (601) 961-5739.",
+        "sources": [
+          "ms_mdeq_madison_dir"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "The county's yearly Household Hazardous Waste Day (held by the City of Ridgeland, open to Madison County residents) takes this. No 2027 date is posted yet. Call Ridgeland Public Works at (601) 853-2027. Paints and thinners were on the 2025 list. Call MDEQ Solid Waste / Recycling (Jennifer Wells) at (601) 961-5739.",
+          "sources": [
+            "ms_ridgeland_hhw",
+            "ms_ridgeland_flyer_2025"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "Latex paint was on the 2025 Household Hazardous Waste Day list. Mississippi's pages we found do not say whether dried latex paint may go in the trash. Call Ridgeland Public Works at (601) 853-2027. Call MDEQ Solid Waste / Recycling (Jennifer Wells) at (601) 961-5739.",
+          "sources": [
+            "ms_ridgeland_hhw",
+            "ms_ridgeland_flyer_2025"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. The county's yearly Household Hazardous Waste Day (held by the City of Ridgeland, open to Madison County residents) takes this. No 2027 date is posted yet. Call Ridgeland Public Works at (601) 853-2027. Paints and thinners were on the 2025 list. Latex paint was on the 2025 Household Hazardous Waste Day list. Mississippi's pages we found do not say whether dried latex paint may go in the trash. Call Ridgeland Public Works at (601) 853-2027. Call MDEQ Solid Waste / Recycling (Jennifer Wells) at (601) 961-5739.",
+          "sources": [
+            "ms_ridgeland_hhw",
+            "ms_ridgeland_flyer_2025"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "home",
+          "why": "No trip needed: MDEQ says alkaline and carbon zinc batteries can safely go in the regular garbage.",
+          "sources": [
+            "ms_mdeq_batteries"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "MDEQ says rechargeable batteries (nickel cadmium, nickel-metal hydride, lithium ion) should never go in household garbage. It points to retail drop-offs and 1-800-8-BATTERY for the nearest site. OneTrip cannot pick a store for you. Tape the ends of lithium batteries. Call MDEQ Solid Waste / Recycling (Jennifer Wells) at (601) 961-5739.",
+          "sources": [
+            "ms_mdeq_batteries"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "MDEQ says Mississippi bans lead-acid batteries from landfills. A retailer must take your old one when you buy a new one, and some take them without a purchase. Call ahead. Call MDEQ Solid Waste / Recycling (Jennifer Wells) at (601) 961-5739.",
+          "sources": [
+            "ms_mdeq_batteries"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. No trip needed: MDEQ says alkaline and carbon zinc batteries can safely go in the regular garbage. MDEQ says rechargeable batteries (nickel cadmium, nickel-metal hydride, lithium ion) should never go in household garbage. It points to retail drop-offs and 1-800-8-BATTERY for the nearest site. OneTrip cannot pick a store for you. Tape the ends of lithium batteries. MDEQ says Mississippi bans lead-acid batteries from landfills. A retailer must take your old one when you buy a new one, and some take them without a purchase. Call ahead. Call MDEQ Solid Waste / Recycling (Jennifer Wells) at (601) 961-5739.",
+          "sources": [
+            "ms_mdeq_batteries"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "The county's yearly Household Hazardous Waste Day (held by the City of Ridgeland, open to Madison County residents) takes this. No 2027 date is posted yet. Call Ridgeland Public Works at (601) 853-2027. Motor oil and antifreeze were on the 2025 list. Call MDEQ Solid Waste / Recycling (Jennifer Wells) at (601) 961-5739.",
+        "sources": [
+          "ms_ridgeland_hhw",
+          "ms_ridgeland_flyer_2025"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "The county's yearly Household Hazardous Waste Day (held by the City of Ridgeland, open to Madison County residents) takes this. No 2027 date is posted yet. Call Ridgeland Public Works at (601) 853-2027. Pesticides, cleaners, drain cleaners and pool chemicals were on the 2025 list. Call MDEQ Solid Waste / Recycling (Jennifer Wells) at (601) 961-5739.",
+        "sources": [
+          "ms_ridgeland_hhw",
+          "ms_ridgeland_flyer_2025"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The official pages we found do not cover used clothing or textiles in Madison County. Call MDEQ Solid Waste / Recycling (Jennifer Wells) at (601) 961-5739.",
+        "sources": [
+          "ms_mdeq_madison_dir"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "The official pages we found do not list a county yard waste site. Ask your city public works or the county Road Department at (601) 855-5670. Call MDEQ Solid Waste / Recycling (Jennifer Wells) at (601) 961-5739.",
+        "sources": [
+          "ms_madison_co_contacts"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "ms_mdeq_madison_dir"
+        ],
+        "why": "OneTrip couldn't confirm District 1 area's curbside pickup for paper and cardboard. Call MDEQ Solid Waste / Recycling (Jennifer Wells) at (601) 961-5739."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The official pages we found do not say how to dispose of empty aerosol cans in Madison County. Call MDEQ Solid Waste / Recycling (Jennifer Wells) at (601) 961-5739.",
+          "sources": [
+            "ms_mdeq_madison_dir"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "The county's yearly Household Hazardous Waste Day (held by the City of Ridgeland, open to Madison County residents) takes this. No 2027 date is posted yet. Call Ridgeland Public Works at (601) 853-2027. Spray paint was on the 2025 list. Call MDEQ Solid Waste / Recycling (Jennifer Wells) at (601) 961-5739.",
+          "sources": [
+            "ms_ridgeland_hhw",
+            "ms_ridgeland_flyer_2025"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "The county's yearly Household Hazardous Waste Day (held by the City of Ridgeland, open to Madison County residents) takes this. No 2027 date is posted yet. Call Ridgeland Public Works at (601) 853-2027. Call MDEQ Solid Waste / Recycling (Jennifer Wells) at (601) 961-5739.",
+          "sources": [
+            "ms_ridgeland_hhw",
+            "ms_ridgeland_flyer_2025"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. The county's yearly Household Hazardous Waste Day (held by the City of Ridgeland, open to Madison County residents) takes this. No 2027 date is posted yet. Call Ridgeland Public Works at (601) 853-2027. Spray paint was on the 2025 list. The county's yearly Household Hazardous Waste Day (held by the City of Ridgeland, open to Madison County residents) takes this. No 2027 date is posted yet. Call Ridgeland Public Works at (601) 853-2027. Call MDEQ Solid Waste / Recycling (Jennifer Wells) at (601) 961-5739.",
+          "sources": [
+            "ms_ridgeland_hhw",
+            "ms_ridgeland_flyer_2025"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find District 1 area's policy for bottles and cans, so it won't guess. Call MDEQ Solid Waste / Recycling (Jennifer Wells) at (601) 961-5739.",
+        "sources": [
+          "ms_mdeq_madison_dir"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 1 area's policy for fluorescent tubes, so it won't guess. Call MDEQ Solid Waste / Recycling (Jennifer Wells) at (601) 961-5739.",
+          "sources": [
+            "ms_mdeq_madison_dir"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 1 area's policy for CFLs, so it won't guess. Call MDEQ Solid Waste / Recycling (Jennifer Wells) at (601) 961-5739.",
+          "sources": [
+            "ms_mdeq_madison_dir"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 1 area's policy for LED and older-style bulbs, so it won't guess. Call MDEQ Solid Waste / Recycling (Jennifer Wells) at (601) 961-5739.",
+          "sources": [
+            "ms_mdeq_madison_dir"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call MDEQ Solid Waste / Recycling (Jennifer Wells) at (601) 961-5739.",
+          "sources": [
+            "ms_mdeq_madison_dir"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find District 1 area's policy for car tires, so it won't guess. Call MDEQ Solid Waste / Recycling (Jennifer Wells) at (601) 961-5739.",
+        "sources": [
+          "ms_mdeq_madison_dir"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 1 area's policy for fridges, freezers and other cooling appliances, so it won't guess. Call MDEQ Solid Waste / Recycling (Jennifer Wells) at (601) 961-5739.",
+          "sources": [
+            "ms_mdeq_madison_dir"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 1 area's policy for large appliances, so it won't guess. Call MDEQ Solid Waste / Recycling (Jennifer Wells) at (601) 961-5739.",
+          "sources": [
+            "ms_mdeq_madison_dir"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 1 area's policy for scrap metal, so it won't guess. Call MDEQ Solid Waste / Recycling (Jennifer Wells) at (601) 961-5739.",
+          "sources": [
+            "ms_mdeq_madison_dir"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call MDEQ Solid Waste / Recycling (Jennifer Wells) at (601) 961-5739.",
+          "sources": [
+            "ms_mdeq_madison_dir"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 1 area's policy for propane tanks, so it won't guess. Call MDEQ Solid Waste / Recycling (Jennifer Wells) at (601) 961-5739.",
+          "sources": [
+            "ms_mdeq_madison_dir"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where District 1 area sends these, so it won't guess. Never put one in the trash or recycling. Call MDEQ Solid Waste / Recycling (Jennifer Wells) at (601) 961-5739.",
+          "sources": [
+            "ms_mdeq_madison_dir"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call MDEQ Solid Waste / Recycling (Jennifer Wells) at (601) 961-5739.",
+          "sources": [
+            "ms_mdeq_madison_dir"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "ms_mdeq_madison_dir"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

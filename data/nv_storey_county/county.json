@@ -1,0 +1,337 @@
+{
+ "_about": "Storey County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Storey County",
+ "state": "NV",
+ "sources": {
+  "nv_storey_transfer": {
+   "title": "Storey County: Landfill/Transfer Station Information",
+   "url": "https://storeycounty.org/531/Transfer-Station",
+   "date": "undated web page (current, vouchers noted for 2026)"
+  },
+  "nv_storey_rates": {
+   "title": "Storey County Franchise Reduction Rate Sheet (Virginia City Transfer Station section)",
+   "url": "https://www.storeycounty.org/DocumentCenter/View/22082/Storey-County-Eff-2024-12-01-with-Franchise-Fee-Reduction",
+   "date": "effective 2024-12-01"
+  },
+  "nv_storey_vouchers": {
+   "title": "Storey County Offers Mailed Garbage Vouchers for Residents",
+   "url": "https://www.storeycounty.org/CivicAlerts.aspx?AID=314",
+   "date": "2026-04-09, updated 2026-10-20"
+  },
+  "nv_ndep_where": {
+   "title": "NDEP: Where Can I Recycle & Take My Waste? (Storey County)",
+   "url": "https://ndep.nv.gov/nevada-recycles/recycle/where-can-i-recycle/",
+   "date": "undated web page"
+  },
+  "nv_ndep_what": {
+   "title": "NDEP: What Can I Recycle?",
+   "url": "https://ndep.nv.gov/nevada-recycles/recycle/what-can-i-recycle/",
+   "date": "undated web page"
+  },
+  "nv_ndep_special": {
+   "title": "NDEP: Special Waste (e-waste)",
+   "url": "https://ndep.nv.gov/nevada-recycles/recycle/special-waste/",
+   "date": "undated web page"
+  },
+  "nv_ndep_faq": {
+   "title": "NDEP: Frequently Asked Questions",
+   "url": "https://ndep.nv.gov/nevada-recycles/frequently-asked-questions/",
+   "date": "undated web page"
+  }
+ },
+ "facilities": {
+  "nv_storey_vc_ts": {
+   "name": "Virginia City Transfer Station",
+   "address": "155 S R St., Virginia City, NV 89440",
+   "where": "Waste Management site. Not owned or run by Storey County.",
+   "phone": null,
+   "sources": [
+    "nv_storey_transfer",
+    "nv_storey_rates",
+    "nv_ndep_where",
+    "nv_storey_vouchers"
+   ],
+   "regular_hours": {
+    "Fri": [
+     [
+      "08:00",
+      "15:30"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:00",
+      "15:30"
+     ]
+    ]
+   },
+   "event_dates": {},
+   "schedule_notes": [
+    "Summer (May 1 to Sept 30): Fri, Sat and Sun 8 AM to 3:30 PM. Winter (Oct 1 to Apr 30): Thu, Fri and Sat 8 AM to 3:30 PM. Only Fri and Sat are listed as regular hours because they are open all year.",
+    "Closed all holidays. The county page does not list the dates.",
+    "A 2021 flyer (older than the current county page) says the station closes 12:00 to 12:30 for lunch. The current county page does not say. Avoid arriving 12:00 to 12:30.",
+    "The county page lists the Dayton Transfer Station (Sat to Wed) in the same table. It is not a Storey County site, so it is not used here."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Open to Storey County residents. 3 free dump vouchers a year per single-family household (up to 3 cubic yards each); other loads pay a fee. Commercial use is not allowed with vouchers."
+   ],
+   "prep": [
+    "County rate sheet: free recycling drop-off of clean cardboard, plastics 1 and 2, paper, batteries, used motor oil and antifreeze.",
+    "E-waste is taken only if a vendor is available to service it."
+   ]
+  },
+  "nv_storey_lockwood": {
+   "name": "Lockwood Regional Landfill (Waste Management)",
+   "address": "2700 Mustang Road, Sparks, NV (ZIP not given on county page)",
+   "where": "In the Lockwood area of Storey County.",
+   "phone": null,
+   "sources": [
+    "nv_storey_transfer",
+    "nv_ndep_where",
+    "nv_ndep_special",
+    "nv_storey_vouchers"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "08:00",
+      "16:30"
+     ]
+    ],
+    "Tue": [
+     [
+      "08:00",
+      "16:30"
+     ]
+    ],
+    "Wed": [
+     [
+      "08:00",
+      "16:30"
+     ]
+    ],
+    "Thu": [
+     [
+      "08:00",
+      "16:30"
+     ]
+    ],
+    "Fri": [
+     [
+      "08:00",
+      "16:30"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:00",
+      "16:30"
+     ]
+    ]
+   },
+   "event_dates": {},
+   "schedule_notes": [
+    "Open Monday to Saturday 8:00 AM to 4:30 PM. Closed all holidays; dates not listed.",
+    "Lunch closure: the county page lists none for Lockwood."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Storey County households can get 3 free dump vouchers per calendar year (single-family homes only), including Lockwood residents. Other loads pay a fee."
+   ],
+   "prep": [
+    "NDEP says it takes used oil, antifreeze, lead-acid batteries, corrugated cardboard, asphalt and construction debris, and e-waste. Separate these from your trash before you arrive.",
+    "The county page does not say whether e-waste has a fee. Ask Waste Management."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "facility",
+   "facility": "nv_storey_lockwood",
+   "why": "NDEP says e-waste is accepted at Lockwood Landfill. The Virginia City Transfer Station takes e-waste only when a vendor is available, so call first.",
+   "sources": [
+    "nv_ndep_where",
+    "nv_ndep_special",
+    "nv_storey_rates"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "NDEP says to take plastic bags to a local grocery store. It does not name a Storey County store. Do not put them in the recycling bin.",
+   "sources": [
+    "nv_ndep_what",
+    "nv_ndep_faq"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "NDEP says to donate clothing or put it in the landfill (trash). It lists no Storey County donation site.",
+   "sources": [
+    "nv_ndep_what"
+   ]
+  },
+  "yard_waste": {
+   "route": "home",
+   "facility": null,
+   "why": "NDEP says to compost yard waste or put it in the landfill (trash). Storey County pages list no yard waste drop-off.",
+   "sources": [
+    "nv_ndep_what"
+   ]
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "Neither the county nor NDEP pages say where to take oil-based paint. Call Waste Management or NDEP.",
+   "sources": [
+    "nv_ndep_where"
+   ]
+  },
+  "paint_latex": {
+   "route": "verify",
+   "facility": null,
+   "why": "Neither the county nor NDEP pages say what to do with latex paint. Call Waste Management or NDEP.",
+   "sources": [
+    "nv_ndep_where"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county rate sheet lists 'batteries' for free drop-off at the Virginia City Transfer Station but does not say which types. NDEP says to contact local stores. Call first.",
+   "sources": [
+    "nv_storey_rates",
+    "nv_ndep_what"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county rate sheet lists 'batteries' without naming types, and NDEP says to contact local stores. Call Waste Management before bringing lithium or button batteries.",
+   "sources": [
+    "nv_storey_rates",
+    "nv_ndep_what"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "facility",
+   "facility": "nv_storey_vc_ts",
+   "why": "NDEP says car batteries are collected at the Virginia City Transfer Station. Lockwood Landfill also takes lead-acid batteries.",
+   "sources": [
+    "nv_ndep_where",
+    "nv_storey_transfer"
+   ]
+  },
+  "motor_oil": {
+   "route": "facility",
+   "facility": "nv_storey_vc_ts",
+   "why": "The county rate sheet and NDEP list used motor oil for free drop-off at the Virginia City Transfer Station. Lockwood Landfill also takes used oil.",
+   "sources": [
+    "nv_storey_rates",
+    "nv_ndep_where"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "NDEP lists only used oil, antifreeze and car batteries for Storey County household hazardous waste. No other chemical drop-off is posted. Call NDEP.",
+   "sources": [
+    "nv_ndep_where",
+    "nv_ndep_what"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "No Storey County or NDEP page says how to handle empty aerosol cans. Ask Waste Management.",
+   "sources": [
+    "nv_ndep_where"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "No Storey County or NDEP page lists spray paint. Do not put it in recycling. Call NDEP.",
+   "sources": [
+    "nv_ndep_where"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "No Storey County or NDEP page lists non-empty aerosols. Call NDEP before disposing.",
+   "sources": [
+    "nv_ndep_where"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "facility",
+   "facility": "nv_storey_vc_ts",
+   "why": "NDEP lists weekly curbside trash pickup for Virginia City residents and no curbside recycling. The county rate sheet lists free drop-off of clean cardboard and paper at the Virginia City Transfer Station. NDEP also mentions Virginia City community recycling bins, and Lockwood takes corrugated cardboard.",
+   "sources": [
+    "nv_storey_rates",
+    "nv_ndep_where"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "Hours vary by season",
+   "detail": "Virginia City Transfer Station is open Thu to Sat in winter and Fri to Sun in summer. Only Fri and Sat are open year round.",
+   "source": "nv_storey_transfer"
+  },
+  {
+   "topic": "No holiday dates",
+   "detail": "Both sites are closed on all holidays but the county does not list the dates.",
+   "source": "nv_storey_transfer"
+  },
+  {
+   "topic": "Not county-run",
+   "detail": "The sites are run by Waste Management, not Storey County. The county page says to contact Waste Management. storeycounty@wm.com",
+   "source": "nv_storey_transfer"
+  },
+  {
+   "topic": "Free dump vouchers",
+   "detail": "Each household can get 3 vouchers per calendar year (single-family homes only), by mail or at the Courthouse County Manager's Office.",
+   "source": "nv_storey_vouchers"
+  },
+  {
+   "topic": "Recycling item types",
+   "detail": "Rate sheet says free drop-off of plastics 1 and 2, but it does not name other types. E-waste at Virginia City depends on vendor availability.",
+   "source": "nv_storey_rates"
+  },
+  {
+   "topic": "Phone numbers",
+   "detail": "No phone number for either site was found on the county pages.",
+   "source": "nv_storey_transfer"
+  },
+  {
+   "topic": "No 2027 vouchers yet",
+   "detail": "Vouchers are valid only in the year issued, 3 per household each calendar year starting January 1. No 2027 request form was seen.",
+   "source": "nv_storey_vouchers"
+  },
+  {
+   "topic": "Dump fees",
+   "detail": "The county page does not say whether Lockwood charges a fee for e-waste. Ask Waste Management before you go.",
+   "source": "nv_storey_transfer"
+  }
+ ],
+ "contact": {
+  "name": "Nevada Division of Environmental Protection (NDEP)",
+  "phone": "(800) 597-5865",
+  "url": "https://ndep.nv.gov/nevada-recycles/recycle/where-can-i-recycle/"
+ },
+ "directory": {
+  "title": "Where Can I Recycle & Take My Waste? (by county)",
+  "url": "https://ndep.nv.gov/nevada-recycles/recycle/where-can-i-recycle/",
+  "agency": "Nevada Division of Environmental Protection"
+ },
+ "unverified": "Not found (web search was unavailable): paint, aerosol, chemical and battery-type rules, state e-waste or battery trash bans, and statewide product-stewardship programs. Site phone numbers, holiday dates and the Lockwood ZIP were not on the pages read.",
+ "layer_only": true
+}

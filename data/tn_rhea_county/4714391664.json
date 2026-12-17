@@ -1,0 +1,371 @@
+{
+  "region": "District 9 area, Rhea County, TN",
+  "town": {
+    "name": "District 9 area",
+    "county": "Rhea County, TN",
+    "geoid": "4714391664",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.tn.gov/environment/program-areas/solid-waste/materials-management/hhw-program.html, call TDEC Division of Solid Waste Management (household hazardous waste) at 888-891-8332.",
+  "sources": {
+    "tn_rhea_cc": {
+      "title": "Convenience Centers (Rhea County Government)",
+      "url": "https://rheacountytn.org/convenience-centers/",
+      "last_checked": "2026-12-15"
+    },
+    "tn_tdec_bopae": {
+      "title": "Household Batteries, Oil, Paint, Antifreeze, and Electronics (BOPAE) in Tennessee (TDEC)",
+      "url": "https://www.tn.gov/environment/program-areas/solid-waste/materials-management/bopae.html",
+      "last_checked": "2026-12-15"
+    },
+    "tn_tdec_hhw": {
+      "title": "Tennessee Household Hazardous Waste Program (TDEC)",
+      "url": "https://www.tn.gov/environment/program-areas/solid-waste/materials-management/hhw-program.html",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "Convenience center items",
+      "detail": "The county page lists hours and addresses but not which items each center accepts. Item routes are 'verify' for that reason.",
+      "source": "tn_rhea_cc"
+    },
+    {
+      "topic": "No 2027 hazardous waste events",
+      "detail": "TDEC says no 2026 state collection days remain and posts no Rhea County event. Check TDEC for the 2027 schedule (spring is usually posted by February).",
+      "source": "tn_tdec_hhw"
+    },
+    {
+      "topic": "Holiday closures",
+      "detail": "The county says centers close July 4th, Thanksgiving and Christmas but prints no dates. Listed dates are our best reading; call to confirm.",
+      "source": "tn_rhea_cc"
+    },
+    {
+      "topic": "Landfill hours",
+      "detail": "No landfill hours are posted by the county.",
+      "source": "tn_rhea_cc"
+    },
+    {
+      "topic": "State battery/oil/electronics page not read",
+      "detail": "TDEC's BOPAE page returned 403 to the checker, so battery, oil and electronics policies could not be confirmed.",
+      "source": "tn_tdec_bopae"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Rhea County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "tn_rhea_cc"
+    }
+  ],
+  "facilities": {},
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "We could not read the TDEC electronics page, and the county page does not say if its centers take electronics. Call a convenience center first. Other Rhea County convenience centers: Blythe Ferry, Evensville, Frazier, Grandview, Graysville, Morgantown, St. Clair and Wolf Creek. Call TDEC Division of Solid Waste Management (household hazardous waste) at 888-891-8332.",
+        "sources": [
+          "tn_rhea_cc"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "We could not read the TDEC electronics page, and the county page does not say if its centers take electronics. Call a convenience center first. Other Rhea County convenience centers: Blythe Ferry, Evensville, Frazier, Grandview, Graysville, Morgantown, St. Clair and Wolf Creek. Call TDEC Division of Solid Waste Management (household hazardous waste) at 888-891-8332.",
+        "sources": [
+          "tn_rhea_cc"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The state and county pages we checked do not say anything about plastic bags. Ask the county or a local store. Call TDEC Division of Solid Waste Management (household hazardous waste) at 888-891-8332.",
+        "sources": [
+          "tn_rhea_cc"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "TDEC says oil-based paint is not taken at its mobile collections. It can go to fixed collection sites, and none is listed in Rhea County. Call TDEC at 888-891-8332. Call TDEC Division of Solid Waste Management (household hazardous waste) at 888-891-8332.",
+          "sources": [
+            "tn_tdec_hhw"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "home",
+          "why": "No trip needed: TDEC says latex paint can be used up, given away, or dried out and put in the regular garbage. Wet latex paint should not go in the trash.",
+          "sources": [
+            "tn_tdec_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. TDEC says oil-based paint is not taken at its mobile collections. It can go to fixed collection sites, and none is listed in Rhea County. Call TDEC at 888-891-8332. No trip needed: TDEC says latex paint can be used up, given away, or dried out and put in the regular garbage. Wet latex paint should not go in the trash. Call TDEC Division of Solid Waste Management (household hazardous waste) at 888-891-8332.",
+          "sources": [
+            "tn_tdec_hhw"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "We could not read the TDEC battery page, so we cannot confirm the rule for alkaline batteries. Call TDEC at 888-891-8332 or a Rhea County convenience center. Call TDEC Division of Solid Waste Management (household hazardous waste) at 888-891-8332.",
+          "sources": [
+            "tn_tdec_hhw"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "We could not read the TDEC battery page, so we cannot confirm the rule. Rechargeable and lithium batteries are best taken to a store take-back program; Call2Recycle (call2recycle.org) has a drop-off finder. OneTrip cannot pick a store for you. Call TDEC Division of Solid Waste Management (household hazardous waste) at 888-891-8332.",
+          "sources": [
+            "tn_tdec_hhw"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "We could not read the TDEC battery page, and the county page does not list items. Call a Rhea County convenience center or an auto parts store before you go. Other Rhea County convenience centers: Blythe Ferry, Evensville, Frazier, Grandview, Graysville, Morgantown, St. Clair and Wolf Creek. Call TDEC Division of Solid Waste Management (household hazardous waste) at 888-891-8332.",
+          "sources": [
+            "tn_rhea_cc"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. We could not read the TDEC battery page, so we cannot confirm the rule for alkaline batteries. Call TDEC at 888-891-8332 or a Rhea County convenience center. We could not read the TDEC battery page, so we cannot confirm the rule. Rechargeable and lithium batteries are best taken to a store take-back program; Call2Recycle (call2recycle.org) has a drop-off finder. OneTrip cannot pick a store for you. We could not read the TDEC battery page, and the county page does not list items. Call a Rhea County convenience center or an auto parts store before you go. Other Rhea County convenience centers: Blythe Ferry, Evensville, Frazier, Grandview, Graysville, Morgantown, St. Clair and Wolf Creek. Call TDEC Division of Solid Waste Management (household hazardous waste) at 888-891-8332.",
+          "sources": [
+            "tn_tdec_hhw",
+            "tn_rhea_cc"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "We could not read the TDEC oil page, and the county page does not say if its centers take oil. Call a convenience center or TDEC at 888-891-8332. Other Rhea County convenience centers: Blythe Ferry, Evensville, Frazier, Grandview, Graysville, Morgantown, St. Clair and Wolf Creek. Call TDEC Division of Solid Waste Management (household hazardous waste) at 888-891-8332.",
+        "sources": [
+          "tn_rhea_cc"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "Rhea County has no posted hazardous waste site. Any Tennessee household may use a TDEC mobile collection, but none is posted for Rhea County and no 2027 dates are posted yet. Call TDEC at 888-891-8332. Call TDEC Division of Solid Waste Management (household hazardous waste) at 888-891-8332.",
+        "sources": [
+          "tn_tdec_hhw"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The state and county pages we checked do not say anything about textiles. Ask the county or a local charity. Call TDEC Division of Solid Waste Management (household hazardous waste) at 888-891-8332.",
+        "sources": [
+          "tn_rhea_cc"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "The state and county pages we checked do not say anything about yard waste. Call a Rhea County convenience center to ask. Call TDEC Division of Solid Waste Management (household hazardous waste) at 888-891-8332.",
+        "sources": [
+          "tn_rhea_cc"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "tn_rhea_cc"
+        ],
+        "why": "OneTrip couldn't confirm District 9 area's curbside pickup for paper and cardboard. Call TDEC Division of Solid Waste Management (household hazardous waste) at 888-891-8332."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The state and county pages we checked do not say how to dispose of empty aerosol cans. Ask the county. Call TDEC Division of Solid Waste Management (household hazardous waste) at 888-891-8332.",
+          "sources": [
+            "tn_rhea_cc"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "TDEC mobile collections take aerosols, but not paint, and none is posted for Rhea County. Call TDEC at 888-891-8332 or the county. Call TDEC Division of Solid Waste Management (household hazardous waste) at 888-891-8332.",
+          "sources": [
+            "tn_tdec_hhw"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "TDEC mobile collections take aerosols and compressed gas, but no collection is posted for Rhea County. Call TDEC at 888-891-8332 or the county. Call TDEC Division of Solid Waste Management (household hazardous waste) at 888-891-8332.",
+          "sources": [
+            "tn_tdec_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. TDEC mobile collections take aerosols, but not paint, and none is posted for Rhea County. Call TDEC at 888-891-8332 or the county. TDEC mobile collections take aerosols and compressed gas, but no collection is posted for Rhea County. Call TDEC at 888-891-8332 or the county. Call TDEC Division of Solid Waste Management (household hazardous waste) at 888-891-8332.",
+          "sources": [
+            "tn_tdec_hhw"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find District 9 area's policy for bottles and cans, so it won't guess. Call TDEC Division of Solid Waste Management (household hazardous waste) at 888-891-8332.",
+        "sources": [
+          "tn_tdec_bopae"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 9 area's policy for fluorescent tubes, so it won't guess. Call TDEC Division of Solid Waste Management (household hazardous waste) at 888-891-8332.",
+          "sources": [
+            "tn_tdec_bopae"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 9 area's policy for CFLs, so it won't guess. Call TDEC Division of Solid Waste Management (household hazardous waste) at 888-891-8332.",
+          "sources": [
+            "tn_tdec_bopae"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 9 area's policy for LED and older-style bulbs, so it won't guess. Call TDEC Division of Solid Waste Management (household hazardous waste) at 888-891-8332.",
+          "sources": [
+            "tn_tdec_bopae"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call TDEC Division of Solid Waste Management (household hazardous waste) at 888-891-8332.",
+          "sources": [
+            "tn_tdec_bopae"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find District 9 area's policy for car tires, so it won't guess. Call TDEC Division of Solid Waste Management (household hazardous waste) at 888-891-8332.",
+        "sources": [
+          "tn_tdec_bopae"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 9 area's policy for fridges, freezers and other cooling appliances, so it won't guess. Call TDEC Division of Solid Waste Management (household hazardous waste) at 888-891-8332.",
+          "sources": [
+            "tn_tdec_bopae"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 9 area's policy for large appliances, so it won't guess. Call TDEC Division of Solid Waste Management (household hazardous waste) at 888-891-8332.",
+          "sources": [
+            "tn_tdec_bopae"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 9 area's policy for scrap metal, so it won't guess. Call TDEC Division of Solid Waste Management (household hazardous waste) at 888-891-8332.",
+          "sources": [
+            "tn_tdec_bopae"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call TDEC Division of Solid Waste Management (household hazardous waste) at 888-891-8332.",
+          "sources": [
+            "tn_tdec_bopae"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 9 area's policy for propane tanks, so it won't guess. Call TDEC Division of Solid Waste Management (household hazardous waste) at 888-891-8332.",
+          "sources": [
+            "tn_tdec_bopae"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where District 9 area sends these, so it won't guess. Never put one in the trash or recycling. Call TDEC Division of Solid Waste Management (household hazardous waste) at 888-891-8332.",
+          "sources": [
+            "tn_rhea_cc"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call TDEC Division of Solid Waste Management (household hazardous waste) at 888-891-8332.",
+          "sources": [
+            "tn_tdec_bopae"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "tn_rhea_cc"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

@@ -1,0 +1,79 @@
+{
+ "_about": "Which county sites to plan for each area, so residents aren't all sent to one site when a closer one takes the same item. Proposed by an auditor from the county's own text (data/<folder>/county.json) and challenged by a second reader on 2026-12-15. by_site keys are 'site|item'; '*' means every area; by_area puts that area's closest site first. Applied by scripts/build_county_rules.py.",
+ "by_site": {
+  "hanalei_rts|yard_waste": {
+   "*": [
+    "hanalei_rts",
+    "lihue_rts",
+    "hanapepe_rts"
+   ]
+  },
+  "hanalei_rts|motor_oil": {
+   "*": [
+    "hanalei_rts",
+    "kapaa_rts",
+    "lihue_rts",
+    "hanapepe_rts",
+    "kekaha_landfill"
+   ]
+  },
+  "hanapepe_rts|cardboard_paper": {
+   "*": [
+    "hanapepe_rts",
+    "kekaha_landfill"
+   ]
+  }
+ },
+ "by_area": {
+  "Eleele-Kalaheo area": {
+   "hanalei_rts|yard_waste": "hanapepe_rts",
+   "hanalei_rts|motor_oil": "hanapepe_rts",
+   "hanapepe_rts|cardboard_paper": "hanapepe_rts"
+  },
+  "Hanalei area": {
+   "hanalei_rts|yard_waste": "hanalei_rts",
+   "hanalei_rts|motor_oil": "hanalei_rts",
+   "hanapepe_rts|cardboard_paper": "hanapepe_rts"
+  },
+  "Kapaa area": {
+   "hanalei_rts|yard_waste": "lihue_rts",
+   "hanalei_rts|motor_oil": "kapaa_rts",
+   "hanapepe_rts|cardboard_paper": "hanapepe_rts"
+  },
+  "Kaumakani-Hanapepe area": {
+   "hanalei_rts|yard_waste": "hanapepe_rts",
+   "hanalei_rts|motor_oil": "hanapepe_rts",
+   "hanapepe_rts|cardboard_paper": "hanapepe_rts"
+  },
+  "Kekaha-Waimea area": {
+   "hanalei_rts|yard_waste": "hanapepe_rts",
+   "hanalei_rts|motor_oil": "kekaha_landfill",
+   "hanapepe_rts|cardboard_paper": "kekaha_landfill"
+  },
+  "Koloa-Poipu area": {
+   "hanalei_rts|yard_waste": "hanapepe_rts",
+   "hanalei_rts|motor_oil": "hanapepe_rts",
+   "hanapepe_rts|cardboard_paper": "hanapepe_rts"
+  },
+  "Lihue area": {
+   "hanalei_rts|yard_waste": "lihue_rts",
+   "hanalei_rts|motor_oil": "lihue_rts",
+   "hanapepe_rts|cardboard_paper": "hanapepe_rts"
+  },
+  "Niihau area": {
+   "hanalei_rts|yard_waste": "hanapepe_rts",
+   "hanalei_rts|motor_oil": "kekaha_landfill",
+   "hanapepe_rts|cardboard_paper": "kekaha_landfill"
+  },
+  "Puhi-Hanamaulu area": {
+   "hanalei_rts|yard_waste": "lihue_rts",
+   "hanalei_rts|motor_oil": "lihue_rts",
+   "hanapepe_rts|cardboard_paper": "hanapepe_rts"
+  },
+  "Wailua-Anahola area": {
+   "hanalei_rts|yard_waste": "lihue_rts",
+   "hanalei_rts|motor_oil": "kapaa_rts",
+   "hanapepe_rts|cardboard_paper": "hanapepe_rts"
+  }
+ }
+}

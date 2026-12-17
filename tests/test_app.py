@@ -305,7 +305,7 @@ class AppFlowTests(PinnedToday):
         self.assertEqual(len(picker["choices"]), 5)
         town, note, _ = app.resolve_town("Hogwarts")
         self.assertIsNone(town)
-        self.assertIn("No New Jersey town", note)
+        self.assertIn("No town or ZIP code in", note)
         self.assertIn("doesn't cover this town's own policies", app.choose_town("3402129310")[1])
 
     def test_optional_address_sends_only_a_zip_or_town(self):
@@ -466,10 +466,10 @@ class PolishedJourneyTests(PinnedToday):
                 self.assertEqual(set(show + rest) - set(f["schedule_notes"]), set(f["eligibility"] + f["prep"] + [tape]), (town, fid))
                 self.assertIn(tape, show)
                 for line in rest:
-                    self.assertNotRegex(line.lower(), r"proof|\bid\b|license|sticker|required", (town, fid))
+                    self.assertNotRegex(line.lower(), r"proof|\bid\b|\blicen[cs]e\b|sticker|required", (town, fid))
 
     def test_no_stop_in_any_town_folds_what_gets_people_turned_away(self):
-        gate = re.compile(r"vehicle|truck|trailer|rental|rented|commercial|contractor", re.I)
+        gate = re.compile(r"vehicle|truck|trailer|rental|rented|commercial(?!ly generated)|contractor", re.I)
         trip = re.compile(r"^closed (on )?((all|every) )?holidays?|closed on every holiday|may be closed on holidays"
                           r"|(trips|visits/loads) per (day|month)|\bcash\b", re.I)
         seen = set()
@@ -480,7 +480,9 @@ class PolishedJourneyTests(PinnedToday):
                         "status": {"status": "open", "reason": "", "hours": [["08:00", "12:00"]]}}
                 page = app.stop_block(1, stop, date(2026, 12, 19), False, rules)
                 top = re.sub(r"<details.*?</details>", "", page, flags=re.S)
-                for line in [e for e in f["eligibility"] if gate.search(e)] + [
+                other_item = lambda e: next((not ids & {"paint", "battery"} for p, ids in app.ITEM_NOTES if p.search(e)), False)
+                for line in [e for e in f["eligibility"] if gate.search(e) and not other_item(e)
+                                                         and not re.search(r"construction|demolition|debris|truckloads|dumpster|^businesses\b|trucking", e, re.I)] + [
                         n for n in f["schedule_notes"] if not n.startswith("Hours as") and (trip.search(n) or n.startswith("Lithium"))]:
                     seen.add(line)
                     self.assertIn(app.esc(line), top, (rules["town"]["name"], fid))

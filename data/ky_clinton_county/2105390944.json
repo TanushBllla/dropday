@@ -1,0 +1,392 @@
+{
+  "region": "Cumberland City area, Clinton County, KY",
+  "town": {
+    "name": "Cumberland City area",
+    "county": "Clinton County, KY",
+    "geoid": "2105390944",
+    "area": true
+  },
+  "fallback_contact": "Check https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Documents/Solid%20Waste%20Coordinators.pdf, call Clinton County Solid Waste Coordinator (Renea Wells); state recycling contact Ty Collins, 502-871-2981 at 606-387-5917.",
+  "sources": {
+    "ky_eec_swc": {
+      "title": "Kentucky EEC: Solid Waste Coordinators (Clinton Co. SWC Renea Wells, 100 Emergency Drive, Albany; 606-387-5917)",
+      "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Documents/Solid%20Waste%20Coordinators.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "ky_eec_facilities": {
+      "title": "Kentucky EEC: Kentucky Recycling Facilities By County (Clinton County pages)",
+      "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Documents/RecyclingFacilities.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "ky_eec_escrap": {
+      "title": "Kentucky EEC: E-Scrap Laws",
+      "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Pages/e-scrap-laws.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "ky_eec_paint": {
+      "title": "Kentucky DWM fact sheet: Paint disposal",
+      "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/Fact%20Sheets/Paintdisposalfactsheet.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "ky_eec_oil": {
+      "title": "Kentucky DEP fact sheet: Disposal of antifreeze and used oil",
+      "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Documents/Disposal%20of%20antifreeze%20and%20used%20oil.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "ky_eec_recycling": {
+      "title": "Kentucky EEC: Recycling and Local Assistance (recycling page, contact)",
+      "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Pages/default.aspx",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "County website unreachable",
+      "detail": "clintoncounty.ky.gov could not be loaded, so no county hours, fees or accepted-item lists were confirmed. Everything about the two facilities comes from the state directory dated July 11, 2025.",
+      "source": "ky_eec_facilities"
+    },
+    {
+      "topic": "No posted hours",
+      "detail": "No weekly hours for the county recycling center and no household hazardous waste or electronics event dates for 2027 were found.",
+      "source": "ky_eec_facilities"
+    },
+    {
+      "topic": "Commercial site",
+      "detail": "Morrison Recycling & TS is a private business. Whether households can use it, and any fee, is not stated.",
+      "source": "ky_eec_facilities"
+    },
+    {
+      "topic": "Electronics law",
+      "detail": "Kentucky does not ban household electronics from landfills, and the state page lists no takeback or drop-off program.",
+      "source": "ky_eec_escrap"
+    },
+    {
+      "topic": "Old fact sheets",
+      "detail": "The state paint and used oil fact sheets are from 2017.",
+      "source": "ky_eec_paint"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Clinton County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "ky_eec_swc"
+    }
+  ],
+  "facilities": {},
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "Kentucky does not ban household electronics from the trash. The state page does not list a drop-off for Clinton County, so call the county solid waste coordinator, Renea Wells, at 606-387-5917 to ask. Call Clinton County Solid Waste Coordinator (Renea Wells); state recycling contact Ty Collins, 502-871-2981 at 606-387-5917.",
+        "sources": [
+          "ky_eec_escrap",
+          "ky_eec_swc"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "Kentucky does not ban household electronics from the trash. The state page does not list a drop-off for Clinton County, so call the county solid waste coordinator, Renea Wells, at 606-387-5917 to ask. Call Clinton County Solid Waste Coordinator (Renea Wells); state recycling contact Ty Collins, 502-871-2981 at 606-387-5917.",
+        "sources": [
+          "ky_eec_escrap",
+          "ky_eec_swc"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The state sources do not say where plastic bags go in Clinton County. Call the county solid waste coordinator, Renea Wells, at 606-387-5917 to ask. Call Clinton County Solid Waste Coordinator (Renea Wells); state recycling contact Ty Collins, 502-871-2981 at 606-387-5917.",
+        "sources": [
+          "ky_eec_swc"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "The state says oil-based paint should not be left to evaporate because the fumes are toxic and flammable. Ask the county solid waste coordinator how to handle it: 606-387-5917. Call Clinton County Solid Waste Coordinator (Renea Wells); state recycling contact Ty Collins, 502-871-2981 at 606-387-5917.",
+          "sources": [
+            "ky_eec_paint",
+            "ky_eec_swc"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "home",
+          "why": "No trip needed: the state says to mix small amounts of latex paint with kitty litter, sand or dirt, let it dry outside, then put the open can out with the garbage. Do not pour it down the drain.",
+          "sources": [
+            "ky_eec_paint"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. The state says oil-based paint should not be left to evaporate because the fumes are toxic and flammable. Ask the county solid waste coordinator how to handle it: 606-387-5917. No trip needed: the state says to mix small amounts of latex paint with kitty litter, sand or dirt, let it dry outside, then put the open can out with the garbage. Do not pour it down the drain. Call Clinton County Solid Waste Coordinator (Renea Wells); state recycling contact Ty Collins, 502-871-2981 at 606-387-5917.",
+          "sources": [
+            "ky_eec_paint",
+            "ky_eec_swc"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "The state sources I found do not say how to dispose of alkaline batteries. Call the county solid waste coordinator, Renea Wells, at 606-387-5917 to ask. Call Clinton County Solid Waste Coordinator (Renea Wells); state recycling contact Ty Collins, 502-871-2981 at 606-387-5917.",
+          "sources": [
+            "ky_eec_swc"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "The state sources I found do not say where to take rechargeable or lithium batteries in Clinton County. Call the county solid waste coordinator, Renea Wells, at 606-387-5917 to ask. Call Clinton County Solid Waste Coordinator (Renea Wells); state recycling contact Ty Collins, 502-871-2981 at 606-387-5917.",
+          "sources": [
+            "ky_eec_swc"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "The state directory lists car batteries at the Clinton County Recycling Center (136 Clinton Street) and at Morrison Recycling (235 Transfer Station Road, open Mon-Fri 7:00-4:30 per the directory). Hours and who may use each are not confirmed, so call first: 606-688-2746 or 606-387-9902. Call Clinton County Solid Waste Coordinator (Renea Wells); state recycling contact Ty Collins, 502-871-2981 at 606-387-5917.",
+          "sources": [
+            "ky_eec_facilities"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. The state sources I found do not say how to dispose of alkaline batteries. Call the county solid waste coordinator, Renea Wells, at 606-387-5917 to ask. The state sources I found do not say where to take rechargeable or lithium batteries in Clinton County. Call the county solid waste coordinator, Renea Wells, at 606-387-5917 to ask. The state directory lists car batteries at the Clinton County Recycling Center (136 Clinton Street) and at Morrison Recycling (235 Transfer Station Road, open Mon-Fri 7:00-4:30 per the directory). Hours and who may use each are not confirmed, so call first: 606-688-2746 or 606-387-9902. Call Clinton County Solid Waste Coordinator (Renea Wells); state recycling contact Ty Collins, 502-871-2981 at 606-387-5917.",
+          "sources": [
+            "ky_eec_swc",
+            "ky_eec_facilities"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "The state says dumping used oil is illegal, with fines up to $1,000. The state directory lists used oil at Morrison Recycling, 606-387-9902. Call to confirm households may drop it off. Call Clinton County Solid Waste Coordinator (Renea Wells); state recycling contact Ty Collins, 502-871-2981 at 606-387-5917.",
+        "sources": [
+          "ky_eec_oil",
+          "ky_eec_facilities"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "The state sources do not list a Clinton County drop-off for household chemicals. Call the county solid waste coordinator, Renea Wells, at 606-387-5917 to ask. Call Clinton County Solid Waste Coordinator (Renea Wells); state recycling contact Ty Collins, 502-871-2981 at 606-387-5917.",
+        "sources": [
+          "ky_eec_recycling",
+          "ky_eec_swc"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The state sources do not say where textiles go in Clinton County. Call the county solid waste coordinator, Renea Wells, at 606-387-5917 to ask. Call Clinton County Solid Waste Coordinator (Renea Wells); state recycling contact Ty Collins, 502-871-2981 at 606-387-5917.",
+        "sources": [
+          "ky_eec_swc"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "The state sources do not say how Clinton County handles yard waste. Call the county solid waste coordinator, Renea Wells, at 606-387-5917 to ask. Call Clinton County Solid Waste Coordinator (Renea Wells); state recycling contact Ty Collins, 502-871-2981 at 606-387-5917.",
+        "sources": [
+          "ky_eec_swc"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "ky_eec_facilities"
+        ],
+        "why": "OneTrip couldn't confirm Cumberland City area's curbside pickup for paper and cardboard. Call Clinton County Solid Waste Coordinator (Renea Wells); state recycling contact Ty Collins, 502-871-2981 at 606-387-5917."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The state sources I found do not address empty aerosol cans. Call the county solid waste coordinator, Renea Wells, at 606-387-5917 to ask. Call Clinton County Solid Waste Coordinator (Renea Wells); state recycling contact Ty Collins, 502-871-2981 at 606-387-5917.",
+          "sources": [
+            "ky_eec_swc"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "The state sources I found do not address aerosol cans that still have paint. Do not put them in the recycling. Call the county solid waste coordinator, Renea Wells, at 606-387-5917 to ask. Call Clinton County Solid Waste Coordinator (Renea Wells); state recycling contact Ty Collins, 502-871-2981 at 606-387-5917.",
+          "sources": [
+            "ky_eec_swc"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "The state sources I found do not address aerosol cans that are not empty. Call the county solid waste coordinator, Renea Wells, at 606-387-5917 to ask. Call Clinton County Solid Waste Coordinator (Renea Wells); state recycling contact Ty Collins, 502-871-2981 at 606-387-5917.",
+          "sources": [
+            "ky_eec_swc"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. The state sources I found do not address aerosol cans that still have paint. Do not put them in the recycling. Call the county solid waste coordinator, Renea Wells, at 606-387-5917 to ask. The state sources I found do not address aerosol cans that are not empty. Call the county solid waste coordinator, Renea Wells, at 606-387-5917 to ask. Call Clinton County Solid Waste Coordinator (Renea Wells); state recycling contact Ty Collins, 502-871-2981 at 606-387-5917.",
+          "sources": [
+            "ky_eec_swc"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Cumberland City area's policy for bottles and cans, so it won't guess. Call Clinton County Solid Waste Coordinator (Renea Wells); state recycling contact Ty Collins, 502-871-2981 at 606-387-5917.",
+        "sources": [
+          "ky_eec_facilities"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Cumberland City area's policy for fluorescent tubes, so it won't guess. Call Clinton County Solid Waste Coordinator (Renea Wells); state recycling contact Ty Collins, 502-871-2981 at 606-387-5917.",
+          "sources": [
+            "ky_eec_facilities"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Cumberland City area's policy for CFLs, so it won't guess. Call Clinton County Solid Waste Coordinator (Renea Wells); state recycling contact Ty Collins, 502-871-2981 at 606-387-5917.",
+          "sources": [
+            "ky_eec_facilities"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Cumberland City area's policy for LED and older-style bulbs, so it won't guess. Call Clinton County Solid Waste Coordinator (Renea Wells); state recycling contact Ty Collins, 502-871-2981 at 606-387-5917.",
+          "sources": [
+            "ky_eec_facilities"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Clinton County Solid Waste Coordinator (Renea Wells); state recycling contact Ty Collins, 502-871-2981 at 606-387-5917.",
+          "sources": [
+            "ky_eec_facilities"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Cumberland City area's policy for car tires, so it won't guess. Call Clinton County Solid Waste Coordinator (Renea Wells); state recycling contact Ty Collins, 502-871-2981 at 606-387-5917.",
+        "sources": [
+          "ky_eec_facilities"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Cumberland City area's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Clinton County Solid Waste Coordinator (Renea Wells); state recycling contact Ty Collins, 502-871-2981 at 606-387-5917.",
+          "sources": [
+            "ky_eec_facilities"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Cumberland City area's policy for large appliances, so it won't guess. Call Clinton County Solid Waste Coordinator (Renea Wells); state recycling contact Ty Collins, 502-871-2981 at 606-387-5917.",
+          "sources": [
+            "ky_eec_facilities"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Cumberland City area's policy for scrap metal, so it won't guess. Call Clinton County Solid Waste Coordinator (Renea Wells); state recycling contact Ty Collins, 502-871-2981 at 606-387-5917.",
+          "sources": [
+            "ky_eec_facilities"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Clinton County Solid Waste Coordinator (Renea Wells); state recycling contact Ty Collins, 502-871-2981 at 606-387-5917.",
+          "sources": [
+            "ky_eec_facilities"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Cumberland City area's policy for propane tanks, so it won't guess. Call Clinton County Solid Waste Coordinator (Renea Wells); state recycling contact Ty Collins, 502-871-2981 at 606-387-5917.",
+          "sources": [
+            "ky_eec_facilities"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Cumberland City area sends these, so it won't guess. Never put one in the trash or recycling. Call Clinton County Solid Waste Coordinator (Renea Wells); state recycling contact Ty Collins, 502-871-2981 at 606-387-5917.",
+          "sources": [
+            "ky_eec_swc"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Clinton County Solid Waste Coordinator (Renea Wells); state recycling contact Ty Collins, 502-871-2981 at 606-387-5917.",
+          "sources": [
+            "ky_eec_facilities"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "ky_eec_swc"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

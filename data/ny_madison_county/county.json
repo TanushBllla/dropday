@@ -1,0 +1,589 @@
+{
+ "_about": "Madison County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Madison County",
+ "state": "NY",
+ "sources": {
+  "ny_mad_solidwaste": {
+   "title": "Madison County Department of Solid Waste (home, holiday notice)",
+   "url": "https://www.madisoncounty.ny.gov/3013/Solid-Waste",
+   "date": "page updated 2026-12-16"
+  },
+  "ny_mad_transfer": {
+   "title": "Madison County transfer stations",
+   "url": "https://www.madisoncounty.ny.gov/2398/Transfer-Stations",
+   "date": "undated web page"
+  },
+  "ny_mad_buyea": {
+   "title": "Buyea Road Transfer Station",
+   "url": "https://www.madisoncounty.ny.gov/2399/Buyea-Road-Transfer-Station",
+   "date": "undated web page"
+  },
+  "ny_mad_cazenovia": {
+   "title": "Cazenovia Transfer Station",
+   "url": "https://www.madisoncounty.ny.gov/2400/Cazenovia-Transfer-Station",
+   "date": "undated web page"
+  },
+  "ny_mad_hamilton": {
+   "title": "Hamilton Transfer Station",
+   "url": "https://www.madisoncounty.ny.gov/2401/Hamilton-Transfer-Station",
+   "date": "undated web page"
+  },
+  "ny_mad_sullivan": {
+   "title": "Sullivan Transfer Station",
+   "url": "https://www.madisoncounty.ny.gov/2402/Sullivan-Transfer-Station",
+   "date": "undated web page"
+  },
+  "ny_mad_ewaste": {
+   "title": "Madison County Electronics Drop-Off (LOJO Technology)",
+   "url": "https://www.madisoncounty.ny.gov/2389/Electronic-Recycling",
+   "date": "undated web page; lists 2026 Saturday dates"
+  },
+  "ny_mad_hhw": {
+   "title": "Madison County Household Hazardous Waste",
+   "url": "https://www.madisoncounty.ny.gov/2390/Household-Hazardous-Waste",
+   "date": "undated web page; lists 2026 dates and a pause after 2026-12-31"
+  },
+  "ny_mad_recycling": {
+   "title": "Madison County Two-Bin Recycling System",
+   "url": "https://www.madisoncounty.ny.gov/2376/Recycling",
+   "date": "undated web page"
+  },
+  "ny_mad_bulbs_batt": {
+   "title": "Madison County Bulbs, Batteries & Ink Cartridges",
+   "url": "https://www.madisoncounty.ny.gov/2382/Bulbs-Batteries-Ink-Cartridges",
+   "date": "undated web page"
+  },
+  "ny_mad_textiles": {
+   "title": "Madison County Textiles",
+   "url": "https://www.madisoncounty.ny.gov/2384/Textiles",
+   "date": "undated web page"
+  },
+  "ny_mad_yard": {
+   "title": "Madison County Yard Waste",
+   "url": "https://www.madisoncounty.ny.gov/2388/Yard-Waste",
+   "date": "undated web page"
+  },
+  "ny_mad_scrap": {
+   "title": "Madison County Scrap Metal",
+   "url": "https://www.madisoncounty.ny.gov/2383/Scrap-Metal",
+   "date": "undated web page"
+  },
+  "ny_mad_thermo": {
+   "title": "Madison County Thermostats",
+   "url": "https://www.madisoncounty.ny.gov/2386/Thermostats",
+   "date": "undated web page"
+  },
+  "ny_mad_fees": {
+   "title": "Madison County Landfill and Transfer Stations Fee Schedule",
+   "url": "https://www.madisoncounty.ny.gov/DocumentCenter/View/24512/2025-Solid-Waste-Fee-Schedule",
+   "date": "adopted 2026 fee schedule (PDF)"
+  },
+  "ny_mad_holiday": {
+   "title": "Madison County Solid Waste 2026 Holiday Schedule (PDF)",
+   "url": "https://www.madisoncounty.ny.gov/DocumentCenter/View/24526/Holiday-2025",
+   "date": "2026 holiday schedule (PDF)"
+  },
+  "ny_mad_guides": {
+   "title": "Madison County Recycling Guides",
+   "url": "https://www.madisoncounty.ny.gov/2421/Recycling-Guides",
+   "date": "undated web page"
+  },
+  "ny_dec_ewaste": {
+   "title": "NYS DEC Electronic Waste Recycling",
+   "url": "https://dec.ny.gov/environmental-protection/recycling-composting/electronic-waste-recycling",
+   "date": "undated web page"
+  },
+  "ny_dec_ewaste_consumer": {
+   "title": "NYS DEC Recycling Consumer Electronic Waste",
+   "url": "https://dec.ny.gov/environmental-protection/recycling-composting/electronic-waste-recycling/recycling-consumer-electronic-waste",
+   "date": "undated web page"
+  },
+  "ny_dec_paint": {
+   "title": "NYS DEC Postconsumer Paint Collection Program",
+   "url": "https://dec.ny.gov/environmental-protection/recycling-composting/postconsumer-paint-collection",
+   "date": "undated web page (mentions 2026 annual report)"
+  },
+  "ny_dec_rechargeable": {
+   "title": "NYS DEC Rechargeable Battery Recycling",
+   "url": "https://dec.ny.gov/environmental-protection/recycling-composting/rechargeable-battery-recycling",
+   "date": "undated web page (law amended 2025)"
+  },
+  "ny_dec_lead": {
+   "title": "NYS DEC Lead-Acid Batteries",
+   "url": "https://dec.ny.gov/environmental-protection/recycling-composting/lead-acid-batteries",
+   "date": "undated web page"
+  },
+  "ny_dec_bags": {
+   "title": "NYS DEC Plastic Bag Waste Reduction",
+   "url": "https://dec.ny.gov/environmental-protection/recycling-composting/nys-plastics-reduction-laws/plastic-bag-waste-reduction",
+   "date": "undated web page"
+  },
+  "ny_dec_thermo": {
+   "title": "NYS DEC Managing Mercury Thermostats",
+   "url": "https://dec.ny.gov/environmental-protection/mercury/managing-mercury-thermostats",
+   "date": "undated web page"
+  },
+  "ny_dec_lrc": {
+   "title": "NYS DEC Local Recycling Coordinator and DEC Recycling Contacts",
+   "url": "https://dec.ny.gov/environmental-protection/recycling-composting/local-recycling-coordinator-dec-contacts",
+   "date": "undated web page"
+  },
+  "ny_mad_contact": {
+   "title": "Madison County Solid Waste Contact Us",
+   "url": "https://www.madisoncounty.ny.gov/2368/Contact-Us",
+   "date": "undated web page"
+  },
+  "ny_mad_miller": {
+   "title": "Madison County Solid Waste: Miller Environmental Group",
+   "url": "https://www.madisoncounty.ny.gov/2404/Miller-Environmental-Group",
+   "date": "undated web page"
+  },
+  "ny_mad_lojo": {
+   "title": "Madison County Solid Waste: LOJO Technology",
+   "url": "https://www.madisoncounty.ny.gov/2405/LOJO-Technology",
+   "date": "undated web page"
+  },
+  "ny_mad_punch": {
+   "title": "Madison County Punch Card Schedule",
+   "url": "https://www.madisoncounty.ny.gov/2434/Punch-Card-Schedule",
+   "date": "undated web page (mentions Jan 1, 2027 change)"
+  }
+ },
+ "facilities": {
+  "ny_mad_buyea": {
+   "name": "Madison County Buyea Road Transfer Station",
+   "address": "6666 Buyea Road, Canastota, NY 13032",
+   "where": "Buyea Road Residential Station",
+   "phone": "315-361-8408",
+   "sources": [
+    "ny_mad_buyea",
+    "ny_mad_transfer",
+    "ny_mad_fees",
+    "ny_mad_contact",
+    "ny_mad_punch"
+   ],
+   "regular_hours": {
+    "Tue": [
+     [
+      "07:10",
+      "15:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "07:10",
+      "15:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "07:10",
+      "15:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "07:10",
+      "15:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "07:10",
+      "15:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Closed Sunday and Monday.",
+    "Takes recycling, household and car batteries, ink cartridges, fluorescent bulbs and tubes, yard waste, scrap metal, textiles, antifreeze (4 gallon limit), cooking oil, empty 20 lb propane tanks, refrigerators and air conditioners, and mercury thermostats.",
+    "Madison County residents only. No business or commercial waste.",
+    "See an attendant before unloading.",
+    "Punch cards ($25 for 5 punches; $27 from Jan 1, 2027, and unused 2026 cards are still honored) are needed for yard waste and antifreeze. They are not sold at the stations; the county lists vendors.",
+    "Thursday, Dec 24, 2026: closes at 10:45 AM. Friday, Dec 25: closed. Regular hours resume Saturday, Dec 26."
+   ],
+   "closures": [
+    "2026-12-25"
+   ],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "Madison County residents only"
+   ],
+   "prep": [
+    "Buy a punch card ahead of time from a county vendor (not sold at the stations).",
+    "Keep recyclables loose, not in plastic bags."
+   ]
+  },
+  "ny_mad_cazenovia": {
+   "name": "Madison County Cazenovia Transfer Station",
+   "address": "3422 Constine Bridge Road, Cazenovia, NY 13035",
+   "where": "Cazenovia",
+   "phone": "315-361-8408",
+   "sources": [
+    "ny_mad_cazenovia",
+    "ny_mad_transfer",
+    "ny_mad_contact",
+    "ny_mad_punch"
+   ],
+   "regular_hours": {
+    "Fri": [
+     [
+      "07:10",
+      "15:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "07:10",
+      "15:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Open Friday and Saturday only.",
+    "Madison County residents only. No business or commercial waste.",
+    "See an attendant before unloading.",
+    "Punch cards ($25 for 5 punches; $27 from Jan 1, 2027, and unused 2026 cards are still honored) are needed for yard waste and antifreeze. They are not sold at the stations; the county lists vendors.",
+    "Friday, Dec 25, 2026: closed."
+   ],
+   "closures": [
+    "2026-12-25"
+   ],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "Madison County residents only"
+   ],
+   "prep": [
+    "Buy a punch card ahead of time from a county vendor (not sold at the stations)."
+   ]
+  },
+  "ny_mad_hamilton": {
+   "name": "Madison County Hamilton Transfer Station",
+   "address": "7638 Cranston Road, Hamilton, NY 13346",
+   "where": "Hamilton",
+   "phone": "315-361-8408",
+   "sources": [
+    "ny_mad_hamilton",
+    "ny_mad_transfer",
+    "ny_mad_contact",
+    "ny_mad_punch"
+   ],
+   "regular_hours": {
+    "Wed": [
+     [
+      "07:10",
+      "15:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "07:10",
+      "15:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Open Wednesday and Saturday only.",
+    "No textile bin at this station.",
+    "Madison County residents only. No business or commercial waste.",
+    "See an attendant before unloading.",
+    "Punch cards ($25 for 5 punches; $27 from Jan 1, 2027, and unused 2026 cards are still honored) are needed for yard waste and antifreeze. They are not sold at the stations; the county lists vendors."
+   ],
+   "closures": [],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "Madison County residents only"
+   ],
+   "prep": [
+    "Buy a punch card ahead of time from a county vendor (not sold at the stations)."
+   ]
+  },
+  "ny_mad_sullivan": {
+   "name": "Madison County Sullivan Transfer Station",
+   "address": "7480 Bolivar Road, Chittenango, NY 13037",
+   "where": "Sullivan",
+   "phone": "315-361-8408",
+   "sources": [
+    "ny_mad_sullivan",
+    "ny_mad_transfer",
+    "ny_mad_contact",
+    "ny_mad_punch"
+   ],
+   "regular_hours": {
+    "Fri": [
+     [
+      "07:10",
+      "15:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "07:10",
+      "15:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Open Friday and Saturday only.",
+    "Madison County residents only. No business or commercial waste.",
+    "See an attendant before unloading.",
+    "Punch cards ($25 for 5 punches; $27 from Jan 1, 2027, and unused 2026 cards are still honored) are needed for yard waste and antifreeze. They are not sold at the stations; the county lists vendors.",
+    "Friday, Dec 25, 2026: closed."
+   ],
+   "closures": [
+    "2026-12-25"
+   ],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "Madison County residents only"
+   ],
+   "prep": [
+    "Buy a punch card ahead of time from a county vendor (not sold at the stations)."
+   ]
+  },
+  "ny_mad_lojo": {
+   "name": "LOJO Technology (county electronics drop-off)",
+   "address": "634 Birchwood Drive, Oneida, NY 13421",
+   "where": "Designated drop-off area outside the LOJO Technology building",
+   "phone": "315-363-3014",
+   "sources": [
+    "ny_mad_ewaste",
+    "ny_mad_lojo"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "08:00",
+      "15:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "08:00",
+      "15:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "08:00",
+      "15:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "08:00",
+      "15:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "08:00",
+      "15:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Free for Madison County residents; paid for by the county.",
+    "No attendant is available to help unload.",
+    "Closed on holidays.",
+    "The county's 2026 Saturday collections (9 AM to 1 PM) were Feb 7, May 2, Jul 11 and Oct 17. No 2027 dates are posted."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Madison County residents only; no business waste",
+    "Limit of 10 computers and/or TVs per household"
+   ],
+   "prep": [
+    "Do not bring freon items (air conditioners, refrigerators); those go to the Buyea Road station with a punch card."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "facility",
+   "facility": "ny_mad_lojo",
+   "why": "New York bans computers, TVs and similar electronics from the trash. The county pays for free drop-off by Madison County residents at LOJO Technology in Oneida, weekdays 8 AM to 3 PM, up to 10 computers or TVs per household. The transfer stations do not take electronics.",
+   "sources": [
+    "ny_mad_ewaste",
+    "ny_dec_ewaste_consumer"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "Plastic bags and film do not go in the curbside recycling bins in Madison County. State law requires stores covered by the plastic bag act to collect bags and film plastic for recycling, so check with the store for its collection bin.",
+   "sources": [
+    "ny_mad_recycling",
+    "ny_dec_bags"
+   ]
+  },
+  "textiles": {
+   "route": "facility",
+   "facility": "ny_mad_buyea",
+   "why": "Bag wearable clothes and usable textiles and use the Salvation Army bin at the Buyea Road station. Cazenovia and Sullivan stations also have bins (Hamilton does not). Do not put textiles in the recycling bin or leave them outside the bin.",
+   "sources": [
+    "ny_mad_textiles",
+    "ny_mad_buyea"
+   ]
+  },
+  "yard_waste": {
+   "route": "facility",
+   "facility": "ny_mad_buyea",
+   "why": "Grass, leaves, weeds, wood chips and brush up to 6 inches wide can go to any county transfer station. A punch card is required (1 punch for a car, 2 for a pickup or small trailer). Buyea Road is open Tue-Sat; Cazenovia and Sullivan Fri-Sat; Hamilton Wed and Sat.",
+   "sources": [
+    "ny_mad_yard",
+    "ny_mad_fees"
+   ]
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "Oil-based paint must go to a PaintCare drop-off site (a state program). The county lists Kime Hardware in Canastota, Cazenovia Lumber and Oil in Cazenovia, and Parry's in Hamilton. Hours are not posted by the county, so call first or use the PaintCare locator at https://www.paintcare.org/drop-off-sites/.",
+   "sources": [
+    "ny_mad_hhw",
+    "ny_dec_paint"
+   ]
+  },
+  "paint_latex": {
+   "route": "home",
+   "facility": null,
+   "why": "The county says latex paint is not hazardous. Dry it out with absorbent such as kitty litter, then put it in the trash. PaintCare drop-off sites also take it free if you prefer.",
+   "sources": [
+    "ny_mad_hhw",
+    "ny_dec_paint"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "facility",
+   "facility": "ny_mad_buyea",
+   "why": "The county takes AA, AAA, C, D and 9-volt household batteries at its transfer stations (a zip-lock bag works). Alkaline batteries are not covered by the state rechargeable battery law. Also accepted at the Cazenovia, Hamilton and Sullivan stations (see their days).",
+   "sources": [
+    "ny_mad_bulbs_batt",
+    "ny_dec_rechargeable"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "facility",
+   "facility": "ny_mad_buyea",
+   "why": "It is illegal in New York to throw rechargeable batteries (including lithium ion and button types) in the trash. The county takes them at its transfer stations, and stores that sell them must take them back. Also accepted at the Cazenovia, Hamilton and Sullivan stations (see their days).",
+   "sources": [
+    "ny_mad_bulbs_batt",
+    "ny_dec_rechargeable"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "facility",
+   "facility": "ny_mad_buyea",
+   "why": "It is illegal in New York to throw car batteries in the trash. The county takes automotive batteries at no charge at its transfer stations, and stores that sell them must take up to two a month. Also accepted at the Cazenovia, Hamilton and Sullivan stations (see their days).",
+   "sources": [
+    "ny_mad_bulbs_batt",
+    "ny_mad_fees",
+    "ny_dec_lead"
+   ]
+  },
+  "motor_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county's hazardous waste program does not take motor oil. The county says state law requires taking it to a retail or service location. Call the shop first; the county does not list sites.",
+   "sources": [
+    "ny_mad_hhw"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "Madison County's free household hazardous waste program is by appointment only, at Miller Environmental Group in Syracuse. The county says the program is paused after Dec 31, 2026, and it will not make appointments after that date. Appointments need 2 to 3 business days, so book soon on the county reservation form, or call the county. Limit 1 visit per household per year; 20 liquid gallons and 30 pounds are free.",
+   "sources": [
+    "ny_mad_hhw",
+    "ny_mad_miller"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "home",
+   "facility": null,
+   "why": "Empty aerosol cans go in the containers recycling bin with your plastic, metal and glass, or in the recycling bins at the transfer stations. Curbside pickup depends on your hauler or town.",
+   "sources": [
+    "ny_mad_recycling"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "Aerosol paints and spray cans that are not empty are household hazardous waste. The county takes them only by appointment at Miller Environmental Group in Syracuse, and it says that program is paused after Dec 31, 2026. After that date, call the county for options.",
+   "sources": [
+    "ny_mad_hhw"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "Cans that are not empty are household hazardous waste. The county lists air freshener spray, body spray and shaving cream as accepted for a fee, by appointment, at Miller Environmental Group in Syracuse. The county says that program is paused after Dec 31, 2026. Call the county to confirm your item.",
+   "sources": [
+    "ny_mad_hhw"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "home",
+   "facility": null,
+   "why": "Madison County uses a two-bin system. Put flattened cardboard, paper, mail and boxboard loose in the paper bin (curbside service depends on your hauler or town), or drop them free at any transfer station. Grease on take-out pizza boxes is okay.",
+   "sources": [
+    "ny_mad_recycling"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "Household hazardous waste program pauses after Dec 31, 2026",
+   "detail": "The county says no appointments will be made after Dec 31, 2026 while it looks for new solutions. Until then it is appointment-only at Miller Environmental Group, 532 State Fair Boulevard, Syracuse (Mon-Fri 8 AM-3 PM; allow 2-3 business days, no same-day or next-day requests). One visit per household per year.",
+   "source": "ny_mad_hhw"
+  },
+  {
+   "topic": "No 2027 electronics Saturday collections posted",
+   "detail": "The 2026 Saturday dates at LOJO were Feb 7, May 2, Jul 11 and Oct 17. Weekday drop-off continues.",
+   "source": "ny_mad_ewaste"
+  },
+  {
+   "topic": "Holiday hours",
+   "detail": "Dec 24, 2026: county solid waste operations (including the Buyea Road Residential Station) close at 10:45 AM. Dec 25: closed, including all transfer stations normally open Fridays. Regular hours resume Dec 26. LOJO closes on most holidays. No 2027 dates are posted.",
+   "source": "ny_mad_holiday"
+  },
+  {
+   "topic": "Punch cards",
+   "detail": "Yard waste and antifreeze need a punch card ($25 for 5 punches; $27 from Jan 1, 2027; cards bought earlier are still honored). Cards are sold at the Landfill Scalehouse and county vendors, not at the stations. The credit card machine at the Buyea Road scale house was down on 2026-12-16; cash and checks accepted.",
+   "source": "ny_mad_punch"
+  },
+  {
+   "topic": "Stations are open limited days",
+   "detail": "Buyea Road Tue-Sat; Cazenovia and Sullivan Fri-Sat; Hamilton Wed and Sat.",
+   "source": "ny_mad_transfer"
+  },
+  {
+   "topic": "Mercury thermostats",
+   "detail": "Mercury thermostats may not go in the trash in New York. Only the Buyea Road station takes them; other mercury items go to the HHW program.",
+   "source": "ny_mad_thermo"
+  },
+  {
+   "topic": "Light bulbs",
+   "detail": "Fluorescent bulbs and tubes are accepted at all four stations. LED, halogen and incandescent bulbs go in the trash.",
+   "source": "ny_mad_bulbs_batt"
+  }
+ ],
+ "contact": {
+  "name": "Madison County Department of Solid Waste",
+  "phone": "315-361-8408",
+  "url": "https://www.madisoncounty.ny.gov/2368/Contact-Us"
+ },
+ "directory": {
+  "title": "Local Recycling Coordinator and NYSDEC Recycling Contacts",
+  "url": "https://dec.ny.gov/environmental-protection/recycling-composting/local-recycling-coordinator-dec-contacts",
+  "agency": "NYS Department of Environmental Conservation"
+ },
+ "unverified": "The county's punch card vendor list was not captured. PaintCare drop-off site hours and the NY retail film-plastic locations were not verified. County pages are undated except the 2026 fee schedule and holiday schedule. LOJO's own holiday closure dates are not listed. Closure dates beyond 2026-12-25 are not published. Curbside pickup details vary by town and hauler.",
+ "layer_only": true
+}

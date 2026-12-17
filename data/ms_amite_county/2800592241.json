@@ -1,0 +1,408 @@
+{
+  "region": "District 4 area, Amite County, MS",
+  "town": {
+    "name": "District 4 area",
+    "county": "Amite County, MS",
+    "geoid": "2800592241",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.mdeq.ms.gov/land/waste-division/solid-waste-management-programs/recycling/, call MDEQ Recycling and Waste Reduction (State Recycling Coordinator) at 601-961-5739.",
+  "sources": {
+    "ms_mdeq_facility_list": {
+      "title": "MDEQ Solid Waste Management Facilities Listing (Active Sites, November 2026)",
+      "url": "https://www.mdeq.ms.gov/wp-content/uploads/2026/11/Active-Solid-Waste-Facility-Listing-Nov-2026.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "ms_mdeq_recdir_amite": {
+      "title": "MDEQ Recycling Directory: Amite County",
+      "url": "https://www.mdeq.ms.gov/land/waste-division/solid-waste-management-programs/recycling/recycling-directory/amite-county/",
+      "last_checked": "2026-12-15"
+    },
+    "ms_mdeq_hhw": {
+      "title": "MDEQ Household Hazardous Waste (paint disposal)",
+      "url": "https://www.mdeq.ms.gov/household-hazardous-waste/",
+      "last_checked": "2026-12-15"
+    },
+    "ms_mdeq_ewaste": {
+      "title": "MDEQ Electronic Waste program",
+      "url": "https://www.mdeq.ms.gov/land/waste-division/solid-waste-management-programs/electronic-waste/",
+      "last_checked": "2026-12-15"
+    },
+    "ms_mdeq_ewaste_local": {
+      "title": "MDEQ Local Government E-Waste Collection Programs",
+      "url": "https://www.mdeq.ms.gov/land/waste-division/solid-waste-management-programs/electronic-waste/local-government-collection-programs/",
+      "last_checked": "2026-12-15"
+    },
+    "ms_mdeq_ewaste_retail": {
+      "title": "MDEQ Electronics Retailer Take-Back Programs",
+      "url": "https://www.mdeq.ms.gov/land/waste-division/solid-waste-management-programs/electronic-waste/retailer-take-back-programs/",
+      "last_checked": "2026-12-15"
+    },
+    "ms_mdeq_recycling": {
+      "title": "MDEQ Recycling and Waste Reduction Programs",
+      "url": "https://www.mdeq.ms.gov/land/waste-division/solid-waste-management-programs/recycling/",
+      "last_checked": "2026-12-15"
+    },
+    "district_4_area_items_1": {
+      "title": "District 4 area: Recycling directory",
+      "url": "https://www.mdeq.ms.gov/land/waste-division/solid-waste-management-programs/recycling/recycling-directory/",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No hours posted",
+      "detail": "MDEQ lists the Gloster and Liberty transfer stations but gives no opening hours or accepted-items list. Call 601-657-8601 first.",
+      "source": "ms_mdeq_facility_list"
+    },
+    {
+      "topic": "Metals only",
+      "detail": "MDEQ's recycling directory describes the county drop-off as metals only (all metals, including aluminum and tin cans).",
+      "source": "ms_mdeq_recdir_amite"
+    },
+    {
+      "topic": "No county website",
+      "detail": "amitecounty.com redirects to a domain-for-sale page, so it is not an official county site and no county pages were used. No other official county site was found.",
+      "source": "ms_mdeq_recdir_amite"
+    },
+    {
+      "topic": "Phone numbers differ",
+      "detail": "MDEQ lists 601-657-8601 (facility list) and 601-657-2481 / 601-657-8603 (recycling directory) for the county solid waste office.",
+      "source": "ms_mdeq_recdir_amite"
+    },
+    {
+      "topic": "No hazardous waste event",
+      "detail": "No household hazardous waste event or electronics event for Amite County was found on MDEQ pages. The only electronics events listed are in the Jackson metro area and DeSoto County.",
+      "source": "ms_mdeq_ewaste_local"
+    },
+    {
+      "topic": "Other listings differ",
+      "detail": "MDEQ's November 2026 list also shows a Town of Gloster Class II rubbish site (R2-126, 601-657-0478) at 4893 Homochitto Rd, and its waste tire list shows county collection sites on Industrial Park Rd and South Georgia Pacific Rd (601-657-8022). Which sites take household items is not stated.",
+      "source": "ms_mdeq_facility_list"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Amite County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "ms_mdeq_facility_list"
+    }
+  ],
+  "facilities": {},
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "MDEQ's electronics page is informational and does not name a program for Amite County households. MDEQ lists store take-back: Best Buy takes computers, laptops, monitors, tube TVs up to 32 inches and flat TVs up to 50 inches (TVs and monitors cost $29.99, limit 2 each per day), and Office Depot and Staples take some electronics. The county's two transfer stations are listed by MDEQ, but no opening hours or accepted-items list is posted, so OneTrip cannot send you there for this. Call the county solid waste office at 601-657-8601 (Liberty site 437 Industrial Park Rd, Gloster site 4893 E Homochitto Rd). Call MDEQ Recycling and Waste Reduction (State Recycling Coordinator) at 601-961-5739.",
+        "sources": [
+          "ms_mdeq_ewaste",
+          "ms_mdeq_ewaste_retail",
+          "ms_mdeq_ewaste_local",
+          "ms_mdeq_facility_list"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "MDEQ's electronics page is informational and does not name a program for Amite County households. MDEQ lists store take-back: Best Buy takes computers, laptops, monitors, tube TVs up to 32 inches and flat TVs up to 50 inches (TVs and monitors cost $29.99, limit 2 each per day), and Office Depot and Staples take some electronics. The county's two transfer stations are listed by MDEQ, but no opening hours or accepted-items list is posted, so OneTrip cannot send you there for this. Call the county solid waste office at 601-657-8601 (Liberty site 437 Industrial Park Rd, Gloster site 4893 E Homochitto Rd). Call MDEQ Recycling and Waste Reduction (State Recycling Coordinator) at 601-961-5739.",
+        "sources": [
+          "ms_mdeq_ewaste",
+          "ms_mdeq_ewaste_retail",
+          "ms_mdeq_ewaste_local",
+          "ms_mdeq_facility_list"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The state pages do not say anything about plastic bag recycling in Amite County. Ask the county solid waste office at 601-657-8601. Call MDEQ Recycling and Waste Reduction (State Recycling Coordinator) at 601-961-5739.",
+        "sources": [
+          "ms_mdeq_recdir_amite"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "MDEQ says to use up paint, give it away, or take it to a household hazardous waste event or permanent site if one exists nearby. It also says oil-based paint can be mixed with oil dry, sawdust or kitty litter and bagged for the garbage. No Amite County hazardous waste site or event is listed. Ask the county at 601-657-8601. Call MDEQ Recycling and Waste Reduction (State Recycling Coordinator) at 601-961-5739.",
+          "sources": [
+            "ms_mdeq_hhw"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "home",
+          "why": "No trip needed: MDEQ says latex or water-based paint can be left open to dry out, or mixed with oil dry, sawdust or kitty litter, and then put out with the garbage. Use it up or give it away first if you can.",
+          "sources": [
+            "ms_mdeq_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. MDEQ says to use up paint, give it away, or take it to a household hazardous waste event or permanent site if one exists nearby. It also says oil-based paint can be mixed with oil dry, sawdust or kitty litter and bagged for the garbage. No Amite County hazardous waste site or event is listed. Ask the county at 601-657-8601. No trip needed: MDEQ says latex or water-based paint can be left open to dry out, or mixed with oil dry, sawdust or kitty litter, and then put out with the garbage. Use it up or give it away first if you can. Call MDEQ Recycling and Waste Reduction (State Recycling Coordinator) at 601-961-5739.",
+          "sources": [
+            "ms_mdeq_hhw"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "The state pages do not say how to dispose of alkaline batteries. Ask the county solid waste office at 601-657-8601. Call MDEQ Recycling and Waste Reduction (State Recycling Coordinator) at 601-961-5739.",
+          "sources": [
+            "ms_mdeq_recdir_amite"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "The state pages do not name a drop-off for rechargeable or lithium batteries in Amite County. Ask the county at 601-657-8601 or check store take-back. Call MDEQ Recycling and Waste Reduction (State Recycling Coordinator) at 601-961-5739.",
+          "sources": [
+            "ms_mdeq_recdir_amite"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "The state pages do not name a car battery drop-off in Amite County. Ask the county at 601-657-8601. Call MDEQ Recycling and Waste Reduction (State Recycling Coordinator) at 601-961-5739.",
+          "sources": [
+            "ms_mdeq_recdir_amite"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. The state pages do not say how to dispose of alkaline batteries. Ask the county solid waste office at 601-657-8601. The state pages do not name a drop-off for rechargeable or lithium batteries in Amite County. Ask the county at 601-657-8601 or check store take-back. The state pages do not name a car battery drop-off in Amite County. Ask the county at 601-657-8601. Call MDEQ Recycling and Waste Reduction (State Recycling Coordinator) at 601-961-5739.",
+          "sources": [
+            "ms_mdeq_recdir_amite"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "The state pages do not list a used motor oil drop-off in Amite County. Ask the county at 601-657-8601. Call MDEQ Recycling and Waste Reduction (State Recycling Coordinator) at 601-961-5739.",
+        "sources": [
+          "ms_mdeq_recdir_amite"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "MDEQ lists household hazardous waste (anti-freeze, gasoline, pesticides and similar) and says to use a collection event or permanent site if one is held nearby. No Amite County event or site is listed. Ask the county at 601-657-8601. Call MDEQ Recycling and Waste Reduction (State Recycling Coordinator) at 601-961-5739.",
+        "sources": [
+          "ms_mdeq_hhw"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The state pages do not say where to take clothes or textiles in Amite County. Ask the county solid waste office at 601-657-8601. Call MDEQ Recycling and Waste Reduction (State Recycling Coordinator) at 601-961-5739.",
+        "sources": [
+          "ms_mdeq_recdir_amite"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "The state pages do not say whether the county transfer stations take yard waste. The county's two transfer stations are listed by MDEQ, but no opening hours or accepted-items list is posted, so OneTrip cannot send you there for this. Call the county solid waste office at 601-657-8601 (Liberty site 437 Industrial Park Rd, Gloster site 4893 E Homochitto Rd). Call MDEQ Recycling and Waste Reduction (State Recycling Coordinator) at 601-961-5739.",
+        "sources": [
+          "ms_mdeq_facility_list",
+          "ms_mdeq_recdir_amite"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "ms_mdeq_recdir_amite",
+          "ms_mdeq_recycling"
+        ],
+        "why": "OneTrip couldn't confirm District 4 area's curbside pickup for paper and cardboard. Call MDEQ Recycling and Waste Reduction (State Recycling Coordinator) at 601-961-5739."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The state pages do not say how to dispose of empty aerosol cans. Ask the county solid waste office at 601-657-8601. Call MDEQ Recycling and Waste Reduction (State Recycling Coordinator) at 601-961-5739.",
+          "sources": [
+            "ms_mdeq_recdir_amite"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "The state pages do not cover spray paint cans that still have contents. Treat them as household hazardous waste and ask the county at 601-657-8601. Call MDEQ Recycling and Waste Reduction (State Recycling Coordinator) at 601-961-5739.",
+          "sources": [
+            "ms_mdeq_hhw"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "The state pages do not cover aerosol cans that still have contents. Ask the county at 601-657-8601. Call MDEQ Recycling and Waste Reduction (State Recycling Coordinator) at 601-961-5739.",
+          "sources": [
+            "ms_mdeq_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. The state pages do not cover spray paint cans that still have contents. Treat them as household hazardous waste and ask the county at 601-657-8601. The state pages do not cover aerosol cans that still have contents. Ask the county at 601-657-8601. Call MDEQ Recycling and Waste Reduction (State Recycling Coordinator) at 601-961-5739.",
+          "sources": [
+            "ms_mdeq_hhw"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find District 4 area's policy for bottles and cans, so it won't guess. Call MDEQ Recycling and Waste Reduction (State Recycling Coordinator) at 601-961-5739.",
+        "sources": [
+          "district_4_area_items_1"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 4 area's policy for fluorescent tubes, so it won't guess. Call MDEQ Recycling and Waste Reduction (State Recycling Coordinator) at 601-961-5739.",
+          "sources": [
+            "district_4_area_items_1"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 4 area's policy for CFLs, so it won't guess. Call MDEQ Recycling and Waste Reduction (State Recycling Coordinator) at 601-961-5739.",
+          "sources": [
+            "district_4_area_items_1"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 4 area's policy for LED and older-style bulbs, so it won't guess. Call MDEQ Recycling and Waste Reduction (State Recycling Coordinator) at 601-961-5739.",
+          "sources": [
+            "district_4_area_items_1"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call MDEQ Recycling and Waste Reduction (State Recycling Coordinator) at 601-961-5739.",
+          "sources": [
+            "district_4_area_items_1"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find District 4 area's policy for car tires, so it won't guess. Call MDEQ Recycling and Waste Reduction (State Recycling Coordinator) at 601-961-5739.",
+        "sources": [
+          "district_4_area_items_1"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 4 area's policy for fridges, freezers and other cooling appliances, so it won't guess. Call MDEQ Recycling and Waste Reduction (State Recycling Coordinator) at 601-961-5739.",
+          "sources": [
+            "district_4_area_items_1"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 4 area's policy for large appliances, so it won't guess. Call MDEQ Recycling and Waste Reduction (State Recycling Coordinator) at 601-961-5739.",
+          "sources": [
+            "district_4_area_items_1"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 4 area's policy for scrap metal, so it won't guess. Call MDEQ Recycling and Waste Reduction (State Recycling Coordinator) at 601-961-5739.",
+          "sources": [
+            "district_4_area_items_1"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call MDEQ Recycling and Waste Reduction (State Recycling Coordinator) at 601-961-5739.",
+          "sources": [
+            "district_4_area_items_1"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 4 area's policy for propane tanks, so it won't guess. Call MDEQ Recycling and Waste Reduction (State Recycling Coordinator) at 601-961-5739.",
+          "sources": [
+            "district_4_area_items_1"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where District 4 area sends these, so it won't guess. Never put one in the trash or recycling. Call MDEQ Recycling and Waste Reduction (State Recycling Coordinator) at 601-961-5739.",
+          "sources": [
+            "ms_mdeq_facility_list"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call MDEQ Recycling and Waste Reduction (State Recycling Coordinator) at 601-961-5739.",
+          "sources": [
+            "district_4_area_items_1"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "ms_mdeq_facility_list"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

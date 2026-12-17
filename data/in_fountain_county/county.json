@@ -1,0 +1,271 @@
+{
+ "_about": "Fountain County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Fountain County",
+ "state": "IN",
+ "sources": {
+  "in_veedersburg_trash": {
+   "title": "Town of Veedersburg: Residential Trash and Recycling (lists the Fountain County Solid Waste Plant)",
+   "url": "https://www.veedersburg.in.gov/departments/trash-recycling/",
+   "date": "undated web page (site footer 2026)"
+  },
+  "in_idem_hhw": {
+   "title": "IDEM: Household Hazardous Wastes",
+   "url": "https://www.in.gov/idem/health/household-hazardous-wastes",
+   "date": "undated web page"
+  },
+  "in_idem_ewaste": {
+   "title": "IDEM: Electronic Waste",
+   "url": "https://www.in.gov/idem/recycle/electronic-waste",
+   "date": "undated web page"
+  },
+  "in_idem_ewaste_how": {
+   "title": "IDEM: How Do I Get Rid of Electronic Waste",
+   "url": "https://www.in.gov/idem/recycle/electronic-waste/how-do-i-get-rid-of-electronic-waste",
+   "date": "undated web page"
+  },
+  "in_idem_swmd": {
+   "title": "IDEM: Solid Waste Management Districts",
+   "url": "https://www.in.gov/idem/recycle/solid-waste-management-districts",
+   "date": "undated web page"
+  },
+  "in_idem_where": {
+   "title": "IDEM: Where to Recycle",
+   "url": "https://www.in.gov/idem/recycle/where-to-recycle",
+   "date": "undated web page"
+  },
+  "in_idem_hhw_managing": {
+   "title": "IDEM: Managing Household Hazardous Waste",
+   "url": "https://www.in.gov/idem/recycle/resources/managing-household-hazardous-waste",
+   "date": "undated web page"
+  }
+ },
+ "facilities": {
+  "fountain_county_solid_waste_plant": {
+   "name": "Fountain County Solid Waste Plant (recycling drop-off)",
+   "address": "423 Land Fill Road, Veedersburg, IN 47987",
+   "where": "Recycling drop-off at the county solid waste plant on Land Fill Road, Veedersburg.",
+   "phone": "765-294-2260",
+   "sources": [
+    "in_veedersburg_trash"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "07:00",
+      "15:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "07:00",
+      "15:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "07:00",
+      "15:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "07:00",
+      "15:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "07:00",
+      "15:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Hours as printed on the Town of Veedersburg site: Mon-Fri 7:00 to 3:00. The page does not give holiday closures; call first."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": false,
+   "eligibility": [
+    "The page does not say who may use the plant. It is the county plant, but call 765-294-2260 to confirm before you go."
+   ],
+   "prep": [
+    "Flatten cardboard and remove all styrofoam and plastic packing.",
+    "Rinse cans. Plastic bottles only. Cans only for aluminum and tin (no scrap metal).",
+    "Auto batteries and yard waste: the page says Veedersburg center only.",
+    "Metal washers, dryers, stoves, refrigerators and dishwashers are listed as accepted.",
+    "The page lists no construction materials, siding, roofing, insulation, flooring, plumbing, tires, brush, paint or electronics."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "verify",
+   "facility": null,
+   "why": "Indiana law bars households from throwing away TVs, computers, laptops, tablets, monitors, printers and similar devices. The county plant page says no electronics. IDEM lists registered Indiana E-Cycle collectors by county and says districts may run electronics programs. Call the plant at 765-294-2260.",
+   "sources": [
+    "in_idem_ewaste",
+    "in_idem_ewaste_how",
+    "in_veedersburg_trash"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county plant takes plastic bottles only, and the page does not mention plastic bags. Call  765-294-2260 before bringing bags.",
+   "sources": [
+    "in_veedersburg_trash"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "No official Fountain County or state page found that lists clothing or textile drop-off. Call  765-294-2260.",
+   "sources": [
+    "in_idem_swmd"
+   ]
+  },
+  "yard_waste": {
+   "route": "facility",
+   "facility": "fountain_county_solid_waste_plant",
+   "why": "The Veedersburg town site lists grass, leaves and garden waste at the county plant, Veedersburg center only. No brush is taken.",
+   "sources": [
+    "in_veedersburg_trash"
+   ]
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county plant page says no paint. IDEM says never pour paint down the drain or put it in the trash unless it is completely dry, and to ask your local household hazardous waste program. Call 765-294-2260.",
+   "sources": [
+    "in_veedersburg_trash",
+    "in_idem_hhw"
+   ]
+  },
+  "paint_latex": {
+   "route": "home",
+   "facility": null,
+   "why": "IDEM says paint should not go in the trash unless it is completely dry. So let latex paint dry out fully, then put it out with your trash. Do not put in liquid paint. The county plant takes no paint.",
+   "sources": [
+    "in_idem_hhw",
+    "in_veedersburg_trash"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "verify",
+   "facility": null,
+   "why": "Neither IDEM nor the county plant page says whether alkaline batteries may go in the trash, and the plant page lists no household batteries except auto batteries. Call 765-294-2260.",
+   "sources": [
+    "in_veedersburg_trash",
+    "in_idem_hhw"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "verify",
+   "facility": null,
+   "why": "No official Fountain County page lists a drop-off for rechargeable, lithium or button batteries. The plant page lists only auto batteries. Call 765-294-2260.",
+   "sources": [
+    "in_veedersburg_trash"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "facility",
+   "facility": "fountain_county_solid_waste_plant",
+   "why": "IDEM says dealers must take back an old car battery when you buy a new one, and lead-acid batteries may not go in a landfill. The Veedersburg town site also lists auto batteries at the county plant, Veedersburg center only.",
+   "sources": [
+    "in_idem_hhw",
+    "in_veedersburg_trash"
+   ]
+  },
+  "motor_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "IDEM says many oil-change and service shops, and household hazardous waste programs, take used motor oil. The plant page does not list motor oil. Call 765-294-2260 for a nearby site.",
+   "sources": [
+    "in_idem_hhw",
+    "in_idem_hhw_managing",
+    "in_veedersburg_trash"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "IDEM says household hazardous waste must not go down drains or in the trash. No Fountain County collection day was found and the plant page lists none. Call 765-294-2260.",
+   "sources": [
+    "in_idem_hhw",
+    "in_veedersburg_trash"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "No official page found that says how to handle empty aerosol cans. Call  765-294-2260.",
+   "sources": [
+    "in_idem_swmd"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "Spray paint that is not empty is household hazardous waste. IDEM says to ask your district. No Fountain County collection was found, so call 765-294-2260.",
+   "sources": [
+    "in_idem_hhw"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "Cans that are not empty may be household hazardous waste. IDEM says to ask your district. No Fountain County collection was found, so call 765-294-2260.",
+   "sources": [
+    "in_idem_hhw"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "facility",
+   "facility": "fountain_county_solid_waste_plant",
+   "why": "The county plant takes flattened cardboard (no styrofoam or plastic packing) and newsprint, magazines, books and office paper. IDEM pages say nothing about curbside paper.",
+   "sources": [
+    "in_veedersburg_trash"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "No household hazardous waste dates found",
+   "detail": "No Fountain County hazardous waste or Tox-Away day, and no 2027 event dates, were found on an official page.",
+   "source": "in_idem_hhw"
+  },
+  {
+   "topic": "Plant details come from a town site",
+   "detail": "The plant address, hours and accepted items come from the Town of Veedersburg site. The district's own site was not found and the state directory (indianahhw.org) refused access. Call the district to confirm.",
+   "source": "in_veedersburg_trash"
+  },
+  {
+   "topic": "Veedersburg center only",
+   "detail": "The town page says auto batteries and yard waste go to the Veedersburg center only, which hints at other county centers. None were named.",
+   "source": "in_veedersburg_trash"
+  },
+  {
+   "topic": "State electronics ban",
+   "detail": "Indiana households may not discard TVs, computers, monitors and similar devices. Use a registered E-Cycle collector.",
+   "source": "in_idem_ewaste"
+  },
+  {
+   "topic": "Private hauler list",
+   "detail": "The Veedersburg page's list of items not accepted (batteries, hazardous items, paint unless solid, motor oil, yard waste) belongs to T&S Trash Service in Waynetown, a private hauler, not the county plant.",
+   "source": "in_veedersburg_trash"
+  }
+ ],
+ "contact": {
+  "name": "Fountain County Solid Waste Plant (district not confirmed)",
+  "phone": "765-294-2260",
+  "url": "https://www.in.gov/idem/recycle/solid-waste-management-districts"
+ },
+ "directory": {
+  "title": "IDEM: Solid Waste Management Districts (links to the Find Your District tool)",
+  "url": "https://www.in.gov/idem/recycle/solid-waste-management-districts",
+  "agency": "Indiana Department of Environmental Management"
+ },
+ "unverified": "District's own website not found; indianahhw.org Find Your District page returned 403 (blocked) and aiswmd.org search needs JavaScript. District name and the plant's county use come only from a web search snippet and the Veedersburg town page. Who may use the plant, holiday closures, other center locations, HHW/electronics/battery programs, and Indiana paint or bulb programs not confirmed. Checker: the not-accepted list for batteries, hazardous items and motor oil on the town page is for the private hauler T&S Trash Service, not the plant. Whether 'Veedersburg center' is this plant, and who may use it, are unconfirmed.",
+ "layer_only": true
+}

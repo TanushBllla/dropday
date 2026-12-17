@@ -1,0 +1,278 @@
+{
+ "_about": "Adair County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Adair County",
+ "state": "KY",
+ "sources": {
+  "ky_adair_recycling": {
+   "title": "Adair County, Recycling Center page",
+   "url": "https://adaircounty.ky.gov/departments/recycling-center/",
+   "date": "undated web page"
+  },
+  "ky_adair_solidwaste": {
+   "title": "Adair County, Solid Waste page",
+   "url": "https://adaircounty.ky.gov/departments/solid-waste/",
+   "date": "undated web page (site shows 2026)"
+  },
+  "ky_adair_roaddept": {
+   "title": "Adair County, Road Department page",
+   "url": "https://adaircounty.ky.gov/departments/road-department/",
+   "date": "undated web page (site shows 2026)"
+  },
+  "ky_eec_recfac": {
+   "title": "Kentucky Recycling Facilities By County (Energy and Environment Cabinet)",
+   "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Documents/RecyclingFacilities.pdf",
+   "date": "2025-07-11"
+  },
+  "ky_eec_swc": {
+   "title": "Solid Waste Coordinators list (Energy and Environment Cabinet)",
+   "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Documents/Solid%20Waste%20Coordinators.pdf",
+   "date": "2026-04-02"
+  },
+  "ky_eec_universal": {
+   "title": "Fact sheet: The Universal Waste Rule",
+   "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/Fact%20Sheets/Universalwastefactsheet.pdf",
+   "date": "2017-07"
+  },
+  "ky_eec_escrap": {
+   "title": "E-Scrap Laws (Energy and Environment Cabinet)",
+   "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Pages/e-scrap-laws.aspx",
+   "date": "undated web page (copyright 2022)"
+  },
+  "ky_eec_oil": {
+   "title": "Fact sheet: Disposal of antifreeze and used oil",
+   "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Documents/Disposal%20of%20antifreeze%20and%20used%20oil.pdf",
+   "date": "undated"
+  },
+  "ky_eec_recycling": {
+   "title": "Recycling, Composting, Household Hazardous Waste Management (Energy and Environment Cabinet)",
+   "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Pages/default.aspx",
+   "date": "undated web page (mentions May 2026 grants)"
+  },
+  "ky_eec_grants": {
+   "title": "2026-2027 DWM Grants Recipients",
+   "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/Documents/2026-2027%20DWM%20Grants%20Recipients.pdf",
+   "date": "2026-05"
+  }
+ },
+ "facilities": {
+  "adair_recycling_center": {
+   "name": "Adair County Recycling Center",
+   "address": "64 Service Road, Columbia, KY 42728",
+   "where": "Off Service Road, Columbia (address from the state directory; the county page gives no street address). The county Road Department page lists 62 Service Lane.",
+   "phone": "(270) 380-1394",
+   "sources": [
+    "ky_adair_recycling",
+    "ky_eec_recfac",
+    "ky_adair_roaddept"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "07:00",
+      "15:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "07:00",
+      "15:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "07:00",
+      "15:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "County page lists hours Mon-Wed-Fri 7:00 a.m. to 3:00 p.m. CST.",
+    "The state directory (July 2025) lists Mon-Fri 7:00-3:00 and Sat 7:00-noon. OneTrip uses the county's own page, which is the newer source. Call first to confirm.",
+    "Staff will help you unload."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": false,
+   "eligibility": [
+    "The county page does not say who may use it. The state directory says it serves a REGIONAL area. Business use is not stated."
+   ],
+   "prep": [
+    "Sort materials. Glass is not accepted."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "verify",
+   "facility": null,
+   "why": "Kentucky does not ban household electronics from the trash. The Adair County Recycling Center page does not list electronics, but the state recycling directory lists e-scrap there, so call (270) 384-4703 or (270) 380-1394 before you go.",
+   "sources": [
+    "ky_eec_escrap",
+    "ky_adair_recycling",
+    "ky_eec_recfac"
+   ]
+  },
+  "plastic_bags": {
+   "route": "facility",
+   "facility": "adair_recycling_center",
+   "why": "The Adair County Recycling Center accepts plastic bags, along with plastic bottles, metal cans, paper and cardboard. It does not accept glass.",
+   "sources": [
+    "ky_adair_recycling"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "No official Adair County or state page says where to take clothing or textiles. Call the Adair County Solid Waste Coordinator at (270) 384-4703 to ask where to take it.",
+   "sources": [
+    "ky_adair_recycling",
+    "ky_adair_solidwaste"
+   ]
+  },
+  "yard_waste": {
+   "route": "verify",
+   "facility": null,
+   "why": "No official Adair County or state page says what to do with yard waste. Call the Adair County Solid Waste Coordinator at (270) 384-4703 to ask where to take it.",
+   "sources": [
+    "ky_adair_solidwaste"
+   ]
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "Kentucky has no statewide paint program that OneTrip found. The county's last household hazardous waste event took paint, but no new date is posted. Call the Adair County Solid Waste Coordinator at (270) 384-4703 to ask where to take it.",
+   "sources": [
+    "ky_eec_recycling",
+    "ky_eec_grants"
+   ]
+  },
+  "paint_latex": {
+   "route": "verify",
+   "facility": null,
+   "why": "No official page says how Adair County handles latex paint. Call the Adair County Solid Waste Coordinator at (270) 384-4703 to ask where to take it.",
+   "sources": [
+    "ky_eec_recycling",
+    "ky_adair_solidwaste"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "verify",
+   "facility": null,
+   "why": "No official Kentucky or Adair County page answers this for alkaline batteries. Call the Adair County Solid Waste Coordinator at (270) 384-4703 to ask where to take it.",
+   "sources": [
+    "ky_eec_universal",
+    "ky_adair_solidwaste"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "verify",
+   "facility": null,
+   "why": "Kentucky says households may put small sealed rechargeable batteries in the trash, but urges them to take them to a local collection center. Adair County has no posted year-round rechargeable battery drop-off, so call (270) 384-4703.",
+   "sources": [
+    "ky_eec_universal",
+    "ky_adair_solidwaste"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "facility",
+   "facility": "adair_recycling_center",
+   "why": "The state recycling directory lists car batteries at the Adair County Recycling Center. The county's own page does not list them, so call (270) 380-1394 to confirm before you go.",
+   "sources": [
+    "ky_eec_recfac",
+    "ky_adair_recycling"
+   ]
+  },
+  "motor_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "Kentucky says it is illegal to dump used oil and tells residents to take it to a collection point. No year-round Adair County oil drop-off is posted. Call the Adair County Solid Waste Coordinator at (270) 384-4703 to ask where to take it.",
+   "sources": [
+    "ky_eec_oil",
+    "ky_adair_solidwaste"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "Adair County holds household hazardous waste collection days (the last posted one was Nov. 15, 2025, now past). The county won a 2026-27 state grant for this, but no date is posted yet. Call the Adair County Solid Waste Coordinator at (270) 384-4703 to ask where to take it.",
+   "sources": [
+    "ky_eec_grants",
+    "ky_eec_recycling"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "No official Adair County or state page says how to handle empty aerosol cans. Call the Adair County Solid Waste Coordinator at (270) 384-4703 to ask where to take it.",
+   "sources": [
+    "ky_adair_recycling",
+    "ky_adair_solidwaste"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county's last household hazardous waste event took aerosol cans, but no new date is posted. Call the Adair County Solid Waste Coordinator at (270) 384-4703 to ask where to take it.",
+   "sources": [
+    "ky_eec_grants",
+    "ky_adair_solidwaste"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county's last household hazardous waste event took aerosol cans, but no new date is posted. Call the Adair County Solid Waste Coordinator at (270) 384-4703 to ask where to take it.",
+   "sources": [
+    "ky_eec_grants",
+    "ky_adair_solidwaste"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "facility",
+   "facility": "adair_recycling_center",
+   "why": "The Adair County Recycling Center accepts corrugated cardboard, any cardboard, newspaper, magazines, catalogs, phone books, office paper and shredded paper.",
+   "sources": [
+    "ky_adair_recycling"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "Conflicting hours",
+   "detail": "County page says Mon, Wed, Fri 7-3. State directory (July 2025) says Mon-Fri 7-3 and Sat 7-noon. Call (270) 380-1394.",
+   "source": "ky_adair_recycling"
+  },
+  {
+   "topic": "No 2027 household hazardous waste date posted",
+   "detail": "The last posted event was Saturday Nov. 15, 2025 at 62 Service Rd (found only in a local radio post, not an official page). Adair County Fiscal Court got a $15,000 state HHW grant for 2026-27, so another event is likely, but no date is posted on county pages.",
+   "source": "ky_eec_grants"
+  },
+  {
+   "topic": "Transfer station",
+   "detail": "Local listings mention an Adair County transfer station and Waste Connections trash service, but no official page with hours or rules was found, so it is not listed as a facility.",
+   "source": "ky_adair_solidwaste"
+  },
+  {
+   "topic": "Electronics",
+   "detail": "Kentucky does not ban household electronics from landfills.",
+   "source": "ky_eec_escrap"
+  },
+  {
+   "topic": "No statewide paint, battery or mercury program found",
+   "detail": "No official Kentucky page listing statewide paint or thermostat drop-off sites was found.",
+   "source": "ky_eec_recycling"
+  }
+ ],
+ "contact": {
+  "name": "Adair County Solid Waste Coordinator (Bridget Compton), county Judge Executive's office",
+  "phone": "(270) 384-4703",
+  "url": "https://adaircounty.ky.gov/departments/solid-waste/"
+ },
+ "directory": {
+  "title": "Kentucky Recycling Facilities By County",
+  "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Documents/RecyclingFacilities.pdf",
+  "agency": "Kentucky Energy and Environment Cabinet, Division of Waste Management"
+ },
+ "unverified": "Not found on official pages: transfer station hours and rules, convenience centers, year-round drop-off for oil, paint, chemicals, batteries, textiles and yard waste, a 2027 hazardous waste event date, and whether non-residents or businesses may use the Recycling Center. The Nov 2025 event details came from a radio station post (a lead only), so they are not used for routing.",
+ "layer_only": true
+}

@@ -1,0 +1,493 @@
+{
+  "region": "Newport area, Pend Oreille County, WA",
+  "town": {
+    "name": "Newport area",
+    "county": "Pend Oreille County, WA",
+    "geoid": "5305192160",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.pendoreille.gov/public-works/page/solid-waste, call Pend Oreille County Solid Waste at (509) 447-6458.",
+  "sources": {
+    "wa_po_solidwaste": {
+      "title": "Pend Oreille County Public Works: Solid Waste (transfer stations, hours)",
+      "url": "https://www.pendoreille.gov/public-works/page/solid-waste",
+      "last_checked": "2026-12-15"
+    },
+    "wa_po_closures": {
+      "title": "Pend Oreille County: Transfer Station Closures",
+      "url": "https://www.pendoreille.gov/public-works/page/transfer-station-closures",
+      "last_checked": "2026-12-15"
+    },
+    "wa_po_rates": {
+      "title": "Pend Oreille County: Solid Waste Rates",
+      "url": "https://www.pendoreille.gov/public-works/page/solid-waste-rates",
+      "last_checked": "2026-12-15"
+    },
+    "wa_ecy_hhw": {
+      "title": "Ecology: Find a household hazardous waste site",
+      "url": "https://ecology.wa.gov/Waste-Toxics/Community-waste-toxics/Household-hazardous-waste-MRW/Find-a-household-hazardous-waste-site",
+      "last_checked": "2026-12-15"
+    },
+    "wa_ecy_ecycle": {
+      "title": "Ecology: E-Cycle Washington",
+      "url": "https://ecology.wa.gov/waste-toxics/reducing-recycling-waste/our-recycling-programs/electronics-e-cycle",
+      "last_checked": "2026-12-15"
+    },
+    "wa_ecy_paint": {
+      "title": "Ecology: Paint stewardship (PaintCare)",
+      "url": "https://ecology.wa.gov/waste-toxics/reducing-recycling-waste/our-recycling-programs/paint-stewardship",
+      "last_checked": "2026-12-15"
+    },
+    "wa_paintcare": {
+      "title": "PaintCare: Washington",
+      "url": "https://www.paintcare.org/states/washington/",
+      "last_checked": "2026-12-15"
+    },
+    "wa_ecy_battery": {
+      "title": "Ecology: Battery stewardship",
+      "url": "https://ecology.wa.gov/waste-toxics/reducing-recycling-waste/our-recycling-programs/battery-stewardship",
+      "last_checked": "2026-12-15"
+    },
+    "wa_ecy_lights": {
+      "title": "Ecology: Mercury lights (LightRecycle)",
+      "url": "https://ecology.wa.gov/waste-toxics/reducing-recycling-waste/our-recycling-programs/mercury-lights",
+      "last_checked": "2026-12-15"
+    },
+    "wa_1800recycle": {
+      "title": "1-800-RECYCLE Washington",
+      "url": "https://1800recycle.wa.gov/",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "Hazardous waste hours",
+      "detail": "Ecology lists household hazardous waste at the South County Transfer Station in Newport, but the county page gives no hazardous waste hours or item list. It may be Deer Valley; not confirmed.",
+      "source": "wa_ecy_hhw"
+    },
+    {
+      "topic": "Fluorescent bulbs",
+      "detail": "Washington's LightRecycle program takes mercury lights free; call ahead. Find sites via 1-800-RECYCLE.",
+      "source": "wa_ecy_lights"
+    },
+    {
+      "topic": "Closure dates",
+      "detail": "The county lists holidays by rule (e.g. 3rd Monday in January, Easter Sunday, last Thursday and Friday of November). The dates in closures were worked out from those policies, so confirm by phone.",
+      "source": "wa_po_closures"
+    },
+    {
+      "topic": "Residency",
+      "detail": "The county page does not say who may use its transfer stations.",
+      "source": "wa_po_solidwaste"
+    },
+    {
+      "topic": "Fridges and freezers",
+      "detail": "The county says freezers, refrigerators and A/C units are taken free.",
+      "source": "wa_po_rates"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Pend Oreille County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "wa_po_solidwaste"
+    }
+  ],
+  "facilities": {
+    "deer_valley": {
+      "name": "Deer Valley Transfer Station",
+      "address": "9494 Deer Valley Rd, Newport, WA 99156",
+      "where": "County transfer station near Newport",
+      "regular_hours": {
+        "Thu": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "Fri": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "Sat": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "Sun": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "Mon": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ]
+      },
+      "phone": "(509) 447-3054",
+      "sources": [
+        "wa_po_solidwaste",
+        "wa_po_closures",
+        "wa_po_rates"
+      ],
+      "schedule_notes": [
+        "Hours are 8 am to 4 pm on the days listed. Closed on county holidays, including Christmas Eve and Christmas Day.",
+        "Closed Tuesday and Wednesday."
+      ],
+      "closures": [
+        "2026-12-24",
+        "2026-12-25",
+        "2027-01-01",
+        "2027-01-18",
+        "2027-02-15",
+        "2027-03-28",
+        "2027-05-31",
+        "2027-06-19",
+        "2027-07-04",
+        "2027-09-06",
+        "2027-10-11",
+        "2027-11-11",
+        "2027-11-25",
+        "2027-11-26",
+        "2027-12-24",
+        "2027-12-25"
+      ],
+      "closures_checked": true,
+      "eligibility_known": true,
+      "eligibility": [
+        "The county pages list no residency limit. Garbage is charged by weight ($193 per ton, $14 minimum) at Deer Valley and Ione, or by cubic yard ($27.76, $14 minimum for 1-3 cans) at Usk. Recycling of paper, cardboard and metal is free."
+      ],
+      "prep": [
+        "TVs, computers, laptops and monitors are listed as free. All loads are inspected. Loads with asbestos are rejected."
+      ]
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "facility",
+        "facility": "deer_valley",
+        "why": "The county says its transfer stations take TVs, computers, laptops and computer monitors free. Washington's E-Cycle program covers these items. Other county sites: Usk (Sun and Tue) and Ione (Wed and Sat).",
+        "sources": [
+          "wa_po_solidwaste",
+          "wa_ecy_ecycle"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "facility",
+        "facility": "deer_valley",
+        "why": "The county says its transfer stations take TVs, computers, laptops and computer monitors free. Washington's E-Cycle program covers these items. Other county sites: Usk (Sun and Tue) and Ione (Wed and Sat).",
+        "sources": [
+          "wa_po_solidwaste",
+          "wa_ecy_ecycle"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "Neither the county nor the state pages checked say whether plastic bags are taken. Call the county solid waste office at (509) 447-6458. Call Pend Oreille County Solid Waste at (509) 447-6458.",
+        "sources": [
+          "wa_po_solidwaste"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "Washington's PaintCare program takes house paint, primers, stains and sealers free at drop-off sites; call first. Find sites at https://www.paintcare.org/states/washington/ . No Pend Oreille County drop-off site was confirmed, so check the locator. Oil-based paint is accepted only from households and small businesses. Call Pend Oreille County Solid Waste at (509) 447-6458.",
+          "sources": [
+            "wa_ecy_paint",
+            "wa_paintcare"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "Washington's PaintCare program takes house paint, primers, stains and sealers free at drop-off sites; call first. Find sites at https://www.paintcare.org/states/washington/ . No Pend Oreille County drop-off site was confirmed, so check the locator. Call Pend Oreille County Solid Waste at (509) 447-6458.",
+          "sources": [
+            "wa_ecy_paint",
+            "wa_paintcare"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. Washington's PaintCare program takes house paint, primers, stains and sealers free at drop-off sites; call first. Find sites at https://www.paintcare.org/states/washington/ . No Pend Oreille County drop-off site was confirmed, so check the locator. Oil-based paint is accepted only from households and small businesses. Washington's PaintCare program takes house paint, primers, stains and sealers free at drop-off sites; call first. Find sites at https://www.paintcare.org/states/washington/ . No Pend Oreille County drop-off site was confirmed, so check the locator. Call Pend Oreille County Solid Waste at (509) 447-6458.",
+          "sources": [
+            "wa_ecy_paint",
+            "wa_paintcare"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "The sources checked do not say whether alkaline batteries may go in the trash. Call 1-800-RECYCLE (1-800-732-9253). Call Pend Oreille County Solid Waste at (509) 447-6458.",
+          "sources": [
+            "wa_1800recycle"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "Washington's battery program will start collecting portable batteries on July 1, 2027. Until then, call 1-800-RECYCLE (1-800-732-9253) to find a place. Call Pend Oreille County Solid Waste at (509) 447-6458.",
+          "sources": [
+            "wa_ecy_battery",
+            "wa_1800recycle"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "The county page does not list car batteries. Ask at (509) 447-6458 or use 1-800-RECYCLE (1-800-732-9253). Call Pend Oreille County Solid Waste at (509) 447-6458.",
+          "sources": [
+            "wa_po_solidwaste",
+            "wa_1800recycle"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. The sources checked do not say whether alkaline batteries may go in the trash. Call 1-800-RECYCLE (1-800-732-9253). Washington's battery program will start collecting portable batteries on July 1, 2027. Until then, call 1-800-RECYCLE (1-800-732-9253) to find a place. The county page does not list car batteries. Ask at (509) 447-6458 or use 1-800-RECYCLE (1-800-732-9253). Call Pend Oreille County Solid Waste at (509) 447-6458.",
+          "sources": [
+            "wa_1800recycle",
+            "wa_ecy_battery",
+            "wa_po_solidwaste"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "The county page does not list used motor oil. Ask at (509) 447-6458 or use 1-800-RECYCLE (1-800-732-9253). Call Pend Oreille County Solid Waste at (509) 447-6458.",
+        "sources": [
+          "wa_po_solidwaste",
+          "wa_1800recycle"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "Ecology lists household hazardous waste at the South County Transfer Station (Newport), and says it does not take waste from businesses. Ecology gives no address or hours, and the county page lists none, so call (509) 447-6458 before you go. Call Pend Oreille County Solid Waste at (509) 447-6458.",
+        "sources": [
+          "wa_ecy_hhw"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The county page does not list clothing or textiles. Call (509) 447-6458 before you go. Call Pend Oreille County Solid Waste at (509) 447-6458.",
+        "sources": [
+          "wa_po_solidwaste"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "The county page does not list yard waste. Call (509) 447-6458 to ask. Call Pend Oreille County Solid Waste at (509) 447-6458.",
+        "sources": [
+          "wa_po_solidwaste"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "wa_po_solidwaste"
+        ],
+        "why": "OneTrip couldn't confirm Newport area's curbside pickup for paper and cardboard. Call Pend Oreille County Solid Waste at (509) 447-6458."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The sources checked do not cover empty spray cans. Call (509) 447-6458. Call Pend Oreille County Solid Waste at (509) 447-6458.",
+          "sources": [
+            "wa_po_solidwaste"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "PaintCare does not take spray cans. Ecology says the county takes household hazardous waste in Newport; call (509) 447-6458 to confirm spray paint. Call Pend Oreille County Solid Waste at (509) 447-6458.",
+          "sources": [
+            "wa_ecy_paint",
+            "wa_ecy_hhw"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "Call (509) 447-6458 to ask how to dispose of non-empty spray cans. Ecology lists a household hazardous waste site in Newport. Call Pend Oreille County Solid Waste at (509) 447-6458.",
+          "sources": [
+            "wa_ecy_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. PaintCare does not take spray cans. Ecology says the county takes household hazardous waste in Newport; call (509) 447-6458 to confirm spray paint. Call (509) 447-6458 to ask how to dispose of non-empty spray cans. Ecology lists a household hazardous waste site in Newport. Call Pend Oreille County Solid Waste at (509) 447-6458.",
+          "sources": [
+            "wa_ecy_paint",
+            "wa_ecy_hhw"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Newport area's policy for bottles and cans, so it won't guess. Call Pend Oreille County Solid Waste at (509) 447-6458.",
+        "sources": [
+          "wa_1800recycle"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Newport area's policy for fluorescent tubes, so it won't guess. Call Pend Oreille County Solid Waste at (509) 447-6458.",
+          "sources": [
+            "wa_1800recycle"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Newport area's policy for CFLs, so it won't guess. Call Pend Oreille County Solid Waste at (509) 447-6458.",
+          "sources": [
+            "wa_1800recycle"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Newport area's policy for LED and older-style bulbs, so it won't guess. Call Pend Oreille County Solid Waste at (509) 447-6458.",
+          "sources": [
+            "wa_1800recycle"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Pend Oreille County Solid Waste at (509) 447-6458.",
+          "sources": [
+            "wa_1800recycle"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Newport area's policy for car tires, so it won't guess. Call Pend Oreille County Solid Waste at (509) 447-6458.",
+        "sources": [
+          "wa_1800recycle"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Newport area's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Pend Oreille County Solid Waste at (509) 447-6458.",
+          "sources": [
+            "wa_1800recycle"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Newport area's policy for large appliances, so it won't guess. Call Pend Oreille County Solid Waste at (509) 447-6458.",
+          "sources": [
+            "wa_1800recycle"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Newport area's policy for scrap metal, so it won't guess. Call Pend Oreille County Solid Waste at (509) 447-6458.",
+          "sources": [
+            "wa_1800recycle"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Pend Oreille County Solid Waste at (509) 447-6458.",
+          "sources": [
+            "wa_1800recycle"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Newport area's policy for propane tanks, so it won't guess. Call Pend Oreille County Solid Waste at (509) 447-6458.",
+          "sources": [
+            "wa_1800recycle"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Newport area sends these, so it won't guess. Never put one in the trash or recycling. Call Pend Oreille County Solid Waste at (509) 447-6458.",
+          "sources": [
+            "wa_po_solidwaste"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Pend Oreille County Solid Waste at (509) 447-6458.",
+          "sources": [
+            "wa_1800recycle"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "wa_po_solidwaste"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

@@ -1,0 +1,293 @@
+{
+ "_about": "Shelby County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Shelby County",
+ "state": "IN",
+ "sources": {
+  "in_scrd_home": {
+   "title": "Shelby County Recycling District - home page",
+   "url": "https://www.cleanshelby.org/",
+   "date": "undated web page"
+  },
+  "in_scrd_recycling": {
+   "title": "Shelby County Recycling District - Recycling (drop-off bins)",
+   "url": "https://www.cleanshelby.org/recycling/",
+   "date": "undated web page"
+  },
+  "in_scrd_events": {
+   "title": "Shelby County Recycling District - Events (voucher, Recycle Center hours)",
+   "url": "https://www.cleanshelby.org/events-2/",
+   "date": "undated web page"
+  },
+  "in_scrd_guide": {
+   "title": "Shelby County Recycling District Recycling Guide (A-Z)",
+   "url": "https://www.cleanshelby.org/wp-content/uploads/2026/08/ShelbyCoRecycleGuide2025_Revised-august-6-2026.pdf",
+   "date": "revised 2026-08-06"
+  },
+  "in_scrd_pricing": {
+   "title": "Shelby County Transfer Station 2026 Rates",
+   "url": "https://www.cleanshelby.org/wp-content/uploads/2026/01/Shelby-County-Transfer-Station-Pricing-2026-1.pdf",
+   "date": "effective 2026-01-01"
+  },
+  "in_scrd_contact": {
+   "title": "Shelby County Recycling District - Contact",
+   "url": "https://www.cleanshelby.org/contact/",
+   "date": "undated web page"
+  },
+  "in_idem_hhw": {
+   "title": "IDEM - Household Hazardous Wastes",
+   "url": "https://www.in.gov/idem/health/household-hazardous-wastes/",
+   "date": "undated web page"
+  },
+  "in_idem_swmd": {
+   "title": "IDEM - Solid Waste Management Districts",
+   "url": "https://www.in.gov/idem/recycle/solid-waste-management-districts/",
+   "date": "undated web page"
+  },
+  "in_idem_where": {
+   "title": "IDEM - Where to Recycle",
+   "url": "https://www.in.gov/idem/recycle/where-to-recycle/",
+   "date": "undated web page"
+  }
+ },
+ "facilities": {
+  "in_scrd_rc": {
+   "name": "Shelby County Recycle Center (Shelby County Recycling District)",
+   "address": "1316 N Michigan Rd, Shelbyville, IN 46176",
+   "where": "Same property as the Shelby County Transfer Station.",
+   "phone": "317-392-8904",
+   "sources": [
+    "in_scrd_home",
+    "in_scrd_events",
+    "in_scrd_guide",
+    "in_scrd_contact"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "07:30",
+      "16:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "07:30",
+      "16:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "07:30",
+      "16:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "07:30",
+      "16:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "07:30",
+      "16:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "07:30",
+      "11:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Open Monday to Friday 7:30am-4:00pm and Saturday 7:30am-11:00am, as posted by the district.",
+    "The district posts no holiday closure dates; call 317-392-8904 before a holiday trip.",
+    "Takes household hazardous waste, electronics, batteries, used oil, filters, antifreeze, tires (limit 6), sharps, confidential document shredding, and household recycling."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Open to all residents living within Shelby County."
+   ],
+   "prep": [
+    "Keep chemicals in original containers if you can.",
+    "Do not bring latex paint; let it harden and put it in the trash.",
+    "Tape the terminals of 9-volt batteries.",
+    "Call 317-392-8904 if you are unsure an item is accepted."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "facility",
+   "facility": "in_scrd_rc",
+   "why": "Any Shelby County resident can bring this to the Recycle Center, 1316 N Michigan Rd, Shelbyville. Indiana law bans households from throwing electronics in the trash. The district's guide also lists Goodwill (570 Saraina Rd) and Shares Inc. (832 Elston Dr) for electronics; call them for what they take.",
+   "sources": [
+    "in_scrd_guide"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "The district's recycling bins do not take plastic bags. Its guide says plastic grocery bags can be recycled at Kroger (1601 E Michigan Rd) and Walmart (2500 Progress Pkwy) in Shelbyville; the district gives no store hours, so check with the store.",
+   "sources": [
+    "in_scrd_recycling",
+    "in_scrd_guide"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "The district's guide only lists places to donate used clothing, such as Now Wear This (111 S Harrison St, Shelbyville, 317-398-7970), and says to check each place. It does not say the Recycle Center takes textiles.",
+   "sources": [
+    "in_scrd_guide"
+   ]
+  },
+  "yard_waste": {
+   "route": "facility",
+   "facility": "in_scrd_rc",
+   "why": "The district's guide lists the Recycle Center, 1316 N Michigan Rd, Shelbyville, for leaf disposal, and says to mulch or compost leaves and grass if you can. The Transfer Station on the same property charges a fee for yard waste (2026 rates). Call 317-392-8904 to confirm what to bring.",
+   "sources": [
+    "in_scrd_guide",
+    "in_scrd_pricing"
+   ]
+  },
+  "paint_oil": {
+   "route": "facility",
+   "facility": "in_scrd_rc",
+   "why": "Oil-based paint and stains are household hazardous waste. Any Shelby County resident can bring this to the Recycle Center, 1316 N Michigan Rd, Shelbyville.",
+   "sources": [
+    "in_scrd_guide"
+   ]
+  },
+  "paint_latex": {
+   "route": "home",
+   "facility": null,
+   "why": "The district says latex paint is not hazardous and should not be brought to the Recycle Center. Mix in cat litter, dirt, or sand, let it harden with the lid off, then put it in the trash.",
+   "sources": [
+    "in_scrd_guide"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "facility",
+   "facility": "in_scrd_rc",
+   "why": "The guide lists the Recycle Center for AA, AAA, C, D and 9-volt alkaline batteries; tape the 9-volt terminals. The 24-hour community bins do not take batteries.",
+   "sources": [
+    "in_scrd_guide"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "facility",
+   "facility": "in_scrd_rc",
+   "why": "Rechargeable batteries are hazardous waste. Any Shelby County resident can bring this to the Recycle Center, 1316 N Michigan Rd, Shelbyville. The guide also lists Shelbyville Auto Parts & Metal Recycling, 1045 N Michigan Rd (317-392-2234).",
+   "sources": [
+    "in_scrd_guide"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "facility",
+   "facility": "in_scrd_rc",
+   "why": "Vehicle batteries are taken at the Recycle Center. Indiana also requires dealers to take an old battery back when you buy a new one, and bars lead acid batteries from landfills. The guide lists AutoZone (327 E Broadway) and O'Reilly (245 E Broadway) too.",
+   "sources": [
+    "in_scrd_guide",
+    "in_idem_hhw"
+   ]
+  },
+  "motor_oil": {
+   "route": "facility",
+   "facility": "in_scrd_rc",
+   "why": "Used motor oil, oil filters and antifreeze are taken at the Recycle Center. The guide also lists AutoZone (327 E Broadway St) and O'Reilly (245 E Broadway St) in Shelbyville for used motor oil.",
+   "sources": [
+    "in_scrd_guide",
+    "in_scrd_events"
+   ]
+  },
+  "household_chemicals": {
+   "route": "facility",
+   "facility": "in_scrd_rc",
+   "why": "Cleaners, solvents, pesticides, pool chemicals, automotive fluids and similar products are household hazardous waste. Any Shelby County resident can bring this to the Recycle Center, 1316 N Michigan Rd, Shelbyville.",
+   "sources": [
+    "in_scrd_guide",
+    "in_scrd_home"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "facility",
+   "facility": "in_scrd_rc",
+   "why": "The guide says aerosol cans, empty or not, should be taken to the Recycle Center, not put in the trash or bins. Call 317-392-8904 if you are unsure.",
+   "sources": [
+    "in_scrd_guide"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "facility",
+   "facility": "in_scrd_rc",
+   "why": "The guide says aerosol cans that contain paint need proper disposal as household hazardous waste. Any Shelby County resident can bring this to the Recycle Center, 1316 N Michigan Rd, Shelbyville.",
+   "sources": [
+    "in_scrd_guide"
+   ]
+  },
+  "aerosol_other": {
+   "route": "facility",
+   "facility": "in_scrd_rc",
+   "why": "The guide says aerosol cans that contain cleaning agents need proper disposal as household hazardous waste. Any Shelby County resident can bring this to the Recycle Center, 1316 N Michigan Rd, Shelbyville. For other kinds of spray, call 317-392-8904.",
+   "sources": [
+    "in_scrd_guide"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "verify",
+   "facility": null,
+   "why": "Shelbyville city residents get curbside recycling (Street Department 317-392-5169). Elsewhere in the county, curbside depends on your trash hauler. Anyone can use the free 24-hour bins for flat cardboard, paper and junk mail at Boggstown Community Park, Fairland Town Hall, Southwestern High School (Marietta), Waldron, and Blue River Vocational School or the Transfer Station in Shelbyville.",
+   "sources": [
+    "in_scrd_recycling",
+    "in_scrd_guide"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "No 2027 event dates",
+   "detail": "The district's Events page posts no household hazardous waste or shred events, only a cleanup voucher program (call 317-392-8904). Hazardous waste is taken during regular Recycle Center hours.",
+   "source": "in_scrd_events"
+  },
+  {
+   "topic": "Holiday closures",
+   "detail": "The district posts no list of closure dates. Call before a trip near a holiday.",
+   "source": "in_scrd_events"
+  },
+  {
+   "topic": "Indiana electronics ban",
+   "detail": "Since 2011 Indiana households may not throw electronics in the trash; they must be recycled.",
+   "source": "in_scrd_guide"
+  },
+  {
+   "topic": "Tire limit",
+   "detail": "The Recycle Center takes car and truck tires, limit of 6.",
+   "source": "in_scrd_guide"
+  },
+  {
+   "topic": "Transfer station fees",
+   "detail": "The Shelby County Transfer Station (same property) charges for trash and yard waste and takes credit cards only.",
+   "source": "in_scrd_pricing"
+  },
+  {
+   "topic": "Retail drop-offs",
+   "detail": "Used oil, lead acid batteries and plastic bags are also taken by retail stores named in the guide; the district gives no hours for them.",
+   "source": "in_scrd_guide"
+  }
+ ],
+ "contact": {
+  "name": "Shelby County Recycling District",
+  "phone": "317-392-8904",
+  "url": "https://www.cleanshelby.org/"
+ },
+ "directory": {
+  "title": "Solid Waste Management Districts (find your county's district)",
+  "url": "https://www.in.gov/idem/recycle/solid-waste-management-districts/",
+  "agency": "Indiana Department of Environmental Management"
+ },
+ "unverified": "Not checked: exact street addresses and hours of the five community recycling bin sites, the retail stores named in the guide, and whether the Recycle Center accepts yard waste in bulk (guide lists it under Leaves without detail). The district is a single-county district; no statewide paint program found (Indiana has none in IDEM pages checked). Holiday closure dates and 2027 events were not posted. The district's Holiday Recycling page is blank, so no closure dates are posted.",
+ "layer_only": true
+}

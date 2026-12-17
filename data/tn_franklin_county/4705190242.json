@@ -1,0 +1,481 @@
+{
+  "region": "District 2 area, Franklin County, TN",
+  "town": {
+    "name": "District 2 area",
+    "county": "Franklin County, TN",
+    "geoid": "4705190242",
+    "area": true
+  },
+  "fallback_contact": "Check https://franklincotn.us/solidwaste.html, call Franklin County Solid Waste Management at (931) 967-1139.",
+  "sources": {
+    "tn_franklin_sw": {
+      "title": "Franklin County TN Solid Waste page",
+      "url": "https://franklincotn.us/solidwaste.html",
+      "last_checked": "2026-12-15"
+    },
+    "tn_franklin_recycle": {
+      "title": "Franklin County Solid Waste: What We Recycle",
+      "url": "https://franklincotn.us/assets/pdfs/what_we_recycle.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "tn_franklin_cc": {
+      "title": "Franklin County Convenience Center Locations & Hours",
+      "url": "https://franklincotn.us/assets/pdfs/all_convenience_centers2.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "tn_franklin_holiday": {
+      "title": "Franklin County 2026 Holiday Schedule (solid waste)",
+      "url": "https://franklincotn.us/assets/pdfs/holiday_schedule.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "tn_tdec_materials": {
+      "title": "TDEC Materials Management (not readable: site returned 403 to automated requests on re-check)",
+      "url": "https://www.tn.gov/environment/program-areas/solid-waste/materials-management.html",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "Seasonal hours",
+      "detail": "The 15 convenience centers have winter hours and spring-summer hours that switch with daylight saving time, so they are listed in schedule notes, not as all-year hours. Joyce Lane has one set of hours.",
+      "source": "tn_franklin_cc"
+    },
+    {
+      "topic": "No hazardous waste event date",
+      "detail": "The county holds one household hazardous waste event a year at Joyce Lane (chemicals, oil-based paint, batteries, electronics, fluorescent bulbs, mercury thermostats). No date is posted. Call (931) 967-1139.",
+      "source": "tn_franklin_sw"
+    },
+    {
+      "topic": "Commercial and bulky waste",
+      "detail": "No commercial waste at the county sites. Commercial waste, construction waste, treated wood and house clean-outs go to the Republic Transfer Station, 9577 Tullahoma Hwy, Estill Springs, TN 37330. It is not listed as a facility here.",
+      "source": "tn_franklin_recycle"
+    },
+    {
+      "topic": "Holiday closures",
+      "detail": "All county sites are closed Dec 24 and 25, 2026 and Dec 31, 2026 and Jan 1, 2027. The holiday PDF is the 2026 schedule and ends at Jan 2, 2027. No later 2027 dates are posted.",
+      "source": "tn_franklin_holiday"
+    },
+    {
+      "topic": "State pages blocked",
+      "detail": "TDEC pages on tn.gov returned 403 to automated requests, so state law, statewide programs and the state hazardous waste schedule could not be read.",
+      "source": "tn_tdec_materials"
+    },
+    {
+      "topic": "Furniture",
+      "detail": "The county says county residents who buy a new sofa, chair or mattress may drop the old one at Joyce Lane or the Republic Transfer Station.",
+      "source": "tn_franklin_recycle"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Franklin County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "tn_franklin_sw"
+    }
+  ],
+  "facilities": {
+    "joyce_lane": {
+      "name": "Franklin County Solid Waste Management (Joyce Lane)",
+      "address": "419 Joyce Lane, Winchester, TN 37398",
+      "where": "County solid waste office and recycling center on Joyce Lane.",
+      "regular_hours": {
+        "Mon": [
+          [
+            "08:00",
+            "16:25"
+          ]
+        ],
+        "Tue": [
+          [
+            "08:00",
+            "16:25"
+          ]
+        ],
+        "Wed": [
+          [
+            "08:00",
+            "16:25"
+          ]
+        ],
+        "Thu": [
+          [
+            "08:00",
+            "16:25"
+          ]
+        ],
+        "Fri": [
+          [
+            "08:00",
+            "16:25"
+          ]
+        ],
+        "Sat": [
+          [
+            "08:00",
+            "12:00"
+          ]
+        ]
+      },
+      "phone": "(931) 967-1139",
+      "sources": [
+        "tn_franklin_sw",
+        "tn_franklin_recycle",
+        "tn_franklin_holiday"
+      ],
+      "schedule_notes": [
+        "The county page lists these hours under the heading Center Trash Disposal, just under the 419 Joyce Lane address. It does not name the site outright.",
+        "The state mobile list shows a Joyce Lane Recycle Center at 487 Joyce Lane. The county page says 419. Use the county address and call (931) 967-1139 if unsure.",
+        "County holiday schedule: closed Dec 24 and 25, 2026, and Dec 31, 2026 and Jan 1, 2027. Open Saturday Dec 26 and Saturday Jan 2, 2027."
+      ],
+      "closures": [
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-31",
+        "2027-01-01"
+      ],
+      "closures_checked": true,
+      "eligibility_known": false,
+      "eligibility": [
+        "The county page lists these items for drop off but states no residency rule or fee for them. It says no commercial waste is accepted. The page says county residents may drop off an old sofa, chair or mattress here when buying a new one."
+      ],
+      "prep": [
+        "Rinse bottles, jugs and food cans.",
+        "Used oil must be oil only. No gas, water or antifreeze mixed in.",
+        "No commercial waste."
+      ]
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "facility",
+        "facility": "joyce_lane",
+        "why": "The county takes computers, monitors, televisions and other electronics at Joyce Lane only, not at the convenience centers. The county page does not say whether Tennessee bans electronics from the trash.",
+        "sources": [
+          "tn_franklin_sw",
+          "tn_franklin_recycle"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "facility",
+        "facility": "joyce_lane",
+        "why": "The county takes computers, monitors, televisions and other electronics at Joyce Lane only, not at the convenience centers. The county page does not say whether Tennessee bans electronics from the trash.",
+        "sources": [
+          "tn_franklin_sw",
+          "tn_franklin_recycle"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The county's recycling list says no plastic bags, and no packaging wrap, at its centers. The county page does not name another place for them. Call Franklin County Solid Waste Management at (931) 967-1139.",
+        "sources": [
+          "tn_franklin_sw",
+          "tn_franklin_recycle"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "The county holds a household hazardous waste event once a year at Joyce Lane that takes oil-based paint. No date is posted, so call (931) 967-1139 for the next one. Call Franklin County Solid Waste Management at (931) 967-1139.",
+          "sources": [
+            "tn_franklin_sw",
+            "tn_franklin_recycle"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "home",
+          "why": "No trip needed: the county says to donate usable latex paint. Dry out old latex paint with kitty litter or sand, then put it in your regular garbage.",
+          "sources": [
+            "tn_franklin_sw",
+            "tn_franklin_recycle"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. The county holds a household hazardous waste event once a year at Joyce Lane that takes oil-based paint. No date is posted, so call (931) 967-1139 for the next one. No trip needed: the county says to donate usable latex paint. Dry out old latex paint with kitty litter or sand, then put it in your regular garbage. Call Franklin County Solid Waste Management at (931) 967-1139.",
+          "sources": [
+            "tn_franklin_sw",
+            "tn_franklin_recycle"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "The county page does not name alkaline batteries. It lists batteries for the yearly hazardous waste event at Joyce Lane, with no date posted. Call (931) 967-1139. Call Franklin County Solid Waste Management at (931) 967-1139.",
+          "sources": [
+            "tn_franklin_sw",
+            "tn_franklin_recycle"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "facility",
+          "facility": "joyce_lane",
+          "why": "The county lists rechargeable batteries for drop off at Joyce Lane only. It does not say whether lithium or button batteries are included, so ask when you call (931) 967-1139.",
+          "sources": [
+            "tn_franklin_sw",
+            "tn_franklin_recycle"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "Franklin County's solid waste page does not list this. Call the county solid waste office at (931) 967-1139. Call Franklin County Solid Waste Management at (931) 967-1139.",
+          "sources": [
+            "tn_franklin_sw",
+            "tn_franklin_recycle"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. The county page does not name alkaline batteries. It lists batteries for the yearly hazardous waste event at Joyce Lane, with no date posted. Call (931) 967-1139. The county lists rechargeable batteries for drop off at Joyce Lane only. It does not say whether lithium or button batteries are included, so ask when you call (931) 967-1139. Franklin County's solid waste page does not list this. Call the county solid waste office at (931) 967-1139. Call Franklin County Solid Waste Management at (931) 967-1139.",
+          "sources": [
+            "tn_franklin_sw",
+            "tn_franklin_recycle"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "facility",
+        "facility": "joyce_lane",
+        "why": "The county takes used motor oil at Joyce Lane and at these convenience centers: Alto, Capitol Hill, Center Grove, Cowan, Estill Springs, Lexie Crossroads, Old Salem, Sewanee and Winchester Springs. Oil must be oil only, with no gas, water or antifreeze. Joyce Lane has all-year hours; the centers have seasonal hours.",
+        "sources": [
+          "tn_franklin_sw",
+          "tn_franklin_recycle",
+          "tn_franklin_cc"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "Household and garden chemicals are taken at the county's yearly hazardous waste event at Joyce Lane. No date is posted. Call (931) 967-1139. Call Franklin County Solid Waste Management at (931) 967-1139.",
+        "sources": [
+          "tn_franklin_sw",
+          "tn_franklin_recycle"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The county page does not list clothes or textiles. Call (931) 967-1139 to ask. Call Franklin County Solid Waste Management at (931) 967-1139.",
+        "sources": [
+          "tn_franklin_sw",
+          "tn_franklin_recycle"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "The county's solid waste page does not list yard waste. Call (931) 967-1139 to ask. Call Franklin County Solid Waste Management at (931) 967-1139.",
+        "sources": [
+          "tn_franklin_sw",
+          "tn_franklin_recycle"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "tn_franklin_sw",
+          "tn_franklin_recycle",
+          "tn_franklin_cc"
+        ],
+        "why": "OneTrip couldn't confirm District 2 area's curbside pickup for paper and cardboard. Call Franklin County Solid Waste Management at (931) 967-1139."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "Franklin County's solid waste page does not list this. Call the county solid waste office at (931) 967-1139. Call Franklin County Solid Waste Management at (931) 967-1139.",
+          "sources": [
+            "tn_franklin_sw",
+            "tn_franklin_recycle"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "The county page does not name spray paint. The yearly hazardous waste event at Joyce Lane takes household chemicals and oil-based paint, with no date posted. Call (931) 967-1139. Call Franklin County Solid Waste Management at (931) 967-1139.",
+          "sources": [
+            "tn_franklin_sw",
+            "tn_franklin_recycle"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "Franklin County's solid waste page does not list this. Call the county solid waste office at (931) 967-1139. Call Franklin County Solid Waste Management at (931) 967-1139.",
+          "sources": [
+            "tn_franklin_sw",
+            "tn_franklin_recycle"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. The county page does not name spray paint. The yearly hazardous waste event at Joyce Lane takes household chemicals and oil-based paint, with no date posted. Call (931) 967-1139. Franklin County's solid waste page does not list this. Call the county solid waste office at (931) 967-1139. Call Franklin County Solid Waste Management at (931) 967-1139.",
+          "sources": [
+            "tn_franklin_sw",
+            "tn_franklin_recycle"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find District 2 area's policy for bottles and cans, so it won't guess. Call Franklin County Solid Waste Management at (931) 967-1139.",
+        "sources": [
+          "tn_tdec_materials"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 2 area's policy for fluorescent tubes, so it won't guess. Call Franklin County Solid Waste Management at (931) 967-1139.",
+          "sources": [
+            "tn_tdec_materials"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 2 area's policy for CFLs, so it won't guess. Call Franklin County Solid Waste Management at (931) 967-1139.",
+          "sources": [
+            "tn_tdec_materials"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 2 area's policy for LED and older-style bulbs, so it won't guess. Call Franklin County Solid Waste Management at (931) 967-1139.",
+          "sources": [
+            "tn_tdec_materials"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Franklin County Solid Waste Management at (931) 967-1139.",
+          "sources": [
+            "tn_tdec_materials"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find District 2 area's policy for car tires, so it won't guess. Call Franklin County Solid Waste Management at (931) 967-1139.",
+        "sources": [
+          "tn_tdec_materials"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 2 area's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Franklin County Solid Waste Management at (931) 967-1139.",
+          "sources": [
+            "tn_tdec_materials"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 2 area's policy for large appliances, so it won't guess. Call Franklin County Solid Waste Management at (931) 967-1139.",
+          "sources": [
+            "tn_tdec_materials"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 2 area's policy for scrap metal, so it won't guess. Call Franklin County Solid Waste Management at (931) 967-1139.",
+          "sources": [
+            "tn_tdec_materials"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Franklin County Solid Waste Management at (931) 967-1139.",
+          "sources": [
+            "tn_tdec_materials"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 2 area's policy for propane tanks, so it won't guess. Call Franklin County Solid Waste Management at (931) 967-1139.",
+          "sources": [
+            "tn_tdec_materials"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where District 2 area sends these, so it won't guess. Never put one in the trash or recycling. Call Franklin County Solid Waste Management at (931) 967-1139.",
+          "sources": [
+            "tn_franklin_sw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Franklin County Solid Waste Management at (931) 967-1139.",
+          "sources": [
+            "tn_tdec_materials"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "tn_franklin_sw"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

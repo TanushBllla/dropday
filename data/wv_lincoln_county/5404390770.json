@@ -1,0 +1,382 @@
+{
+  "region": "District 1 area, Lincoln County, WV",
+  "town": {
+    "name": "District 1 area",
+    "county": "Lincoln County, WV",
+    "geoid": "5404390770",
+    "area": true
+  },
+  "fallback_contact": "Check https://dep.wv.gov/environmental-advocate/reap/recycling/Pages/default.aspx, call WV DEP Recycling Assistance and Education Program (REAP) at 1-800-322-5530.",
+  "sources": {
+    "wv_swmb_swa": {
+      "title": "WV Solid Waste Management Board: Solid Waste Authority contacts (Lincoln County SWA)",
+      "url": "https://swmb.wv.gov/swa-contacts",
+      "last_checked": "2026-12-15"
+    },
+    "wv_dep_directory": {
+      "title": "WV DEP Materials Recycling Directory (Lincoln County community programs; CED takeback; recycling tips)",
+      "url": "https://dep.wv.gov/environmental-advocate/reap/recycling/Documents/WV%20Recycling%20Directory.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "wv_dep_reap": {
+      "title": "WV DEP REAP: Recycling and Waste Reduction (Covered Electronic Devices Takeback Program)",
+      "url": "https://dep.wv.gov/environmental-advocate/reap/recycling/Pages/default.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "wv_dep_ced_landfill": {
+      "title": "WV DEP news: Covered Electronic Devices Again Being Accepted at West Virginia Landfills",
+      "url": "https://dep.wv.gov/news/Pages/Covered-Electronic-Devices-Again-Being-Accepted-at-West-Virginia-Landfills.aspx",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No county website",
+      "detail": "Lincoln County Solid Waste Authority has no website listed by the state, only a phone (304-824-3377) and a Facebook page. The county site lincolncountywv.org has no solid waste or recycling page.",
+      "source": "wv_swmb_swa"
+    },
+    {
+      "topic": "Old hours",
+      "detail": "Drop-off hours come from the 2023 state directory, which tells residents to call before delivering. Holiday closures are not listed.",
+      "source": "wv_dep_directory"
+    },
+    {
+      "topic": "Eligibility",
+      "detail": "The directory does not say who may use the drop-off sites. Lincoln County residents are the likely users, but this was not stated.",
+      "source": "wv_dep_directory"
+    },
+    {
+      "topic": "No hazardous waste, paint, or battery site",
+      "detail": "The state pages checked list no household hazardous waste, paint, or battery program for Lincoln County. West Virginia has no statewide paint stewardship program in the pages checked.",
+      "source": "wv_dep_reap"
+    },
+    {
+      "topic": "Electronics",
+      "detail": "State law requires makers of TVs and computer screens to offer takeback recycling. A DEP news release says that under House Bill 4540 these devices may again go to landfills (fees may apply); only Berkeley County still bans them.",
+      "source": "wv_dep_ced_landfill"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Lincoln County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "wv_swmb_swa"
+    }
+  ],
+  "facilities": {},
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "West Virginia law (WV Code 22-15A-25) makes makers of TVs and computer screens offer takeback recycling, and the state lists free brand takeback programs; it also says stores such as Best Buy take most electronics free. Since House Bill 4540, old TVs and monitors may again go to a landfill (fees may apply; only Berkeley County still bans them), and no Lincoln County electronics site is listed, so search your brand on the DEP takeback list or call 1-800-322-5530. Call WV DEP Recycling Assistance and Education Program (REAP) at 1-800-322-5530.",
+        "sources": [
+          "wv_dep_directory",
+          "wv_dep_reap",
+          "wv_dep_ced_landfill"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "West Virginia law (WV Code 22-15A-25) makes makers of TVs and computer screens offer takeback recycling, and the state lists free brand takeback programs; it also says stores such as Best Buy take most electronics free. Since House Bill 4540, old TVs and monitors may again go to a landfill (fees may apply; only Berkeley County still bans them), and no Lincoln County electronics site is listed, so search your brand on the DEP takeback list or call 1-800-322-5530. Call WV DEP Recycling Assistance and Education Program (REAP) at 1-800-322-5530.",
+        "sources": [
+          "wv_dep_directory",
+          "wv_dep_reap",
+          "wv_dep_ced_landfill"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The state recycling guide says plastic bags like Ziploc bags are not accepted by most recycling centers. It does not say where to take store bags in Lincoln County. Ask the Lincoln County Solid Waste Authority at 304-824-3377. Call WV DEP Recycling Assistance and Education Program (REAP) at 1-800-322-5530.",
+        "sources": [
+          "wv_dep_directory"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "The state pages do not say how to dispose of oil-based paint, and no Lincoln County site is listed. Call the Lincoln County Solid Waste Authority at 304-824-3377. Call WV DEP Recycling Assistance and Education Program (REAP) at 1-800-322-5530.",
+          "sources": [
+            "wv_dep_directory"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "The state pages do not say whether dried latex paint can go in the trash, and no Lincoln County paint site is listed. Call the Lincoln County Solid Waste Authority at 304-824-3377. Call WV DEP Recycling Assistance and Education Program (REAP) at 1-800-322-5530.",
+          "sources": [
+            "wv_dep_directory"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. The state pages do not say how to dispose of oil-based paint, and no Lincoln County site is listed. Call the Lincoln County Solid Waste Authority at 304-824-3377. The state pages do not say whether dried latex paint can go in the trash, and no Lincoln County paint site is listed. Call the Lincoln County Solid Waste Authority at 304-824-3377. Call WV DEP Recycling Assistance and Education Program (REAP) at 1-800-322-5530.",
+          "sources": [
+            "wv_dep_directory"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "The state pages do not say if alkaline batteries may go in the trash. No Lincoln County battery drop-off is listed. Call WV DEP Recycling Assistance and Education Program (REAP) at 1-800-322-5530.",
+          "sources": [
+            "wv_dep_directory",
+            "wv_dep_reap"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "The state pages link EPA advice on lithium-ion and household batteries but list no Lincoln County drop-off. Call 1-800-322-5530 or the Lincoln County Solid Waste Authority at 304-824-3377. Call WV DEP Recycling Assistance and Education Program (REAP) at 1-800-322-5530.",
+          "sources": [
+            "wv_dep_reap"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "The state pages list no Lincoln County car battery drop-off. Call the Lincoln County Solid Waste Authority at 304-824-3377. Call WV DEP Recycling Assistance and Education Program (REAP) at 1-800-322-5530.",
+          "sources": [
+            "wv_dep_directory"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. The state pages do not say if alkaline batteries may go in the trash. No Lincoln County battery drop-off is listed. The state pages link EPA advice on lithium-ion and household batteries but list no Lincoln County drop-off. Call 1-800-322-5530 or the Lincoln County Solid Waste Authority at 304-824-3377. The state pages list no Lincoln County car battery drop-off. Call the Lincoln County Solid Waste Authority at 304-824-3377. Call WV DEP Recycling Assistance and Education Program (REAP) at 1-800-322-5530.",
+          "sources": [
+            "wv_dep_directory",
+            "wv_dep_reap"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "The state says service centers across West Virginia take used motor oil from do-it-yourselfers at no cost in sealed containers. It names none in Lincoln County. Call a local service center first. Call WV DEP Recycling Assistance and Education Program (REAP) at 1-800-322-5530.",
+        "sources": [
+          "wv_dep_directory"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "The state pages do not describe a household hazardous waste program or any Lincoln County site. Call the Lincoln County Solid Waste Authority at 304-824-3377. Call WV DEP Recycling Assistance and Education Program (REAP) at 1-800-322-5530.",
+        "sources": [
+          "wv_dep_directory"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The state says to bundle clean, dry clothes and textiles for thrift shops such as Goodwill or The Salvation Army. It lists no Lincoln County textile site. Call WV DEP Recycling Assistance and Education Program (REAP) at 1-800-322-5530.",
+        "sources": [
+          "wv_dep_directory"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "home",
+        "why": "No trip needed: the state says you can compost grass clippings and leaves at home. It lists no Lincoln County yard waste drop-off.",
+        "sources": [
+          "wv_dep_directory"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "wv_dep_directory",
+          "wv_swmb_swa"
+        ],
+        "why": "OneTrip couldn't confirm District 1 area's curbside pickup for paper and cardboard. Call WV DEP Recycling Assistance and Education Program (REAP) at 1-800-322-5530."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The state pages do not say how to dispose of empty aerosol cans. Ask the Lincoln County Solid Waste Authority at 304-824-3377. Call WV DEP Recycling Assistance and Education Program (REAP) at 1-800-322-5530.",
+          "sources": [
+            "wv_dep_directory"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "The state pages do not cover spray paint cans that still have contents. Call the Lincoln County Solid Waste Authority at 304-824-3377. Call WV DEP Recycling Assistance and Education Program (REAP) at 1-800-322-5530.",
+          "sources": [
+            "wv_dep_directory"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "The state pages do not cover aerosol cans that still have contents. Call the Lincoln County Solid Waste Authority at 304-824-3377. Call WV DEP Recycling Assistance and Education Program (REAP) at 1-800-322-5530.",
+          "sources": [
+            "wv_dep_directory"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. The state pages do not cover spray paint cans that still have contents. Call the Lincoln County Solid Waste Authority at 304-824-3377. The state pages do not cover aerosol cans that still have contents. Call the Lincoln County Solid Waste Authority at 304-824-3377. Call WV DEP Recycling Assistance and Education Program (REAP) at 1-800-322-5530.",
+          "sources": [
+            "wv_dep_directory"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find District 1 area's policy for bottles and cans, so it won't guess. Call WV DEP Recycling Assistance and Education Program (REAP) at 1-800-322-5530.",
+        "sources": [
+          "wv_dep_reap"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 1 area's policy for fluorescent tubes, so it won't guess. Call WV DEP Recycling Assistance and Education Program (REAP) at 1-800-322-5530.",
+          "sources": [
+            "wv_dep_reap"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 1 area's policy for CFLs, so it won't guess. Call WV DEP Recycling Assistance and Education Program (REAP) at 1-800-322-5530.",
+          "sources": [
+            "wv_dep_reap"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 1 area's policy for LED and older-style bulbs, so it won't guess. Call WV DEP Recycling Assistance and Education Program (REAP) at 1-800-322-5530.",
+          "sources": [
+            "wv_dep_reap"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call WV DEP Recycling Assistance and Education Program (REAP) at 1-800-322-5530.",
+          "sources": [
+            "wv_dep_reap"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find District 1 area's policy for car tires, so it won't guess. Call WV DEP Recycling Assistance and Education Program (REAP) at 1-800-322-5530.",
+        "sources": [
+          "wv_dep_reap"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 1 area's policy for fridges, freezers and other cooling appliances, so it won't guess. Call WV DEP Recycling Assistance and Education Program (REAP) at 1-800-322-5530.",
+          "sources": [
+            "wv_dep_reap"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 1 area's policy for large appliances, so it won't guess. Call WV DEP Recycling Assistance and Education Program (REAP) at 1-800-322-5530.",
+          "sources": [
+            "wv_dep_reap"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 1 area's policy for scrap metal, so it won't guess. Call WV DEP Recycling Assistance and Education Program (REAP) at 1-800-322-5530.",
+          "sources": [
+            "wv_dep_reap"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call WV DEP Recycling Assistance and Education Program (REAP) at 1-800-322-5530.",
+          "sources": [
+            "wv_dep_reap"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 1 area's policy for propane tanks, so it won't guess. Call WV DEP Recycling Assistance and Education Program (REAP) at 1-800-322-5530.",
+          "sources": [
+            "wv_dep_reap"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where District 1 area sends these, so it won't guess. Never put one in the trash or recycling. Call WV DEP Recycling Assistance and Education Program (REAP) at 1-800-322-5530.",
+          "sources": [
+            "wv_swmb_swa"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call WV DEP Recycling Assistance and Education Program (REAP) at 1-800-322-5530.",
+          "sources": [
+            "wv_dep_reap"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "wv_swmb_swa"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

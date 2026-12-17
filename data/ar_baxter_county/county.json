@@ -1,0 +1,244 @@
+{
+ "_about": "Baxter County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Baxter County",
+ "state": "AR",
+ "sources": {
+  "ar_baxter_roadbridge": {
+   "title": "Baxter County Road & Bridge Department (Recycling & Hazardous Waste Center section)",
+   "url": "https://www.baxtercountyar.gov/roadandbridge.php",
+   "date": "undated web page (fetched 2026-12-16)"
+  },
+  "ar_adeq_hhw": {
+   "title": "ADEQ Household Hazardous Waste Collection Centers",
+   "url": "https://www.adeq.state.ar.us/poa/recycling/hazwaste.aspx",
+   "date": "undated web page (fetched 2026-12-16)"
+  },
+  "ar_adeq_ewaste_law": {
+   "title": "ADEQ Electronics Reuse and Recycling",
+   "url": "https://www.adeq.state.ar.us/poa/recycling/electronics.aspx",
+   "date": "undated web page (fetched 2026-12-16)"
+  },
+  "ar_adeq_ewaste_db": {
+   "title": "ADEQ E-waste Collection Center search (Baxter County: no records)",
+   "url": "https://www.adeq.state.ar.us/poa/recycling/ewaste.aspx?D_County=Baxter",
+   "date": "data current as of 2026-12-16"
+  },
+  "ar_adeq_rswmd": {
+   "title": "ADEQ Regional Solid Waste Management Districts",
+   "url": "https://www.adeq.state.ar.us/sw/programs/rswmd.aspx",
+   "date": "undated web page (fetched 2026-12-16)"
+  },
+  "ar_adeq_recycling": {
+   "title": "ADEQ Recycling Information",
+   "url": "https://www.adeq.state.ar.us/poa/recycling/",
+   "date": "undated web page (fetched 2026-12-16)"
+  },
+  "ar_baxter_holidays": {
+   "title": "Baxter County 2026 Holiday Schedule (county offices)",
+   "url": "https://www.baxtercountyar.gov/transparency/personnel_documents/County_Holidays.pdf",
+   "date": "2026"
+  }
+ },
+ "facilities": {
+  "ar_baxter_recycling_hw_center": {
+   "name": "Baxter County Recycling & Hazardous Waste Center (Road & Bridge Department)",
+   "address": "2017 Hwy 5 South, Mountain Home, AR 72653",
+   "where": "Baxter County Road & Bridge Department grounds on Highway 5 South (Recycling & Hazardous Waste Center)",
+   "phone": "870-425-3695",
+   "sources": [
+    "ar_baxter_roadbridge",
+    "ar_adeq_hhw"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "08:00",
+      "12:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Open Mondays only, 8:00 a.m. to noon, per the county page.",
+    "The county page and ADEQ list no holiday closures for this center. County offices' 2026 holiday list does not mention it, so call before going near a holiday.",
+    "The 870-425-3695 number is the Road & Bridge Department office at the same address; the page lists no separate number for the center."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "For Baxter County residents only."
+   ],
+   "prep": [
+    "Do not mix chemicals.",
+    "No glass containers.",
+    "Keep products in original, labeled containers.",
+    "Limit per household per year: 5 gallons of oil-based paint.",
+    "Motor oil: 5 gallon limit per day."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "verify",
+   "facility": null,
+   "why": "Arkansas has a law allowing a landfill ban on electronics, but the state says it has not been put in place, so it is not banned from the trash unless a local landfill restricts it. The Baxter County center does not list electronics, and the state list shows no e-waste site in Baxter County. Call the county to ask.",
+   "sources": [
+    "ar_adeq_ewaste_law",
+    "ar_adeq_ewaste_db",
+    "ar_baxter_roadbridge"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "The official pages we found do not say whether plastic bags are taken in Baxter County.",
+   "sources": [
+    "ar_baxter_roadbridge"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "The official pages we found do not say where to take clothing or textiles in Baxter County.",
+   "sources": [
+    "ar_baxter_roadbridge"
+   ]
+  },
+  "yard_waste": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county page does not list a yard waste drop-off. It asks residents to check burn bans with the volunteer fire department before burning leaves or brush, and not to dump leaves in ditches or on roads.",
+   "sources": [
+    "ar_baxter_roadbridge"
+   ]
+  },
+  "paint_oil": {
+   "route": "facility",
+   "facility": "ar_baxter_recycling_hw_center",
+   "why": "The county center lists oil and enamel base paint, stains and finishes. Limit is 5 gallons of oil-based paint per household per year. Keep it in the original labeled container.",
+   "sources": [
+    "ar_baxter_roadbridge",
+    "ar_adeq_hhw"
+   ]
+  },
+  "paint_latex": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county list names oil-based paint only. It does not say latex paint is taken or can go in the trash. Call the center before you go.",
+   "sources": [
+    "ar_baxter_roadbridge",
+    "ar_adeq_hhw"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county list says only 'Batteries' and ADEQ says these centers take household batteries, but neither page says if alkaline batteries may go in the trash. Call the center to ask.",
+   "sources": [
+    "ar_baxter_roadbridge",
+    "ar_adeq_hhw"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "facility",
+   "facility": "ar_baxter_recycling_hw_center",
+   "why": "The county center lists 'Batteries' with no types named. Keep them in a labeled container and call first if they are lithium or damaged.",
+   "sources": [
+    "ar_baxter_roadbridge",
+    "ar_adeq_hhw"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "facility",
+   "facility": "ar_baxter_recycling_hw_center",
+   "why": "The county center lists batteries under automotive products, and ADEQ says these centers take auto and household batteries. Open Mondays 8 a.m. to noon, Baxter County residents only.",
+   "sources": [
+    "ar_baxter_roadbridge",
+    "ar_adeq_hhw"
+   ]
+  },
+  "motor_oil": {
+   "route": "facility",
+   "facility": "ar_baxter_recycling_hw_center",
+   "why": "The county center takes motor oil, with a 5 gallon limit per day. Do not mix chemicals and use original or labeled containers.",
+   "sources": [
+    "ar_baxter_roadbridge",
+    "ar_adeq_hhw"
+   ]
+  },
+  "household_chemicals": {
+   "route": "facility",
+   "facility": "ar_baxter_recycling_hw_center",
+   "why": "The county center takes cleaners, pesticides, solvents, strippers, lawn chemicals and similar products. Baxter County residents only. Do not mix chemicals, no glass containers, keep original labeled containers.",
+   "sources": [
+    "ar_baxter_roadbridge",
+    "ar_adeq_hhw"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "The official pages we found do not say how to dispose of empty aerosol cans.",
+   "sources": [
+    "ar_baxter_roadbridge",
+    "ar_adeq_hhw"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "Spray paint cans are not on the county list. Call the center before you bring them.",
+   "sources": [
+    "ar_baxter_roadbridge",
+    "ar_adeq_hhw"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "Aerosol cans that are not empty are not on the county list. Call the center before you bring them.",
+   "sources": [
+    "ar_baxter_roadbridge",
+    "ar_adeq_hhw"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "verify",
+   "facility": null,
+   "why": "The state and county pages we found do not give curbside paper or cardboard rules for Baxter County. Ask your city or hauler, or the Ozark Mountain Solid Waste District.",
+   "sources": [
+    "ar_adeq_rswmd",
+    "ar_baxter_roadbridge"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "Only one county facility",
+   "detail": "The county Recycling & Hazardous Waste Center is open Monday mornings only. The county page does not list electronics, latex paint, aerosols or curbside recycling.",
+   "source": "ar_baxter_roadbridge"
+  },
+  {
+   "topic": "District website not usable",
+   "detail": "The county links its solid waste district (Ozark Mountain Solid Waste District) at ozarkmountainsolidwaste.com, but that site now shows unrelated gambling spam, so it was not used. Ask the district through ADEQ.",
+   "source": "ar_adeq_rswmd"
+  },
+  {
+   "topic": "No 2027 dates",
+   "detail": "The county page posts no holiday closures or 2027 changes.",
+   "source": "ar_baxter_roadbridge"
+  }
+ ],
+ "contact": {
+  "name": "Arkansas DEQ (Division of Environmental Quality), recycling information",
+  "phone": "501-682-0744",
+  "url": "https://www.adeq.state.ar.us/poa/recycling/"
+ },
+ "directory": {
+  "title": "Regional Solid Waste Management Districts (find your district and local recycling contacts)",
+  "url": "https://www.adeq.state.ar.us/sw/programs/rswmd.aspx",
+  "agency": "Arkansas Division of Environmental Quality (ADEQ)"
+ },
+ "unverified": "Not checked: city (Mountain Home, Cotter, Gassville etc.) recycling drop-offs and the county landfill/transfer station, paint and battery stewardship programs, and the real Ozark Mountain Solid Waste District site (the listed domain is spam). State pages are undated. Search budget ran out, so no extra searches were made.",
+ "layer_only": true
+}

@@ -1,0 +1,457 @@
+{
+  "region": "West Wakulla area, Wakulla County, FL",
+  "town": {
+    "name": "West Wakulla area",
+    "county": "Wakulla County, FL",
+    "geoid": "1212993627",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.mywakulla.com/departments/public_works/index.php, call Wakulla County Public Works at 850-926-7616.",
+  "sources": {
+    "fl_wak_announce": {
+      "title": "Public Announcement: Wakulla County Landfill (county news item)",
+      "url": "https://mywakulla.com/news_detail_T29_R1675.php",
+      "last_checked": "2026-12-15"
+    },
+    "fl_wak_fee": {
+      "title": "Public Notice - Waste Pro Transfer Station Fee Schedule Update (county news item)",
+      "url": "https://mywakulla.com/news_detail_T29_R2028.php",
+      "last_checked": "2026-12-15"
+    },
+    "fl_wak_hhw2019": {
+      "title": "Household Hazardous Waste Day flyer, April 20, 2019",
+      "url": "https://www.mywakulla.com/3%201%20KWCB%20Haz%20Waste%206x10.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "fl_wak_pw": {
+      "title": "Wakulla County Public Works",
+      "url": "https://www.mywakulla.com/departments/public_works/index.php",
+      "last_checked": "2026-12-15"
+    },
+    "fl_dep_hhw": {
+      "title": "Florida DEP Household Hazardous Waste",
+      "url": "https://floridadep.gov/waste/permitting-compliance-assistance/content/household-hazardous-waste",
+      "last_checked": "2026-12-15"
+    },
+    "fl_wak_sw": {
+      "title": "Wakulla County Public Works: Solid Waste & Waste Pro",
+      "url": "https://www.mywakulla.com/departments/public_works/solid_waste.php",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "Hazardous waste",
+      "detail": "Hazardous waste is taken at Amnesty Day events only. Call 850-926-7616 for dates. No 2026 or 2027 dates were found. The only flyer found is from 2019.",
+      "source": "fl_wak_sw"
+    },
+    {
+      "topic": "Curbside recycling ended",
+      "detail": "The county says Waste Pro stopped curbside recycling on Sept 29, 2025. Take recycling to the landfill, free.",
+      "source": "fl_wak_sw"
+    },
+    {
+      "topic": "Conflicting fees",
+      "detail": "The county Solid Waste page says a $5 minimum dump fee. An older county notice says $10. Call before you go.",
+      "source": "fl_wak_sw"
+    },
+    {
+      "topic": "Blocked site",
+      "detail": "Waste Pro's Wakulla page returned a Cloudflare block, so it was not read.",
+      "source": "fl_wak_sw"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Wakulla County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "fl_wak_announce"
+    }
+  ],
+  "facilities": {
+    "wakulla_transfer_station": {
+      "name": "Wakulla County Transfer Station (Lower Bridge Landfill)",
+      "address": "159 Landfill Rd, Crawfordville, FL 32327",
+      "where": "County landfill and transfer station",
+      "regular_hours": {
+        "Mon": [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        "Tue": [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        "Thu": [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        "Fri": [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        "Sat": [
+          [
+            "08:00",
+            "15:00"
+          ]
+        ]
+      },
+      "phone": "850-926-7010",
+      "sources": [
+        "fl_wak_sw",
+        "fl_wak_fee"
+      ],
+      "schedule_notes": [
+        "Hours are from the county's Solid Waste page: Mon, Tue, Thu, Fri 8:00 am to 5:00 pm and Sat 8:00 am to 3:00 pm. Older county notices list fewer days, so these are the newest.",
+        "Fees: the county page says a $5 minimum dump fee for anything that is not metal and $100 per ton. An older, undated county notice says $10 minimum. Recyclables, metal, bulk waste, white goods and oil are free. Yard waste, construction debris and tires cost a fee.",
+        "Credit cards and checks only. No cash.",
+        "Holiday closure dates for the landfill are not listed."
+      ],
+      "closures": [],
+      "closures_checked": false,
+      "eligibility_known": false,
+      "eligibility": [
+        "The county pages do not say who may use the landfill. The county page invites citizens to bring recycling here. Confirm with Waste Pro or Public Works if unsure."
+      ],
+      "prep": [
+        "Call 850-926-7010 to confirm hours and fees.",
+        "Cut cardboard down to 24 by 24 inches.",
+        "Not accepted: hazardous waste, batteries, paint, sludge, hot ashes, household garbage, and fridges or air conditioners that still have freon."
+      ]
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "The current county pages do not list electronics at the landfill. An old undated county announcement said it took TVs and computers free, but the newer pages do not repeat that. Call the landfill at 850-926-7010 or Public Works at 850-926-7616. Florida DEP says every county has a household hazardous waste program. Call Wakulla County Public Works at 850-926-7616.",
+        "sources": [
+          "fl_wak_sw",
+          "fl_wak_announce",
+          "fl_dep_hhw"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "The current county pages do not list electronics at the landfill. An old undated county announcement said it took TVs and computers free, but the newer pages do not repeat that. Call the landfill at 850-926-7010 or Public Works at 850-926-7616. Florida DEP says every county has a household hazardous waste program. Call Wakulla County Public Works at 850-926-7616.",
+        "sources": [
+          "fl_wak_sw",
+          "fl_wak_announce",
+          "fl_dep_hhw"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The county pages do not list this item. Call Wakulla County Public Works at 850-926-7616.",
+        "sources": [
+          "fl_wak_sw"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "The county says the landfill does not take paint. Hazardous waste is taken only at Amnesty Day events. Call 850-926-7616 for dates. No 2026 or 2027 dates were found. Call Wakulla County Public Works at 850-926-7616.",
+          "sources": [
+            "fl_wak_sw",
+            "fl_wak_fee"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "The county says paint is not accepted at the landfill or at curbside. Florida DEP does not say whether dried latex paint may go in the trash. Call 850-926-7616. Call Wakulla County Public Works at 850-926-7616.",
+          "sources": [
+            "fl_wak_sw",
+            "fl_dep_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. The county says the landfill does not take paint. Hazardous waste is taken only at Amnesty Day events. Call 850-926-7616 for dates. No 2026 or 2027 dates were found. The county says paint is not accepted at the landfill or at curbside. Florida DEP does not say whether dried latex paint may go in the trash. Call 850-926-7616. Call Wakulla County Public Works at 850-926-7616.",
+          "sources": [
+            "fl_wak_sw",
+            "fl_wak_fee",
+            "fl_dep_hhw"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "The county says batteries are not accepted at the landfill or at curbside. A 2019 county hazardous waste day took all batteries, but no current event was found. Call 850-926-7616 for dates. Call Wakulla County Public Works at 850-926-7616.",
+          "sources": [
+            "fl_wak_sw",
+            "fl_wak_hhw2019"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "Florida DEP says to use Call2Recycle (call2recycle.org) or call 1-877-2RECYCLE for rechargeable batteries and cell phones. OneTrip can't pick a store for you. Do not put e-cigarettes in trash or recycling. Call Wakulla County Public Works at 850-926-7616.",
+          "sources": [
+            "fl_dep_hhw"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "The county says batteries are not accepted at the landfill or at curbside. Call Wakulla County Public Works at 850-926-7616 about where to take car batteries. Call Wakulla County Public Works at 850-926-7616.",
+          "sources": [
+            "fl_wak_sw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. The county says batteries are not accepted at the landfill or at curbside. A 2019 county hazardous waste day took all batteries, but no current event was found. Call 850-926-7616 for dates. Florida DEP says to use Call2Recycle (call2recycle.org) or call 1-877-2RECYCLE for rechargeable batteries and cell phones. OneTrip can't pick a store for you. Do not put e-cigarettes in trash or recycling. The county says batteries are not accepted at the landfill or at curbside. Call Wakulla County Public Works at 850-926-7616 about where to take car batteries. Call Wakulla County Public Works at 850-926-7616.",
+          "sources": [
+            "fl_wak_sw",
+            "fl_wak_hhw2019",
+            "fl_dep_hhw"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "facility",
+        "facility": "wakulla_transfer_station",
+        "why": "The county's Solid Waste page says oil is accepted at the landfill at no cost. Call 850-926-7010 first.",
+        "sources": [
+          "fl_wak_sw"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "The county says the landfill does not take hazardous waste. It is taken only at Amnesty Day events. Call 850-926-7616 for dates. No 2026 or 2027 dates were found. Call Wakulla County Public Works at 850-926-7616.",
+        "sources": [
+          "fl_wak_sw",
+          "fl_wak_fee"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The county pages do not list this item. Call Wakulla County Public Works at 850-926-7616.",
+        "sources": [
+          "fl_wak_sw"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "facility",
+        "facility": "wakulla_transfer_station",
+        "why": "The county's Solid Waste page says yard waste can be brought to the transfer station (Lower Bridge Landfill) for a fee. It does not take yard waste curbside.",
+        "sources": [
+          "fl_wak_sw"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "fl_wak_sw"
+        ],
+        "why": "OneTrip couldn't confirm West Wakulla area's curbside pickup for paper and cardboard. Call Wakulla County Public Works at 850-926-7616."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The county pages do not list this item. Call Wakulla County Public Works at 850-926-7616.",
+          "sources": [
+            "fl_wak_sw"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "The county says the landfill does not take hazardous waste. A 2019 county hazardous waste day took aerosols. Call 850-926-7616 for the next Amnesty Day. Call Wakulla County Public Works at 850-926-7616.",
+          "sources": [
+            "fl_wak_sw",
+            "fl_wak_hhw2019"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "The county says the landfill does not take hazardous waste. A 2019 county hazardous waste day took aerosols. Call 850-926-7616 for the next Amnesty Day. Call Wakulla County Public Works at 850-926-7616.",
+          "sources": [
+            "fl_wak_sw",
+            "fl_wak_hhw2019"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. The county says the landfill does not take hazardous waste. A 2019 county hazardous waste day took aerosols. Call 850-926-7616 for the next Amnesty Day. Call Wakulla County Public Works at 850-926-7616.",
+          "sources": [
+            "fl_wak_sw",
+            "fl_wak_hhw2019"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find West Wakulla area's policy for bottles and cans, so it won't guess. Call Wakulla County Public Works at 850-926-7616.",
+        "sources": [
+          "fl_dep_hhw"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find West Wakulla area's policy for fluorescent tubes, so it won't guess. Call Wakulla County Public Works at 850-926-7616.",
+          "sources": [
+            "fl_dep_hhw"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find West Wakulla area's policy for CFLs, so it won't guess. Call Wakulla County Public Works at 850-926-7616.",
+          "sources": [
+            "fl_dep_hhw"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find West Wakulla area's policy for LED and older-style bulbs, so it won't guess. Call Wakulla County Public Works at 850-926-7616.",
+          "sources": [
+            "fl_dep_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Wakulla County Public Works at 850-926-7616.",
+          "sources": [
+            "fl_dep_hhw"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find West Wakulla area's policy for car tires, so it won't guess. Call Wakulla County Public Works at 850-926-7616.",
+        "sources": [
+          "fl_dep_hhw"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find West Wakulla area's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Wakulla County Public Works at 850-926-7616.",
+          "sources": [
+            "fl_dep_hhw"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find West Wakulla area's policy for large appliances, so it won't guess. Call Wakulla County Public Works at 850-926-7616.",
+          "sources": [
+            "fl_dep_hhw"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find West Wakulla area's policy for scrap metal, so it won't guess. Call Wakulla County Public Works at 850-926-7616.",
+          "sources": [
+            "fl_dep_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Wakulla County Public Works at 850-926-7616.",
+          "sources": [
+            "fl_dep_hhw"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find West Wakulla area's policy for propane tanks, so it won't guess. Call Wakulla County Public Works at 850-926-7616.",
+          "sources": [
+            "fl_dep_hhw"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where West Wakulla area sends these, so it won't guess. Never put one in the trash or recycling. Call Wakulla County Public Works at 850-926-7616.",
+          "sources": [
+            "fl_wak_announce"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Wakulla County Public Works at 850-926-7616.",
+          "sources": [
+            "fl_dep_hhw"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "fl_wak_announce"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

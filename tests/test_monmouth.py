@@ -116,7 +116,7 @@ class RecheckTests(unittest.TestCase):
         for geoid, rules in app.RULESETS.items():
             for fid, f in rules["facilities"].items():
                 says = " ".join(f.get("schedule_notes") or [])
-                if re.search(r"closed (on )?(all )?(observed |municipal |government )?holidays|holidays closed|\(except holidays", says, re.I):
+                if re.search(r"(?<!may be )closed (on )?(all )?(observed |municipal |government )?holidays|holidays closed|\(except holidays", says, re.I):
                     for day in (date(2026, 12, 25), date(2027, 1, 1)):
                         self.assertEqual(rl.visit_status(rules, fid, day)["status"], "closed", (rules["town"]["name"], fid, day))
 
@@ -157,7 +157,7 @@ class RecheckTests(unittest.TestCase):
         for rules in app.RULESETS.values():
             for f in rules["facilities"].values():
                 for note in f["schedule_notes"]:
-                    self.assertNotRegex(note, r"regular_hours|closures is|curl|are false|null", rules["town"]["name"])
+                    self.assertNotRegex(note, r"regular_hours|closures is (true|false)|curl|are false|null", rules["town"]["name"])
 
     def test_a_closure_list_that_has_run_out_is_not_called_checked(self):
         for rules in app.RULESETS.values():

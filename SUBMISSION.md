@@ -26,8 +26,8 @@ Checked against the official pages on 2026-11-09
 | Criterion | Points | What OneTrip shows | Gap |
 |---|---|---|---|
 | Impact on the waste problem | 35 | Routes items people commonly misplace (plastic bags, electronics, paint, oil, batteries) to verified places. It also keeps unsure or unsupported items out of the plan, and shows "X of Y items placed" next to the stop count | No measured impact yet. Run Part B of [VOLUNTEER-PROTOCOL.md](VOLUNTEER-PROTOCOL.md); the results table below stays blank until then |
-| Technical execution | 25 | A trained text classifier, grouped cross-validation, locked holdouts, a keyword baseline, significance tests, 332 unit tests (model, rules, the five newest item types in every town, several items per photo, visit days, 534 verified towns, a sanity check of every county folder, town lookup, multi-item lines, an app-level regression suite, locked files, the Part B summary, the page's interactions), and a browser check that runs the whole page at phone and desktop widths. v4, v5 and v6 models were tried and held back by a pre-set promotion gate (results/v6_report.md) | OneTrip's own training and test phrases were written by me. Later rounds (v7, v8) were tested on city-written item lists (Toronto, Brisbane) that I labeled, and v3 got 54–58% there. v8 got 95% on Brisbane and shipped, although it missed two pre-set checks narrowly (stated in the write-up). v9 (shipped 2026-12-15) adds five item types and does worse on Brisbane's unchanged rows (88% right, 9 wrong pre-fills against v8's 3). Real phrases from people (Part A) are still needed |
-| Feasibility | 20 | Real facilities and hours, source links with check dates, a warning when the rules get stale, a downloadable checklist, and free local hosting. Each town's rules are one JSON file; adding a town means verifying its facts, not retraining. Unverified NJ towns get the official county directory | 534 of 565 towns verified, in all 21 counties; about 70% of item answers in the 17 newest counties are still "Needs checking" until counties post 2027 dates, and Old Bridge and Sayreville (Middlesex County). Not deployed (on purpose). Say how you would host it, for example on a free Hugging Face Space |
+| Technical execution | 25 | A trained text classifier, grouped cross-validation, locked holdouts, a keyword baseline, significance tests, 347 unit tests (model, rules, the five newest item types in every town, several items per photo, visit days, 534 verified towns, a sanity check of every county folder, town lookup, multi-item lines, an app-level regression suite, locked files, the Part B summary, the page's interactions), and a browser check that runs the whole page at phone and desktop widths. v4, v5 and v6 models were tried and held back by a pre-set promotion gate (results/v6_report.md) | OneTrip's own training and test phrases were written by me. Later rounds (v7, v8) were tested on city-written item lists (Toronto, Brisbane) that I labeled, and v3 got 54–58% there. v8 got 95% on Brisbane and shipped, although it missed two pre-set checks narrowly (stated in the write-up). v9 (shipped 2026-12-15) adds five item types and does worse on Brisbane's unchanged rows (88% right, 9 wrong pre-fills against v8's 3). Real phrases from people (Part A) are still needed |
+| Feasibility | 20 | Real facilities and hours, source links with check dates, a warning when the rules get stale, a downloadable checklist, and free local hosting. Each town's rules are one JSON file; adding a town means verifying its facts, not retraining. Unverified NJ towns get the official county directory | Local plans for 12,143 places in 29 states and statewide guidance in all 50; 534 of 565 NJ towns verified, in all 21 counties; about 70% of item answers in the 17 newest counties are still "Needs checking" until counties post 2027 dates, and Old Bridge and Sayreville (Middlesex County). Not deployed (on purpose). Say how you would host it, for example on a free Hugging Face Space |
 | Presentation and demo clarity | 20 | Demo script rehearsed in both towns on 2026-11-09 and again on 2026-11-11 with the new page: a four-step journey that works on a phone, and a side-by-side "same pile, two towns" comparison. Dated screenshot fallback retaken with the new page on 2026-11-11, plain-English reports | Record the video Dec 15–19 |
 
 There are also **Best ML Usage** and **Best Pitch** prizes in the Theme Track. The measured
@@ -50,6 +50,10 @@ app shows the item count next to the stop count so that's visible. Script: [DEMO
 Dec 15–19 with Sat, Dec 19 as the visit day; on Dec 20, use "Any day" (same counts).
 
 **Coverage, stated plainly:**
+- **All 50 states (added 2026-12-16).** Local plans from town or county official pages for 12,143 of 35,537 towns
+  and county areas in 29 states (Delaware, Rhode Island and South Carolina at 100%; Hawaii, Ohio, Indiana, Vermont
+  and New Jersey at 95–98%; Alabama lowest at 20%). Everywhere else gets statewide guidance: the state's official
+  programs and where to look, with no stop planned. Full table in README.md.
 - **Verified trip planning: 534 of New Jersey's 565 towns.** All 53 Monmouth County towns (the county's two Tinton Falls sites,
   plus town drop-offs where the town lists the item with an address and weekly hours), all 33 Ocean County towns,
   all 24 Sussex County towns, 35 of Burlington County's 40 towns (from each town's official 2026-27 brochure), and,
@@ -85,7 +89,7 @@ turns a messy list into one verified trip. We'll measure success with a timed te
 plan the same trips with the official pages and with OneTrip, and we compare how many pick the
 correct facility and a time both stops are open, and how long it takes.
 
-**What it does.** You enter your New Jersey town or ZIP code (a street address is optional) and type
+**What it does.** You enter your town or ZIP code (any of the 50 states) (a street address is optional) and type
 what you're getting rid of, one item per line, in your own words. If a ZIP covers more than one
 town, or two towns share a name, OneTrip asks which one you mean.
 1. A machine-learning model suggests what each item is.
@@ -109,8 +113,8 @@ town, or two towns share a name, OneTrip asks which one you mean.
 - **Model:** TF-IDF word and character features with logistic regression. It only labels items;
   it never decides where anything goes. Official rules live separately, one JSON file per town,
   with source links and check dates.
-- **Town lookup:** Census 2020 ZIP-to-town files for all 565 NJ towns, plus NJDEP's county
-  directory for the statewide fallback.
+- **Town lookup:** Census 2020 files for all 35,537 towns and county subdivisions in the 50 states and
+  their ZIP codes, plus NJDEP's county directory for New Jersey's fallback.
 - **Training data:** 660 phrases written for the project (219 added on 2026-12-15 for five new item types), plus 1,784 labeled item names from Toronto's public Waste Wizard list. The shipped model is v9 (results/v9_report.md).
 - **How settings were chosen:** grouped cross-validation, so paraphrases never leak across splits.
   It also picked when the app should ask instead of guess.

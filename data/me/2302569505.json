@@ -1,0 +1,467 @@
+{
+  "region": "Solon, Somerset County, ME",
+  "town": {
+    "name": "Solon",
+    "county": "Somerset County, ME",
+    "geoid": "2302569505"
+  },
+  "fallback_contact": "Check https://www.maine.gov/dep/, or ask Solon at 643-2941.",
+  "sources": {
+    "me_paintcare_me": {
+      "title": "PaintCare: Maine paint recycling and drop-off locations",
+      "url": "https://www.paintcare.org/states/maine/",
+      "last_checked": "2026-12-15"
+    },
+    "me_paintcare_products": {
+      "title": "PaintCare: Products We Accept",
+      "url": "https://www.paintcare.org/products/",
+      "last_checked": "2026-12-15"
+    },
+    "me_dep_paint": {
+      "title": "Maine DEP: Paint stewardship (blocked: 403 to us; URL linked from PaintCare Maine page)",
+      "url": "https://www.maine.gov/dep/waste/productstewardship/paint.html",
+      "last_checked": "2026-12-15"
+    },
+    "me_statute_1610": {
+      "title": "38 MRSA 1610 Electronic waste",
+      "url": "https://legislature.maine.gov/statutes/38/title38sec1610.html",
+      "last_checked": "2026-12-15"
+    },
+    "me_statute_1672": {
+      "title": "38 MRSA 1672 Mercury-added lamps",
+      "url": "https://legislature.maine.gov/statutes/38/title38sec1672.html",
+      "last_checked": "2026-12-15"
+    },
+    "me_statute_1663": {
+      "title": "38 MRSA 1663 Mercury-added products disposal ban",
+      "url": "https://legislature.maine.gov/statutes/38/title38sec1663.html",
+      "last_checked": "2026-12-15"
+    },
+    "me_paintcare_locator": {
+      "title": "PaintCare drop-off site locator (Maine sites data)",
+      "url": "https://www.paintcare.org/drop-off-site-locator/",
+      "last_checked": "2026-12-15"
+    },
+    "solon_town": {
+      "title": "Solon: recycling and public works",
+      "url": "https://solon.maine.gov/uploads/fee-schedule-recyclables-list.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "solon_source_1": {
+      "title": "Solon Transfer Station Fees Schedule (revised 03/20/2024) and 2025 Town Report (hours confirmed)",
+      "url": "https://solon.maine.gov/uploads/fee-schedule-recyclables-list.pdf",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "Mercury bulbs",
+      "detail": "Maine law bans knowingly putting mercury-added products in the trash (38 MRSA 1663). Maine's lamp law (38 MRSA 1672) sets up recycling at department-approved collection locations, where households can drop off any number of CFLs or up to 10 other mercury lamps at once. We did not find a list of locations.",
+      "source": "me_statute_1663"
+    },
+    {
+      "topic": "Electronics",
+      "detail": "Maine's e-waste law covers TVs, monitors, flat panel displays and desktop printers. Towns choose whether to take part, so confirm with your transfer station. Households may bring 7 devices at a time.",
+      "source": "me_statute_1610"
+    },
+    {
+      "topic": "No county programs",
+      "detail": "Maine counties do not run waste programs. Each town runs or shares a transfer station, so no single site works for every resident.",
+      "source": "me_paintcare_me"
+    },
+    {
+      "topic": "Unorganized territories",
+      "detail": "Unorganized territories and townships with no town government are left unplanned: no town government.",
+      "source": "me_paintcare_me"
+    },
+    {
+      "topic": "PaintCare locator",
+      "detail": "PaintCare lists about 131 year-round paint drop-off sites in Maine. It is a locator, not one facility. In PaintCare's own list, about 80 sites (mostly stores) take paint from any household or business, and about 47 town transfer stations take paint only from households in the towns they serve. Retail sites say to call ahead for hours and space.",
+      "source": "me_paintcare_locator"
+    },
+    {
+      "topic": "No household hazardous waste dates",
+      "detail": "We could not read Maine DEP's household hazardous waste pages (blocked to us), so OneTrip has no collection dates for 2027. Ask your town.",
+      "source": "me_paintcare_me"
+    }
+  ],
+  "facilities": {
+    "solon_dropoff": {
+      "name": "Solon Transfer Station",
+      "address": "1483 River Road, Solon, ME, ME",
+      "where": "",
+      "regular_hours": {
+        "Wed": [
+          [
+            "10:00",
+            "14:00"
+          ]
+        ],
+        "Sat": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "Sun": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ]
+      },
+      "phone": "643-2941",
+      "sources": [
+        "solon_source_1"
+      ],
+      "schedule_notes": [
+        "Hours as published: HOURS: Wednesday: 10 am – 2 pm, Saturday & Sunday: 8 am – 4 pm",
+        "Town report: closed Easter Sunday."
+      ],
+      "closures": [],
+      "closures_checked": false,
+      "eligibility_known": true,
+      "eligibility": [
+        "Use is limited to residents or landowners of Solon (2025 Town Report).",
+        "A use permit sticker is $5 per vehicle per year (valid Jan 1 - Dec 31); proof of residency or land ownership needed. Stickers from the Clerk's Office or the transfer station attendants.",
+        "Recycling is mandatory; fees apply to tires, furniture, appliances with freon, some bulbs and bulky waste."
+      ],
+      "prep": []
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "facility",
+        "facility": "solon_dropoff",
+        "why": "Solon Transfer Station takes computers or laptops.",
+        "sources": [
+          "solon_source_1"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "facility",
+        "facility": "solon_dropoff",
+        "why": "Solon Transfer Station takes TVs or other electronics.",
+        "sources": [
+          "solon_source_1"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The state pages we could reach do not say where to return plastic bags. Maine has no county waste programs. Each town runs or shares a transfer station, so this depends on your town. Check with your town office or transfer station. Ask Solon at 643-2941. No plastic bags; return them to the retailer.",
+        "sources": [
+          "me_paintcare_me",
+          "solon_town"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "PaintCare takes oil-based house paint, stains and varnish free at about 130 year-round Maine drop-off sites. Stores on the list take paint from any household; town transfer stations on the list take it only from their own towns. Use original labeled cans up to 5 gallons with a secure lid, and call ahead. Ask Solon at 643-2941.",
+          "sources": [
+            "me_paintcare_me",
+            "me_paintcare_products",
+            "me_paintcare_locator"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "PaintCare takes latex and acrylic house paint free at about 130 year-round Maine drop-off sites. Stores on the list take paint from any household; town transfer stations on the list take it only from their own towns. Use original labeled cans up to 5 gallons with a secure lid, no open or leaking cans, and call ahead. Ask Solon at 643-2941.",
+          "sources": [
+            "me_paintcare_me",
+            "me_paintcare_products",
+            "me_paintcare_locator"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. PaintCare takes oil-based house paint, stains and varnish free at about 130 year-round Maine drop-off sites. Stores on the list take paint from any household; town transfer stations on the list take it only from their own towns. Use original labeled cans up to 5 gallons with a secure lid, and call ahead. PaintCare takes latex and acrylic house paint free at about 130 year-round Maine drop-off sites. Stores on the list take paint from any household; town transfer stations on the list take it only from their own towns. Use original labeled cans up to 5 gallons with a secure lid, no open or leaking cans, and call ahead. Ask Solon at 643-2941.",
+          "sources": [
+            "me_paintcare_me",
+            "me_paintcare_products",
+            "me_paintcare_locator"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "The state pages we could reach do not say how to dispose of alkaline batteries. Maine has no county waste programs. Each town runs or shares a transfer station, so this depends on your town. Check with your town office or transfer station. Ask Solon at 643-2941.",
+          "sources": [
+            "me_paintcare_me"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "facility",
+          "facility": "solon_dropoff",
+          "why": "Solon Transfer Station takes rechargeable batteries.",
+          "sources": [
+            "solon_source_1"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "facility",
+          "facility": "solon_dropoff",
+          "why": "Solon Transfer Station takes car batteries.",
+          "sources": [
+            "solon_source_1"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. The state pages we could reach do not say how to dispose of alkaline batteries. Maine has no county waste programs. Each town runs or shares a transfer station, so this depends on your town. Check with your town office or transfer station. The state pages we could reach do not list a statewide drop-off for rechargeable, lithium or button batteries. Many towns collect them as universal waste. Call your town transfer station. The state pages we could reach do not cover car batteries. Maine has no county waste programs. Each town runs or shares a transfer station, so this depends on your town. Check with your town office or transfer station. Ask Solon at 643-2941.",
+          "sources": [
+            "me_paintcare_me"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "facility",
+        "facility": "solon_dropoff",
+        "why": "Solon Transfer Station takes used motor oil.",
+        "sources": [
+          "solon_source_1"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "We could not read the Maine DEP household hazardous waste pages (blocked to us), so we cannot list collection days. Ask your town office or transfer station about household hazardous waste days. Ask Solon at 643-2941.",
+        "sources": [
+          "me_paintcare_me"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The state pages we could reach do not cover textiles. Maine has no county waste programs. Each town runs or shares a transfer station, so this depends on your town. Check with your town office or transfer station. Ask Solon at 643-2941.",
+        "sources": [
+          "me_paintcare_me"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "The state pages we could reach do not cover yard waste. Maine has no county waste programs. Each town runs or shares a transfer station, so this depends on your town. Check with your town office or transfer station. Ask Solon at 643-2941. Not taken at the Solon station. Leaves and grass go to the Skowhegan Transfer Station for no charge; limbs, brush and stumps go to Richard Carrier Trucking in Skowhegan for no charge (remove soil and rocks).",
+        "sources": [
+          "me_paintcare_me",
+          "solon_town"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "facility",
+        "facility": "solon_dropoff",
+        "why": "Solon doesn't list cardboard in its curbside pickup, but Solon Transfer Station takes it.",
+        "sources": [
+          "solon_source_1"
+        ]
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The state pages we could reach do not say how to handle empty aerosol cans. Maine has no county waste programs. Each town runs or shares a transfer station, so this depends on your town. Check with your town office or transfer station. Ask Solon at 643-2941.",
+          "sources": [
+            "me_paintcare_me"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "PaintCare sites do not take spray paint or other aerosols. For spray paint that is not empty, ask your town about household hazardous waste collection. Ask Solon at 643-2941.",
+          "sources": [
+            "me_paintcare_products",
+            "me_paintcare_locator"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "The state pages we could reach do not cover aerosols that are not empty. Ask your town about household hazardous waste. Ask Solon at 643-2941.",
+          "sources": [
+            "me_paintcare_me"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. PaintCare sites do not take spray paint or other aerosols. For spray paint that is not empty, ask your town about household hazardous waste collection. The state pages we could reach do not cover aerosols that are not empty. Ask your town about household hazardous waste. Ask Solon at 643-2941.",
+          "sources": [
+            "me_paintcare_products",
+            "me_paintcare_locator",
+            "me_paintcare_me"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "facility",
+        "facility": "solon_dropoff",
+        "why": "Solon Transfer Station takes bottles and cans. Glass bottles and jars, clear or colored, and tin and aluminum cans, rinsed. No fee.",
+        "sources": [
+          "solon_town"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "facility",
+          "facility": "solon_dropoff",
+          "why": "Solon Transfer Station takes fluorescent tubes. Straight fluorescent tubes and UV lamps are free. U-bend, circle and CFL lamps are $0.50 each.",
+          "sources": [
+            "solon_town"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "facility",
+          "facility": "solon_dropoff",
+          "why": "Solon Transfer Station takes CFLs. Straight fluorescent tubes and UV lamps are free. U-bend, circle and CFL lamps are $0.50 each.",
+          "sources": [
+            "solon_town"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "facility",
+          "facility": "solon_dropoff",
+          "why": "Solon Transfer Station takes LED and older-style bulbs. Halogen and incandescent bulbs are $0.50 each. LED bulbs are not mentioned.",
+          "sources": [
+            "solon_town"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Ask Solon at 643-2941.",
+          "sources": [
+            "solon_town"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "facility",
+        "facility": "solon_dropoff",
+        "why": "Solon Transfer Station takes car tires. Passenger tires up to 17 inch: $4 off the rim, $7 on the rim.",
+        "sources": [
+          "solon_town"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "facility",
+          "facility": "solon_dropoff",
+          "why": "Solon Transfer Station takes fridges, freezers and other cooling appliances. Refrigerator or freezer $15 (door must be removed); air conditioner $15.",
+          "sources": [
+            "solon_town"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "facility",
+          "facility": "solon_dropoff",
+          "why": "Solon Transfer Station takes large appliances. Washers, dryers, stoves and water heaters are taken as metal with no fee.",
+          "sources": [
+            "solon_town"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "facility",
+          "facility": "solon_dropoff",
+          "why": "Solon Transfer Station takes scrap metal. Metal is taken with no fee, including washers, dryers, stoves, water heaters and pumps.",
+          "sources": [
+            "solon_town"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Ask Solon at 643-2941.",
+          "sources": [
+            "solon_town"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Solon's policy for propane tanks, so it won't guess. Ask Solon at 643-2941.",
+          "sources": [
+            "solon_town"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Solon sends these, so it won't guess. Never put one in the trash or recycling. Ask Solon at 643-2941.",
+          "sources": [
+            "me_paintcare_me"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Ask Solon at 643-2941.",
+          "sources": [
+            "solon_town"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "me_paintcare_me"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

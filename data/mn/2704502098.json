@@ -1,0 +1,416 @@
+{
+  "region": "Arendahl township, Fillmore County, MN",
+  "town": {
+    "name": "Arendahl township",
+    "county": "Fillmore County, MN",
+    "geoid": "2704502098",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.pca.state.mn.us/.",
+  "sources": {
+    "mn_paintcare": {
+      "title": "PaintCare: Minnesota paint recycling and drop-off locations",
+      "url": "https://www.paintcare.org/states/minnesota/",
+      "last_checked": "2026-12-15"
+    },
+    "mn_stat_115A9565": {
+      "title": "Minn. Stat. 115A.9565 Cathode-ray tube prohibition",
+      "url": "https://www.revisor.mn.gov/statutes/cite/115A.9565",
+      "last_checked": "2026-12-15"
+    },
+    "mn_stat_115A1312": {
+      "title": "Minn. Stat. 115A.1312 Electronics registration program (115A.1310 to 115A.1330)",
+      "url": "https://www.revisor.mn.gov/statutes/cite/115A.1312",
+      "last_checked": "2026-12-15"
+    },
+    "mn_stat_115A915": {
+      "title": "Minn. Stat. 115A.915 Lead acid batteries; land disposal prohibited",
+      "url": "https://www.revisor.mn.gov/statutes/cite/115A.915",
+      "last_checked": "2026-12-15"
+    },
+    "mn_stat_115A931": {
+      "title": "Minn. Stat. 115A.931 Yard waste; prohibition",
+      "url": "https://www.revisor.mn.gov/statutes/cite/115A.931",
+      "last_checked": "2026-12-15"
+    },
+    "mn_stat_115A932": {
+      "title": "Minn. Stat. 115A.932 Mercury prohibition",
+      "url": "https://www.revisor.mn.gov/statutes/cite/115A.932",
+      "last_checked": "2026-12-15"
+    },
+    "mn_mpca_hhw": {
+      "title": "MPCA household hazardous waste page (human-verification challenge; not read; cited only as the directory link)",
+      "url": "https://www.pca.state.mn.us/get-engaged/household-hazardous-waste",
+      "last_checked": "2026-12-15"
+    },
+    "mn_stat_115A9157": {
+      "title": "Minn. Stat. 115A.9157 Rechargeable batteries and products",
+      "url": "https://www.revisor.mn.gov/statutes/cite/115A.9157",
+      "last_checked": "2026-12-15"
+    },
+    "mn_stat_115A916": {
+      "title": "Minn. Stat. 115A.916 Motor vehicle fluids and filters; prohibitions",
+      "url": "https://www.revisor.mn.gov/statutes/cite/115A.916",
+      "last_checked": "2026-12-15"
+    },
+    "mn_batterynetwork": {
+      "title": "The Battery Network (formerly Call2Recycle) drop-off locator",
+      "url": "https://batterynetwork.org/locator/",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "State agency blocked",
+      "detail": "The MPCA website (pca.state.mn.us) shows a human-verification challenge to automated readers, so OneTrip did not read it. Its recycling, hazardous waste and electronics pages are unread.",
+      "source": "mn_mpca_hhw"
+    },
+    {
+      "topic": "Mercury",
+      "detail": "Minnesota law bans mercury and mercury-containing products, including fluorescent lamps, from trash. Lamps must go to a recycler.",
+      "source": "mn_stat_115A932"
+    },
+    {
+      "topic": "PaintCare fee",
+      "detail": "PaintCare proposed higher fees in Minnesota, with comments due 2026-12-25. Drop-off stays free.",
+      "source": "mn_paintcare"
+    },
+    {
+      "topic": "Rechargeable batteries and motor oil",
+      "detail": "Minnesota law bans rechargeable batteries and used motor oil, brake and transmission fluid and oil filters from the trash.",
+      "source": "mn_stat_115A9157"
+    },
+    {
+      "topic": "Mercury lamps",
+      "detail": "Fluorescent and high-intensity lamps must go to a lamp recycler or a collection site such as a household hazardous waste facility.",
+      "source": "mn_stat_115A932"
+    },
+    {
+      "topic": "No statewide facility",
+      "detail": "No statewide drop-off site open to every resident was found, so no facility is listed.",
+      "source": "mn_paintcare"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Minnesota's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "mn_paintcare"
+    }
+  ],
+  "facilities": {},
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "Minnesota law bans putting TVs and monitors with a cathode-ray tube in the trash. Makers must fund recycling of TVs and monitors from households. OneTrip found no single statewide drop-off site. Contact your county or the Minnesota Pollution Control Agency (MPCA) to find where to take electronics. Check the state's recycling page.",
+        "sources": [
+          "mn_stat_115A9565",
+          "mn_stat_115A1312"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "Minnesota law bans putting TVs and monitors with a cathode-ray tube in the trash. Makers must fund recycling of TVs and monitors from households. OneTrip found no single statewide drop-off site. Contact your county or the Minnesota Pollution Control Agency (MPCA) to find where to take electronics. Check the state's recycling page.",
+        "sources": [
+          "mn_stat_115A9565",
+          "mn_stat_115A1312"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The state pages OneTrip could read do not say where to take plastic bags. Check your city or county recycling guide for store drop-off or curbside policies. Check the state's recycling page.",
+        "sources": [
+          "mn_paintcare"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "PaintCare runs 266 year-round drop-off sites in Minnesota. Drop-off is free for households. The sites take house paint, primers, stains, sealers and varnish. OneTrip cannot pick a store for you, so use the locator at https://www.paintcare.org/states/minnesota/ and check that your site takes oil-based paint. Check the state's recycling page.",
+          "sources": [
+            "mn_paintcare"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "PaintCare runs 266 year-round drop-off sites in Minnesota, free for households, and takes house paint. OneTrip cannot pick a site for you. Use the locator at https://www.paintcare.org/states/minnesota/. The page does not say whether dried latex paint can go in the trash, so check your county or city. Check the state's recycling page.",
+          "sources": [
+            "mn_paintcare"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. PaintCare runs 266 year-round drop-off sites in Minnesota. Drop-off is free for households. The sites take house paint, primers, stains, sealers and varnish. OneTrip cannot pick a store for you, so use the locator at https://www.paintcare.org/states/minnesota/ and check that your site takes oil-based paint. PaintCare runs 266 year-round drop-off sites in Minnesota, free for households, and takes house paint. OneTrip cannot pick a site for you. Use the locator at https://www.paintcare.org/states/minnesota/. The page does not say whether dried latex paint can go in the trash, so check your county or city. Check the state's recycling page.",
+          "sources": [
+            "mn_paintcare"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "The state pages OneTrip could read do not say whether alkaline batteries may go in the trash. Ask your county household hazardous waste program. Check the state's recycling page.",
+          "sources": [
+            "mn_paintcare"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "Minnesota law bans putting rechargeable batteries, and products with built-in rechargeable batteries, in the trash. The Battery Network (formerly Call2Recycle) lists drop-off sites, mostly at stores, at https://batterynetwork.org/locator/ or 1-877-2-RECYCLE. OneTrip cannot pick a store for you. Lithium batteries need taping or bagging first, so read the site's safety guidance. Check the state's recycling page.",
+          "sources": [
+            "mn_stat_115A9157",
+            "mn_batterynetwork"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "Minnesota law bans putting lead acid batteries in the trash. The state pages OneTrip could read do not list drop-off sites, so ask your county. Check the state's recycling page.",
+          "sources": [
+            "mn_stat_115A915"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. The state pages OneTrip could read do not say whether alkaline batteries may go in the trash. Ask your county household hazardous waste program. Minnesota law bans putting rechargeable batteries, and products with built-in rechargeable batteries, in the trash. The Battery Network (formerly Call2Recycle) lists drop-off sites, mostly at stores, at https://batterynetwork.org/locator/ or 1-877-2-RECYCLE. OneTrip cannot pick a store for you. Lithium batteries need taping or bagging first, so read the site's safety guidance. Minnesota law bans putting lead acid batteries in the trash. The state pages OneTrip could read do not list drop-off sites, so ask your county. Check the state's recycling page.",
+          "sources": [
+            "mn_paintcare",
+            "mn_stat_115A9157",
+            "mn_batterynetwork",
+            "mn_stat_115A915"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "Minnesota law bans putting motor oil, brake fluid, transmission fluid and oil filters in the trash. They may go only to a recycling facility or a household hazardous waste collection site. The state pages OneTrip could read do not list sites, so ask your county. Check the state's recycling page.",
+        "sources": [
+          "mn_stat_115A916"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "The state agency page on household hazardous waste could not be read by OneTrip. Minnesota has no single statewide drop-off site that OneTrip could confirm. Contact your county or the Minnesota Pollution Control Agency (MPCA) to find where to take household chemicals. Check the state's recycling page.",
+        "sources": [
+          "mn_paintcare"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The state pages OneTrip could read do not cover textiles. Check your city or county recycling guide. Check the state's recycling page.",
+        "sources": [
+          "mn_paintcare"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "Minnesota law bans yard waste from mixed trash, unless the state agency allows it. Check your city or county for curbside pickup or a compost site. Check the state's recycling page.",
+        "sources": [
+          "mn_stat_115A931"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "mn_paintcare"
+        ],
+        "why": "OneTrip couldn't confirm Arendahl township's curbside pickup for paper and cardboard. Check the state's recycling page."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The state pages OneTrip could read do not say how to handle empty aerosol cans. Check your city or county recycling guide. Check the state's recycling page.",
+          "sources": [
+            "mn_paintcare"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "The state pages OneTrip could read do not say how to handle cans that still hold paint. Ask your county before you take a trip. Check the state's recycling page.",
+          "sources": [
+            "mn_paintcare"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "The state pages OneTrip could read do not say how to handle cans that still hold product. Ask your county before you take a trip. Check the state's recycling page.",
+          "sources": [
+            "mn_paintcare"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. The state pages OneTrip could read do not say how to handle cans that still hold paint. Ask your county before you take a trip. The state pages OneTrip could read do not say how to handle cans that still hold product. Ask your county before you take a trip. Check the state's recycling page.",
+          "sources": [
+            "mn_paintcare"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Arendahl township's policy for bottles and cans, so it won't guess. Check the state's recycling page.",
+        "sources": [
+          "mn_mpca_hhw"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Arendahl township's policy for fluorescent tubes, so it won't guess. Check the state's recycling page.",
+          "sources": [
+            "mn_mpca_hhw"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Arendahl township's policy for CFLs, so it won't guess. Check the state's recycling page.",
+          "sources": [
+            "mn_mpca_hhw"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Arendahl township's policy for LED and older-style bulbs, so it won't guess. Check the state's recycling page.",
+          "sources": [
+            "mn_mpca_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Check the state's recycling page.",
+          "sources": [
+            "mn_mpca_hhw"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Arendahl township's policy for car tires, so it won't guess. Check the state's recycling page.",
+        "sources": [
+          "mn_mpca_hhw"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Arendahl township's policy for fridges, freezers and other cooling appliances, so it won't guess. Check the state's recycling page.",
+          "sources": [
+            "mn_mpca_hhw"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Arendahl township's policy for large appliances, so it won't guess. Check the state's recycling page.",
+          "sources": [
+            "mn_mpca_hhw"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Arendahl township's policy for scrap metal, so it won't guess. Check the state's recycling page.",
+          "sources": [
+            "mn_mpca_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Check the state's recycling page.",
+          "sources": [
+            "mn_mpca_hhw"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Arendahl township's policy for propane tanks, so it won't guess. Check the state's recycling page.",
+          "sources": [
+            "mn_mpca_hhw"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Arendahl township sends these, so it won't guess. Never put one in the trash or recycling. Check the state's recycling page.",
+          "sources": [
+            "mn_paintcare"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Check the state's recycling page.",
+          "sources": [
+            "mn_mpca_hhw"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "mn_paintcare"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

@@ -1,0 +1,414 @@
+{
+  "region": "Wharton township, Potter County, PA",
+  "town": {
+    "name": "Wharton township",
+    "county": "Potter County, PA",
+    "geoid": "4210584360",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.pa.gov/agencies/dep/programs-and-services/waste-programs/recycling-in-pennsylvania/public-recycling-resources/county-recycling-coordinators, call DEP Recycling Hotline at 1-800-346-4242.",
+  "sources": {
+    "pa_potter_swa": {
+      "title": "Potter County boards and authorities (Solid Waste Authority)",
+      "url": "https://pottercountypa.gov/government/boards_and_authorities/index.php",
+      "last_checked": "2026-12-15"
+    },
+    "pa_potter_closed": {
+      "title": "Transfer station closed June 24-28 (Potter County news)",
+      "url": "https://pottercountypa.gov/news_detail_T16_R27.php",
+      "last_checked": "2026-12-15"
+    },
+    "pa_dep_cdra_sites": {
+      "title": "2026 CDRA Collection Sites (DEP)",
+      "url": "https://files.dep.state.pa.us/Waste/Recycling/RecyclingPortalFiles/Electronics/2026_Collection_Sites.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "pa_dep_electronics": {
+      "title": "DEP Electronics Recycling",
+      "url": "https://www.pa.gov/agencies/dep/programs-and-services/waste-programs/recycling-in-pennsylvania/electronics-recycling",
+      "last_checked": "2026-12-15"
+    },
+    "pa_dep_battery": {
+      "title": "DEP Household Battery Recycling",
+      "url": "https://www.pa.gov/agencies/dep/programs-and-services/waste-programs/recycling-in-pennsylvania/public-recycling-resources/household-battery-recycling",
+      "last_checked": "2026-12-15"
+    },
+    "pa_dep_oil": {
+      "title": "DEP Motor Oil",
+      "url": "https://www.pa.gov/agencies/dep/residents/recycling-and-disposal/motor-oil",
+      "last_checked": "2026-12-15"
+    },
+    "pa_dep_hhw": {
+      "title": "DEP Household Hazardous Waste",
+      "url": "https://www.pa.gov/agencies/dep/residents/recycling-and-disposal/household-hazardous-waste",
+      "last_checked": "2026-12-15"
+    },
+    "pa_dep_hhw_events": {
+      "title": "DEP HHW Collection Programs",
+      "url": "https://www.pa.gov/agencies/dep/programs-and-services/waste-programs/solid-waste-programs/hazardous-waste-program/household/hhw-collection-programs",
+      "last_checked": "2026-12-15"
+    },
+    "pa_dep_recycling": {
+      "title": "DEP Recycling and Disposal",
+      "url": "https://www.pa.gov/agencies/dep/residents/recycling-and-disposal",
+      "last_checked": "2026-12-15"
+    },
+    "pa_dep_coord": {
+      "title": "DEP County Recycling Coordinators",
+      "url": "https://www.pa.gov/agencies/dep/programs-and-services/waste-programs/recycling-in-pennsylvania/public-recycling-resources/county-recycling-coordinators",
+      "last_checked": "2026-12-15"
+    },
+    "pa_potter_hsdir": {
+      "title": "Potter County Human Services community services directory (lists Solid Waste Authority phone)",
+      "url": "https://humanservices.pottercountypa.gov/Documents/Additional%20Resources/Potter%20County%20Human%20Services%20Directory.pdf",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "Facility items unknown",
+      "detail": "The county's authority page and June 2026 notice give hours for the Gold transfer station but no list of accepted household items, so no item is routed there.",
+      "source": "pa_potter_closed"
+    },
+    {
+      "topic": "No 2027 events",
+      "detail": "DEP's household hazardous waste list (read December 2026) has no Potter County entry, and no county electronics event was found. Check DEP's HHW page again in 2027.",
+      "source": "pa_dep_hhw_events"
+    },
+    {
+      "topic": "State law",
+      "detail": "The Covered Device Recycling Act requires manufacturers to fund recycling of desktop computers, laptops, monitors, peripherals and TVs. DEP's page does not say whether these can go in the trash.",
+      "source": "pa_dep_electronics"
+    },
+    {
+      "topic": "No county solid waste page",
+      "detail": "No dedicated solid waste or recycling page was found on pottercountypa.gov. The only county sources are the boards page, a June 2026 news notice, and a county directory phone number.",
+      "source": "pa_potter_swa"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Potter County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "pa_potter_swa"
+    }
+  ],
+  "facilities": {},
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "Pennsylvania's Covered Device Recycling Act makes manufacturers fund recycling of computers, laptops, monitors and TVs. DEP's 2026 list shows one Potter County site, Goodwill in Coudersport, but DEP says to call first to see what they take and gives no hours. Call 814-274-3292 before you go. Call DEP Recycling Hotline at 1-800-346-4242.",
+        "sources": [
+          "pa_dep_electronics",
+          "pa_dep_cdra_sites"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "Pennsylvania's Covered Device Recycling Act makes manufacturers fund recycling of computers, laptops, monitors and TVs. DEP's 2026 list shows one Potter County site, Goodwill in Coudersport, but DEP says to call first to see what they take and gives no hours. Call 814-274-3292 before you go. Call DEP Recycling Hotline at 1-800-346-4242.",
+        "sources": [
+          "pa_dep_electronics",
+          "pa_dep_cdra_sites"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "Neither the county nor DEP pages say where to take plastic bags. Ask the county office at 814-274-8290 or search RecycleSearch (recyclesearch.com). Call DEP Recycling Hotline at 1-800-346-4242.",
+        "sources": [
+          "pa_dep_recycling"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "DEP treats paint as household hazardous waste. DEP's list of collection events and drop-off programs (checked December 2026) has no Potter County entry. Call the county office at 814-274-8290 or the DEP hotline at 1-800-346-4242. Call DEP Recycling Hotline at 1-800-346-4242.",
+          "sources": [
+            "pa_dep_hhw",
+            "pa_dep_hhw_events"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "DEP lists paint under household hazardous waste. It urges a collection event, but says if your community has no program you may put it in the trash if water-based liquids are dried out, packaged to prevent leaks, and put out in small amounts over several pickups. DEP's event list has no Potter County entry, so ask your township or call the county office at 814-274-8290. Call DEP Recycling Hotline at 1-800-346-4242.",
+          "sources": [
+            "pa_dep_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. DEP treats paint as household hazardous waste. DEP's list of collection events and drop-off programs (checked December 2026) has no Potter County entry. Call the county office at 814-274-8290 or the DEP hotline at 1-800-346-4242. DEP lists paint under household hazardous waste. It urges a collection event, but says if your community has no program you may put it in the trash if water-based liquids are dried out, packaged to prevent leaks, and put out in small amounts over several pickups. DEP's event list has no Potter County entry, so ask your township or call the county office at 814-274-8290. Call DEP Recycling Hotline at 1-800-346-4242.",
+          "sources": [
+            "pa_dep_hhw",
+            "pa_dep_hhw_events"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "home",
+          "why": "No trip needed: DEP says alkaline batteries are no longer hazardous and may go in your normal household trash.",
+          "sources": [
+            "pa_dep_battery"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "DEP says to tape the terminals or bag each battery, and to confirm a drop-off site takes your battery type. Retail drop-offs such as Home Depot, Lowe's and Staples are listed, and Call2Recycle has a locator at call2recycle.org/locator. No Potter County site was confirmed. Call DEP Recycling Hotline at 1-800-346-4242.",
+          "sources": [
+            "pa_dep_battery",
+            "pa_dep_hhw"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "DEP's battery page does not cover car batteries. Retailers usually take them, but no Potter County page says so. Call the county office at 814-274-8290. Call DEP Recycling Hotline at 1-800-346-4242.",
+          "sources": [
+            "pa_dep_battery"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. No trip needed: DEP says alkaline batteries are no longer hazardous and may go in your normal household trash. DEP says to tape the terminals or bag each battery, and to confirm a drop-off site takes your battery type. Retail drop-offs such as Home Depot, Lowe's and Staples are listed, and Call2Recycle has a locator at call2recycle.org/locator. No Potter County site was confirmed. DEP's battery page does not cover car batteries. Retailers usually take them, but no Potter County page says so. Call the county office at 814-274-8290. Call DEP Recycling Hotline at 1-800-346-4242.",
+          "sources": [
+            "pa_dep_battery",
+            "pa_dep_hhw"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "DEP says to find a used oil drop-off on RecycleSearch (recyclesearch.com/profile/padep-facility-directory), ask your county recycling coordinator, or call 1-800-346-4242. Confirm with the site first. Call DEP Recycling Hotline at 1-800-346-4242.",
+        "sources": [
+          "pa_dep_oil"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "DEP says to use HHW collection events or call the county recycling coordinator. DEP's event list (checked December 2026) has no Potter County entry. Call 1-800-346-4242 or the county office at 814-274-8290. Do not mix chemicals. Call DEP Recycling Hotline at 1-800-346-4242.",
+        "sources": [
+          "pa_dep_hhw",
+          "pa_dep_hhw_events"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The county and DEP pages do not list textile drop-off. Goodwill in Coudersport is on DEP's electronics list, but no page says it takes clothing, so call 814-274-3292. Call DEP Recycling Hotline at 1-800-346-4242.",
+        "sources": [
+          "pa_dep_cdra_sites"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "The county and DEP pages checked do not say how to handle yard waste in Potter County. Ask your township or the county office at 814-274-8290. Call DEP Recycling Hotline at 1-800-346-4242.",
+        "sources": [
+          "pa_dep_recycling"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "pa_dep_recycling"
+        ],
+        "why": "OneTrip couldn't confirm Wharton township's curbside pickup for paper and cardboard. Call DEP Recycling Hotline at 1-800-346-4242."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The pages checked do not say how to handle empty aerosol cans in Potter County. Ask the county office at 814-274-8290. Call DEP Recycling Hotline at 1-800-346-4242.",
+          "sources": [
+            "pa_dep_hhw"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "Spray paint is household hazardous waste. DEP says to use a collection event or call the HHW line at 800-346-4242. DEP's event list (checked December 2026) has no Potter County entry. Call DEP Recycling Hotline at 1-800-346-4242.",
+          "sources": [
+            "pa_dep_hhw",
+            "pa_dep_hhw_events"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "DEP's pages do not mention aerosol cans. Call the HHW line at 800-346-4242 or the county office at 814-274-8290. Call DEP Recycling Hotline at 1-800-346-4242.",
+          "sources": [
+            "pa_dep_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. Spray paint is household hazardous waste. DEP says to use a collection event or call the HHW line at 800-346-4242. DEP's event list (checked December 2026) has no Potter County entry. DEP's pages do not mention aerosol cans. Call the HHW line at 800-346-4242 or the county office at 814-274-8290. Call DEP Recycling Hotline at 1-800-346-4242.",
+          "sources": [
+            "pa_dep_hhw",
+            "pa_dep_hhw_events"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Wharton township's policy for bottles and cans, so it won't guess. Call DEP Recycling Hotline at 1-800-346-4242.",
+        "sources": [
+          "pa_dep_coord"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Wharton township's policy for fluorescent tubes, so it won't guess. Call DEP Recycling Hotline at 1-800-346-4242.",
+          "sources": [
+            "pa_dep_coord"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Wharton township's policy for CFLs, so it won't guess. Call DEP Recycling Hotline at 1-800-346-4242.",
+          "sources": [
+            "pa_dep_coord"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Wharton township's policy for LED and older-style bulbs, so it won't guess. Call DEP Recycling Hotline at 1-800-346-4242.",
+          "sources": [
+            "pa_dep_coord"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call DEP Recycling Hotline at 1-800-346-4242.",
+          "sources": [
+            "pa_dep_coord"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Wharton township's policy for car tires, so it won't guess. Call DEP Recycling Hotline at 1-800-346-4242.",
+        "sources": [
+          "pa_dep_coord"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Wharton township's policy for fridges, freezers and other cooling appliances, so it won't guess. Call DEP Recycling Hotline at 1-800-346-4242.",
+          "sources": [
+            "pa_dep_coord"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Wharton township's policy for large appliances, so it won't guess. Call DEP Recycling Hotline at 1-800-346-4242.",
+          "sources": [
+            "pa_dep_coord"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Wharton township's policy for scrap metal, so it won't guess. Call DEP Recycling Hotline at 1-800-346-4242.",
+          "sources": [
+            "pa_dep_coord"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call DEP Recycling Hotline at 1-800-346-4242.",
+          "sources": [
+            "pa_dep_coord"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Wharton township's policy for propane tanks, so it won't guess. Call DEP Recycling Hotline at 1-800-346-4242.",
+          "sources": [
+            "pa_dep_coord"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Wharton township sends these, so it won't guess. Never put one in the trash or recycling. Call DEP Recycling Hotline at 1-800-346-4242.",
+          "sources": [
+            "pa_potter_swa"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call DEP Recycling Hotline at 1-800-346-4242.",
+          "sources": [
+            "pa_dep_coord"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "pa_potter_swa"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

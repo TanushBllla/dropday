@@ -1,0 +1,288 @@
+{
+ "_about": "Augusta County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Augusta County",
+ "state": "VA",
+ "sources": {
+  "va_arl_hours": {
+   "title": "Augusta Regional Landfill: Hours & Holidays",
+   "url": "https://www.augustaregionallandfill.com/customers/hours-and-holidays",
+   "date": "undated web page, lists holidays through 2027-01-01"
+  },
+  "va_arl_guide": {
+   "title": "Augusta Regional Landfill Disposal Guide",
+   "url": "https://www.augustaregionallandfill.com/quick-links/disposal-guide",
+   "date": "undated web page"
+  },
+  "va_arl_recycling": {
+   "title": "Augusta Regional Landfill: Recycling",
+   "url": "https://www.augustaregionallandfill.com/customers/recycling",
+   "date": "undated web page"
+  },
+  "va_arl_faq": {
+   "title": "Augusta Regional Landfill: FAQs",
+   "url": "https://www.augustaregionallandfill.com/faq",
+   "date": "undated web page"
+  },
+  "va_arl_fees": {
+   "title": "Augusta Regional Landfill: Fees",
+   "url": "https://www.augustaregionallandfill.com/customers/fees",
+   "date": "undated web page"
+  },
+  "va_arl_cleanup": {
+   "title": "Augusta Regional Landfill: Annual Cleanup (HHW Day)",
+   "url": "https://www.augustaregionallandfill.com/customers/annual-cleanup",
+   "date": "undated web page, lists the 2026-09-12 event"
+  }
+ },
+ "facilities": {
+  "va_augusta_regional_landfill": {
+   "name": "Augusta Regional Landfill, Public Use Site",
+   "address": "749 Christians Creek Rd, Staunton, VA 24401",
+   "where": "Public Use Site at the landfill. Recycling boxes, the used oil and antifreeze shelter (also lead-acid batteries), and the green open-top containers are there.",
+   "phone": "(540) 337-2857",
+   "sources": [
+    "va_arl_hours",
+    "va_arl_guide",
+    "va_arl_recycling",
+    "va_arl_faq",
+    "va_arl_fees"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "08:00",
+      "16:15"
+     ]
+    ],
+    "Tue": [
+     [
+      "08:00",
+      "16:15"
+     ]
+    ],
+    "Wed": [
+     [
+      "08:00",
+      "16:15"
+     ]
+    ],
+    "Thu": [
+     [
+      "08:00",
+      "16:15"
+     ]
+    ],
+    "Fri": [
+     [
+      "08:00",
+      "16:15"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:00",
+      "16:15"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Residents: Monday to Saturday, 8:00 a.m. to 4:15 p.m. Closed Sunday.",
+    "Waste for the active landfill must arrive before 3:30 p.m.",
+    "Christmas Eve 2026 (Dec 24): open until noon. Dec 26: open."
+   ],
+   "closures": [
+    "2026-12-25",
+    "2027-01-01"
+   ],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "Open to residents of Augusta County, Staunton, and Waynesboro only.",
+    "Only your own waste from your current home. You must be there with your waste.",
+    "Not for business waste."
+   ],
+   "prep": [
+    "Tires cost $5 each off the rim and $8 each on the rim. Freon appliances cost $15 each.",
+    "Cell phones, tablets and electronics with hazardous batteries are not accepted.",
+    "Lumber and trash do not go in the yard waste pile. Brush must be under 8 ft long and 20 in wide."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "facility",
+   "facility": "va_augusta_regional_landfill",
+   "why": "The landfill's guide says computers and electronics go in the green open-top containers, and TVs go in the bulky item roll-off containers, at the Public Use Site. Phones, tablets and anything with a hazardous battery are not accepted.",
+   "sources": [
+    "va_arl_guide",
+    "va_arl_hours"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "The landfill says it no longer recycles plastic. Its page does not list a plastic bag drop-off, so ask the county Environmental Management Department at (540) 245-5700.",
+   "sources": [
+    "va_arl_guide",
+    "va_arl_faq"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "The landfill and county pages we could read do not list textile recycling. Call the county Environmental Management Department at (540) 245-5700.",
+   "sources": [
+    "va_arl_guide"
+   ]
+  },
+  "yard_waste": {
+   "route": "facility",
+   "facility": "va_augusta_regional_landfill",
+   "why": "The landfill takes brush, grass clippings and wood in its yard waste pile. No lumber, trash or plastic bags in the pile.",
+   "sources": [
+    "va_arl_guide",
+    "va_arl_faq"
+   ]
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "The landfill does not take oil-based paint or stains. Augusta County holds a household hazardous waste day, and residents of the county, Staunton and Waynesboro may use it. The 2026 event was Sept. 12 and no 2027 date is posted. Call (540) 245-5700.",
+   "sources": [
+    "va_arl_guide",
+    "va_arl_cleanup",
+    "va_arl_faq"
+   ]
+  },
+  "paint_latex": {
+   "route": "home",
+   "facility": null,
+   "why": "The landfill says to dry latex paint with kitty litter or dirt, then put it in the regular trash.",
+   "sources": [
+    "va_arl_guide",
+    "va_arl_faq"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "home",
+   "facility": null,
+   "why": "The landfill says alkaline batteries may go in household trash.",
+   "sources": [
+    "va_arl_guide",
+    "va_arl_faq"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "verify",
+   "facility": null,
+   "why": "The landfill does not take lithium, button, NiCad or NiMH batteries because they are hazardous waste. It says local retailers may recycle batteries they sell. Do not put them in the trash.",
+   "sources": [
+    "va_arl_guide",
+    "va_arl_recycling",
+    "va_arl_faq"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "facility",
+   "facility": "va_augusta_regional_landfill",
+   "why": "The landfill takes lead-acid batteries for recycling under the wooden shelter at the Public Use Site.",
+   "sources": [
+    "va_arl_guide",
+    "va_arl_faq"
+   ]
+  },
+  "motor_oil": {
+   "route": "facility",
+   "facility": "va_augusta_regional_landfill",
+   "why": "Pour used motor oil into the used oil containers under the wooden shelter at the Public Use Site. Antifreeze and transmission fluid go there too.",
+   "sources": [
+    "va_arl_guide",
+    "va_arl_recycling"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "The landfill does not accept hazardous waste. Gasoline, pesticides, mercury and similar items go to the county's household hazardous waste day. No 2027 date is posted. Call (540) 245-5700.",
+   "sources": [
+    "va_arl_guide",
+    "va_arl_faq",
+    "va_arl_cleanup"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "The pages we could read do not say how to handle empty aerosol cans. Call (540) 245-5700.",
+   "sources": [
+    "va_arl_guide"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "The landfill does not take hazardous waste, and its pages do not list spray paint. Ask about the household hazardous waste day at (540) 245-5700.",
+   "sources": [
+    "va_arl_faq",
+    "va_arl_cleanup"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "The pages we could read do not say how to handle cans that still have contents. Ask about the household hazardous waste day at (540) 245-5700.",
+   "sources": [
+    "va_arl_faq",
+    "va_arl_cleanup"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "facility",
+   "facility": "va_augusta_regional_landfill",
+   "why": "The landfill has yellow recycle boxes for cardboard, mixed paper, glass and cans at the Public Use Site. The pages we could read do not say whether there is curbside pickup.",
+   "sources": [
+    "va_arl_recycling",
+    "va_arl_guide"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "County site blocked",
+   "detail": "The county's own site (co.augusta.va.us) and the state DEQ site returned 403 errors, so the ten convenience centers, their hours and holidays, and Virginia state disposal-ban rules could not be read. They are left out.",
+   "source": "va_arl_faq"
+  },
+  {
+   "topic": "Household hazardous waste day",
+   "detail": "The county holds one household hazardous waste day a year for residents of Augusta County, Staunton and Waynesboro. The 2026 event was Sept. 12 at the Waynesboro Facilities Shop, 8:30 a.m. to noon. No 2027 date is posted yet. Call (540) 245-5700.",
+   "source": "va_arl_cleanup"
+  },
+  {
+   "topic": "Convenience centers",
+   "detail": "The landfill says the convenience sites are run by the county, not the landfill. Questions go to the Environmental Management Department at (540) 245-5700.",
+   "source": "va_arl_faq"
+  },
+  {
+   "topic": "Fees",
+   "detail": "Tires and freon-bearing appliances cost money at the landfill. Other household waste is free.",
+   "source": "va_arl_fees"
+  },
+  {
+   "topic": "Convenience centers not checked",
+   "detail": "Checker re-opened all six landfill pages (all match). The county site still returns 403, so convenience centers were not checked.",
+   "source": "va_arl_faq"
+  }
+ ],
+ "contact": {
+  "name": "Augusta County Environmental Management Department",
+  "phone": "(540) 245-5700",
+  "url": "https://www.augustaregionallandfill.com/faq"
+ },
+ "directory": {
+  "title": "Augusta Regional Landfill: Disposal Guide",
+  "url": "https://www.augustaregionallandfill.com/quick-links/disposal-guide",
+  "agency": "Augusta Regional Landfill"
+ },
+ "unverified": "The county's own pages (convenience center list and hours, HHW day page) and Virginia DEQ pages were blocked (403). Convenience center details, state e-waste rules, PaintCare-type programs, thermostats, and 2027 HHW dates are not verified.",
+ "layer_only": true
+}

@@ -1,0 +1,545 @@
+{
+  "region": "Hallowell, Kennebec County, ME",
+  "town": {
+    "name": "Hallowell",
+    "county": "Kennebec County, ME",
+    "geoid": "2301130550"
+  },
+  "fallback_contact": "Check https://www.maine.gov/dep/, or ask Hallowell at 207-622-3993.",
+  "sources": {
+    "me_paintcare_me": {
+      "title": "PaintCare: Maine paint recycling and drop-off locations",
+      "url": "https://www.paintcare.org/states/maine/",
+      "last_checked": "2026-12-15"
+    },
+    "me_paintcare_products": {
+      "title": "PaintCare: Products We Accept",
+      "url": "https://www.paintcare.org/products/",
+      "last_checked": "2026-12-15"
+    },
+    "me_dep_paint": {
+      "title": "Maine DEP: Paint stewardship (blocked: 403 to us; URL linked from PaintCare Maine page)",
+      "url": "https://www.maine.gov/dep/waste/productstewardship/paint.html",
+      "last_checked": "2026-12-15"
+    },
+    "me_statute_1610": {
+      "title": "38 MRSA 1610 Electronic waste",
+      "url": "https://legislature.maine.gov/statutes/38/title38sec1610.html",
+      "last_checked": "2026-12-15"
+    },
+    "me_statute_1672": {
+      "title": "38 MRSA 1672 Mercury-added lamps",
+      "url": "https://legislature.maine.gov/statutes/38/title38sec1672.html",
+      "last_checked": "2026-12-15"
+    },
+    "me_statute_1663": {
+      "title": "38 MRSA 1663 Mercury-added products disposal ban",
+      "url": "https://legislature.maine.gov/statutes/38/title38sec1663.html",
+      "last_checked": "2026-12-15"
+    },
+    "me_paintcare_locator": {
+      "title": "PaintCare drop-off site locator (Maine sites data)",
+      "url": "https://www.paintcare.org/drop-off-site-locator/",
+      "last_checked": "2026-12-15"
+    },
+    "hallowell_town": {
+      "title": "Hallowell: recycling and public works",
+      "url": "https://hallowell.govoffice.com/index.asp?SEC=DAAD7922-3D64-4510-AE35-46A64C4C5000",
+      "last_checked": "2026-12-15"
+    },
+    "hallowell_source_1": {
+      "title": "NorthBay Recycling Center - City of Hallowell",
+      "url": "https://hallowell.govoffice.com/index.asp?SEC=DAAD7922-3D64-4510-AE35-46A64C4C5000",
+      "last_checked": "2026-12-15"
+    },
+    "hallowell_source_2": {
+      "title": "Hatch Hill Landfill - City of Augusta",
+      "url": "https://www.augustamaine.gov/240/Hatch-Hill-Landfill",
+      "last_checked": "2026-12-15"
+    },
+    "hallowell_items_1": {
+      "title": "Hallowell: Recycling information",
+      "url": "https://www.augustamaine.gov/DocumentCenter/View/1122",
+      "last_checked": "2026-12-15"
+    },
+    "hallowell_items_2": {
+      "title": "Hallowell: Recycling information",
+      "url": "https://www.augustamaine.gov/DocumentCenter/View/1123",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "Mercury bulbs",
+      "detail": "Maine law bans knowingly putting mercury-added products in the trash (38 MRSA 1663). Maine's lamp law (38 MRSA 1672) sets up recycling at department-approved collection locations, where households can drop off any number of CFLs or up to 10 other mercury lamps at once. We did not find a list of locations.",
+      "source": "me_statute_1663"
+    },
+    {
+      "topic": "Electronics",
+      "detail": "Maine's e-waste law covers TVs, monitors, flat panel displays and desktop printers. Towns choose whether to take part, so confirm with your transfer station. Households may bring 7 devices at a time.",
+      "source": "me_statute_1610"
+    },
+    {
+      "topic": "No county programs",
+      "detail": "Maine counties do not run waste programs. Each town runs or shares a transfer station, so no single site works for every resident.",
+      "source": "me_paintcare_me"
+    },
+    {
+      "topic": "Unorganized territories",
+      "detail": "Unorganized territories and townships with no town government are left unplanned: no town government.",
+      "source": "me_paintcare_me"
+    },
+    {
+      "topic": "PaintCare locator",
+      "detail": "PaintCare lists about 131 year-round paint drop-off sites in Maine. It is a locator, not one facility. In PaintCare's own list, about 80 sites (mostly stores) take paint from any household or business, and about 47 town transfer stations take paint only from households in the towns they serve. Retail sites say to call ahead for hours and space.",
+      "source": "me_paintcare_locator"
+    },
+    {
+      "topic": "No household hazardous waste dates",
+      "detail": "We could not read Maine DEP's household hazardous waste pages (blocked to us), so OneTrip has no collection dates for 2027. Ask your town.",
+      "source": "me_paintcare_me"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "Two Hallowell pages disagree on North Bay hours and address (FAQ and 2022 sort sheet: daily, 284/286 Water Street; NorthBay page: Saturday 9:00-noon). Only the newer NorthBay page's Saturday 9:00 to noon is used; it sits inside both.",
+      "source": "hallowell_town"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "Hatch Hill is Augusta's facility. It is included because Augusta's page names Hallowell as a contracting community and Hallowell's FAQ sends residents there.",
+      "source": "hallowell_town"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "Hatch Hill hours, permit rule, fees and contracting-community list were re-checked against Augusta's page and fee sheets (revised 9-1-2024) and agree. Those fee sheets are 2024; fees may have changed.",
+      "source": "hallowell_town"
+    }
+  ],
+  "facilities": {
+    "hallowell_dropoff": {
+      "name": "North Bay Recycling Center",
+      "address": "286 Water Street, Hallowell, ME, ME",
+      "where": "North side of the Public Works Garage.",
+      "regular_hours": {
+        "Sat": [
+          [
+            "09:00",
+            "12:00"
+          ]
+        ]
+      },
+      "phone": "207-622-3993",
+      "sources": [
+        "hallowell_source_1"
+      ],
+      "schedule_notes": [
+        "Hours as published: Hours: Saturday 9:00 a.m. - Noon",
+        "The city's FAQ page and the 2022 sort sheet print longer hours (Mon-Fri 7:00-3:30, Sat-Sun 8:00-4:00). The NorthBay page is newer and says Saturday only, so only Saturday 9:00 to noon is used.",
+        "Cardboard goes in the outdoor dumpsters on the right (south) side of the Public Works building."
+      ],
+      "closures": [],
+      "closures_checked": false,
+      "eligibility_known": true,
+      "eligibility": [
+        "The city's FAQ says Hallowell residents may deposit recyclable materials at North Bay.",
+        "Items must be clean and free of food. No plate glass, mirrors, broken glass, ceramics or pottery."
+      ],
+      "prep": []
+    },
+    "hallowell_dropoff_2": {
+      "name": "Hatch Hill Solid Waste Disposal Facility (Augusta)",
+      "address": "112 Hatch Hill Road, Augusta, ME 04330",
+      "where": "Regional landfill, transfer station and recycling facility. Recycling bin is after the scale house.",
+      "regular_hours": {
+        "Tue": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "Wed": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "Thu": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "Fri": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "Sat": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ]
+      },
+      "phone": "207-626-2440",
+      "sources": [
+        "hallowell_source_2"
+      ],
+      "schedule_notes": [
+        "Hours as published: Hatch Hill Solid Waste Facility operates Tuesday through Saturday from 8 am to 4 pm. The facility is closed on Sundays, Mondays, and federal / state holidays."
+      ],
+      "closures": [
+        "2026-12-25",
+        "2027-01-01",
+        "2027-11-25",
+        "2027-12-25"
+      ],
+      "closures_checked": false,
+      "eligibility_known": true,
+      "eligibility": [
+        "Hallowell is one of the communities that contract with Augusta to use Hatch Hill. Its residents may use it with a valid Hatch Hill vehicle permit.",
+        "The vehicle needs a valid registration from Augusta or a contracting community to buy a permit. Permit fee for regular plates is $15.",
+        "Permits are sold at the Hatch Hill Scale House or Augusta City Hall (Tax Collector). Hallowell's FAQ says permits are also sold at Hallowell City Center.",
+        "Vehicles weigh in. Single-stream recycling is free. Most other items have gate fees."
+      ],
+      "prep": []
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "facility",
+        "facility": "hallowell_dropoff_2",
+        "why": "Hatch Hill Solid Waste Disposal Facility (Augusta) takes computers or laptops.",
+        "sources": [
+          "hallowell_source_2"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "facility",
+        "facility": "hallowell_dropoff_2",
+        "why": "Hatch Hill Solid Waste Disposal Facility (Augusta) takes TVs or other electronics.",
+        "sources": [
+          "hallowell_source_2"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The state pages we could reach do not say where to return plastic bags. Maine has no county waste programs. Each town runs or shares a transfer station, so this depends on your town. Check with your town office or transfer station. Ask Hallowell at 207-622-3993.",
+        "sources": [
+          "me_paintcare_me"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "PaintCare takes oil-based house paint, stains and varnish free at about 130 year-round Maine drop-off sites. Stores on the list take paint from any household; town transfer stations on the list take it only from their own towns. Use original labeled cans up to 5 gallons with a secure lid, and call ahead. Ask Hallowell at 207-622-3993.",
+          "sources": [
+            "me_paintcare_me",
+            "me_paintcare_products",
+            "me_paintcare_locator"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "PaintCare takes latex and acrylic house paint free at about 130 year-round Maine drop-off sites. Stores on the list take paint from any household; town transfer stations on the list take it only from their own towns. Use original labeled cans up to 5 gallons with a secure lid, no open or leaking cans, and call ahead. Ask Hallowell at 207-622-3993.",
+          "sources": [
+            "me_paintcare_me",
+            "me_paintcare_products",
+            "me_paintcare_locator"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. PaintCare takes oil-based house paint, stains and varnish free at about 130 year-round Maine drop-off sites. Stores on the list take paint from any household; town transfer stations on the list take it only from their own towns. Use original labeled cans up to 5 gallons with a secure lid, and call ahead. PaintCare takes latex and acrylic house paint free at about 130 year-round Maine drop-off sites. Stores on the list take paint from any household; town transfer stations on the list take it only from their own towns. Use original labeled cans up to 5 gallons with a secure lid, no open or leaking cans, and call ahead. Ask Hallowell at 207-622-3993.",
+          "sources": [
+            "me_paintcare_me",
+            "me_paintcare_products",
+            "me_paintcare_locator"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "The state pages we could reach do not say how to dispose of alkaline batteries. Maine has no county waste programs. Each town runs or shares a transfer station, so this depends on your town. Check with your town office or transfer station. Ask Hallowell at 207-622-3993.",
+          "sources": [
+            "me_paintcare_me"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "facility",
+          "facility": "hallowell_dropoff_2",
+          "why": "Hatch Hill Solid Waste Disposal Facility (Augusta) takes rechargeable batteries.",
+          "sources": [
+            "hallowell_source_2"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "facility",
+          "facility": "hallowell_dropoff_2",
+          "why": "Hatch Hill Solid Waste Disposal Facility (Augusta) takes car batteries.",
+          "sources": [
+            "hallowell_source_2"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. The state pages we could reach do not say how to dispose of alkaline batteries. Maine has no county waste programs. Each town runs or shares a transfer station, so this depends on your town. Check with your town office or transfer station. The state pages we could reach do not list a statewide drop-off for rechargeable, lithium or button batteries. Many towns collect them as universal waste. Call your town transfer station. The state pages we could reach do not cover car batteries. Maine has no county waste programs. Each town runs or shares a transfer station, so this depends on your town. Check with your town office or transfer station. Ask Hallowell at 207-622-3993.",
+          "sources": [
+            "me_paintcare_me"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "The state pages we could reach do not say where to take motor oil. Many transfer stations take it, but that depends on your town. Call your town. Ask Hallowell at 207-622-3993.",
+        "sources": [
+          "me_paintcare_me"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "We could not read the Maine DEP household hazardous waste pages (blocked to us), so we cannot list collection days. Ask your town office or transfer station about household hazardous waste days. Ask Hallowell at 207-622-3993.",
+        "sources": [
+          "me_paintcare_me"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The state pages we could reach do not cover textiles. Maine has no county waste programs. Each town runs or shares a transfer station, so this depends on your town. Check with your town office or transfer station. Ask Hallowell at 207-622-3993. Hallowell's NorthBay page lists donation places for clothing and bedding in Augusta (Goodwill, Project Fresh Start, Bridging the Gap, Andwell Hospice Thrift Store). Call each first.",
+        "sources": [
+          "me_paintcare_me",
+          "hallowell_town"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "facility",
+        "facility": "hallowell_dropoff_2",
+        "why": "Hatch Hill Solid Waste Disposal Facility (Augusta) takes brush. The city's brush dump on Fish and Game Road takes brush, branches and compost soil only, for Hallowell residents. It is closed in winter. No stumps, construction debris or household waste.",
+        "sources": [
+          "hallowell_source_2",
+          "hallowell_town"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "facility",
+        "facility": "hallowell_dropoff",
+        "why": "Hallowell doesn't list cardboard in its curbside pickup, but North Bay Recycling Center takes it.",
+        "sources": [
+          "hallowell_source_1"
+        ]
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The state pages we could reach do not say how to handle empty aerosol cans. Maine has no county waste programs. Each town runs or shares a transfer station, so this depends on your town. Check with your town office or transfer station. Ask Hallowell at 207-622-3993.",
+          "sources": [
+            "me_paintcare_me"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "PaintCare sites do not take spray paint or other aerosols. For spray paint that is not empty, ask your town about household hazardous waste collection. Ask Hallowell at 207-622-3993.",
+          "sources": [
+            "me_paintcare_products",
+            "me_paintcare_locator"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "The state pages we could reach do not cover aerosols that are not empty. Ask your town about household hazardous waste. Ask Hallowell at 207-622-3993.",
+          "sources": [
+            "me_paintcare_me"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. PaintCare sites do not take spray paint or other aerosols. For spray paint that is not empty, ask your town about household hazardous waste collection. The state pages we could reach do not cover aerosols that are not empty. Ask your town about household hazardous waste. Ask Hallowell at 207-622-3993.",
+          "sources": [
+            "me_paintcare_products",
+            "me_paintcare_locator",
+            "me_paintcare_me"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "facility",
+        "facility": "hallowell_dropoff",
+        "why": "North Bay Recycling Center takes bottles and cans. North Bay takes clean glass jars and bottles (clear and colored) and tin and aluminum cans. No ceramics, plate glass or mirrors.",
+        "sources": [
+          "hallowell_town"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "facility",
+          "facility": "hallowell_dropoff_2",
+          "why": "Hatch Hill Solid Waste Disposal Facility takes fluorescent tubes. Hatch Hill takes residential fluorescent bulbs free (12 or less). More than 12 must be boxed and cost $3.00 each.",
+          "sources": [
+            "hallowell_items_1"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "facility",
+          "facility": "hallowell_dropoff_2",
+          "why": "Hatch Hill Solid Waste Disposal Facility takes CFLs. Hatch Hill takes residential fluorescent bulbs free (12 or less). More than 12 must be boxed and cost $3.00 each.",
+          "sources": [
+            "hallowell_items_1"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Hallowell's policy for LED and older-style bulbs, so it won't guess. Ask Hallowell at 207-622-3993.",
+          "sources": [
+            "hallowell_town"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Ask Hallowell at 207-622-3993.",
+          "sources": [
+            "hallowell_items_1",
+            "hallowell_town"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "facility",
+        "facility": "hallowell_dropoff_2",
+        "why": "Hatch Hill Solid Waste Disposal Facility takes car tires. Hatch Hill lists small tires at $4.00 each and also a $10.00 car/light tire surcharge. Ask the scale attendant for the fee.",
+        "sources": [
+          "hallowell_items_2"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "facility",
+          "facility": "hallowell_dropoff_2",
+          "why": "Hatch Hill Solid Waste Disposal Facility takes fridges, freezers and other cooling appliances. Hatch Hill lists a $25.00 per unit residential refrigerant surcharge.",
+          "sources": [
+            "hallowell_items_2"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "facility",
+          "facility": "hallowell_dropoff_2",
+          "why": "Hatch Hill Solid Waste Disposal Facility takes large appliances. Hatch Hill lists white goods with scrap metal at a weight-based gate fee ($30 per ton, $6 minimum).",
+          "sources": [
+            "hallowell_items_2"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "facility",
+          "facility": "hallowell_dropoff_2",
+          "why": "Hatch Hill Solid Waste Disposal Facility takes scrap metal. Hatch Hill lists scrap metal and white goods with a weight-based gate fee ($30 per ton, $6 minimum).",
+          "sources": [
+            "hallowell_items_2"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Ask Hallowell at 207-622-3993.",
+          "sources": [
+            "hallowell_items_2"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "facility",
+          "facility": "hallowell_dropoff_2",
+          "why": "Hatch Hill Solid Waste Disposal Facility takes propane tanks. Hatch Hill takes regular 20-30 lb BBQ tanks for $5.00 each, smaller tanks for $2.00.",
+          "sources": [
+            "hallowell_items_2"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Hallowell sends these, so it won't guess. Never put one in the trash or recycling. Ask Hallowell at 207-622-3993.",
+          "sources": [
+            "me_paintcare_me"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Ask Hallowell at 207-622-3993.",
+          "sources": [
+            "hallowell_items_2"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "me_paintcare_me"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

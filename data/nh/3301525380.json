@@ -1,0 +1,484 @@
+{
+  "region": "Exeter, Rockingham County, NH",
+  "town": {
+    "name": "Exeter",
+    "county": "Rockingham County, NH",
+    "geoid": "3301525380"
+  },
+  "fallback_contact": "Check https://www.des.nh.gov/waste/household-hazardous-waste, call NH Department of Environmental Services (NHDES), Household Hazardous Waste program at 603-271-2047, or ask Exeter at (603) 773-6157.",
+  "sources": {
+    "nh_rsa_149m": {
+      "title": "NH RSA Chapter 149-M, Solid Waste Management (NH General Court, official statute text)",
+      "url": "https://www.gencourt.state.nh.us/rsa/html/X/149-M/149-M-mrg.htm",
+      "last_checked": "2026-12-15"
+    },
+    "nh_rsa_149m_27": {
+      "title": "NH RSA 149-M:27 Disposal Prohibited",
+      "url": "https://www.gencourt.state.nh.us/rsa/html/X/149-M/149-M-27.htm",
+      "last_checked": "2026-12-15"
+    },
+    "paintcare_states": {
+      "title": "PaintCare States (PaintCare, official program site)",
+      "url": "https://www.paintcare.org/paintcare-states/",
+      "last_checked": "2026-12-15"
+    },
+    "nh_des_hhw": {
+      "title": "NH DES Household Hazardous Waste (blocked: HTTP 403, not read; URL as linked from the City of Manchester and City of Portsmouth official pages)",
+      "url": "https://www.des.nh.gov/waste/household-hazardous-waste",
+      "last_checked": "2026-12-15"
+    },
+    "portsmouth_hhw": {
+      "title": "City of Portsmouth Household Hazardous Waste Day (official city page; gives the NH DES HHW phone)",
+      "url": "https://www.portsmouthnh.gov/publicworks/solid-waste-recycling/household-hazardous-waste-day",
+      "last_checked": "2026-12-15"
+    },
+    "manchester_hhw": {
+      "title": "City of Manchester Hazardous Waste (official city page; links to the NH DES HHW page)",
+      "url": "https://www.manchesternh.gov/Departments/Trash-and-Recycling/Hazardous-Waste",
+      "last_checked": "2026-12-15"
+    },
+    "exeter_town": {
+      "title": "Exeter: recycling and public works",
+      "url": "https://www.exeternh.gov/471/Trash-and-Recycling",
+      "last_checked": "2026-12-15"
+    },
+    "exeter_source_1": {
+      "title": "Transfer Station | Exeter, NH",
+      "url": "https://www.exeternh.gov/474/Transfer-Station",
+      "last_checked": "2026-12-15"
+    },
+    "exeter_items_1": {
+      "title": "Exeter: Recycling",
+      "url": "https://www.exeternh.gov/473/Recycling",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No statewide facility",
+      "detail": "OneTrip found no drop-off facility open to every New Hampshire resident. Towns mostly run their own transfer stations and household hazardous waste days.",
+      "source": "nh_rsa_149m"
+    },
+    {
+      "topic": "Electronics and batteries banned from the trash",
+      "detail": "State law bans electronic devices, wet-cell (car) batteries and, since July 1, 2025, lithium-ion batteries from landfills and incinerators.",
+      "source": "nh_rsa_149m_27"
+    },
+    {
+      "topic": "Mercury items banned from the trash",
+      "detail": "State law says no one may knowingly throw mercury-added products in landfills, transfer stations or incinerators; they must be kept separate for recycling or hazardous waste disposal.",
+      "source": "nh_rsa_149m"
+    },
+    {
+      "topic": "Yard waste banned from landfills",
+      "detail": "State law bans leaves and yard waste from landfills and incinerators.",
+      "source": "nh_rsa_149m_27"
+    },
+    {
+      "topic": "No PaintCare program",
+      "detail": "New Hampshire is not listed on PaintCare's list of states, so there is no PaintCare paint drop-off network here.",
+      "source": "paintcare_states"
+    },
+    {
+      "topic": "State agency site blocked",
+      "detail": "The NH DES website returned HTTP 403 to OneTrip, so its household hazardous waste collection list and recycling advice were not read.",
+      "source": "nh_des_hhw"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "Fall hours (Oct 15 to Dec 15) are seasonal and were left out of weekly hours.",
+      "source": "exeter_town"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "Latex paint is not mentioned on the Transfer Station page, so it is left unknown.",
+      "source": "exeter_town"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "Other bulbs: the recycling page says light bulbs go to the Transfer Station or Arjay's Ace Hardware, but the Transfer Station list names only fluorescent lights, so LED/incandescent was left as ask.",
+      "source": "exeter_town"
+    }
+  ],
+  "facilities": {
+    "exeter_dropoff": {
+      "name": "Exeter Transfer Station",
+      "address": "9 Cross Road, Exeter, NH 03833",
+      "where": "Off Kingston Road (Route 111). Stop for the attendant to check in your vehicle.",
+      "regular_hours": {
+        "Tue": [
+          [
+            "09:00",
+            "13:00"
+          ]
+        ],
+        "Fri": [
+          [
+            "09:00",
+            "14:30"
+          ]
+        ],
+        "Sat": [
+          [
+            "09:00",
+            "14:30"
+          ]
+        ]
+      },
+      "phone": "(603) 773-6157",
+      "sources": [
+        "exeter_source_1"
+      ],
+      "schedule_notes": [
+        "Hours as published: Transfer Station Hours: Tuesday: 9 am - 1 pm; Friday & Saturday: 9 am - 2:30 pm. **Holiday hours: Closed on 12/25 & 1/1, will be OPEN both Saturday's 12/26 & 1/2. Fall hours: October 15th - December 15th Tuesday 9 am - 1 pm Friday 9 am - 2:30 pm Saturday 8 am - 2:30 pm Sunday Noon - 4 pm",
+        "Fall hours from October 15 to December 15: Saturday opens at 8 am and Sunday noon to 4 pm is added.",
+        "Holiday note: closed Friday 12/25 and Friday 1/1; open Saturday 12/26 and Saturday 1/2."
+      ],
+      "closures": [
+        "2026-12-25",
+        "2027-01-01"
+      ],
+      "closures_checked": true,
+      "eligibility_known": true,
+      "eligibility": [
+        "To utilize the Transfer Station you must be a resident or property owner in Exeter.",
+        "Effective January 1, 2027 a Transfer Station Permit will be required to utilize the Transfer Station.",
+        "Calendar year permits: $20. 5-Day permit: $5.",
+        "License plate numbers are required for permits. The yearly permit must be affixed to the lower corner of the car's windshield on the driver's side.",
+        "Some items require an additional disposal item sticker (Electronic, Construction, and Appliance).",
+        "Landscapers/Contractors will need to purchase load tickets per trip for brush: Small load $25, Large load $50."
+      ],
+      "prep": []
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "facility",
+        "facility": "exeter_dropoff",
+        "why": "Exeter Transfer Station takes computers or laptops. Needs a $10 electronics sticker ($15 from January 1, 2027).",
+        "sources": [
+          "exeter_source_1",
+          "exeter_town"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "facility",
+        "facility": "exeter_dropoff",
+        "why": "Exeter Transfer Station takes TVs or other electronics. Needs a $10 electronics sticker ($15 from January 1, 2027).",
+        "sources": [
+          "exeter_source_1",
+          "exeter_town"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip could not find a statewide rule for plastic bags. Check with your town transfer station. Ask Exeter at (603) 773-6157.",
+        "sources": [
+          "nh_rsa_149m"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "New Hampshire is not on PaintCare's list of states, so there is no PaintCare paint drop-off network here. Ask your town about its household hazardous waste collection day. Ask Exeter at (603) 773-6157.",
+          "sources": [
+            "paintcare_states"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "New Hampshire is not on PaintCare's list of states with a paint drop-off program, and OneTrip could not read the state's own advice on latex paint. Ask your town transfer station. Ask Exeter at (603) 773-6157.",
+          "sources": [
+            "paintcare_states"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. New Hampshire is not on PaintCare's list of states, so there is no PaintCare paint drop-off network here. Ask your town about its household hazardous waste collection day. New Hampshire is not on PaintCare's list of states with a paint drop-off program, and OneTrip could not read the state's own advice on latex paint. Ask your town transfer station. Ask Exeter at (603) 773-6157.",
+          "sources": [
+            "paintcare_states"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "State law limits mercury in alkaline batteries sold in New Hampshire, but OneTrip could not read state advice on throwing them away. Ask your town transfer station. Ask Exeter at (603) 773-6157.",
+          "sources": [
+            "nh_rsa_149m"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "facility",
+          "facility": "exeter_dropoff",
+          "why": "Exeter Transfer Station takes rechargeable batteries.",
+          "sources": [
+            "exeter_source_1"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "facility",
+          "facility": "exeter_dropoff",
+          "why": "Exeter Transfer Station takes car batteries.",
+          "sources": [
+            "exeter_source_1"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. State law limits mercury in alkaline batteries sold in New Hampshire, but OneTrip could not read state advice on throwing them away. Ask your town transfer station. Since July 1, 2025, New Hampshire law (RSA 149-M:27) bans lithium-ion batteries from landfills and incinerators. Ask your town transfer station or household hazardous waste day how to recycle them; OneTrip found no statewide drop-off site. New Hampshire law (RSA 149-M:27) bans wet-cell batteries, such as car batteries, from landfills and incinerators. Ask your town transfer station how it takes them. Ask Exeter at (603) 773-6157.",
+          "sources": [
+            "nh_rsa_149m",
+            "nh_rsa_149m_27"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "facility",
+        "facility": "exeter_dropoff",
+        "why": "Exeter Transfer Station takes used motor oil.",
+        "sources": [
+          "exeter_source_1"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "In New Hampshire, towns and regions hold their own household hazardous waste collection days. OneTrip could not read the state's list (the NH DES site blocked us), so check your town for dates or call NH DES at 603-271-2047. Ask Exeter at (603) 773-6157.",
+        "sources": [
+          "nh_des_hhw",
+          "portsmouth_hhw"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "facility",
+        "facility": "exeter_dropoff",
+        "why": "Exeter Transfer Station takes clothes or textiles. Helpsy textile bin at the Transfer Station.",
+        "sources": [
+          "exeter_source_1",
+          "exeter_town"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "facility",
+        "facility": "exeter_dropoff",
+        "why": "Exeter Transfer Station takes brush or leaves. Leaves in brown paper bags only. Curbside leaf and grass pickup twice a year (spring and fall, up to 12 bags).",
+        "sources": [
+          "exeter_source_1",
+          "exeter_town"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "home",
+        "sources": [
+          "exeter_town"
+        ],
+        "why": "No trip needed: Exeter collects paper and cardboard at the curb. Flatten boxes, keep paper clean and dry, and never bag recyclables. Check the town's schedule for your day."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "OneTrip could not find a statewide rule for empty aerosol cans. Ask your town transfer station. Ask Exeter at (603) 773-6157.",
+          "sources": [
+            "nh_rsa_149m"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "OneTrip could not find statewide advice for spray paint cans that are not empty. Ask your town about its household hazardous waste collection day. Ask Exeter at (603) 773-6157.",
+          "sources": [
+            "nh_rsa_149m"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "OneTrip could not find statewide advice for aerosol cans that are not empty. Ask your town about its household hazardous waste collection day. Ask Exeter at (603) 773-6157.",
+          "sources": [
+            "nh_rsa_149m"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. OneTrip could not find statewide advice for spray paint cans that are not empty. Ask your town about its household hazardous waste collection day. OneTrip could not find statewide advice for aerosol cans that are not empty. Ask your town about its household hazardous waste collection day. Ask Exeter at (603) 773-6157.",
+          "sources": [
+            "nh_rsa_149m"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "home",
+        "why": "No trip needed: Exeter collects bottles and cans at the curb. Glass food and beverage containers, aluminum cans, and steel and tin cans go in the blue single-stream recycling container.",
+        "sources": [
+          "exeter_items_1"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "facility",
+          "facility": "exeter_dropoff",
+          "why": "Exeter Transfer Station takes fluorescent tubes. Fluorescent lights are taken at the Transfer Station with a permit. Light bulbs can also go to Arjay's Ace Hardware.",
+          "sources": [
+            "exeter_source_1"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "facility",
+          "facility": "exeter_dropoff",
+          "why": "Exeter Transfer Station takes CFLs. Fluorescent lights are taken at the Transfer Station with a permit. Light bulbs can also go to Arjay's Ace Hardware.",
+          "sources": [
+            "exeter_source_1"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Exeter's policy for LED and older-style bulbs, so it won't guess. Ask Exeter at (603) 773-6157.",
+          "sources": [
+            "exeter_town"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Ask Exeter at (603) 773-6157.",
+          "sources": [
+            "exeter_source_1",
+            "exeter_town"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "Tires are not accepted at the Exeter Transfer Station. Raymond Transfer Station (603-895-6273) takes tires for a fee, or check with local tire dealers. Ask Exeter at (603) 773-6157.",
+        "sources": [
+          "exeter_source_1"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "facility",
+          "facility": "exeter_dropoff",
+          "why": "Exeter Transfer Station takes fridges, freezers and other cooling appliances. Needs a $10 Freon sticker ($15 from January 1, 2027). Refrigerator doors and non-metal parts must be removed.",
+          "sources": [
+            "exeter_source_1"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "facility",
+          "facility": "exeter_dropoff",
+          "why": "Exeter Transfer Station takes large appliances. White goods (non-refrigerant appliances such as washers and dryers) are taken at the Transfer Station. Appliances are not taken by curbside bulk pickup.",
+          "sources": [
+            "exeter_source_1"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "facility",
+          "facility": "exeter_dropoff",
+          "why": "Exeter Transfer Station takes scrap metal. Steel, iron, bicycles, metal grills, snow blowers and lawn mowers (gas and oil removed), aluminum, copper, brass. Transfer Station permit needed.",
+          "sources": [
+            "exeter_source_1"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Ask Exeter at (603) 773-6157.",
+          "sources": [
+            "exeter_source_1"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "facility",
+          "facility": "exeter_dropoff",
+          "why": "Exeter Transfer Station takes propane tanks. Propane tanks #20 or less are taken with a Transfer Station permit.",
+          "sources": [
+            "exeter_source_1"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Exeter sends these, so it won't guess. Never put one in the trash or recycling. Ask Exeter at (603) 773-6157.",
+          "sources": [
+            "nh_rsa_149m"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Ask Exeter at (603) 773-6157.",
+          "sources": [
+            "exeter_source_1"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "nh_rsa_149m"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

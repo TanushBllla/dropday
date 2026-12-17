@@ -1,0 +1,744 @@
+{
+ "_about": "Hillsborough County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Hillsborough County",
+ "state": "FL",
+ "sources": {
+  "fl_hc_hhw": {
+   "title": "Discarding Household Hazardous Waste",
+   "url": "https://www.hillsboroughcounty.org/en/residents/property-owners-and-renters/trash-and-recycling/discarding-household-hazardous-waste",
+   "date": "undated web page (read 2026-12-16)"
+  },
+  "fl_hc_batteries": {
+   "title": "Discarding Batteries",
+   "url": "https://hillsboroughcounty.org/en/residents/property-owners-and-renters/trash-and-recycling/discarding-batteries",
+   "date": "undated web page (read 2026-12-16)"
+  },
+  "fl_hc_findfacility": {
+   "title": "Find a Waste Disposal Facility",
+   "url": "https://www.hillsboroughcounty.org/en/residents/property-owners-and-renters/trash-and-recycling/find-a-waste-facility",
+   "date": "undated web page (read 2026-12-16)"
+  },
+  "fl_hc_electronics": {
+   "title": "Where Does It Go: Electronics",
+   "url": "https://hcfl.gov/solid-waste-items/electronics",
+   "date": "undated web page (read 2026-12-16)"
+  },
+  "fl_hc_paint": {
+   "title": "Where Does It Go: Paint Products",
+   "url": "https://hcfl.gov/solid-waste-items/paint-products",
+   "date": "undated web page (read 2026-12-16)"
+  },
+  "fl_hc_chemicals": {
+   "title": "Where Does It Go: Chemicals (Household)",
+   "url": "https://hcfl.gov/solid-waste-items/chemicals-household-",
+   "date": "undated web page (read 2026-12-16)"
+  },
+  "fl_hc_carts": {
+   "title": "What Can I Throw Away In My Carts?",
+   "url": "https://hcfl.gov/residents/property-owners-and-renters/trash-and-recycling/what-can-i-throw-away-in-my-carts",
+   "date": "undated web page (read 2026-12-16)"
+  },
+  "fl_hc_recycling": {
+   "title": "Recycling",
+   "url": "https://hcfl.gov/residents/property-owners-and-renters/trash-and-recycling/what-can-i-recycle",
+   "date": "undated web page (read 2026-12-16; news item on the page dated 2026-06-01)"
+  },
+  "fl_hc_holiday": {
+   "title": "Holiday Curbside Collection Schedule and Facility Hours (2026)",
+   "url": "https://hcfl.gov/residents/property-owners-and-renters/trash-and-recycling/holiday-trash-collection-schedule",
+   "date": "2026 schedule, undated web page"
+  },
+  "fl_hc_south": {
+   "title": "South County Solid Waste Facility",
+   "url": "https://www.hillsboroughcounty.org/en/locations/south-county-solid-waste-facility",
+   "date": "undated web page (read 2026-12-16)"
+  },
+  "fl_hc_heights": {
+   "title": "Hillsborough Heights Solid Waste Facility",
+   "url": "https://www.hillsboroughcounty.org/en/locations/hillsborough-heights-solid-waste-facility",
+   "date": "undated web page (read 2026-12-16)"
+  },
+  "fl_hc_nw": {
+   "title": "Northwest County Solid Waste Facility",
+   "url": "https://hcfl.gov/locations/northwest-county-solid-waste-facility",
+   "date": "undated web page (read 2026-12-16)"
+  },
+  "fl_hc_wim": {
+   "title": "Wimauma Solid Waste Facility",
+   "url": "https://hcfl.gov/locations/wimauma-solid-waste-facility",
+   "date": "undated web page (read 2026-12-16)"
+  },
+  "fl_hc_ald": {
+   "title": "Alderman's Ford Solid Waste Facility",
+   "url": "https://hcfl.gov/locations/aldermans-ford-solid-waste-facility",
+   "date": "undated web page (read 2026-12-16)"
+  },
+  "fl_hc_sheldon": {
+   "title": "Sheldon Road Household Hazardous Collection Site",
+   "url": "https://www.hillsboroughcounty.org/en/locations/sheldon-road-household-hazardous-collection-center",
+   "date": "undated web page (read 2026-12-16)"
+  },
+  "fl_dep_waste": {
+   "title": "Florida DEP Waste Reduction",
+   "url": "https://floridadep.gov/waste/waste-reduction",
+   "date": "undated web page (read 2026-12-16)"
+  },
+  "fl_dep_universal": {
+   "title": "Florida DEP Universal Wastes",
+   "url": "https://floridadep.gov/waste/permitting-compliance-assistance/content/universal-wastes",
+   "date": "undated web page (read 2026-12-16)"
+  },
+  "fl_dep_mercury": {
+   "title": "Florida DEP Mercury Main Page",
+   "url": "https://floridadep.gov/waste/permitting-compliance-assistance/content/mercury-main-page",
+   "date": "undated web page (read 2026-12-16)"
+  },
+  "fl_hc_aerosols": {
+   "title": "Where Does It Go: Aerosols",
+   "url": "https://hcfl.gov/solid-waste-items/aerosols",
+   "date": "undated web page (read 2026-12-16)"
+  },
+  "fl_dep_hhw": {
+   "title": "Florida DEP Household Hazardous Waste",
+   "url": "https://floridadep.gov/waste/permitting-compliance-assistance/content/household-hazardous-waste",
+   "date": "undated web page (read 2026-12-16)"
+  }
+ },
+ "facilities": {
+  "fl_hc_south_ccc": {
+   "name": "South County Solid Waste Facility (Community Collection Center)",
+   "address": "13000 U.S. Highway 41, Gibsonton, FL 33534",
+   "where": "Gibsonton, south Hillsborough",
+   "phone": "(813) 272-5680",
+   "sources": [
+    "fl_hc_findfacility",
+    "fl_hc_batteries",
+    "fl_hc_electronics",
+    "fl_hc_south"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "07:30",
+      "17:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "07:30",
+      "17:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "07:30",
+      "17:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "07:30",
+      "17:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "07:30",
+      "17:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "07:30",
+      "17:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Community Collection Center open Mon-Sat 7:30 AM to 5 PM.",
+    "Closed Dec 25, 2026 (Christmas Day). Closes at 2:30 PM on Dec 24, 2026. The county's holiday table is for 2026; it lists New Year's Day (Jan 1) as closed, so call (813) 272-5680 about 2027 holidays.",
+    "Sunday: not listed as open; the county posts Mon-Sat hours only.",
+    "Early closing at 3 PM on Dec 16, 2026 (today's date in this review); regular hours resume Dec 17."
+   ],
+   "closures": [
+    "2026-12-25"
+   ],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "All Hillsborough County household residents may use the Community Collection Center for batteries, paint, electronics and recycling, including renters and apartment residents.",
+    "Show a state-issued photo ID with a Hillsborough County residential address.",
+    "No business waste."
+   ],
+   "prep": [
+    "Electronics: limit 5 intact household items per household per month (monitors, keyboards, routers and mice do not count). Leave batteries in phones and tablets.",
+    "Batteries: tape the terminals with clear tape or put each in its own zip bag (not lead-acid).",
+    "Hand unload only (staff do not assist); closed-toe shoes required."
+   ]
+  },
+  "fl_hc_nw_ccc": {
+   "name": "Northwest County Solid Waste Facility (Community Collection Center)",
+   "address": "8001 W. Linebaugh Ave., Tampa, FL 33625",
+   "where": "Northwest Tampa",
+   "phone": "(813) 272-5680",
+   "sources": [
+    "fl_hc_findfacility",
+    "fl_hc_batteries",
+    "fl_hc_electronics",
+    "fl_hc_nw"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "07:30",
+      "17:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "07:30",
+      "17:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "07:30",
+      "17:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "07:30",
+      "17:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "07:30",
+      "17:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "07:30",
+      "17:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Community Collection Center open Mon-Sat 7:30 AM to 5 PM.",
+    "Closed Dec 25, 2026 (Christmas Day). Closes at 2:30 PM on Dec 24, 2026. The county's holiday table is for 2026; it lists New Year's Day (Jan 1) as closed, so call (813) 272-5680 about 2027 holidays.",
+    "Sunday: not listed as open; the county posts Mon-Sat hours only.",
+    "Early closing at 3 PM on Dec 17, 2026; regular hours resume Dec 18."
+   ],
+   "closures": [
+    "2026-12-25"
+   ],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "All Hillsborough County household residents may use the Community Collection Center for batteries, paint, electronics and recycling, including renters and apartment residents.",
+    "Show a state-issued photo ID with a Hillsborough County residential address.",
+    "No business waste."
+   ],
+   "prep": [
+    "Electronics: limit 5 intact household items per household per month (monitors, keyboards, routers and mice do not count). Leave batteries in phones and tablets.",
+    "Batteries: tape the terminals with clear tape or put each in its own zip bag (not lead-acid).",
+    "Hand unload only (staff do not assist); closed-toe shoes required."
+   ]
+  },
+  "fl_hc_heights_ccc": {
+   "name": "Hillsborough Heights Solid Waste Facility (Community Collection Center)",
+   "address": "6209 County Road 579, Seffner, FL 33584",
+   "where": "Seffner, east Hillsborough",
+   "phone": "(813) 272-5680",
+   "sources": [
+    "fl_hc_findfacility",
+    "fl_hc_batteries",
+    "fl_hc_electronics",
+    "fl_hc_heights"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "07:30",
+      "17:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "07:30",
+      "17:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "07:30",
+      "17:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "07:30",
+      "17:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "07:30",
+      "17:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "07:30",
+      "17:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Community Collection Center open Mon-Sat 7:30 AM to 5 PM.",
+    "Closed Dec 25, 2026 (Christmas Day). Closes at 2:30 PM on Dec 24, 2026. The county's holiday table is for 2026; it lists New Year's Day (Jan 1) as closed, so call (813) 272-5680 about 2027 holidays.",
+    "Sunday: not listed as open; the county posts Mon-Sat hours only."
+   ],
+   "closures": [
+    "2026-12-25"
+   ],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "All Hillsborough County household residents may use the Community Collection Center for batteries, paint, electronics and recycling, including renters and apartment residents.",
+    "Show a state-issued photo ID with a Hillsborough County residential address.",
+    "No business waste."
+   ],
+   "prep": [
+    "Electronics: limit 5 intact household items per household per month (monitors, keyboards, routers and mice do not count). Leave batteries in phones and tablets.",
+    "Batteries: tape the terminals with clear tape or put each in its own zip bag (not lead-acid).",
+    "Hand unload only (staff do not assist); closed-toe shoes required."
+   ]
+  },
+  "fl_hc_ald_ccc": {
+   "name": "Alderman's Ford Solid Waste Facility (Community Collection Center)",
+   "address": "9402 County Road 39, Plant City, FL 33567",
+   "where": "Plant City area, east Hillsborough",
+   "phone": "(813) 272-5680",
+   "sources": [
+    "fl_hc_findfacility",
+    "fl_hc_batteries",
+    "fl_hc_electronics",
+    "fl_hc_ald"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "07:30",
+      "17:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "07:30",
+      "17:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "07:30",
+      "17:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "07:30",
+      "17:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "07:30",
+      "17:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "07:30",
+      "17:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Community Collection Center open Mon-Sat 7:30 AM to 5 PM.",
+    "Closed Dec 25, 2026 (Christmas Day). Closes at 2:30 PM on Dec 24, 2026. The county's holiday table is for 2026; it lists New Year's Day (Jan 1) as closed, so call (813) 272-5680 about 2027 holidays.",
+    "Sunday: not listed as open; the county posts Mon-Sat hours only."
+   ],
+   "closures": [
+    "2026-12-25"
+   ],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "All Hillsborough County household residents may use the Community Collection Center for batteries, paint, electronics and recycling, including renters and apartment residents.",
+    "Show a state-issued photo ID with a Hillsborough County residential address.",
+    "No business waste."
+   ],
+   "prep": [
+    "Electronics: limit 5 intact household items per household per month (monitors, keyboards, routers and mice do not count). Leave batteries in phones and tablets.",
+    "Batteries: tape the terminals with clear tape or put each in its own zip bag (not lead-acid).",
+    "Hand unload only (staff do not assist); closed-toe shoes required."
+   ]
+  },
+  "fl_hc_wim_ccc": {
+   "name": "Wimauma Solid Waste Facility (Community Collection Center)",
+   "address": "16180 West Lake Drive, Wimauma, FL 33598",
+   "where": "Wimauma, south Hillsborough",
+   "phone": "(813) 272-5680",
+   "sources": [
+    "fl_hc_findfacility",
+    "fl_hc_batteries",
+    "fl_hc_electronics",
+    "fl_hc_wim"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "07:30",
+      "17:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "07:30",
+      "17:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "07:30",
+      "17:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "07:30",
+      "17:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "07:30",
+      "17:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "07:30",
+      "17:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Community Collection Center open Mon-Sat 7:30 AM to 5 PM.",
+    "Closed Dec 25, 2026 (Christmas Day). Closes at 2:30 PM on Dec 24, 2026. The county's holiday table is for 2026; it lists New Year's Day (Jan 1) as closed, so call (813) 272-5680 about 2027 holidays.",
+    "Sunday: not listed as open; the county posts Mon-Sat hours only."
+   ],
+   "closures": [
+    "2026-12-25"
+   ],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "All Hillsborough County household residents may use the Community Collection Center for batteries, paint, electronics and recycling, including renters and apartment residents.",
+    "Show a state-issued photo ID with a Hillsborough County residential address.",
+    "No business waste."
+   ],
+   "prep": [
+    "Electronics: limit 5 intact household items per household per month (monitors, keyboards, routers and mice do not count). Leave batteries in phones and tablets.",
+    "Batteries: tape the terminals with clear tape or put each in its own zip bag (not lead-acid).",
+    "Hand unload only (staff do not assist); closed-toe shoes required."
+   ]
+  },
+  "fl_hc_sheldon_hhw": {
+   "name": "Sheldon Road Household Hazardous Collection Site",
+   "address": "9805 Sheldon Road, Tampa, FL 33635",
+   "where": "Northwest Tampa area",
+   "phone": "(813) 272-5680",
+   "sources": [
+    "fl_hc_hhw",
+    "fl_hc_sheldon"
+   ],
+   "regular_hours": {},
+   "schedule_notes": [
+    "Household hazardous waste collection is on the first Saturday of each month, 8 AM to 2 PM.",
+    "The county has not posted specific 2027 dates; only the monthly Saturday rule is posted.",
+    "May close early in bad weather.",
+    "County facility holiday table lists household hazardous waste events as closed on county holidays."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "All Hillsborough County household residents, including renters and apartment residents.",
+    "Show a state-issued photo ID with a Hillsborough County residential address.",
+    "No business waste."
+   ],
+   "prep": [
+    "Paint limit: 10 one-gallon or 5 five-gallon containers per month, sealed and not leaking.",
+    "Tape battery terminals or bag each battery separately.",
+    "Electronics are not taken at HHW events."
+   ]
+  },
+  "fl_hc_south_hhw": {
+   "name": "South County Household Hazardous Waste Collection Site",
+   "address": "13000 U.S. Highway 41, Gibsonton, FL 33534",
+   "where": "Gibsonton",
+   "phone": "(813) 272-5680",
+   "sources": [
+    "fl_hc_hhw",
+    "fl_hc_south"
+   ],
+   "regular_hours": {},
+   "schedule_notes": [
+    "Household hazardous waste collection is on the second Saturday of each month, 8 AM to 2 PM.",
+    "The county has not posted specific 2027 dates; only the monthly Saturday rule is posted.",
+    "May close early in bad weather.",
+    "County facility holiday table lists household hazardous waste events as closed on county holidays."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "All Hillsborough County household residents, including renters and apartment residents.",
+    "Show a state-issued photo ID with a Hillsborough County residential address.",
+    "No business waste."
+   ],
+   "prep": [
+    "Paint limit: 10 one-gallon or 5 five-gallon containers per month, sealed and not leaking.",
+    "Tape battery terminals or bag each battery separately.",
+    "Electronics are not taken at HHW events."
+   ]
+  },
+  "fl_hc_heights_hhw": {
+   "name": "Hillsborough Heights Household Hazardous Waste Collection Site",
+   "address": "6209 County Road 579, Seffner, FL 33584",
+   "where": "Seffner",
+   "phone": "(813) 272-5680",
+   "sources": [
+    "fl_hc_hhw",
+    "fl_hc_heights"
+   ],
+   "regular_hours": {},
+   "schedule_notes": [
+    "Household hazardous waste collection is on the third Saturday of each month, 8 AM to 2 PM.",
+    "The county has not posted specific 2027 dates; only the monthly Saturday rule is posted.",
+    "May close early in bad weather.",
+    "County facility holiday table lists household hazardous waste events as closed on county holidays."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "All Hillsborough County household residents, including renters and apartment residents.",
+    "Show a state-issued photo ID with a Hillsborough County residential address.",
+    "No business waste."
+   ],
+   "prep": [
+    "Paint limit: 10 one-gallon or 5 five-gallon containers per month, sealed and not leaking.",
+    "Tape battery terminals or bag each battery separately.",
+    "Electronics are not taken at HHW events."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "facility",
+   "facility": "fl_hc_south_ccc",
+   "why": "Hillsborough County takes computers, TVs, printers and phones at its Community Collection Centers, up to 5 items per household per month. Bring a photo ID with a Hillsborough County address. Also at Northwest County (Tampa), Hillsborough Heights (Seffner), Alderman's Ford (Plant City) and Wimauma. HHW events do not take electronics.",
+   "sources": [
+    "fl_hc_electronics",
+    "fl_hc_batteries"
+   ]
+  },
+  "plastic_bags": {
+   "route": "home",
+   "facility": null,
+   "why": "The county says plastic bags, including old grocery bags, go in the gray trash cart. Never put them in the blue recycling cart or bag your recyclables.",
+   "sources": [
+    "fl_hc_carts",
+    "fl_hc_recycling"
+   ]
+  },
+  "textiles": {
+   "route": "home",
+   "facility": null,
+   "why": "The county lists clothing, shoes and textiles as gray cart trash and says they do not go in the blue recycling cart. It did not list a county textile drop-off.",
+   "sources": [
+    "fl_hc_carts",
+    "fl_hc_recycling"
+   ]
+  },
+  "yard_waste": {
+   "route": "home",
+   "facility": null,
+   "why": "County solid waste customers can set out up to 12 thirty-gallon containers of yard waste at the curb each week. Limbs must be under 4 feet long and 6 inches across. City of Tampa, Temple Terrace and Plant City residents follow their city's rules.",
+   "sources": [
+    "fl_hc_carts"
+   ]
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county's paint page and household hazardous waste page send paint (latex and oil-based) to the monthly Saturday household hazardous waste collections, 8 AM to 2 PM (1st Sat Sheldon Road in Tampa, 2nd Sat South County in Gibsonton, 3rd Sat Hillsborough Heights in Seffner). The county's facility pages also list paint at its Community Collection Centers, which are open Mon-Sat. The pages disagree and no 2027 dates are posted, so call (813) 272-5680 before you go. Bring a photo ID with a Hillsborough County address.",
+   "sources": [
+    "fl_hc_paint",
+    "fl_hc_hhw",
+    "fl_hc_findfacility"
+   ]
+  },
+  "paint_latex": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county's paint page and household hazardous waste page send latex paint to the monthly Saturday household hazardous waste collections, 8 AM to 2 PM (1st Sat Sheldon Road in Tampa, 2nd Sat South County in Gibsonton, 3rd Sat Hillsborough Heights in Seffner). The county's facility pages also list paint at its Community Collection Centers, which are open Mon-Sat. The pages disagree and no 2027 dates are posted, so call (813) 272-5680 before you go. The county does not say dried latex paint may go in the trash.",
+   "sources": [
+    "fl_hc_paint",
+    "fl_hc_hhw",
+    "fl_hc_findfacility"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "home",
+   "facility": null,
+   "why": "The county says alkaline batteries (A, AA, AAA, C, D, 9-volt) go in the garbage cart, not the recycling cart.",
+   "sources": [
+    "fl_hc_batteries",
+    "fl_hc_hhw"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "facility",
+   "facility": "fl_hc_south_ccc",
+   "why": "The county takes rechargeable (lithium-ion, Ni-Cd, NiMH), single-use lithium, power tool and button-size loose batteries 12 inches or smaller, free, at its Community Collection Centers. Tape the terminals or bag each one. Also taken at the other county Community Collection Centers: Northwest County (Tampa), Hillsborough Heights (Seffner), Alderman's Ford (Plant City) and Wimauma. Retail drop-offs also exist through The Battery Network (ZIP code locator at thebatterynetwork.org). Florida DEP says rechargeable batteries must be recycled under Florida law.",
+   "sources": [
+    "fl_hc_batteries",
+    "fl_dep_waste"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "facility",
+   "facility": "fl_hc_south_ccc",
+   "why": "The county takes car, motorcycle, golf cart, lawn mower and boat batteries at its Community Collection Centers. Also taken at the other county Community Collection Centers: Northwest County (Tampa), Hillsborough Heights (Seffner), Alderman's Ford (Plant City) and Wimauma.",
+   "sources": [
+    "fl_hc_batteries",
+    "fl_hc_hhw"
+   ]
+  },
+  "motor_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county lists motor oil as automotive products taken at its monthly household hazardous waste Saturdays (8 AM to 2 PM): 1st Saturday Sheldon Road in Tampa, 2nd Saturday South County in Gibsonton, 3rd Saturday Hillsborough Heights in Seffner. Bring a photo ID with a Hillsborough County address. The county has not posted specific 2027 dates, so check with Solid Waste Customer Service at (813) 272-5680 before you go.",
+   "sources": [
+    "fl_hc_hhw"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county takes this at its monthly household hazardous waste Saturdays (8 AM to 2 PM): 1st Saturday Sheldon Road in Tampa, 2nd Saturday South County in Gibsonton, 3rd Saturday Hillsborough Heights in Seffner. Bring a photo ID with a Hillsborough County address. The county has not posted specific 2027 dates, so check with Solid Waste Customer Service at (813) 272-5680 before you go.",
+   "sources": [
+    "fl_hc_chemicals",
+    "fl_hc_hhw",
+    "fl_dep_hhw"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county's pages do not say what to do with empty aerosol cans; its aerosols page says aerosols go to household hazardous waste Saturdays and not in trash or recycling. Ask Solid Waste Customer Service at (813) 272-5680 or Recycling@hcfl.gov.",
+   "sources": [
+    "fl_hc_aerosols",
+    "fl_hc_hhw",
+    "fl_hc_recycling"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county's aerosols page says not to put aerosols in the trash or recycling. The county takes this at its monthly household hazardous waste Saturdays (8 AM to 2 PM): 1st Saturday Sheldon Road in Tampa, 2nd Saturday South County in Gibsonton, 3rd Saturday Hillsborough Heights in Seffner. Bring a photo ID with a Hillsborough County address. The county has not posted specific 2027 dates, so check with Solid Waste Customer Service at (813) 272-5680 before you go.",
+   "sources": [
+    "fl_hc_aerosols",
+    "fl_hc_hhw"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county's aerosols page says not to put aerosols in the trash or recycling, and its household hazardous waste page lists household cleaner and pest control aerosols. The county takes this at its monthly household hazardous waste Saturdays (8 AM to 2 PM): 1st Saturday Sheldon Road in Tampa, 2nd Saturday South County in Gibsonton, 3rd Saturday Hillsborough Heights in Seffner. Bring a photo ID with a Hillsborough County address. The county has not posted specific 2027 dates, so check with Solid Waste Customer Service at (813) 272-5680 before you go.",
+   "sources": [
+    "fl_hc_aerosols",
+    "fl_hc_hhw"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "home",
+   "facility": null,
+   "why": "Put dry, flattened cardboard (cut down to fit) and unshredded paper loose in the blue recycling cart. The county says recyclables can also be dropped off at a Community Collection Center. City of Tampa, Temple Terrace and Plant City customers follow their city's rules.",
+   "sources": [
+    "fl_hc_recycling",
+    "fl_hc_carts"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "No 2027 HHW dates posted",
+   "detail": "The county gives only a monthly Saturday rule for household hazardous waste (1st Sheldon Road, 2nd South County, 3rd Hillsborough Heights, 8 AM to 2 PM). No specific dates were posted, so those sites carry no event dates.",
+   "source": "fl_hc_hhw"
+  },
+  {
+   "topic": "Paint pages disagree",
+   "detail": "The paint page sends paint to HHW Saturdays only, while facility pages list paint at Community Collection Centers.",
+   "source": "fl_hc_paint"
+  },
+  {
+   "topic": "Photo ID needed",
+   "detail": "Batteries, paint, electronics and HHW need a state-issued photo ID with a Hillsborough County residential address. Bulky waste and tires also need a property tax bill.",
+   "source": "fl_hc_findfacility"
+  },
+  {
+   "topic": "Holiday hours",
+   "detail": "The county's 2026 holiday table says Community Collection Centers and HHW events are closed on New Year's Day (Jan 1), MLK Day, Memorial Day, Juneteenth, July 4, Labor Day, Thanksgiving and Dec 25; facilities close at 2:30 PM on Dec 24. The table is labeled 2026, so 2027 dates are not confirmed. Early closures: South County CCC 3 PM Dec 16, 2026; Northwest County CCC 3 PM Dec 17, 2026.",
+   "source": "fl_hc_holiday"
+  },
+  {
+   "topic": "City residents",
+   "detail": "Tampa, Temple Terrace and Plant City run their own curbside service and rules. County CCCs accept their recyclables free.",
+   "source": "fl_hc_recycling"
+  },
+  {
+   "topic": "State law",
+   "detail": "Florida DEP says every county runs a household hazardous waste program. No state landfill ban on household electronics was found on DEP's waste reduction page, so none is stated.",
+   "source": "fl_dep_waste"
+  },
+  {
+   "topic": "Mercury devices",
+   "detail": "Florida DEP says mercury-containing devices such as thermostats and thermometers, including household ones, may not go to a landfill or incinerator. Household fluorescent lamps are exempt from the state lamp rule. Hillsborough HHW events take them (limit 10 bulbs 4 feet or longer).",
+   "source": "fl_dep_mercury"
+  },
+  {
+   "topic": "Rechargeable batteries",
+   "detail": "Florida DEP says rechargeable batteries can and, under Florida law, must be recycled. Alkaline batteries go in the garbage cart per the county.",
+   "source": "fl_dep_waste"
+  }
+ ],
+ "contact": {
+  "name": "Hillsborough County Solid Waste Customer Service",
+  "phone": "(813) 272-5680",
+  "url": "https://www.hillsboroughcounty.org/en/residents/property-owners-and-renters/trash-and-recycling"
+ },
+ "directory": {
+  "title": "Florida DEP Waste Reduction",
+  "url": "https://floridadep.gov/waste/waste-reduction",
+  "agency": "Florida Department of Environmental Protection"
+ },
+ "unverified": "2027 HHW dates and 2027 holiday closures are not posted. County pages conflict on whether Community Collection Centers take paint. Empty aerosol cans and motor oil at CCCs are not addressed. Statewide paint and e-waste programs not checked. Florida DEP pages were fetched 2026-12-16.",
+ "layer_only": true
+}

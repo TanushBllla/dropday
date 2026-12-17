@@ -1,0 +1,417 @@
+{
+  "region": "West Wendover area, Elko County, NV",
+  "town": {
+    "name": "West Wendover area",
+    "county": "Elko County, NV",
+    "geoid": "3200794896",
+    "area": true
+  },
+  "fallback_contact": "Check https://ndep.nv.gov/nevada-recycles, call Nevada Division of Environmental Protection, Nevada Recycles at 1-800-597-5865.",
+  "sources": {
+    "nv_elko_landfill": {
+      "title": "City of Elko Municipal Landfill page (hours, contact, holiday closures)",
+      "url": "https://www.elkocity.com/departments/municipal_landfill/",
+      "last_checked": "2026-12-15"
+    },
+    "nv_elko_hhw": {
+      "title": "City of Elko Landfill Household Hazardous Waste drop-off sheet",
+      "url": "https://elkocitynv.gov/Household%20Hazardous%20Waste%20Program%20Information.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "nv_ndep_where": {
+      "title": "NDEP Nevada Recycles: Where Can I Recycle & Take My Waste (Elko County entry)",
+      "url": "https://ndep.nv.gov/nevada-recycles/recycle/where-can-i-recycle",
+      "last_checked": "2026-12-15"
+    },
+    "nv_ndep_what": {
+      "title": "NDEP Nevada Recycles: What Can I Recycle",
+      "url": "https://ndep.nv.gov/nevada-recycles/recycle/what-can-i-recycle",
+      "last_checked": "2026-12-15"
+    },
+    "nv_ndep_special": {
+      "title": "NDEP Nevada Recycles: Special Waste (e-waste, HHW)",
+      "url": "https://www.ndep.nv.gov/nevada-recycles/recycle/special-waste",
+      "last_checked": "2026-12-15"
+    },
+    "nv_elko_swmp": {
+      "title": "Elko County Solid Waste Management Plan",
+      "url": "https://cms2.revize.com/revize/elkocounty/departments/public_works/2024/2016%20Elko%20County%20Solid%20Waste%20Management%20Plan.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "nv_elko_guide": {
+      "title": "NDEP 2019-2020 Elko Waste Guide",
+      "url": "https://ndep.nv.gov/uploads/recycles-docs/2019__2020_Elko_Waste_Guide_Form.pdf",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "Appointment",
+      "detail": "Household hazardous waste at the Elko landfill needs an appointment: 775-777-7396.",
+      "source": "nv_elko_hhw"
+    },
+    {
+      "topic": "No event dates",
+      "detail": "No one-day collection events are posted for 2027.",
+      "source": "nv_elko_landfill"
+    },
+    {
+      "topic": "Old sources",
+      "detail": "The county solid waste plan is from 2016 and the state Elko guide is 2019-2020. Call before a trip.",
+      "source": "nv_elko_swmp"
+    },
+    {
+      "topic": "County sites",
+      "detail": "The county plan lists small county bin sites and a Jackpot transfer station. No current hours were found, so they are not listed as facilities.",
+      "source": "nv_elko_swmp"
+    },
+    {
+      "topic": "Blocked or missing pages",
+      "detail": "The Elko County public works pages searched could not be found at the guessed addresses. The City of Elko fee schedule PDF could not be fetched.",
+      "source": "nv_elko_landfill"
+    },
+    {
+      "topic": "Conflicting older guide",
+      "detail": "The 2019-2020 state Elko guide says free household hazardous waste is taken Thursdays 1:30-4:00 p.m. by appointment, and that oil, antifreeze and car batteries need no appointment. The city's current sheet says to call for an appointment and gives landfill hours. Follow the current sheet and call first.",
+      "source": "nv_elko_guide"
+    },
+    {
+      "topic": "Who may use the landfill",
+      "detail": "The city page says the landfill serves the City of Elko and surrounding areas. It does not say county residents outside the city may use it, so call before a trip.",
+      "source": "nv_elko_landfill"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Elko County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "nv_elko_landfill"
+    }
+  ],
+  "facilities": {},
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "The state says to contact local stores for electronics and batteries. It lists no county drop-off for computers or TVs. The state's e-waste page says to use an R2 or e-Stewards certified recycler. The Elko recycling guide (2019-2020) lists a store for cartridges, batteries and some electronics, so call before you go. Nevada does not post a state landfill ban for electronics on these pages. Call Nevada Division of Environmental Protection, Nevada Recycles at 1-800-597-5865.",
+        "sources": [
+          "nv_ndep_what",
+          "nv_ndep_special",
+          "nv_elko_guide"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "The state says to contact local stores for electronics and batteries. It lists no county drop-off for computers or TVs. The state's e-waste page says to use an R2 or e-Stewards certified recycler. The Elko recycling guide (2019-2020) lists a store for cartridges, batteries and some electronics, so call before you go. Nevada does not post a state landfill ban for electronics on these pages. Call Nevada Division of Environmental Protection, Nevada Recycles at 1-800-597-5865.",
+        "sources": [
+          "nv_ndep_what",
+          "nv_ndep_special",
+          "nv_elko_guide"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The state says to take plastic bags and wrap to your local grocery store. It names no county site. Call Nevada Division of Environmental Protection, Nevada Recycles at 1-800-597-5865.",
+        "sources": [
+          "nv_ndep_what"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "The City of Elko Landfill takes oil-based paints and stains from households, but only by appointment. Call the landfill to make an HHW appointment: 775-777-7396. Call Nevada Division of Environmental Protection, Nevada Recycles at 1-800-597-5865.",
+          "sources": [
+            "nv_elko_hhw",
+            "nv_ndep_where"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "home",
+          "why": "No trip needed: the Elko landfill does not take liquid latex paint. Mix kitty litter or floor dry into a partly full can and put it in the household trash.",
+          "sources": [
+            "nv_elko_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. The City of Elko Landfill takes oil-based paints and stains from households, but only by appointment. Call the landfill to make an HHW appointment: 775-777-7396. No trip needed: the Elko landfill does not take liquid latex paint. Mix kitty litter or floor dry into a partly full can and put it in the household trash. Call Nevada Division of Environmental Protection, Nevada Recycles at 1-800-597-5865.",
+          "sources": [
+            "nv_elko_hhw",
+            "nv_ndep_where"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "The state says to contact local stores for batteries. It does not say alkaline batteries may go in the trash. The 2019-2020 Elko guide lists a retail store taking household batteries. Call Nevada Division of Environmental Protection, Nevada Recycles at 1-800-597-5865.",
+          "sources": [
+            "nv_ndep_what",
+            "nv_elko_guide"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "The City of Elko Landfill lists rechargeable batteries on its household hazardous waste sheet, but takes them only by appointment. Call the landfill to make an HHW appointment: 775-777-7396. The state also says to contact local stores. Call Nevada Division of Environmental Protection, Nevada Recycles at 1-800-597-5865.",
+          "sources": [
+            "nv_elko_hhw",
+            "nv_ndep_what"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "The county's 2016 solid waste plan says the Elko landfill accepts car batteries from the public, and a 2019-2020 state guide lists car-battery recycling, but the city's current landfill page does not list them. Call the scale house at 775-777-7394 before you go. Call Nevada Division of Environmental Protection, Nevada Recycles at 1-800-597-5865.",
+          "sources": [
+            "nv_elko_swmp",
+            "nv_elko_guide"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. The state says to contact local stores for batteries. It does not say alkaline batteries may go in the trash. The 2019-2020 Elko guide lists a retail store taking household batteries. The City of Elko Landfill lists rechargeable batteries on its household hazardous waste sheet, but takes them only by appointment. Call the landfill to make an HHW appointment: 775-777-7396. The state also says to contact local stores. The county's 2016 solid waste plan says the Elko landfill accepts car batteries from the public, and a 2019-2020 state guide lists car-battery recycling, but the city's current landfill page does not list them. Call the scale house at 775-777-7394 before you go. Call Nevada Division of Environmental Protection, Nevada Recycles at 1-800-597-5865.",
+          "sources": [
+            "nv_ndep_what",
+            "nv_elko_guide",
+            "nv_elko_hhw",
+            "nv_elko_swmp"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "The Elko landfill's household hazardous waste sheet says waste oil is collected at the landfill, and the state says used automotive oil is taken by appointment. Call 775-777-7396 to book. The 2016 county plan says county bin sites (Midas, Montello, Pilot Valley, Wells) also took motor oil; that is old, so call first. Call Nevada Division of Environmental Protection, Nevada Recycles at 1-800-597-5865.",
+        "sources": [
+          "nv_elko_hhw",
+          "nv_ndep_where",
+          "nv_elko_swmp"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "The City of Elko Landfill takes household chemicals (cleaners, solvents, pesticides in original containers, pool chemicals, fluorescent bulbs) from households only, by appointment. Call the landfill to make an HHW appointment: 775-777-7396. Call Nevada Division of Environmental Protection, Nevada Recycles at 1-800-597-5865.",
+        "sources": [
+          "nv_elko_hhw",
+          "nv_ndep_where"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The state says clothing can be donated or thrown away. The 2019-2020 Elko guide lists F.I.S.H. (821 Water St, Elko) for clothing donations. Call first to check what they take now. Call Nevada Division of Environmental Protection, Nevada Recycles at 1-800-597-5865.",
+        "sources": [
+          "nv_ndep_what",
+          "nv_elko_guide"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "home",
+        "why": "No trip needed: the state says yard waste can be composted or thrown away. No county yard-waste drop-off is listed.",
+        "sources": [
+          "nv_ndep_what"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "nv_ndep_what",
+          "nv_ndep_where"
+        ],
+        "why": "OneTrip couldn't confirm West Wendover area's curbside pickup for paper and cardboard. Call Nevada Division of Environmental Protection, Nevada Recycles at 1-800-597-5865."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "Elko Sanitation's curbside recycling takes empty aerosol cans, but the state lists that service for Elko city residents. Outside the city, ask your hauler or the landfill. Call Nevada Division of Environmental Protection, Nevada Recycles at 1-800-597-5865.",
+          "sources": [
+            "nv_ndep_where"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "The Elko landfill's HHW sheet lists aerosol paints, but only by appointment. Call the landfill to make an HHW appointment: 775-777-7396. Call Nevada Division of Environmental Protection, Nevada Recycles at 1-800-597-5865.",
+          "sources": [
+            "nv_elko_hhw"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "The Elko landfill's HHW sheet names aerosol paints and pesticides. It does not list other aerosols. Call the landfill to make an HHW appointment: 775-777-7396. Call Nevada Division of Environmental Protection, Nevada Recycles at 1-800-597-5865.",
+          "sources": [
+            "nv_elko_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. The Elko landfill's HHW sheet lists aerosol paints, but only by appointment. Call the landfill to make an HHW appointment: 775-777-7396. The Elko landfill's HHW sheet names aerosol paints and pesticides. It does not list other aerosols. Call the landfill to make an HHW appointment: 775-777-7396. Call Nevada Division of Environmental Protection, Nevada Recycles at 1-800-597-5865.",
+          "sources": [
+            "nv_elko_hhw"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find West Wendover area's policy for bottles and cans, so it won't guess. Call Nevada Division of Environmental Protection, Nevada Recycles at 1-800-597-5865.",
+        "sources": [
+          "nv_ndep_where"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find West Wendover area's policy for fluorescent tubes, so it won't guess. Call Nevada Division of Environmental Protection, Nevada Recycles at 1-800-597-5865.",
+          "sources": [
+            "nv_ndep_where"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find West Wendover area's policy for CFLs, so it won't guess. Call Nevada Division of Environmental Protection, Nevada Recycles at 1-800-597-5865.",
+          "sources": [
+            "nv_ndep_where"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find West Wendover area's policy for LED and older-style bulbs, so it won't guess. Call Nevada Division of Environmental Protection, Nevada Recycles at 1-800-597-5865.",
+          "sources": [
+            "nv_ndep_where"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Nevada Division of Environmental Protection, Nevada Recycles at 1-800-597-5865.",
+          "sources": [
+            "nv_ndep_where"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find West Wendover area's policy for car tires, so it won't guess. Call Nevada Division of Environmental Protection, Nevada Recycles at 1-800-597-5865.",
+        "sources": [
+          "nv_ndep_where"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find West Wendover area's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Nevada Division of Environmental Protection, Nevada Recycles at 1-800-597-5865.",
+          "sources": [
+            "nv_ndep_where"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find West Wendover area's policy for large appliances, so it won't guess. Call Nevada Division of Environmental Protection, Nevada Recycles at 1-800-597-5865.",
+          "sources": [
+            "nv_ndep_where"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find West Wendover area's policy for scrap metal, so it won't guess. Call Nevada Division of Environmental Protection, Nevada Recycles at 1-800-597-5865.",
+          "sources": [
+            "nv_ndep_where"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Nevada Division of Environmental Protection, Nevada Recycles at 1-800-597-5865.",
+          "sources": [
+            "nv_ndep_where"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find West Wendover area's policy for propane tanks, so it won't guess. Call Nevada Division of Environmental Protection, Nevada Recycles at 1-800-597-5865.",
+          "sources": [
+            "nv_ndep_where"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where West Wendover area sends these, so it won't guess. Never put one in the trash or recycling. Call Nevada Division of Environmental Protection, Nevada Recycles at 1-800-597-5865.",
+          "sources": [
+            "nv_elko_landfill"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Nevada Division of Environmental Protection, Nevada Recycles at 1-800-597-5865.",
+          "sources": [
+            "nv_ndep_where"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "nv_elko_landfill"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

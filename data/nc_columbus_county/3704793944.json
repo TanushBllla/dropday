@@ -1,0 +1,617 @@
+{
+  "region": "Western Prong township, Columbus County, NC",
+  "town": {
+    "name": "Western Prong township",
+    "county": "Columbus County, NC",
+    "geoid": "3704793944",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.columbusco.org/solid-waste, call Columbus County Solid Waste Department (state: NC DEQ Recycling and Materials Management, Matt James 919-707-8142) at 910-641-3953.",
+  "sources": {
+    "nc_col_sw": {
+      "title": "Columbus County Solid Waste (county web page)",
+      "url": "https://www.columbusco.org/solid-waste",
+      "last_checked": "2026-12-15"
+    },
+    "nc_col_addr": {
+      "title": "Columbus County Recycling Centers Addresses & Telephone Numbers (PDF)",
+      "url": "https://www.columbusco.org/sites/default/files/uploads/solid-waste/Info/recycling-center-addresses-telephone-numbers-12-12-25.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "nc_col_mat": {
+      "title": "Columbus County Recycling Center Information: acceptable and unacceptable materials (PDF)",
+      "url": "https://www.columbusco.org/sites/default/files/uploads/solid-waste/materials.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "nc_col_hol": {
+      "title": "Columbus County Solid Waste holiday schedule (PDF)",
+      "url": "https://www.columbusco.org/sites/default/files/uploads/solid-waste/holidays.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "nc_col_nakina": {
+      "title": "Nakina Recycling Center Closure Notice Due to Flooding",
+      "url": "https://www.columbusco.org/notices/nakina-recycling-center-closure-notice-due-flooding-12-14-26",
+      "last_checked": "2026-12-15"
+    },
+    "nc_deq_bans": {
+      "title": "North Carolina Landfill Disposal Bans (NC DEQ)",
+      "url": "https://deq.nc.gov/conservation/recycling/banned-materials",
+      "last_checked": "2026-12-15"
+    },
+    "nc_deq_batteries": {
+      "title": "Lithium-Ion Batteries (NC DEQ)",
+      "url": "https://www.deq.nc.gov/batteries",
+      "last_checked": "2026-12-15"
+    },
+    "nc_deq_leadacid": {
+      "title": "Lead Acid Batteries (NC DEQ Solid Waste Section)",
+      "url": "https://www.deq.nc.gov/about/divisions/waste-management/solid-waste-section/special-wastes-and-alternative-handling/batteries",
+      "last_checked": "2026-12-15"
+    },
+    "nc_deq_hhw": {
+      "title": "Household Hazardous Waste (NC DEQ Solid Waste Section)",
+      "url": "https://www.deq.nc.gov/about/divisions/waste-management/solid-waste-section/special-wastes-and-alternative-handling/household-hazardous-waste",
+      "last_checked": "2026-12-15"
+    },
+    "nc_deq_hhw_perm": {
+      "title": "Permanent Household Hazardous Waste Collection Facilities (NC DEQ)",
+      "url": "https://www.deq.nc.gov/about/divisions/waste-management/hhw/permanent-collection-facilities",
+      "last_checked": "2026-12-15"
+    },
+    "nc_deq_hhw_temp": {
+      "title": "Temporary HHW Collection Events list (NC DEQ PDF)",
+      "url": "https://edocs.deq.nc.gov/WasteManagement/0/edoc/1261223/Temp_HHW_Collection_Events.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "nc_deq_special": {
+      "title": "Special Recyclables (NC DEQ Recycling and Materials Management)",
+      "url": "https://www.deq.nc.gov/about/divisions/environmental-assistance-and-customer-service/recycling-and-materials-management/recycle-right/special-recyclables",
+      "last_checked": "2026-12-15"
+    },
+    "nc_deq_flu": {
+      "title": "Fluorescent Lights and Mercury Thermostats (NC DEQ)",
+      "url": "https://www.deq.nc.gov/about/divisions/environmental-assistance-and-customer-service/recycling-and-materials-management/recycle-right/special-recyclables/fluorescent-lights-and-mercury-thermostats",
+      "last_checked": "2026-12-15"
+    },
+    "nc_deq_staff": {
+      "title": "DEACS Recycling Staff (NC DEQ)",
+      "url": "https://www.deq.nc.gov/about/divisions/environmental-assistance-and-customer-service/recycling-and-materials-management/deacs-recycling-staff",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "Nakina Recycling Center closed",
+      "detail": "The county posted a closure notice on 2026-12-14 for flooding. No reopening date was found.",
+      "source": "nc_col_nakina"
+    },
+    {
+      "topic": "Seventh recycling center",
+      "detail": "The county says it has seven recycling centers but its address PDF lists only six. The seventh could not be identified, so it is left out.",
+      "source": "nc_col_addr"
+    },
+    {
+      "topic": "Hours change by season",
+      "detail": "Recycling centers close at 5:30 PM from April through October and 5:00 PM November through March. All centers close 12-1 PM for lunch.",
+      "source": "nc_col_addr"
+    },
+    {
+      "topic": "Holiday closings",
+      "detail": "The county's holiday schedule PDF is for 2024. No 2026 or 2027 closing dates were found, so call before holiday trips.",
+      "source": "nc_col_hol"
+    },
+    {
+      "topic": "No county hazardous waste program found",
+      "detail": "Columbus is not on the state's permanent HHW facility list and has no event on the state's 2026-11-16 temporary event list. Check again for 2027 events.",
+      "source": "nc_deq_hhw_perm"
+    },
+    {
+      "topic": "Fees at transfer station",
+      "detail": "The county page says to call 910-642-6852 about rates and acceptable materials.",
+      "source": "nc_col_sw"
+    },
+    {
+      "topic": "Mixed county wording",
+      "detail": "The county materials sheet lists some items (motor oil, electronics) as accepted at recycling centers and also says some other items must go to the Transfer Station. Items here follow the list of what each site accepts.",
+      "source": "nc_col_mat"
+    },
+    {
+      "topic": "Fluorescent and mercury items",
+      "detail": "The county says LED, CFL and fluorescent bulbs and mercury thermostats must go to a hazardous waste facility. State law bans them only from unlined landfills, and the state encourages households to recycle them. No local site was found.",
+      "source": "nc_deq_flu"
+    },
+    {
+      "topic": "Power tool batteries",
+      "detail": "The county materials sheet says power tool batteries are not accepted at any county location, even though it also says batteries of all types go to the Transfer Station. Call 910-642-6852 first.",
+      "source": "nc_col_mat"
+    },
+    {
+      "topic": "Nakina closure update",
+      "detail": "The Dec 14 notice said staff would reassess on Dec 15. No update was found on Dec 16.",
+      "source": "nc_col_nakina"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Columbus County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "nc_col_sw"
+    }
+  ],
+  "facilities": {
+    "nc_columbus_north_whiteville": {
+      "name": "North Whiteville Recycling Center",
+      "address": "1235 James B. White Hwy North, Whiteville, NC 28472",
+      "where": "Staffed county recycling center in Whiteville, Columbus County.",
+      "regular_hours": {
+        "Mon": [
+          [
+            "08:00",
+            "12:00"
+          ],
+          [
+            "13:00",
+            "17:00"
+          ]
+        ],
+        "Wed": [
+          [
+            "08:00",
+            "12:00"
+          ],
+          [
+            "13:00",
+            "17:00"
+          ]
+        ],
+        "Thu": [
+          [
+            "08:00",
+            "12:00"
+          ],
+          [
+            "13:00",
+            "17:00"
+          ]
+        ],
+        "Fri": [
+          [
+            "08:00",
+            "12:00"
+          ],
+          [
+            "13:00",
+            "17:00"
+          ]
+        ],
+        "Sat": [
+          [
+            "08:00",
+            "12:00"
+          ],
+          [
+            "13:00",
+            "17:00"
+          ]
+        ]
+      },
+      "phone": "910-788-1849",
+      "sources": [
+        "nc_col_addr",
+        "nc_col_mat"
+      ],
+      "schedule_notes": [
+        "Hours shown are the November through March hours, closed 12:00-1:00 PM for lunch. April through October the center stays open until 5:30 PM.",
+        "The county's holiday closing schedule on its website is for 2024, so check holiday closings by phone."
+      ],
+      "closures": [],
+      "closures_checked": false,
+      "eligibility_known": true,
+      "eligibility": [
+        "Columbus County residents only. No commercial or industrial waste."
+      ],
+      "prep": [
+        "Staff do not unload for you; bring help for heavy items.",
+        "Items must be clean. No household garbage, liquids other than motor oil, or plastic bags.",
+        "Electronics: computers, monitors, TVs, printers, scanners, keyboards and mice are accepted.",
+        "Used motor oil is accepted; oil filters are not.",
+        "Yard waste: max 3 inches thick and 5 feet long, one pickup load per week."
+      ]
+    },
+    "nc_columbus_transfer_station": {
+      "name": "Columbus County Transfer Station",
+      "address": "113 Landfill Road, Whiteville, NC 28472",
+      "where": "County transfer station, which is where the county sends household garbage, batteries and dry paint.",
+      "regular_hours": {
+        "Mon": [
+          [
+            "07:30",
+            "16:00"
+          ]
+        ],
+        "Tue": [
+          [
+            "07:30",
+            "16:00"
+          ]
+        ],
+        "Wed": [
+          [
+            "07:30",
+            "16:00"
+          ]
+        ],
+        "Thu": [
+          [
+            "07:30",
+            "16:00"
+          ]
+        ],
+        "Fri": [
+          [
+            "07:30",
+            "16:00"
+          ]
+        ]
+      },
+      "phone": "910-642-6852",
+      "sources": [
+        "nc_col_sw",
+        "nc_col_mat"
+      ],
+      "schedule_notes": [
+        "The county page gives Monday through Friday, 7:30 AM to 4:00 PM. It says to call about rates, so fees may apply.",
+        "No holiday closing dates for 2026 were found."
+      ],
+      "closures": [],
+      "closures_checked": false,
+      "eligibility_known": true,
+      "eligibility": [
+        "The county directs residents here for household garbage, batteries and dry paint. Call about rates."
+      ],
+      "prep": [
+        "Dry paint must be mixed with sand or cat litter.",
+        "Batteries of all types go here, per the county."
+      ]
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "facility",
+        "facility": "nc_columbus_north_whiteville",
+        "why": "North Carolina law bans computer equipment and TVs from landfills. The county's recycling centers take computers, laptops, monitors, TVs, printers and other electronics from county residents. Other county recycling centers that take it: Byrdville Recycling Center, Cerro Gordo Recycling Center, China Grove Recycling Center, Mollie Recycling Center (Nakina is closed for flooding as of 2026-12-14).",
+        "sources": [
+          "nc_col_mat",
+          "nc_deq_bans"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "facility",
+        "facility": "nc_columbus_north_whiteville",
+        "why": "North Carolina law bans computer equipment and TVs from landfills. The county's recycling centers take computers, laptops, monitors, TVs, printers and other electronics from county residents. Other county recycling centers that take it: Byrdville Recycling Center, Cerro Gordo Recycling Center, China Grove Recycling Center, Mollie Recycling Center (Nakina is closed for flooding as of 2026-12-14).",
+        "sources": [
+          "nc_col_mat",
+          "nc_deq_bans"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The county's recycling centers do not accept plastic bags. The county and state pages do not say where bags can go, so ask the county solid waste office at 910-641-3953. Call Columbus County Solid Waste Department (state: NC DEQ Recycling and Materials Management, Matt James 919-707-8142) at 910-641-3953.",
+        "sources": [
+          "nc_col_mat"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "The county says solvents and varnishes must go to a hazardous waste facility. Columbus County has no permanent household hazardous waste site and no 2026 events are on the state's temporary event list dated 2026-11-16. Call the county at 910-641-3953 to ask how to dispose of oil-based paint. Call Columbus County Solid Waste Department (state: NC DEQ Recycling and Materials Management, Matt James 919-707-8142) at 910-641-3953.",
+          "sources": [
+            "nc_col_mat",
+            "nc_deq_hhw_perm",
+            "nc_deq_hhw_temp"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "facility",
+          "facility": "nc_columbus_transfer_station",
+          "why": "The county says paint must be dry and mixed with sand or cat litter, then taken to the Transfer Station. The state also says to let paint air dry and mix it with litter. Call about rates.",
+          "sources": [
+            "nc_col_mat",
+            "nc_deq_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. The county says solvents and varnishes must go to a hazardous waste facility. Columbus County has no permanent household hazardous waste site and no 2026 events are on the state's temporary event list dated 2026-11-16. Call the county at 910-641-3953 to ask how to dispose of oil-based paint. The county says paint must be dry and mixed with sand or cat litter, then taken to the Transfer Station. The state also says to let paint air dry and mix it with litter. Call about rates. Call Columbus County Solid Waste Department (state: NC DEQ Recycling and Materials Management, Matt James 919-707-8142) at 910-641-3953.",
+          "sources": [
+            "nc_col_mat",
+            "nc_deq_hhw_perm",
+            "nc_deq_hhw_temp",
+            "nc_deq_hhw"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "facility",
+          "facility": "nc_columbus_transfer_station",
+          "why": "The county says batteries of all types go to the Transfer Station, not the recycling centers. Call 910-642-6852 to confirm alkaline batteries and any fee.",
+          "sources": [
+            "nc_col_mat"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "State law bans lithium-ion batteries from landfills as of December 1, 2026, and NC DEQ says to take them to a store drop-off (locator at batterynetwork.org) or a local government drop-off. The county says batteries of all types go to the Transfer Station, but also says power tool batteries are not accepted at any county location. Call the Transfer Station at 910-642-6852 before you go. Call Columbus County Solid Waste Department (state: NC DEQ Recycling and Materials Management, Matt James 919-707-8142) at 910-641-3953.",
+          "sources": [
+            "nc_col_mat",
+            "nc_deq_batteries",
+            "nc_deq_bans"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "facility",
+          "facility": "nc_columbus_transfer_station",
+          "why": "State law bans lead-acid batteries from landfills. The county says car, truck, marine and lawn mower batteries go to the Transfer Station. Stores that sell them must also take one back when you buy a new one.",
+          "sources": [
+            "nc_col_mat",
+            "nc_deq_leadacid"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. The county says batteries of all types go to the Transfer Station, not the recycling centers. Call 910-642-6852 to confirm alkaline batteries and any fee. State law bans lithium-ion batteries from landfills as of December 1, 2026, and NC DEQ says to take them to a store drop-off (locator at batterynetwork.org) or a local government drop-off. The county says batteries of all types go to the Transfer Station, but also says power tool batteries are not accepted at any county location. Call the Transfer Station at 910-642-6852 before you go. State law bans lead-acid batteries from landfills. The county says car, truck, marine and lawn mower batteries go to the Transfer Station. Stores that sell them must also take one back when you buy a new one. Call Columbus County Solid Waste Department (state: NC DEQ Recycling and Materials Management, Matt James 919-707-8142) at 910-641-3953.",
+          "sources": [
+            "nc_col_mat",
+            "nc_deq_batteries",
+            "nc_deq_bans",
+            "nc_deq_leadacid"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "facility",
+        "facility": "nc_columbus_north_whiteville",
+        "why": "State law bans used oil from landfills. County recycling centers take used motor oil but not oil filters. Other county recycling centers that take it: Byrdville Recycling Center, Cerro Gordo Recycling Center, China Grove Recycling Center, Mollie Recycling Center (Nakina is closed for flooding as of 2026-12-14).",
+        "sources": [
+          "nc_col_mat",
+          "nc_deq_bans"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "The county says cleaning chemicals, pesticides and similar items must go to a hazardous waste facility. Columbus County has no permanent household hazardous waste site and no 2026 events are on the state's temporary event list dated 2026-11-16. Call 910-641-3953 to ask about options. Call Columbus County Solid Waste Department (state: NC DEQ Recycling and Materials Management, Matt James 919-707-8142) at 910-641-3953.",
+        "sources": [
+          "nc_col_mat",
+          "nc_deq_hhw_perm",
+          "nc_deq_hhw_temp"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The county and state pages we found do not list a clothing or textile drop-off. Ask the county solid waste office at 910-641-3953. Call Columbus County Solid Waste Department (state: NC DEQ Recycling and Materials Management, Matt James 919-707-8142) at 910-641-3953.",
+        "sources": [
+          "nc_col_sw"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "facility",
+        "facility": "nc_columbus_north_whiteville",
+        "why": "The county recycling centers take leaves, limbs and brush up to 3 inches thick and 5 feet long, one pickup load per week. State law bans yard trash from landfills. Other county recycling centers that take it: Byrdville Recycling Center, Cerro Gordo Recycling Center, China Grove Recycling Center, Mollie Recycling Center (Nakina is closed for flooding as of 2026-12-14).",
+        "sources": [
+          "nc_col_mat",
+          "nc_deq_bans"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "nc_col_mat"
+        ],
+        "why": "OneTrip couldn't confirm Western Prong township's curbside pickup for paper and cardboard. Call Columbus County Solid Waste Department (state: NC DEQ Recycling and Materials Management, Matt James 919-707-8142) at 910-641-3953."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The pages we found do not say how to dispose of empty aerosol cans. Ask the county solid waste office at 910-641-3953. Call Columbus County Solid Waste Department (state: NC DEQ Recycling and Materials Management, Matt James 919-707-8142) at 910-641-3953.",
+          "sources": [
+            "nc_col_mat"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "The county says aerosol spray cans must go to a hazardous waste facility. Columbus County has no permanent household hazardous waste site and no 2026 events are on the state's temporary event list dated 2026-11-16. Call Columbus County Solid Waste Department (state: NC DEQ Recycling and Materials Management, Matt James 919-707-8142) at 910-641-3953.",
+          "sources": [
+            "nc_col_mat",
+            "nc_deq_hhw_perm",
+            "nc_deq_hhw_temp"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "The county says aerosol spray cans must go to a hazardous waste facility. Columbus County has no permanent household hazardous waste site and no 2026 events are on the state's temporary event list dated 2026-11-16. Call Columbus County Solid Waste Department (state: NC DEQ Recycling and Materials Management, Matt James 919-707-8142) at 910-641-3953.",
+          "sources": [
+            "nc_col_mat",
+            "nc_deq_hhw_perm",
+            "nc_deq_hhw_temp"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. The county says aerosol spray cans must go to a hazardous waste facility. Columbus County has no permanent household hazardous waste site and no 2026 events are on the state's temporary event list dated 2026-11-16. Call Columbus County Solid Waste Department (state: NC DEQ Recycling and Materials Management, Matt James 919-707-8142) at 910-641-3953.",
+          "sources": [
+            "nc_col_mat",
+            "nc_deq_hhw_perm",
+            "nc_deq_hhw_temp"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Western Prong township's policy for bottles and cans, so it won't guess. Call Columbus County Solid Waste Department (state: NC DEQ Recycling and Materials Management, Matt James 919-707-8142) at 910-641-3953.",
+        "sources": [
+          "nc_deq_special"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Western Prong township's policy for fluorescent tubes, so it won't guess. Call Columbus County Solid Waste Department (state: NC DEQ Recycling and Materials Management, Matt James 919-707-8142) at 910-641-3953.",
+          "sources": [
+            "nc_deq_special"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Western Prong township's policy for CFLs, so it won't guess. Call Columbus County Solid Waste Department (state: NC DEQ Recycling and Materials Management, Matt James 919-707-8142) at 910-641-3953.",
+          "sources": [
+            "nc_deq_special"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Western Prong township's policy for LED and older-style bulbs, so it won't guess. Call Columbus County Solid Waste Department (state: NC DEQ Recycling and Materials Management, Matt James 919-707-8142) at 910-641-3953.",
+          "sources": [
+            "nc_deq_special"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Columbus County Solid Waste Department (state: NC DEQ Recycling and Materials Management, Matt James 919-707-8142) at 910-641-3953.",
+          "sources": [
+            "nc_deq_special"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Western Prong township's policy for car tires, so it won't guess. Call Columbus County Solid Waste Department (state: NC DEQ Recycling and Materials Management, Matt James 919-707-8142) at 910-641-3953.",
+        "sources": [
+          "nc_deq_special"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Western Prong township's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Columbus County Solid Waste Department (state: NC DEQ Recycling and Materials Management, Matt James 919-707-8142) at 910-641-3953.",
+          "sources": [
+            "nc_deq_special"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Western Prong township's policy for large appliances, so it won't guess. Call Columbus County Solid Waste Department (state: NC DEQ Recycling and Materials Management, Matt James 919-707-8142) at 910-641-3953.",
+          "sources": [
+            "nc_deq_special"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Western Prong township's policy for scrap metal, so it won't guess. Call Columbus County Solid Waste Department (state: NC DEQ Recycling and Materials Management, Matt James 919-707-8142) at 910-641-3953.",
+          "sources": [
+            "nc_deq_special"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Columbus County Solid Waste Department (state: NC DEQ Recycling and Materials Management, Matt James 919-707-8142) at 910-641-3953.",
+          "sources": [
+            "nc_deq_special"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Western Prong township's policy for propane tanks, so it won't guess. Call Columbus County Solid Waste Department (state: NC DEQ Recycling and Materials Management, Matt James 919-707-8142) at 910-641-3953.",
+          "sources": [
+            "nc_deq_special"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Western Prong township sends these, so it won't guess. Never put one in the trash or recycling. Call Columbus County Solid Waste Department (state: NC DEQ Recycling and Materials Management, Matt James 919-707-8142) at 910-641-3953.",
+          "sources": [
+            "nc_col_sw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Columbus County Solid Waste Department (state: NC DEQ Recycling and Materials Management, Matt James 919-707-8142) at 910-641-3953.",
+          "sources": [
+            "nc_deq_special"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "nc_col_sw"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

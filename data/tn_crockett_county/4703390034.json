@@ -1,0 +1,471 @@
+{
+  "region": "District 1 area, Crockett County, TN",
+  "town": {
+    "name": "District 1 area",
+    "county": "Crockett County, TN",
+    "geoid": "4703390034",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.tn.gov/environment/program-areas/solid-waste/materials-management/hhw-program.html, call TDEC Household Hazardous Waste Program at 615-741-4907.",
+  "sources": {
+    "tn_crockett_waste": {
+      "title": "Crockett County, TN - Waste Management (convenience center hours)",
+      "url": "https://www.crockettcountytn.com/waste-management",
+      "last_checked": "2026-12-15"
+    },
+    "tn_crockett_services": {
+      "title": "Crockett County, TN - County Services (waste management section)",
+      "url": "https://www.crockettcountytn.com/county-services",
+      "last_checked": "2026-12-15"
+    },
+    "tn_tdec_bopae": {
+      "title": "TDEC - Household Batteries, Oil, Paint, Antifreeze, and Electronics (BOPAE)",
+      "url": "https://www.tn.gov/environment/program-areas/solid-waste/materials-management/bopae.html",
+      "last_checked": "2026-12-15"
+    },
+    "tn_tdec_hhw": {
+      "title": "TDEC - Household Hazardous Waste Program (HHW)",
+      "url": "https://www.tn.gov/environment/program-areas/solid-waste/materials-management/hhw-program.html",
+      "last_checked": "2026-12-15"
+    },
+    "tn_tdec_hhw2026": {
+      "title": "TDEC - 2026 Household Hazardous Waste Schedule (PDF)",
+      "url": "https://www.tn.gov/content/dam/tn/environment/solid-waste/documents/materials-management/remediated/mm-hhw-collections/2026-hhw-events.pdf",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "Street addresses",
+      "detail": "The county page gives each convenience center a town and phone but no street address. Call before going.",
+      "source": "tn_crockett_waste"
+    },
+    {
+      "topic": "Accepted items",
+      "detail": "The county page only says motor oil is accepted at all sites. Other items are not listed.",
+      "source": "tn_crockett_waste"
+    },
+    {
+      "topic": "No hazardous waste event",
+      "detail": "No Crockett County event is on TDEC's 2026 schedule, and 2027 dates were not posted yet. TDEC says the spring schedule is posted by February.",
+      "source": "tn_tdec_hhw2026"
+    },
+    {
+      "topic": "Holiday closures",
+      "detail": "The county lists closed holidays by name only, not dates. 2026-12-25 and 2027-01-01 were derived from the names Christmas and New Year's Day.",
+      "source": "tn_crockett_waste"
+    },
+    {
+      "topic": "Town trash service",
+      "detail": "Crockett Mills, Alamo, Bells, Maury City and Friendship provide solid waste collection. The County-Wide Utility District runs the four convenience centers, free to all county residents.",
+      "source": "tn_crockett_services"
+    },
+    {
+      "topic": "State pages not re-checked",
+      "detail": "TDEC hazardous waste pages and the 2026 event schedule returned 403 when rechecked. The TDEC battery, oil, paint and electronics page (updated October 2, 2026) was read from a saved copy.",
+      "source": "tn_tdec_hhw"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Crockett County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "tn_crockett_waste"
+    }
+  ],
+  "facilities": {
+    "alamo": {
+      "name": "Crockett County convenience center, Alamo",
+      "address": "Alamo, TN 38001 (street address not posted on the county page)",
+      "where": "One of four free Crockett County convenience centers run through the County-Wide Utility District. Ask the phone number for directions.",
+      "regular_hours": {
+        "Mon": [
+          [
+            "08:00",
+            "12:00"
+          ]
+        ],
+        "Tue": [
+          [
+            "08:00",
+            "12:00"
+          ]
+        ],
+        "Wed": [
+          [
+            "12:00",
+            "16:00"
+          ]
+        ],
+        "Thu": [
+          [
+            "12:00",
+            "16:00"
+          ]
+        ],
+        "Sat": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ]
+      },
+      "phone": "(731) 696-2436",
+      "sources": [
+        "tn_crockett_waste",
+        "tn_crockett_services"
+      ],
+      "schedule_notes": [
+        "Hours as posted by the county, Last Updated 10/2026.",
+        "Closed on: New Year's Day, MLK Jr. Day, Presidents' Day, Good Friday, Memorial Day, Juneteenth, July 4th, Labor Day, Columbus Day, Veterans Day, Thanksgiving, Christmas."
+      ],
+      "closures": [
+        "2026-12-25",
+        "2027-01-01"
+      ],
+      "closures_checked": false,
+      "eligibility_known": true,
+      "eligibility": [
+        "Free to all Crockett County residents (county services page)."
+      ],
+      "prep": [
+        "Motor oil for disposal is accepted at all four sites (county page)."
+      ]
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "The county page does not list electronics, and I found no state page that says where Crockett County takes them. Call a convenience center before you go: Alamo (731) 696-2436. Call TDEC Household Hazardous Waste Program at 615-741-4907.",
+        "sources": [
+          "tn_crockett_waste",
+          "tn_crockett_services"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "The county page does not list electronics, and I found no state page that says where Crockett County takes them. Call a convenience center before you go: Alamo (731) 696-2436. Call TDEC Household Hazardous Waste Program at 615-741-4907.",
+        "sources": [
+          "tn_crockett_waste",
+          "tn_crockett_services"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "Neither the county nor the state pages say anything about plastic bags. The county's page does not list this item, so call a convenience center before you go: Alamo (731) 696-2436. Call TDEC Household Hazardous Waste Program at 615-741-4907.",
+        "sources": [
+          "tn_crockett_waste",
+          "tn_crockett_services"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "The state says oil-based paint is hazardous and cannot go in the trash. Take it to a county paint collection site if there is one. The county page lists none, and the state's mobile hazardous waste events no longer take paint. Call (731) 696-2436 to ask. Call TDEC Household Hazardous Waste Program at 615-741-4907.",
+          "sources": [
+            "tn_tdec_bopae",
+            "tn_tdec_hhw",
+            "tn_crockett_waste",
+            "tn_crockett_services"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "home",
+          "why": "No trip needed: the state says wet latex paint may not go in a landfill. Dry it out with kitty litter, sawdust or shredded paper, then put it in the regular trash.",
+          "sources": [
+            "tn_tdec_bopae"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. The state says oil-based paint is hazardous and cannot go in the trash. Take it to a county paint collection site if there is one. The county page lists none, and the state's mobile hazardous waste events no longer take paint. Call (731) 696-2436 to ask. No trip needed: the state says wet latex paint may not go in a landfill. Dry it out with kitty litter, sawdust or shredded paper, then put it in the regular trash. Call TDEC Household Hazardous Waste Program at 615-741-4907.",
+          "sources": [
+            "tn_tdec_bopae",
+            "tn_tdec_hhw",
+            "tn_crockett_waste",
+            "tn_crockett_services"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "home",
+          "why": "No trip needed: the state says alkaline batteries made after 1996 have no mercury and may go in the regular trash.",
+          "sources": [
+            "tn_tdec_bopae"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "The state says rechargeable (Ni-Cd, Ni-MH, lithium-ion) and lithium batteries must not go in the trash or curbside recycling. The county page does not say its centers take them, and the state lists battery locators (Earth911, Call2Recycle-type programs) rather than one site. Tape the terminals and call (731) 696-2436 first. Call TDEC Household Hazardous Waste Program at 615-741-4907.",
+          "sources": [
+            "tn_tdec_bopae",
+            "tn_tdec_hhw",
+            "tn_crockett_waste",
+            "tn_crockett_services"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "The state says lead-acid batteries cannot go in the trash and can be recycled at almost all auto parts stores and county convenience centers. The Crockett County page does not list them, so call (731) 696-2436 to ask. Call TDEC Household Hazardous Waste Program at 615-741-4907.",
+          "sources": [
+            "tn_tdec_bopae",
+            "tn_crockett_waste",
+            "tn_crockett_services"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. No trip needed: the state says alkaline batteries made after 1996 have no mercury and may go in the regular trash. The state says rechargeable (Ni-Cd, Ni-MH, lithium-ion) and lithium batteries must not go in the trash or curbside recycling. The county page does not say its centers take them, and the state lists battery locators (Earth911, Call2Recycle-type programs) rather than one site. Tape the terminals and call (731) 696-2436 first. The state says lead-acid batteries cannot go in the trash and can be recycled at almost all auto parts stores and county convenience centers. The Crockett County page does not list them, so call (731) 696-2436 to ask. Call TDEC Household Hazardous Waste Program at 615-741-4907.",
+          "sources": [
+            "tn_tdec_bopae",
+            "tn_tdec_hhw",
+            "tn_crockett_waste",
+            "tn_crockett_services"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "facility",
+        "facility": "alamo",
+        "why": "The county says motor oil for disposal is accepted at all four convenience center sites. Alamo is listed first. Maury City, Fruitvale and Friendship also take it. The state says used oil centers take up to 5 gallons a day from do-it-yourselfers.",
+        "sources": [
+          "tn_crockett_waste",
+          "tn_crockett_services",
+          "tn_tdec_bopae"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "The state holds free household hazardous waste collections in spring and fall, and no Crockett County event was found on the 2026 schedule. The 2027 schedule is normally posted by February. Check the TDEC page or call (731) 696-2436. Call TDEC Household Hazardous Waste Program at 615-741-4907.",
+        "sources": [
+          "tn_tdec_hhw",
+          "tn_tdec_hhw2026"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "Neither the county nor the state pages say anything about textiles. The county's page does not list this item, so call a convenience center before you go: Alamo (731) 696-2436. Call TDEC Household Hazardous Waste Program at 615-741-4907.",
+        "sources": [
+          "tn_crockett_waste",
+          "tn_crockett_services"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "The county page does not mention yard waste. The county's page does not list this item, so call a convenience center before you go: Alamo (731) 696-2436. Call TDEC Household Hazardous Waste Program at 615-741-4907.",
+        "sources": [
+          "tn_crockett_waste",
+          "tn_crockett_services"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "tn_crockett_services"
+        ],
+        "why": "OneTrip couldn't confirm District 1 area's curbside pickup for paper and cardboard. Call TDEC Household Hazardous Waste Program at 615-741-4907."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "Neither the county nor the state pages say how to handle empty aerosol cans. The county's page does not list this item, so call a convenience center before you go: Alamo (731) 696-2436. Call TDEC Household Hazardous Waste Program at 615-741-4907.",
+          "sources": [
+            "tn_crockett_waste",
+            "tn_crockett_services"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "The state mobile hazardous waste events accept aerosols, but none is scheduled in Crockett County right now. The county page does not list aerosols. Call (731) 696-2436 or watch the TDEC schedule. Call TDEC Household Hazardous Waste Program at 615-741-4907.",
+          "sources": [
+            "tn_tdec_hhw",
+            "tn_tdec_hhw2026"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "The state mobile hazardous waste events accept aerosols and compressed gas, but none is scheduled in Crockett County right now. The county page does not list aerosols. Call (731) 696-2436 or watch the TDEC schedule. Call TDEC Household Hazardous Waste Program at 615-741-4907.",
+          "sources": [
+            "tn_tdec_hhw",
+            "tn_tdec_hhw2026"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. The state mobile hazardous waste events accept aerosols, but none is scheduled in Crockett County right now. The county page does not list aerosols. Call (731) 696-2436 or watch the TDEC schedule. The state mobile hazardous waste events accept aerosols and compressed gas, but none is scheduled in Crockett County right now. The county page does not list aerosols. Call (731) 696-2436 or watch the TDEC schedule. Call TDEC Household Hazardous Waste Program at 615-741-4907.",
+          "sources": [
+            "tn_tdec_hhw",
+            "tn_tdec_hhw2026"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find District 1 area's policy for bottles and cans, so it won't guess. Call TDEC Household Hazardous Waste Program at 615-741-4907.",
+        "sources": [
+          "tn_tdec_bopae"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 1 area's policy for fluorescent tubes, so it won't guess. Call TDEC Household Hazardous Waste Program at 615-741-4907.",
+          "sources": [
+            "tn_tdec_bopae"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 1 area's policy for CFLs, so it won't guess. Call TDEC Household Hazardous Waste Program at 615-741-4907.",
+          "sources": [
+            "tn_tdec_bopae"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 1 area's policy for LED and older-style bulbs, so it won't guess. Call TDEC Household Hazardous Waste Program at 615-741-4907.",
+          "sources": [
+            "tn_tdec_bopae"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call TDEC Household Hazardous Waste Program at 615-741-4907.",
+          "sources": [
+            "tn_tdec_bopae"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find District 1 area's policy for car tires, so it won't guess. Call TDEC Household Hazardous Waste Program at 615-741-4907.",
+        "sources": [
+          "tn_tdec_bopae"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 1 area's policy for fridges, freezers and other cooling appliances, so it won't guess. Call TDEC Household Hazardous Waste Program at 615-741-4907.",
+          "sources": [
+            "tn_tdec_bopae"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 1 area's policy for large appliances, so it won't guess. Call TDEC Household Hazardous Waste Program at 615-741-4907.",
+          "sources": [
+            "tn_tdec_bopae"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 1 area's policy for scrap metal, so it won't guess. Call TDEC Household Hazardous Waste Program at 615-741-4907.",
+          "sources": [
+            "tn_tdec_bopae"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call TDEC Household Hazardous Waste Program at 615-741-4907.",
+          "sources": [
+            "tn_tdec_bopae"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 1 area's policy for propane tanks, so it won't guess. Call TDEC Household Hazardous Waste Program at 615-741-4907.",
+          "sources": [
+            "tn_tdec_bopae"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where District 1 area sends these, so it won't guess. Never put one in the trash or recycling. Call TDEC Household Hazardous Waste Program at 615-741-4907.",
+          "sources": [
+            "tn_crockett_waste"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call TDEC Household Hazardous Waste Program at 615-741-4907.",
+          "sources": [
+            "tn_tdec_bopae"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "tn_crockett_waste"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

@@ -1,0 +1,569 @@
+{
+  "region": "Berlin, Coos County, NH",
+  "town": {
+    "name": "Berlin",
+    "county": "Coos County, NH",
+    "geoid": "3300705140"
+  },
+  "fallback_contact": "Check https://www.des.nh.gov/waste/household-hazardous-waste, call NH Department of Environmental Services (NHDES), Household Hazardous Waste program at 603-271-2047, or ask Berlin at 603-752-4450.",
+  "sources": {
+    "nh_rsa_149m": {
+      "title": "NH RSA Chapter 149-M, Solid Waste Management (NH General Court, official statute text)",
+      "url": "https://www.gencourt.state.nh.us/rsa/html/X/149-M/149-M-mrg.htm",
+      "last_checked": "2026-12-15"
+    },
+    "nh_rsa_149m_27": {
+      "title": "NH RSA 149-M:27 Disposal Prohibited",
+      "url": "https://www.gencourt.state.nh.us/rsa/html/X/149-M/149-M-27.htm",
+      "last_checked": "2026-12-15"
+    },
+    "paintcare_states": {
+      "title": "PaintCare States (PaintCare, official program site)",
+      "url": "https://www.paintcare.org/paintcare-states/",
+      "last_checked": "2026-12-15"
+    },
+    "nh_des_hhw": {
+      "title": "NH DES Household Hazardous Waste (blocked: HTTP 403, not read; URL as linked from the City of Manchester and City of Portsmouth official pages)",
+      "url": "https://www.des.nh.gov/waste/household-hazardous-waste",
+      "last_checked": "2026-12-15"
+    },
+    "portsmouth_hhw": {
+      "title": "City of Portsmouth Household Hazardous Waste Day (official city page; gives the NH DES HHW phone)",
+      "url": "https://www.portsmouthnh.gov/publicworks/solid-waste-recycling/household-hazardous-waste-day",
+      "last_checked": "2026-12-15"
+    },
+    "manchester_hhw": {
+      "title": "City of Manchester Hazardous Waste (official city page; links to the NH DES HHW page)",
+      "url": "https://www.manchesternh.gov/Departments/Trash-and-Recycling/Hazardous-Waste",
+      "last_checked": "2026-12-15"
+    },
+    "berlin_town": {
+      "title": "Berlin: recycling and public works",
+      "url": "https://www.berlinnh.gov/327/Trash-Recycling",
+      "last_checked": "2026-12-15"
+    },
+    "berlin_source_1": {
+      "title": "AVRRDD Recycling Center/Materials Recovery Facility (MRF) and Directory: AVRRDD Recycling Center",
+      "url": "https://www.avrrdd.org/170/Recycling-CenterMaterials-Recovery-Facil",
+      "last_checked": "2026-12-15"
+    },
+    "berlin_source_2": {
+      "title": "AVRRDD Transfer Station; Directory: AVRRDD Transfer Station; City of Berlin AVRRDD Transfer Station Permits",
+      "url": "https://www.avrrdd.org/165/AVRRDD-Transfer-Station",
+      "last_checked": "2026-12-15"
+    },
+    "berlin_items_1": {
+      "title": "Berlin: What is Recyclable with Curbside Pickup PDF",
+      "url": "https://www.berlinnh.gov/DocumentCenter/View/574/What-is-Recyclable-with-Curbside-Pickup-PDF",
+      "last_checked": "2026-12-15"
+    },
+    "berlin_items_2": {
+      "title": "Berlin: AVRRDD Transfer Station Permits",
+      "url": "https://www.berlinnh.gov/338/AVRRDD-Transfer-Station-Permits",
+      "last_checked": "2026-12-15"
+    },
+    "berlin_items_3": {
+      "title": "Berlin: List of Items Accepted PDF",
+      "url": "https://www.berlinnh.gov/DocumentCenter/View/568/List-of-Items-Accepted-PDF",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No statewide facility",
+      "detail": "OneTrip found no drop-off facility open to every New Hampshire resident. Towns mostly run their own transfer stations and household hazardous waste days.",
+      "source": "nh_rsa_149m"
+    },
+    {
+      "topic": "Electronics and batteries banned from the trash",
+      "detail": "State law bans electronic devices, wet-cell (car) batteries and, since July 1, 2025, lithium-ion batteries from landfills and incinerators.",
+      "source": "nh_rsa_149m_27"
+    },
+    {
+      "topic": "Mercury items banned from the trash",
+      "detail": "State law says no one may knowingly throw mercury-added products in landfills, transfer stations or incinerators; they must be kept separate for recycling or hazardous waste disposal.",
+      "source": "nh_rsa_149m"
+    },
+    {
+      "topic": "Yard waste banned from landfills",
+      "detail": "State law bans leaves and yard waste from landfills and incinerators.",
+      "source": "nh_rsa_149m_27"
+    },
+    {
+      "topic": "No PaintCare program",
+      "detail": "New Hampshire is not listed on PaintCare's list of states, so there is no PaintCare paint drop-off network here.",
+      "source": "paintcare_states"
+    },
+    {
+      "topic": "State agency site blocked",
+      "detail": "The NH DES website returned HTTP 403 to OneTrip, so its household hazardous waste collection list and recycling advice were not read.",
+      "source": "nh_des_hhw"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "New Year's Day 2027 closure is listed only in an undated holiday list, so it is not put in closures; only Christmas Day (dated alert of December 14, 2026) is.",
+      "source": "berlin_town"
+    }
+  ],
+  "facilities": {
+    "berlin_dropoff": {
+      "name": "AVRRDD Recycling Center (MRF)",
+      "address": "100 West Milan Road, Berlin, NH 03570",
+      "where": "Androscoggin Valley Regional Refuse Disposal District recycling center on West Milan Road (Route 110). Berlin's page: \"For recycling items not picked up by City Curbside Pickup, you may bring them to the AVRRDD Recycling Station, 100 West Milan Road.\"",
+      "regular_hours": {
+        "Mon": [
+          [
+            "07:00",
+            "16:00"
+          ]
+        ],
+        "Tue": [
+          [
+            "07:00",
+            "16:00"
+          ]
+        ],
+        "Wed": [
+          [
+            "07:00",
+            "16:00"
+          ]
+        ],
+        "Thu": [
+          [
+            "07:00",
+            "16:00"
+          ]
+        ],
+        "Fri": [
+          [
+            "07:00",
+            "16:00"
+          ]
+        ],
+        "Sat": [
+          [
+            "07:00",
+            "16:00"
+          ]
+        ]
+      },
+      "phone": "603-752-7259",
+      "sources": [
+        "berlin_source_1"
+      ],
+      "schedule_notes": [
+        "Hours as published: Monday through Saturday 7 am to 4 pm",
+        "Holidays observed: New Year's Day, President's Day, Memorial Day, Independence Day, Labor Day, Thanksgiving Day, and Christmas Day.",
+        "New Years Eve and Christmas Eve will be a 1/2 day closing at 11 am."
+      ],
+      "closures": [
+        "2026-12-25",
+        "2027-01-01",
+        "2027-11-25",
+        "2027-12-25"
+      ],
+      "closures_checked": true,
+      "eligibility_known": true,
+      "eligibility": [
+        "No Permit Required.",
+        "Serves Berlin, Dummer, Errol, Gorham, Jefferson, Milan, Northumberland, Randolph, Stark and the unincorporated places of Coös County."
+      ],
+      "prep": []
+    },
+    "berlin_dropoff_2": {
+      "name": "AVRRDD Transfer Station",
+      "address": "100 West Milan Road, Berlin, NH 03570",
+      "where": "Androscoggin Valley Regional Refuse Disposal District transfer station on West Milan Road (Route 110), same address as the recycling center. Berlin issues residents its permits (AVRRDD Transfer Station Permits page).",
+      "regular_hours": {
+        "Tue": [
+          [
+            "07:00",
+            "15:30"
+          ]
+        ],
+        "Wed": [
+          [
+            "07:00",
+            "15:30"
+          ]
+        ],
+        "Thu": [
+          [
+            "07:00",
+            "15:30"
+          ]
+        ],
+        "Fri": [
+          [
+            "07:00",
+            "15:30"
+          ]
+        ],
+        "Sat": [
+          [
+            "07:00",
+            "15:30"
+          ]
+        ]
+      },
+      "phone": "603-752-7259",
+      "sources": [
+        "berlin_source_2"
+      ],
+      "schedule_notes": [
+        "Hours as published: Tuesday through Saturday 7 am to 3:30 pm. CLOSED SUNDAY AND MONDAY",
+        "Holiday schedule: closed New Year's Day, President's Day, Memorial Day, Independence Day, Labor Day, Thanksgiving Day, Christmas Eve (1/2 day), Christmas Day.",
+        "Closed annually for Household Hazardous Waste Day (first Saturday in June typically; June 13, 2026)."
+      ],
+      "closures": [
+        "2026-12-25",
+        "2027-01-01",
+        "2027-11-25",
+        "2027-12-25"
+      ],
+      "closures_checked": true,
+      "eligibility_known": true,
+      "eligibility": [
+        "A permit, issued by your municipality, will always be required for admittance to the Transfer Station.",
+        "City of Berlin Residential Passes are available at the City Hall Registrations/Finance Office. A current vehicle registration obtained in the City of Berlin is required to receive your Free residential permit. Only one free permit per household once a 'calendar year' is allowed.",
+        "The white copy (receipt) never expires and is used for a limited list of items; the yellow one-day pass is for the Landfill Container Designated Drop-off Area for other items.",
+        "Additional permits (AVRRDD quadruple form, 4 colored one-day passes) may be purchased once every 12 months with a current Berlin vehicle registration.",
+        "Vehicles up to and including a 3/4 ton pickup (box volume of 8'x4'x2', 64 cubic feet).",
+        "Tire permits: Residents are allowed to dispose of up to four tires per registered vehicle for free. Additional tire permits are available for a fee.",
+        "Refrigerator, Air Conditioner, and Dehumidifier Permits: The cost for the disposal of each item is $10."
+      ],
+      "prep": []
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "facility",
+        "facility": "berlin_dropoff_2",
+        "why": "AVRRDD Transfer Station takes computers or laptops. Computers and TVs go to the AVRRDD Transfer Station with your Berlin permit; give them to the attendant separately.",
+        "sources": [
+          "berlin_source_2",
+          "berlin_town"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "facility",
+        "facility": "berlin_dropoff_2",
+        "why": "AVRRDD Transfer Station takes TVs or other electronics.",
+        "sources": [
+          "berlin_source_2"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip could not find a statewide rule for plastic bags. Check with your town transfer station. Ask Berlin at 603-752-4450.",
+        "sources": [
+          "nh_rsa_149m"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "New Hampshire is not on PaintCare's list of states, so there is no PaintCare paint drop-off network here. Ask your town about its household hazardous waste collection day. Ask Berlin at 603-752-4450.",
+          "sources": [
+            "paintcare_states"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "New Hampshire is not on PaintCare's list of states with a paint drop-off program, and OneTrip could not read the state's own advice on latex paint. Ask your town transfer station. Ask Berlin at 603-752-4450.",
+          "sources": [
+            "paintcare_states"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. New Hampshire is not on PaintCare's list of states, so there is no PaintCare paint drop-off network here. Ask your town about its household hazardous waste collection day. New Hampshire is not on PaintCare's list of states with a paint drop-off program, and OneTrip could not read the state's own advice on latex paint. Ask your town transfer station. Ask Berlin at 603-752-4450.",
+          "sources": [
+            "paintcare_states"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "State law limits mercury in alkaline batteries sold in New Hampshire, but OneTrip could not read state advice on throwing them away. Ask your town transfer station. Ask Berlin at 603-752-4450.",
+          "sources": [
+            "nh_rsa_149m"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "facility",
+          "facility": "berlin_dropoff",
+          "why": "AVRRDD Recycling Center (MRF) takes rechargeable batteries.",
+          "sources": [
+            "berlin_source_1"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "facility",
+          "facility": "berlin_dropoff",
+          "why": "AVRRDD Recycling Center (MRF) takes car batteries.",
+          "sources": [
+            "berlin_source_1"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. State law limits mercury in alkaline batteries sold in New Hampshire, but OneTrip could not read state advice on throwing them away. Ask your town transfer station. Since July 1, 2025, New Hampshire law (RSA 149-M:27) bans lithium-ion batteries from landfills and incinerators. Ask your town transfer station or household hazardous waste day how to recycle them; OneTrip found no statewide drop-off site. New Hampshire law (RSA 149-M:27) bans wet-cell batteries, such as car batteries, from landfills and incinerators. Ask your town transfer station how it takes them. Ask Berlin at 603-752-4450.",
+          "sources": [
+            "nh_rsa_149m",
+            "nh_rsa_149m_27"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "facility",
+        "facility": "berlin_dropoff",
+        "why": "AVRRDD Recycling Center (MRF) takes used motor oil.",
+        "sources": [
+          "berlin_source_1"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "In New Hampshire, towns and regions hold their own household hazardous waste collection days. OneTrip could not read the state's list (the NH DES site blocked us), so check your town for dates or call NH DES at 603-271-2047. Ask Berlin at 603-752-4450.",
+        "sources": [
+          "nh_des_hhw",
+          "portsmouth_hhw"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip could not find a statewide rule for clothing and textiles. Check with your town transfer station. Ask Berlin at 603-752-4450.",
+        "sources": [
+          "nh_rsa_149m"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "facility",
+        "facility": "berlin_dropoff_2",
+        "why": "AVRRDD Transfer Station takes brush and leaves. At the AVRRDD Transfer Station with a Berlin permit (white receipt). Brush no larger than 5 inches in diameter.",
+        "sources": [
+          "berlin_source_2",
+          "berlin_town"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "facility",
+        "facility": "berlin_dropoff",
+        "why": "Berlin doesn't list cardboard in its curbside pickup, but AVRRDD Recycling Center (MRF) takes it.",
+        "sources": [
+          "berlin_source_1"
+        ]
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "OneTrip could not find a statewide rule for empty aerosol cans. Ask your town transfer station. Ask Berlin at 603-752-4450.",
+          "sources": [
+            "nh_rsa_149m"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "OneTrip could not find statewide advice for spray paint cans that are not empty. Ask your town about its household hazardous waste collection day. Ask Berlin at 603-752-4450.",
+          "sources": [
+            "nh_rsa_149m"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "OneTrip could not find statewide advice for aerosol cans that are not empty. Ask your town about its household hazardous waste collection day. Ask Berlin at 603-752-4450.",
+          "sources": [
+            "nh_rsa_149m"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. OneTrip could not find statewide advice for spray paint cans that are not empty. Ask your town about its household hazardous waste collection day. OneTrip could not find statewide advice for aerosol cans that are not empty. Ask your town about its household hazardous waste collection day. Ask Berlin at 603-752-4450.",
+          "sources": [
+            "nh_rsa_149m"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "home",
+        "why": "No trip needed: Berlin collects bottles and cans at the curb. Glass food jars and beverage bottles and aluminum and tin cans (no larger than one gallon) go in curbside recycling every other week. Rinse and remove caps.",
+        "sources": [
+          "berlin_items_1"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "facility",
+          "facility": "berlin_dropoff_2",
+          "why": "AVRRDD Transfer Station takes fluorescent tubes. Fluorescents are taken at the AVRRDD Transfer Station with your Berlin permit. Give them to the attendant separately.",
+          "sources": [
+            "berlin_source_2"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "facility",
+          "facility": "berlin_dropoff_2",
+          "why": "AVRRDD Transfer Station takes CFLs. Fluorescents are taken at the AVRRDD Transfer Station with your Berlin permit. Give them to the attendant separately.",
+          "sources": [
+            "berlin_source_2"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Berlin's policy for LED and older-style bulbs, so it won't guess. Ask Berlin at 603-752-4450.",
+          "sources": [
+            "berlin_town"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Ask Berlin at 603-752-4450.",
+          "sources": [
+            "berlin_source_2",
+            "berlin_town"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "facility",
+        "facility": "berlin_dropoff_2",
+        "why": "AVRRDD Transfer Station takes car tires. Get a tire permit from the City. Residents may dispose of up to four tires per registered vehicle for free; additional tire permits cost a fee.",
+        "sources": [
+          "berlin_items_2"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "facility",
+          "facility": "berlin_dropoff_2",
+          "why": "AVRRDD Transfer Station takes fridges, freezers and other cooling appliances. Refrigerators, air conditioners and dehumidifiers need a separate City permit; the cost is $10 per item.",
+          "sources": [
+            "berlin_items_2"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "facility",
+          "facility": "berlin_dropoff_2",
+          "why": "AVRRDD Transfer Station takes large appliances. Scrap metal includes all appliances except those containing refrigerant gases. Hot water heaters must be drained.",
+          "sources": [
+            "berlin_items_3"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "facility",
+          "facility": "berlin_dropoff_2",
+          "why": "AVRRDD Transfer Station takes scrap metal. Scrap metal goes to the AVRRDD Transfer Station with your Berlin permit (white receipt). Gas grills, lawn mowers and snowblowers must be drained.",
+          "sources": [
+            "berlin_items_3"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Ask Berlin at 603-752-4450.",
+          "sources": [
+            "berlin_items_2",
+            "berlin_items_3"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "facility",
+          "facility": "berlin_dropoff_2",
+          "why": "AVRRDD Transfer Station takes propane tanks. Propane tanks are taken at the AVRRDD Transfer Station with your Berlin permit. Give them to the attendant separately.",
+          "sources": [
+            "berlin_items_3"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Berlin sends these, so it won't guess. Never put one in the trash or recycling. Ask Berlin at 603-752-4450.",
+          "sources": [
+            "nh_rsa_149m"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Ask Berlin at 603-752-4450.",
+          "sources": [
+            "berlin_items_3"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "nh_rsa_149m"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

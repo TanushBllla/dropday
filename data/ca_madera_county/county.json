@@ -1,0 +1,313 @@
+{
+ "_about": "Madera County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Madera County",
+ "state": "CA",
+ "sources": {
+  "ca_madera_city_landfill": {
+   "title": "City of Madera: Landfill and Household Hazardous Waste Facility (describes county-owned Fairmead Landfill; hours for both sites)",
+   "url": "https://www.madera.gov/living-in-madera/trash-recycling/landfill-and-household-hazardous-waste-facility/",
+   "date": "undated web page, seen 2026-12-16"
+  },
+  "ca_madera_city_hhw": {
+   "title": "City of Madera: Household Hazardous Waste",
+   "url": "https://www.madera.gov/living-in-madera/trash-recycling/landfill-and-household-hazardous-waste-facility/household-hazardous-waste/",
+   "date": "undated web page, seen 2026-12-16"
+  },
+  "ca_madera_city_ewaste": {
+   "title": "City of Madera: Electronic Waste Recycling",
+   "url": "https://www.madera.gov/living-in-madera/trash-recycling/recycling/electronic-waste-recycling/",
+   "date": "undated web page, seen 2026-12-16"
+  },
+  "ca_paintcare": {
+   "title": "PaintCare California drop-off locations",
+   "url": "https://www.paintcare.org/states/california/",
+   "date": "web page mentions 2025 annual report and May 2027 fee change; seen 2026-12-16"
+  },
+  "ca_calrecycle_electronics": {
+   "title": "CalRecycle: Electronic waste",
+   "url": "https://calrecycle.ca.gov/electronics/",
+   "date": "undated web page, seen 2026-12-16"
+  },
+  "ca_calrecycle_usedoil": {
+   "title": "CalRecycle: Used oil recycling",
+   "url": "https://calrecycle.ca.gov/usedoil/",
+   "date": "undated web page, seen 2026-12-16"
+  },
+  "ca_madera_city_oil": {
+   "title": "City of Madera: Residential Motor Oil Recycling",
+   "url": "https://www.madera.gov/living-in-madera/trash-recycling/recycling/residential-motor-oil-recycling/",
+   "date": "undated web page, seen 2026-12-16"
+  }
+ },
+ "facilities": {
+  "madera_fairmead_landfill": {
+   "name": "Fairmead Landfill (county-owned, run by Red Rock Environmental Group)",
+   "address": "21739 Road 19, Chowchilla, CA 93610",
+   "where": "Fairmead, between Madera and Chowchilla",
+   "phone": "559-665-1310",
+   "sources": [
+    "ca_madera_city_landfill",
+    "ca_madera_city_ewaste",
+    "ca_madera_city_hhw"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "08:00",
+      "16:30"
+     ]
+    ],
+    "Tue": [
+     [
+      "08:00",
+      "16:30"
+     ]
+    ],
+    "Wed": [
+     [
+      "08:00",
+      "16:30"
+     ]
+    ],
+    "Thu": [
+     [
+      "08:00",
+      "16:30"
+     ]
+    ],
+    "Fri": [
+     [
+      "08:00",
+      "16:30"
+     ]
+    ],
+    "Sat": [
+     [
+      "07:00",
+      "14:30"
+     ]
+    ]
+   },
+   "event_dates": {},
+   "schedule_notes": [
+    "Closed Sunday and holidays. Holiday dates are not listed on the pages we could read.",
+    "Hours match two City of Madera pages that describe the county landfill. The Madera County website blocked us (403), so call to confirm."
+   ],
+   "closures": [
+    "2026-12-25",
+    "2027-01-01"
+   ],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Open to self-haulers and commercial haulers.",
+    "TVs and computer monitors are accepted free of charge per the City of Madera page."
+   ],
+   "prep": [
+    "Call 559-665-1310 before bringing anything other than TVs and monitors."
+   ]
+  },
+  "madera_fairmead_hhw": {
+   "name": "Madera County Household Hazardous Waste Facility at Fairmead Landfill",
+   "address": "21739 Road 19, Chowchilla, CA 93610",
+   "where": "At the Fairmead Landfill",
+   "phone": "559-665-1310",
+   "sources": [
+    "ca_madera_city_landfill",
+    "ca_madera_city_oil"
+   ],
+   "regular_hours": {
+    "Sat": [
+     [
+      "09:00",
+      "13:00"
+     ]
+    ]
+   },
+   "event_dates": {},
+   "schedule_notes": [
+    "Residents: Saturday 9:00 am to 1:00 pm. Businesses by appointment only: call 559-665-1310.",
+    "Closed July 4, Memorial Day, Labor Day, Thanksgiving Day, Christmas Day, New Year's Day."
+   ],
+   "closures": [
+    "2026-12-25",
+    "2027-01-01"
+   ],
+   "closures_checked": false,
+   "eligibility_known": false,
+   "eligibility": [
+    "The City of Madera page says open for residents. It does not say whether that means only Madera County residents. Call 559-665-1310."
+   ],
+   "prep": [
+    "The pages we could read do not list every accepted product. Used motor oil is accepted on Saturdays 9 am to 1 pm with no appointment. Call 559-665-1310 for anything else."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "facility",
+   "facility": "madera_fairmead_landfill",
+   "why": "The City of Madera says to take old TVs and computer monitors to the Fairmead Landfill, free of charge, during landfill hours. California considers nonworking TV, laptop, tablet and monitor tubes and mercury bulbs hazardous waste, so do not trash them. Laptops are not named on the Madera page, so call 559-665-1310 first.",
+   "sources": [
+    "ca_madera_city_hhw",
+    "ca_madera_city_ewaste",
+    "ca_calrecycle_electronics"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "No Madera County or state page we could open says where to return plastic bags. Ask your trash hauler or the county at 559-665-1310.",
+   "sources": [
+    "ca_madera_city_landfill"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "No official page we could read covers textiles. Ask your hauler or the county at 559-665-1310.",
+   "sources": [
+    "ca_madera_city_landfill"
+   ]
+  },
+  "yard_waste": {
+   "route": "verify",
+   "facility": null,
+   "why": "The City of Madera runs a January curbside leaf cleanup, but its page lists no drop-off site and is for City residents. Outside the City, ask your trash hauler or the county at 559-665-1310.",
+   "sources": [
+    "ca_madera_city_landfill"
+   ]
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "The City of Madera says vendors accept up to 5 gallons of latex and oil-based paint, stain and varnish, and lists Sherwin-Williams, 1809 Howard Rd, Madera, 559-674-8012. PaintCare drop-off is free; find a site at https://www.paintcare.org/drop-off-sites/ and call first. We could not confirm the county facility takes paint.",
+   "sources": [
+    "ca_madera_city_hhw",
+    "ca_paintcare"
+   ]
+  },
+  "paint_latex": {
+   "route": "home",
+   "facility": null,
+   "why": "The City of Madera says to remove the lid and let paint dry outside, or mix it with kitty litter, then put it in the gray garbage container. That advice is from the City's page, so outside the City check with your hauler. Liquid paint can go to a free PaintCare site (locator: https://www.paintcare.org/drop-off-sites/).",
+   "sources": [
+    "ca_madera_city_hhw",
+    "ca_paintcare"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "verify",
+   "facility": null,
+   "why": "The pages we could read list batteries as household hazardous waste but do not say whether alkaline batteries may go in the trash. Call 559-665-1310.",
+   "sources": [
+    "ca_madera_city_hhw"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "verify",
+   "facility": null,
+   "why": "The City of Madera lists batteries as household hazardous waste. We could not confirm the Fairmead facility accepts them. Call 559-665-1310 before going.",
+   "sources": [
+    "ca_madera_city_hhw"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "verify",
+   "facility": null,
+   "why": "No page we could read says where to take lead-acid batteries. Call 559-665-1310.",
+   "sources": [
+    "ca_madera_city_hhw"
+   ]
+  },
+  "motor_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "The City of Madera page says the Fairmead Landfill takes used oil Saturdays only, 9 am to 1 pm, no appointment. We could not confirm it is open to all county residents, so call 559-665-1310 first. CalRecycle also lists certified collection centers at https://www2.calrecycle.ca.gov/UsedOil/CertifiedCenters/ and the toll-free line 1-800-CLEANUP.",
+   "sources": [
+    "ca_madera_city_oil",
+    "ca_calrecycle_usedoil"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "The City of Madera describes cleaners, pesticides, waste oil and gasoline as household hazardous waste and shows a household hazardous waste facility open to residents Saturday 9 am to 1 pm at Fairmead Landfill. The page does not list accepted items or say who counts as a resident, so call 559-665-1310 first.",
+   "sources": [
+    "ca_madera_city_hhw",
+    "ca_madera_city_landfill"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "No page we could read answers this. Ask your trash hauler.",
+   "sources": [
+    "ca_madera_city_hhw"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "Not-empty spray paint is hazardous household waste. The page we could read does not list it for the county facility. Call 559-665-1310.",
+   "sources": [
+    "ca_madera_city_hhw"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "No page we could read answers this for not-empty aerosols. Call 559-665-1310.",
+   "sources": [
+    "ca_madera_city_hhw"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "verify",
+   "facility": null,
+   "why": "We could not open a county or state page on curbside paper and cardboard. Ask your hauler. Mid Valley Disposal is 559-237-9425 for City of Madera customers.",
+   "sources": [
+    "ca_madera_city_hhw"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "Blocked sites",
+   "detail": "maderacounty.com and dtsc.ca.gov returned 403, so hours and accepted items could not be checked on the county's own pages. Facts come from City of Madera pages describing the county facility.",
+   "source": "ca_madera_city_landfill"
+  },
+  {
+   "topic": "HHW accepted items and eligibility",
+   "detail": "No readable page lists what the Fairmead HHW facility accepts, or whether it is for Madera County residents only.",
+   "source": "ca_madera_city_hhw"
+  },
+  {
+   "topic": "Paint fee",
+   "detail": "PaintCare says its fee rises May 1, 2027. Drop-off stays free.",
+   "source": "ca_paintcare"
+  },
+  {
+   "topic": "Phone numbers differ",
+   "detail": "City pages list the landfill at 559-665-1310 and 559-665-3099 (HHW page). Use 559-665-1310.",
+   "source": "ca_madera_city_hhw"
+  },
+  {
+   "topic": "State e-waste law",
+   "detail": "CalRecycle says nonworking TV, laptop, tablet and monitor tubes and mercury bulbs are hazardous waste. Its page links to a 'Waste Banned from Trash' page we could not read.",
+   "source": "ca_calrecycle_electronics"
+  }
+ ],
+ "contact": {
+  "name": "Fairmead Landfill / Madera County",
+  "phone": "559-665-1310",
+  "url": "https://www.madera.gov/living-in-madera/trash-recycling/landfill-and-household-hazardous-waste-facility/"
+ },
+ "directory": {
+  "title": "CalRecycle: Used Oil Certified Collection Centers (statewide locator) and 1-800-CLEANUP",
+  "url": "https://www2.calrecycle.ca.gov/UsedOil/CertifiedCenters/",
+  "agency": "CalRecycle"
+ },
+ "unverified": "maderacounty.com and DTSC blocked automated access (403). Hours come from City of Madera pages. Accepted HHW items, who may use the HHW facility, holiday dates, curbside rules, textiles and bags were not confirmed.",
+ "layer_only": true
+}

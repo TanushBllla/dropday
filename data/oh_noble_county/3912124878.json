@@ -1,0 +1,395 @@
+{
+  "region": "Elk township, Noble County, OH",
+  "town": {
+    "name": "Elk township",
+    "county": "Noble County, OH",
+    "geoid": "3912124878",
+    "area": true
+  },
+  "fallback_contact": "Check https://wasteabate.org, call SouthEastern Ohio Joint Solid Waste Management District (Mike Reiter, District Coordinator) at 740-732-5493.",
+  "sources": {
+    "oh_wasteabate_home": {
+      "title": "SouthEastern Ohio Joint Solid Waste Management District (home page)",
+      "url": "https://www.wasteabate.org",
+      "last_checked": "2026-12-15"
+    },
+    "oh_wasteabate_residential": {
+      "title": "SouthEastern Ohio JSWMD - Residential, recycling and drop-off locations",
+      "url": "https://wasteabate.org/residential/",
+      "last_checked": "2026-12-15"
+    },
+    "oh_wasteabate_special": {
+      "title": "SouthEastern Ohio JSWMD - Special Collections",
+      "url": "https://wasteabate.org/special-collection/",
+      "last_checked": "2026-12-15"
+    },
+    "oh_wasteabate_calendar": {
+      "title": "SouthEastern Ohio JSWMD - Events calendar",
+      "url": "https://wasteabate.org/events-calendar/",
+      "last_checked": "2026-12-15"
+    },
+    "oh_noble_swmd": {
+      "title": "Noble County Ohio - Southeastern Ohio Joint Solid Waste Management",
+      "url": "https://noblecountyohio.gov/southeastern-ohio-joint-solid-waste-management/",
+      "last_checked": "2026-12-15"
+    },
+    "oh_epa_swmd_events": {
+      "title": "Ohio EPA - Special Collection Events by solid waste management district",
+      "url": "https://dam.assets.ohio.gov/image/upload/epa.ohio.gov/Portals/34/document/general/HHW%20collection%20events.pdf",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No 2027 dates",
+      "detail": "The district posts only 2026 event dates (all passed). Call 740-732-5493 or check wasteabate.org for 2027 dates.",
+      "source": "oh_wasteabate_special"
+    },
+    {
+      "topic": "No year-round drop-off found",
+      "detail": "Electronics, batteries, oil and chemicals are collected only at yearly events in Noble County. No staffed site with posted weekly hours was found.",
+      "source": "oh_wasteabate_special"
+    },
+    {
+      "topic": "Recycling trailers",
+      "detail": "Unstaffed trailers take only cardboard, paper, #1 and #2 plastic bottles, cans and glass. Trailer schedule is on the district calendar; hours are not posted.",
+      "source": "oh_wasteabate_calendar"
+    },
+    {
+      "topic": "Not checked",
+      "detail": "Ohio EPA pages for state law (yard waste and electronics policies, statewide battery programs) returned errors, so no state-law claims are made.",
+      "source": "oh_epa_swmd_events"
+    },
+    {
+      "topic": "Old state directory",
+      "detail": "The Ohio EPA directory PDF is dated December 2021. Confirm details with the district at 740-732-5493.",
+      "source": "oh_epa_swmd_events"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Noble County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "oh_wasteabate_home"
+    }
+  ],
+  "facilities": {},
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "The district takes TVs, computers, monitors, printers and phones at its yearly Computer/TV Collection in Noble County, held at the Multi-Agency Building in Caldwell (2026 date was June 25). No 2027 date is posted. The district says to call for dates: 740-732-5493. Call SouthEastern Ohio Joint Solid Waste Management District (Mike Reiter, District Coordinator) at 740-732-5493.",
+        "sources": [
+          "oh_wasteabate_special",
+          "oh_wasteabate_residential"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "The district takes TVs, computers, monitors, printers and phones at its yearly Computer/TV Collection in Noble County, held at the Multi-Agency Building in Caldwell (2026 date was June 25). No 2027 date is posted. The district says to call for dates: 740-732-5493. Call SouthEastern Ohio Joint Solid Waste Management District (Mike Reiter, District Coordinator) at 740-732-5493.",
+        "sources": [
+          "oh_wasteabate_special",
+          "oh_wasteabate_residential"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The district says do not put any plastic bags in the recycling trailers, including trash, shopping and feed bags. Its page does not name another drop-off for them. Call SouthEastern Ohio Joint Solid Waste Management District (Mike Reiter, District Coordinator) at 740-732-5493.",
+        "sources": [
+          "oh_wasteabate_home",
+          "oh_wasteabate_residential"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "Paint, paint thinner, stains and solvents are accepted at the district's Household Hazardous Waste event when scheduled (the Noble County 2026 event was July 18 in Caldwell). The district page does not say oil-based or latex. No 2027 date is posted. Call 740-732-5493. Call SouthEastern Ohio Joint Solid Waste Management District (Mike Reiter, District Coordinator) at 740-732-5493.",
+          "sources": [
+            "oh_wasteabate_special"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "home",
+          "why": "No trip needed: the district says household paint is not hazardous waste. Mix leftover paint with paint hardener, cat litter, oil-dry or sawdust until no liquid is left, or leave the lid off to dry it. Then put it in your regular trash.",
+          "sources": [
+            "oh_wasteabate_home"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. Paint, paint thinner, stains and solvents are accepted at the district's Household Hazardous Waste event when scheduled (the Noble County 2026 event was July 18 in Caldwell). The district page does not say oil-based or latex. No 2027 date is posted. Call 740-732-5493. No trip needed: the district says household paint is not hazardous waste. Mix leftover paint with paint hardener, cat litter, oil-dry or sawdust until no liquid is left, or leave the lid off to dry it. Then put it in your regular trash. Call SouthEastern Ohio Joint Solid Waste Management District (Mike Reiter, District Coordinator) at 740-732-5493.",
+          "sources": [
+            "oh_wasteabate_special",
+            "oh_wasteabate_home"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "Household batteries are accepted at the district's Household Hazardous Waste event when scheduled. The district page does not say whether alkaline batteries may go in the trash. No 2027 event date is posted. Call 740-732-5493. Call SouthEastern Ohio Joint Solid Waste Management District (Mike Reiter, District Coordinator) at 740-732-5493.",
+          "sources": [
+            "oh_wasteabate_special"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "Household and watch batteries are accepted at the district's Household Hazardous Waste event when scheduled. The district page does not name a year-round drop-off. No 2027 date is posted. Call SouthEastern Ohio Joint Solid Waste Management District (Mike Reiter, District Coordinator) at 740-732-5493.",
+          "sources": [
+            "oh_wasteabate_special"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "Auto batteries are accepted at the district's Household Hazardous Waste event when scheduled (Noble County 2026 event was July 18 in Caldwell). No 2027 date is posted. Call SouthEastern Ohio Joint Solid Waste Management District (Mike Reiter, District Coordinator) at 740-732-5493.",
+          "sources": [
+            "oh_wasteabate_special"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. Household batteries are accepted at the district's Household Hazardous Waste event when scheduled. The district page does not say whether alkaline batteries may go in the trash. No 2027 event date is posted. Call 740-732-5493. Household and watch batteries are accepted at the district's Household Hazardous Waste event when scheduled. The district page does not name a year-round drop-off. No 2027 date is posted. Auto batteries are accepted at the district's Household Hazardous Waste event when scheduled (Noble County 2026 event was July 18 in Caldwell). No 2027 date is posted. Call SouthEastern Ohio Joint Solid Waste Management District (Mike Reiter, District Coordinator) at 740-732-5493.",
+          "sources": [
+            "oh_wasteabate_special"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "Used oil and oil filters are accepted at the district's Household Hazardous Waste event when scheduled. The district says oil containers are not accepted at recycling trailers. No 2027 date is posted. Call SouthEastern Ohio Joint Solid Waste Management District (Mike Reiter, District Coordinator) at 740-732-5493.",
+        "sources": [
+          "oh_wasteabate_special",
+          "oh_wasteabate_residential"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "Cleaners, pesticides, solvents, pool chemicals and similar items are accepted at the district's Household Hazardous Waste event when scheduled. Ohio EPA notes these events are usually for residents of the district, and Noble County is in it. No 2027 date is posted. Call SouthEastern Ohio Joint Solid Waste Management District (Mike Reiter, District Coordinator) at 740-732-5493.",
+        "sources": [
+          "oh_wasteabate_special",
+          "oh_epa_swmd_events"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The district lists clothing as not accepted at its recycling trailers. Its page does not name another place for textiles. Call 740-732-5493. Call SouthEastern Ohio Joint Solid Waste Management District (Mike Reiter, District Coordinator) at 740-732-5493.",
+        "sources": [
+          "oh_wasteabate_residential"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "The district lists yard waste as not accepted at its recycling trailers. Its page does not say where to take it. Call 740-732-5493. Call SouthEastern Ohio Joint Solid Waste Management District (Mike Reiter, District Coordinator) at 740-732-5493.",
+        "sources": [
+          "oh_wasteabate_residential"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "oh_wasteabate_residential",
+          "oh_wasteabate_calendar"
+        ],
+        "why": "OneTrip couldn't confirm Elk township's curbside pickup for paper and cardboard. Call SouthEastern Ohio Joint Solid Waste Management District (Mike Reiter, District Coordinator) at 740-732-5493."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The district lists aerosol cans as not accepted at its recycling trailers. Its page does not say how to dispose of empty ones. Call 740-732-5493. Call SouthEastern Ohio Joint Solid Waste Management District (Mike Reiter, District Coordinator) at 740-732-5493.",
+          "sources": [
+            "oh_wasteabate_residential"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "Aerosol cans are not accepted at the recycling trailers. The Household Hazardous Waste event list names paint and stains but not aerosols, so ask the district before bringing them. Call 740-732-5493. Call SouthEastern Ohio Joint Solid Waste Management District (Mike Reiter, District Coordinator) at 740-732-5493.",
+          "sources": [
+            "oh_wasteabate_special",
+            "oh_wasteabate_residential"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "Aerosol cans are not accepted at the recycling trailers. The Household Hazardous Waste event list does not name aerosols, so ask the district first. Call 740-732-5493. Call SouthEastern Ohio Joint Solid Waste Management District (Mike Reiter, District Coordinator) at 740-732-5493.",
+          "sources": [
+            "oh_wasteabate_special",
+            "oh_wasteabate_residential"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. Aerosol cans are not accepted at the recycling trailers. The Household Hazardous Waste event list names paint and stains but not aerosols, so ask the district before bringing them. Call 740-732-5493. Aerosol cans are not accepted at the recycling trailers. The Household Hazardous Waste event list does not name aerosols, so ask the district first. Call 740-732-5493. Call SouthEastern Ohio Joint Solid Waste Management District (Mike Reiter, District Coordinator) at 740-732-5493.",
+          "sources": [
+            "oh_wasteabate_special",
+            "oh_wasteabate_residential"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Elk township's policy for bottles and cans, so it won't guess. Call SouthEastern Ohio Joint Solid Waste Management District (Mike Reiter, District Coordinator) at 740-732-5493.",
+        "sources": [
+          "oh_epa_swmd_events"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Elk township's policy for fluorescent tubes, so it won't guess. Call SouthEastern Ohio Joint Solid Waste Management District (Mike Reiter, District Coordinator) at 740-732-5493.",
+          "sources": [
+            "oh_epa_swmd_events"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Elk township's policy for CFLs, so it won't guess. Call SouthEastern Ohio Joint Solid Waste Management District (Mike Reiter, District Coordinator) at 740-732-5493.",
+          "sources": [
+            "oh_epa_swmd_events"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Elk township's policy for LED and older-style bulbs, so it won't guess. Call SouthEastern Ohio Joint Solid Waste Management District (Mike Reiter, District Coordinator) at 740-732-5493.",
+          "sources": [
+            "oh_epa_swmd_events"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call SouthEastern Ohio Joint Solid Waste Management District (Mike Reiter, District Coordinator) at 740-732-5493.",
+          "sources": [
+            "oh_epa_swmd_events"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Elk township's policy for car tires, so it won't guess. Call SouthEastern Ohio Joint Solid Waste Management District (Mike Reiter, District Coordinator) at 740-732-5493.",
+        "sources": [
+          "oh_epa_swmd_events"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Elk township's policy for fridges, freezers and other cooling appliances, so it won't guess. Call SouthEastern Ohio Joint Solid Waste Management District (Mike Reiter, District Coordinator) at 740-732-5493.",
+          "sources": [
+            "oh_epa_swmd_events"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Elk township's policy for large appliances, so it won't guess. Call SouthEastern Ohio Joint Solid Waste Management District (Mike Reiter, District Coordinator) at 740-732-5493.",
+          "sources": [
+            "oh_epa_swmd_events"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Elk township's policy for scrap metal, so it won't guess. Call SouthEastern Ohio Joint Solid Waste Management District (Mike Reiter, District Coordinator) at 740-732-5493.",
+          "sources": [
+            "oh_epa_swmd_events"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call SouthEastern Ohio Joint Solid Waste Management District (Mike Reiter, District Coordinator) at 740-732-5493.",
+          "sources": [
+            "oh_epa_swmd_events"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Elk township's policy for propane tanks, so it won't guess. Call SouthEastern Ohio Joint Solid Waste Management District (Mike Reiter, District Coordinator) at 740-732-5493.",
+          "sources": [
+            "oh_epa_swmd_events"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Elk township sends these, so it won't guess. Never put one in the trash or recycling. Call SouthEastern Ohio Joint Solid Waste Management District (Mike Reiter, District Coordinator) at 740-732-5493.",
+          "sources": [
+            "oh_wasteabate_home"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call SouthEastern Ohio Joint Solid Waste Management District (Mike Reiter, District Coordinator) at 740-732-5493.",
+          "sources": [
+            "oh_epa_swmd_events"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "oh_wasteabate_home"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

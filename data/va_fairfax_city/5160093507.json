@@ -1,0 +1,506 @@
+{
+  "region": "Fairfax, Fairfax city, VA",
+  "town": {
+    "name": "Fairfax",
+    "county": "Fairfax city, VA",
+    "geoid": "5160093507",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.fairfaxva.gov/recycling, call City of Fairfax Public Works, Refuse and Recycling at 703-385-7837.",
+  "sources": {
+    "va_ffx_hhw": {
+      "title": "City of Fairfax: Hazardous Waste",
+      "url": "https://www.fairfaxva.gov/Services/Trash-Recycling-and-Composting/Hazardous-Waste",
+      "last_checked": "2026-12-15"
+    },
+    "va_ffx_checklist": {
+      "title": "City of Fairfax Recycling Yes/No List (print)",
+      "url": "https://www.fairfaxva.gov/files/content/city/v/13/services/trash-recycling-and-composting/recycling/yes-no-checklist-print.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "va_ffx_swmp": {
+      "title": "City of Fairfax Solid Waste Management Plan 2026-2046",
+      "url": "https://www.fairfaxva.gov/files/assets/city/v/1/public-works/documents/trash-and-recycling/2026-city-of-fairfax-solid-waste-management-plan.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "va_fxco_hhw": {
+      "title": "Fairfax County: Household Hazardous Waste",
+      "url": "https://www.fairfaxcounty.gov/publicworks/recycling-trash/household-hazardous-waste",
+      "last_checked": "2026-12-15"
+    },
+    "va_fxco_elec": {
+      "title": "Fairfax County: Electronics",
+      "url": "https://www.fairfaxcounty.gov/publicworks/recycling-trash/electronics",
+      "last_checked": "2026-12-15"
+    },
+    "va_fxco_hours": {
+      "title": "Fairfax County: Recycling and Trash Locations and Hours",
+      "url": "https://www.fairfaxcounty.gov/publicworks/recycling-trash/residential-customer-hours",
+      "last_checked": "2026-12-15"
+    },
+    "va_fxco_holiday": {
+      "title": "Fairfax County: Holiday Hours",
+      "url": "https://www.fairfaxcounty.gov/publicworks/recycling-trash/holiday-hours",
+      "last_checked": "2026-12-15"
+    },
+    "va_deq_recycling": {
+      "title": "Virginia DEQ: Statewide Recycling Programs",
+      "url": "https://www.deq.virginia.gov/land-waste/waste-management/recycling/statewide-recycling-programs",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "Eligibility conflict",
+      "detail": "Fairfax County's pages say free hazardous waste and e-waste disposal is for Fairfax County residents only. The City of Fairfax page says City residents may use the county sites and may be asked for City proof of residency. OneTrip follows the City page; bring ID.",
+      "source": "va_ffx_hhw"
+    },
+    {
+      "topic": "No event dates",
+      "detail": "These are permanent sites, so no one-day event dates are listed.",
+      "source": "va_fxco_hours"
+    },
+    {
+      "topic": "I-95 Landfill",
+      "detail": "Household hazardous waste and e-waste only on Wednesday and Saturday. I-66 is the better choice most days.",
+      "source": "va_fxco_hours"
+    },
+    {
+      "topic": "State pages",
+      "detail": "Virginia DEQ pages blocked direct fetch (403). State law facts rest on the City plan and county page. No Virginia landfill ban on electronics or mercury bulbs was confirmed.",
+      "source": "va_deq_recycling"
+    },
+    {
+      "topic": "Light bulbs",
+      "detail": "City checklist sends light bulbs to I-66; county lists compact fluorescent bulbs and tubes as accepted.",
+      "source": "va_ffx_checklist"
+    },
+    {
+      "topic": "Holiday early closings",
+      "detail": "Both county sites close at 1 p.m. on Christmas Eve (2026-12-24) and 2 p.m. on New Year's Eve, and are closed Christmas Day and New Year's Day.",
+      "source": "va_fxco_holiday"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Fairfax city's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "va_ffx_hhw"
+    }
+  ],
+  "facilities": {
+    "va_i66_transfer": {
+      "name": "Fairfax County I-66 Transfer Station (household hazardous waste and e-waste area)",
+      "address": "4618 West Ox Road, Fairfax, VA 22030",
+      "where": "Fairfax County's I-66 Transfer Station; the City sends residents here.",
+      "regular_hours": {
+        "Mon": [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ],
+        "Tue": [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ],
+        "Thu": [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ],
+        "Fri": [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ],
+        "Sat": [
+          [
+            "07:00",
+            "16:00"
+          ]
+        ],
+        "Sun": [
+          [
+            "07:00",
+            "16:00"
+          ]
+        ]
+      },
+      "phone": "703-631-1179",
+      "sources": [
+        "va_ffx_hhw",
+        "va_fxco_hhw",
+        "va_fxco_hours",
+        "va_fxco_holiday"
+      ],
+      "schedule_notes": [
+        "Hours shown are for household hazardous waste and electronics. Open Sun, Mon, Tue, Thu, Fri, Sat; closed Wednesday. Tue and Thu open noon to 5 p.m.",
+        "Regular trash and recycling hours here are Mon-Fri 7 a.m.-5 p.m. and Sat-Sun 7 a.m.-4 p.m.",
+        "County holiday page: the I-66 and I-95 complexes are closed Independence Day, Thanksgiving, Christmas Day, New Year's Day and Easter Sunday. They close at 1 p.m. on Christmas Eve (2026-12-24) and 2 p.m. on New Year's Eve. All other holidays: regular hours. The page lists holidays, not dates; dates here are computed."
+      ],
+      "closures": [
+        "2026-12-25",
+        "2027-01-01",
+        "2027-03-28",
+        "2027-07-04",
+        "2027-11-25",
+        "2027-12-25"
+      ],
+      "closures_checked": false,
+      "eligibility_known": true,
+      "eligibility": [
+        "Fairfax County's own pages say free disposal is for Fairfax County residents only and proof of residency may be required.",
+        "The City of Fairfax page says City residents may use this site; proof of City residency may be required (driver's license, state ID, property tax bill or utility bill).",
+        "Not open to businesses."
+      ],
+      "prep": [
+        "Bring a photo ID or a bill showing your City address.",
+        "Drop-off is not allowed after hours."
+      ]
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "facility",
+        "facility": "va_i66_transfer",
+        "why": "The City's recycling list sends electronics to the I-66 Transfer Station. The county takes computers, laptops, TVs, monitors and phones, up to ten large items per visit. Also open Wed and Sat: the I-95 Landfill in Lorton. Virginia law requires computer makers to offer free take-back.",
+        "sources": [
+          "va_ffx_checklist",
+          "va_fxco_elec",
+          "va_ffx_swmp"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "facility",
+        "facility": "va_i66_transfer",
+        "why": "The City's recycling list sends electronics to the I-66 Transfer Station. The county takes computers, laptops, TVs, monitors and phones, up to ten large items per visit. Also open Wed and Sat: the I-95 Landfill in Lorton. Virginia law requires computer makers to offer free take-back.",
+        "sources": [
+          "va_ffx_checklist",
+          "va_fxco_elec",
+          "va_ffx_swmp"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The City says to return plastic bags to a participating grocery or retail store. Do not put them in the curbside cart. The City does not name one site, so check your store. Call City of Fairfax Public Works, Refuse and Recycling at 703-385-7837.",
+        "sources": [
+          "va_ffx_checklist"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "facility",
+          "facility": "va_i66_transfer",
+          "why": "The county household hazardous waste program takes paint, stains, thinners and varnish from residents at the I-66 Transfer Station. Also open Wed and Sat: the I-95 Landfill.",
+          "sources": [
+            "va_fxco_hhw",
+            "va_ffx_hhw"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "home",
+          "why": "No trip needed: the City and county say dry latex paint in the can with the lid off, then put the can in the trash. If it cannot dry, take it to the I-66 Transfer Station, or to the I-95 Landfill Lot B latex-only drop-off.",
+          "sources": [
+            "va_ffx_hhw",
+            "va_fxco_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. The county household hazardous waste program takes paint, stains, thinners and varnish from residents at the I-66 Transfer Station. Also open Wed and Sat: the I-95 Landfill. No trip needed: the City and county say dry latex paint in the can with the lid off, then put the can in the trash. If it cannot dry, take it to the I-66 Transfer Station, or to the I-95 Landfill Lot B latex-only drop-off. Call City of Fairfax Public Works, Refuse and Recycling at 703-385-7837.",
+          "sources": [
+            "va_fxco_hhw",
+            "va_ffx_hhw"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "facility",
+          "facility": "va_i66_transfer",
+          "why": "The City's recycling list says to drop off batteries at the I-66 Transfer Station. The City's 2026 plan says alkaline batteries are generally safe in the trash, so a trip is optional.",
+          "sources": [
+            "va_ffx_checklist",
+            "va_ffx_swmp"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "facility",
+          "facility": "va_i66_transfer",
+          "why": "The county takes rechargeable batteries at the I-66 Transfer Station hazardous waste area (Sun, Mon, Tue and Thu afternoon, Fri, Sat). The City plan says button and coin batteries also go to a hazardous waste site. Also open Wed and Sat: the I-95 Landfill. Call2Recycle retail drop-offs also exist, but OneTrip does not pick a store.",
+          "sources": [
+            "va_fxco_hhw",
+            "va_fxco_elec",
+            "va_ffx_swmp",
+            "va_ffx_checklist"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "The county household hazardous waste list does not name car batteries. The City's 2026 plan says auto batteries are taken by HHW programs and auto battery retailers. Call 703-324-5068 (county hazardous waste info-line) to confirm. Call City of Fairfax Public Works, Refuse and Recycling at 703-385-7837.",
+          "sources": [
+            "va_fxco_hhw",
+            "va_ffx_swmp"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. The City's recycling list says to drop off batteries at the I-66 Transfer Station. The City's 2026 plan says alkaline batteries are generally safe in the trash, so a trip is optional. The county takes rechargeable batteries at the I-66 Transfer Station hazardous waste area (Sun, Mon, Tue and Thu afternoon, Fri, Sat). The City plan says button and coin batteries also go to a hazardous waste site. Also open Wed and Sat: the I-95 Landfill. Call2Recycle retail drop-offs also exist, but OneTrip does not pick a store. The county household hazardous waste list does not name car batteries. The City's 2026 plan says auto batteries are taken by HHW programs and auto battery retailers. Call 703-324-5068 (county hazardous waste info-line) to confirm. Call City of Fairfax Public Works, Refuse and Recycling at 703-385-7837.",
+          "sources": [
+            "va_ffx_checklist",
+            "va_ffx_swmp",
+            "va_fxco_hhw",
+            "va_fxco_elec"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "facility",
+        "facility": "va_i66_transfer",
+        "why": "The county household hazardous waste program lists motor oil among accepted automotive fluids at the I-66 Transfer Station. Also open Wed and Sat: the I-95 Landfill.",
+        "sources": [
+          "va_fxco_hhw"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "facility",
+        "facility": "va_i66_transfer",
+        "why": "The county takes cleaners, pesticides, pool chemicals, solvents and similar products free from residents at the I-66 Transfer Station. Also open Wed and Sat: the I-95 Landfill. Do not pour them down storm drains.",
+        "sources": [
+          "va_fxco_hhw",
+          "va_ffx_hhw"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "facility",
+        "facility": "va_i66_transfer",
+        "why": "The City's recycling guide lists the I-66 Transfer Station as the clothing and textiles drop-off. The guide does not give hours for it, so check before you go. Clothing and shoes do not go in the curbside cart.",
+        "sources": [
+          "va_ffx_checklist"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "home",
+        "why": "No trip needed: the City collects yard waste curbside (in a paper bag or your own container), plus brush and vacuumed leaves. Ask the City for the pickup schedule.",
+        "sources": [
+          "va_ffx_swmp"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "va_ffx_checklist",
+          "va_ffx_swmp"
+        ],
+        "why": "OneTrip couldn't confirm Fairfax's curbside pickup for paper and cardboard. Call City of Fairfax Public Works, Refuse and Recycling at 703-385-7837."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "home",
+          "why": "No trip needed: the City's list says empty aerosol cans go in the curbside recycling cart.",
+          "sources": [
+            "va_ffx_checklist"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "facility",
+          "facility": "va_i66_transfer",
+          "why": "Aerosol spray cans that are not empty are household hazardous waste. The county lists aerosols (spray cans) as accepted at the I-66 Transfer Station. Also open Wed and Sat: the I-95 Landfill.",
+          "sources": [
+            "va_fxco_hhw",
+            "va_ffx_hhw"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "facility",
+          "facility": "va_i66_transfer",
+          "why": "Aerosol spray cans that are not empty are household hazardous waste. The county lists aerosols (spray cans) as accepted at the I-66 Transfer Station. Also open Wed and Sat: the I-95 Landfill.",
+          "sources": [
+            "va_fxco_hhw",
+            "va_ffx_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "facility",
+          "facility": "va_i66_transfer",
+          "why": "Aerosol spray cans that are not empty are household hazardous waste. The county lists aerosols (spray cans) as accepted at the I-66 Transfer Station. Also open Wed and Sat: the I-95 Landfill.",
+          "sources": [
+            "va_fxco_hhw",
+            "va_ffx_hhw"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Fairfax's policy for bottles and cans, so it won't guess. Call City of Fairfax Public Works, Refuse and Recycling at 703-385-7837.",
+        "sources": [
+          "va_deq_recycling"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Fairfax's policy for fluorescent tubes, so it won't guess. Call City of Fairfax Public Works, Refuse and Recycling at 703-385-7837.",
+          "sources": [
+            "va_deq_recycling"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Fairfax's policy for CFLs, so it won't guess. Call City of Fairfax Public Works, Refuse and Recycling at 703-385-7837.",
+          "sources": [
+            "va_deq_recycling"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Fairfax's policy for LED and older-style bulbs, so it won't guess. Call City of Fairfax Public Works, Refuse and Recycling at 703-385-7837.",
+          "sources": [
+            "va_deq_recycling"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call City of Fairfax Public Works, Refuse and Recycling at 703-385-7837.",
+          "sources": [
+            "va_deq_recycling"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Fairfax's policy for car tires, so it won't guess. Call City of Fairfax Public Works, Refuse and Recycling at 703-385-7837.",
+        "sources": [
+          "va_deq_recycling"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Fairfax's policy for fridges, freezers and other cooling appliances, so it won't guess. Call City of Fairfax Public Works, Refuse and Recycling at 703-385-7837.",
+          "sources": [
+            "va_deq_recycling"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Fairfax's policy for large appliances, so it won't guess. Call City of Fairfax Public Works, Refuse and Recycling at 703-385-7837.",
+          "sources": [
+            "va_deq_recycling"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Fairfax's policy for scrap metal, so it won't guess. Call City of Fairfax Public Works, Refuse and Recycling at 703-385-7837.",
+          "sources": [
+            "va_deq_recycling"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call City of Fairfax Public Works, Refuse and Recycling at 703-385-7837.",
+          "sources": [
+            "va_deq_recycling"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Fairfax's policy for propane tanks, so it won't guess. Call City of Fairfax Public Works, Refuse and Recycling at 703-385-7837.",
+          "sources": [
+            "va_deq_recycling"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Fairfax sends these, so it won't guess. Never put one in the trash or recycling. Call City of Fairfax Public Works, Refuse and Recycling at 703-385-7837.",
+          "sources": [
+            "va_ffx_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call City of Fairfax Public Works, Refuse and Recycling at 703-385-7837.",
+          "sources": [
+            "va_deq_recycling"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "va_ffx_hhw"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

@@ -43,12 +43,45 @@ if PHOTO_MODEL is not None:  # load the image network now, so the first photo is
 CHESTERFIELD, OLD_BRIDGE = "3400512670", "3402354705"  # Census town ids
 RULESETS = {geoid: rl.load(rl.DATA / name) for geoid, name in pl.STATEWIDE["verified_towns"].items()}
 RULES = RULESETS[CHESTERFIELD]  # item labels and questions are the same in every town's rules (tested)
+# Light (statewide-only) layers plan a place from its state's programs alone: the app still plans them, but counts and
+# lists only places planned from their own town's or county's official pages.
+LIGHT_DIRS = {f.parent.name for f in rl.DATA.glob("*/county.json") if json.loads(f.read_text(encoding="utf-8")).get("light")}
+LIGHT = {g for g, name in pl.STATEWIDE["verified_towns"].items() if Path(name).parent.name in LIGHT_DIRS}
+FULL = [g for g in RULESETS if g not in LIGHT]
+FULL_SET = set(FULL)
+ALL_STATES = sorted({pl.state_of(g) for g in RULESETS}, key=lambda s: (s != "NJ", pl.STATE_NAMES[s]))
 HOOK_TOWNS = [RULESETS[g]["town"]["name"] for g in (CHESTERFIELD, OLD_BRIDGE) if g in RULESETS]  # the two-county demo
+def area_of(geoid):
+    """Where a town is counted on the page: its county in New Jersey, its state elsewhere."""
+    return pl.TOWNS[geoid]["county"] if pl.state_of(geoid) == "NJ" else pl.STATE_NAMES[pl.state_of(geoid)]
+
+
 BY_COUNTY = {}  # county -> its verified towns, by name
-for _g in sorted(RULESETS, key=lambda g: RULESETS[g]["town"]["name"]):
+for _g in sorted(FULL, key=lambda g: RULESETS[g]["town"]["name"]):
     BY_COUNTY.setdefault(RULESETS[_g]["town"]["county"], []).append(_g)
 BURLINGTON = BY_COUNTY.get("Burlington County", [])
-GROUPED = dict(sorted(((c, t) for c, t in BY_COUNTY.items() if len(t) > 2), key=lambda ct: -len(ct[1])))  # counties listed as a count; 1-2 towns are named
+BY_AREA = {}
+for _g in BY_COUNTY.values():
+    for _t in _g:
+        BY_AREA.setdefault(area_of(_t), []).append(_t)
+GROUPED = dict(sorted(((c, t) for c, t in BY_AREA.items() if len(t) > 2), key=lambda ct: -len(ct[1])))  # areas listed as a count; 1-2 towns are named
+AREA_SIZE = {}
+for _t in pl.TOWNS:
+    AREA_SIZE[area_of(_t)] = AREA_SIZE.get(area_of(_t), 0) + 1
+COVERED_STATES = sorted({pl.state_of(g) for g in FULL}, key=lambda s: (s != "NJ", pl.STATE_NAMES[s]))
+LOOKUP_STATES = sorted({row["state"] for row in pl.TOWNS.values()}, key=lambda s: (s != "NJ", pl.STATE_NAMES[s]))
+NEW_ENGLAND = {"CT", "MA", "ME", "NH", "RI", "VT"}
+
+
+def states_phrase(states):
+    """'New Jersey', 'New Jersey and Rhode Island', or 'New Jersey, Delaware and New England' once three or more
+    New England states are in."""
+    ne = [s for s in states if s in NEW_ENGLAND]
+    names = [pl.STATE_NAMES[s] for s in states if s not in NEW_ENGLAND or len(ne) < 3] + (["New England"] if len(ne) >= 3 else [])
+    return names[0] if len(names) == 1 else ", ".join(names[:-1]) + " and " + names[-1]
+
+
+WHERE = states_phrase(LOOKUP_STATES)       # where the town box finds towns
 MAX_ITEMS = 8
 ITEM_CHOICES = [(info["label"], item_id) for item_id, info in RULES["items"].items()]
 EXAMPLE = "a dead Chromebook\nthe plastic bags my groceries came in\nhalf a can of paint"
@@ -522,7 +555,7 @@ def send_phone_photo(path, code, sent):
             "<p>Take another, or go back to the computer to check each item.</p>"), gr.update(value=None), sent
 
 
-# ---------- where: town or ZIP (New Jersey only). A street address is optional and stays in the browser ----------
+# ---------- where: town or ZIP (the states in the lookup). A street address is optional and stays in the browser ----------
 
 def town_note(kind, chip, body):
     """The line under the town box. kind: ok (verified), dir (directory only) or ask (needs a fix)."""
@@ -535,6 +568,10 @@ def town_status(geoid):
     if not geoid:
         return ""
     name = f"<strong>{esc(pl.label(geoid))}.</strong>"
+    if geoid in LIGHT:
+        state = pl.STATE_NAMES.get(pl.state_of(geoid), "your state")
+        return town_note("dir", "Statewide guidance", f"{name} OneTrip hasn't read this area's local pages yet. It shows "
+                         f"which official {esc(state)} programs take each item and where to look up the nearest site.")
     if pl.is_verified(geoid):
         return town_note("ok", "Ready to plan", f"{name} OneTrip can plan your whole trip here, "
                          "using official local policies.")
@@ -564,11 +601,11 @@ def resolve_town(query):
         return (None, town_note("ask", "Choose one", f"That {what} more than one town. Choose yours below."),
                 gr.update(visible=True, value=None, choices=[(pl.label(g), g) for g in result["candidates"]]))
     if result["status"] == "empty":
-        return None, town_note("ask", "Town needed", "Type a New Jersey town or ZIP code."), hide
+        return None, town_note("ask", "Town needed", f"Type a town or ZIP code in {WHERE}."), hide
     if re.match(r"\s*\d+\s+[A-Za-z]", query):
         return (None, town_note("ask", "Looks like a street address", "Type it in the street address box below instead, "
                                 "then press <strong>Use this address</strong>."), hide)
-    return (None, town_note("ask", "Not found", f"No New Jersey town or ZIP code matches “{esc(query.strip())}”. "
+    return (None, town_note("ask", "Not found", f"No town or ZIP code in {WHERE} matches “{esc(query.strip())}”. "
                             "Check the spelling, or try your 5-digit ZIP code."), hide)
 
 
@@ -605,7 +642,7 @@ def other_town(town):
     """The verified town to compare with: the other county's demo town, so the two plans come from different
     rules (Old Bridge for every Burlington town, Chesterfield for Old Bridge). None when there isn't one."""
     pick = CHESTERFIELD if town == OLD_BRIDGE else OLD_BRIDGE
-    return pick if pick in RULESETS and pick != town else next((g for g in RULESETS if g != town), None)
+    return pick if pick in RULESETS and pick != town else next((g for g in FULL if g != town), None)
 
 
 def demo_day():
@@ -777,7 +814,7 @@ TRIP_NOTE = re.compile(r"\bclosed (on )?((all|every) )?holidays?\b|\bclosed (tha
 AS_PRINTED = re.compile(r"hours as (printed|published)", re.I)
 # Notes about one kind of item show only when that item is going to this stop.
 ITEM_NOTES = ((re.compile(r"^paint\b", re.I), {"paint", "motor_oil"}),
-              (re.compile(r"^lithium batteries\b", re.I), {"battery"}))
+              (re.compile(r"^lithium\b", re.I), {"battery"}))
 
 
 def bring_line(entry, day):
@@ -857,6 +894,12 @@ def summary_block(plan, rules):
                    f"cover {esc(rules['town']['name'])}'s own policies yet. This trip covers only the items "
                    f"{esc(rules['town']['county'])}'s program lists as accepted at its year-round site. Your town's own drop-off site and "
                    "curbside pickup aren't checked here, so everything else is under “Needs checking”.</p>")
+    if rules["town"].get("geoid") in LIGHT:
+        state = pl.STATE_NAMES.get(pl.state_of(rules["town"]["geoid"]), "your state")
+        out.append(f'<p class="visit-warn county-only" role="note"><strong>Statewide guidance only.</strong> OneTrip '
+                   f"hasn't read {esc(rules['town']['county'])}'s or {esc(rules['town']['name'])}'s own pages yet, so it plans no "
+                   f"local stop. Each item below says which official {esc(state)} program takes it and where to look up "
+                   "the nearest site.</p>")
     weekly = [s for s in stops if "event_dates" not in s["facility"]]
     events = [s for s in stops if "event_dates" in s["facility"]]
     if not stops:
@@ -1059,14 +1102,17 @@ def county_waiting_block(geoid, program, confirmed, now):
     return "".join(out)
 
 
+def directory_lines(geoid):
+    """Where to check a town's own rules (places.directory): New Jersey's Recycle Coach page and county coordinator,
+    or another state's own directory and recycling office."""
+    d = pl.directory(geoid)
+    return [(link(url, text) if url else esc(text)) + esc(rest) for url, text, rest in d["lines"]], d
+
+
 def directory_links(geoid):
-    """Where to check a town's own rules: NJDEP's Recycle Coach page and the county recycling coordinator."""
-    county, info = pl.county_info(geoid)
-    links = [f"{link(info['recycle_coach_url'], f'Recycle Coach for {county}')} (NJDEP): your town's recycling "
-             "policies and drop-off information.",
-             f"County recycling coordinator: {esc(info['coordinator_agency'])} (NJDEP list)."]
-    return (f'<section class="directory"><h3>{icon("book")}Where to check your town\'s policies</h3>' + bullet_list(links)
-            + source_links(["njdep_recycle_coach", "njdep_coordinators"], pl.STATEWIDE["sources"]) + "</section>")
+    lines, d = directory_lines(geoid)
+    return (f'<section class="directory"><h3>{icon("book")}Where to check your town\'s policies</h3>' + bullet_list(lines)
+            + source_links(d["ids"], d["sources"]) + "</section>")
 
 
 def format_directory(geoid, confirmed, day=None):
@@ -1077,10 +1123,7 @@ def format_directory(geoid, confirmed, day=None):
     if plan is not None:
         trip = format_plan(plan, county_rules)
         return trip[:-len("</div>")] + directory_links(geoid) + "</div>"
-    county, info = pl.county_info(geoid)
-    links = [f"{link(info['recycle_coach_url'], f'Recycle Coach for {county}')} (NJDEP): your town's recycling "
-             "policies and drop-off information.",
-             f"County recycling coordinator: {esc(info['coordinator_agency'])} (NJDEP list)."]
+    links, d = directory_lines(geoid)
     block = county_block(geoid, confirmed)
     program = pl.county_program(geoid)
     waiting = pl.county_waiting(program, today())
@@ -1100,7 +1143,7 @@ def format_directory(geoid, confirmed, day=None):
             + block
             + f'<section class="directory"><h3>{icon("book")}Where to check your town\'s policies</h3>' + bullet_list(links) + "</section>"
             + items
-            + source_links(["njdep_recycle_coach", "njdep_coordinators"], pl.STATEWIDE["sources"]) + "</div>")
+            + source_links(d["ids"], d["sources"]) + "</div>")
 
 
 def compare_towns(texts, town, day_iso, *values):
@@ -1284,7 +1327,12 @@ def refresh_checklist(plan_now, texts, town, day_iso, *values):
 def about_markdown():
     n_train = len(ml.load_examples(ml.TRAIN_CSV)[0])
     towns = []
+    researched = {}   # areas built by scripts/build_county_rules.py: summed up once, each town's own sources are in its plan
     for geoid, rules in RULESETS.items():
+        folder = pl.STATEWIDE["verified_towns"][geoid].partition("/")[0]
+        if "/" in pl.STATEWIDE["verified_towns"][geoid] and folder not in ("burlington", "ocean", "monmouth", "sussex"):
+            researched.setdefault(rules["town"]["county"] if pl.state_of(geoid) == "NJ" else area_of(geoid), []).append(rules)
+            continue
         if (geoid in BURLINGTON and geoid != CHESTERFIELD
                 or any(geoid in BY_COUNTY.get(c, [])[1:] for c in ("Ocean County", "Monmouth County", "Sussex County"))):
             continue
@@ -1320,7 +1368,16 @@ def about_markdown():
         if rest:
             towns.append(f"**The other {county} towns: official sources** (each also uses the {shared} listed under "
                          f"{RULESETS[BY_COUNTY[county][0]]['town']['name']})\n" + "\n".join(rest))
+    for area, group in sorted(researched.items()):
+        shared = set(group[0]["sources"]).intersection(*(r["sources"] for r in group[1:]))
+        listed = "\n".join(f"- [{s['title']}]({s['url']}), last checked {s['last_checked']}"
+                           for k, s in group[0]["sources"].items() if k in shared)
+        towns.append(f"**{area}: {len(group)} towns, each read from its own official pages and checked by a second reader.** "
+                     "Each town's own sources and notes are listed with its trip plan. Shared sources:\n" + listed)
     town_text = "\n\n".join(towns)
+    other = [s for s in LOOKUP_STATES if s != "NJ"]
+    other_states_text = (f"In {join_and([pl.STATE_NAMES[s] for s in other])}, a town OneTrip doesn't cover gets that state's "
+                         "own official directory and recycling office.\n" if other else "")
     unverified = {row["county"] for g, row in pl.TOWNS.items() if g not in RULESETS}  # counties not fully verified
     shown = [name for name, c in pl.COUNTY_HHW["counties"].items() if pl.county_confirmed(c, today()) and name in unverified]
     planned = planned_counties()
@@ -1372,6 +1429,7 @@ The model score ranks the model's guesses. It is not the chance that the guess i
 **Where OneTrip plans trips.** Full trips: {verified_towns_text()}.
 {planned_text}For every other New Jersey town it shows the official directory instead: NJDEP's Recycle Coach page and
 county recycling coordinator ([NJDEP list]({pl.STATEWIDE["sources"]["njdep_coordinators"]["url"]})).
+{other_states_text}
 {county_text}Town and ZIP lookup uses Census 2020 data; Census ZIP areas approximate USPS ZIP codes.
 
 {town_text}
@@ -2423,13 +2481,18 @@ html.m-armed .mast [data-enter], html.m-armed .mast-stage { opacity: 0; }
 """
 
 def town_names():
-    """Every New Jersey town the address box may pass on, in plain lower case: "old bridge township" and "old bridge"."""
+    """Every town the address box may pass on, in plain lower case: "old bridge township" and "old bridge"."""
     names = set()
     for row in pl.TOWNS.values():
         full = " ".join(re.sub(r"[^a-z0-9 ]", " ", row["town"].lower()).split())
         base, _, kind = full.rpartition(" ")
-        names |= {full, base} if kind in pl.TYPES and base else {full}
+        names |= {full, base} if kind in pl.TYPES + ("ccd",) and base else {full}
     return sorted(names)
+
+
+def address_states():
+    """The states in the lookup, for the address box: abbreviations and names it strips from a typed address."""
+    return {s.lower(): pl.STATE_NAMES[s].lower() for s in LOOKUP_STATES}
 
 
 # One small script. It never changes what the app decides; it only helps people follow it:
@@ -2496,14 +2559,17 @@ JS = """
   // a town name from this list, never other words from the box ('' when it finds neither); the directions links get
   // the full address at the moment they are opened.
   const TOWN_NAMES = new Set(__TOWN_NAMES__);
+  const STATES = __STATES__;                       // {"nj": "new jersey", ...}: the states the town box covers
+  const ZIP_START = new RegExp('\\\\b(?:' + __ZIP_STARTS__.join('|') + ')\\\\d{3}(?=(-\\\\d{4})?(?![\\\\w-]))', 'g');
+  const STATE_WORDS = new RegExp('\\\\b(' + [...Object.keys(STATES), ...Object.values(STATES), 'n j', 'usa'].join('|') + ')\\\\b', 'g');
   const address = () => ((document.getElementById('dd-address') || {}).value || '').trim();
   window.ddPlace = () => {
     const text = address();
     if (!text) return null;
-    const zips = [...text.matchAll(/\\b0[78]\\d{3}(?=(-\\d{4})?(?![\\w-]))/g)]
+    const zips = [...text.matchAll(ZIP_START)]
       .filter((m) => m.index > 0 || /^\\d{5}(-\\d{4})?\\s*(,|$)/.test(text));  // otherwise a number at the start is the house
     if (zips.length) return zips[zips.length - 1][0];
-    const towns = text.split(',').map((x) => x.toLowerCase().replace(/[^a-z0-9 ]/g, ' ').replace(/\\b(nj|n j|new jersey|usa)\\b/g, ' ')
+    const towns = text.split(',').map((x) => x.toLowerCase().replace(/[^a-z0-9 ]/g, ' ').replace(STATE_WORDS, ' ')
       .replace(/\\btwp\\b/g, 'township').replace(/\\bboro\\b/g, 'borough').replace(/\\s+/g, ' ').trim()).filter((x) => TOWN_NAMES.has(x));
     return towns.length ? towns[towns.length - 1] : '';
   };
@@ -2511,8 +2577,10 @@ JS = """
     const a = e.target.closest && e.target.closest('a[href^="https://www.google.com/maps/dir/"]');
     if (!a) return;
     const url = new URL(a.href), text = address(), place = window.ddPlace();
-    const town = ((document.querySelector('#town input') || {}).value || '').split(',')[0];
-    const full = !text ? '' : !place && town ? `${text}, ${town}, NJ` : /\\b(nj|new jersey)\\b/i.test(text) ? text : `${text}, NJ`;
+    const label = ((document.querySelector('#town input') || {}).value || '').split(',').map((x) => x.trim());
+    const town = label[0], st = /^[A-Z]{2}$/.test(label[label.length - 1] || '') ? label[label.length - 1] : 'NJ';
+    const named = new RegExp('\\\\b(' + st + '|' + (STATES[st.toLowerCase()] || st) + ')\\\\b', 'i');
+    const full = !text ? '' : !place && town ? `${text}, ${town}, ${st}` : named.test(text) ? text : `${text}, ${st}`;
     if (full) url.searchParams.set('origin', full); else url.searchParams.delete('origin');
     a.href = url.href;
   };
@@ -2712,7 +2780,8 @@ JS = """
   window.addEventListener('afterprint', () => document.querySelectorAll('#plan details[data-dd-print-open]').forEach((d) => {
     d.open = false; delete d.dataset.ddPrintOpen; }));
 }
-""".replace("__TOWN_NAMES__", json.dumps(town_names()))
+""".replace("__TOWN_NAMES__", json.dumps(town_names())).replace("__STATES__", json.dumps(address_states())).replace(
+    "__ZIP_STARTS__", json.dumps(sorted({z[:2] for z in pl.ZIPS})))
 
 MARK = ('<svg viewBox="0 0 40 40" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="9" fill="var(--dd-sign)"/>'
         '<rect x="4.5" y="4.5" width="31" height="31" rx="6" fill="none" stroke="#fff" stroke-opacity=".9" stroke-width="1.6"/>'
@@ -2730,13 +2799,30 @@ def planned_counties():
             and any(row["county"] == name and g not in RULESETS for g, row in pl.TOWNS.items())]
 
 
+def planned_as_area(geoid):
+    """Planned from a county or state layer alone (a Census area, or a township with no waste program of its own)."""
+    rules = RULESETS.get(geoid)
+    return bool(rules and rules["town"].get("area")) or pl.is_area(geoid)
+
+
+def unit(towns):
+    """'areas' where a state is planned by Census area (no town government), else 'towns'."""
+    return "areas" if all(planned_as_area(g) for g in towns) else "towns"
+
+
+def coverage_count():
+    """'573 towns and 27 areas', or '534 towns'."""
+    areas = sum(1 for g in FULL if planned_as_area(g))
+    towns = len(FULL) - areas
+    return f"{towns:,} towns" + (f" and {areas:,} areas" if areas else "")
+
+
 def coverage_tiles():
     """(name, detail) per verified area: each county with several verified towns, then single towns by name."""
     tiles = []
-    for county, towns in GROUPED.items():
-        every = len(towns) == sum(1 for row in pl.TOWNS.values() if row["county"] == county)
-        tiles.append((county, f"{'all ' if every else ''}{len(towns)} towns"))
-    tiles += [(r["town"]["name"], r["town"]["county"]) for r in RULESETS.values() if r["town"]["county"] not in GROUPED]
+    for area, towns in GROUPED.items():
+        tiles.append((area, f"{'all ' if len(towns) == AREA_SIZE[area] else ''}{len(towns)} {unit(towns)}"))
+    tiles += [(RULESETS[g]["town"]["name"], RULESETS[g]["town"]["county"]) for g in FULL if area_of(g) not in GROUPED]
     return tiles
 
 
@@ -2747,10 +2833,10 @@ def hook_sign(_towns=None):
     tiles = "".join(f'<p><span>{esc(name)}</span><small>{esc(detail)}</small><i class="sq" aria-hidden="true" style="--n:{len(GROUPED.get(name, [name]))}"></i></p>'
                     for name, detail in coverage_tiles())
     return (f'<div class="hook band"><div class="hook-top"><div><p class="eyebrow">Same pile of stuff.</p>'
-            f'<p class="hook-line">{len(RULESETS)} NJ towns. Different plans.</p></div>'
-            f'<div class="hook-count" aria-hidden="true"><p class="hook-num">{len(RULESETS)}</p><p>towns covered</p></div></div>'
+            f'<p class="hook-line">{"%d NJ towns" % len(RULESETS) if COVERED_STATES == ["NJ"] else coverage_count()}. Different plans.</p></div>'
+            f'<div class="hook-count" aria-hidden="true"><p class="hook-num">{len(FULL):,}</p><p>{"towns" if COVERED_STATES == ["NJ"] else "places"} covered</p></div></div>'
             f'<div class="hook-towns hook-areas" aria-label="Towns OneTrip covers">{tiles}</div>'
-            '<p class="sq-key" aria-hidden="true"><i class="sq" style="--n:1"></i>One square is one town.</p>'
+            '<p class="sq-key" aria-hidden="true"><i class="sq" style="--n:1"></i>One square is one town{" or area" if any(planned_as_area(g) for g in FULL) else ""}.</p>'
             + (_towns or "") + '</div>')
 
 
@@ -2766,10 +2852,9 @@ def verified_towns_text(strong=False):
     """'35 Burlington County towns, all 33 Ocean County towns and Old Bridge Township' (single towns by name)."""
     wrap = (lambda t: f"<strong>{esc(t)}</strong>") if strong else (lambda t: t)
     parts = []
-    for county, towns in GROUPED.items():
-        every = len(towns) == sum(1 for row in pl.TOWNS.values() if row["county"] == county)
-        parts.append(wrap(f"{'all ' if every else ''}{len(towns)} {county} towns"))
-    parts += [wrap(r["town"]["name"]) for g, r in RULESETS.items() if r["town"]["county"] not in GROUPED]
+    for area, towns in GROUPED.items():
+        parts.append(wrap(f"{'all ' if len(towns) == AREA_SIZE[area] else ''}{len(towns)} {area} {unit(towns)}"))
+    parts += [wrap(RULESETS[g]["town"]["name"]) for g in FULL if area_of(g) not in GROUPED]
     return ", ".join(parts[:-1]) + " and " + parts[-1] if len(parts) > 1 else "".join(parts)
 
 
@@ -2812,17 +2897,21 @@ def masthead():
     bar = ('<nav class="mast-bar" aria-label="OneTrip"><div class="mast-pill">'
            f'<p class="mast-brand">{MARK}OneTrip</p><span class="mast-links"><a href="#town">Plan a trip</a>'
            '<a href="#about">Sources</a></span></div></nav>')
+    others = [pl.STATE_NAMES[s] for s in LOOKUP_STATES       # states with towns OneTrip can't plan yet
+              if s != "NJ" and any(row["state"] == s and g not in FULL_SET for g, row in pl.TOWNS.items())]
     cov = (f'<p class="mast-cov">OneTrip plans full trips in {verified}. {county_line}Anywhere else in New Jersey, it '
-           "shows your county's hazardous waste program and the official directory.</p>")
+           "shows your county's hazardous waste program and the official directory."
+           + (f" Elsewhere in {join_and(others) if len(others) < 40 else 'the other states'}, it shows the state's official programs and where to look." if others else "") + "</p>")
     return (f'<a class="skip" href="#town">Skip to Step 1: your town</a>'
             f'<header class="mast">{bar}<div class="mast-hero">'
-            '<p class="mast-eyebrow" data-enter>New Jersey household drop-off planner</p>'
+            f'<p class="mast-eyebrow" data-enter>{"New Jersey household drop-off planner" if COVERED_STATES == ["NJ"] else ("Household drop-off planner for all 50 states" if len(ALL_STATES) >= 50 else "Household drop-off planner for " + states_phrase(ALL_STATES))}</p>'
             '<h1 data-enter>Turn a pile of stuff into one trip.</h1>'
             '<p class="mast-lede" data-enter>Type what you want to get rid of, or snap a photo of it. OneTrip '
             "suggests what each thing is, you confirm it, and your town's official policies decide where it goes.</p>"
-            f'<p class="mast-fact" data-enter><span class="chip chip-ok">{icon("check")}{len(RULESETS)} New Jersey towns</span> '
-            'Every stop follows official local policies</p>'
-            '<p class="mast-go" data-enter><a class="btn-primary" href="#town">Plan my trip</a></p>'
+            f'<p class="mast-fact" data-enter><span class="chip chip-ok">{icon("check")}{"%d New Jersey towns" % len(RULESETS) if COVERED_STATES == ["NJ"] else f"{coverage_count()} in {len(COVERED_STATES)} states"}</span> '
+            + (f"Every stop follows official local policies. Everywhere else in {'all 50 states' if len(ALL_STATES) >= 50 else states_phrase(ALL_STATES)}, OneTrip points you to your state's official programs.</p>"
+               if LIGHT else "Every stop follows official local policies</p>")
+            + '<p class="mast-go" data-enter><a class="btn-primary" href="#town">Plan my trip</a></p>'
             + hero_stage() + '</div>'
             + how + before_after() + hook_sign(cov) + "</header>")
 
@@ -2838,7 +2927,7 @@ FOOTER = (f'<div class="town-pic">{picture("town.jpg", 1536, 864)}</div>'
 ADDRESS_BOX = ('<div class="addr"><label for="dd-address">Street address <span>(optional)</span></label>'
                '<p id="dd-address-info">Finds your town and starts your directions. It stays in your browser.</p>'
                '<input id="dd-address" type="text" autocomplete="street-address" aria-describedby="dd-address-info" '
-               'placeholder="Street, town, NJ and ZIP code"></div>')
+               f'placeholder="Street, town{", NJ" if COVERED_STATES == ["NJ"] else ""} and ZIP code"></div>')
 
 
 def step_heading(n, title, sub=""):
@@ -2862,7 +2951,7 @@ def photo_readiness():
 
 
 def town_choices():
-    """Every New Jersey town, the ones OneTrip can plan first."""
+    """Every town in the lookup, the ones OneTrip can plan first."""
     verified = sorted(((pl.label(g), g) for g in RULESETS), key=lambda c: c[0])
     others = sorted(((pl.label(g), g) for g in pl.TOWNS if g not in RULESETS), key=lambda c: c[0])
     return verified + others
@@ -2890,7 +2979,7 @@ with gr.Blocks(title="OneTrip", analytics_enabled=False) as demo:
 
     with gr.Column(elem_classes="step"):
         plain(value=step_heading(1, "Where are you?"))
-        town_dd = gr.Dropdown(town_choices(), value=CHESTERFIELD, label="Town or ZIP code (New Jersey)",
+        town_dd = gr.Dropdown(town_choices(), value=CHESTERFIELD, label=f"Town or ZIP code ({WHERE})",
                               allow_custom_value=True, filterable=True, elem_id="town",
                               info="Start typing a town, or type a 5-digit ZIP code and press Enter.")
         with gr.Row(elem_id="address-row"):

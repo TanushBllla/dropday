@@ -1,0 +1,406 @@
+{
+  "region": "Montello area, Elko County, NV",
+  "town": {
+    "name": "Montello area",
+    "county": "Elko County, NV",
+    "geoid": "3200794602",
+    "area": true
+  },
+  "fallback_contact": "Check https://ndep.nv.gov/land/waste/smm-contacts/, call Nevada Division of Environmental Protection, Bureau of Sustainable Materials Management at (775) 687-9462.",
+  "sources": {
+    "nv_ndep_what": {
+      "title": "What Can I Recycle? (NDEP Nevada Recycles)",
+      "url": "https://ndep.nv.gov/nevada-recycles/recycle/what-can-i-recycle",
+      "last_checked": "2026-12-15"
+    },
+    "nv_ndep_where": {
+      "title": "Where Can I Recycle & Take My Waste? (recycling and waste by county, NDEP)",
+      "url": "https://ndep.nv.gov/nevada-recycles/recycle/where-can-i-recycle",
+      "last_checked": "2026-12-15"
+    },
+    "nv_ndep_special": {
+      "title": "Special Waste: e-waste and household hazardous waste (NDEP)",
+      "url": "https://ndep.nv.gov/nevada-recycles/recycle/special-waste/",
+      "last_checked": "2026-12-15"
+    },
+    "nv_ndep_mercury": {
+      "title": "Mercury Recycling/Disposal (NDEP)",
+      "url": "https://ndep.nv.gov/land/mercury/recycling-disposal/",
+      "last_checked": "2026-12-15"
+    },
+    "nv_ndep_usedoil": {
+      "title": "Used Oil Collection Center Registration (NDEP)",
+      "url": "https://ndep.nv.gov/land/waste/used-oil-collection-center-registration/",
+      "last_checked": "2026-12-15"
+    },
+    "nv_ndep_contacts": {
+      "title": "Bureau of Sustainable Materials Management Contacts (NDEP)",
+      "url": "https://ndep.nv.gov/land/waste/smm-contacts/",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No statewide drop-off site",
+      "detail": "NDEP does not run a statewide household drop-off site. Recycling and hazardous waste services are set by each county or city, so OneTrip cannot name a site from state pages alone.",
+      "source": "nv_ndep_where"
+    },
+    {
+      "topic": "Clark and Washoe counties",
+      "detail": "NDEP says free household hazardous waste drop-off is not available in Clark County (Las Vegas area, call Southern Nevada Health District 702-759-0600) or Washoe County (Reno area, call 775-328-2434). NDEP's county list says Republic Services runs household hazardous waste drop-off at two sites (North Las Vegas and Henderson), open Wednesday to Saturday on a rotating schedule. Check Republic's page for fees and days.",
+      "source": "nv_ndep_mercury"
+    },
+    {
+      "topic": "Carson City appointment only",
+      "detail": "Carson City's landfill takes household hazardous waste free on Thursdays, 1:30 to 4:00 p.m., by appointment only. Call 775-887-2355. NDEP's mercury page says it is for Carson City residents.",
+      "source": "nv_ndep_where"
+    },
+    {
+      "topic": "Page dates",
+      "detail": "The NDEP recycling pages carry no printed date. Some links on them point to a 2024 calendar, so details may be old.",
+      "source": "nv_ndep_where"
+    },
+    {
+      "topic": "State recycling staff",
+      "detail": "NDEP's contact list shows the state recycling coordinator and outreach positions as vacant. Use the main NDEP line, 1-800-597-5865, or (775) 687-9462.",
+      "source": "nv_ndep_contacts"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Nevada's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "nv_ndep_what"
+    }
+  ],
+  "facilities": {},
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "The state says to bring old computers and TVs to an R2 or e-Stewards certified recycler, and to contact local stores. It lists no statewide drop-off site. Use the R2 and e-Stewards locators linked on the NDEP special waste page. Call Nevada Division of Environmental Protection, Bureau of Sustainable Materials Management at (775) 687-9462.",
+        "sources": [
+          "nv_ndep_special",
+          "nv_ndep_what"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "The state says to bring old computers and TVs to an R2 or e-Stewards certified recycler, and to contact local stores. It lists no statewide drop-off site. Use the R2 and e-Stewards locators linked on the NDEP special waste page. Call Nevada Division of Environmental Protection, Bureau of Sustainable Materials Management at (775) 687-9462.",
+        "sources": [
+          "nv_ndep_special",
+          "nv_ndep_what"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "NDEP says to take plastic bags and plastic wrap to your local grocery store, not the curbside bin. It does not name stores, so check which stores near you take them. Call Nevada Division of Environmental Protection, Bureau of Sustainable Materials Management at (775) 687-9462.",
+        "sources": [
+          "nv_ndep_what"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "Nevada has no statewide drop-off site. Household hazardous waste is handled by county or city programs, so it differs by place. Check the NDEP county list or call NDEP at 1-800-597-5865. Oil-based paint is household hazardous waste, so do not put it in the trash or down a drain. Call Nevada Division of Environmental Protection, Bureau of Sustainable Materials Management at (775) 687-9462.",
+          "sources": [
+            "nv_ndep_special",
+            "nv_ndep_where",
+            "nv_ndep_mercury"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "NDEP lists paint as household hazardous waste and sends residents to local programs. The state pages do not say whether dried latex paint may go in the trash. Nevada has no statewide paint stewardship program listed by NDEP. Check your county's page on the NDEP list or your trash hauler. Call Nevada Division of Environmental Protection, Bureau of Sustainable Materials Management at (775) 687-9462.",
+          "sources": [
+            "nv_ndep_special",
+            "nv_ndep_where"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. Nevada has no statewide drop-off site. Household hazardous waste is handled by county or city programs, so it differs by place. Check the NDEP county list or call NDEP at 1-800-597-5865. Oil-based paint is household hazardous waste, so do not put it in the trash or down a drain. NDEP lists paint as household hazardous waste and sends residents to local programs. The state pages do not say whether dried latex paint may go in the trash. Nevada has no statewide paint stewardship program listed by NDEP. Check your county's page on the NDEP list or your trash hauler. Call Nevada Division of Environmental Protection, Bureau of Sustainable Materials Management at (775) 687-9462.",
+          "sources": [
+            "nv_ndep_special",
+            "nv_ndep_where",
+            "nv_ndep_mercury"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "NDEP says electronics and batteries should go to local stores or household hazardous waste programs. The state pages do not say alkaline batteries may go in the trash. Check your county's page on the NDEP list. Call Nevada Division of Environmental Protection, Bureau of Sustainable Materials Management at (775) 687-9462.",
+          "sources": [
+            "nv_ndep_what",
+            "nv_ndep_special"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "NDEP says to contact local stores for batteries and lists batteries as household hazardous waste. Do not put rechargeable or lithium batteries in curbside recycling. Check your county's page on the NDEP list for a drop-off. Call Nevada Division of Environmental Protection, Bureau of Sustainable Materials Management at (775) 687-9462.",
+          "sources": [
+            "nv_ndep_what",
+            "nv_ndep_special",
+            "nv_ndep_where"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "NDEP lists batteries as household hazardous waste and says to use your local program. Some landfills, such as Russell Pass in Churchill County, have a spot for household batteries. Call first. See the NDEP county list. Call Nevada Division of Environmental Protection, Bureau of Sustainable Materials Management at (775) 687-9462.",
+          "sources": [
+            "nv_ndep_special",
+            "nv_ndep_where"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. NDEP says electronics and batteries should go to local stores or household hazardous waste programs. The state pages do not say alkaline batteries may go in the trash. Check your county's page on the NDEP list. NDEP says to contact local stores for batteries and lists batteries as household hazardous waste. Do not put rechargeable or lithium batteries in curbside recycling. Check your county's page on the NDEP list for a drop-off. NDEP lists batteries as household hazardous waste and says to use your local program. Some landfills, such as Russell Pass in Churchill County, have a spot for household batteries. Call first. See the NDEP county list. Call Nevada Division of Environmental Protection, Bureau of Sustainable Materials Management at (775) 687-9462.",
+          "sources": [
+            "nv_ndep_what",
+            "nv_ndep_special",
+            "nv_ndep_where"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "NDEP says used oil collection centers may accept used oil from home do-it-yourselfers, but registration is optional, so there is no state list of them. Call a local auto shop or your county program first. See the NDEP county list. Call Nevada Division of Environmental Protection, Bureau of Sustainable Materials Management at (775) 687-9462.",
+        "sources": [
+          "nv_ndep_usedoil",
+          "nv_ndep_where"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "Nevada has no statewide drop-off site. Household hazardous waste is handled by county or city programs, so it differs by place. Check the NDEP county list, or call NDEP at 1-800-597-5865 if your area has no program. Carson City's program is free but by appointment only (775-887-2355). Do not pour chemicals down drains. Call Nevada Division of Environmental Protection, Bureau of Sustainable Materials Management at (775) 687-9462.",
+        "sources": [
+          "nv_ndep_where",
+          "nv_ndep_mercury",
+          "nv_ndep_special"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "home",
+        "why": "No trip needed: NDEP says clothing can be donated or put in the landfill (trash). Donating is better when the clothes are in good shape.",
+        "sources": [
+          "nv_ndep_what"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "home",
+        "why": "No trip needed: NDEP says yard waste can be composted or put in the landfill (trash). Some counties also offer green waste pickup.",
+        "sources": [
+          "nv_ndep_what",
+          "nv_ndep_where"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "nv_ndep_what",
+          "nv_ndep_where"
+        ],
+        "why": "OneTrip couldn't confirm Montello area's curbside pickup for paper and cardboard. Call Nevada Division of Environmental Protection, Bureau of Sustainable Materials Management at (775) 687-9462."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The NDEP state pages give no statewide rule for empty aerosol cans. Some places (Elko's curbside program, for example) take them, others may not. Check with your trash and recycling hauler or your county page on the NDEP list. Call Nevada Division of Environmental Protection, Bureau of Sustainable Materials Management at (775) 687-9462.",
+          "sources": [
+            "nv_ndep_where"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "NDEP does not name spray paint. The Boulder City page lists aerosol cans with leftover paint as household hazardous waste. In general, use your local household hazardous waste program. Your county's page on the NDEP 'Where Can I Recycle' list says what is offered where you live. Call Nevada Division of Environmental Protection, Bureau of Sustainable Materials Management at (775) 687-9462.",
+          "sources": [
+            "nv_ndep_where",
+            "nv_ndep_special"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "The NDEP pages do not say how to handle aerosol cans that are not empty. Treat them as household hazardous waste and check your county page on the NDEP list. Call Nevada Division of Environmental Protection, Bureau of Sustainable Materials Management at (775) 687-9462.",
+          "sources": [
+            "nv_ndep_where",
+            "nv_ndep_special"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. NDEP does not name spray paint. The Boulder City page lists aerosol cans with leftover paint as household hazardous waste. In general, use your local household hazardous waste program. Your county's page on the NDEP 'Where Can I Recycle' list says what is offered where you live. The NDEP pages do not say how to handle aerosol cans that are not empty. Treat them as household hazardous waste and check your county page on the NDEP list. Call Nevada Division of Environmental Protection, Bureau of Sustainable Materials Management at (775) 687-9462.",
+          "sources": [
+            "nv_ndep_where",
+            "nv_ndep_special"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Montello area's policy for bottles and cans, so it won't guess. Call Nevada Division of Environmental Protection, Bureau of Sustainable Materials Management at (775) 687-9462.",
+        "sources": [
+          "nv_ndep_where"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Montello area's policy for fluorescent tubes, so it won't guess. Call Nevada Division of Environmental Protection, Bureau of Sustainable Materials Management at (775) 687-9462.",
+          "sources": [
+            "nv_ndep_where"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Montello area's policy for CFLs, so it won't guess. Call Nevada Division of Environmental Protection, Bureau of Sustainable Materials Management at (775) 687-9462.",
+          "sources": [
+            "nv_ndep_where"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Montello area's policy for LED and older-style bulbs, so it won't guess. Call Nevada Division of Environmental Protection, Bureau of Sustainable Materials Management at (775) 687-9462.",
+          "sources": [
+            "nv_ndep_where"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Nevada Division of Environmental Protection, Bureau of Sustainable Materials Management at (775) 687-9462.",
+          "sources": [
+            "nv_ndep_where"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Montello area's policy for car tires, so it won't guess. Call Nevada Division of Environmental Protection, Bureau of Sustainable Materials Management at (775) 687-9462.",
+        "sources": [
+          "nv_ndep_where"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Montello area's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Nevada Division of Environmental Protection, Bureau of Sustainable Materials Management at (775) 687-9462.",
+          "sources": [
+            "nv_ndep_where"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Montello area's policy for large appliances, so it won't guess. Call Nevada Division of Environmental Protection, Bureau of Sustainable Materials Management at (775) 687-9462.",
+          "sources": [
+            "nv_ndep_where"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Montello area's policy for scrap metal, so it won't guess. Call Nevada Division of Environmental Protection, Bureau of Sustainable Materials Management at (775) 687-9462.",
+          "sources": [
+            "nv_ndep_where"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Nevada Division of Environmental Protection, Bureau of Sustainable Materials Management at (775) 687-9462.",
+          "sources": [
+            "nv_ndep_where"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Montello area's policy for propane tanks, so it won't guess. Call Nevada Division of Environmental Protection, Bureau of Sustainable Materials Management at (775) 687-9462.",
+          "sources": [
+            "nv_ndep_where"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Montello area sends these, so it won't guess. Never put one in the trash or recycling. Call Nevada Division of Environmental Protection, Bureau of Sustainable Materials Management at (775) 687-9462.",
+          "sources": [
+            "nv_ndep_what"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Nevada Division of Environmental Protection, Bureau of Sustainable Materials Management at (775) 687-9462.",
+          "sources": [
+            "nv_ndep_where"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "nv_ndep_what"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

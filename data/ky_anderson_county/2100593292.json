@@ -1,0 +1,516 @@
+{
+  "region": "Southwest Anderson area, Anderson County, KY",
+  "town": {
+    "name": "Southwest Anderson area",
+    "county": "Anderson County, KY",
+    "geoid": "2100593292",
+    "area": true
+  },
+  "fallback_contact": "Check https://andersoncounty.ky.gov/departments/Pages/Solid-Waste-Management.aspx, call Anderson County Solid Waste Coordinator (Justin Stamper) at 502-680-5034.",
+  "sources": {
+    "ky_anderson_swm_page": {
+      "title": "Solid Waste Management - Anderson County Fiscal Court",
+      "url": "https://andersoncounty.ky.gov/departments/Pages/Solid-Waste-Management.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "ky_anderson_accepted_items": {
+      "title": "Anderson County Solid Waste: Accepted Items and facility hours (PDF)",
+      "url": "https://andersoncounty.ky.gov/departments/Documents/Solid%20Waste%20Accepted%20Items.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "ky_anderson_ordinance": {
+      "title": "Anderson County Public Works ordinance, Chapter 51 Solid Waste Management (PDF)",
+      "url": "https://andersoncounty.ky.gov/ordinances/Documents/Public%20Works.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "ky_eec_recycling_directory": {
+      "title": "Kentucky Recycling Facilities By County (EEC directory, Anderson County entries)",
+      "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Documents/RecyclingFacilities.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "ky_eec_coordinators": {
+      "title": "Kentucky county Solid Waste Coordinators list (EEC PDF)",
+      "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/Documents/Solid%20Waste%20Coordinators.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "ky_eec_escrap_laws": {
+      "title": "E-Scrap Laws - Kentucky Energy and Environment Cabinet",
+      "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Pages/e-scrap-laws.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "ky_eec_electronics": {
+      "title": "Electronics Recycling - Kentucky Energy and Environment Cabinet",
+      "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Pages/electronics-recycling.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "ky_eec_paint_factsheet": {
+      "title": "Kentucky Division of Waste Management fact sheet: Paint disposal",
+      "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/Fact%20Sheets/Paintdisposalfactsheet.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "ky_eec_oil_factsheet": {
+      "title": "Kentucky DEP fact sheet: Disposal of antifreeze and used oil",
+      "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Documents/Disposal%20of%20antifreeze%20and%20used%20oil.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "ky_eec_recycling_page": {
+      "title": "Recycling, Composting, Household Hazardous Waste Management - EEC Division of Waste Management",
+      "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Pages/default.aspx",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "Hours conflict",
+      "detail": "The county PDF (Mon-Fri 7:30-4, Sat 8-12, lunch 12-12:30) differs from the state directory (Mon-Fri 8-4, Sat 7-12). OneTrip shows 8:00 am weekday and Saturday starts, which both sources allow. Call 502-680-5034 to confirm.",
+      "source": "ky_anderson_accepted_items"
+    },
+    {
+      "topic": "ID required",
+      "detail": "Valid Anderson County ID is required at the county facility. Contractors and businesses are not accepted.",
+      "source": "ky_anderson_accepted_items"
+    },
+    {
+      "topic": "No household hazardous waste program found",
+      "detail": "No Anderson County hazardous waste or electronics collection event was posted. The county does not accept chemicals or CRT TVs, or items containing Freon.",
+      "source": "ky_anderson_accepted_items"
+    },
+    {
+      "topic": "No holiday closure dates",
+      "detail": "The county posts no holiday closure dates for the Solid Waste facility.",
+      "source": "ky_anderson_swm_page"
+    },
+    {
+      "topic": "Address",
+      "detail": "The county page says 1406 Versailles Road; the state coordinator list says 1400 Versailles Road.",
+      "source": "ky_eec_coordinators"
+    },
+    {
+      "topic": "Curbside recycling",
+      "detail": "Curbside recycling comes from Republic Services (franchise). The county's 2026 calendar was not found; the one found was from 2024.",
+      "source": "ky_eec_recycling_directory"
+    },
+    {
+      "topic": "Kentucky state law",
+      "detail": "Kentucky does not ban household electronics from landfills. Businesses must follow hazardous waste policies for e-scrap.",
+      "source": "ky_eec_escrap_laws"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Anderson County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "ky_anderson_swm_page"
+    }
+  ],
+  "facilities": {
+    "ky_anderson_solid_waste": {
+      "name": "Anderson County Solid Waste (county convenience center)",
+      "address": "1406 Versailles Road, Lawrenceburg, KY 40342",
+      "where": "County solid waste facility on Versailles Road. The county page says 1406; the state's coordinator list says 1400 Versailles Road. Same site.",
+      "regular_hours": {
+        "Mon": [
+          [
+            "08:00",
+            "12:00"
+          ],
+          [
+            "12:30",
+            "16:00"
+          ]
+        ],
+        "Tue": [
+          [
+            "08:00",
+            "12:00"
+          ],
+          [
+            "12:30",
+            "16:00"
+          ]
+        ],
+        "Wed": [
+          [
+            "08:00",
+            "12:00"
+          ],
+          [
+            "12:30",
+            "16:00"
+          ]
+        ],
+        "Thu": [
+          [
+            "08:00",
+            "12:00"
+          ],
+          [
+            "12:30",
+            "16:00"
+          ]
+        ],
+        "Fri": [
+          [
+            "08:00",
+            "12:00"
+          ],
+          [
+            "12:30",
+            "16:00"
+          ]
+        ],
+        "Sat": [
+          [
+            "08:00",
+            "12:00"
+          ]
+        ]
+      },
+      "phone": "502-680-5034",
+      "sources": [
+        "ky_anderson_swm_page",
+        "ky_anderson_accepted_items",
+        "ky_eec_coordinators",
+        "ky_eec_recycling_directory"
+      ],
+      "schedule_notes": [
+        "County PDF: Monday to Friday 7:30 am to 4:00 pm, Saturday 8:00 am to 12:00 pm, closed for lunch 12:00 to 12:30 pm.",
+        "The state recycling directory (printed July 2025) lists Mon-Fri 8-4 and Sat 7-12; the county's own PDF (file modified March 2024) says Mon-Fri 7:30-4 and Sat 8-12 with lunch 12-12:30. Where they differ, OneTrip uses the later weekday start (8:00 am) and the later Saturday start (8:00 am) so nobody arrives early.",
+        "Brush is not taken after 3:30 pm on weekdays or 11:30 am on Saturdays.",
+        "The county PDF has no holiday closure dates. Call before going on a holiday."
+      ],
+      "closures": [],
+      "closures_checked": false,
+      "eligibility_known": true,
+      "eligibility": [
+        "Every item must be checked in and you must show a valid Anderson County ID.",
+        "Contractors and businesses are not accepted."
+      ],
+      "prep": [
+        "Bring a valid Anderson County ID.",
+        "Carpet must be rolled up and tied at 4 feet.",
+        "Car batteries and metal are taken as recycling."
+      ]
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "Kentucky does not ban household electronics from the trash, if your garbage collector and landfill accept them, but the state urges recycling. The county's list says CRT tube TVs are not accepted and does not list computers or flat-screen TVs. Call the county Solid Waste Coordinator at 502-680-5034 before you go. Call Anderson County Solid Waste Coordinator (Justin Stamper) at 502-680-5034.",
+        "sources": [
+          "ky_eec_escrap_laws",
+          "ky_eec_electronics",
+          "ky_anderson_accepted_items"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "Kentucky does not ban household electronics from the trash, if your garbage collector and landfill accept them, but the state urges recycling. The county's list says CRT tube TVs are not accepted and does not list computers or flat-screen TVs. Call the county Solid Waste Coordinator at 502-680-5034 before you go. Call Anderson County Solid Waste Coordinator (Justin Stamper) at 502-680-5034.",
+        "sources": [
+          "ky_eec_escrap_laws",
+          "ky_eec_electronics",
+          "ky_anderson_accepted_items"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "No official Anderson County page says whether plastic bags are taken. The curbside recycling list from the state directory names HDPE and PET plastics, not bags. Ask the Solid Waste Coordinator at 502-680-5034. Call Anderson County Solid Waste Coordinator (Justin Stamper) at 502-680-5034.",
+        "sources": [
+          "ky_eec_recycling_directory"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "The state says not to let oil-based paint evaporate and to ask your county solid waste coordinator how to handle it. The county does not accept chemicals. Call 502-680-5034. Call Anderson County Solid Waste Coordinator (Justin Stamper) at 502-680-5034.",
+          "sources": [
+            "ky_eec_paint_factsheet",
+            "ky_anderson_accepted_items"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "home",
+          "why": "No trip needed: the state says to mix small amounts of latex paint with cat litter, sand or dry dirt, let it dry out of reach of pets and children, then set the open can out with the garbage. Do not pour it down a drain or on the ground.",
+          "sources": [
+            "ky_eec_paint_factsheet"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. The state says not to let oil-based paint evaporate and to ask your county solid waste coordinator how to handle it. The county does not accept chemicals. Call 502-680-5034. No trip needed: the state says to mix small amounts of latex paint with cat litter, sand or dry dirt, let it dry out of reach of pets and children, then set the open can out with the garbage. Do not pour it down a drain or on the ground. Call Anderson County Solid Waste Coordinator (Justin Stamper) at 502-680-5034.",
+          "sources": [
+            "ky_eec_paint_factsheet",
+            "ky_anderson_accepted_items"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "No Anderson County or Kentucky page read for this project says what to do with alkaline batteries. Ask the Solid Waste Coordinator at 502-680-5034. Call Anderson County Solid Waste Coordinator (Justin Stamper) at 502-680-5034.",
+          "sources": [
+            "ky_anderson_swm_page"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "The county's list does not name rechargeable or lithium batteries. Stores that take them are listed on a retail locator that OneTrip cannot pick from for you. Ask the Solid Waste Coordinator at 502-680-5034. Call Anderson County Solid Waste Coordinator (Justin Stamper) at 502-680-5034.",
+          "sources": [
+            "ky_anderson_accepted_items"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "facility",
+          "facility": "ky_anderson_solid_waste",
+          "why": "The county lists car batteries as an accepted recycled item. Bring a valid Anderson County ID.",
+          "sources": [
+            "ky_anderson_accepted_items"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. No Anderson County or Kentucky page read for this project says what to do with alkaline batteries. Ask the Solid Waste Coordinator at 502-680-5034. The county's list does not name rechargeable or lithium batteries. Stores that take them are listed on a retail locator that OneTrip cannot pick from for you. Ask the Solid Waste Coordinator at 502-680-5034. The county lists car batteries as an accepted recycled item. Bring a valid Anderson County ID. Call Anderson County Solid Waste Coordinator (Justin Stamper) at 502-680-5034.",
+          "sources": [
+            "ky_anderson_swm_page",
+            "ky_anderson_accepted_items"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "The state says used oil must not go in the trash or on the ground, and to take it to a collection center in a sealed container. The county's list does not include oil. Ask the Solid Waste Coordinator at 502-680-5034 where to take it. Call Anderson County Solid Waste Coordinator (Justin Stamper) at 502-680-5034.",
+        "sources": [
+          "ky_eec_oil_factsheet",
+          "ky_anderson_accepted_items"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "The county says chemicals are not accepted at its solid waste facility. No Anderson County household hazardous waste event is posted. Ask the Solid Waste Coordinator at 502-680-5034. Call Anderson County Solid Waste Coordinator (Justin Stamper) at 502-680-5034.",
+        "sources": [
+          "ky_anderson_accepted_items",
+          "ky_eec_recycling_page"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "facility",
+        "facility": "ky_anderson_solid_waste",
+        "why": "The county Solid Waste page lists clothes as an accepted item. Bring a valid Anderson County ID.",
+        "sources": [
+          "ky_anderson_accepted_items"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "facility",
+        "facility": "ky_anderson_solid_waste",
+        "why": "The county accepts brush. Brush stops at 3:30 pm on weekdays and 11:30 am on Saturdays. Bring a valid Anderson County ID.",
+        "sources": [
+          "ky_anderson_accepted_items"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "ky_eec_recycling_directory"
+        ],
+        "why": "OneTrip couldn't confirm Southwest Anderson area's curbside pickup for paper and cardboard. Call Anderson County Solid Waste Coordinator (Justin Stamper) at 502-680-5034."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "No official page read for this project covers empty aerosol cans in Anderson County. Ask the Solid Waste Coordinator at 502-680-5034. Call Anderson County Solid Waste Coordinator (Justin Stamper) at 502-680-5034.",
+          "sources": [
+            "ky_anderson_swm_page"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "The county does not accept chemicals, and no hazardous waste event is posted. Ask the Solid Waste Coordinator at 502-680-5034 how to handle a can that is not empty. Call Anderson County Solid Waste Coordinator (Justin Stamper) at 502-680-5034.",
+          "sources": [
+            "ky_anderson_accepted_items"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "The county does not accept chemicals, and no hazardous waste event is posted. Ask the Solid Waste Coordinator at 502-680-5034 how to handle a can that is not empty. Call Anderson County Solid Waste Coordinator (Justin Stamper) at 502-680-5034.",
+          "sources": [
+            "ky_anderson_accepted_items"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. The county does not accept chemicals, and no hazardous waste event is posted. Ask the Solid Waste Coordinator at 502-680-5034 how to handle a can that is not empty. Call Anderson County Solid Waste Coordinator (Justin Stamper) at 502-680-5034.",
+          "sources": [
+            "ky_anderson_accepted_items"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Southwest Anderson area's policy for bottles and cans, so it won't guess. Call Anderson County Solid Waste Coordinator (Justin Stamper) at 502-680-5034.",
+        "sources": [
+          "ky_eec_recycling_page"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Southwest Anderson area's policy for fluorescent tubes, so it won't guess. Call Anderson County Solid Waste Coordinator (Justin Stamper) at 502-680-5034.",
+          "sources": [
+            "ky_eec_recycling_page"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Southwest Anderson area's policy for CFLs, so it won't guess. Call Anderson County Solid Waste Coordinator (Justin Stamper) at 502-680-5034.",
+          "sources": [
+            "ky_eec_recycling_page"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Southwest Anderson area's policy for LED and older-style bulbs, so it won't guess. Call Anderson County Solid Waste Coordinator (Justin Stamper) at 502-680-5034.",
+          "sources": [
+            "ky_eec_recycling_page"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Anderson County Solid Waste Coordinator (Justin Stamper) at 502-680-5034.",
+          "sources": [
+            "ky_eec_recycling_page"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Southwest Anderson area's policy for car tires, so it won't guess. Call Anderson County Solid Waste Coordinator (Justin Stamper) at 502-680-5034.",
+        "sources": [
+          "ky_eec_recycling_page"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Southwest Anderson area's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Anderson County Solid Waste Coordinator (Justin Stamper) at 502-680-5034.",
+          "sources": [
+            "ky_eec_recycling_page"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Southwest Anderson area's policy for large appliances, so it won't guess. Call Anderson County Solid Waste Coordinator (Justin Stamper) at 502-680-5034.",
+          "sources": [
+            "ky_eec_recycling_page"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Southwest Anderson area's policy for scrap metal, so it won't guess. Call Anderson County Solid Waste Coordinator (Justin Stamper) at 502-680-5034.",
+          "sources": [
+            "ky_eec_recycling_page"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Anderson County Solid Waste Coordinator (Justin Stamper) at 502-680-5034.",
+          "sources": [
+            "ky_eec_recycling_page"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Southwest Anderson area's policy for propane tanks, so it won't guess. Call Anderson County Solid Waste Coordinator (Justin Stamper) at 502-680-5034.",
+          "sources": [
+            "ky_eec_recycling_page"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Southwest Anderson area sends these, so it won't guess. Never put one in the trash or recycling. Call Anderson County Solid Waste Coordinator (Justin Stamper) at 502-680-5034.",
+          "sources": [
+            "ky_anderson_swm_page"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Anderson County Solid Waste Coordinator (Justin Stamper) at 502-680-5034.",
+          "sources": [
+            "ky_eec_recycling_page"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "ky_anderson_swm_page"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

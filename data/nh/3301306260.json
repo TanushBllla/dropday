@@ -1,0 +1,556 @@
+{
+  "region": "Boscawen, Merrimack County, NH",
+  "town": {
+    "name": "Boscawen",
+    "county": "Merrimack County, NH",
+    "geoid": "3301306260"
+  },
+  "fallback_contact": "Check https://www.des.nh.gov/waste/household-hazardous-waste, call NH Department of Environmental Services (NHDES), Household Hazardous Waste program at 603-271-2047, or ask Boscawen at 603-796-2207.",
+  "sources": {
+    "nh_rsa_149m": {
+      "title": "NH RSA Chapter 149-M, Solid Waste Management (NH General Court, official statute text)",
+      "url": "https://www.gencourt.state.nh.us/rsa/html/X/149-M/149-M-mrg.htm",
+      "last_checked": "2026-12-15"
+    },
+    "nh_rsa_149m_27": {
+      "title": "NH RSA 149-M:27 Disposal Prohibited",
+      "url": "https://www.gencourt.state.nh.us/rsa/html/X/149-M/149-M-27.htm",
+      "last_checked": "2026-12-15"
+    },
+    "paintcare_states": {
+      "title": "PaintCare States (PaintCare, official program site)",
+      "url": "https://www.paintcare.org/paintcare-states/",
+      "last_checked": "2026-12-15"
+    },
+    "nh_des_hhw": {
+      "title": "NH DES Household Hazardous Waste (blocked: HTTP 403, not read; URL as linked from the City of Manchester and City of Portsmouth official pages)",
+      "url": "https://www.des.nh.gov/waste/household-hazardous-waste",
+      "last_checked": "2026-12-15"
+    },
+    "portsmouth_hhw": {
+      "title": "City of Portsmouth Household Hazardous Waste Day (official city page; gives the NH DES HHW phone)",
+      "url": "https://www.portsmouthnh.gov/publicworks/solid-waste-recycling/household-hazardous-waste-day",
+      "last_checked": "2026-12-15"
+    },
+    "manchester_hhw": {
+      "title": "City of Manchester Hazardous Waste (official city page; links to the NH DES HHW page)",
+      "url": "https://www.manchesternh.gov/Departments/Trash-and-Recycling/Hazardous-Waste",
+      "last_checked": "2026-12-15"
+    },
+    "boscawen_town": {
+      "title": "Boscawen: recycling and public works",
+      "url": "https://www.boscawennh.gov/1404/Transfer-Station",
+      "last_checked": "2026-12-15"
+    },
+    "boscawen_source_1": {
+      "title": "Transfer Station | Boscawen, NH; Boscawen Transfer Station Instructions (PDF); Administrative Fees - Approved 4/2/25 (PDF)",
+      "url": "https://www.boscawennh.gov/1404/Transfer-Station",
+      "last_checked": "2026-12-15"
+    },
+    "boscawen_source_2": {
+      "title": "Transfer Station | Concord, NH",
+      "url": "https://www.concordnh.gov/1374/Transfer-Station",
+      "last_checked": "2026-12-15"
+    },
+    "boscawen_items_1": {
+      "title": "Boscawen: Boscawen Transfer Station Instructions PDF",
+      "url": "https://www.boscawennh.gov/DocumentCenter/View/572/Boscawen-Transfer-Station-Instructions-PDF",
+      "last_checked": "2026-12-15"
+    },
+    "boscawen_items_2": {
+      "title": "Boscawen: Recycling information",
+      "url": "https://www.boscawennh.gov/DocumentCenter/View/3946/Administrative-Fees---Approved-4225-PDF",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No statewide facility",
+      "detail": "OneTrip found no drop-off facility open to every New Hampshire resident. Towns mostly run their own transfer stations and household hazardous waste days.",
+      "source": "nh_rsa_149m"
+    },
+    {
+      "topic": "Electronics and batteries banned from the trash",
+      "detail": "State law bans electronic devices, wet-cell (car) batteries and, since July 1, 2025, lithium-ion batteries from landfills and incinerators.",
+      "source": "nh_rsa_149m_27"
+    },
+    {
+      "topic": "Mercury items banned from the trash",
+      "detail": "State law says no one may knowingly throw mercury-added products in landfills, transfer stations or incinerators; they must be kept separate for recycling or hazardous waste disposal.",
+      "source": "nh_rsa_149m"
+    },
+    {
+      "topic": "Yard waste banned from landfills",
+      "detail": "State law bans leaves and yard waste from landfills and incinerators.",
+      "source": "nh_rsa_149m_27"
+    },
+    {
+      "topic": "No PaintCare program",
+      "detail": "New Hampshire is not listed on PaintCare's list of states, so there is no PaintCare paint drop-off network here.",
+      "source": "paintcare_states"
+    },
+    {
+      "topic": "State agency site blocked",
+      "detail": "The NH DES website returned HTTP 403 to OneTrip, so its household hazardous waste collection list and recycling advice were not read.",
+      "source": "nh_des_hhw"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "The instructions PDF says fluorescent bulbs are taken free ('we do not charge you') but the newer fee list (approved 4/2/25) shows $4.00 for fluorescent light bulbs; the note cites the fee list amount.",
+      "source": "boscawen_town"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "The instructions PDF still says construction/demolition debris is accepted; the town page says it is no longer accepted from March 1, 2026, so the page is followed.",
+      "source": "boscawen_town"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "Concord Transfer Station is added as a second site because Concord's page lists Boscawen as a member community whose residents may use it; Boscawen's own station stays the answer for items it takes.",
+      "source": "boscawen_town"
+    }
+  ],
+  "facilities": {
+    "boscawen_dropoff": {
+      "name": "Boscawen Transfer Station & Recycling Center",
+      "address": "36 Marlboro Road, Boscawen, NH",
+      "where": "Town transfer station and recycling center on Marlboro Road.",
+      "regular_hours": {
+        "Wed": [
+          [
+            "07:30",
+            "15:30"
+          ]
+        ],
+        "Sat": [
+          [
+            "07:30",
+            "15:30"
+          ]
+        ]
+      },
+      "phone": "603-796-2122",
+      "sources": [
+        "boscawen_source_1"
+      ],
+      "schedule_notes": [
+        "Hours as published: Wednesday and Saturday: 7:30 am to 3:30 pm. Tuesday (April-October): 2:30 pm to 7:00 pm",
+        "Tuesday (April-October): 2:30 pm to 7:00 pm.",
+        "Construction & demolition debris is no longer accepted effective March 1, 2026.",
+        "Effective January 1, 2027, there will be a fee when using a credit card at the transfer station."
+      ],
+      "closures": [],
+      "closures_checked": false,
+      "eligibility_known": true,
+      "eligibility": [
+        "The Transfer Station is for the use of the residents and businesses of the Town of Boscawen only.",
+        "A dump sticker is required for the use of the Transfer Station. The sticker can be obtained from the Town Clerk's office and should be affixed to the driver's side bottom of the windshield.",
+        "Dump stickers are issued with each Boscawen motor vehicle registration. New residents complete a Records Change Request form and provide proof of residency, along with $3 per registration.",
+        "If you don't qualify for a dump sticker, then a temporary paper permit is issued from the Town Clerk.",
+        "There are disposal fees for most metal items, furniture, electronics, tires, propane tanks and refrigerant appliances; see an Attendant."
+      ],
+      "prep": []
+    },
+    "boscawen_dropoff_2": {
+      "name": "Concord Transfer Station",
+      "address": "77 Old Turnpike Road, Concord, NH 03301",
+      "where": "Municipal Concord Transfer Station operated by Casella. Concord's page: \"Residents and small businesses within the member communities of the Concord Regional Solid Waste/Resource Recovery Cooperative may use the Concord Transfer Station. Member communities are the cities of Concord, Franklin, and Laconia and the towns of Allenstown, Andover, Belmont, Boscawen, Bow, Bradford, ...\"",
+      "regular_hours": {
+        "Mon": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "Tue": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "Wed": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "Thu": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "Fri": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "Sat": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ]
+      },
+      "phone": "1-800-CASELLA",
+      "sources": [
+        "boscawen_source_2"
+      ],
+      "schedule_notes": [
+        "Hours as published: Open: Monday - Saturday, 8:00 a.m. to 4:00 p.m. Closed: Sundays and trash holidays.",
+        "Closed Sundays and on the City's trash holidays (2026 Trash Holiday Schedule: closed Christmas Day, December 25, 2026, and New Year's Day, January 1, 2027).",
+        "Closes early at noon on Christmas Eve, December 24, and New Year's Eve, December 31.",
+        "On Saturdays a different entrance gate, south of the main entrance and marked with signage, is used.",
+        "Latex paint is taken only when dried out; oil-based paint is not accepted."
+      ],
+      "closures": [
+        "2026-12-25",
+        "2027-01-01",
+        "2027-11-25",
+        "2027-12-25"
+      ],
+      "closures_checked": true,
+      "eligibility_known": true,
+      "eligibility": [
+        "Residents and small businesses within the member communities of the Concord Regional Solid Waste/Resource Recovery Cooperative may use the Concord Transfer Station.",
+        "Items are weighed on-site to determine rates. The minimum charge for all scaled materials is $25. Acceptable payment methods include cash or credit card (Visa, Mastercard, or Discover).",
+        "Non-Concord Residential Trash, Construction & Demolition Debris, Furniture, Appliances w/o CFC & Metal: $244.25/ton (effective March 1, 2026).",
+        "Acceptable recyclable materials can be recycled for free."
+      ],
+      "prep": []
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "facility",
+        "facility": "boscawen_dropoff",
+        "why": "Boscawen Transfer Station & Recycling Center takes computers or laptops. Laptops and computers $10 (fee list approved 4/2/25).",
+        "sources": [
+          "boscawen_source_1",
+          "boscawen_town"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "facility",
+        "facility": "boscawen_dropoff",
+        "why": "Boscawen Transfer Station & Recycling Center takes TVs or other electronics.",
+        "sources": [
+          "boscawen_source_1"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip could not find a statewide rule for plastic bags. Check with your town transfer station. Ask Boscawen at 603-796-2207.",
+        "sources": [
+          "nh_rsa_149m"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "New Hampshire is not on PaintCare's list of states, so there is no PaintCare paint drop-off network here. Ask your town about its household hazardous waste collection day. Ask Boscawen at 603-796-2207.",
+          "sources": [
+            "paintcare_states"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "The Concord Transfer Station only takes latex paint that has dried out completely. It won't take liquid paint, so dry it out first or check with the attendant.",
+          "sources": [
+            "boscawen_source_2"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. New Hampshire is not on PaintCare's list of states, so there is no PaintCare paint drop-off network here. Ask your town about its household hazardous waste collection day. New Hampshire is not on PaintCare's list of states with a paint drop-off program, and OneTrip could not read the state's own advice on latex paint. Ask your town transfer station. Ask Boscawen at 603-796-2207.",
+          "sources": [
+            "paintcare_states"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "State law limits mercury in alkaline batteries sold in New Hampshire, but OneTrip could not read state advice on throwing them away. Ask your town transfer station. Ask Boscawen at 603-796-2207.",
+          "sources": [
+            "nh_rsa_149m"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "facility",
+          "facility": "boscawen_dropoff_2",
+          "why": "Concord Transfer Station takes rechargeable batteries.",
+          "sources": [
+            "boscawen_source_2"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "facility",
+          "facility": "boscawen_dropoff_2",
+          "why": "Concord Transfer Station takes car batteries.",
+          "sources": [
+            "boscawen_source_2"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. State law limits mercury in alkaline batteries sold in New Hampshire, but OneTrip could not read state advice on throwing them away. Ask your town transfer station. Since July 1, 2025, New Hampshire law (RSA 149-M:27) bans lithium-ion batteries from landfills and incinerators. Ask your town transfer station or household hazardous waste day how to recycle them; OneTrip found no statewide drop-off site. New Hampshire law (RSA 149-M:27) bans wet-cell batteries, such as car batteries, from landfills and incinerators. Ask your town transfer station how it takes them. Ask Boscawen at 603-796-2207.",
+          "sources": [
+            "nh_rsa_149m",
+            "nh_rsa_149m_27"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "facility",
+        "facility": "boscawen_dropoff",
+        "why": "Boscawen Transfer Station & Recycling Center takes used motor oil.",
+        "sources": [
+          "boscawen_source_1"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "In New Hampshire, towns and regions hold their own household hazardous waste collection days. OneTrip could not read the state's list (the NH DES site blocked us), so check your town for dates or call NH DES at 603-271-2047. Ask Boscawen at 603-796-2207.",
+        "sources": [
+          "nh_des_hhw",
+          "portsmouth_hhw"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "facility",
+        "facility": "boscawen_dropoff",
+        "why": "Boscawen Transfer Station & Recycling Center takes clothes or textiles. Clothes go in the white box outside the Treasure House.",
+        "sources": [
+          "boscawen_source_1",
+          "boscawen_town"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "facility",
+        "facility": "boscawen_dropoff",
+        "why": "Boscawen Transfer Station & Recycling Center takes brush, lawn clippings and pine needles. Brush must be 5 inches in diameter or smaller (burn pit). Lawn clippings and pine needles go to the compost piles.",
+        "sources": [
+          "boscawen_source_1",
+          "boscawen_town"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "facility",
+        "facility": "boscawen_dropoff",
+        "why": "Boscawen doesn't list cardboard in its curbside pickup, but Boscawen Transfer Station & Recycling Center takes it.",
+        "sources": [
+          "boscawen_source_1"
+        ]
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "OneTrip could not find a statewide rule for empty aerosol cans. Ask your town transfer station. Ask Boscawen at 603-796-2207.",
+          "sources": [
+            "nh_rsa_149m"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "OneTrip could not find statewide advice for spray paint cans that are not empty. Ask your town about its household hazardous waste collection day. Ask Boscawen at 603-796-2207.",
+          "sources": [
+            "nh_rsa_149m"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "OneTrip could not find statewide advice for aerosol cans that are not empty. Ask your town about its household hazardous waste collection day. Ask Boscawen at 603-796-2207.",
+          "sources": [
+            "nh_rsa_149m"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. OneTrip could not find statewide advice for spray paint cans that are not empty. Ask your town about its household hazardous waste collection day. OneTrip could not find statewide advice for aerosol cans that are not empty. Ask your town about its household hazardous waste collection day. Ask Boscawen at 603-796-2207.",
+          "sources": [
+            "nh_rsa_149m"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "facility",
+        "facility": "boscawen_dropoff",
+        "why": "Boscawen Transfer Station & Recycling Center takes bottles and cans. Glass bottles and jars go in the glass bin in Building B; aluminum and steel cans go in the Can Box. Labels and lids are fine; rinsing is recommended.",
+        "sources": [
+          "boscawen_items_1"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "facility",
+          "facility": "boscawen_dropoff",
+          "why": "Boscawen Transfer Station & Recycling Center takes fluorescent tubes. Fluorescent bulbs and other mercury devices go in the barrel and boxes next to the cardboard bin in Building B. The fee list shows $4.00 for fluorescent light bulbs. The older instruction sheet says there is no charge; ask the attendant.",
+          "sources": [
+            "boscawen_items_1"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "facility",
+          "facility": "boscawen_dropoff",
+          "why": "Boscawen Transfer Station & Recycling Center takes CFLs. Fluorescent bulbs and other mercury devices go in the barrel and boxes next to the cardboard bin in Building B. The fee list shows $4.00 for fluorescent light bulbs. The older instruction sheet says there is no charge; ask the attendant.",
+          "sources": [
+            "boscawen_items_1"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "home",
+          "why": "No trip needed: Boscawen says LED and older-style bulbs go in your household trash. Regular incandescent light bulbs contain no mercury and can go in household trash.",
+          "sources": [
+            "boscawen_items_1"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Ask Boscawen at 603-796-2207.",
+          "sources": [
+            "boscawen_items_1"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "facility",
+        "facility": "boscawen_dropoff",
+        "why": "Boscawen Transfer Station & Recycling Center takes car tires. Car tires up to 19.5 inches are $10.00 each.",
+        "sources": [
+          "boscawen_items_2"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "facility",
+          "facility": "boscawen_dropoff",
+          "why": "Boscawen Transfer Station & Recycling Center takes fridges, freezers and other cooling appliances. Refrigerators go in the Refrigerator Area with doors removed and contents cleaned out; air conditioners and dehumidifiers go on a pallet. Refrigerators, freezers and air conditioners are $25.00 each for Freon recovery.",
+          "sources": [
+            "boscawen_items_1"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "facility",
+          "facility": "boscawen_dropoff",
+          "why": "Boscawen Transfer Station & Recycling Center takes large appliances. Metal appliances go in the Metal Box. Stoves, washers, dryers and hot water heaters are $5.00 each.",
+          "sources": [
+            "boscawen_items_2"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "facility",
+          "facility": "boscawen_dropoff",
+          "why": "Boscawen Transfer Station & Recycling Center takes scrap metal. All metal items go in the Metal Box behind the office. There are disposal fees for most items; see an attendant.",
+          "sources": [
+            "boscawen_items_1"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Ask Boscawen at 603-796-2207.",
+          "sources": [
+            "boscawen_items_1",
+            "boscawen_items_2"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "facility",
+          "facility": "boscawen_dropoff",
+          "why": "Boscawen Transfer Station & Recycling Center takes propane tanks. Propane tanks go on the pallets behind the dirt ramp. Tanks up to 30 lb are $5.00.",
+          "sources": [
+            "boscawen_items_2"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Boscawen sends these, so it won't guess. Never put one in the trash or recycling. Ask Boscawen at 603-796-2207.",
+          "sources": [
+            "nh_rsa_149m"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Ask Boscawen at 603-796-2207.",
+          "sources": [
+            "boscawen_items_2"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "nh_rsa_149m"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

@@ -1,0 +1,440 @@
+{
+  "region": "Harrison township, Knox County, IN",
+  "town": {
+    "name": "Harrison township",
+    "county": "Knox County, IN",
+    "geoid": "1808331864",
+    "area": true
+  },
+  "fallback_contact": "Check https://knoxcountyrecycling.org/, call Knox County Recycling and Solid Waste Management District at 812-895-4878.",
+  "sources": {
+    "in_knox_hhw": {
+      "title": "Knox County Recycling SWMD: Household Hazardous Waste",
+      "url": "https://knoxcountyrecycling.org/household-hazardous-waste",
+      "last_checked": "2026-12-15"
+    },
+    "in_knox_recycling": {
+      "title": "Knox County Recycling SWMD: Recycling",
+      "url": "https://knoxcountyrecycling.org/recycling",
+      "last_checked": "2026-12-15"
+    },
+    "in_knox_contact": {
+      "title": "Knox County Recycling SWMD: Contact us",
+      "url": "https://knoxcountyrecycling.org/contact-us",
+      "last_checked": "2026-12-15"
+    },
+    "in_knox_home": {
+      "title": "Knox County Recycling SWMD home page",
+      "url": "https://knoxcountyrecycling.org/",
+      "last_checked": "2026-12-15"
+    },
+    "in_idem_ecycle": {
+      "title": "IDEM: Indiana E-Cycle (electronic waste law)",
+      "url": "https://www.in.gov/idem/recycle/indiana-e-cycle/",
+      "last_checked": "2026-12-15"
+    },
+    "in_idem_hhw": {
+      "title": "IDEM: Household Hazardous Wastes",
+      "url": "https://www.in.gov/idem/health/household-hazardous-wastes",
+      "last_checked": "2026-12-15"
+    },
+    "in_idem_swmd": {
+      "title": "IDEM: What is a Solid Waste Management District?",
+      "url": "https://www.in.gov/idem/recycle/solid-waste-management-districts/",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "Conflicting HHW hours",
+      "detail": "The HHW page says Tuesday/Thursday 9-5 in its text but Mon-Fri 9-3 (Wed 9-5) in its footer. Call 812-895-4878.",
+      "source": "in_knox_hhw"
+    },
+    {
+      "topic": "No 2027 event dates posted",
+      "detail": "The district home page only mentions a Shred Day on June 27 (no year) and no 2027 events. No holiday closure dates are posted.",
+      "source": "in_knox_home"
+    },
+    {
+      "topic": "State electronics ban",
+      "detail": "Indiana E-Cycle law (IC 13-20.5) bars households from throwing covered electronics in the trash.",
+      "source": "in_idem_ecycle"
+    },
+    {
+      "topic": "No statewide paint program",
+      "detail": "No statewide paint stewardship site list was found. Dried latex paint may go in the trash per the district.",
+      "source": "in_knox_hhw"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Knox County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "in_knox_hhw"
+    }
+  ],
+  "facilities": {
+    "knox_hhw_vincennes": {
+      "name": "Knox County Recycling HHW Collection Site (Vincennes)",
+      "address": "810 S. 17th Street, Vincennes, IN 47591",
+      "where": "Knox County Recycling SWMD depot, 810 S. 17th Street",
+      "regular_hours": {
+        "Tue": [
+          [
+            "09:00",
+            "15:00"
+          ]
+        ],
+        "Thu": [
+          [
+            "09:00",
+            "15:00"
+          ]
+        ]
+      },
+      "phone": "812-895-4878",
+      "sources": [
+        "in_knox_hhw",
+        "in_knox_contact"
+      ],
+      "schedule_notes": [
+        "The district's HHW page lists the site at 'Tuesday/Thursday 9-5' in its text but shows Mon-Fri 9-3 (Wed 9-5) in its footer. Only Tuesday and Thursday 9:00-15:00, which both listings cover, are used here. Call 812-895-4878 to confirm before going.",
+        "Sharps drop boxes there are open 24/7 and anonymous, per the district."
+      ],
+      "closures": [],
+      "closures_checked": false,
+      "eligibility_known": false,
+      "eligibility": [
+        "The district's page does not say who may use this site. It is run by the Knox County district for the county; call 812-895-4878 if you live outside Knox County."
+      ],
+      "prep": [
+        "Fees: $20 per computer monitor or TV. Other electronics free. Latex paint $1 per gallon/quart/pint, $5 per 5-gallon bucket.",
+        "The page says latex paint can be dried and put in the trash, and also says not to bring dried latex paint or empty paint cans. It also lists a fee to take liquid latex. Call first about latex paint."
+      ]
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "facility",
+        "facility": "knox_hhw_vincennes",
+        "why": "Indiana law bans households from putting TVs, computers, monitors and similar electronics in the trash. The Knox County district takes electronics at its Vincennes depot, including cords. There is a $20 fee for each monitor or TV. Other electronics are free.",
+        "sources": [
+          "in_knox_hhw",
+          "in_idem_ecycle"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "facility",
+        "facility": "knox_hhw_vincennes",
+        "why": "Indiana law bans households from putting TVs, computers, monitors and similar electronics in the trash. The Knox County district takes electronics at its Vincennes depot, including cords. There is a $20 fee for each monitor or TV. Other electronics are free.",
+        "sources": [
+          "in_knox_hhw",
+          "in_idem_ecycle"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The district does not take plastic bags or film. Its page says to take them to Kohl's, Walmart, Jay C or Lowe's. OneTrip cannot pick a store, so check the store's bin. Call Knox County Recycling and Solid Waste Management District at 812-895-4878.",
+        "sources": [
+          "in_knox_recycling"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "facility",
+          "facility": "knox_hhw_vincennes",
+          "why": "The district says oil-based paints, stains and varnishes must never go in the trash or down the drain. Take them to the HHW site in Vincennes.",
+          "sources": [
+            "in_knox_hhw"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "home",
+          "why": "No trip needed: the district says latex paint can go in the trash once it is dried out. Mix it with sawdust, sand, kitty litter or shredded paper and let it harden with the lid off. Its page says not to bring latex paint or empty cans to the HHW site, but also lists a fee ($1 per gallon or smaller, $5 per 5-gallon bucket) to collect liquid latex.",
+          "sources": [
+            "in_knox_hhw",
+            "in_idem_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. The district says oil-based paints, stains and varnishes must never go in the trash or down the drain. Take them to the HHW site in Vincennes. No trip needed: the district says latex paint can go in the trash once it is dried out. Mix it with sawdust, sand, kitty litter or shredded paper and let it harden with the lid off. Its page says not to bring latex paint or empty cans to the HHW site, but also lists a fee ($1 per gallon or smaller, $5 per 5-gallon bucket) to collect liquid latex. Call Knox County Recycling and Solid Waste Management District at 812-895-4878.",
+          "sources": [
+            "in_knox_hhw",
+            "in_idem_hhw"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "home",
+          "why": "No trip needed: the district says alkaline batteries are safe in the regular trash and are not accepted at its HHW site.",
+          "sources": [
+            "in_knox_hhw"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "facility",
+          "facility": "knox_hhw_vincennes",
+          "why": "The district takes rechargeable, lithium-ion, NiMH and similar batteries at its Vincennes HHW site. Lithium batteries can restart fires, so keep them out of the trash.",
+          "sources": [
+            "in_knox_hhw"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "The district page does not list car batteries. IDEM says lead-acid batteries may not go in landfills and dealers must take an old battery when you buy a new one. Return it to a seller. Call Knox County Recycling and Solid Waste Management District at 812-895-4878.",
+          "sources": [
+            "in_idem_hhw",
+            "in_knox_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. No trip needed: the district says alkaline batteries are safe in the regular trash and are not accepted at its HHW site. The district takes rechargeable, lithium-ion, NiMH and similar batteries at its Vincennes HHW site. Lithium batteries can restart fires, so keep them out of the trash. The district page does not list car batteries. IDEM says lead-acid batteries may not go in landfills and dealers must take an old battery when you buy a new one. Return it to a seller. Call Knox County Recycling and Solid Waste Management District at 812-895-4878.",
+          "sources": [
+            "in_knox_hhw",
+            "in_idem_hhw"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "facility",
+        "facility": "knox_hhw_vincennes",
+        "why": "The district page lists two places for used motor oil: the Vincennes HHW site and O'Reilly's at 1900 Hart Street, Vincennes. IDEM says many oil-change shops also take it. The HHW site is open Tuesday and Thursday for sure.",
+        "sources": [
+          "in_knox_hhw",
+          "in_idem_hhw"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "facility",
+        "facility": "knox_hhw_vincennes",
+        "why": "The district takes pesticides, herbicides, pool chemicals, cleansers, gasoline, kerosene and similar products at its Vincennes HHW site.",
+        "sources": [
+          "in_knox_hhw"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The county district's pages do not say anything about clothes or textiles. Call 812-895-4878 to ask. Call Knox County Recycling and Solid Waste Management District at 812-895-4878.",
+        "sources": [
+          "in_knox_recycling"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "The district does not take yard waste. Its contact page says the city of Vincennes runs a city compost site through its Street Department (812-885-2520). Outside Vincennes, call the county district or your town. Call Knox County Recycling and Solid Waste Management District at 812-895-4878.",
+        "sources": [
+          "in_knox_contact"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "in_knox_recycling"
+        ],
+        "why": "OneTrip couldn't confirm Harrison township's curbside pickup for paper and cardboard. Call Knox County Recycling and Solid Waste Management District at 812-895-4878."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The district page lists aerosol cans only as a hazardous item and says nothing about empty ones. Call 812-895-4878 to ask. Call Knox County Recycling and Solid Waste Management District at 812-895-4878.",
+          "sources": [
+            "in_knox_hhw"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "facility",
+          "facility": "knox_hhw_vincennes",
+          "why": "The district lists aerosol cans under miscellaneous chemicals it takes at the Vincennes HHW site.",
+          "sources": [
+            "in_knox_hhw"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "facility",
+          "facility": "knox_hhw_vincennes",
+          "why": "The district lists aerosol cans under miscellaneous chemicals it takes at the Vincennes HHW site.",
+          "sources": [
+            "in_knox_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "facility",
+          "facility": "knox_hhw_vincennes",
+          "why": "The district lists aerosol cans under miscellaneous chemicals it takes at the Vincennes HHW site.",
+          "sources": [
+            "in_knox_hhw"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Harrison township's policy for bottles and cans, so it won't guess. Call Knox County Recycling and Solid Waste Management District at 812-895-4878.",
+        "sources": [
+          "in_idem_swmd"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Harrison township's policy for fluorescent tubes, so it won't guess. Call Knox County Recycling and Solid Waste Management District at 812-895-4878.",
+          "sources": [
+            "in_idem_swmd"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Harrison township's policy for CFLs, so it won't guess. Call Knox County Recycling and Solid Waste Management District at 812-895-4878.",
+          "sources": [
+            "in_idem_swmd"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Harrison township's policy for LED and older-style bulbs, so it won't guess. Call Knox County Recycling and Solid Waste Management District at 812-895-4878.",
+          "sources": [
+            "in_idem_swmd"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Knox County Recycling and Solid Waste Management District at 812-895-4878.",
+          "sources": [
+            "in_idem_swmd"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Harrison township's policy for car tires, so it won't guess. Call Knox County Recycling and Solid Waste Management District at 812-895-4878.",
+        "sources": [
+          "in_idem_swmd"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Harrison township's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Knox County Recycling and Solid Waste Management District at 812-895-4878.",
+          "sources": [
+            "in_idem_swmd"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Harrison township's policy for large appliances, so it won't guess. Call Knox County Recycling and Solid Waste Management District at 812-895-4878.",
+          "sources": [
+            "in_idem_swmd"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Harrison township's policy for scrap metal, so it won't guess. Call Knox County Recycling and Solid Waste Management District at 812-895-4878.",
+          "sources": [
+            "in_idem_swmd"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Knox County Recycling and Solid Waste Management District at 812-895-4878.",
+          "sources": [
+            "in_idem_swmd"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Harrison township's policy for propane tanks, so it won't guess. Call Knox County Recycling and Solid Waste Management District at 812-895-4878.",
+          "sources": [
+            "in_idem_swmd"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Harrison township sends these, so it won't guess. Never put one in the trash or recycling. Call Knox County Recycling and Solid Waste Management District at 812-895-4878.",
+          "sources": [
+            "in_knox_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Knox County Recycling and Solid Waste Management District at 812-895-4878.",
+          "sources": [
+            "in_idem_swmd"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "in_knox_hhw"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

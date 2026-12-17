@@ -1,0 +1,391 @@
+{
+  "region": "Sierra Vista area, Cochise County, AZ",
+  "town": {
+    "name": "Sierra Vista area",
+    "county": "Cochise County, AZ",
+    "geoid": "0400393182",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.cochise.az.gov/756/Solid-Waste-Division, call Cochise County Solid Waste Division (Western Regional Landfill office) at 520-803-3770.",
+  "sources": {
+    "az_cochise_sw": {
+      "title": "Cochise County Solid Waste Division (facility list and hours)",
+      "url": "https://www.cochise.az.gov/756/Solid-Waste-Division",
+      "last_checked": "2026-12-15"
+    },
+    "az_cochise_fees": {
+      "title": "Cochise County Solid Waste Service Fees, Resolution 26-10",
+      "url": "https://www.cochise.az.gov/DocumentCenter/View/25767/Solid-Waste-Fee-Schedule-PDF",
+      "last_checked": "2026-12-15"
+    },
+    "az_cochise_recycle": {
+      "title": "Cochise County Acceptable Recyclable Material",
+      "url": "https://www.cochise.az.gov/DocumentCenter/View/18071/Acceptable-Recyclable-Material-PDF",
+      "last_checked": "2026-12-15"
+    },
+    "az_cochise_pw": {
+      "title": "Cochise County Public Works",
+      "url": "https://www.cochise.az.gov/438/Public-Works",
+      "last_checked": "2026-12-15"
+    },
+    "az_cochise_news": {
+      "title": "Cochise County news: updated solid waste fees (non-commercial household hazardous waste accepted at no charge)",
+      "url": "https://www.cochise.az.gov/m/newsflash/Home/Detail/433",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "Household hazardous waste",
+      "detail": "The county fee schedule lists household hazardous waste at no charge at rural and urban transfer stations and the Western Regional Landfill, but no county page says which items are taken or whether it needs an appointment. Call before you go.",
+      "source": "az_cochise_fees"
+    },
+    {
+      "topic": "State agency page not read",
+      "detail": "The Arizona Department of Environmental Quality website refused automated access (403), so state law on electronics, bulbs and batteries is not confirmed here.",
+      "source": "az_cochise_pw"
+    },
+    {
+      "topic": "Holiday closures",
+      "detail": "The county does not list holiday closure dates on its solid waste page. Call the site first around holidays.",
+      "source": "az_cochise_sw"
+    },
+    {
+      "topic": "Fees",
+      "detail": "Rural sites charge per bag or load. Urban sites and the landfill charge $68.00 per ton, $5.00 minimum, from 2026-07-01.",
+      "source": "az_cochise_fees"
+    },
+    {
+      "topic": "Cardboard",
+      "detail": "The recyclable list says it applies at Cochise County sites, but does not name which ones. Standard rates apply.",
+      "source": "az_cochise_recycle"
+    },
+    {
+      "topic": "Bowie site",
+      "detail": "The county fee schedule's list of rural transfer stations leaves out Bowie, though the county facility page still lists it. Call before you go.",
+      "source": "az_cochise_fees"
+    },
+    {
+      "topic": "Household hazardous waste",
+      "detail": "A June 2026 county notice says non-commercial household hazardous waste is accepted at no charge. It does not say which sites or items.",
+      "source": "az_cochise_news"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Cochise County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "az_cochise_sw"
+    }
+  ],
+  "facilities": {},
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "The county pages do not say whether computers or TVs are accepted, and the state environmental agency site could not be read. Call the Western Regional Landfill at 520-803-3770 first. Call Cochise County Solid Waste Division (Western Regional Landfill office) at 520-803-3770.",
+        "sources": [
+          "az_cochise_fees"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "The county pages do not say whether computers or TVs are accepted, and the state environmental agency site could not be read. Call the Western Regional Landfill at 520-803-3770 first. Call Cochise County Solid Waste Division (Western Regional Landfill office) at 520-803-3770.",
+        "sources": [
+          "az_cochise_fees"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The county's recyclable list does not include plastic bags. Bagged household trash is accepted at county sites for a fee ($3.00 per bag at rural sites). Call 520-803-3770 about bag recycling. Call Cochise County Solid Waste Division (Western Regional Landfill office) at 520-803-3770.",
+        "sources": [
+          "az_cochise_fees"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "The county fee schedule lists household hazardous waste at no charge at its sites, but no county page names oil-based paint as accepted. Call the Western Regional Landfill at 520-803-3770 or your nearest transfer station before you go. Call Cochise County Solid Waste Division (Western Regional Landfill office) at 520-803-3770.",
+          "sources": [
+            "az_cochise_fees"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "The county fee schedule lists household hazardous waste at no charge at its sites, but no county page names latex paint as accepted. Call the Western Regional Landfill at 520-803-3770 or your nearest transfer station before you go. Call Cochise County Solid Waste Division (Western Regional Landfill office) at 520-803-3770.",
+          "sources": [
+            "az_cochise_fees"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. The county fee schedule lists household hazardous waste at no charge at its sites, but no county page names oil-based paint as accepted. Call the Western Regional Landfill at 520-803-3770 or your nearest transfer station before you go. The county fee schedule lists household hazardous waste at no charge at its sites, but no county page names latex paint as accepted. Call the Western Regional Landfill at 520-803-3770 or your nearest transfer station before you go. Call Cochise County Solid Waste Division (Western Regional Landfill office) at 520-803-3770.",
+          "sources": [
+            "az_cochise_fees"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "The county fee schedule lists household hazardous waste at no charge at its sites, but no county page names alkaline batteries as accepted. Call the Western Regional Landfill at 520-803-3770 or your nearest transfer station before you go. Call Cochise County Solid Waste Division (Western Regional Landfill office) at 520-803-3770.",
+          "sources": [
+            "az_cochise_fees"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "The county fee schedule lists household hazardous waste at no charge at its sites, but no county page names rechargeable, lithium or button batteries as accepted. Call the Western Regional Landfill at 520-803-3770 or your nearest transfer station before you go. Call Cochise County Solid Waste Division (Western Regional Landfill office) at 520-803-3770.",
+          "sources": [
+            "az_cochise_fees"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "The county fee schedule lists household hazardous waste at no charge at its sites, but no county page names car batteries as accepted. Call the Western Regional Landfill at 520-803-3770 or your nearest transfer station before you go. Call Cochise County Solid Waste Division (Western Regional Landfill office) at 520-803-3770.",
+          "sources": [
+            "az_cochise_fees"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. The county fee schedule lists household hazardous waste at no charge at its sites, but no county page names alkaline batteries as accepted. Call the Western Regional Landfill at 520-803-3770 or your nearest transfer station before you go. The county fee schedule lists household hazardous waste at no charge at its sites, but no county page names rechargeable, lithium or button batteries as accepted. Call the Western Regional Landfill at 520-803-3770 or your nearest transfer station before you go. The county fee schedule lists household hazardous waste at no charge at its sites, but no county page names car batteries as accepted. Call the Western Regional Landfill at 520-803-3770 or your nearest transfer station before you go. Call Cochise County Solid Waste Division (Western Regional Landfill office) at 520-803-3770.",
+          "sources": [
+            "az_cochise_fees"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "The county fee schedule lists household hazardous waste at no charge at its sites, but no county page names motor oil as accepted. Call the Western Regional Landfill at 520-803-3770 or your nearest transfer station before you go. Call Cochise County Solid Waste Division (Western Regional Landfill office) at 520-803-3770.",
+        "sources": [
+          "az_cochise_fees"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "The county fee schedule lists household hazardous waste at no charge at its sites, but no county page names household chemicals as accepted. Call the Western Regional Landfill at 520-803-3770 or your nearest transfer station before you go. Call Cochise County Solid Waste Division (Western Regional Landfill office) at 520-803-3770.",
+        "sources": [
+          "az_cochise_fees"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The county pages do not list used clothing or textiles. Call 520-803-3770 to ask. Call Cochise County Solid Waste Division (Western Regional Landfill office) at 520-803-3770.",
+        "sources": [
+          "az_cochise_fees"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "The county's recycling sheet tells residents to keep yard debris apart from trash, but no county page lists a yard waste program or hours for one. Call 520-803-3770 to ask. Call Cochise County Solid Waste Division (Western Regional Landfill office) at 520-803-3770.",
+        "sources": [
+          "az_cochise_recycle"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "az_cochise_recycle",
+          "az_cochise_sw"
+        ],
+        "why": "OneTrip couldn't confirm Sierra Vista area's curbside pickup for paper and cardboard. Call Cochise County Solid Waste Division (Western Regional Landfill office) at 520-803-3770."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "No county page says how to handle empty aerosol cans. Call 520-803-3770 to ask. Call Cochise County Solid Waste Division (Western Regional Landfill office) at 520-803-3770.",
+          "sources": [
+            "az_cochise_fees"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "The county fee schedule lists household hazardous waste at no charge at its sites, but no county page names spray paint cans that are not empty as accepted. Call the Western Regional Landfill at 520-803-3770 or your nearest transfer station before you go. Call Cochise County Solid Waste Division (Western Regional Landfill office) at 520-803-3770.",
+          "sources": [
+            "az_cochise_fees"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "The county fee schedule lists household hazardous waste at no charge at its sites, but no county page names aerosol cans that are not empty as accepted. Call the Western Regional Landfill at 520-803-3770 or your nearest transfer station before you go. Call Cochise County Solid Waste Division (Western Regional Landfill office) at 520-803-3770.",
+          "sources": [
+            "az_cochise_fees"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. The county fee schedule lists household hazardous waste at no charge at its sites, but no county page names spray paint cans that are not empty as accepted. Call the Western Regional Landfill at 520-803-3770 or your nearest transfer station before you go. The county fee schedule lists household hazardous waste at no charge at its sites, but no county page names aerosol cans that are not empty as accepted. Call the Western Regional Landfill at 520-803-3770 or your nearest transfer station before you go. Call Cochise County Solid Waste Division (Western Regional Landfill office) at 520-803-3770.",
+          "sources": [
+            "az_cochise_fees"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Sierra Vista area's policy for bottles and cans, so it won't guess. Call Cochise County Solid Waste Division (Western Regional Landfill office) at 520-803-3770.",
+        "sources": [
+          "az_cochise_sw"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Sierra Vista area's policy for fluorescent tubes, so it won't guess. Call Cochise County Solid Waste Division (Western Regional Landfill office) at 520-803-3770.",
+          "sources": [
+            "az_cochise_sw"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Sierra Vista area's policy for CFLs, so it won't guess. Call Cochise County Solid Waste Division (Western Regional Landfill office) at 520-803-3770.",
+          "sources": [
+            "az_cochise_sw"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Sierra Vista area's policy for LED and older-style bulbs, so it won't guess. Call Cochise County Solid Waste Division (Western Regional Landfill office) at 520-803-3770.",
+          "sources": [
+            "az_cochise_sw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Cochise County Solid Waste Division (Western Regional Landfill office) at 520-803-3770.",
+          "sources": [
+            "az_cochise_sw"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Sierra Vista area's policy for car tires, so it won't guess. Call Cochise County Solid Waste Division (Western Regional Landfill office) at 520-803-3770.",
+        "sources": [
+          "az_cochise_sw"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Sierra Vista area's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Cochise County Solid Waste Division (Western Regional Landfill office) at 520-803-3770.",
+          "sources": [
+            "az_cochise_sw"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Sierra Vista area's policy for large appliances, so it won't guess. Call Cochise County Solid Waste Division (Western Regional Landfill office) at 520-803-3770.",
+          "sources": [
+            "az_cochise_sw"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Sierra Vista area's policy for scrap metal, so it won't guess. Call Cochise County Solid Waste Division (Western Regional Landfill office) at 520-803-3770.",
+          "sources": [
+            "az_cochise_sw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Cochise County Solid Waste Division (Western Regional Landfill office) at 520-803-3770.",
+          "sources": [
+            "az_cochise_sw"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Sierra Vista area's policy for propane tanks, so it won't guess. Call Cochise County Solid Waste Division (Western Regional Landfill office) at 520-803-3770.",
+          "sources": [
+            "az_cochise_sw"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Sierra Vista area sends these, so it won't guess. Never put one in the trash or recycling. Call Cochise County Solid Waste Division (Western Regional Landfill office) at 520-803-3770.",
+          "sources": [
+            "az_cochise_sw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Cochise County Solid Waste Division (Western Regional Landfill office) at 520-803-3770.",
+          "sources": [
+            "az_cochise_sw"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "az_cochise_sw"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

@@ -1,0 +1,387 @@
+{
+  "region": "District 1 area, George County, MS",
+  "town": {
+    "name": "District 1 area",
+    "county": "George County, MS",
+    "geoid": "2803990180",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.mdeq.ms.gov/land/waste-division/solid-waste-management-programs/recycling/, call George County Solid Waste (county); MDEQ Recycling and Waste Reduction Program (state) at 601-947-0225.",
+  "sources": {
+    "ms_gc_solidwaste": {
+      "title": "George County, MS: Solid Waste (county page)",
+      "url": "https://www.georgecountyms.com/solid_waste.html",
+      "last_checked": "2026-12-15"
+    },
+    "ms_mdeq_recdir_george": {
+      "title": "MDEQ Recycling Directory: George County",
+      "url": "https://www.mdeq.ms.gov/land/waste-division/solid-waste-management-programs/recycling/recycling-directory/george-county/",
+      "last_checked": "2026-12-15"
+    },
+    "ms_mdeq_hhw": {
+      "title": "MDEQ: Household Hazardous Waste",
+      "url": "https://www.mdeq.ms.gov/household-hazardous-waste/",
+      "last_checked": "2026-12-15"
+    },
+    "ms_mdeq_ewaste": {
+      "title": "MDEQ: Electronic Waste",
+      "url": "https://www.mdeq.ms.gov/land/waste-division/solid-waste-management-programs/electronic-waste/",
+      "last_checked": "2026-12-15"
+    },
+    "ms_mdeq_recycling": {
+      "title": "MDEQ: Recycling and Waste Reduction Programs",
+      "url": "https://www.mdeq.ms.gov/land/waste-division/solid-waste-management-programs/recycling/",
+      "last_checked": "2026-12-15"
+    },
+    "district_1_area_items_1": {
+      "title": "District 1 area: Recycling directory",
+      "url": "https://www.mdeq.ms.gov/land/waste-division/solid-waste-management-programs/recycling/recycling-directory/",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No county drop-off sites found",
+      "detail": "The George County website lists only weekly household garbage routes (Mon-Thu, with make-ups on Friday). It lists no convenience centers, rubbish sites, or hazardous waste drop-off.",
+      "source": "ms_gc_solidwaste"
+    },
+    {
+      "topic": "Old county page",
+      "detail": "The county solid waste page has no date and looks old. Call the county solid waste office, 5130 Main St, Lucedale, 601-947-0225 or 601-947-7541, M-F 8-5, to check.",
+      "source": "ms_gc_solidwaste"
+    },
+    {
+      "topic": "Cardboard site eligibility",
+      "detail": "MDEQ lists the Recycle Center at 217 Beaver Dam Road for cardboard only. Eligibility and operator are not stated, so it is not routed as a facility.",
+      "source": "ms_mdeq_recdir_george"
+    },
+    {
+      "topic": "No state e-waste drop-off list",
+      "detail": "MDEQ's e-waste program is informational. It links retailer, manufacturer and local government programs but names no George County site. No state ban on electronics in the trash was seen on the page.",
+      "source": "ms_mdeq_ewaste"
+    },
+    {
+      "topic": "No 2027 events",
+      "detail": "No one-day collection events for George County were found.",
+      "source": "ms_mdeq_hhw"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from George County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "ms_gc_solidwaste"
+    }
+  ],
+  "facilities": {},
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "MDEQ runs an information-only e-waste program and lists local government and retailer take-back programs. It lists no George County drop-off. Call the county solid waste office at 601-947-0225 or 601-947-7541. Call George County Solid Waste (county); MDEQ Recycling and Waste Reduction Program (state) at 601-947-0225.",
+        "sources": [
+          "ms_mdeq_ewaste",
+          "ms_gc_solidwaste"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "MDEQ runs an information-only e-waste program and lists local government and retailer take-back programs. It lists no George County drop-off. Call the county solid waste office at 601-947-0225 or 601-947-7541. Call George County Solid Waste (county); MDEQ Recycling and Waste Reduction Program (state) at 601-947-0225.",
+        "sources": [
+          "ms_mdeq_ewaste",
+          "ms_gc_solidwaste"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The state and county pages checked do not say where plastic bags are collected in George County. Call George County Solid Waste (county); MDEQ Recycling and Waste Reduction Program (state) at 601-947-0225.",
+        "sources": [
+          "ms_mdeq_hhw"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "The state page does not list a George County drop-off for this item. MDEQ says to use a household hazardous waste collection event or permanent site if one is held in your area. None is listed for George County. MDEQ also suggests using up the paint or finding someone who can use it. Call George County Solid Waste (county); MDEQ Recycling and Waste Reduction Program (state) at 601-947-0225.",
+          "sources": [
+            "ms_mdeq_hhw"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "home",
+          "why": "No trip needed: MDEQ says latex or water-based paint can be dried out (leave the lid off, or mix with kitty litter or sawdust) and then put out with the garbage. Do not put out liquid paint.",
+          "sources": [
+            "ms_mdeq_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. The state page does not list a George County drop-off for this item. MDEQ says to use a household hazardous waste collection event or permanent site if one is held in your area. None is listed for George County. MDEQ also suggests using up the paint or finding someone who can use it. No trip needed: MDEQ says latex or water-based paint can be dried out (leave the lid off, or mix with kitty litter or sawdust) and then put out with the garbage. Do not put out liquid paint. Call George County Solid Waste (county); MDEQ Recycling and Waste Reduction Program (state) at 601-947-0225.",
+          "sources": [
+            "ms_mdeq_hhw"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "The state pages checked do not say whether alkaline batteries may go in the trash in Mississippi. Call George County Solid Waste (county); MDEQ Recycling and Waste Reduction Program (state) at 601-947-0225.",
+          "sources": [
+            "ms_mdeq_hhw"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "The state and county pages checked list no George County drop-off for rechargeable or lithium batteries. Call George County Solid Waste (county); MDEQ Recycling and Waste Reduction Program (state) at 601-947-0225.",
+          "sources": [
+            "ms_mdeq_hhw"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "The state and county pages checked list no George County drop-off for car batteries. Auto shops and car dealers often take them, but no official page here confirms one. Call George County Solid Waste (county); MDEQ Recycling and Waste Reduction Program (state) at 601-947-0225.",
+          "sources": [
+            "ms_mdeq_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. The state pages checked do not say whether alkaline batteries may go in the trash in Mississippi. The state and county pages checked list no George County drop-off for rechargeable or lithium batteries. The state and county pages checked list no George County drop-off for car batteries. Auto shops and car dealers often take them, but no official page here confirms one. Call George County Solid Waste (county); MDEQ Recycling and Waste Reduction Program (state) at 601-947-0225.",
+          "sources": [
+            "ms_mdeq_hhw"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "The state and county pages checked list no George County used oil drop-off. Call George County Solid Waste (county); MDEQ Recycling and Waste Reduction Program (state) at 601-947-0225.",
+        "sources": [
+          "ms_mdeq_hhw"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "The state page does not list a George County drop-off for this item. MDEQ says to use a household hazardous waste collection event or permanent site if one is held in your area. None is listed for George County. MDEQ says to try to find someone who can use pesticides and similar products first. Call George County Solid Waste (county); MDEQ Recycling and Waste Reduction Program (state) at 601-947-0225.",
+        "sources": [
+          "ms_mdeq_hhw"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The state and county pages checked do not say where textiles are collected in George County. Call George County Solid Waste (county); MDEQ Recycling and Waste Reduction Program (state) at 601-947-0225.",
+        "sources": [
+          "ms_mdeq_hhw"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "The county page covers weekly household trash routes only and says nothing about yard waste. Call the county solid waste office at 601-947-0225 or 601-947-7541. Call George County Solid Waste (county); MDEQ Recycling and Waste Reduction Program (state) at 601-947-0225.",
+        "sources": [
+          "ms_gc_solidwaste"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "ms_mdeq_recdir_george"
+        ],
+        "why": "OneTrip couldn't confirm District 1 area's curbside pickup for paper and cardboard. Call George County Solid Waste (county); MDEQ Recycling and Waste Reduction Program (state) at 601-947-0225."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The state and county pages checked do not say how to handle empty aerosol cans in George County. Call George County Solid Waste (county); MDEQ Recycling and Waste Reduction Program (state) at 601-947-0225.",
+          "sources": [
+            "ms_mdeq_hhw"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "The state page does not list a George County drop-off for this item. MDEQ says to use a household hazardous waste collection event or permanent site if one is held in your area. None is listed for George County. Call George County Solid Waste (county); MDEQ Recycling and Waste Reduction Program (state) at 601-947-0225.",
+          "sources": [
+            "ms_mdeq_hhw"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "The state page does not list a George County drop-off for this item. MDEQ says to use a household hazardous waste collection event or permanent site if one is held in your area. None is listed for George County. Call George County Solid Waste (county); MDEQ Recycling and Waste Reduction Program (state) at 601-947-0225.",
+          "sources": [
+            "ms_mdeq_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. The state page does not list a George County drop-off for this item. MDEQ says to use a household hazardous waste collection event or permanent site if one is held in your area. None is listed for George County. Call George County Solid Waste (county); MDEQ Recycling and Waste Reduction Program (state) at 601-947-0225.",
+          "sources": [
+            "ms_mdeq_hhw"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find District 1 area's policy for bottles and cans, so it won't guess. Call George County Solid Waste (county); MDEQ Recycling and Waste Reduction Program (state) at 601-947-0225.",
+        "sources": [
+          "district_1_area_items_1"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 1 area's policy for fluorescent tubes, so it won't guess. Call George County Solid Waste (county); MDEQ Recycling and Waste Reduction Program (state) at 601-947-0225.",
+          "sources": [
+            "district_1_area_items_1"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 1 area's policy for CFLs, so it won't guess. Call George County Solid Waste (county); MDEQ Recycling and Waste Reduction Program (state) at 601-947-0225.",
+          "sources": [
+            "district_1_area_items_1"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 1 area's policy for LED and older-style bulbs, so it won't guess. Call George County Solid Waste (county); MDEQ Recycling and Waste Reduction Program (state) at 601-947-0225.",
+          "sources": [
+            "district_1_area_items_1"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call George County Solid Waste (county); MDEQ Recycling and Waste Reduction Program (state) at 601-947-0225.",
+          "sources": [
+            "district_1_area_items_1"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find District 1 area's policy for car tires, so it won't guess. Call George County Solid Waste (county); MDEQ Recycling and Waste Reduction Program (state) at 601-947-0225.",
+        "sources": [
+          "district_1_area_items_1"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 1 area's policy for fridges, freezers and other cooling appliances, so it won't guess. Call George County Solid Waste (county); MDEQ Recycling and Waste Reduction Program (state) at 601-947-0225.",
+          "sources": [
+            "district_1_area_items_1"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 1 area's policy for large appliances, so it won't guess. Call George County Solid Waste (county); MDEQ Recycling and Waste Reduction Program (state) at 601-947-0225.",
+          "sources": [
+            "district_1_area_items_1"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 1 area's policy for scrap metal, so it won't guess. Call George County Solid Waste (county); MDEQ Recycling and Waste Reduction Program (state) at 601-947-0225.",
+          "sources": [
+            "district_1_area_items_1"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call George County Solid Waste (county); MDEQ Recycling and Waste Reduction Program (state) at 601-947-0225.",
+          "sources": [
+            "district_1_area_items_1"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 1 area's policy for propane tanks, so it won't guess. Call George County Solid Waste (county); MDEQ Recycling and Waste Reduction Program (state) at 601-947-0225.",
+          "sources": [
+            "district_1_area_items_1"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where District 1 area sends these, so it won't guess. Never put one in the trash or recycling. Call George County Solid Waste (county); MDEQ Recycling and Waste Reduction Program (state) at 601-947-0225.",
+          "sources": [
+            "ms_gc_solidwaste"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call George County Solid Waste (county); MDEQ Recycling and Waste Reduction Program (state) at 601-947-0225.",
+          "sources": [
+            "district_1_area_items_1"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "ms_gc_solidwaste"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

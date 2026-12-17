@@ -1,0 +1,406 @@
+{
+  "region": "Pineville area, Bell County, KY",
+  "town": {
+    "name": "Pineville area",
+    "county": "Bell County, KY",
+    "geoid": "2101392808",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.bellcounty-recycling.com/, call Bell County Solid Waste (coordinator) at (606) 337-7035.",
+  "sources": {
+    "ky_bell_recycling": {
+      "title": "Bell County Recycling Center (Bell County Solid Waste) home page",
+      "url": "https://www.bellcounty-recycling.com/",
+      "last_checked": "2026-12-15"
+    },
+    "ky_bell_accepts": {
+      "title": "Bell County Recycling Center: items accepted and not accepted",
+      "url": "https://www.bellcounty-recycling.com/services",
+      "last_checked": "2026-12-15"
+    },
+    "ky_eec_coordinators": {
+      "title": "Kentucky Solid Waste Coordinators directory (Energy and Environment Cabinet)",
+      "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Documents/Solid%20Waste%20Coordinators.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "ky_eec_facilities": {
+      "title": "Kentucky Recycling Facilities By County (Energy and Environment Cabinet)",
+      "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Documents/RecyclingFacilities.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "ky_eec_escrap": {
+      "title": "Responsible Management of E-Scrap (Kentucky Division of Waste Management)",
+      "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Pages/e-scrap-laws.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "ky_eec_paint": {
+      "title": "Paint disposal fact sheet (Kentucky Division of Waste Management)",
+      "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/Fact%20Sheets/Paintdisposalfactsheet.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "ky_eec_oil": {
+      "title": "Disposal of antifreeze and used oil fact sheet (Kentucky Department for Environmental Protection)",
+      "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Documents/Disposal%20of%20antifreeze%20and%20used%20oil.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "ky_bell_trailers": {
+      "title": "Bell County Recycling Center: Recycling Trailer Locations page",
+      "url": "https://www.bellcounty-recycling.com/work-gallery",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No 2027 events",
+      "detail": "No 2027 household hazardous waste or collection event dates were found for Bell County.",
+      "source": "ky_bell_recycling"
+    },
+    {
+      "topic": "Hours undated",
+      "detail": "The center's hours come from an undated web page. Call (606) 248-7861 to confirm, including holiday closures.",
+      "source": "ky_bell_recycling"
+    },
+    {
+      "topic": "Electronics",
+      "detail": "The state's July 2025 facility list shows electronics at the Bell County center, but the center's own page says electronics are not accepted. Confirm by phone.",
+      "source": "ky_eec_facilities"
+    },
+    {
+      "topic": "County website",
+      "detail": "The bellcounty.ky.gov solid waste pages returned errors, so only the solid waste district's own site was used.",
+      "source": "ky_bell_recycling"
+    },
+    {
+      "topic": "Curbside",
+      "detail": "The state facility list shows curbside recycling for the county; no official page was found describing where it runs.",
+      "source": "ky_eec_facilities"
+    },
+    {
+      "topic": "Recycling trailers",
+      "detail": "The center's site says it has placed recycling trailers around the county, but it only links to a list on another site (rcapky.org) that could not be opened to check. No trailer address or hours are listed here. Call (606) 248-7861 to ask where they are.",
+      "source": "ky_bell_trailers"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Bell County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "ky_bell_recycling"
+    }
+  ],
+  "facilities": {},
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "Kentucky does not ban household electronics from the trash. The Bell County Recycling Center's page says it does not accept electronics, though the state's 2025 list shows e-scrap there. Call Bell County Solid Waste at (606) 248-7861 before you go. Call Bell County Solid Waste (coordinator) at (606) 337-7035.",
+        "sources": [
+          "ky_bell_accepts",
+          "ky_eec_escrap",
+          "ky_eec_coordinators"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "Kentucky does not ban household electronics from the trash. The Bell County Recycling Center's page says it does not accept electronics, though the state's 2025 list shows e-scrap there. Call Bell County Solid Waste at (606) 248-7861 before you go. Call Bell County Solid Waste (coordinator) at (606) 337-7035.",
+        "sources": [
+          "ky_bell_accepts",
+          "ky_eec_escrap",
+          "ky_eec_coordinators"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The Bell County Recycling Center's page says it does not accept plastic bags. No other official Bell County drop-off was found. Call Bell County Solid Waste at (606) 248-7861. Call Bell County Solid Waste (coordinator) at (606) 337-7035.",
+        "sources": [
+          "ky_bell_accepts"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "Kentucky says oil-based paint should not be left to evaporate and to ask your county solid waste coordinator how to handle it. No Bell County program was found. Call Bell County Solid Waste at (606) 248-7861. Call Bell County Solid Waste (coordinator) at (606) 337-7035.",
+          "sources": [
+            "ky_eec_paint"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "home",
+          "why": "No trip needed: kentucky says small amounts of latex paint can be mixed with cat litter or sand, dried out in the open can, and put out with the garbage.",
+          "sources": [
+            "ky_eec_paint"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. Kentucky says oil-based paint should not be left to evaporate and to ask your county solid waste coordinator how to handle it. No Bell County program was found. Call Bell County Solid Waste at (606) 248-7861. No trip needed: kentucky says small amounts of latex paint can be mixed with cat litter or sand, dried out in the open can, and put out with the garbage. Call Bell County Solid Waste (coordinator) at (606) 337-7035.",
+          "sources": [
+            "ky_eec_paint"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "The Bell County Recycling Center's page says it does not accept alkaline batteries. No official page says whether they may go in the trash. Call Bell County Solid Waste at (606) 248-7861. Call Bell County Solid Waste (coordinator) at (606) 337-7035.",
+          "sources": [
+            "ky_bell_accepts"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "The Bell County Recycling Center's page lists no rechargeable or lithium batteries. No official Bell County drop-off was found. Call Bell County Solid Waste at (606) 248-7861. Call Bell County Solid Waste (coordinator) at (606) 337-7035.",
+          "sources": [
+            "ky_bell_accepts"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "No official Bell County or state page was fetched that sets out car battery drop-off. Call Bell County Solid Waste at (606) 248-7861. Call Bell County Solid Waste (coordinator) at (606) 337-7035.",
+          "sources": [
+            "ky_bell_accepts"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. The Bell County Recycling Center's page says it does not accept alkaline batteries. No official page says whether they may go in the trash. Call Bell County Solid Waste at (606) 248-7861. The Bell County Recycling Center's page lists no rechargeable or lithium batteries. No official Bell County drop-off was found. Call Bell County Solid Waste at (606) 248-7861. No official Bell County or state page was fetched that sets out car battery drop-off. Call Bell County Solid Waste at (606) 248-7861. Call Bell County Solid Waste (coordinator) at (606) 337-7035.",
+          "sources": [
+            "ky_bell_accepts"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "Kentucky says dumping used oil is illegal and can bring a fine of up to $1,000. No Bell County used-oil site was found. Call Bell County Solid Waste at (606) 248-7861. Call Bell County Solid Waste (coordinator) at (606) 337-7035.",
+        "sources": [
+          "ky_eec_oil"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "No Bell County household hazardous waste program or event was found, and the center's page does not list chemicals. Call Bell County Solid Waste at (606) 248-7861. Call Bell County Solid Waste (coordinator) at (606) 337-7035.",
+        "sources": [
+          "ky_bell_accepts",
+          "ky_eec_coordinators"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "No official Bell County or state page lists clothing or textiles. Call Bell County Solid Waste at (606) 248-7861. Call Bell County Solid Waste (coordinator) at (606) 337-7035.",
+        "sources": [
+          "ky_bell_accepts"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "No official Bell County or state page found says where yard waste goes. Call Bell County Solid Waste at (606) 248-7861. Call Bell County Solid Waste (coordinator) at (606) 337-7035.",
+        "sources": [
+          "ky_bell_accepts"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "ky_bell_accepts",
+          "ky_bell_recycling"
+        ],
+        "why": "OneTrip couldn't confirm Pineville area's curbside pickup for paper and cardboard. Call Bell County Solid Waste (coordinator) at (606) 337-7035."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The Bell County Recycling Center's page lists steel and aluminum cans but does not mention aerosol cans. Call Bell County Solid Waste at (606) 248-7861. Call Bell County Solid Waste (coordinator) at (606) 337-7035.",
+          "sources": [
+            "ky_bell_accepts"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "No official Bell County page covers aerosol spray paint. Call Bell County Solid Waste at (606) 248-7861. Call Bell County Solid Waste (coordinator) at (606) 337-7035.",
+          "sources": [
+            "ky_bell_accepts"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "No official Bell County page covers aerosol cans that are not empty. Call Bell County Solid Waste at (606) 248-7861. Call Bell County Solid Waste (coordinator) at (606) 337-7035.",
+          "sources": [
+            "ky_bell_accepts"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. No official Bell County page covers aerosol spray paint. Call Bell County Solid Waste at (606) 248-7861. No official Bell County page covers aerosol cans that are not empty. Call Bell County Solid Waste at (606) 248-7861. Call Bell County Solid Waste (coordinator) at (606) 337-7035.",
+          "sources": [
+            "ky_bell_accepts"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Pineville area's policy for bottles and cans, so it won't guess. Call Bell County Solid Waste (coordinator) at (606) 337-7035.",
+        "sources": [
+          "ky_eec_coordinators"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Pineville area's policy for fluorescent tubes, so it won't guess. Call Bell County Solid Waste (coordinator) at (606) 337-7035.",
+          "sources": [
+            "ky_eec_coordinators"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Pineville area's policy for CFLs, so it won't guess. Call Bell County Solid Waste (coordinator) at (606) 337-7035.",
+          "sources": [
+            "ky_eec_coordinators"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Pineville area's policy for LED and older-style bulbs, so it won't guess. Call Bell County Solid Waste (coordinator) at (606) 337-7035.",
+          "sources": [
+            "ky_eec_coordinators"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Bell County Solid Waste (coordinator) at (606) 337-7035.",
+          "sources": [
+            "ky_eec_coordinators"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Pineville area's policy for car tires, so it won't guess. Call Bell County Solid Waste (coordinator) at (606) 337-7035.",
+        "sources": [
+          "ky_eec_coordinators"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Pineville area's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Bell County Solid Waste (coordinator) at (606) 337-7035.",
+          "sources": [
+            "ky_eec_coordinators"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Pineville area's policy for large appliances, so it won't guess. Call Bell County Solid Waste (coordinator) at (606) 337-7035.",
+          "sources": [
+            "ky_eec_coordinators"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Pineville area's policy for scrap metal, so it won't guess. Call Bell County Solid Waste (coordinator) at (606) 337-7035.",
+          "sources": [
+            "ky_eec_coordinators"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Bell County Solid Waste (coordinator) at (606) 337-7035.",
+          "sources": [
+            "ky_eec_coordinators"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Pineville area's policy for propane tanks, so it won't guess. Call Bell County Solid Waste (coordinator) at (606) 337-7035.",
+          "sources": [
+            "ky_eec_coordinators"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Pineville area sends these, so it won't guess. Never put one in the trash or recycling. Call Bell County Solid Waste (coordinator) at (606) 337-7035.",
+          "sources": [
+            "ky_bell_recycling"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Bell County Solid Waste (coordinator) at (606) 337-7035.",
+          "sources": [
+            "ky_eec_coordinators"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "ky_bell_recycling"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

@@ -1,0 +1,287 @@
+{
+ "_about": "Butler County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Butler County",
+ "state": "PA",
+ "sources": {
+  "pa_butler_recycling": {
+   "title": "Recycling & Waste Management, Butler County, PA",
+   "url": "https://www.butlercountypa.gov/192/Recycling-Waste-Management",
+   "date": "undated web page (read 2026-12-16; says check back February 2027 for the 2027 schedule)"
+  },
+  "pa_butler_guide": {
+   "title": "Butler County Reuse, Recycling & Waste Resource Guide 2026",
+   "url": "https://www.butlercountypa.gov/DocumentCenter/View/12174/Hard-to-Recycle-Guide-2026",
+   "date": "2026 edition (cover says 2026; PDF made Jan 2026; page footers still say 2025)"
+  },
+  "pa_tc_convenience": {
+   "title": "Hutchman Road Convenience Center, TC Recycling LLC (listed in the county guide)",
+   "url": "https://www.tcrecycling.com/convenience-center",
+   "date": "undated web page, copyright 2026"
+  },
+  "pa_dep_hhw": {
+   "title": "Household Hazardous Waste, PA Department of Environmental Protection",
+   "url": "https://www.pa.gov/agencies/dep/residents/recycling-and-disposal/household-hazardous-waste",
+   "date": "undated web page"
+  },
+  "pa_dep_electronics": {
+   "title": "Electronics Collection Programs, PA DEP",
+   "url": "https://www.pa.gov/agencies/dep/programs-and-services/waste-programs/recycling-in-pennsylvania/electronics-recycling/electronics-collection-programs",
+   "date": "undated web page, lists 2026 events"
+  },
+  "pa_dep_coordinators": {
+   "title": "County Recycling Coordinators, PA DEP",
+   "url": "https://www.pa.gov/agencies/dep/programs-and-services/waste-programs/recycling-in-pennsylvania/public-recycling-resources/county-recycling-coordinators",
+   "date": "undated web page"
+  },
+  "pa_dep_recycling": {
+   "title": "Recycling and Disposal, PA DEP (Recycling Hotline 1-800-346-4242)",
+   "url": "https://www.pa.gov/agencies/dep/residents/recycling-and-disposal",
+   "date": "undated web page"
+  }
+ },
+ "facilities": {
+  "tc_hutchman": {
+   "name": "Hutchman Road Convenience Center (TC Recycling LLC)",
+   "address": "120 Hutchman Road, Mars, PA 16046",
+   "where": "Drive onto the scale first, then follow signs to the unloading building. Hard-to-recycle items go to the office next to the scale for payment and instructions.",
+   "phone": "724-625-9000",
+   "sources": [
+    "pa_tc_convenience",
+    "pa_butler_guide"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "07:00",
+      "15:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "07:00",
+      "15:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "07:00",
+      "15:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "07:00",
+      "15:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "07:00",
+      "15:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "07:00",
+      "11:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Hours come from the operator's own page. It is a private company listed by the Butler County guide.",
+    "Fees apply: garbage is $85 per ton with a $15 minimum, or $4 per bag. E-waste, oil, antifreeze, latex paint and tires cost extra; get the price at the office.",
+    "The operator's page says it does not take hazardous materials, asbestos, medical waste or propane tanks. Do not bring them. Oil-based paint, household chemicals and aerosols are not on its list."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Open to the public per the operator's page. No residency limit is posted."
+   ],
+   "prep": [
+    "Keep e-waste, oil, antifreeze, latex paint and tires separate from the rest of the load.",
+    "E-waste taken: unbroken TVs and monitors, computers, laptops, printers and computer peripherals.",
+    "Appliances with freon must have it removed and be tagged by a licensed technician.",
+    "No propane tanks, asbestos, medical waste or other hazardous materials.",
+    "Free drop-off container inside the gate takes cardboard, HDPE and PET plastics, and aluminum, steel and bi-metal cans."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "facility",
+   "facility": "tc_hutchman",
+   "why": "State law (Covered Device Recycling Act, Act 108 of 2010) bars computers and TVs from the trash at municipal waste facilities. The Hutchman Road Convenience Center in Mars takes unbroken TVs and monitors, computers, laptops and printers for a fee. The county's pre-registered Noble events also take electronics, and Best Buy in Cranberry takes some but not TVs or monitors in PA.",
+   "sources": [
+    "pa_tc_convenience",
+    "pa_butler_guide",
+    "pa_dep_electronics"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county guide says to check with the store: Lowe's, Target, Walmart, Sam's Club, Kohl's and Giant Eagle are listed. OneTrip cannot pick a store for you.",
+   "sources": [
+    "pa_butler_guide"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county guide lists Salvation Army, St. Vincent DePaul, Goodwill (370 New Castle Rd, Butler) and Planet Aid bins for clothing in good condition. It gives no drop-off hours, so call first.",
+   "sources": [
+    "pa_butler_guide"
+   ]
+  },
+  "yard_waste": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county guide lists the Seneca Landfill Compost Site (Hartmann Rd, Evans City, 724-625-9000) and a private composter, and says some municipalities pick up or take leaves. It gives no hours, so call first.",
+   "sources": [
+    "pa_butler_guide"
+   ]
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county guide sends paint to its Noble hazardous waste events, and lists the Mars center only for latex paint. Butler County runs household hazardous waste and electronics collection events with Noble Environmental. You must pre-register at www.nobleenviro.com or 412-567-6566. The county has not posted 2027 dates yet; it says to check back in February 2027.",
+   "sources": [
+    "pa_butler_guide",
+    "pa_butler_recycling",
+    "pa_dep_hhw"
+   ]
+  },
+  "paint_latex": {
+   "route": "home",
+   "facility": null,
+   "why": "The county guide says latex paint is not hazardous once it is completely dry. Dry it with cat litter, sawdust or a hardener with the lid off, then put it in your regular trash. The Hutchman Road Convenience Center in Mars also takes latex paint for a fee.",
+   "sources": [
+    "pa_butler_guide",
+    "pa_tc_convenience"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "home",
+   "facility": null,
+   "why": "The county guide, citing PA DEP, says alkaline batteries made today have no added mercury and are no longer considered hazardous. PA DEP says to use the Call2Recycle locator (www.call2recycle.org/locator/) to recycle single-use batteries, and the county's pre-registered Noble events also take them. If you have none of these handy, ask your trash hauler before putting them in the trash.",
+   "sources": [
+    "pa_butler_guide",
+    "pa_dep_hhw"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county guide lists Best Buy, Home Depot and Lowe's for rechargeable batteries, and says lithium-ion can go through Call2Recycle. PA DEP points to the Call2Recycle drop-off locator at www.call2recycle.org/locator/. OneTrip cannot pick a store for you.",
+   "sources": [
+    "pa_butler_guide",
+    "pa_dep_hhw"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county guide says stores that sell car batteries must take them back by federal law, and some charge a fee. Call a store near you.",
+   "sources": [
+    "pa_butler_guide"
+   ]
+  },
+  "motor_oil": {
+   "route": "facility",
+   "facility": "tc_hutchman",
+   "why": "The Hutchman Road Convenience Center in Mars takes used oil for a fee, kept separate from other loads. Many quick-lube shops and garages and the pre-registered Noble events also take it.",
+   "sources": [
+    "pa_tc_convenience",
+    "pa_butler_guide"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county takes household chemicals and cleaning products only at its pre-registered Noble events. Butler County runs household hazardous waste and electronics collection events with Noble Environmental. You must pre-register at www.nobleenviro.com or 412-567-6566. The county has not posted 2027 dates yet; it says to check back in February 2027. The Hutchman Road Convenience Center does not take hazardous materials. PA DEP says if no collection is available, small amounts may go in regular trash only after you follow the label, absorb liquids, and package leaks safely.",
+   "sources": [
+    "pa_butler_guide",
+    "pa_butler_recycling",
+    "pa_tc_convenience",
+    "pa_dep_hhw"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county and the state pages do not say whether empty aerosol cans go in curbside recycling. The county says what a curbside bin takes varies by hauler, so call yours.",
+   "sources": [
+    "pa_butler_recycling",
+    "pa_butler_guide"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "Neither the county guide nor PA DEP lists aerosol cans by name. The county's Noble events take household hazardous waste in general, so call 412-567-6566 to ask if they take cans with product left. Butler County runs household hazardous waste and electronics collection events with Noble Environmental. You must pre-register at www.nobleenviro.com or 412-567-6566. The county has not posted 2027 dates yet; it says to check back in February 2027.",
+   "sources": [
+    "pa_butler_guide",
+    "pa_butler_recycling"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "Neither the county guide nor PA DEP lists aerosol cans by name. The county's Noble events take household hazardous waste in general, so call 412-567-6566 to ask if they take cans with product left. Butler County runs household hazardous waste and electronics collection events with Noble Environmental. You must pre-register at www.nobleenviro.com or 412-567-6566. The county has not posted 2027 dates yet; it says to check back in February 2027.",
+   "sources": [
+    "pa_butler_guide",
+    "pa_butler_recycling"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county says all residential haulers must offer curbside recycling, but what goes in the bin varies by hauler, so ask yours about cardboard and paper. The Hutchman Road Convenience Center in Mars has a recycling container that takes cardboard (not paper) Mon-Sat during its hours.",
+   "sources": [
+    "pa_butler_recycling",
+    "pa_butler_guide",
+    "pa_tc_convenience"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "No 2027 hazardous waste and electronics dates yet",
+   "detail": "The county's Noble Environmental events (pre-registration required at nobleenviro.com or 412-567-6566) are not scheduled for 2027. The county says to check back in February 2027. PA DEP's list shows Butler County events in 2026 on Jun 13 (Slippery Rock), Aug 29 (Butler) and Nov 7 (Mars), and Cranberry Township events on its own. Noble's page says 2027 dates are coming soon.",
+   "source": "pa_butler_recycling"
+  },
+  {
+   "topic": "Only one year-round drop-off with posted hours",
+   "detail": "The Mars convenience center is a private company's site listed by the county. It charges fees. The county guide also lists a courtesy recycling drop-off at the Northwest Sanitary Landfill (West Sunbury; the guide says the landfill closed in 2025 and now runs as a transfer station, call 724-712-2056 for hours) and the Seneca Landfill compost site, but gives no firm hours, so they are not planned.",
+   "source": "pa_butler_guide"
+  },
+  {
+   "topic": "Glass drop-off starting Dec 18, 2026",
+   "detail": "A glass bottle and jar bin opens Dec 18, 2026 at La Vigneta Winery & Italian Grill, 352 North Pike Road, Sarver, PA 16055. Hours are not posted by the county.",
+   "source": "pa_butler_recycling"
+  },
+  {
+   "topic": "Curbside varies by hauler",
+   "detail": "Residential haulers must offer curbside recycling, but accepted items vary by hauler. Ask your hauler. Some haulers offer curbside hazardous waste or electronics pickup.",
+   "source": "pa_butler_guide"
+  },
+  {
+   "topic": "No statewide paint program found",
+   "detail": "Neither the county nor PA DEP pages checked list a statewide paint stewardship program. Latex paint is handled by drying it.",
+   "source": "pa_dep_hhw"
+  }
+ ],
+ "contact": {
+  "name": "PA DEP Recycling Hotline (county office: Butler County Recycling & Waste Management, 724-284-5305)",
+  "phone": "1-800-346-4242",
+  "url": "https://www.pa.gov/agencies/dep/residents/recycling-and-disposal"
+ },
+ "directory": {
+  "title": "County Recycling Coordinators (find your county's drop-off sites and municipal programs)",
+  "url": "https://www.pa.gov/agencies/dep/programs-and-services/waste-programs/recycling-in-pennsylvania/public-recycling-resources/county-recycling-coordinators",
+  "agency": "PA Department of Environmental Protection"
+ },
+ "unverified": "No holiday closure dates for the Mars site. Hours and fees for the landfill courtesy drop-off and Seneca compost site not found. 2027 Noble event dates not posted. Statewide yard waste and aerosol rules were not found on official pages. Glass bin hours not posted.",
+ "layer_only": true
+}

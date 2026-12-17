@@ -1,0 +1,650 @@
+{
+ "_about": "Philadelphia County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Philadelphia County",
+ "state": "PA",
+ "sources": {
+  "pa_phl_scc": {
+   "title": "Find a sanitation convenience center to drop off trash or recycling (City of Philadelphia)",
+   "url": "https://www.phila.gov/services/trash-recycling-city-upkeep/find-a-sanitation-convenience-center-to-drop-off-trash-or-recycling/",
+   "date": "undated web page (read 2026-12-16)"
+  },
+  "pa_phl_guide": {
+   "title": "Philadelphia Recycling Guide (PDF), lists the six sanitation convenience center locations",
+   "url": "https://www.phila.gov/media/20221223123047/28642-PRO-Recycling-Guide-85x11-Updated-202109.pdf",
+   "date": "V2 09/2021"
+  },
+  "pa_phl_hhw": {
+   "title": "Drop off household hazardous waste (City of Philadelphia)",
+   "url": "https://www.phila.gov/services/trash-recycling-city-upkeep/dispose-of-household-hazardous-waste/",
+   "date": "undated web page; lists 2026 events (read 2026-12-16)"
+  },
+  "pa_phl_special": {
+   "title": "Recycling special items: items not collected curbside (City of Philadelphia)",
+   "url": "https://www.phila.gov/programs/recycling-program/special-items/",
+   "date": "undated web page (read 2026-12-16)"
+  },
+  "pa_phl_wtr": {
+   "title": "What to recycle (City of Philadelphia curbside recycling)",
+   "url": "https://www.phila.gov/programs/recycling-program/what-to-recycle/",
+   "date": "undated web page (read 2026-12-16)"
+  },
+  "pa_phl_holidays": {
+   "title": "City holidays and closures (City of Philadelphia)",
+   "url": "https://www.phila.gov/city-holidays-and-closures/",
+   "date": "undated web page (read 2026-12-16)"
+  },
+  "pa_dep_batt": {
+   "title": "Household Battery Recycling (PA DEP)",
+   "url": "https://www.pa.gov/agencies/dep/programs-and-services/waste-programs/recycling-in-pennsylvania/public-recycling-resources/household-battery-recycling",
+   "date": "undated web page (read 2026-12-16)"
+  },
+  "pa_dep_elec": {
+   "title": "Electronics (PA DEP, Covered Device Recycling Act)",
+   "url": "https://www.pa.gov/agencies/dep/residents/recycling-and-disposal/electronics",
+   "date": "undated web page (read 2026-12-16)"
+  },
+  "pa_dep_ecoll": {
+   "title": "Electronics Collection Programs (PA DEP)",
+   "url": "https://www.pa.gov/agencies/dep/programs-and-services/waste-programs/recycling-in-pennsylvania/electronics-recycling/electronics-collection-programs",
+   "date": "undated web page; lists 2026 events (read 2026-12-16)"
+  },
+  "pa_dep_hhw": {
+   "title": "Household Hazardous Waste (PA DEP)",
+   "url": "https://www.pa.gov/agencies/dep/residents/recycling-and-disposal/household-hazardous-waste",
+   "date": "undated web page (read 2026-12-16)"
+  },
+  "pa_dep_hhwevents": {
+   "title": "HHW Collection Programs (PA DEP)",
+   "url": "https://www.pa.gov/agencies/dep/programs-and-services/waste-programs/solid-waste-programs/hazardous-waste-program/household/hhw-collection-programs",
+   "date": "undated web page; lists 2026 events (read 2026-12-16)"
+  },
+  "pa_dep_oil": {
+   "title": "Motor Oil (PA DEP)",
+   "url": "https://www.pa.gov/agencies/dep/residents/recycling-and-disposal/motor-oil",
+   "date": "undated web page (read 2026-12-16)"
+  },
+  "pa_dep_coord": {
+   "title": "County Recycling Coordinators (PA DEP)",
+   "url": "https://www.pa.gov/agencies/dep/programs-and-services/waste-programs/recycling-in-pennsylvania/public-recycling-resources/county-recycling-coordinators",
+   "date": "undated web page (read 2026-12-16)"
+  },
+  "pa_dep_res": {
+   "title": "Recycling and Disposal for residents (PA DEP)",
+   "url": "https://www.pa.gov/agencies/dep/residents/recycling-and-disposal",
+   "date": "undated web page (read 2026-12-16)"
+  }
+ },
+ "facilities": {
+  "pa_phl_scc_west": {
+   "name": "Sanitation Convenience Center, West Philadelphia",
+   "address": "5100 Grays Ave., Philadelphia, PA",
+   "where": "West Philadelphia",
+   "phone": null,
+   "sources": [
+    "pa_phl_scc",
+    "pa_phl_guide"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "08:00",
+      "18:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "08:00",
+      "18:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "08:00",
+      "18:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "08:00",
+      "18:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "08:00",
+      "18:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:00",
+      "18:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Open Monday through Saturday, 8 a.m. to 6 p.m. Closed on City holidays.",
+    "Residents may drop off regular household items once a day and oversized items once a week.",
+    "The city page does not print a ZIP code for every center; ZIP shown only where the city's own HHW page lists the same street address."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Philadelphia residents only. Bring proof that you live in Philadelphia.",
+    "Personal or commercial vehicles are fine if the total vehicle weight is under 6,000 pounds. Commercial contractors and commercial loads cannot use the centers."
+   ],
+   "prep": [
+    "Bring proof of Philadelphia residency.",
+    "Latex or water-based paint must be solidified with an absorbent such as kitty litter or newspaper.",
+    "Yard waste must be in paper bags only and free of contamination.",
+    "Tape battery terminals or bag each battery separately (PA DEP)."
+   ]
+  },
+  "pa_phl_scc_southwest": {
+   "name": "Sanitation Convenience Center, Southwest Philadelphia",
+   "address": "3033 S. 63rd St. (near Passyunk Ave.), Philadelphia, PA 19153",
+   "where": "Southwest Philadelphia",
+   "phone": null,
+   "sources": [
+    "pa_phl_scc",
+    "pa_phl_guide"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "08:00",
+      "18:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "08:00",
+      "18:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "08:00",
+      "18:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "08:00",
+      "18:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "08:00",
+      "18:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:00",
+      "18:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Open Monday through Saturday, 8 a.m. to 6 p.m. Closed on City holidays.",
+    "Residents may drop off regular household items once a day and oversized items once a week.",
+    "The city page does not print a ZIP code for every center; ZIP shown only where the city's own HHW page lists the same street address."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Philadelphia residents only. Bring proof that you live in Philadelphia.",
+    "Personal or commercial vehicles are fine if the total vehicle weight is under 6,000 pounds. Commercial contractors and commercial loads cannot use the centers."
+   ],
+   "prep": [
+    "Bring proof of Philadelphia residency.",
+    "Latex or water-based paint must be solidified with an absorbent such as kitty litter or newspaper.",
+    "Yard waste must be in paper bags only and free of contamination.",
+    "Tape battery terminals or bag each battery separately (PA DEP)."
+   ]
+  },
+  "pa_phl_scc_strawberry": {
+   "name": "Sanitation Convenience Center, Strawberry Mansion",
+   "address": "2601 W. Glenwood Ave., Philadelphia, PA",
+   "where": "Strawberry Mansion",
+   "phone": null,
+   "sources": [
+    "pa_phl_scc",
+    "pa_phl_guide"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "08:00",
+      "18:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "08:00",
+      "18:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "08:00",
+      "18:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "08:00",
+      "18:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "08:00",
+      "18:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:00",
+      "18:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Open Monday through Saturday, 8 a.m. to 6 p.m. Closed on City holidays.",
+    "Residents may drop off regular household items once a day and oversized items once a week.",
+    "The city page does not print a ZIP code for every center; ZIP shown only where the city's own HHW page lists the same street address."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Philadelphia residents only. Bring proof that you live in Philadelphia.",
+    "Personal or commercial vehicles are fine if the total vehicle weight is under 6,000 pounds. Commercial contractors and commercial loads cannot use the centers."
+   ],
+   "prep": [
+    "Bring proof of Philadelphia residency.",
+    "Latex or water-based paint must be solidified with an absorbent such as kitty litter or newspaper.",
+    "Yard waste must be in paper bags only and free of contamination.",
+    "Tape battery terminals or bag each battery separately (PA DEP)."
+   ]
+  },
+  "pa_phl_scc_northwest": {
+   "name": "Sanitation Convenience Center, Northwest Philadelphia",
+   "address": "300 block of Domino Lane (near Umbria St.), Philadelphia, PA 19128",
+   "where": "Northwest Philadelphia",
+   "phone": null,
+   "sources": [
+    "pa_phl_scc",
+    "pa_phl_guide"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "08:00",
+      "18:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "08:00",
+      "18:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "08:00",
+      "18:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "08:00",
+      "18:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "08:00",
+      "18:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:00",
+      "18:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Open Monday through Saturday, 8 a.m. to 6 p.m. Closed on City holidays.",
+    "Residents may drop off regular household items once a day and oversized items once a week.",
+    "The city page does not print a ZIP code for every center; ZIP shown only where the city's own HHW page lists the same street address."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Philadelphia residents only. Bring proof that you live in Philadelphia.",
+    "Personal or commercial vehicles are fine if the total vehicle weight is under 6,000 pounds. Commercial contractors and commercial loads cannot use the centers."
+   ],
+   "prep": [
+    "Bring proof of Philadelphia residency.",
+    "Latex or water-based paint must be solidified with an absorbent such as kitty litter or newspaper.",
+    "Yard waste must be in paper bags only and free of contamination.",
+    "Tape battery terminals or bag each battery separately (PA DEP)."
+   ]
+  },
+  "pa_phl_scc_portrichmond": {
+   "name": "Sanitation Convenience Center, Port Richmond",
+   "address": "3901 Delaware Ave., Philadelphia, PA 19137",
+   "where": "Port Richmond",
+   "phone": null,
+   "sources": [
+    "pa_phl_scc",
+    "pa_phl_guide"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "08:00",
+      "18:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "08:00",
+      "18:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "08:00",
+      "18:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "08:00",
+      "18:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "08:00",
+      "18:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:00",
+      "18:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Open Monday through Saturday, 8 a.m. to 6 p.m. Closed on City holidays.",
+    "Residents may drop off regular household items once a day and oversized items once a week.",
+    "The city page does not print a ZIP code for every center; ZIP shown only where the city's own HHW page lists the same street address."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Philadelphia residents only. Bring proof that you live in Philadelphia.",
+    "Personal or commercial vehicles are fine if the total vehicle weight is under 6,000 pounds. Commercial contractors and commercial loads cannot use the centers."
+   ],
+   "prep": [
+    "Bring proof of Philadelphia residency.",
+    "Latex or water-based paint must be solidified with an absorbent such as kitty litter or newspaper.",
+    "Yard waste must be in paper bags only and free of contamination.",
+    "Tape battery terminals or bag each battery separately (PA DEP)."
+   ]
+  },
+  "pa_phl_scc_northeast": {
+   "name": "Sanitation Convenience Center, Northeast Philadelphia",
+   "address": "State Rd. & Ashburner St., Philadelphia, PA",
+   "where": "Northeast Philadelphia",
+   "phone": null,
+   "sources": [
+    "pa_phl_scc",
+    "pa_phl_guide"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "08:00",
+      "18:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "08:00",
+      "18:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "08:00",
+      "18:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "08:00",
+      "18:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "08:00",
+      "18:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:00",
+      "18:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Open Monday through Saturday, 8 a.m. to 6 p.m. Closed on City holidays.",
+    "Residents may drop off regular household items once a day and oversized items once a week.",
+    "The city page does not print a ZIP code for every center; ZIP shown only where the city's own HHW page lists the same street address."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Philadelphia residents only. Bring proof that you live in Philadelphia.",
+    "Personal or commercial vehicles are fine if the total vehicle weight is under 6,000 pounds. Commercial contractors and commercial loads cannot use the centers."
+   ],
+   "prep": [
+    "Bring proof of Philadelphia residency.",
+    "Latex or water-based paint must be solidified with an absorbent such as kitty litter or newspaper.",
+    "Yard waste must be in paper bags only and free of contamination.",
+    "Tape battery terminals or bag each battery separately (PA DEP)."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "facility",
+   "facility": "pa_phl_scc_west",
+   "why": "Pennsylvania law (Covered Device Recycling Act) bars computers, monitors and TVs from municipal waste disposal. The city says to take electronic waste, including computers, monitors and televisions, to a sanitation convenience center. Five other centers also take it: Southwest (3033 S. 63rd St.), Strawberry Mansion (2601 W. Glenwood Ave.), Northwest (300 block of Domino Ln.), Port Richmond (3901 Delaware Ave.), and Northeast (State Rd. and Ashburner St.). All are open Mon-Sat, 8 a.m. to 6 p.m.",
+   "sources": [
+    "pa_phl_scc",
+    "pa_phl_special",
+    "pa_dep_ecoll",
+    "pa_dep_elec"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "Philadelphia says plastic bags do not go in the curbside recycling bin. The city's pages do not name a drop-off place for them, so check with 311 or the recycling and donation finder.",
+   "sources": [
+    "pa_phl_wtr"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "The city's pages do not say how to recycle clothing or textiles. Use the city's recycling and donation finder at https://www.phila.gov/recycling-donation-finder/ to find a donation spot.",
+   "sources": [
+    "pa_phl_special"
+   ]
+  },
+  "yard_waste": {
+   "route": "facility",
+   "facility": "pa_phl_scc_west",
+   "why": "The city says yard waste is accepted at its centers if it is free of contamination and in paper bags only. Leaves put out at the curb are taken as trash. Five other centers also take it: Southwest (3033 S. 63rd St.), Strawberry Mansion (2601 W. Glenwood Ave.), Northwest (300 block of Domino Ln.), Port Richmond (3901 Delaware Ave.), and Northeast (State Rd. and Ashburner St.). All are open Mon-Sat, 8 a.m. to 6 p.m.",
+   "sources": [
+    "pa_phl_scc",
+    "pa_phl_special"
+   ]
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "Oil-based paint is accepted only at Philadelphia's hazardous waste collection events (paint is listed as acceptable) and not at the sanitation convenience centers. Philadelphia's hazardous waste collection events had no 2027 dates posted yet; the city page lists only 2026 events, all past. Call 311 or check the city page for new dates.",
+   "sources": [
+    "pa_phl_hhw",
+    "pa_phl_scc"
+   ]
+  },
+  "paint_latex": {
+   "route": "facility",
+   "facility": "pa_phl_scc_west",
+   "why": "The city says its centers take latex or water-based paint cans, but the paint must be solidified first with an absorbent such as kitty litter or newspaper. Five other centers also take it: Southwest (3033 S. 63rd St.), Strawberry Mansion (2601 W. Glenwood Ave.), Northwest (300 block of Domino Ln.), Port Richmond (3901 Delaware Ave.), and Northeast (State Rd. and Ashburner St.). All are open Mon-Sat, 8 a.m. to 6 p.m.",
+   "sources": [
+    "pa_phl_scc"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "home",
+   "facility": null,
+   "why": "PA DEP says alkaline and zinc-carbon batteries are no longer considered hazardous and may go in your normal household trash. Do not put them in the recycling bin; Philadelphia lists batteries as not accepted curbside.",
+   "sources": [
+    "pa_dep_batt",
+    "pa_phl_wtr"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "facility",
+   "facility": "pa_phl_scc_west",
+   "why": "The city says lithium and rechargeable batteries go in the battery containers at a sanitation convenience center. Tape the terminals or bag each battery separately first (PA DEP). Batteries do not go in the curbside bin. Five other centers also take it: Southwest (3033 S. 63rd St.), Strawberry Mansion (2601 W. Glenwood Ave.), Northwest (300 block of Domino Ln.), Port Richmond (3901 Delaware Ave.), and Northeast (State Rd. and Ashburner St.). All are open Mon-Sat, 8 a.m. to 6 p.m.",
+   "sources": [
+    "pa_phl_scc",
+    "pa_phl_special",
+    "pa_dep_batt",
+    "pa_phl_wtr"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "facility",
+   "facility": "pa_phl_scc_west",
+   "why": "The city says lead-acid batteries can be dropped off at a sanitation convenience center. Auto and lead-acid batteries are also accepted at hazardous waste events. Five other centers also take it: Southwest (3033 S. 63rd St.), Strawberry Mansion (2601 W. Glenwood Ave.), Northwest (300 block of Domino Ln.), Port Richmond (3901 Delaware Ave.), and Northeast (State Rd. and Ashburner St.). All are open Mon-Sat, 8 a.m. to 6 p.m.",
+   "sources": [
+    "pa_phl_scc",
+    "pa_phl_special",
+    "pa_phl_hhw"
+   ]
+  },
+  "motor_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "Motor oil is accepted at Philadelphia's hazardous waste collection events but not at the sanitation convenience centers. Philadelphia's hazardous waste collection events had no 2027 dates posted yet; the city page lists only 2026 events, all past. PA DEP says to search recyclesearch.com for 'motor oil' or call the DEP Recycling Hotline at 1-800-346-4242, and to call the outlet before you go.",
+   "sources": [
+    "pa_phl_hhw",
+    "pa_dep_oil"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "Household chemicals such as cleaners, pesticides, solvents, and pool chemicals are accepted only at Philadelphia's hazardous waste collection events (open to residents of Bucks, Chester, Delaware, Montgomery, and Philadelphia counties). Philadelphia's hazardous waste collection events had no 2027 dates posted yet; the city page lists only 2026 events, all past. Do not mix products and keep them in original containers.",
+   "sources": [
+    "pa_phl_hhw",
+    "pa_dep_hhw"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "home",
+   "facility": null,
+   "why": "Philadelphia's curbside recycling accepts empty aerosol cans in the blue bin, along with empty paint cans and other metal cans.",
+   "sources": [
+    "pa_phl_wtr"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "Spray paints are accepted at Philadelphia's hazardous waste collection events, not at the sanitation convenience centers. Philadelphia's hazardous waste collection events had no 2027 dates posted yet; the city page lists only 2026 events, all past.",
+   "sources": [
+    "pa_phl_hhw"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "The city's pages do not list non-empty aerosol cans other than spray paint. Call 311 or ask at a hazardous waste event before you go. Philadelphia's hazardous waste collection events had no 2027 dates posted yet; the city page lists only 2026 events, all past.",
+   "sources": [
+    "pa_phl_hhw",
+    "pa_phl_wtr"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "home",
+   "facility": null,
+   "why": "Philadelphia's curbside recycling takes flattened, grease-free corrugated cardboard, clean pizza boxes, and paper such as newspaper, magazines, and junk mail. Put recyclables loose in the bin, not in bags. Shredded paper and greasy paper stay out.",
+   "sources": [
+    "pa_phl_wtr"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "No 2027 hazardous waste events posted",
+   "detail": "The city's household hazardous waste page lists seven 2026 events (April to November, 9 a.m. to 3 p.m., no registration) and none for 2027. Residents of Bucks, Chester, Delaware, Montgomery, and Philadelphia counties may attend. Re-check early 2027.",
+   "source": "pa_phl_hhw"
+  },
+  {
+   "topic": "Philadelphia residents only, with proof",
+   "detail": "The six sanitation convenience centers require proof that you live in Philadelphia and limit visits (household items once a day, oversized items once a week).",
+   "source": "pa_phl_scc"
+  },
+  {
+   "topic": "City holiday closures not listed",
+   "detail": "The centers are closed on City holidays, but the fetched holiday page did not print the dates, so closure dates are not recorded here. Philadelphia is a single county and city: its centers are the county layer.",
+   "source": "pa_phl_holidays"
+  },
+  {
+   "topic": "Center ZIP codes and phones",
+   "detail": "The city page links to a map finder that could not be read; addresses come from the city's 2021 recycling guide. ZIP is given only for three centers whose street address matches an address on the city's HHW page. Phones not recorded because the guide's columns are ambiguous.",
+   "source": "pa_phl_guide"
+  },
+  {
+   "topic": "Paint and battery take-back programs",
+   "detail": "The state pages read do not describe a statewide paint stewardship program. Retail battery drop-offs (for example Batteries Plus, Home Depot, Lowe's, Staples) are mentioned by PA DEP; call before you go.",
+   "source": "pa_dep_batt"
+  }
+ ],
+ "contact": {
+  "name": "PA DEP Recycling Hotline (and Philadelphia 311 for city services)",
+  "phone": "1-800-346-4242",
+  "url": "https://www.pa.gov/agencies/dep/programs-and-services/waste-programs/recycling-in-pennsylvania/public-recycling-resources/county-recycling-coordinators"
+ },
+ "directory": {
+  "title": "County Recycling Coordinators (PA DEP)",
+  "url": "https://www.pa.gov/agencies/dep/programs-and-services/waste-programs/recycling-in-pennsylvania/public-recycling-resources/county-recycling-coordinators",
+  "agency": "PA Department of Environmental Protection"
+ },
+ "unverified": "The city's map finder (recycling-donation-finder) is script-driven and could not be read, so there is no current phone number or full ZIP for each center and no list of 2026-27 City holiday closure dates (the holiday page's date table did not load). Phones appear only in the 2021 city recycling guide and its columns are ambiguous, so none are recorded. Textile and plastic bag drop-offs, and statewide paint or thermostat programs, were not found on the city or DEP pages read. Non-empty aerosol cans other than spray paint are not addressed by any page read. Re-checked 2026-12-16 against the city and DEP pages; no newer city page was found.",
+ "layer_only": true
+}

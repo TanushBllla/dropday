@@ -1,0 +1,609 @@
+{
+  "region": "Richmond-Presidio-Marina area, San Francisco County, CA",
+  "town": {
+    "name": "Richmond-Presidio-Marina area",
+    "county": "San Francisco County, CA",
+    "geoid": "0607592605",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.sfenvironment.org/sfrecycles, call Recology San Francisco (residential line); SF Environment at (415) 330-1300.",
+  "sources": {
+    "sf_hhw": {
+      "title": "SF Environment: Dispose of household hazardous waste safely",
+      "url": "https://www.sfenvironment.org/hhw-safe-disposal",
+      "last_checked": "2026-12-15"
+    },
+    "sf_hhw_vendor": {
+      "title": "SF Environment: Recology SF Household Hazardous Waste Facility (SFRecycles)",
+      "url": "https://www.sfenvironment.org/sfrecycles/vendor/recology-sf-household-hazardous-waste-facility",
+      "last_checked": "2026-12-15"
+    },
+    "sf_bulky": {
+      "title": "SF Environment: Get rid of bulky items (couches, electronics)",
+      "url": "https://www.sfenvironment.org/bulky-items",
+      "last_checked": "2026-12-15"
+    },
+    "sf_dump": {
+      "title": "SF Environment: Recology SF Transfer Station 'Public Dump' (SFRecycles)",
+      "url": "https://www.sfenvironment.org/sfrecycles/vendor/recology-san-francisco-transfer-station-public-dump",
+      "last_checked": "2026-12-15"
+    },
+    "sf_ewaste": {
+      "title": "SF Environment SFRecycles: E-Waste",
+      "url": "https://www.sfenvironment.org/sfrecycles/item/e-waste",
+      "last_checked": "2026-12-15"
+    },
+    "sf_bags": {
+      "title": "SF Environment SFRecycles: Plastic bags, plastic wrap",
+      "url": "https://www.sfenvironment.org/sfrecycles/item/plastic-bags-plastic-wrap",
+      "last_checked": "2026-12-15"
+    },
+    "sf_clothes": {
+      "title": "SF Environment SFRecycles: Clothes (usable)",
+      "url": "https://www.sfenvironment.org/sfrecycles/item/clothes-usable",
+      "last_checked": "2026-12-15"
+    },
+    "sf_faq": {
+      "title": "SF Environment: Recycling and composting in San Francisco FAQs",
+      "url": "https://www.sfenvironment.org/recycling-composting-faqs",
+      "last_checked": "2026-12-15"
+    },
+    "sf_paint": {
+      "title": "SF Environment SFRecycles: House Paint",
+      "url": "https://www.sfenvironment.org/sfrecycles/item/house-paint",
+      "last_checked": "2026-12-15"
+    },
+    "sf_batt": {
+      "title": "SF Environment SFRecycles: Household batteries",
+      "url": "https://www.sfenvironment.org/sfrecycles/item/household-batteries",
+      "last_checked": "2026-12-15"
+    },
+    "sf_batt_pg": {
+      "title": "SF Environment: Household battery recycling in San Francisco",
+      "url": "https://www.sfenvironment.org/household-battery-recycling-san-francisco",
+      "last_checked": "2026-12-15"
+    },
+    "sf_lead": {
+      "title": "SF Environment SFRecycles: Lead-acid auto and marine batteries",
+      "url": "https://www.sfenvironment.org/sfrecycles/item/lead-acid-auto-and-marine-batteries",
+      "last_checked": "2026-12-15"
+    },
+    "sf_oil": {
+      "title": "SF Environment SFRecycles: Motor oil",
+      "url": "https://www.sfenvironment.org/sfrecycles/item/motor-oil",
+      "last_checked": "2026-12-15"
+    },
+    "sf_spray": {
+      "title": "SF Environment SFRecycles: Spray paint",
+      "url": "https://www.sfenvironment.org/sfrecycles/item/spray-paint",
+      "last_checked": "2026-12-15"
+    },
+    "sf_card": {
+      "title": "SF Environment SFRecycles: Cardboard",
+      "url": "https://www.sfenvironment.org/sfrecycles/item/cardboard",
+      "last_checked": "2026-12-15"
+    },
+    "sf_paper": {
+      "title": "SF Environment SFRecycles: Paper",
+      "url": "https://www.sfenvironment.org/sfrecycles/item/paper",
+      "last_checked": "2026-12-15"
+    },
+    "paintcare_ca": {
+      "title": "PaintCare: California paint recycling and drop-off locations",
+      "url": "https://www.paintcare.org/states/california/",
+      "last_checked": "2026-12-15"
+    },
+    "sfrecycles": {
+      "title": "SF Environment: SF Recycles guide",
+      "url": "https://www.sfenvironment.org/sfrecycles",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "Hours undated",
+      "detail": "SF Environment pages are undated and say to call ahead. Confirm hours before going.",
+      "source": "sf_hhw"
+    },
+    {
+      "topic": "Free home pickup",
+      "detail": "Residents can ask for free household hazardous waste pickup (Wednesday to Saturday mornings; you must be home): call (415) 330-1405 or email the address on the SF Environment page.",
+      "source": "sf_hhw"
+    },
+    {
+      "topic": "Holiday closures",
+      "detail": "The transfer station is closed Christmas Day (2026-12-25) and New Year's Day (2027-01-01), per SF Environment. The Household Hazardous Waste Facility is normally open Fridays, and no holiday closure dates are listed for it on SF Environment pages, so call (415) 330-1405 before going on those days.",
+      "source": "sf_bulky"
+    },
+    {
+      "topic": "Blocked sites",
+      "detail": "Recology's own pages (recology.com) and state pages at dtsc.ca.gov and calrecycle.ca.gov returned 403, so they were not used.",
+      "source": "sf_hhw"
+    },
+    {
+      "topic": "Retail drop-off",
+      "detail": "Over 100 retail locations take paint, batteries, bulbs, motor oil, medicine and needles. Find one at SFRecycles.",
+      "source": "sfrecycles"
+    },
+    {
+      "topic": "Residency proof",
+      "detail": "The Household Hazardous Waste Facility requires proof of San Francisco residency (driver's license or utility bill) and limits drop-offs to 15 gallons or 125 pounds.",
+      "source": "sf_hhw"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from San Francisco County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "sf_hhw"
+    }
+  ],
+  "facilities": {
+    "ca_sf_hhw": {
+      "name": "Recology SF Household Hazardous Waste Facility",
+      "address": "501 Tunnel Avenue, San Francisco, CA 94134",
+      "where": "Next to the public dump (transfer station).",
+      "regular_hours": {
+        "Thu": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "Fri": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "Sat": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ]
+      },
+      "phone": "(415) 330-1405",
+      "sources": [
+        "sf_hhw",
+        "sf_hhw_vendor"
+      ],
+      "schedule_notes": [
+        "Thursday, Friday and Saturday, 8 AM to 4 PM. No appointment is listed for drop-off.",
+        "The SF Environment page says information changes and to call ahead."
+      ],
+      "closures": [],
+      "closures_checked": false,
+      "eligibility_known": true,
+      "eligibility": [
+        "San Francisco residents only. Bring proof of San Francisco residency (driver's license or utility bill).",
+        "Limit of 15 gallons or 125 pounds. No drums, compressed gas cylinders (except small or BBQ-sized propane) or containers over 5 gallons.",
+        "Property managers with hazardous waste from their property or left by tenants use a separate appointment-only program (fees and limits may apply): (415) 330-1425."
+      ],
+      "prep": [
+        "Keep items in original containers. If something leaks, put it in a larger container.",
+        "Never mix leftover products."
+      ]
+    },
+    "ca_sf_transfer": {
+      "name": "Recology San Francisco Transfer Station (Public Dump)",
+      "address": "501 Tunnel Avenue, San Francisco, CA 94134",
+      "where": "Public reuse and recycling area at the transfer station. The SFRecycles page lists the town as Brisbane, CA 94005.",
+      "regular_hours": {
+        "Mon": [
+          [
+            "07:00",
+            "16:30"
+          ]
+        ],
+        "Tue": [
+          [
+            "07:00",
+            "16:30"
+          ]
+        ],
+        "Wed": [
+          [
+            "07:00",
+            "16:30"
+          ]
+        ],
+        "Thu": [
+          [
+            "07:00",
+            "16:30"
+          ]
+        ],
+        "Fri": [
+          [
+            "07:00",
+            "16:30"
+          ]
+        ],
+        "Sat": [
+          [
+            "07:30",
+            "16:00"
+          ]
+        ],
+        "Sun": [
+          [
+            "07:30",
+            "16:00"
+          ]
+        ]
+      },
+      "phone": "(415) 330-1400",
+      "sources": [
+        "sf_bulky",
+        "sf_dump"
+      ],
+      "schedule_notes": [
+        "Monday to Friday 7 AM to 4:30 PM; Saturday and Sunday 7:30 AM to 4 PM.",
+        "Check ahead before visiting for certain materials."
+      ],
+      "closures": [
+        "2026-12-25",
+        "2027-01-01"
+      ],
+      "closures_checked": true,
+      "eligibility_known": true,
+      "eligibility": [
+        "Open to all city residents and businesses.",
+        "Bring ID and proof of San Francisco residency for free Styrofoam block drop-off.",
+        "No hazardous waste. Items must be sorted."
+      ],
+      "prep": [
+        "Sort items before you arrive."
+      ]
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "facility",
+        "facility": "ca_sf_transfer",
+        "why": "SF Environment says broken or unwanted computers, TVs and other screen devices are special handling and must not go in any bin. The public reuse and recycling area at the Recology transfer station takes electronics and is open to all city residents (call (415) 330-1400 first; the SF page says to check before visiting). Other options: Goodwill, 121 Wisconsin St, or free curbside bulky item pickup from Recology at (415) 330-1300 (schedule first).",
+        "sources": [
+          "sf_bulky",
+          "sf_ewaste",
+          "sf_dump"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "facility",
+        "facility": "ca_sf_transfer",
+        "why": "SF Environment says broken or unwanted computers, TVs and other screen devices are special handling and must not go in any bin. The public reuse and recycling area at the Recology transfer station takes electronics and is open to all city residents (call (415) 330-1400 first; the SF page says to check before visiting). Other options: Goodwill, 121 Wisconsin St, or free curbside bulky item pickup from Recology at (415) 330-1300 (schedule first).",
+        "sources": [
+          "sf_bulky",
+          "sf_ewaste",
+          "sf_dump"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "facility",
+        "facility": "ca_sf_transfer",
+        "why": "The transfer station takes clean polyethylene film plastic such as plastic bags. SF Environment also lists store take-back bins at Safeway and other stores; the SFRecycles page says to reuse or donate bags.",
+        "sources": [
+          "sf_dump",
+          "sf_bags"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "facility",
+          "facility": "ca_sf_hhw",
+          "why": "SF Environment says house paint, including oil-base, is special handling and must not go in any bin. Take it to the Household Hazardous Waste Facility (residents, proof of residency). Retail take-back stores also take house paint (max 5 gallons per day), such as Cole Hardware and Sherwin-Williams. PaintCare also has a drop-off site locator at paintcare.org (route is the Household Hazardous Waste Facility because OneTrip cannot pick a store for you).",
+          "sources": [
+            "sf_paint",
+            "sf_hhw",
+            "paintcare_ca"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "facility",
+          "facility": "ca_sf_hhw",
+          "why": "SF Environment says latex house paint must not go in any bin. Take it to the Household Hazardous Waste Facility (residents, proof of residency). Retail take-back stores also take it, max 5 gallons per day. Empty, dry small paint cans go in the blue bin.",
+          "sources": [
+            "sf_paint",
+            "sf_hhw",
+            "paintcare_ca"
+          ]
+        },
+        "Not sure": {
+          "type": "facility",
+          "facility": "ca_sf_hhw",
+          "why": "SF Environment says house paint, including oil-base, is special handling and must not go in any bin. Take it to the Household Hazardous Waste Facility (residents, proof of residency). Retail take-back stores also take house paint (max 5 gallons per day), such as Cole Hardware and Sherwin-Williams. PaintCare also has a drop-off site locator at paintcare.org (route is the Household Hazardous Waste Facility because OneTrip cannot pick a store for you).",
+          "sources": [
+            "sf_paint",
+            "sf_hhw",
+            "paintcare_ca"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "home",
+          "why": "No trip needed: in a house or small apartment building, put loose batteries in a clear plastic bag on top of the black bin. In a large building, use the free orange battery bucket; call (415) 330-1300 for pickup. Tape lithium batteries. No trip needed.",
+          "sources": [
+            "sf_batt",
+            "sf_batt_pg"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "facility",
+          "facility": "ca_sf_hhw",
+          "why": "SF Environment says laptop, cell phone, e-bike and vape batteries and damaged or swollen lithium batteries are not accepted in the curbside battery collection. The Household Hazardous Waste Facility lists household batteries, e-bike batteries and vapes; it does not list laptop or cell phone batteries by name, so call (415) 330-1405 first. The transfer station lists household batteries and battery-embedded products. For other items, call Recology at (415) 330-1300.",
+          "sources": [
+            "sf_batt",
+            "sf_batt_pg",
+            "sf_hhw_vendor",
+            "sf_dump"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "facility",
+          "facility": "ca_sf_hhw",
+          "why": "Car and boat batteries must not go in any bin. The Household Hazardous Waste Facility takes them. The transfer station, O'Reilly Auto Parts and AutoZone stores also take them, per SF Environment.",
+          "sources": [
+            "sf_lead",
+            "sf_hhw_vendor",
+            "sf_dump"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. No trip needed: in a house or small apartment building, put loose batteries in a clear plastic bag on top of the black bin. In a large building, use the free orange battery bucket; call (415) 330-1300 for pickup. Tape lithium batteries. No trip needed. SF Environment says laptop, cell phone, e-bike and vape batteries and damaged or swollen lithium batteries are not accepted in the curbside battery collection. The Household Hazardous Waste Facility lists household batteries, e-bike batteries and vapes; it does not list laptop or cell phone batteries by name, so call (415) 330-1405 first. The transfer station lists household batteries and battery-embedded products. For other items, call Recology at (415) 330-1300. Car and boat batteries must not go in any bin. The Household Hazardous Waste Facility takes them. The transfer station, O'Reilly Auto Parts and AutoZone stores also take them, per SF Environment. Call Recology San Francisco (residential line); SF Environment at (415) 330-1300.",
+          "sources": [
+            "sf_batt",
+            "sf_batt_pg",
+            "sf_hhw_vendor",
+            "sf_dump",
+            "sf_lead"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "facility",
+        "facility": "ca_sf_hhw",
+        "why": "Motor oil must not go in any bin. Max 5 gallons per day. The Household Hazardous Waste Facility takes it; SF Environment also lists many auto shops and harbor collection sites (for example O'Reilly Auto Parts, 353 Bayshore Blvd).",
+        "sources": [
+          "sf_oil",
+          "sf_hhw_vendor"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "facility",
+        "facility": "ca_sf_hhw",
+        "why": "The Household Hazardous Waste Facility takes chemical sprays, liquids and powders, solvents, antifreeze and cooking oil. Keep them in original containers. A free home pickup is also available by calling (415) 330-1405.",
+        "sources": [
+          "sf_hhw",
+          "sf_hhw_vendor"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "SF Environment says to donate clean, dry, usable clothes to a local thrift store (for example Out of the Closet, 1498 Polk St, 415-771-1503, or Community Thrift Store, 623 Valencia St, 415-861-4910). Call first about bedding and linens. Damaged clothes: see the SFRecycles page. Call Recology San Francisco (residential line); SF Environment at (415) 330-1300.",
+        "sources": [
+          "sf_clothes"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "home",
+        "why": "No trip needed: plants and yard trimmings go in your green compost bin, per SF Environment. Recology curbside service is included in San Francisco rates.",
+        "sources": [
+          "sf_faq"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "sf_card",
+          "sf_paper"
+        ],
+        "why": "OneTrip couldn't confirm Richmond-Presidio-Marina area's curbside pickup for paper and cardboard. Call Recology San Francisco (residential line); SF Environment at (415) 330-1300."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "SF Environment says to use up spray paint and put the empty can (cap removed) in the blue recycling bin. Its pages do not give a rule for other empty aerosol cans, so check with Recology at (415) 330-1300. Call Recology San Francisco (residential line); SF Environment at (415) 330-1300.",
+          "sources": [
+            "sf_spray"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "facility",
+          "facility": "ca_sf_hhw",
+          "why": "SF Environment says retail take-back does NOT accept spray paint. Full or partly full cans go to the Household Hazardous Waste Facility.",
+          "sources": [
+            "sf_spray",
+            "sf_hhw_vendor"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "facility",
+          "facility": "ca_sf_hhw",
+          "why": "SF Environment says to handle partly full spray cans as chemical spray. The Household Hazardous Waste Facility takes chemical sprays.",
+          "sources": [
+            "sf_spray",
+            "sf_hhw_vendor"
+          ]
+        },
+        "Not sure": {
+          "type": "facility",
+          "facility": "ca_sf_hhw",
+          "why": "SF Environment says retail take-back does NOT accept spray paint. Full or partly full cans go to the Household Hazardous Waste Facility.",
+          "sources": [
+            "sf_spray",
+            "sf_hhw_vendor"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Richmond-Presidio-Marina area's policy for bottles and cans, so it won't guess. Call Recology San Francisco (residential line); SF Environment at (415) 330-1300.",
+        "sources": [
+          "sfrecycles"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Richmond-Presidio-Marina area's policy for fluorescent tubes, so it won't guess. Call Recology San Francisco (residential line); SF Environment at (415) 330-1300.",
+          "sources": [
+            "sfrecycles"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Richmond-Presidio-Marina area's policy for CFLs, so it won't guess. Call Recology San Francisco (residential line); SF Environment at (415) 330-1300.",
+          "sources": [
+            "sfrecycles"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Richmond-Presidio-Marina area's policy for LED and older-style bulbs, so it won't guess. Call Recology San Francisco (residential line); SF Environment at (415) 330-1300.",
+          "sources": [
+            "sfrecycles"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Recology San Francisco (residential line); SF Environment at (415) 330-1300.",
+          "sources": [
+            "sfrecycles"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Richmond-Presidio-Marina area's policy for car tires, so it won't guess. Call Recology San Francisco (residential line); SF Environment at (415) 330-1300.",
+        "sources": [
+          "sfrecycles"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Richmond-Presidio-Marina area's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Recology San Francisco (residential line); SF Environment at (415) 330-1300.",
+          "sources": [
+            "sfrecycles"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Richmond-Presidio-Marina area's policy for large appliances, so it won't guess. Call Recology San Francisco (residential line); SF Environment at (415) 330-1300.",
+          "sources": [
+            "sfrecycles"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Richmond-Presidio-Marina area's policy for scrap metal, so it won't guess. Call Recology San Francisco (residential line); SF Environment at (415) 330-1300.",
+          "sources": [
+            "sfrecycles"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Recology San Francisco (residential line); SF Environment at (415) 330-1300.",
+          "sources": [
+            "sfrecycles"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Richmond-Presidio-Marina area's policy for propane tanks, so it won't guess. Call Recology San Francisco (residential line); SF Environment at (415) 330-1300.",
+          "sources": [
+            "sfrecycles"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Richmond-Presidio-Marina area sends these, so it won't guess. Never put one in the trash or recycling. Call Recology San Francisco (residential line); SF Environment at (415) 330-1300.",
+          "sources": [
+            "sf_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Recology San Francisco (residential line); SF Environment at (415) 330-1300.",
+          "sources": [
+            "sfrecycles"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "sf_hhw"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

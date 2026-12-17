@@ -1,0 +1,457 @@
+{
+  "region": "District 2 area, Lancaster County, VA",
+  "town": {
+    "name": "District 2 area",
+    "county": "Lancaster County, VA",
+    "geoid": "5110391391",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.lancova.com/page1.asp?pageID=13, call Lancaster County Public Works / Solid Waste at (804) 462-5129.",
+  "sources": {
+    "va_lanc_pw": {
+      "title": "Lancaster County: Waste Management & Public Works",
+      "url": "https://www.lancova.com/page1.asp?pageID=13",
+      "last_checked": "2026-12-15"
+    },
+    "va_lanc_hhw": {
+      "title": "Lancaster County: Household Hazardous Waste and Electronics Waste Collection",
+      "url": "https://www.lancova.com/page2.asp?pageID=121",
+      "last_checked": "2026-12-15"
+    },
+    "va_lanc_recycling": {
+      "title": "Lancaster County: Recycling Program",
+      "url": "https://www.lancova.com/page2.asp?pageID=73",
+      "last_checked": "2026-12-15"
+    },
+    "va_lanc_special": {
+      "title": "Lancaster County: Special Wastes Guidelines",
+      "url": "https://www.lancova.com/page2.asp?pageID=72",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No 2027 hazardous waste dates",
+      "detail": "The county page lists only 2026 events (Mar 21, Sept 12). Hazardous waste and electronics items stay on verify until 2027 dates are posted.",
+      "source": "va_lanc_hhw"
+    },
+    {
+      "topic": "State pages blocked",
+      "detail": "Virginia DEQ website returned 403 Forbidden, so state law on electronics, lead-acid batteries and mercury, and state product-stewardship pages were not checked.",
+      "source": "va_lanc_pw"
+    },
+    {
+      "topic": "Lively Wood Yard holiday closures",
+      "detail": "Closed Dec 24-27, 2026 and Jan 1, 2027.",
+      "source": "va_lanc_special"
+    },
+    {
+      "topic": "Convenience centers",
+      "detail": "Center electronics and tire acceptance varies; tires go to the Lively Wood Yard (free for residents). County says check its Facebook page for closures.",
+      "source": "va_lanc_special"
+    },
+    {
+      "topic": "Phone numbers",
+      "detail": "The county lists (804) 462-5129 for solid waste questions. The Public Works Director's office line is (804) 577-7215.",
+      "source": "va_lanc_pw"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Lancaster County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "va_lanc_pw"
+    }
+  ],
+  "facilities": {
+    "va_lanc_lively_woodyard": {
+      "name": "R.L. Self The Lively Wood Yard (county-arranged wood debris and used tire drop-off)",
+      "address": "6088 Mary Ball Road, Lively, VA 22507",
+      "where": "Half mile south of Lively.",
+      "regular_hours": {
+        "Mon": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "Tue": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "Wed": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "Thu": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "Fri": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "Sat": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "Sun": [
+          [
+            "08:00",
+            "12:00"
+          ]
+        ]
+      },
+      "phone": "(804) 462-5129",
+      "sources": [
+        "va_lanc_special"
+      ],
+      "schedule_notes": [
+        "Mon-Sat 8:00 AM-4:00 PM, Sun 8:00 AM-12:00 noon. Weather and holidays may change hours.",
+        "Run by a private company (R.L. Self) that the county arranged for homeowners. Closed Dec 24-27, 2026 and Jan 1, 2027."
+      ],
+      "closures": [
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27",
+        "2027-01-01"
+      ],
+      "closures_checked": true,
+      "eligibility_known": true,
+      "eligibility": [
+        "Free for non-commercial wood debris from Lancaster County homeowners. Commercial haulers pay a fee."
+      ],
+      "prep": [
+        "Bring wood debris and brush only, not household trash."
+      ]
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "The county takes computers, TVs and other electronics, free, only at its twice-yearly collection event. No 2027 date is posted yet. Convenience centers say electronics acceptance varies, so check signs or call (804) 462-5129. The state's policies on electronics could not be checked (state site blocked). Call Lancaster County Public Works / Solid Waste at (804) 462-5129.",
+        "sources": [
+          "va_lanc_hhw",
+          "va_lanc_pw"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "The county takes computers, TVs and other electronics, free, only at its twice-yearly collection event. No 2027 date is posted yet. Convenience centers say electronics acceptance varies, so check signs or call (804) 462-5129. The state's policies on electronics could not be checked (state site blocked). Call Lancaster County Public Works / Solid Waste at (804) 462-5129.",
+        "sources": [
+          "va_lanc_hhw",
+          "va_lanc_pw"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The county's convenience centers do not take plastic shopping bags or trash bags in recycling. The county points residents to the Plastic Film Recycling site for store drop-offs by zip code. Call Lancaster County Public Works / Solid Waste at (804) 462-5129.",
+        "sources": [
+          "va_lanc_recycling"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "Non-latex paint is accepted only at the county hazardous waste event. Lancaster County runs a free event for this twice a year at the Lancaster Courthouse, but no 2027 date is posted yet. Call (804) 313-9102 ext. 105 for the next date. Call Lancaster County Public Works / Solid Waste at (804) 462-5129.",
+          "sources": [
+            "va_lanc_hhw"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "The county's hazardous waste event does not take latex paint because it is non-hazardous. The county pages do not say how to dispose of it. Call (804) 462-5129. Call Lancaster County Public Works / Solid Waste at (804) 462-5129.",
+          "sources": [
+            "va_lanc_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. Non-latex paint is accepted only at the county hazardous waste event. Lancaster County runs a free event for this twice a year at the Lancaster Courthouse, but no 2027 date is posted yet. Call (804) 313-9102 ext. 105 for the next date. The county's hazardous waste event does not take latex paint because it is non-hazardous. The county pages do not say how to dispose of it. Call (804) 462-5129. Call Lancaster County Public Works / Solid Waste at (804) 462-5129.",
+          "sources": [
+            "va_lanc_hhw"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "The county's hazardous waste event does not take alkaline batteries because they are non-hazardous. The county pages do not say where to put them. Call (804) 462-5129. Call Lancaster County Public Works / Solid Waste at (804) 462-5129.",
+          "sources": [
+            "va_lanc_hhw"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "Rechargeable batteries are accepted at the county event only. Lancaster County runs a free event for this twice a year at the Lancaster Courthouse, but no 2027 date is posted yet. Call (804) 313-9102 ext. 105 for the next date. Call Lancaster County Public Works / Solid Waste at (804) 462-5129.",
+          "sources": [
+            "va_lanc_hhw"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "Car batteries are not taken at the hazardous waste event or the convenience centers. The county says many local auto parts stores and repair shops recycle used batteries. Ask them. Call Lancaster County Public Works / Solid Waste at (804) 462-5129.",
+          "sources": [
+            "va_lanc_hhw",
+            "va_lanc_special",
+            "va_lanc_recycling"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. The county's hazardous waste event does not take alkaline batteries because they are non-hazardous. The county pages do not say where to put them. Call (804) 462-5129. Rechargeable batteries are accepted at the county event only. Lancaster County runs a free event for this twice a year at the Lancaster Courthouse, but no 2027 date is posted yet. Call (804) 313-9102 ext. 105 for the next date. Car batteries are not taken at the hazardous waste event or the convenience centers. The county says many local auto parts stores and repair shops recycle used batteries. Ask them. Call Lancaster County Public Works / Solid Waste at (804) 462-5129.",
+          "sources": [
+            "va_lanc_hhw",
+            "va_lanc_special",
+            "va_lanc_recycling"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "Used oil is not taken at the convenience centers. The county says many local auto parts retailers and repair shops collect it. Ask them. Old or contaminated fuels go to the county event. Call Lancaster County Public Works / Solid Waste at (804) 462-5129.",
+        "sources": [
+          "va_lanc_special",
+          "va_lanc_pw"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "Cleaners, pesticides, antifreeze and other household chemicals are accepted at the county event only. Lancaster County runs a free event for this twice a year at the Lancaster Courthouse, but no 2027 date is posted yet. Call (804) 313-9102 ext. 105 for the next date. Call Lancaster County Public Works / Solid Waste at (804) 462-5129.",
+        "sources": [
+          "va_lanc_hhw"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The county pages do not list textiles. Call (804) 462-5129 to ask. Call Lancaster County Public Works / Solid Waste at (804) 462-5129.",
+        "sources": [
+          "va_lanc_pw"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "facility",
+        "facility": "va_lanc_lively_woodyard",
+        "why": "Lancaster County homeowners can take wood debris and brush free to the Lively Wood Yard. Small amounts of brush, bagged if possible, may also go to the convenience centers.",
+        "sources": [
+          "va_lanc_special",
+          "va_lanc_pw"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "va_lanc_recycling"
+        ],
+        "why": "OneTrip couldn't confirm District 2 area's curbside pickup for paper and cardboard. Call Lancaster County Public Works / Solid Waste at (804) 462-5129."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The county pages do not mention empty aerosol cans. Call (804) 462-5129. Call Lancaster County Public Works / Solid Waste at (804) 462-5129.",
+          "sources": [
+            "va_lanc_pw"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "Paint and hazardous items go to the county event only. Spray paint is not listed by name. Lancaster County runs a free event for this twice a year at the Lancaster Courthouse, but no 2027 date is posted yet. Call (804) 313-9102 ext. 105 for the next date. Call Lancaster County Public Works / Solid Waste at (804) 462-5129.",
+          "sources": [
+            "va_lanc_hhw"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "Aerosol cans with product left are not listed by name. Hazardous household items go to the county event. Lancaster County runs a free event for this twice a year at the Lancaster Courthouse, but no 2027 date is posted yet. Call (804) 313-9102 ext. 105 for the next date. Call Lancaster County Public Works / Solid Waste at (804) 462-5129.",
+          "sources": [
+            "va_lanc_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. Paint and hazardous items go to the county event only. Spray paint is not listed by name. Lancaster County runs a free event for this twice a year at the Lancaster Courthouse, but no 2027 date is posted yet. Call (804) 313-9102 ext. 105 for the next date. Aerosol cans with product left are not listed by name. Hazardous household items go to the county event. Lancaster County runs a free event for this twice a year at the Lancaster Courthouse, but no 2027 date is posted yet. Call (804) 313-9102 ext. 105 for the next date. Call Lancaster County Public Works / Solid Waste at (804) 462-5129.",
+          "sources": [
+            "va_lanc_hhw"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find District 2 area's policy for bottles and cans, so it won't guess. Call Lancaster County Public Works / Solid Waste at (804) 462-5129.",
+        "sources": [
+          "va_lanc_pw"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 2 area's policy for fluorescent tubes, so it won't guess. Call Lancaster County Public Works / Solid Waste at (804) 462-5129.",
+          "sources": [
+            "va_lanc_pw"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 2 area's policy for CFLs, so it won't guess. Call Lancaster County Public Works / Solid Waste at (804) 462-5129.",
+          "sources": [
+            "va_lanc_pw"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 2 area's policy for LED and older-style bulbs, so it won't guess. Call Lancaster County Public Works / Solid Waste at (804) 462-5129.",
+          "sources": [
+            "va_lanc_pw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Lancaster County Public Works / Solid Waste at (804) 462-5129.",
+          "sources": [
+            "va_lanc_pw"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find District 2 area's policy for car tires, so it won't guess. Call Lancaster County Public Works / Solid Waste at (804) 462-5129.",
+        "sources": [
+          "va_lanc_pw"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 2 area's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Lancaster County Public Works / Solid Waste at (804) 462-5129.",
+          "sources": [
+            "va_lanc_pw"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 2 area's policy for large appliances, so it won't guess. Call Lancaster County Public Works / Solid Waste at (804) 462-5129.",
+          "sources": [
+            "va_lanc_pw"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 2 area's policy for scrap metal, so it won't guess. Call Lancaster County Public Works / Solid Waste at (804) 462-5129.",
+          "sources": [
+            "va_lanc_pw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Lancaster County Public Works / Solid Waste at (804) 462-5129.",
+          "sources": [
+            "va_lanc_pw"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 2 area's policy for propane tanks, so it won't guess. Call Lancaster County Public Works / Solid Waste at (804) 462-5129.",
+          "sources": [
+            "va_lanc_pw"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where District 2 area sends these, so it won't guess. Never put one in the trash or recycling. Call Lancaster County Public Works / Solid Waste at (804) 462-5129.",
+          "sources": [
+            "va_lanc_pw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Lancaster County Public Works / Solid Waste at (804) 462-5129.",
+          "sources": [
+            "va_lanc_pw"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "va_lanc_pw"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

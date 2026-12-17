@@ -1,0 +1,335 @@
+{
+ "_about": "Delaware County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Delaware County",
+ "state": "IN",
+ "sources": {
+  "in_idem_swmd": {
+   "title": "IDEM: Solid Waste Management Districts",
+   "url": "https://www.in.gov/idem/recycle/solid-waste-management-districts",
+   "date": "undated web page (2026 site)"
+  },
+  "in_idem_hhw": {
+   "title": "IDEM: Household Hazardous Wastes",
+   "url": "https://www.in.gov/idem/health/household-hazardous-wastes",
+   "date": "undated web page (2026 site)"
+  },
+  "in_idem_ewaste": {
+   "title": "IDEM: Electronic Waste (items banned from household disposal)",
+   "url": "https://www.in.gov/idem/recycle/electronic-waste",
+   "date": "undated web page (2026 site)"
+  },
+  "in_idem_ecycle": {
+   "title": "IDEM: Indiana E-Cycle",
+   "url": "https://www.in.gov/idem/recycle/indiana-e-cycle",
+   "date": "undated web page (2026 site)"
+  },
+  "in_idem_ecycle_collectors": {
+   "title": "IDEM: Indiana Registered E-Cycle Collectors by County",
+   "url": "https://www.in.gov/dA/1de523f66c/ewaste_collectors_list.pdf",
+   "date": "up to date as of June 2026"
+  },
+  "in_eciswd_home": {
+   "title": "East Central Indiana Solid Waste District (serves Delaware, Grant, Madison counties)",
+   "url": "https://www.eciswd.org/",
+   "date": "undated web page (2026 content)"
+  },
+  "in_eciswd_delaware": {
+   "title": "ECISWD: Delaware County page (ECR address and hours graphic, assets/Del.png)",
+   "url": "https://www.eciswd.org/delaware-county.html",
+   "date": "undated web page"
+  },
+  "in_eciswd_green_guide": {
+   "title": "ECISWD Where to Take It (Green Guide)",
+   "url": "https://www.eciswd.org/assets/2025_Updated_Green_guide.pdf",
+   "date": "2025 (PDF created 2025-10-14)"
+  },
+  "in_eciswd_meds": {
+   "title": "ECISWD: Expired Medications",
+   "url": "https://www.eciswd.org/expired-medications.html",
+   "date": "undated web page"
+  },
+  "in_msd_hhw": {
+   "title": "Muncie Sanitary District: Household Hazardous Waste",
+   "url": "https://www.munciesanitary.org/departments/recycling/household-hazardous-waste/",
+   "date": "undated web page"
+  },
+  "in_msd_recycling": {
+   "title": "Muncie Sanitary District: Recycling (curbside opt-in)",
+   "url": "https://www.munciesanitary.org/departments/recycling/",
+   "date": "undated web page (2023 program change)"
+  },
+  "in_msd_tires": {
+   "title": "Muncie Sanitary District: Tires",
+   "url": "https://www.munciesanitary.org/departments/recycling/tires/",
+   "date": "undated web page"
+  },
+  "in_msd_techwaste": {
+   "title": "Muncie Sanitary District: Technology and Electronic Waste",
+   "url": "https://www.munciesanitary.org/departments/recycling/technology-waste/",
+   "date": "undated web page"
+  }
+ },
+ "facilities": {
+  "in_ecr_muncie": {
+   "name": "East Central Recycling (Muncie Sanitary District, with the East Central Indiana Solid Waste District)",
+   "address": "701 E. Centennial Avenue, Muncie, IN 47303",
+   "where": "Muncie, Delaware County",
+   "phone": "765-282-1900",
+   "sources": [
+    "in_eciswd_delaware",
+    "in_eciswd_green_guide",
+    "in_msd_hhw",
+    "in_idem_ecycle_collectors",
+    "in_msd_techwaste",
+    "in_msd_tires"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:00",
+      "11:30"
+     ]
+    ]
+   },
+   "event_dates": {},
+   "schedule_notes": [
+    "Hours come from the district's Delaware County page graphic: Monday to Friday 8 a.m. to 5 p.m., Saturday 8 a.m. to 11:30 a.m. The Muncie Sanitary District electronics page says Saturday 8 a.m. to noon. OneTrip uses the earlier close. Call 765-282-1900 to confirm.",
+    "No holiday closure dates are posted on the pages read. Call before going near a holiday."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Free for all Delaware County residents, as long as the waste was made at a home.",
+    "Not open to commercial, industrial or agricultural businesses."
+   ],
+   "prep": [
+    "Keep products in their original containers with labels on.",
+    "Do not mix chemicals.",
+    "Tires: up to 6 car or light-truck tires a year, off the rim, free, with an address tied to the tires. Over 6 costs $5 off the rim or $7 on the rim each (Muncie Sanitary District tire page)."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "facility",
+   "facility": "in_ecr_muncie",
+   "why": "Indiana law bans TVs, computer monitors, computers (desktops, laptops, tablets) and peripherals such as printers from household trash. East Central Recycling takes electronics free during business hours, says the Muncie Sanitary District. Best Buy, Staples and Goodwill in Muncie are also on the state list.",
+   "sources": [
+    "in_idem_ewaste",
+    "in_idem_ecycle_collectors",
+    "in_eciswd_green_guide",
+    "in_msd_techwaste"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "The district guide says many stores take plastic bags, such as Meijer, Target and Kohl's, near the entrance or customer service desk. It does not list a Delaware County drop-off site, so OneTrip cannot pick a store for you.",
+   "sources": [
+    "in_eciswd_green_guide"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "The district guide lists Goodwill (1413 E. 29th St. and 5035 W. Hessler Rd., Muncie) and Muncie Mission (400 W. Memorial Dr.) for clothing. Those are charities, not county sites, and no hours were checked. Call first.",
+   "sources": [
+    "in_eciswd_green_guide"
+   ]
+  },
+  "yard_waste": {
+   "route": "facility",
+   "facility": "in_ecr_muncie",
+   "why": "The district guide lists East Central Recycling in Muncie for composting and live Christmas trees. The pages read do not say which yard materials it takes or any limits, so call 765-282-1900 first. Check your town hall for seasonal drop-offs too.",
+   "sources": [
+    "in_eciswd_green_guide"
+   ]
+  },
+  "paint_oil": {
+   "route": "facility",
+   "facility": "in_ecr_muncie",
+   "why": "The district guide lists paint products (no latex) at East Central Recycling. Do not pour paint down a drain or put liquid paint in the trash.",
+   "sources": [
+    "in_eciswd_green_guide",
+    "in_idem_hhw"
+   ]
+  },
+  "paint_latex": {
+   "route": "home",
+   "facility": null,
+   "why": "East Central Recycling's listing says no latex paint. IDEM says paint should only go in the trash when completely dry. Let leftover latex paint dry out, for example with clay cat litter, then put it in the trash. Habitat ReStores may take full, usable cans, so call first.",
+   "sources": [
+    "in_eciswd_green_guide",
+    "in_idem_hhw"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "verify",
+   "facility": null,
+   "why": "The district guide lists car batteries and rechargeable, button and lithium batteries at East Central Recycling but does not mention regular alkaline batteries. Indiana's pages do not say whether alkaline batteries may go in the trash. Call 765-282-1900.",
+   "sources": [
+    "in_eciswd_green_guide",
+    "in_idem_hhw"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "facility",
+   "facility": "in_ecr_muncie",
+   "why": "The district guide lists rechargeable, button cell and lithium-ion batteries at East Central Recycling in Muncie.",
+   "sources": [
+    "in_eciswd_green_guide"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "facility",
+   "facility": "in_ecr_muncie",
+   "why": "Indiana law bars lead-acid car batteries from landfills. East Central Recycling takes automotive batteries. Stores that sell them must also take your old one when you buy a new one.",
+   "sources": [
+    "in_idem_hhw",
+    "in_eciswd_green_guide"
+   ]
+  },
+  "motor_oil": {
+   "route": "facility",
+   "facility": "in_ecr_muncie",
+   "why": "The district guide lists automotive fluids at East Central Recycling. IDEM says used oil, filters and antifreeze can be recycled, and many oil change shops take used oil.",
+   "sources": [
+    "in_eciswd_green_guide",
+    "in_idem_hhw"
+   ]
+  },
+  "household_chemicals": {
+   "route": "facility",
+   "facility": "in_ecr_muncie",
+   "why": "East Central Recycling is the household hazardous waste site for all Delaware County residents. Its list includes cleaners, solvents, pesticides, pool chemicals, fertilizer and gasoline. It is for home waste only, not businesses.",
+   "sources": [
+    "in_msd_hhw",
+    "in_eciswd_green_guide"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "No page read says what to do with empty aerosol cans. Muncie curbside recycling is opt-in, and it is not confirmed whether it takes empty cans. Call Muncie Sanitary District at 765-747-4742 or the district at 765-640-2535.",
+   "sources": [
+    "in_msd_recycling",
+    "in_eciswd_green_guide"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "facility",
+   "facility": "in_ecr_muncie",
+   "why": "East Central Recycling is the household hazardous waste site and the Muncie Sanitary District's hazardous product list includes aerosols and paint. Bring cans that still have contents there.",
+   "sources": [
+    "in_msd_hhw"
+   ]
+  },
+  "aerosol_other": {
+   "route": "facility",
+   "facility": "in_ecr_muncie",
+   "why": "East Central Recycling is the household hazardous waste site and its product list includes aerosols, such as hair spray, cleaners and insect spray. Bring cans that still have contents there.",
+   "sources": [
+    "in_msd_hhw"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "facility",
+   "facility": "in_ecr_muncie",
+   "why": "Indiana's pages read do not set a curbside rule for paper or cardboard. The district guide lists cardboard and mixed paper at East Central Recycling. Muncie Sanitary District also offers opt-in curbside recycling with a free 96-gallon cart, and other towns vary.",
+   "sources": [
+    "in_eciswd_green_guide",
+    "in_msd_recycling"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "Which district",
+   "detail": "Delaware County is served by the East Central Indiana Solid Waste District (with Grant and Madison counties). Its Delaware County page says it is being updated and points to the Muncie Sanitary District site. The district office is at 2031 Mounds Rd, Anderson, 765-640-2535.",
+   "source": "in_eciswd_delaware"
+  },
+  {
+   "topic": "Saturday hours differ",
+   "detail": "The district graphic says Saturday 8 to 11:30 a.m.; the Muncie Sanitary District electronics page says 8 a.m. to noon. OneTrip uses 11:30.",
+   "source": "in_msd_techwaste"
+  },
+  {
+   "topic": "No holiday closure dates",
+   "detail": "No closure dates are posted on the pages read.",
+   "source": "in_eciswd_delaware"
+  },
+  {
+   "topic": "No one-day events",
+   "detail": "No 2027 event dates or drop-off bin schedule were found. The guide mentions monthly drop-off bins but the Delaware County list was only a picture or missing.",
+   "source": "in_eciswd_green_guide"
+  },
+  {
+   "topic": "Untrusted district page",
+   "detail": "The district's special-waste page on eciswd.org shows unrelated gambling spam instead of waste information. It was ignored.",
+   "source": "in_eciswd_home"
+  },
+  {
+   "topic": "Facility name",
+   "detail": "The facility is listed with the Muncie Sanitary District and the district. Both agencies publish its address and phone.",
+   "source": "in_msd_hhw"
+  },
+  {
+   "topic": "Mercury bulbs",
+   "detail": "The district guide lists CFLs and fluorescent tubes (home use only) at East Central Recycling. No Indiana page read bans them from household trash.",
+   "source": "in_eciswd_green_guide"
+  },
+  {
+   "topic": "No paint program",
+   "detail": "No Indiana statewide paint stewardship program with drop-off sites was found on the pages read.",
+   "source": "in_idem_hhw"
+  },
+  {
+   "topic": "Tires",
+   "detail": "Free for up to 6 car or light-truck tires a year at East Central Recycling, off the rim, with an address tied to the tires. Fees apply after six.",
+   "source": "in_msd_tires"
+  }
+ ],
+ "contact": {
+  "name": "East Central Indiana Solid Waste District",
+  "phone": "765-640-2535",
+  "url": "https://www.eciswd.org/"
+ },
+ "directory": {
+  "title": "Solid Waste Management Districts (find your county's district)",
+  "url": "https://www.in.gov/idem/recycle/solid-waste-management-districts",
+  "agency": "Indiana Department of Environmental Management (IDEM)"
+ },
+ "unverified": "Not confirmed: holiday closures, Saturday closing time (11:30 vs noon), whether alkaline batteries or empty aerosol cans are taken, yard waste limits, and any one-day events. Curbside rules outside Muncie were not checked.",
+ "layer_only": true
+}

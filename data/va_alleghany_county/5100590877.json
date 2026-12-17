@@ -1,0 +1,453 @@
+{
+  "region": "Clifton Forge East district, Alleghany County, VA",
+  "town": {
+    "name": "Clifton Forge East district",
+    "county": "Alleghany County, VA",
+    "geoid": "5100590877",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.co.alleghany.va.us/public-works/, call Alleghany County Public Works at (540) 863-6650.",
+  "sources": {
+    "va_aly_refuse": {
+      "title": "Refuse Collection - Alleghany County, Virginia Public Works",
+      "url": "https://www.co.alleghany.va.us/public-works/refuse-collection/",
+      "last_checked": "2026-12-15"
+    },
+    "va_aly_recycling": {
+      "title": "Recycling in the Alleghany Highlands - Alleghany County",
+      "url": "https://www.co.alleghany.va.us/recycling-in-the-alleghany-highlands/",
+      "last_checked": "2026-12-15"
+    },
+    "va_aly_ts_brochure": {
+      "title": "Island Ford Transfer Station Brochure 2026",
+      "url": "https://www.co.alleghany.va.us/wp-content/uploads/2026/10/Island_Ford_Transfer_Station_Brochure_2026-1.pdf",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "State website blocked",
+      "detail": "The Virginia DEQ website returned 403 Forbidden, so state policies on electronics, batteries, paint, mercury and household hazardous waste were not checked. Items depending on them are marked verify.",
+      "source": "va_aly_recycling"
+    },
+    {
+      "topic": "Saturday hours",
+      "detail": "The brochure and county page both show Saturday 8 a.m. to 12 noon and closed the first Saturday of each month. Saturday is not in the weekly hours because of that monthly closure.",
+      "source": "va_aly_ts_brochure"
+    },
+    {
+      "topic": "Hauling contract",
+      "detail": "The county was taking bids on solid waste hauling (due 2026-11-05), so curbside service could change.",
+      "source": "va_aly_refuse"
+    },
+    {
+      "topic": "Separate cities",
+      "detail": "Covington is an independent city and Clifton Forge is a town; their recycling drop-offs have no posted hours on the county page. Call Covington Public Works (540) 965-6320 or Clifton Forge Public Works (540) 863-2517.",
+      "source": "va_aly_recycling"
+    },
+    {
+      "topic": "No event dates",
+      "detail": "No 2027 electronics or household hazardous waste event dates were posted. The April 22, 2026 Earth Day electronics event has passed.",
+      "source": "va_aly_recycling"
+    },
+    {
+      "topic": "Short holiday hours",
+      "detail": "The transfer station is open only 9 a.m. to 1 p.m. on Christmas Eve (2026-12-24), New Year's Eve (2026-12-31) and New Year's Day (2027-01-01). It is closed Christmas Day (2026-12-25).",
+      "source": "va_aly_refuse"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Alleghany County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "va_aly_refuse"
+    }
+  ],
+  "facilities": {
+    "island_ford_transfer_station": {
+      "name": "Island Ford Transfer Station (Alleghany County)",
+      "address": "1807 Valley Ridge Rd, Covington, VA 24426",
+      "where": "Take I-64 to Exit 16 and turn right onto Valley Ridge Road. The site is 2.1 miles on the right. This is the only allowed route.",
+      "regular_hours": {
+        "Mon": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "Tue": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "Wed": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "Thu": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "Fri": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ]
+      },
+      "phone": "(540) 965-1626",
+      "sources": [
+        "va_aly_refuse",
+        "va_aly_recycling",
+        "va_aly_ts_brochure"
+      ],
+      "schedule_notes": [
+        "Saturday 8:00 a.m. to 12:00 noon, except the first Saturday of each month when the site is closed. Check the calendar before a Saturday trip.",
+        "Closed every Sunday and the first Saturday of every month for maintenance.",
+        "Holiday hours are 9:00 a.m. to 1:00 p.m. on Martin Luther King Day, Presidents Day, Memorial Day, Juneteenth, July 4th, Labor Day, Columbus Day, Veterans Day, Thanksgiving, the day after Thanksgiving, Christmas Eve, New Year's Eve and New Year's Day.",
+        "Closed Christmas Day.",
+        "The brochure says the schedule is subject to change."
+      ],
+      "closures": [
+        "2026-12-25"
+      ],
+      "closures_checked": true,
+      "eligibility_known": true,
+      "eligibility": [
+        "Open to Alleghany County residents, the Town of Clifton Forge and the Town of Iron Gate. Free for county residents except tires and white goods (appliances). Contractors pay fees and must set up an account."
+      ],
+      "prep": [
+        "Operators check loads for hazardous or unacceptable waste and may refuse them.",
+        "Not accepted: regulated hazardous waste, paint cans that are not empty, waste oil other than used motor oil, free liquids, pesticide containers, gas tanks, stumps or brush larger than 8 inches, rocks, bricks and concrete."
+      ]
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "The county's pages do not list computers or TVs at the transfer station. The county lists Auto-Recyclers, LLC, 500 Alleghany Street, Clifton Forge, (540) 862-0010, as a business that accepts electronic equipment, and it held a one-day Earth Day electronics event in April 2026. We could not check Virginia state policies because the state agency site blocked us. Call Public Works at (540) 863-6650. Call Alleghany County Public Works at (540) 863-6650.",
+        "sources": [
+          "va_aly_recycling"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "The county's pages do not list computers or TVs at the transfer station. The county lists Auto-Recyclers, LLC, 500 Alleghany Street, Clifton Forge, (540) 862-0010, as a business that accepts electronic equipment, and it held a one-day Earth Day electronics event in April 2026. We could not check Virginia state policies because the state agency site blocked us. Call Public Works at (540) 863-6650. Call Alleghany County Public Works at (540) 863-6650.",
+        "sources": [
+          "va_aly_recycling"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The county says the City of Covington and Town of Clifton Forge drop-offs take plastic and paper products, but it does not name plastic bags. Call Covington Public Works at (540) 965-6320 or Clifton Forge at (540) 863-2517 to ask. Call Alleghany County Public Works at (540) 863-6650.",
+        "sources": [
+          "va_aly_recycling"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "The transfer station does not accept paint cans that are not empty. Oil-based paint is not listed anywhere on the county pages. Call (540) 863-6650 to ask where it can go. Call Alleghany County Public Works at (540) 863-6650.",
+          "sources": [
+            "va_aly_ts_brochure"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "The transfer station does not accept paint cans that are not empty, and the county pages do not say whether dried-out latex paint may go in your curbside trash. Call (540) 863-6650 to ask. Call Alleghany County Public Works at (540) 863-6650.",
+          "sources": [
+            "va_aly_ts_brochure"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. The transfer station does not accept paint cans that are not empty. Oil-based paint is not listed anywhere on the county pages. Call (540) 863-6650 to ask where it can go. The transfer station does not accept paint cans that are not empty, and the county pages do not say whether dried-out latex paint may go in your curbside trash. Call (540) 863-6650 to ask. Call Alleghany County Public Works at (540) 863-6650.",
+          "sources": [
+            "va_aly_ts_brochure"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "Alleghany County's pages do not list this item, and the Virginia DEQ website refused our request, so we could not check state policies. Call Public Works at (540) 863-6650 or the transfer station at (540) 965-1626 before you go. Call Alleghany County Public Works at (540) 863-6650.",
+          "sources": [
+            "va_aly_recycling"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "Alleghany County's pages do not list this item, and the Virginia DEQ website refused our request, so we could not check state policies. Call Public Works at (540) 863-6650 or the transfer station at (540) 965-1626 before you go. Call Alleghany County Public Works at (540) 863-6650.",
+          "sources": [
+            "va_aly_recycling"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "facility",
+          "facility": "island_ford_transfer_station",
+          "why": "The Island Ford Transfer Station lists lead acid batteries as accepted.",
+          "sources": [
+            "va_aly_refuse",
+            "va_aly_recycling",
+            "va_aly_ts_brochure"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. Alleghany County's pages do not list this item, and the Virginia DEQ website refused our request, so we could not check state policies. Call Public Works at (540) 863-6650 or the transfer station at (540) 965-1626 before you go. The Island Ford Transfer Station lists lead acid batteries as accepted. Call Alleghany County Public Works at (540) 863-6650.",
+          "sources": [
+            "va_aly_recycling",
+            "va_aly_refuse",
+            "va_aly_ts_brochure"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "facility",
+        "facility": "island_ford_transfer_station",
+        "why": "The Island Ford Transfer Station lists used motor oil (and used antifreeze) as accepted. Its brochure says other waste oil is not accepted.",
+        "sources": [
+          "va_aly_refuse",
+          "va_aly_recycling",
+          "va_aly_ts_brochure"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "The transfer station says regulated hazardous waste, free liquids and pesticide containers are not accepted. No Alleghany County household hazardous waste day was found. Call Public Works at (540) 863-6650. Call Alleghany County Public Works at (540) 863-6650.",
+        "sources": [
+          "va_aly_ts_brochure",
+          "va_aly_recycling"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "No Alleghany County page lists clothing or textiles. Call Public Works at (540) 863-6650. Call Alleghany County Public Works at (540) 863-6650.",
+        "sources": [
+          "va_aly_recycling",
+          "va_aly_ts_brochure"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "facility",
+        "facility": "island_ford_transfer_station",
+        "why": "The Island Ford Transfer Station lists yard waste and brush smaller than 8 inches across as accepted. Stumps or brush larger than 8 inches are not accepted.",
+        "sources": [
+          "va_aly_refuse",
+          "va_aly_recycling",
+          "va_aly_ts_brochure"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "va_aly_refuse",
+          "va_aly_recycling",
+          "va_aly_ts_brochure"
+        ],
+        "why": "OneTrip couldn't confirm Clifton Forge East district's curbside pickup for paper and cardboard. Call Alleghany County Public Works at (540) 863-6650."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "Alleghany County's pages do not list this item, and the Virginia DEQ website refused our request, so we could not check state policies. Call Public Works at (540) 863-6650 or the transfer station at (540) 965-1626 before you go. Call Alleghany County Public Works at (540) 863-6650.",
+          "sources": [
+            "va_aly_recycling"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "The transfer station does not accept paint cans that are not empty or regulated hazardous waste. Call (540) 863-6650 to ask how to dispose of a spray can that still has paint in it. Call Alleghany County Public Works at (540) 863-6650.",
+          "sources": [
+            "va_aly_ts_brochure"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "The transfer station does not accept regulated hazardous waste, and the county pages do not mention aerosol cans. Call (540) 863-6650 to ask. Call Alleghany County Public Works at (540) 863-6650.",
+          "sources": [
+            "va_aly_ts_brochure"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. The transfer station does not accept paint cans that are not empty or regulated hazardous waste. Call (540) 863-6650 to ask how to dispose of a spray can that still has paint in it. The transfer station does not accept regulated hazardous waste, and the county pages do not mention aerosol cans. Call (540) 863-6650 to ask. Call Alleghany County Public Works at (540) 863-6650.",
+          "sources": [
+            "va_aly_ts_brochure"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Clifton Forge East district's policy for bottles and cans, so it won't guess. Call Alleghany County Public Works at (540) 863-6650.",
+        "sources": [
+          "va_aly_recycling"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Clifton Forge East district's policy for fluorescent tubes, so it won't guess. Call Alleghany County Public Works at (540) 863-6650.",
+          "sources": [
+            "va_aly_recycling"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Clifton Forge East district's policy for CFLs, so it won't guess. Call Alleghany County Public Works at (540) 863-6650.",
+          "sources": [
+            "va_aly_recycling"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Clifton Forge East district's policy for LED and older-style bulbs, so it won't guess. Call Alleghany County Public Works at (540) 863-6650.",
+          "sources": [
+            "va_aly_recycling"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Alleghany County Public Works at (540) 863-6650.",
+          "sources": [
+            "va_aly_recycling"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Clifton Forge East district's policy for car tires, so it won't guess. Call Alleghany County Public Works at (540) 863-6650.",
+        "sources": [
+          "va_aly_recycling"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Clifton Forge East district's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Alleghany County Public Works at (540) 863-6650.",
+          "sources": [
+            "va_aly_recycling"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Clifton Forge East district's policy for large appliances, so it won't guess. Call Alleghany County Public Works at (540) 863-6650.",
+          "sources": [
+            "va_aly_recycling"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Clifton Forge East district's policy for scrap metal, so it won't guess. Call Alleghany County Public Works at (540) 863-6650.",
+          "sources": [
+            "va_aly_recycling"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Alleghany County Public Works at (540) 863-6650.",
+          "sources": [
+            "va_aly_recycling"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Clifton Forge East district's policy for propane tanks, so it won't guess. Call Alleghany County Public Works at (540) 863-6650.",
+          "sources": [
+            "va_aly_recycling"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Clifton Forge East district sends these, so it won't guess. Never put one in the trash or recycling. Call Alleghany County Public Works at (540) 863-6650.",
+          "sources": [
+            "va_aly_refuse"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Alleghany County Public Works at (540) 863-6650.",
+          "sources": [
+            "va_aly_recycling"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "va_aly_refuse"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

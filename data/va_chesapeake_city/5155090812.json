@@ -1,0 +1,436 @@
+{
+  "region": "Chesapeake, Chesapeake city, VA",
+  "town": {
+    "name": "Chesapeake",
+    "county": "Chesapeake city, VA",
+    "geoid": "5155090812",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.cityofchesapeake.net/1068/Waste-Management-Division, call City of Chesapeake Customer Contact Center / SPSA hazardous materials line at 757-382-2489 (City); SPSA 757-420-4700.",
+  "sources": {
+    "va_chesapeake_garbage": {
+      "title": "Garbage Drop-Off Site (City of Chesapeake Waste Management)",
+      "url": "https://www.cityofchesapeake.net/1070/Garbage-Drop-Off-Site",
+      "last_checked": "2026-12-15"
+    },
+    "va_chesapeake_recycling": {
+      "title": "Recycling in Chesapeake (City of Chesapeake Public Works)",
+      "url": "https://www.cityofchesapeake.net/1086/Recycling-in-Chesapeake",
+      "last_checked": "2026-12-15"
+    },
+    "va_chesapeake_recycles_day": {
+      "title": "Chesapeake Recycles Day (2027 Event Schedule)",
+      "url": "https://www.cityofchesapeake.net/1089/Chesapeake-Recycles-Day",
+      "last_checked": "2026-12-15"
+    },
+    "va_chesapeake_eligible": {
+      "title": "Eligible Items for Drop-off (Chesapeake Recycles Day, SPSA list)",
+      "url": "https://www.cityofchesapeake.net/1099/Eligible-Items-for-Drop-off",
+      "last_checked": "2026-12-15"
+    },
+    "va_chesapeake_rules": {
+      "title": "Rules for Waste Disposal (City of Chesapeake)",
+      "url": "https://www.cityofchesapeake.net/1077/Rules-for-Waste-Disposal",
+      "last_checked": "2026-12-15"
+    },
+    "va_chesapeake_wm": {
+      "title": "Waste Management Division (City of Chesapeake)",
+      "url": "https://www.cityofchesapeake.net/1068/Waste-Management-Division",
+      "last_checked": "2026-12-15"
+    },
+    "va_chesapeake_bulk": {
+      "title": "Bulk Trash Collection (City of Chesapeake)",
+      "url": "https://www.cityofchesapeake.net/1069/Bulk-Trash-Collection",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "SPSA website blocked",
+      "detail": "SPSA's own sites (spsa.com, spsava.gov) returned a security block, so SPSA hazardous waste and e-waste days and accepted items come from the City of Chesapeake's pages only.",
+      "source": "va_chesapeake_eligible"
+    },
+    {
+      "topic": "Hazardous waste days not dated",
+      "detail": "The City says household hazardous waste and e-waste go to the Chesapeake Transfer Station on the first Wednesday and third Saturday of each month, 9 a.m.-noon. No specific dates are posted, so those items are routed to verify.",
+      "source": "va_chesapeake_recycles_day"
+    },
+    {
+      "topic": "Recycles Day 2027",
+      "detail": "Events 9 a.m.-noon: Mar 6 (Oscar Smith Middle School), Apr 3 (Western Branch High School), Oct 2 (Greenbrier Sentara College of Health Sciences), Nov 6 (Tidewater Community College Chesapeake Campus). Venue street addresses are not listed on the page.",
+      "source": "va_chesapeake_recycles_day"
+    },
+    {
+      "topic": "Transfer station hours may be old",
+      "detail": "The residential hours page describes changes from September 2019 and is undated.",
+      "source": "va_chesapeake_garbage"
+    },
+    {
+      "topic": "Trash drop-off limits",
+      "detail": "Proof of residency required; 12 residential drop-offs per year, then $78 per ton with a $20 minimum.",
+      "source": "va_chesapeake_garbage"
+    },
+    {
+      "topic": "State law not checked",
+      "detail": "The Virginia DEQ site refused access (403), so no statewide trash bans or product stewardship programs are cited.",
+      "source": "va_chesapeake_rules"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Chesapeake city's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "va_chesapeake_garbage"
+    }
+  ],
+  "facilities": {},
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "The City says e-waste cannot go in the trash bin or recycling drop-off sites. The City's Recycles Day list of SPSA-accepted items includes computers, laptops, and LCD monitors and TVs (limit 5 items per visit). Tube TVs are not taken at Recycles Day events. SPSA takes household hazardous waste and e-waste at the Chesapeake Transfer Station, 901 Hollowell Lane, on the first Wednesday and third Saturday of the month, 9 a.m. to noon, according to the City. SPSA's own page was blocked, so check with SPSA at 757-420-4700 before you go. The City also holds Chesapeake Recycles Day on Mar 6, Apr 3, Oct 2 and Nov 6, 2027, 9 a.m. to noon, and SPSA takes household hazardous waste there. Call City of Chesapeake Customer Contact Center / SPSA hazardous materials line at 757-382-2489 (City); SPSA 757-420-4700.",
+        "sources": [
+          "va_chesapeake_eligible",
+          "va_chesapeake_recycles_day",
+          "va_chesapeake_garbage",
+          "va_chesapeake_recycling"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "The City says e-waste cannot go in the trash bin or recycling drop-off sites. The City's Recycles Day list of SPSA-accepted items includes computers, laptops, and LCD monitors and TVs (limit 5 items per visit). Tube TVs are not taken at Recycles Day events. SPSA takes household hazardous waste and e-waste at the Chesapeake Transfer Station, 901 Hollowell Lane, on the first Wednesday and third Saturday of the month, 9 a.m. to noon, according to the City. SPSA's own page was blocked, so check with SPSA at 757-420-4700 before you go. The City also holds Chesapeake Recycles Day on Mar 6, Apr 3, Oct 2 and Nov 6, 2027, 9 a.m. to noon, and SPSA takes household hazardous waste there. Call City of Chesapeake Customer Contact Center / SPSA hazardous materials line at 757-382-2489 (City); SPSA 757-420-4700.",
+        "sources": [
+          "va_chesapeake_eligible",
+          "va_chesapeake_recycles_day",
+          "va_chesapeake_garbage",
+          "va_chesapeake_recycling"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The City says to bring plastic bags to a local grocery store bin, and does not take them at Recycles Day events. OneTrip cannot pick a store for you. Call City of Chesapeake Customer Contact Center / SPSA hazardous materials line at 757-382-2489 (City); SPSA 757-420-4700.",
+        "sources": [
+          "va_chesapeake_recycles_day",
+          "va_chesapeake_recycling"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "The City says paint is household hazardous waste and must not go in the trash. The City's Recycles Day list of SPSA-accepted items includes all paint, stains and finishes. SPSA takes household hazardous waste and e-waste at the Chesapeake Transfer Station, 901 Hollowell Lane, on the first Wednesday and third Saturday of the month, 9 a.m. to noon, according to the City. SPSA's own page was blocked, so check with SPSA at 757-420-4700 before you go. The City also holds Chesapeake Recycles Day on Mar 6, Apr 3, Oct 2 and Nov 6, 2027, 9 a.m. to noon, and SPSA takes household hazardous waste there. Call City of Chesapeake Customer Contact Center / SPSA hazardous materials line at 757-382-2489 (City); SPSA 757-420-4700.",
+          "sources": [
+            "va_chesapeake_eligible",
+            "va_chesapeake_recycles_day",
+            "va_chesapeake_garbage",
+            "va_chesapeake_rules"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "The City does not say latex paint may go in the trash. It says paint is household hazardous waste. SPSA lists all paint, stains and finishes as accepted. SPSA takes household hazardous waste and e-waste at the Chesapeake Transfer Station, 901 Hollowell Lane, on the first Wednesday and third Saturday of the month, 9 a.m. to noon, according to the City. SPSA's own page was blocked, so check with SPSA at 757-420-4700 before you go. The City also holds Chesapeake Recycles Day on Mar 6, Apr 3, Oct 2 and Nov 6, 2027, 9 a.m. to noon, and SPSA takes household hazardous waste there. Call City of Chesapeake Customer Contact Center / SPSA hazardous materials line at 757-382-2489 (City); SPSA 757-420-4700.",
+          "sources": [
+            "va_chesapeake_eligible",
+            "va_chesapeake_recycles_day",
+            "va_chesapeake_garbage",
+            "va_chesapeake_rules"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. The City says paint is household hazardous waste and must not go in the trash. The City's Recycles Day list of SPSA-accepted items includes all paint, stains and finishes. SPSA takes household hazardous waste and e-waste at the Chesapeake Transfer Station, 901 Hollowell Lane, on the first Wednesday and third Saturday of the month, 9 a.m. to noon, according to the City. SPSA's own page was blocked, so check with SPSA at 757-420-4700 before you go. The City also holds Chesapeake Recycles Day on Mar 6, Apr 3, Oct 2 and Nov 6, 2027, 9 a.m. to noon, and SPSA takes household hazardous waste there. The City does not say latex paint may go in the trash. It says paint is household hazardous waste. SPSA lists all paint, stains and finishes as accepted. SPSA takes household hazardous waste and e-waste at the Chesapeake Transfer Station, 901 Hollowell Lane, on the first Wednesday and third Saturday of the month, 9 a.m. to noon, according to the City. SPSA's own page was blocked, so check with SPSA at 757-420-4700 before you go. The City also holds Chesapeake Recycles Day on Mar 6, Apr 3, Oct 2 and Nov 6, 2027, 9 a.m. to noon, and SPSA takes household hazardous waste there. Call City of Chesapeake Customer Contact Center / SPSA hazardous materials line at 757-382-2489 (City); SPSA 757-420-4700.",
+          "sources": [
+            "va_chesapeake_eligible",
+            "va_chesapeake_recycles_day",
+            "va_chesapeake_garbage",
+            "va_chesapeake_rules"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "The City lists all types of batteries as household hazardous materials, and The City's Recycles Day list of SPSA-accepted items includes alkaline and zinc carbon batteries. SPSA takes household hazardous waste and e-waste at the Chesapeake Transfer Station, 901 Hollowell Lane, on the first Wednesday and third Saturday of the month, 9 a.m. to noon, according to the City. SPSA's own page was blocked, so check with SPSA at 757-420-4700 before you go. Call City of Chesapeake Customer Contact Center / SPSA hazardous materials line at 757-382-2489 (City); SPSA 757-420-4700.",
+          "sources": [
+            "va_chesapeake_eligible",
+            "va_chesapeake_recycles_day",
+            "va_chesapeake_garbage",
+            "va_chesapeake_rules"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "The City's Recycles Day list of SPSA-accepted items includes rechargeable batteries (Ni-Cd, Ni-MH, lithium-ion, small sealed lead acid). SPSA takes household hazardous waste and e-waste at the Chesapeake Transfer Station, 901 Hollowell Lane, on the first Wednesday and third Saturday of the month, 9 a.m. to noon, according to the City. SPSA's own page was blocked, so check with SPSA at 757-420-4700 before you go. Store drop-off programs are not listed by the City. Call City of Chesapeake Customer Contact Center / SPSA hazardous materials line at 757-382-2489 (City); SPSA 757-420-4700.",
+          "sources": [
+            "va_chesapeake_eligible",
+            "va_chesapeake_recycles_day",
+            "va_chesapeake_garbage",
+            "va_chesapeake_rules"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "The City says car batteries must not go in the trash. The City's Recycles Day list of SPSA-accepted items includes automotive batteries. SPSA takes household hazardous waste and e-waste at the Chesapeake Transfer Station, 901 Hollowell Lane, on the first Wednesday and third Saturday of the month, 9 a.m. to noon, according to the City. SPSA's own page was blocked, so check with SPSA at 757-420-4700 before you go. Call City of Chesapeake Customer Contact Center / SPSA hazardous materials line at 757-382-2489 (City); SPSA 757-420-4700.",
+          "sources": [
+            "va_chesapeake_eligible",
+            "va_chesapeake_recycles_day",
+            "va_chesapeake_garbage",
+            "va_chesapeake_rules"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. The City lists all types of batteries as household hazardous materials, and The City's Recycles Day list of SPSA-accepted items includes alkaline and zinc carbon batteries. SPSA takes household hazardous waste and e-waste at the Chesapeake Transfer Station, 901 Hollowell Lane, on the first Wednesday and third Saturday of the month, 9 a.m. to noon, according to the City. SPSA's own page was blocked, so check with SPSA at 757-420-4700 before you go. The City's Recycles Day list of SPSA-accepted items includes rechargeable batteries (Ni-Cd, Ni-MH, lithium-ion, small sealed lead acid). SPSA takes household hazardous waste and e-waste at the Chesapeake Transfer Station, 901 Hollowell Lane, on the first Wednesday and third Saturday of the month, 9 a.m. to noon, according to the City. SPSA's own page was blocked, so check with SPSA at 757-420-4700 before you go. Store drop-off programs are not listed by the City. The City says car batteries must not go in the trash. The City's Recycles Day list of SPSA-accepted items includes automotive batteries. SPSA takes household hazardous waste and e-waste at the Chesapeake Transfer Station, 901 Hollowell Lane, on the first Wednesday and third Saturday of the month, 9 a.m. to noon, according to the City. SPSA's own page was blocked, so check with SPSA at 757-420-4700 before you go. Call City of Chesapeake Customer Contact Center / SPSA hazardous materials line at 757-382-2489 (City); SPSA 757-420-4700.",
+          "sources": [
+            "va_chesapeake_eligible",
+            "va_chesapeake_recycles_day",
+            "va_chesapeake_garbage",
+            "va_chesapeake_rules"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "The City lists used motor oil as household hazardous waste. The City's Recycles Day list of SPSA-accepted items includes motor oil. SPSA takes household hazardous waste and e-waste at the Chesapeake Transfer Station, 901 Hollowell Lane, on the first Wednesday and third Saturday of the month, 9 a.m. to noon, according to the City. SPSA's own page was blocked, so check with SPSA at 757-420-4700 before you go. Call City of Chesapeake Customer Contact Center / SPSA hazardous materials line at 757-382-2489 (City); SPSA 757-420-4700.",
+        "sources": [
+          "va_chesapeake_eligible",
+          "va_chesapeake_recycles_day",
+          "va_chesapeake_garbage",
+          "va_chesapeake_rules"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "The City's Recycles Day list of SPSA-accepted items includes cleaners, pool chemicals, pesticides, and similar products. It is illegal to put them in the trash or down the drain, says the City. SPSA takes household hazardous waste and e-waste at the Chesapeake Transfer Station, 901 Hollowell Lane, on the first Wednesday and third Saturday of the month, 9 a.m. to noon, according to the City. SPSA's own page was blocked, so check with SPSA at 757-420-4700 before you go. The City also holds Chesapeake Recycles Day on Mar 6, Apr 3, Oct 2 and Nov 6, 2027, 9 a.m. to noon, and SPSA takes household hazardous waste there. Call City of Chesapeake Customer Contact Center / SPSA hazardous materials line at 757-382-2489 (City); SPSA 757-420-4700.",
+        "sources": [
+          "va_chesapeake_eligible",
+          "va_chesapeake_recycles_day",
+          "va_chesapeake_garbage",
+          "va_chesapeake_rules"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The City points to your local Goodwill for clothing, shoes, and household goods whenever its stores are open. OneTrip cannot pick a store for you. Call City of Chesapeake Customer Contact Center / SPSA hazardous materials line at 757-382-2489 (City); SPSA 757-420-4700.",
+        "sources": [
+          "va_chesapeake_recycles_day"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "home",
+        "why": "No trip needed: put leaves and grass clippings in clear 35-gallon bags at the curb on your trash day, no call needed. The City says yard waste should not go in the trash bin. The limit is 30 bags a week, or 50 in November and December. Limbs and branches need a bulk pickup request: call 757-382-2489.",
+        "sources": [
+          "va_chesapeake_rules",
+          "va_chesapeake_bulk"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "va_chesapeake_recycling"
+        ],
+        "why": "OneTrip couldn't confirm Chesapeake's curbside pickup for paper and cardboard. Call City of Chesapeake Customer Contact Center / SPSA hazardous materials line at 757-382-2489 (City); SPSA 757-420-4700."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The City's pages do not say how to handle empty aerosol cans. Call the Customer Contact Center at 757-382-2489. Call City of Chesapeake Customer Contact Center / SPSA hazardous materials line at 757-382-2489 (City); SPSA 757-420-4700.",
+          "sources": [
+            "va_chesapeake_recycling"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "The City's Recycles Day list of SPSA-accepted items includes aerosol cans and all paint products. SPSA takes household hazardous waste and e-waste at the Chesapeake Transfer Station, 901 Hollowell Lane, on the first Wednesday and third Saturday of the month, 9 a.m. to noon, according to the City. SPSA's own page was blocked, so check with SPSA at 757-420-4700 before you go. Call City of Chesapeake Customer Contact Center / SPSA hazardous materials line at 757-382-2489 (City); SPSA 757-420-4700.",
+          "sources": [
+            "va_chesapeake_eligible",
+            "va_chesapeake_recycles_day",
+            "va_chesapeake_garbage"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "The City's Recycles Day list of SPSA-accepted items includes aerosol cans. SPSA takes household hazardous waste and e-waste at the Chesapeake Transfer Station, 901 Hollowell Lane, on the first Wednesday and third Saturday of the month, 9 a.m. to noon, according to the City. SPSA's own page was blocked, so check with SPSA at 757-420-4700 before you go. Call City of Chesapeake Customer Contact Center / SPSA hazardous materials line at 757-382-2489 (City); SPSA 757-420-4700.",
+          "sources": [
+            "va_chesapeake_eligible",
+            "va_chesapeake_recycles_day",
+            "va_chesapeake_garbage"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. The City's Recycles Day list of SPSA-accepted items includes aerosol cans and all paint products. SPSA takes household hazardous waste and e-waste at the Chesapeake Transfer Station, 901 Hollowell Lane, on the first Wednesday and third Saturday of the month, 9 a.m. to noon, according to the City. SPSA's own page was blocked, so check with SPSA at 757-420-4700 before you go. The City's Recycles Day list of SPSA-accepted items includes aerosol cans. SPSA takes household hazardous waste and e-waste at the Chesapeake Transfer Station, 901 Hollowell Lane, on the first Wednesday and third Saturday of the month, 9 a.m. to noon, according to the City. SPSA's own page was blocked, so check with SPSA at 757-420-4700 before you go. Call City of Chesapeake Customer Contact Center / SPSA hazardous materials line at 757-382-2489 (City); SPSA 757-420-4700.",
+          "sources": [
+            "va_chesapeake_eligible",
+            "va_chesapeake_recycles_day",
+            "va_chesapeake_garbage"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Chesapeake's policy for bottles and cans, so it won't guess. Call City of Chesapeake Customer Contact Center / SPSA hazardous materials line at 757-382-2489 (City); SPSA 757-420-4700.",
+        "sources": [
+          "va_chesapeake_recycling"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Chesapeake's policy for fluorescent tubes, so it won't guess. Call City of Chesapeake Customer Contact Center / SPSA hazardous materials line at 757-382-2489 (City); SPSA 757-420-4700.",
+          "sources": [
+            "va_chesapeake_recycling"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Chesapeake's policy for CFLs, so it won't guess. Call City of Chesapeake Customer Contact Center / SPSA hazardous materials line at 757-382-2489 (City); SPSA 757-420-4700.",
+          "sources": [
+            "va_chesapeake_recycling"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Chesapeake's policy for LED and older-style bulbs, so it won't guess. Call City of Chesapeake Customer Contact Center / SPSA hazardous materials line at 757-382-2489 (City); SPSA 757-420-4700.",
+          "sources": [
+            "va_chesapeake_recycling"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call City of Chesapeake Customer Contact Center / SPSA hazardous materials line at 757-382-2489 (City); SPSA 757-420-4700.",
+          "sources": [
+            "va_chesapeake_recycling"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Chesapeake's policy for car tires, so it won't guess. Call City of Chesapeake Customer Contact Center / SPSA hazardous materials line at 757-382-2489 (City); SPSA 757-420-4700.",
+        "sources": [
+          "va_chesapeake_recycling"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Chesapeake's policy for fridges, freezers and other cooling appliances, so it won't guess. Call City of Chesapeake Customer Contact Center / SPSA hazardous materials line at 757-382-2489 (City); SPSA 757-420-4700.",
+          "sources": [
+            "va_chesapeake_recycling"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Chesapeake's policy for large appliances, so it won't guess. Call City of Chesapeake Customer Contact Center / SPSA hazardous materials line at 757-382-2489 (City); SPSA 757-420-4700.",
+          "sources": [
+            "va_chesapeake_recycling"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Chesapeake's policy for scrap metal, so it won't guess. Call City of Chesapeake Customer Contact Center / SPSA hazardous materials line at 757-382-2489 (City); SPSA 757-420-4700.",
+          "sources": [
+            "va_chesapeake_recycling"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call City of Chesapeake Customer Contact Center / SPSA hazardous materials line at 757-382-2489 (City); SPSA 757-420-4700.",
+          "sources": [
+            "va_chesapeake_recycling"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Chesapeake's policy for propane tanks, so it won't guess. Call City of Chesapeake Customer Contact Center / SPSA hazardous materials line at 757-382-2489 (City); SPSA 757-420-4700.",
+          "sources": [
+            "va_chesapeake_recycling"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Chesapeake sends these, so it won't guess. Never put one in the trash or recycling. Call City of Chesapeake Customer Contact Center / SPSA hazardous materials line at 757-382-2489 (City); SPSA 757-420-4700.",
+          "sources": [
+            "va_chesapeake_garbage"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call City of Chesapeake Customer Contact Center / SPSA hazardous materials line at 757-382-2489 (City); SPSA 757-420-4700.",
+          "sources": [
+            "va_chesapeake_recycling"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "va_chesapeake_garbage"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

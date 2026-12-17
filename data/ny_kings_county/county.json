@@ -1,0 +1,459 @@
+{
+ "_about": "Kings County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Kings County",
+ "state": "NY",
+ "sources": {
+  "ny_dsny_special_waste": {
+   "title": "DSNY Special Waste Drop-Off",
+   "url": "https://www.nyc.gov/site/dsny/what-we-do/programs/special-waste-drop-off.page",
+   "date": "undated web page"
+  },
+  "ny_dsny_special_flyer": {
+   "title": "DSNY \"Where can I dispose of harmful products?\" flyer (SW Site vs SAFE table)",
+   "url": "https://www.nyc.gov/assets/dsny/downloads/what-we-do/programs/special-waste-how-to-dispose-flyer.pdf",
+   "date": "flyer code SWHTDF 0826 (as printed; likely Aug 2026)"
+  },
+  "ny_dsny_hhp": {
+   "title": "DSNY Harmful Household Products",
+   "url": "https://www.nyc.gov/site/dsny/collection/get-rid-of/harmful-household-products.page",
+   "date": "undated web page"
+  },
+  "ny_dsny_batteries": {
+   "title": "DSNY Batteries",
+   "url": "https://www.nyc.gov/site/dsny/collection/get-rid-of/batteries.page",
+   "date": "undated web page"
+  },
+  "ny_dsny_electronics": {
+   "title": "DSNY Electronics and E-Waste",
+   "url": "https://www.nyc.gov/site/dsny/collection/get-rid-of/electronics.page",
+   "date": "undated web page"
+  },
+  "ny_dsny_auto": {
+   "title": "DSNY Automotive Waste",
+   "url": "https://www.nyc.gov/site/dsny/collection/get-rid-of/automotive-waste.page",
+   "date": "undated web page"
+  },
+  "ny_dsny_textiles": {
+   "title": "DSNY Clothing, Household Fabrics, and Accessories",
+   "url": "https://www.nyc.gov/site/dsny/collection/get-rid-of/clothing-household-fabrics-accessories.page",
+   "date": "undated web page"
+  },
+  "ny_dsny_events": {
+   "title": "DSNY Community Recycling Events",
+   "url": "https://www.nyc.gov/site/dsny/what-we-do/programs/community-reuse-recycling-events.page",
+   "date": "undated web page"
+  },
+  "ny_dsny_safe": {
+   "title": "DSNY SAFE Disposal Events",
+   "url": "https://www.nyc.gov/site/dsny/what-we-do/programs/safe-disposal-events.page",
+   "date": "undated web page"
+  },
+  "ny_dsny_holidays": {
+   "title": "DSNY Holiday Schedule",
+   "url": "https://www.nyc.gov/site/dsny/collection/residents/holiday-schedule.page",
+   "date": "undated web page (lists recognized holidays, no 2027 site closure dates)"
+  },
+  "ny_dsny_paper": {
+   "title": "DSNY Mixed Paper and Cardboard",
+   "url": "https://www.nyc.gov/site/dsny/collection/get-rid-of/mixed-paper-cardboard.page",
+   "date": "undated web page"
+  },
+  "ny_dsny_mgpc": {
+   "title": "DSNY Metal, Glass, Plastic, and Cartons",
+   "url": "https://www.nyc.gov/site/dsny/collection/get-rid-of/metal-glass-plastic-cartons.page",
+   "date": "undated web page"
+  },
+  "ny_dsny_yard": {
+   "title": "DSNY Plant, Leaf, and Yard Waste",
+   "url": "https://www.nyc.gov/site/dsny/collection/get-rid-of/plant-yard-waste.page",
+   "date": "undated web page"
+  },
+  "ny_dsny_lightbulbs": {
+   "title": "DSNY Light Bulbs",
+   "url": "https://www.nyc.gov/site/dsny/collection/get-rid-of/light-bulbs.page",
+   "date": "undated web page"
+  },
+  "ny_dec_ewaste": {
+   "title": "NYS DEC Recycling Consumer Electronic Waste",
+   "url": "https://dec.ny.gov/environmental-protection/recycling-composting/electronic-waste-recycling/recycling-consumer-electronic-waste",
+   "date": "undated web page"
+  },
+  "ny_dec_rechargeable": {
+   "title": "NYS DEC Rechargeable Battery Recycling",
+   "url": "https://dec.ny.gov/environmental-protection/recycling-composting/rechargeable-battery-recycling",
+   "date": "undated web page"
+  },
+  "ny_dec_leadacid": {
+   "title": "NYS DEC Lead-Acid Batteries",
+   "url": "https://dec.ny.gov/environmental-protection/recycling-composting/lead-acid-batteries",
+   "date": "undated web page"
+  },
+  "ny_dec_paint": {
+   "title": "NYS DEC Postconsumer Paint Collection Program",
+   "url": "https://dec.ny.gov/environmental-protection/recycling-composting/postconsumer-paint-collection",
+   "date": "undated web page (mentions plan submitted Aug 4, 2026)"
+  },
+  "ny_paintcare": {
+   "title": "PaintCare New York locator",
+   "url": "https://www.paintcare.org/states/new-york",
+   "date": "undated web page (fetched 2026-12-16; shows a Jan 10, 2027 Manhattan event)"
+  },
+  "ny_dsny_get_rid_of": {
+   "title": "DSNY Get Rid Of ... (item-by-item guide)",
+   "url": "https://www.nyc.gov/site/dsny/collection/get-rid-of.page",
+   "date": "undated web page"
+  }
+ },
+ "facilities": {
+  "ny_dsny_sw_greenpoint": {
+   "name": "DSNY Special Waste Drop-Off Site, Brooklyn (Greenpoint)",
+   "address": "459 North Henry Street, Greenpoint, Brooklyn, NY",
+   "where": "Drop-off site near 530 Kingsland Avenue. Facility entrance is off Kingsland Avenue, north of Greenpoint Avenue. It may not be visible from the road.",
+   "phone": "311",
+   "sources": [
+    "ny_dsny_special_waste",
+    "ny_dsny_special_flyer"
+   ],
+   "regular_hours": {
+    "Tue": [
+     [
+      "09:00",
+      "15:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "09:00",
+      "15:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "09:00",
+      "15:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "09:00",
+      "15:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "09:00",
+      "15:00"
+     ]
+    ]
+   },
+   "event_dates": {},
+   "schedule_notes": [
+    "Open Tuesday to Saturday, 9:00 AM to 3:00 PM, no appointment listed. Closed on holidays and during snow events. DSNY recognizes Christmas, New Year's Day, Lincoln's Birthday and others but does not list site closure dates."
+   ],
+   "closures": [
+    "2026-12-25",
+    "2027-01-01",
+    "2027-02-12"
+   ],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Proof of NYC residency (NYS driver license or utility bill) may be asked for.",
+    "For NYC residents only. No businesses or commercial vehicles."
+   ],
+   "prep": [
+    "Wear casual clothes and work gloves. It is do-it-yourself, with DSNY staff to help.",
+    "Limits per visit: paint 5 gallons, motor oil 10 quarts, 2 oil filters, 4 car tires, 2 mercury devices.",
+    "Batteries: bag each one or cover the terminals with CLEAR tape (not opaque). Do not bag or tape alkaline batteries.",
+    "E-waste: bring all cords and cables with the device."
+   ]
+  },
+  "ny_dsny_textile_bensonhurst": {
+   "name": "DSNY textile drop-off site, Brooklyn (Bensonhurst)",
+   "address": "1824 Shore Parkway, Brooklyn, NY 11214",
+   "where": "DSNY-hosted textile bin",
+   "phone": "311",
+   "sources": [
+    "ny_dsny_textiles"
+   ],
+   "regular_hours": {
+    "Thu": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ]
+   },
+   "event_dates": {},
+   "schedule_notes": [
+    "Open Thursday, Friday and Saturday, 8:00 AM to 4:00 PM. Closed legal holidays and during severe weather."
+   ],
+   "closures": [
+    "2026-12-25",
+    "2027-01-01"
+   ],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "For NYC residents. Donations here are not tax deductible."
+   ],
+   "prep": [
+    "Items must be clean, dry, odorless, and in bags."
+   ]
+  },
+  "ny_dsny_event_gerritsen": {
+   "name": "DSNY Community Recycling Event, Gerritsen Beach (Brooklyn Public Library)",
+   "address": "2808 Gerritsen Avenue, Brooklyn, NY 11229",
+   "where": "BPL Gerritsen Beach",
+   "phone": "311",
+   "sources": [
+    "ny_dsny_events"
+   ],
+   "regular_hours": {},
+   "event_dates": {
+    "2027-01-09": [
+     [
+      "10:00",
+      "14:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "One-day event: Saturday, January 9, 2027, 10:00 AM to 2:00 PM. Takes e-waste and textiles."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "NYC residents only. No businesses or commercial vehicles."
+   ],
+   "prep": [
+    "Erase data from devices. Textiles must be clean, dry and in bags. No appliances, batteries, light bulbs or air conditioners."
+   ]
+  },
+  "ny_dsny_event_crownheights": {
+   "name": "DSNY Community Recycling Event, Crown Heights (Sterling Place lot)",
+   "address": "Sterling Place parking lot between Kingston and Brooklyn Avenues (behind 1055 St. Johns Place), Brooklyn, NY 11213",
+   "where": "Parking lot",
+   "phone": "311",
+   "sources": [
+    "ny_dsny_events"
+   ],
+   "regular_hours": {},
+   "event_dates": {
+    "2027-02-06": [
+     [
+      "10:00",
+      "14:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "One-day event: Saturday, February 6, 2027, 10:00 AM to 2:00 PM. Takes e-waste and textiles."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "NYC residents only. No businesses or commercial vehicles."
+   ],
+   "prep": [
+    "Erase data from devices. Textiles must be clean, dry and in bags. No appliances, batteries, light bulbs or air conditioners."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "facility",
+   "facility": "ny_dsny_sw_greenpoint",
+   "why": "New York State law makes it illegal to put computers, laptops, TVs and similar e-waste in the trash or recycling. DSNY lists e-waste as accepted at its Special Waste Drop-Off Site. Other options: DSNY Community Recycling Events (Gerritsen Beach Jan 9, 2027 and Crown Heights Feb 6, 2027), retail or non-profit drop-offs, manufacturer take-back, or ecycleNYC in buildings with 10 or more units.",
+   "sources": [
+    "ny_dsny_electronics",
+    "ny_dsny_special_waste",
+    "ny_dsny_events",
+    "ny_dec_ewaste"
+   ]
+  },
+  "plastic_bags": {
+   "route": "home",
+   "facility": null,
+   "why": "DSNY says plastic bags and other soft plastics cannot go in curbside recycling. Put them in the trash.",
+   "sources": [
+    "ny_dsny_mgpc"
+   ]
+  },
+  "textiles": {
+   "route": "facility",
+   "facility": "ny_dsny_textile_bensonhurst",
+   "why": "DSNY runs a textile bin in Bensonhurst (Thursday to Saturday, 8 AM to 4 PM). Items must be clean, dry and bagged. DSNY also says clothing may go in the trash, and Community Recycling Events (Brooklyn: Jan 9 and Feb 6, 2027) take textiles.",
+   "sources": [
+    "ny_dsny_textiles",
+    "ny_dsny_events"
+   ]
+  },
+  "yard_waste": {
+   "route": "home",
+   "facility": null,
+   "why": "All NYC residents can set out leaves, plant material and yard waste for DSNY Curbside Composting. Separating leaf and yard waste from trash is mandatory. Look up your collection schedule on the DSNY site.",
+   "sources": [
+    "ny_dsny_yard"
+   ]
+  },
+  "paint_oil": {
+   "route": "facility",
+   "facility": "ny_dsny_sw_greenpoint",
+   "why": "DSNY accepts leftover paint (up to 5 gallons per visit) at its Special Waste Drop-Off Site, in original containers. For small amounts, DSNY says to let it dry or soak it up and put it in the trash. PaintCare drop-off stores also take it; use the PaintCare locator and call first.",
+   "sources": [
+    "ny_dsny_hhp",
+    "ny_dsny_special_waste",
+    "ny_paintcare"
+   ]
+  },
+  "paint_latex": {
+   "route": "home",
+   "facility": null,
+   "why": "DSNY says small amounts of paint can be dried out (or soaked up with kitty litter) and put in the trash. Empty dry cans go out with recycling. For leftover liquid paint, use the Special Waste Drop-Off Site or a PaintCare store.",
+   "sources": [
+    "ny_dsny_hhp",
+    "ny_paintcare"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "home",
+   "facility": null,
+   "why": "DSNY says household alkaline batteries (AA, AAA, C, D, 9-volt) can go in the regular trash. Tape the ends of D and 9-volt batteries.",
+   "sources": [
+    "ny_dsny_batteries"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "facility",
+   "facility": "ny_dsny_sw_greenpoint",
+   "why": "It is illegal to put rechargeable, lithium-ion or button-cell batteries in the trash or recycling. DSNY's Special Waste Drop-Off Site takes them (bag each one or cover the ends with clear tape). New York law also requires stores that sell rechargeable batteries to take them back.",
+   "sources": [
+    "ny_dsny_batteries",
+    "ny_dsny_special_waste",
+    "ny_dec_rechargeable"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "facility",
+   "facility": "ny_dsny_sw_greenpoint",
+   "why": "Car batteries cannot go in the trash or recycling. DSNY's Special Waste Drop-Off Site takes them. State law also makes stores that sell car batteries take used ones free, up to two a month per person.",
+   "sources": [
+    "ny_dsny_auto",
+    "ny_dsny_special_waste",
+    "ny_dec_leadacid"
+   ]
+  },
+  "motor_oil": {
+   "route": "facility",
+   "facility": "ny_dsny_sw_greenpoint",
+   "why": "It is illegal to put used motor oil in the trash or pour it out. DSNY's Special Waste Drop-Off Site takes up to 10 quarts per visit. Service stations that change oil must also take up to 5 gallons per person per day free.",
+   "sources": [
+    "ny_dsny_auto",
+    "ny_dsny_special_waste"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "DSNY says to use up the product, dry out what is left with kitty litter or newspaper, and put it in the trash. Products labeled DANGER-Corrosive or DANGER-Flammable need the double-bag 'not for recycling' steps. DSNY's flyer shows the Special Waste site does not take cleaning products. SAFE Disposal Events take them, but none are scheduled now (check back in 2027).",
+   "sources": [
+    "ny_dsny_hhp",
+    "ny_dsny_safe",
+    "ny_dsny_special_flyer"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "home",
+   "facility": null,
+   "why": "DSNY says empty aerosol cans go in the curbside metal, glass and plastic recycling.",
+   "sources": [
+    "ny_dsny_mgpc"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "facility",
+   "facility": "ny_dsny_sw_greenpoint",
+   "why": "DSNY's Special Waste Drop-Off Site takes aerosols, and its flyer marks aerosol as accepted. Do not put cans that still have contents in the trash or recycling. Empty cans can go in curbside metal, glass and plastic recycling.",
+   "sources": [
+    "ny_dsny_special_waste",
+    "ny_dsny_hhp"
+   ]
+  },
+  "aerosol_other": {
+   "route": "facility",
+   "facility": "ny_dsny_sw_greenpoint",
+   "why": "DSNY lists aerosols as accepted at its Special Waste Drop-Off Site. Do not put cans that still have contents in the trash or recycling.",
+   "sources": [
+    "ny_dsny_special_waste",
+    "ny_dsny_special_flyer"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "home",
+   "facility": null,
+   "why": "DSNY collects mixed paper at the curb in a labeled bin or clear bag. Flatten and bundle corrugated cardboard with twine and set it next to the bins. Do not use boxes as bins.",
+   "sources": [
+    "ny_dsny_paper"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "No SAFE event dates",
+   "detail": "DSNY says no SAFE Disposal Events are scheduled and to check back in 2027. The 2026 Brooklyn event was Oct 11 at Floyd Bennett Field. Household chemicals, antifreeze, gasoline and medical items go to SAFE events.",
+   "source": "ny_dsny_safe"
+  },
+  {
+   "topic": "Holiday closures",
+   "detail": "DSNY says its sites are closed on holidays and in snow events. It recognizes Christmas, New Year's Day, Lincoln's Birthday and others, but does not post site closure dates. The closure dates listed here are those holidays' calendar dates, not a DSNY closure list.",
+   "source": "ny_dsny_holidays"
+  },
+  {
+   "topic": "Community Recycling Event dates",
+   "detail": "Two Brooklyn events are posted: Jan 9, 2027 (Gerritsen Beach) and Feb 6, 2027 (Crown Heights). Both are 10 AM to 2 PM and take e-waste and textiles only.",
+   "source": "ny_dsny_events"
+  },
+  {
+   "topic": "E-waste ban",
+   "detail": "Computers, TVs and other covered electronics may not be put in the trash or recycling in New York State.",
+   "source": "ny_dsny_electronics"
+  },
+  {
+   "topic": "Paint",
+   "detail": "PaintCare runs the state paint program with many store drop-offs. Use its New York locator and call first; most take up to 5 gallons.",
+   "source": "ny_dsny_hhp"
+  },
+  {
+   "topic": "Residency proof",
+   "detail": "DSNY sites and events are for NYC residents only and may ask for proof of residency.",
+   "source": "ny_dsny_special_waste"
+  }
+ ],
+ "contact": {
+  "name": "NYC Department of Sanitation (via 311)",
+  "phone": "311",
+  "url": "https://www.nyc.gov/site/dsny/collection/get-rid-of.page"
+ },
+ "directory": {
+  "title": "DSNY Get Rid Of ... (item-by-item disposal guide)",
+  "url": "https://www.nyc.gov/site/dsny/collection/get-rid-of.page",
+  "agency": "NYC Department of Sanitation"
+ },
+ "unverified": "The Greenpoint site's ZIP code is not printed on the DSNY pages, so the address has no ZIP. DSNY does not publish site closure dates; listed closures are the recognized holidays' calendar dates. The Community Recycling Event dates have no year printed on the DSNY page (read as 2027 because they follow 2026). The event detail pages (lesecologycenter.org) refused access (blocked) and were not read. Kings County is covered by DSNY, so no separate county authority exists. PaintCare's drop-off locator is an interactive map; no store was checked.",
+ "layer_only": true
+}

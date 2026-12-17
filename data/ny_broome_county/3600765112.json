@@ -1,0 +1,759 @@
+{
+  "region": "Sanford, Broome County, NY",
+  "town": {
+    "name": "Sanford",
+    "county": "Broome County, NY",
+    "geoid": "3600765112",
+    "area": true
+  },
+  "fallback_contact": "Check https://broomecountyny.gov/solidwaste, call Broome County Division of Solid Waste (landfill office) at 607-778-2250.",
+  "sources": {
+    "ny_broome_hhw2027": {
+      "title": "Broome County Household Hazardous Waste 2027 Free Drop Off Days (flyer, with electronics and paint outlets on back)",
+      "url": "https://www.broomecountyny.gov/sites/default/files/dept/solidwaste/HHW%202027/HHW%20Schedule%202027.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "ny_broome_hhw2026": {
+      "title": "Broome County Household Hazardous Waste 2026 Free Drop Off Days (flyer)",
+      "url": "https://www.broomecountyny.gov/sites/default/files/dept/solidwaste/HHW%202026/HHW%20Schedule%202026.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "ny_broome_hazwaste": {
+      "title": "Broome County Household Hazardous Waste (HHW) Facility",
+      "url": "https://broomecountyny.gov/solidwaste/hazwaste",
+      "last_checked": "2026-12-15"
+    },
+    "ny_broome_participation": {
+      "title": "Broome County HHW participation page",
+      "url": "https://broomecountyny.gov/solidwaste/hazwaste/participation",
+      "last_checked": "2026-12-15"
+    },
+    "ny_broome_electronics": {
+      "title": "Broome County Electronics Recycling",
+      "url": "https://broomecountyny.gov/solidwaste/electronics",
+      "last_checked": "2026-12-15"
+    },
+    "ny_broome_landfill_guide": {
+      "title": "Broome County Landfill Informational Guide (tipping fees, batteries, auto fluids, recyclables)",
+      "url": "http://broomecountyny.gov/wp-content/uploads/dept/solidwaste/Landfill%20Guide-Updated%200523.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "ny_dec_ewaste": {
+      "title": "Electronic Waste Recycling - NYSDEC",
+      "url": "https://dec.ny.gov/environmental-protection/recycling-composting/electronic-waste-recycling",
+      "last_checked": "2026-12-15"
+    },
+    "ny_dec_rb": {
+      "title": "Rechargeable Battery Recycling - NYSDEC",
+      "url": "https://dec.ny.gov/environmental-protection/recycling-composting/rechargeable-battery-recycling",
+      "last_checked": "2026-12-15"
+    },
+    "ny_dec_rrr": {
+      "title": "Reduce, Reuse, Recycle & Compost - NYSDEC",
+      "url": "https://dec.ny.gov/get-involved/living-green/reduce-reuse-recycle-compost",
+      "last_checked": "2026-12-15"
+    },
+    "ny_dec_film": {
+      "title": "Plastic Bag and Film Plastic Recycling - NYSDEC",
+      "url": "https://dec.ny.gov/environmental-protection/recycling-composting/nys-plastics-reduction-laws/plastic-bag-and-film-plastic-recycling",
+      "last_checked": "2026-12-15"
+    },
+    "ny_paintcare": {
+      "title": "PaintCare New York drop-off sites",
+      "url": "https://www.paintcare.org/states/new-york/",
+      "last_checked": "2026-12-15"
+    },
+    "ny_dec_lrc": {
+      "title": "Local Recycling Coordinator and DEC Recycling Contacts - NYSDEC",
+      "url": "https://dec.ny.gov/environmental-protection/recycling-composting/recycling-resources/local-recycling-coordinator-dec-contacts",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "Site blocked",
+      "detail": "gobroomecounty.com returned a Cloudflare block (403) and several broomecountyny.gov pages did too. Facts come from the county PDFs, the landfill guide, and county pages read through the page-summary tool.",
+      "source": "ny_broome_hazwaste"
+    },
+    {
+      "topic": "Old landfill guide",
+      "detail": "Battery, auto fluid, yard waste and recycling details come from a landfill guide revised 05/23. Fees and policies may have changed.",
+      "source": "ny_broome_landfill_guide"
+    },
+    {
+      "topic": "HHW needs proof of residency",
+      "detail": "Free hazardous waste days are for Broome County households only. Proof of residency is required. Tioga County residents may come April through November on set days.",
+      "source": "ny_broome_participation"
+    },
+    {
+      "topic": "2027 dates posted",
+      "detail": "The county has posted 2027 free HHW drop-off days. No more 2026 dates remain after December 12.",
+      "source": "ny_broome_hhw2027"
+    },
+    {
+      "topic": "Summer electronics events",
+      "detail": "The county says it holds offsite electronics collections in June, July and August, but no dates are posted.",
+      "source": "ny_broome_electronics"
+    },
+    {
+      "topic": "Holiday closures",
+      "detail": "The landfill is closed on major holidays. The county does not list the dates.",
+      "source": "ny_broome_landfill_guide"
+    },
+    {
+      "topic": "E-bike batteries",
+      "detail": "DEC says more places to return e-bike and e-scooter batteries, possibly including HHW facilities, are expected by the end of 2026.",
+      "source": "ny_dec_rb"
+    },
+    {
+      "topic": "Old landfill guide hours",
+      "detail": "The landfill hours match the 2027 flyer for electronics, but battery and auto fluid policies come only from the 05/23 guide.",
+      "source": "ny_broome_landfill_guide"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Broome County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "ny_broome_hhw2027"
+    }
+  ],
+  "facilities": {
+    "ny_broome_landfill": {
+      "name": "Broome County Landfill (electronics, batteries, auto fluids, yard waste, recyclables)",
+      "address": "286 Knapp Road, Binghamton, NY 13905",
+      "where": "Scale house and drop-off areas at the county landfill",
+      "regular_hours": {
+        "Mon": [
+          [
+            "07:00",
+            "14:45"
+          ]
+        ],
+        "Tue": [
+          [
+            "07:00",
+            "14:45"
+          ]
+        ],
+        "Wed": [
+          [
+            "07:00",
+            "14:45"
+          ]
+        ],
+        "Thu": [
+          [
+            "07:00",
+            "14:45"
+          ]
+        ],
+        "Fri": [
+          [
+            "07:00",
+            "14:45"
+          ]
+        ],
+        "Sat": [
+          [
+            "07:00",
+            "11:45"
+          ]
+        ]
+      },
+      "phone": "607-763-4460",
+      "sources": [
+        "ny_broome_hhw2027",
+        "ny_broome_landfill_guide",
+        "ny_broome_electronics"
+      ],
+      "schedule_notes": [
+        "Closed Sundays and major holidays (the county does not list the dates).",
+        "Landfill office phone is 607-778-2250.",
+        "The 2027 flyer lists Mon-Fri 7am-2:45pm and Sat 7am-11:45am for electronics."
+      ],
+      "closures": [],
+      "closures_checked": false,
+      "eligibility_known": true,
+      "eligibility": [
+        "Broome County residents only for free electronics drop-off. Bring proof of residency.",
+        "Electronics limit: up to 3 monitors and up to 3 televisions.",
+        "Auto fluids: up to 5 gallons per person per day.",
+        "Leaves and yard waste are charged by weight ($20/ton, $5 minimum) in the 05/23 guide."
+      ],
+      "prep": [
+        "Remove batteries from products if you can.",
+        "Do not mix oil with other fluids."
+      ]
+    },
+    "ny_broome_hhw": {
+      "name": "Broome County Household Hazardous Waste Facility",
+      "address": "286 Knapp Road, Binghamton, NY 13905",
+      "where": "HHW building at the Broome County Landfill",
+      "regular_hours": {},
+      "phone": "607-778-2250",
+      "sources": [
+        "ny_broome_hhw2027",
+        "ny_broome_hazwaste",
+        "ny_broome_participation"
+      ],
+      "schedule_notes": [
+        "2027 free drop-off days are Wednesdays and Saturdays, 7:30-11:30am (dates listed).",
+        "On other days Broome County residents pay a $5 fee for household hazardous waste; the county posts no hours for those days, so call first.",
+        "The county did not list holiday closure dates.",
+        "The county HHW page prints ZIP 13902 for the landfill; the landfill guide and electronics page print 13905. Use 286 Knapp Road, Binghamton."
+      ],
+      "closures": [],
+      "closures_checked": false,
+      "eligibility_known": true,
+      "eligibility": [
+        "Household waste from Broome County residents only. Proof of residency is required.",
+        "Tioga County residents may use designated days April through November only.",
+        "Businesses, schools, churches and nonprofits are not accepted in the household program; businesses call 607-763-4305."
+      ],
+      "prep": [
+        "Keep products in original labeled containers.",
+        "Do not mix chemicals."
+      ],
+      "event_dates": {
+        "2027-01-06": [
+          [
+            "07:30",
+            "11:30"
+          ]
+        ],
+        "2027-01-23": [
+          [
+            "07:30",
+            "11:30"
+          ]
+        ],
+        "2027-02-03": [
+          [
+            "07:30",
+            "11:30"
+          ]
+        ],
+        "2027-02-20": [
+          [
+            "07:30",
+            "11:30"
+          ]
+        ],
+        "2027-03-03": [
+          [
+            "07:30",
+            "11:30"
+          ]
+        ],
+        "2027-03-06": [
+          [
+            "07:30",
+            "11:30"
+          ]
+        ],
+        "2027-03-20": [
+          [
+            "07:30",
+            "11:30"
+          ]
+        ],
+        "2027-04-03": [
+          [
+            "07:30",
+            "11:30"
+          ]
+        ],
+        "2027-04-07": [
+          [
+            "07:30",
+            "11:30"
+          ]
+        ],
+        "2027-04-17": [
+          [
+            "07:30",
+            "11:30"
+          ]
+        ],
+        "2027-05-01": [
+          [
+            "07:30",
+            "11:30"
+          ]
+        ],
+        "2027-05-05": [
+          [
+            "07:30",
+            "11:30"
+          ]
+        ],
+        "2027-05-15": [
+          [
+            "07:30",
+            "11:30"
+          ]
+        ],
+        "2027-06-02": [
+          [
+            "07:30",
+            "11:30"
+          ]
+        ],
+        "2027-06-05": [
+          [
+            "07:30",
+            "11:30"
+          ]
+        ],
+        "2027-06-26": [
+          [
+            "07:30",
+            "11:30"
+          ]
+        ],
+        "2027-07-10": [
+          [
+            "07:30",
+            "11:30"
+          ]
+        ],
+        "2027-07-14": [
+          [
+            "07:30",
+            "11:30"
+          ]
+        ],
+        "2027-07-24": [
+          [
+            "07:30",
+            "11:30"
+          ]
+        ],
+        "2027-08-04": [
+          [
+            "07:30",
+            "11:30"
+          ]
+        ],
+        "2027-08-07": [
+          [
+            "07:30",
+            "11:30"
+          ]
+        ],
+        "2027-08-21": [
+          [
+            "07:30",
+            "11:30"
+          ]
+        ],
+        "2027-09-01": [
+          [
+            "07:30",
+            "11:30"
+          ]
+        ],
+        "2027-09-11": [
+          [
+            "07:30",
+            "11:30"
+          ]
+        ],
+        "2027-09-25": [
+          [
+            "07:30",
+            "11:30"
+          ]
+        ],
+        "2027-10-02": [
+          [
+            "07:30",
+            "11:30"
+          ]
+        ],
+        "2027-10-06": [
+          [
+            "07:30",
+            "11:30"
+          ]
+        ],
+        "2027-10-16": [
+          [
+            "07:30",
+            "11:30"
+          ]
+        ],
+        "2027-11-03": [
+          [
+            "07:30",
+            "11:30"
+          ]
+        ],
+        "2027-11-06": [
+          [
+            "07:30",
+            "11:30"
+          ]
+        ],
+        "2027-11-20": [
+          [
+            "07:30",
+            "11:30"
+          ]
+        ],
+        "2027-12-01": [
+          [
+            "07:30",
+            "11:30"
+          ]
+        ],
+        "2027-12-18": [
+          [
+            "07:30",
+            "11:30"
+          ]
+        ]
+      }
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "facility",
+        "facility": "ny_broome_landfill",
+        "why": "Broome County takes computers, laptops, monitors, TVs, printers and similar items free from county residents at the landfill during regular hours (limit 3 monitors and 3 TVs). The county page says batteries and large appliances are not taken as electronics. New York law bans putting covered electronics in the trash. Other outlets on the county flyer: Town of Union (Town of Union residents only), ICS Industries, Staples Vestal and Red Barn Computers.",
+        "sources": [
+          "ny_broome_electronics",
+          "ny_broome_hhw2027",
+          "ny_broome_landfill_guide",
+          "ny_dec_ewaste"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "facility",
+        "facility": "ny_broome_landfill",
+        "why": "Broome County takes computers, laptops, monitors, TVs, printers and similar items free from county residents at the landfill during regular hours (limit 3 monitors and 3 TVs). The county page says batteries and large appliances are not taken as electronics. New York law bans putting covered electronics in the trash. Other outlets on the county flyer: Town of Union (Town of Union residents only), ICS Industries, Staples Vestal and Red Barn Computers.",
+        "sources": [
+          "ny_broome_electronics",
+          "ny_broome_hhw2027",
+          "ny_broome_landfill_guide",
+          "ny_dec_ewaste"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "New York's DEC says plastic bags and other clean, dry film plastic should not go in household recycling bins. Take them to the film-plastic bin at a large grocery or retail store; you do not have to be a customer. The county pages we could read do not name a drop-off site. Call Broome County Division of Solid Waste (landfill office) at 607-778-2250.",
+        "sources": [
+          "ny_dec_film"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "facility",
+          "facility": "ny_broome_hhw",
+          "why": "Oil-based paints and thinners are accepted at the county household hazardous waste facility on free drop-off days (Wednesdays and Saturdays, 7:30-11:30am), with proof of Broome County residency. The county flyer also lists paint drop-off outlets (5 gallons per visit); ask them whether they take oil-based paint.",
+          "sources": [
+            "ny_broome_hazwaste",
+            "ny_broome_hhw2027",
+            "ny_paintcare"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "Take liquid latex paint to a PaintCare drop-off site; the county flyer lists paint outlets in Binghamton, Vestal, Johnson City and Whitney Point (5 gallons per visit). OneTrip cannot pick a store for you, so use the PaintCare locator. The county guide (05/23) says empty, dry latex cans can go in the regular garbage, but DEC says not to dry out leftover paint and trash it. Call Broome County Division of Solid Waste (landfill office) at 607-778-2250.",
+          "sources": [
+            "ny_broome_hhw2027",
+            "ny_broome_landfill_guide",
+            "ny_dec_rrr",
+            "ny_paintcare"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. Oil-based paints and thinners are accepted at the county household hazardous waste facility on free drop-off days (Wednesdays and Saturdays, 7:30-11:30am), with proof of Broome County residency. The county flyer also lists paint drop-off outlets (5 gallons per visit); ask them whether they take oil-based paint. Take liquid latex paint to a PaintCare drop-off site; the county flyer lists paint outlets in Binghamton, Vestal, Johnson City and Whitney Point (5 gallons per visit). OneTrip cannot pick a store for you, so use the PaintCare locator. The county guide (05/23) says empty, dry latex cans can go in the regular garbage, but DEC says not to dry out leftover paint and trash it. Call Broome County Division of Solid Waste (landfill office) at 607-778-2250.",
+          "sources": [
+            "ny_broome_hazwaste",
+            "ny_broome_hhw2027",
+            "ny_paintcare",
+            "ny_broome_landfill_guide",
+            "ny_dec_rrr"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "facility",
+          "facility": "ny_broome_landfill",
+          "why": "The county landfill guide (revised 05/23) says all dry-cell batteries, including single-use ones, are accepted free from county residents. New York's rechargeable battery ban does not cover common alkaline batteries.",
+          "sources": [
+            "ny_broome_landfill_guide",
+            "ny_dec_rb"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "facility",
+          "facility": "ny_broome_landfill",
+          "why": "It is illegal in New York to throw rechargeable batteries (including lithium-ion) in the trash. The county landfill takes rechargeable and button batteries free (guide revised 05/23). Stores that sell covered rechargeable batteries must also take used ones back.",
+          "sources": [
+            "ny_broome_landfill_guide",
+            "ny_dec_rb"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "facility",
+          "facility": "ny_broome_landfill",
+          "why": "It is illegal in New York to throw lead-acid batteries in the trash. The county landfill takes car and other wet-cell batteries free (guide revised 05/23), and a store that sells them will take your old one.",
+          "sources": [
+            "ny_broome_landfill_guide",
+            "ny_dec_rrr"
+          ]
+        },
+        "Not sure": {
+          "type": "facility",
+          "facility": "ny_broome_landfill",
+          "why": "The county landfill guide (revised 05/23) says all dry-cell batteries, including single-use ones, are accepted free from county residents. New York's rechargeable battery ban does not cover common alkaline batteries.",
+          "sources": [
+            "ny_broome_landfill_guide",
+            "ny_dec_rb"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "facility",
+        "facility": "ny_broome_landfill",
+        "why": "The county landfill takes motor oil, transmission fluid, brake fluid and antifreeze free, up to 5 gallons per person per day. Keep each fluid separate. The guide also says any auto service center takes motor oil.",
+        "sources": [
+          "ny_broome_landfill_guide"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "facility",
+        "facility": "ny_broome_hhw",
+        "why": "The county household hazardous waste facility takes solvents, cleaners, fertilizer, pesticides and pool chemicals from Broome County residents on free drop-off days (7:30-11:30am). Bring proof of residency.",
+        "sources": [
+          "ny_broome_hazwaste",
+          "ny_broome_landfill_guide",
+          "ny_broome_hhw2027"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "No official Broome County or New York page we could read says where to take used clothing or textiles. Call the county Division of Solid Waste at 607-778-2250. Call Broome County Division of Solid Waste (landfill office) at 607-778-2250.",
+        "sources": [
+          "ny_broome_landfill_guide"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "facility",
+        "facility": "ny_broome_landfill",
+        "why": "The county landfill takes leaves, grass clippings and brush under 8 inches thick for $20 per ton ($5 minimum), according to its guide revised 05/23. Call 607-778-2250 to confirm the fee is current.",
+        "sources": [
+          "ny_broome_landfill_guide"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "ny_broome_landfill_guide"
+        ],
+        "why": "OneTrip couldn't confirm Sanford's curbside pickup for paper and cardboard. Call Broome County Division of Solid Waste (landfill office) at 607-778-2250."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "No official page we could read says how to handle empty aerosol cans. Call the county Division of Solid Waste at 607-778-2250. Call Broome County Division of Solid Waste (landfill office) at 607-778-2250.",
+          "sources": [
+            "ny_broome_hazwaste"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "The county lists oil-based paints and general household hazardous waste, but no page says aerosol spray paint is accepted. Call 607-778-2250 before you go. Call Broome County Division of Solid Waste (landfill office) at 607-778-2250.",
+          "sources": [
+            "ny_broome_hazwaste"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "The county does not list aerosol products by name. Call 607-778-2250 to ask whether the household hazardous waste facility takes them. Call Broome County Division of Solid Waste (landfill office) at 607-778-2250.",
+          "sources": [
+            "ny_broome_hazwaste"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. The county lists oil-based paints and general household hazardous waste, but no page says aerosol spray paint is accepted. Call 607-778-2250 before you go. The county does not list aerosol products by name. Call 607-778-2250 to ask whether the household hazardous waste facility takes them. Call Broome County Division of Solid Waste (landfill office) at 607-778-2250.",
+          "sources": [
+            "ny_broome_hazwaste"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Sanford's policy for bottles and cans, so it won't guess. Call Broome County Division of Solid Waste (landfill office) at 607-778-2250.",
+        "sources": [
+          "ny_dec_lrc"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Sanford's policy for fluorescent tubes, so it won't guess. Call Broome County Division of Solid Waste (landfill office) at 607-778-2250.",
+          "sources": [
+            "ny_dec_lrc"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Sanford's policy for CFLs, so it won't guess. Call Broome County Division of Solid Waste (landfill office) at 607-778-2250.",
+          "sources": [
+            "ny_dec_lrc"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Sanford's policy for LED and older-style bulbs, so it won't guess. Call Broome County Division of Solid Waste (landfill office) at 607-778-2250.",
+          "sources": [
+            "ny_dec_lrc"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Broome County Division of Solid Waste (landfill office) at 607-778-2250.",
+          "sources": [
+            "ny_dec_lrc"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Sanford's policy for car tires, so it won't guess. Call Broome County Division of Solid Waste (landfill office) at 607-778-2250.",
+        "sources": [
+          "ny_dec_lrc"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Sanford's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Broome County Division of Solid Waste (landfill office) at 607-778-2250.",
+          "sources": [
+            "ny_dec_lrc"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Sanford's policy for large appliances, so it won't guess. Call Broome County Division of Solid Waste (landfill office) at 607-778-2250.",
+          "sources": [
+            "ny_dec_lrc"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Sanford's policy for scrap metal, so it won't guess. Call Broome County Division of Solid Waste (landfill office) at 607-778-2250.",
+          "sources": [
+            "ny_dec_lrc"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Broome County Division of Solid Waste (landfill office) at 607-778-2250.",
+          "sources": [
+            "ny_dec_lrc"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Sanford's policy for propane tanks, so it won't guess. Call Broome County Division of Solid Waste (landfill office) at 607-778-2250.",
+          "sources": [
+            "ny_dec_lrc"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Sanford sends these, so it won't guess. Never put one in the trash or recycling. Call Broome County Division of Solid Waste (landfill office) at 607-778-2250.",
+          "sources": [
+            "ny_broome_hhw2027"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Broome County Division of Solid Waste (landfill office) at 607-778-2250.",
+          "sources": [
+            "ny_dec_lrc"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "ny_broome_hhw2027"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

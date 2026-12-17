@@ -1,0 +1,551 @@
+{
+  "region": "Cuckoo district, Louisa County, VA",
+  "town": {
+    "name": "Cuckoo district",
+    "county": "Louisa County, VA",
+    "geoid": "5110991040",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.louisacounty.gov/219/Solid-Waste-Recycling, call Louisa County Sanitary Landfill at 540-894-5390.",
+  "sources": {
+    "va_louisa_swr": {
+      "title": "Louisa County Solid Waste & Recycling overview",
+      "url": "https://www.louisacounty.gov/219/Solid-Waste-Recycling",
+      "last_checked": "2026-12-15"
+    },
+    "va_louisa_rc": {
+      "title": "Louisa County Refuse & Recycling Centers (hours, locations)",
+      "url": "https://www.louisacounty.gov/220/Refuse-Recycling-Centers",
+      "last_checked": "2026-12-15"
+    },
+    "va_louisa_accept": {
+      "title": "Louisa County Acceptable & Not Acceptable Items",
+      "url": "https://www.louisacounty.gov/222/Acceptable-Not-Acceptable-Items",
+      "last_checked": "2026-12-15"
+    },
+    "va_louisa_rules": {
+      "title": "Louisa County Refuse & Recycling Site Rules",
+      "url": "https://www.louisacounty.gov/2959/Refuse-Recycling-Site-Rules",
+      "last_checked": "2026-12-15"
+    },
+    "va_louisa_hhw": {
+      "title": "Louisa County Special Waste Programs (Household Hazardous Waste Day)",
+      "url": "https://www.louisacounty.gov/232/Special-Waste-Programs",
+      "last_checked": "2026-12-15"
+    },
+    "va_louisa_faq": {
+      "title": "Louisa County Solid Waste & Recycling FAQs",
+      "url": "https://www.louisacounty.gov/3079/Solid-Waste-Recycling-FAQs",
+      "last_checked": "2026-12-15"
+    },
+    "va_louisa_landfill": {
+      "title": "Louisa County Sanitary Landfill (hours, accepted items, fees)",
+      "url": "https://www.louisacounty.gov/224/Louisa-County-Sanitary-Landfill",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No Household Hazardous Waste Day date posted",
+      "detail": "Held twice a year (the county pages say spring or April, and fall or October) at the landfill. Dates and hours are posted on the county calendar. No 2027 date was found. Residents only, with proof of residency.",
+      "source": "va_louisa_hhw"
+    },
+    {
+      "topic": "Residents only",
+      "detail": "Convenience centers and Household Hazardous Waste Day are for Louisa County residents; proof of residency may be requested. Commercial vehicles are not allowed.",
+      "source": "va_louisa_rules"
+    },
+    {
+      "topic": "Virginia DEQ blocked",
+      "detail": "The Virginia DEQ site returned 403, so state policies for electronics, paint and batteries were not checked.",
+      "source": "va_louisa_swr"
+    },
+    {
+      "topic": "Landfill address",
+      "detail": "One county page prints 805 Moorfield Road; the others say 807 Moorefield Road.",
+      "source": "va_louisa_landfill"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Louisa County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "va_louisa_swr"
+    }
+  ],
+  "facilities": {
+    "va_louisa_cc_landfill": {
+      "name": "Convenience Center at Landfill (bins outside gate)",
+      "address": "807 Moorefield Road, Mineral, VA 23117",
+      "where": "Bins outside the gate of the Louisa County Sanitary Landfill.",
+      "regular_hours": {
+        "Mon": [
+          [
+            "08:00",
+            "18:00"
+          ]
+        ],
+        "Tue": [
+          [
+            "08:00",
+            "18:00"
+          ]
+        ],
+        "Wed": [
+          [
+            "08:00",
+            "18:00"
+          ]
+        ],
+        "Thu": [
+          [
+            "08:00",
+            "18:00"
+          ]
+        ],
+        "Fri": [
+          [
+            "08:00",
+            "18:00"
+          ]
+        ],
+        "Sat": [
+          [
+            "08:00",
+            "18:00"
+          ]
+        ],
+        "Sun": [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ]
+      },
+      "phone": "540-894-5390",
+      "sources": [
+        "va_louisa_rc",
+        "va_louisa_landfill",
+        "va_louisa_rules"
+      ],
+      "schedule_notes": [
+        "Closed Memorial Day, July 4, Labor Day, Thanksgiving Day, Christmas Day, New Year's Day and on weather-related county closures.",
+        "Closes at 1:00 PM on Thanksgiving Eve, Christmas Eve and New Year's Eve.",
+        "The county has eight other refuse and recycling sites with the same hours: Bells Crossroads, Buckner, Green Springs, Holly Grove, Pendleton, School Bus Road, Trevilians and Wares Crossroads, plus Yanceyville. Their street addresses were not confirmed here.",
+        "One county page prints the landfill address as 805 Moorfield Road; the other pages say 807 Moorefield Road."
+      ],
+      "closures": [
+        "2026-12-25",
+        "2027-01-01",
+        "2027-05-31",
+        "2027-07-04",
+        "2027-09-06"
+      ],
+      "closures_checked": true,
+      "eligibility_known": true,
+      "eligibility": [
+        "Louisa County residents only. Proof of residency may be requested (for example a driver's license or an electric bill).",
+        "Household waste only. Vehicles with a company name on the door count as commercial and are not allowed."
+      ],
+      "prep": [
+        "Flatten cardboard before putting it in the cardboard bin.",
+        "Put bagged household trash only; no loose trash, metal or construction debris.",
+        "Empty used motor oil into the oil tank. No cooking oil, antifreeze, gasoline or contaminated oil."
+      ]
+    },
+    "va_louisa_landfill": {
+      "name": "Louisa County Sanitary Landfill (main landfill)",
+      "address": "807 Moorefield Road, Mineral, VA 23117",
+      "where": "Main landfill scale house. Check in with the scale-house attendant.",
+      "regular_hours": {
+        "Mon": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "Tue": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "Wed": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "Thu": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "Fri": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "Sat": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ]
+      },
+      "phone": "540-894-5390",
+      "sources": [
+        "va_louisa_landfill",
+        "va_louisa_faq"
+      ],
+      "schedule_notes": [
+        "Arrive by 3:45 PM.",
+        "Closed Sunday, Memorial Day, July 4, Labor Day, Thanksgiving Day, Christmas Day, New Year's Day and on weather-related closures.",
+        "Closes at 1:00 PM on Thanksgiving Eve, Christmas Eve and New Year's Eve."
+      ],
+      "closures": [
+        "2026-12-25",
+        "2027-01-01",
+        "2027-05-31",
+        "2027-07-04",
+        "2027-09-06"
+      ],
+      "closures_checked": true,
+      "eligibility_known": true,
+      "eligibility": [
+        "Waste must come from inside Louisa County. The attendant may ask you to certify this.",
+        "Residents: 500 lbs of household waste and 1,000 lbs of yard brush free per day."
+      ],
+      "prep": [
+        "Wet paint cans are charged; fully dry cans are free (county FAQ)."
+      ]
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "The refuse and recycling sites do not take electronics. The county takes computers, printers, TVs and cell phones at Household Hazardous Waste Day, held twice a year. No date is posted yet. Call 540-894-5390. Call Louisa County Sanitary Landfill at 540-894-5390.",
+        "sources": [
+          "va_louisa_accept",
+          "va_louisa_hhw"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "The refuse and recycling sites do not take electronics. The county takes computers, printers, TVs and cell phones at Household Hazardous Waste Day, held twice a year. No date is posted yet. Call 540-894-5390. Call Louisa County Sanitary Landfill at 540-894-5390.",
+        "sources": [
+          "va_louisa_accept",
+          "va_louisa_hhw"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The county says plastic bags may not go in the comingle recycling bin. It does not say where to take them. Call 540-894-5390. Call Louisa County Sanitary Landfill at 540-894-5390.",
+        "sources": [
+          "va_louisa_rules"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "The county takes oil-based paint at Household Hazardous Waste Day, twice a year (spring and fall). No date is posted yet. Paint is not accepted at the refuse sites. Call 540-894-5390. Call Louisa County Sanitary Landfill at 540-894-5390.",
+          "sources": [
+            "va_louisa_hhw",
+            "va_louisa_accept"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "Completely dry paint cans are free at the landfill. Cans with wet paint are charged there. Latex paint is also taken at Household Hazardous Waste Day (no date posted yet). Call 540-894-5390 first. Call Louisa County Sanitary Landfill at 540-894-5390.",
+          "sources": [
+            "va_louisa_faq",
+            "va_louisa_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. The county takes oil-based paint at Household Hazardous Waste Day, twice a year (spring and fall). No date is posted yet. Paint is not accepted at the refuse sites. Call 540-894-5390. Completely dry paint cans are free at the landfill. Cans with wet paint are charged there. Latex paint is also taken at Household Hazardous Waste Day (no date posted yet). Call 540-894-5390 first. Call Louisa County Sanitary Landfill at 540-894-5390.",
+          "sources": [
+            "va_louisa_hhw",
+            "va_louisa_accept",
+            "va_louisa_faq"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "The county lists batteries for Household Hazardous Waste Day (spring and fall, no date posted yet) and as a landfill-only item. It does not say which types. Call 540-894-5390. Call Louisa County Sanitary Landfill at 540-894-5390.",
+          "sources": [
+            "va_louisa_hhw",
+            "va_louisa_accept"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "The county lists batteries for Household Hazardous Waste Day (spring and fall, no date posted yet) and as a landfill-only item. It does not say which types. Call 540-894-5390. Call Louisa County Sanitary Landfill at 540-894-5390.",
+          "sources": [
+            "va_louisa_hhw",
+            "va_louisa_accept"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "The county lists batteries as a landfill-only item but does not name car batteries. Call the landfill at 540-894-5390 to confirm before you go. Call Louisa County Sanitary Landfill at 540-894-5390.",
+          "sources": [
+            "va_louisa_accept",
+            "va_louisa_landfill"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. The county lists batteries for Household Hazardous Waste Day (spring and fall, no date posted yet) and as a landfill-only item. It does not say which types. Call 540-894-5390. The county lists batteries as a landfill-only item but does not name car batteries. Call the landfill at 540-894-5390 to confirm before you go. Call Louisa County Sanitary Landfill at 540-894-5390.",
+          "sources": [
+            "va_louisa_hhw",
+            "va_louisa_accept",
+            "va_louisa_landfill"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "facility",
+        "facility": "va_louisa_cc_landfill",
+        "why": "The county takes used motor oil, gear lube, hydraulic fluid and transmission fluid at the convenience center by the landfill gate. The refuse sites also have used oil tanks. No cooking oil, antifreeze or gasoline.",
+        "sources": [
+          "va_louisa_landfill",
+          "va_louisa_accept"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "The refuse sites do not take chemicals. The county takes them at Household Hazardous Waste Day, twice a year. No date is posted yet. Residents only, with proof of residency. Call Louisa County Sanitary Landfill at 540-894-5390.",
+        "sources": [
+          "va_louisa_hhw",
+          "va_louisa_accept"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "Not confirmed from an official source. Call Louisa County Sanitary Landfill at 540-894-5390 to ask where to take this. Call Louisa County Sanitary Landfill at 540-894-5390.",
+        "sources": [
+          "va_louisa_swr"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "facility",
+        "facility": "va_louisa_landfill",
+        "why": "Yard waste is not accepted at the refuse and recycling sites. The main landfill takes brush and mulch, with 1,000 lbs of residential brush free per day.",
+        "sources": [
+          "va_louisa_accept",
+          "va_louisa_landfill"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "va_louisa_accept",
+          "va_louisa_rc"
+        ],
+        "why": "OneTrip couldn't confirm Cuckoo district's curbside pickup for paper and cardboard. Call Louisa County Sanitary Landfill at 540-894-5390."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "Not confirmed from an official source. Call Louisa County Sanitary Landfill at 540-894-5390 to ask where to take this. Call Louisa County Sanitary Landfill at 540-894-5390.",
+          "sources": [
+            "va_louisa_swr"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "The county lists aerosol cans for Household Hazardous Waste Day, twice a year. No date is posted yet. Call 540-894-5390. Call Louisa County Sanitary Landfill at 540-894-5390.",
+          "sources": [
+            "va_louisa_hhw"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "The county lists aerosol cans for Household Hazardous Waste Day, twice a year. No date is posted yet. Call 540-894-5390. Call Louisa County Sanitary Landfill at 540-894-5390.",
+          "sources": [
+            "va_louisa_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. The county lists aerosol cans for Household Hazardous Waste Day, twice a year. No date is posted yet. Call 540-894-5390. Call Louisa County Sanitary Landfill at 540-894-5390.",
+          "sources": [
+            "va_louisa_hhw"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Cuckoo district's policy for bottles and cans, so it won't guess. Call Louisa County Sanitary Landfill at 540-894-5390.",
+        "sources": [
+          "va_louisa_swr"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Cuckoo district's policy for fluorescent tubes, so it won't guess. Call Louisa County Sanitary Landfill at 540-894-5390.",
+          "sources": [
+            "va_louisa_swr"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Cuckoo district's policy for CFLs, so it won't guess. Call Louisa County Sanitary Landfill at 540-894-5390.",
+          "sources": [
+            "va_louisa_swr"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Cuckoo district's policy for LED and older-style bulbs, so it won't guess. Call Louisa County Sanitary Landfill at 540-894-5390.",
+          "sources": [
+            "va_louisa_swr"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Louisa County Sanitary Landfill at 540-894-5390.",
+          "sources": [
+            "va_louisa_swr"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Cuckoo district's policy for car tires, so it won't guess. Call Louisa County Sanitary Landfill at 540-894-5390.",
+        "sources": [
+          "va_louisa_swr"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Cuckoo district's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Louisa County Sanitary Landfill at 540-894-5390.",
+          "sources": [
+            "va_louisa_swr"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Cuckoo district's policy for large appliances, so it won't guess. Call Louisa County Sanitary Landfill at 540-894-5390.",
+          "sources": [
+            "va_louisa_swr"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Cuckoo district's policy for scrap metal, so it won't guess. Call Louisa County Sanitary Landfill at 540-894-5390.",
+          "sources": [
+            "va_louisa_swr"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Louisa County Sanitary Landfill at 540-894-5390.",
+          "sources": [
+            "va_louisa_swr"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Cuckoo district's policy for propane tanks, so it won't guess. Call Louisa County Sanitary Landfill at 540-894-5390.",
+          "sources": [
+            "va_louisa_swr"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Cuckoo district sends these, so it won't guess. Never put one in the trash or recycling. Call Louisa County Sanitary Landfill at 540-894-5390.",
+          "sources": [
+            "va_louisa_swr"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Louisa County Sanitary Landfill at 540-894-5390.",
+          "sources": [
+            "va_louisa_swr"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "va_louisa_swr"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

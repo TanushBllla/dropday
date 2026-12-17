@@ -22,14 +22,14 @@ class SearchTests(unittest.TestCase):
 
     def test_repeated_town_names_ask_for_the_county(self):
         for name in ["Lawrence Township", "Ocean Township"]:
-            result = pl.search(name)
+            result = pl.search(f"{name}, NJ")
             self.assertEqual(result["status"], "ambiguous", name)
             counties = {pl.TOWNS[g]["county"] for g in result["candidates"]}
             self.assertEqual(len(counties), 2, name)
 
     def test_names_match_without_the_town_type(self):
         self.assertEqual(pl.search("old bridge")["candidates"], [OLD_BRIDGE])
-        self.assertEqual(pl.search("Chesterfield Twp")["candidates"], [CHESTERFIELD])
+        self.assertEqual(pl.search("Chesterfield Twp, NJ")["candidates"], [CHESTERFIELD])
 
     def test_no_match_and_empty(self):
         self.assertEqual(pl.search("Hogwarts")["status"], "none")
@@ -44,7 +44,7 @@ class DirectoryTests(unittest.TestCase):
         for name, info in counties.items():
             self.assertTrue(info["recycle_coach_url"].startswith("https://dep.nj.gov/dshw/rhwm/recycle-coach/"), name)
             self.assertTrue(info["coordinator_agency"], name)
-        self.assertEqual({row["county"] for row in pl.TOWNS.values()}, set(counties))
+        self.assertEqual({row["county"] for row in pl.TOWNS.values() if row["state"] == "NJ"}, set(counties))
 
     def test_verified_towns_have_rules_files(self):
         for geoid, name in pl.STATEWIDE["verified_towns"].items():

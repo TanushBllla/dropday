@@ -1,0 +1,433 @@
+{
+  "region": "Craig City district, Craig County, VA",
+  "town": {
+    "name": "Craig City district",
+    "county": "Craig County, VA",
+    "geoid": "5104591024",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.craigcountyva.gov/180/Solid-Waste-Transfer-Station, call Craig County Administration (transfer stations) at 540-864-5010.",
+  "sources": {
+    "va_craig_ts": {
+      "title": "Solid Waste Transfer Station | Craig County, VA",
+      "url": "https://www.craigcountyva.gov/180/Solid-Waste-Transfer-Station",
+      "last_checked": "2026-12-15"
+    },
+    "va_craig_home": {
+      "title": "Craig County, VA home page calendar (Dec 24 and Dec 25 closures)",
+      "url": "https://www.craigcountyva.gov/",
+      "last_checked": "2026-12-15"
+    },
+    "va_vdacs_pest": {
+      "title": "Pesticide Collection Program | VDACS",
+      "url": "https://www.vdacs.virginia.gov/pesticide-collection.shtml",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "State pages blocked",
+      "detail": "The Virginia DEQ website refused our requests (403), so state policies on electronics, paint, batteries and used oil are not stated here. Marked verify rather than guessed.",
+      "source": "va_craig_ts"
+    },
+    {
+      "topic": "No hazardous waste day found",
+      "detail": "No Craig County household hazardous waste or electronics event was found for 2026 or 2027. The county page says hazardous waste and used oil are not accepted.",
+      "source": "va_craig_ts"
+    },
+    {
+      "topic": "Pesticides",
+      "detail": "VDACS pesticide collection for the Northwest region opens in early 2027. Dates are not posted yet.",
+      "source": "va_vdacs_pest"
+    },
+    {
+      "topic": "Holiday closures",
+      "detail": "The county calendar shows the transfer stations closed Dec 24 and Dec 25, 2026. 2027 holiday dates are not listed, so Jan 1 2027 is from the named holiday.",
+      "source": "va_craig_home"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Craig County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "va_craig_ts"
+    }
+  ],
+  "facilities": {
+    "va_craig_main_station": {
+      "name": "Craig County Transfer Station (main station)",
+      "address": "196 Landfill Road, New Castle, VA 24127",
+      "where": "196 Landfill Road. Recycling is only here.",
+      "regular_hours": {
+        "Mon": [
+          [
+            "08:00",
+            "17:30"
+          ]
+        ],
+        "Tue": [
+          [
+            "08:00",
+            "17:30"
+          ]
+        ],
+        "Wed": [
+          [
+            "08:00",
+            "17:30"
+          ]
+        ],
+        "Thu": [
+          [
+            "08:00",
+            "17:30"
+          ]
+        ],
+        "Fri": [
+          [
+            "08:00",
+            "18:00"
+          ]
+        ],
+        "Sat": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ]
+      },
+      "phone": "540-864-7105",
+      "sources": [
+        "va_craig_ts"
+      ],
+      "schedule_notes": [
+        "Closed Sunday.",
+        "Closed major holidays: New Year's Day, Memorial Day, Fourth of July, Labor Day, Thanksgiving Day, Christmas Eve Day, Christmas Day.",
+        "Closed if the courthouse and county offices close for bad weather."
+      ],
+      "closures": [
+        "2026-12-24",
+        "2026-12-25",
+        "2027-01-01"
+      ],
+      "closures_checked": false,
+      "eligibility_known": true,
+      "eligibility": [
+        "Craig County residents and property owners only."
+      ],
+      "prep": [
+        "Ask the attendant about white goods and tires. Fees apply to tires."
+      ]
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "Craig County's transfer station page does not list this item. Call the county at 540-864-5010 or the main station at 540-864-7105 to ask before you bring it. The Virginia DEQ pages could not be read (the site blocked us), so no state rule is stated here. Call Craig County Administration (transfer stations) at 540-864-5010.",
+        "sources": [
+          "va_craig_ts"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "Craig County's transfer station page does not list this item. Call the county at 540-864-5010 or the main station at 540-864-7105 to ask before you bring it. The Virginia DEQ pages could not be read (the site blocked us), so no state rule is stated here. Call Craig County Administration (transfer stations) at 540-864-5010.",
+        "sources": [
+          "va_craig_ts"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "Craig County's transfer station page does not list this item. Ask the transfer station about plastic bags. Call Craig County Administration (transfer stations) at 540-864-5010.",
+        "sources": [
+          "va_craig_ts"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "The county page says hazardous waste is not accepted at the transfer stations and lists no paint program. Call the county at 540-864-5010 for options. Call Craig County Administration (transfer stations) at 540-864-5010.",
+          "sources": [
+            "va_craig_ts"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "Craig County's transfer station page does not list this item. The state's rule on drying latex paint could not be read. Call 540-864-7105 before you put it in the trash. Call Craig County Administration (transfer stations) at 540-864-5010.",
+          "sources": [
+            "va_craig_ts"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. The county page says hazardous waste is not accepted at the transfer stations and lists no paint program. Call the county at 540-864-5010 for options. Craig County's transfer station page does not list this item. The state's rule on drying latex paint could not be read. Call 540-864-7105 before you put it in the trash. Call Craig County Administration (transfer stations) at 540-864-5010.",
+          "sources": [
+            "va_craig_ts"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "Craig County's transfer station page does not list this item. The state's rule on alkaline batteries could not be read. Ask the transfer station. Call Craig County Administration (transfer stations) at 540-864-5010.",
+          "sources": [
+            "va_craig_ts"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "Craig County's transfer station page does not list this item. Do not put these in household trash until you have asked. Call 540-864-7105. Call Craig County Administration (transfer stations) at 540-864-5010.",
+          "sources": [
+            "va_craig_ts"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "facility",
+          "facility": "va_craig_main_station",
+          "why": "The county lists auto batteries as accepted for recycling at the main station, 196 Landfill Rd. The satellite station takes household trash only. Craig County residents and property owners only.",
+          "sources": [
+            "va_craig_ts"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. Craig County's transfer station page does not list this item. The state's rule on alkaline batteries could not be read. Ask the transfer station. Craig County's transfer station page does not list this item. Do not put these in household trash until you have asked. Call 540-864-7105. The county lists auto batteries as accepted for recycling at the main station, 196 Landfill Rd. The satellite station takes household trash only. Craig County residents and property owners only. Call Craig County Administration (transfer stations) at 540-864-5010.",
+          "sources": [
+            "va_craig_ts"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "The county page says used oil and used antifreeze are not accepted at the transfer stations. Call 540-864-5010 to ask where to take them. Call Craig County Administration (transfer stations) at 540-864-5010.",
+        "sources": [
+          "va_craig_ts"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "The county page says hazardous waste is not accepted at the transfer stations. No Craig County household hazardous waste day was found. VDACS runs a separate pesticide collection; the Northwest region opens in early 2027 and dates are not posted yet. Call Craig County Administration (transfer stations) at 540-864-5010.",
+        "sources": [
+          "va_craig_ts",
+          "va_vdacs_pest"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "Craig County's transfer station page does not list this item. Ask the transfer station about clothing and textiles. Call Craig County Administration (transfer stations) at 540-864-5010.",
+        "sources": [
+          "va_craig_ts"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "The county page says brush is not accepted at the transfer stations. It does not say how to handle leaves or grass. Call 540-864-7105. Call Craig County Administration (transfer stations) at 540-864-5010.",
+        "sources": [
+          "va_craig_ts"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "va_craig_ts"
+        ],
+        "why": "OneTrip couldn't confirm Craig City district's curbside pickup for paper and cardboard. Call Craig County Administration (transfer stations) at 540-864-5010."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "Craig County's transfer station page does not list this item. Ask the transfer station whether empty cans can go in the trash. Call Craig County Administration (transfer stations) at 540-864-5010.",
+          "sources": [
+            "va_craig_ts"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "The county page says hazardous waste is not accepted. Ask the county where to take spray paint that still has contents. Call 540-864-5010. Call Craig County Administration (transfer stations) at 540-864-5010.",
+          "sources": [
+            "va_craig_ts"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "The county page says hazardous waste is not accepted. Ask the county where to take cans that still have contents. Call 540-864-5010. Call Craig County Administration (transfer stations) at 540-864-5010.",
+          "sources": [
+            "va_craig_ts"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. The county page says hazardous waste is not accepted. Ask the county where to take spray paint that still has contents. Call 540-864-5010. The county page says hazardous waste is not accepted. Ask the county where to take cans that still have contents. Call 540-864-5010. Call Craig County Administration (transfer stations) at 540-864-5010.",
+          "sources": [
+            "va_craig_ts"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Craig City district's policy for bottles and cans, so it won't guess. Call Craig County Administration (transfer stations) at 540-864-5010.",
+        "sources": [
+          "va_craig_ts"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Craig City district's policy for fluorescent tubes, so it won't guess. Call Craig County Administration (transfer stations) at 540-864-5010.",
+          "sources": [
+            "va_craig_ts"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Craig City district's policy for CFLs, so it won't guess. Call Craig County Administration (transfer stations) at 540-864-5010.",
+          "sources": [
+            "va_craig_ts"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Craig City district's policy for LED and older-style bulbs, so it won't guess. Call Craig County Administration (transfer stations) at 540-864-5010.",
+          "sources": [
+            "va_craig_ts"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Craig County Administration (transfer stations) at 540-864-5010.",
+          "sources": [
+            "va_craig_ts"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Craig City district's policy for car tires, so it won't guess. Call Craig County Administration (transfer stations) at 540-864-5010.",
+        "sources": [
+          "va_craig_ts"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Craig City district's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Craig County Administration (transfer stations) at 540-864-5010.",
+          "sources": [
+            "va_craig_ts"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Craig City district's policy for large appliances, so it won't guess. Call Craig County Administration (transfer stations) at 540-864-5010.",
+          "sources": [
+            "va_craig_ts"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Craig City district's policy for scrap metal, so it won't guess. Call Craig County Administration (transfer stations) at 540-864-5010.",
+          "sources": [
+            "va_craig_ts"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Craig County Administration (transfer stations) at 540-864-5010.",
+          "sources": [
+            "va_craig_ts"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Craig City district's policy for propane tanks, so it won't guess. Call Craig County Administration (transfer stations) at 540-864-5010.",
+          "sources": [
+            "va_craig_ts"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Craig City district sends these, so it won't guess. Never put one in the trash or recycling. Call Craig County Administration (transfer stations) at 540-864-5010.",
+          "sources": [
+            "va_craig_ts"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Craig County Administration (transfer stations) at 540-864-5010.",
+          "sources": [
+            "va_craig_ts"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "va_craig_ts"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

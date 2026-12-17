@@ -1,0 +1,502 @@
+{
+  "region": "Brown-Carpenter township, Clay County, AR",
+  "town": {
+    "name": "Brown-Carpenter township",
+    "county": "Clay County, AR",
+    "geoid": "0502190496",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.nealandfill.com/, call NEA Regional Solid Waste (Northeast Arkansas RSWMD) at (870) 239-5572.",
+  "sources": {
+    "ar_deq_rswmd": {
+      "title": "Regional Solid Waste Management Districts (Arkansas DEQ)",
+      "url": "https://adeq.state.ar.us/sw/programs/rswmd.aspx?D_District=Northeast%20Arkansas%20RSWMD",
+      "last_checked": "2026-12-15"
+    },
+    "ar_deq_hhw": {
+      "title": "Household Hazardous Waste Collection Centers (Arkansas DEQ)",
+      "url": "https://adeq.state.ar.us/poa/recycling/hazwaste.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "ar_deq_ewaste": {
+      "title": "E-waste Collection Centers (Arkansas DEQ)",
+      "url": "https://adeq.state.ar.us/poa/recycling/ewaste.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "ar_deq_recycling": {
+      "title": "Recycling Information (Arkansas DEQ)",
+      "url": "https://adeq.state.ar.us/poa/recycling/",
+      "last_checked": "2026-12-15"
+    },
+    "ar_nea_home": {
+      "title": "NEA Regional Solid Waste home page",
+      "url": "https://www.nealandfill.com/",
+      "last_checked": "2026-12-15"
+    },
+    "ar_nea_hours": {
+      "title": "NEA Regional Solid Waste: Location & Hours (includes 2027 holiday schedule)",
+      "url": "https://www.nealandfill.com/location-hours",
+      "last_checked": "2026-12-15"
+    },
+    "ar_nea_recycling": {
+      "title": "NEA Regional Solid Waste: All About Recycling",
+      "url": "https://www.nealandfill.com/recycling",
+      "last_checked": "2026-12-15"
+    },
+    "ar_nea_dropoff": {
+      "title": "NEA Regional Solid Waste: Recycling Drop Off Locations",
+      "url": "https://www.nealandfill.com/location-hours/recycling-drop-off-locations",
+      "last_checked": "2026-12-15"
+    },
+    "ar_nea_dumping": {
+      "title": "NEA Regional Solid Waste: Landfill Dumping and rates",
+      "url": "https://www.nealandfill.com/dumping",
+      "last_checked": "2026-12-15"
+    },
+    "ar_deq_universal": {
+      "title": "Universal Hazardous Wastes (Arkansas DEQ)",
+      "url": "https://adeq.state.ar.us/hazwaste/enforcement/universal.aspx",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No household hazardous waste site",
+      "detail": "The state's household hazardous waste list has no collection center in Clay County or in the other counties of the Northeast Arkansas district (Greene, Lawrence, Randolph).",
+      "source": "ar_deq_hhw"
+    },
+    {
+      "topic": "Landfill site is outside Clay County",
+      "detail": "The district center is in Paragould (Greene County) but serves all Clay County residents.",
+      "source": "ar_nea_hours"
+    },
+    {
+      "topic": "Bin sites have no posted hours",
+      "detail": "The Corning, Piggott and Rector recycling bins are listed with addresses only. OneTrip does not route to them.",
+      "source": "ar_nea_dropoff"
+    },
+    {
+      "topic": "Recycling page inconsistencies",
+      "detail": "The district's recycling page lists different addresses for the Hoxie and Walnut Ridge bin sites than its drop-off page. This does not affect Clay County sites.",
+      "source": "ar_nea_recycling"
+    },
+    {
+      "topic": "One-time closure",
+      "detail": "Landfill closed Friday 2026-12-18, 11:00 am to 12:00 pm, for a monthly safety meeting.",
+      "source": "ar_nea_home"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Clay County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "ar_deq_rswmd"
+    }
+  ],
+  "facilities": {
+    "ar_nea_site": {
+      "name": "NEA Regional Solid Waste (landfill and recycling center)",
+      "address": "1810 Greene Rd 890, Paragould, AR 72450",
+      "where": "Paragould, Greene County. It is the district site for Clay, Greene, Lawrence and Randolph counties.",
+      "regular_hours": {
+        "Mon": [
+          [
+            "07:30",
+            "16:00"
+          ]
+        ],
+        "Tue": [
+          [
+            "07:30",
+            "16:00"
+          ]
+        ],
+        "Wed": [
+          [
+            "07:30",
+            "16:00"
+          ]
+        ],
+        "Thu": [
+          [
+            "07:30",
+            "16:00"
+          ]
+        ],
+        "Fri": [
+          [
+            "07:30",
+            "16:00"
+          ]
+        ]
+      },
+      "phone": "(870) 239-5572",
+      "sources": [
+        "ar_nea_home",
+        "ar_nea_hours",
+        "ar_nea_recycling",
+        "ar_nea_dumping",
+        "ar_deq_rswmd"
+      ],
+      "schedule_notes": [
+        "Open Monday to Friday 7:30 am to 4:00 pm. Closed Saturday and Sunday.",
+        "Last load accepted at 3:45 pm. The gate closes at 4:00 pm. New customers must arrive by 3:00 pm.",
+        "The page says the landfill is closed Friday December 18, 2026 from 11:00 am to 12:00 pm for a monthly safety meeting.",
+        "The page lists Christmas Eve, Christmas Day and New Year's Day as upcoming closures."
+      ],
+      "closures": [
+        "2026-12-24",
+        "2026-12-25",
+        "2027-01-01",
+        "2027-05-31",
+        "2027-07-05",
+        "2027-09-06",
+        "2027-11-11",
+        "2027-11-25",
+        "2027-11-26",
+        "2027-12-23",
+        "2027-12-24"
+      ],
+      "closures_checked": true,
+      "eligibility_known": true,
+      "eligibility": [
+        "The site says it serves ALL of Clay, Greene, Lawrence and Randolph counties, so every Clay County resident may use it."
+      ],
+      "prep": [
+        "The site says recyclables must be clean.",
+        "Landfill loads are charged by the cubic yard (loose trash $13.00 a yard). The site says most household recycling is free if it meets its policies."
+      ]
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "facility",
+        "facility": "ar_nea_site",
+        "why": "The district says computers, laptops, monitors, keyboards, telephones and anything with a circuit board or cord can go to the recycling center. Small items may go in a bin. The district also lists unstaffed bin sites in Corning, Piggott and Rector, but no hours. The state says e-waste has lead, mercury and cadmium and can be hazardous in household trash, but the pages I read do not state a landfill ban.",
+        "sources": [
+          "ar_nea_recycling",
+          "ar_nea_hours",
+          "ar_deq_ewaste"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "facility",
+        "facility": "ar_nea_site",
+        "why": "The district says computers, laptops, monitors, keyboards, telephones and anything with a circuit board or cord can go to the recycling center. Small items may go in a bin. The district also lists unstaffed bin sites in Corning, Piggott and Rector, but no hours. The state says e-waste has lead, mercury and cadmium and can be hazardous in household trash, but the pages I read do not state a landfill ban.",
+        "sources": [
+          "ar_nea_recycling",
+          "ar_nea_hours",
+          "ar_deq_ewaste"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The district does not recycle plastic bags or garbage bags. It says plastic bags can usually go back to a store recycling bin. OneTrip cannot pick a store for you. Call NEA Regional Solid Waste (Northeast Arkansas RSWMD) at (870) 239-5572.",
+        "sources": [
+          "ar_nea_recycling"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "The pages I read do not say where to take oil-based paint. The state household hazardous waste list has no site in Clay County or this district. Call the district at (870) 239-5572. Call NEA Regional Solid Waste (Northeast Arkansas RSWMD) at (870) 239-5572.",
+          "sources": [
+            "ar_deq_hhw",
+            "ar_nea_recycling"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "The pages I read do not say where to take latex paint or whether dried paint may go in the trash. The state household hazardous waste list has no site in Clay County or this district. Call the district at (870) 239-5572. Call NEA Regional Solid Waste (Northeast Arkansas RSWMD) at (870) 239-5572.",
+          "sources": [
+            "ar_deq_hhw",
+            "ar_nea_recycling"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. The pages I read do not say where to take oil-based paint. The state household hazardous waste list has no site in Clay County or this district. Call the district at (870) 239-5572. The pages I read do not say where to take latex paint or whether dried paint may go in the trash. The state household hazardous waste list has no site in Clay County or this district. Call the district at (870) 239-5572. Call NEA Regional Solid Waste (Northeast Arkansas RSWMD) at (870) 239-5572.",
+          "sources": [
+            "ar_deq_hhw",
+            "ar_nea_recycling"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "The pages I read do not say how to dispose of alkaline batteries. Call the district at (870) 239-5572. Call NEA Regional Solid Waste (Northeast Arkansas RSWMD) at (870) 239-5572.",
+          "sources": [
+            "ar_deq_recycling"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "The pages I read do not list a Clay County site for rechargeable, lithium or button batteries. The state notes nickel-cadmium and small sealed lead-acid batteries are universal waste handled for recycling. Call the district at (870) 239-5572. Call NEA Regional Solid Waste (Northeast Arkansas RSWMD) at (870) 239-5572.",
+          "sources": [
+            "ar_deq_universal",
+            "ar_deq_hhw"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "facility",
+          "facility": "ar_nea_site",
+          "why": "The district says auto batteries go to its recycling center in Paragould. The district also lists unstaffed bin sites in Corning, Piggott and Rector, but no hours. Those sites are not listed for batteries.",
+          "sources": [
+            "ar_nea_recycling",
+            "ar_nea_hours"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. The pages I read do not say how to dispose of alkaline batteries. Call the district at (870) 239-5572. The pages I read do not list a Clay County site for rechargeable, lithium or button batteries. The state notes nickel-cadmium and small sealed lead-acid batteries are universal waste handled for recycling. Call the district at (870) 239-5572. The district says auto batteries go to its recycling center in Paragould. The district also lists unstaffed bin sites in Corning, Piggott and Rector, but no hours. Those sites are not listed for batteries. Call NEA Regional Solid Waste (Northeast Arkansas RSWMD) at (870) 239-5572.",
+          "sources": [
+            "ar_deq_recycling",
+            "ar_deq_universal",
+            "ar_deq_hhw",
+            "ar_nea_recycling",
+            "ar_nea_hours"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "facility",
+        "facility": "ar_nea_site",
+        "why": "The district says used motor oil, hydraulic fluid, diesel fuel and transmission fluid go to the recycling center. Do not mix in water or antifreeze, leaves or debris.",
+        "sources": [
+          "ar_nea_recycling",
+          "ar_nea_hours"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "The state household hazardous waste list has no collection center in Clay County or the other counties of this district. The district landfill takes everything except hazardous waste. Call the district at (870) 239-5572. Call NEA Regional Solid Waste (Northeast Arkansas RSWMD) at (870) 239-5572.",
+        "sources": [
+          "ar_deq_hhw",
+          "ar_nea_home"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The district and state pages I read do not say where to take clothes or fabric. Call the district at (870) 239-5572. Call NEA Regional Solid Waste (Northeast Arkansas RSWMD) at (870) 239-5572.",
+        "sources": [
+          "ar_nea_recycling"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "The district landfill does not accept grass clippings. It does take brush, limbs and clean wood waste for a fee ($3.50 a yard). It says Arkansas law allows burning only your own yard waste from your own yard. Call to confirm before you haul. Call NEA Regional Solid Waste (Northeast Arkansas RSWMD) at (870) 239-5572.",
+        "sources": [
+          "ar_nea_home",
+          "ar_nea_dumping"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "ar_nea_recycling",
+          "ar_nea_dropoff"
+        ],
+        "why": "OneTrip couldn't confirm Brown-Carpenter township's curbside pickup for paper and cardboard. Call NEA Regional Solid Waste (Northeast Arkansas RSWMD) at (870) 239-5572."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The district says no aerosol cans or paint cans in its scrap metal recycling. Call the district at (870) 239-5572 for how to dispose of them. Call NEA Regional Solid Waste (Northeast Arkansas RSWMD) at (870) 239-5572.",
+          "sources": [
+            "ar_nea_recycling"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "The district does not take aerosol or paint cans in recycling. The state lists no household hazardous waste site in Clay County. Call the district at (870) 239-5572. Call NEA Regional Solid Waste (Northeast Arkansas RSWMD) at (870) 239-5572.",
+          "sources": [
+            "ar_nea_recycling",
+            "ar_deq_hhw"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "The district does not take aerosol cans in recycling. The pages I read do not say where to take cans that are not empty. Call the district at (870) 239-5572. Call NEA Regional Solid Waste (Northeast Arkansas RSWMD) at (870) 239-5572.",
+          "sources": [
+            "ar_nea_recycling"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. The district does not take aerosol or paint cans in recycling. The state lists no household hazardous waste site in Clay County. Call the district at (870) 239-5572. The district does not take aerosol cans in recycling. The pages I read do not say where to take cans that are not empty. Call the district at (870) 239-5572. Call NEA Regional Solid Waste (Northeast Arkansas RSWMD) at (870) 239-5572.",
+          "sources": [
+            "ar_nea_recycling",
+            "ar_deq_hhw"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Brown-Carpenter township's policy for bottles and cans, so it won't guess. Call NEA Regional Solid Waste (Northeast Arkansas RSWMD) at (870) 239-5572.",
+        "sources": [
+          "ar_deq_rswmd"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Brown-Carpenter township's policy for fluorescent tubes, so it won't guess. Call NEA Regional Solid Waste (Northeast Arkansas RSWMD) at (870) 239-5572.",
+          "sources": [
+            "ar_deq_rswmd"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Brown-Carpenter township's policy for CFLs, so it won't guess. Call NEA Regional Solid Waste (Northeast Arkansas RSWMD) at (870) 239-5572.",
+          "sources": [
+            "ar_deq_rswmd"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Brown-Carpenter township's policy for LED and older-style bulbs, so it won't guess. Call NEA Regional Solid Waste (Northeast Arkansas RSWMD) at (870) 239-5572.",
+          "sources": [
+            "ar_deq_rswmd"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call NEA Regional Solid Waste (Northeast Arkansas RSWMD) at (870) 239-5572.",
+          "sources": [
+            "ar_deq_rswmd"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Brown-Carpenter township's policy for car tires, so it won't guess. Call NEA Regional Solid Waste (Northeast Arkansas RSWMD) at (870) 239-5572.",
+        "sources": [
+          "ar_deq_rswmd"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Brown-Carpenter township's policy for fridges, freezers and other cooling appliances, so it won't guess. Call NEA Regional Solid Waste (Northeast Arkansas RSWMD) at (870) 239-5572.",
+          "sources": [
+            "ar_deq_rswmd"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Brown-Carpenter township's policy for large appliances, so it won't guess. Call NEA Regional Solid Waste (Northeast Arkansas RSWMD) at (870) 239-5572.",
+          "sources": [
+            "ar_deq_rswmd"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Brown-Carpenter township's policy for scrap metal, so it won't guess. Call NEA Regional Solid Waste (Northeast Arkansas RSWMD) at (870) 239-5572.",
+          "sources": [
+            "ar_deq_rswmd"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call NEA Regional Solid Waste (Northeast Arkansas RSWMD) at (870) 239-5572.",
+          "sources": [
+            "ar_deq_rswmd"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Brown-Carpenter township's policy for propane tanks, so it won't guess. Call NEA Regional Solid Waste (Northeast Arkansas RSWMD) at (870) 239-5572.",
+          "sources": [
+            "ar_deq_rswmd"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Brown-Carpenter township sends these, so it won't guess. Never put one in the trash or recycling. Call NEA Regional Solid Waste (Northeast Arkansas RSWMD) at (870) 239-5572.",
+          "sources": [
+            "ar_deq_rswmd"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call NEA Regional Solid Waste (Northeast Arkansas RSWMD) at (870) 239-5572.",
+          "sources": [
+            "ar_deq_rswmd"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "ar_deq_rswmd"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

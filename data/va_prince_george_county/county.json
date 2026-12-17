@@ -1,0 +1,279 @@
+{
+ "_about": "Prince George County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Prince George County",
+ "state": "VA",
+ "sources": {
+  "va_pg_cc": {
+   "title": "Prince George County Convenience Center - Refuse/Recycling",
+   "url": "https://www.princegeorgecountyva.gov/departments/general_services/convenience_center_-_refuse_recycling/index.php",
+   "date": "undated web page (mentions used anti-freeze as of 5/1/2026)"
+  },
+  "va_pg_recycle": {
+   "title": "Prince George County Recycling Centers",
+   "url": "https://www.princegeorgecountyva.gov/departments/general_services/convenience_center_-_refuse_recycling/recycling_centers.php",
+   "date": "undated web page"
+  },
+  "va_pg_sat": {
+   "title": "Saturday Convenience Center - Burrowsville",
+   "url": "https://www.princegeorgecountyva.gov/departments/general_services/convenience_center_-_refuse_recycling/saturday_convenience_center_-_burrowsville.php",
+   "date": "undated web page"
+  },
+  "va_pg_elec": {
+   "title": "Prince George County Electronics Disposal & Recycle",
+   "url": "https://www.princegeorgecountyva.gov/departments/general_services/convenience_center_-_refuse_recycling/electronics_disposal_and_recycle.php",
+   "date": "undated web page"
+  },
+  "va_pg_rrr": {
+   "title": "Prince George County Reduce, Reuse, Recycle",
+   "url": "https://www.princegeorgecountyva.gov/departments/general_services/convenience_center_-_refuse_recycling/reduce_reuse_recycle.php",
+   "date": "undated web page"
+  }
+ },
+ "facilities": {
+  "pg_convenience_center": {
+   "name": "Prince George County Convenience Center",
+   "address": "3100 Union Branch Road, South Prince George, VA 23805",
+   "where": "Union Branch Road convenience center and recycling area, run for the county by Meridian Waste",
+   "phone": "(804) 733-2795",
+   "sources": [
+    "va_pg_cc",
+    "va_pg_recycle"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ],
+    "Sun": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "The county page does not say whether recycling drop-off is limited to residents; household trash needs proof of residency.",
+    "Open 7 days a week. The county lists 7:00 AM to 6:00 PM in daylight saving time and 8:00 AM to 5:00 PM in standard time. The hours here (8 AM to 5 PM) are right in both seasons.",
+    "Closed New Year's Day, Easter Sunday, Memorial Day, July 4, Labor Day, Thanksgiving Day and Christmas Day. Closes at noon on Christmas Eve (Dec 24) and New Year's Eve (Dec 31).",
+    "The Saturday-only Burrowsville site (18701 James River Drive, Disputanta) takes household trash only, no recycling or hazardous items."
+   ],
+   "closures": [
+    "2026-12-25",
+    "2027-01-01",
+    "2027-03-28",
+    "2027-05-31",
+    "2027-07-04",
+    "2027-09-06",
+    "2027-11-25",
+    "2027-12-25"
+   ],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Household trash is for Prince George County residents who show ID proving residency. Recycling is free."
+   ],
+   "prep": [
+    "Fees: trash and yard waste 6 cents a pound (minimum $3). TVs, monitors and terminals $30 each. Tires $10 each, no rims. Items with Freon $20. Mattress or box spring $30.",
+    "Bring used motor oil with no cooking oil mixed in. Propane tanks are no longer accepted."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "facility",
+   "facility": "pg_convenience_center",
+   "why": "The county convenience center lists electronics in its recycling area. Televisions, monitors and terminals cost $30 each. The county page does not mention a state ban, so we have not said one applies.",
+   "sources": [
+    "va_pg_cc"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages do not mention plastic bags. Call General Services at (804) 722-0775 to ask.",
+   "sources": [
+    "va_pg_cc",
+    "va_pg_recycle"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages do not list clothing or textiles. Call General Services at (804) 722-0775 to ask.",
+   "sources": [
+    "va_pg_cc"
+   ]
+  },
+  "yard_waste": {
+   "route": "facility",
+   "facility": "pg_convenience_center",
+   "why": "The convenience center takes yard waste such as limbs, leaves and grass. It is charged at 6 cents a pound.",
+   "sources": [
+    "va_pg_cc"
+   ]
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county says oil-based paint must go to a professional hazardous waste company. Call General Services at (804) 722-0775 for more information.",
+   "sources": [
+    "va_pg_cc"
+   ]
+  },
+  "paint_latex": {
+   "route": "home",
+   "facility": null,
+   "why": "The county says latex paint can be left to dry and harden, then put in the regular household trash.",
+   "sources": [
+    "va_pg_cc"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages do not say whether alkaline batteries may go in the trash. They say stores such as Best Buy, Home Depot and Lowe's take dead batteries for free. Call (804) 722-0775 to confirm.",
+   "sources": [
+    "va_pg_elec",
+    "va_pg_rrr"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county lists NiCad batteries at the convenience center, but not lithium or button batteries. The county says Lowe's and Home Depot take power tool battery packs. Call (804) 722-0775 to confirm for your battery type.",
+   "sources": [
+    "va_pg_recycle",
+    "va_pg_rrr"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "facility",
+   "facility": "pg_convenience_center",
+   "why": "The convenience center on Union Branch Road takes automotive batteries.",
+   "sources": [
+    "va_pg_recycle"
+   ]
+  },
+  "motor_oil": {
+   "route": "facility",
+   "facility": "pg_convenience_center",
+   "why": "The convenience center takes used motor oil only, with no cooking oil. It also takes used antifreeze.",
+   "sources": [
+    "va_pg_cc",
+    "va_pg_recycle"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county says household cleaners, pesticides, solvents, fuels and similar items must go through a professional hazardous waste company. Call General Services at (804) 722-0775.",
+   "sources": [
+    "va_pg_cc"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages do not mention empty aerosol cans. Call (804) 722-0775 to ask.",
+   "sources": [
+    "va_pg_cc"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county says paint thinners, solvents and oil-based paints need a professional hazardous waste company. It does not list spray paint cans. Call (804) 722-0775.",
+   "sources": [
+    "va_pg_cc"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages do not list aerosol cans that still have contents. Call (804) 722-0775 to ask.",
+   "sources": [
+    "va_pg_cc"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "facility",
+   "facility": "pg_convenience_center",
+   "why": "The county has no curbside recycling listed on its pages. Paper and cardboard are free to drop at the convenience center. The Government Complex at 6405 Administration Drive also has a drop-off in the U-shaped parking lot.",
+   "sources": [
+    "va_pg_cc",
+    "va_pg_recycle"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "State pages blocked",
+   "detail": "The Virginia DEQ site refused our requests (403), so state law on bans, paint, e-waste and a statewide hazardous waste program could not be checked.",
+   "source": "va_pg_cc"
+  },
+  {
+   "topic": "No household hazardous waste day found",
+   "detail": "The county sends residents to a professional hazardous waste company through General Services, (804) 722-0775. No event dates were posted on the pages read.",
+   "source": "va_pg_cc"
+  },
+  {
+   "topic": "Holiday dates",
+   "detail": "The county lists closure holidays by name, not date. The dates in closures were worked out from those names.",
+   "source": "va_pg_cc"
+  },
+  {
+   "topic": "Government Complex recycling drop-off",
+   "detail": "6405 Administration Drive has a recycling drop-off with no hours posted, so it is not used as a routed facility.",
+   "source": "va_pg_recycle"
+  },
+  {
+   "topic": "Half-day closures",
+   "detail": "The center closes at noon on Dec 24 and Dec 31, so the regular hours shown do not apply those afternoons.",
+   "source": "va_pg_cc"
+  }
+ ],
+ "contact": {
+  "name": "Prince George County Department of General Services",
+  "phone": "(804) 722-0775",
+  "url": "https://www.princegeorgecountyva.gov/departments/general_services/convenience_center_-_refuse_recycling/index.php"
+ },
+ "directory": {
+  "title": "Prince George County Convenience Center - Refuse/Recycling",
+  "url": "https://www.princegeorgecountyva.gov/departments/general_services/convenience_center_-_refuse_recycling/index.php",
+  "agency": "Prince George County Department of General Services"
+ },
+ "unverified": "Virginia DEQ pages returned 403, so state law, statewide hazardous waste, paint and e-waste programs were not checked. Alkaline and lithium batteries, textiles, plastic bags and aerosols are not addressed on county pages.",
+ "layer_only": true
+}

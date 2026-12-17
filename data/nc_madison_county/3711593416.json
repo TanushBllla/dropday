@@ -1,0 +1,523 @@
+{
+  "region": "Township 4, Beech Glenn, Madison County, NC",
+  "town": {
+    "name": "Township 4, Beech Glenn",
+    "county": "Madison County, NC",
+    "geoid": "3711593416",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.deq.nc.gov/about/divisions/environmental-assistance-and-customer-service/recycling-and-materials-management/deacs-recycling-staff, call NC DEQ Recycling and Materials Management (DEACS) at 1-877-623-6748.",
+  "sources": {
+    "nc_madison_sw": {
+      "title": "Madison County Solid Waste (county department page: HHW, recycling, electronics, disposal card)",
+      "url": "https://www.madisoncountync.gov/departments/solid_waste/index.php",
+      "last_checked": "2026-12-15"
+    },
+    "nc_madison_centers": {
+      "title": "Madison County Solid Waste: Collection Centers and Hours (county page data feed)",
+      "url": "https://www.madisoncountync.gov/departments/solid_waste/convenience_centers.php",
+      "last_checked": "2026-12-15"
+    },
+    "nc_madison_card": {
+      "title": "Madison County Solid Waste Disposal Cards",
+      "url": "https://www.madisoncountync.gov/departments/solid_waste/disposal_cards.php",
+      "last_checked": "2026-12-15"
+    },
+    "nc_madison_hol2027": {
+      "title": "Madison County Solid Waste Department 2027 Holiday Schedule",
+      "url": "https://www.madisoncountync.gov/Documents/Government/Holiday%20Schedules/2027%20Solid%20Waste%20Dept%20Holiday%20Schedule.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "nc_madison_hol2026": {
+      "title": "Madison County Solid Waste Department 2026 Holiday Schedule",
+      "url": "https://www.madisoncountync.gov/2026_solid_waste_dept_holiday_schedule.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "nc_madison_recycle": {
+      "title": "Accepted Materials (NC DEACS Recycle Right NC, posted by the county)",
+      "url": "https://www.madisoncountync.gov/Documents/Departments/Solid%20Waste/Accepted%20Recycling%20Materials.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "nc_deq_bans": {
+      "title": "North Carolina Landfill Disposal Bans (NC DEQ)",
+      "url": "https://deq.nc.gov/conservation/recycling/banned-materials",
+      "last_checked": "2026-12-15"
+    },
+    "nc_deq_batteries": {
+      "title": "Lithium-Ion Batteries (NC DEQ)",
+      "url": "https://www.deq.nc.gov/batteries",
+      "last_checked": "2026-12-15"
+    },
+    "nc_deq_leadacid": {
+      "title": "Lead Acid Batteries (NC DEQ Solid Waste Section)",
+      "url": "https://www.deq.nc.gov/about/divisions/waste-management/solid-waste-section/special-wastes-and-alternative-handling/batteries",
+      "last_checked": "2026-12-15"
+    },
+    "nc_deq_hhw": {
+      "title": "Household Hazardous Waste (NC DEQ Solid Waste Section)",
+      "url": "https://www.deq.nc.gov/about/divisions/waste-management/solid-waste-section/special-wastes-and-alternative-handling/household-hazardous-waste",
+      "last_checked": "2026-12-15"
+    },
+    "nc_deq_lgcontacts": {
+      "title": "Local Solid Waste Programs (NC DEQ map of city and county contacts)",
+      "url": "https://www.deq.nc.gov/recycling/lgcontacts",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "Disposal card",
+      "detail": "Every Madison County site needs a valid Solid Waste Disposal Card. The fee is on the property tax bill; a temporary card is $180.",
+      "source": "nc_madison_card"
+    },
+    {
+      "topic": "2027 household hazardous waste dates",
+      "detail": "2027 household hazardous waste events are Apr 24 and Oct 16 (8:30-4:30). No event location is on the county page.",
+      "source": "nc_madison_sw"
+    },
+    {
+      "topic": "Hours source",
+      "detail": "Center hours come from the county's Collection Centers page data feed (catalogue). Bone Camp and Ebbs Chapel show no Sunday entry, treated as closed.",
+      "source": "nc_madison_centers"
+    },
+    {
+      "topic": "Not accepted",
+      "detail": "Yard waste and land clearing debris are not accepted. Solar panels are not accepted at any location right now.",
+      "source": "nc_madison_sw"
+    },
+    {
+      "topic": "State bans",
+      "detail": "NC bans computers, TVs, lead-acid batteries, used oil, oil filters, antifreeze, plastic bottles, aluminum cans, white goods, tires, pallets and yard trash from landfills. Lithium-ion batteries have been banned since Dec 1, 2026.",
+      "source": "nc_deq_bans"
+    },
+    {
+      "topic": "Recycling not at the curb",
+      "detail": "The county page describes drop-off recycling at its centers and landfill; it does not describe county curbside pickup.",
+      "source": "nc_madison_sw"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Madison County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "nc_madison_sw"
+    }
+  ],
+  "facilities": {
+    "madison_landfill": {
+      "name": "Madison County Landfill and Solid Waste Main Office",
+      "address": "271 Craig Rudisill Road, Marshall, NC 28753",
+      "where": "Main landfill and transfer station. Takes electronics, used oil, batteries and recycling. Scale house window.",
+      "regular_hours": {
+        "Mon": [
+          [
+            "08:00",
+            "16:30"
+          ]
+        ],
+        "Tue": [
+          [
+            "08:00",
+            "16:30"
+          ]
+        ],
+        "Wed": [
+          [
+            "08:00",
+            "16:30"
+          ]
+        ],
+        "Thu": [
+          [
+            "08:00",
+            "16:30"
+          ]
+        ],
+        "Fri": [
+          [
+            "08:00",
+            "16:30"
+          ]
+        ],
+        "Sat": [
+          [
+            "08:00",
+            "12:00"
+          ]
+        ]
+      },
+      "phone": "828-649-2311",
+      "sources": [
+        "nc_madison_sw",
+        "nc_madison_centers",
+        "nc_madison_card",
+        "nc_madison_hol2027",
+        "nc_madison_hol2026"
+      ],
+      "schedule_notes": [
+        "Day after Thanksgiving (2026-11-27 and 2027-11-26): landfill open 8:00-12:00 only.",
+        "Closed Dec 24 and 25, 2026, and on the 2027 holidays listed in closures.",
+        "Holiday closures are from the county's published 2026 and 2027 solid waste holiday schedules."
+      ],
+      "closures": [
+        "2026-12-24",
+        "2026-12-25",
+        "2027-01-01",
+        "2027-01-18",
+        "2027-03-26",
+        "2027-05-31",
+        "2027-07-05",
+        "2027-09-06",
+        "2027-11-11",
+        "2027-11-25",
+        "2027-12-24",
+        "2027-12-25"
+      ],
+      "closures_checked": true,
+      "eligibility_known": true,
+      "eligibility": [
+        "A valid Madison County Solid Waste Disposal Card is required. The annual card fee is on the property tax bill. A temporary card costs $180 (county page).",
+        "Electronics grant covers county residents only."
+      ],
+      "prep": [
+        "Bring your disposal card to the scale house window.",
+        "Sort recyclables and metal into the marked containers.",
+        "Do not mix chemicals together."
+      ]
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "facility",
+        "facility": "madison_landfill",
+        "why": "Computers, TVs and monitors cannot go in the trash in North Carolina (state landfill ban). Madison County takes electronics only at the landfill, for county residents. Towers, laptops, phones and tablets are free. Monitors and TVs are $15. Printers and other peripherals are $5. Bring your county disposal card.",
+        "sources": [
+          "nc_madison_sw",
+          "nc_deq_bans",
+          "nc_madison_card"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "facility",
+        "facility": "madison_landfill",
+        "why": "Computers, TVs and monitors cannot go in the trash in North Carolina (state landfill ban). Madison County takes electronics only at the landfill, for county residents. Towers, laptops, phones and tablets are free. Monitors and TVs are $15. Printers and other peripherals are $5. Bring your county disposal card.",
+        "sources": [
+          "nc_madison_sw",
+          "nc_deq_bans",
+          "nc_madison_card"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "home",
+        "why": "No trip needed: the county says plastic bags are not recyclable and must not go in any recycling container. Put them in your trash. The county page does not list a bag take-back site.",
+        "sources": [
+          "nc_madison_sw",
+          "nc_madison_recycle"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "North Carolina says paint is household hazardous waste to use up or bring to a collection site. The county page does not list paint for its two yearly events (next: April 24, 2027 and Oct 16, 2027, 8:30-4:30). Call 828-649-2311 to confirm. Call NC DEQ Recycling and Materials Management (DEACS) at 1-877-623-6748.",
+          "sources": [
+            "nc_deq_hhw",
+            "nc_madison_sw"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "The state's household hazardous waste page says paint can be air dried and mixed with litter. It does not say latex paint may then go in the trash, and the county page does not list paint. Call 828-649-2311 to confirm. Call NC DEQ Recycling and Materials Management (DEACS) at 1-877-623-6748.",
+          "sources": [
+            "nc_deq_hhw",
+            "nc_madison_sw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. North Carolina says paint is household hazardous waste to use up or bring to a collection site. The county page does not list paint for its two yearly events (next: April 24, 2027 and Oct 16, 2027, 8:30-4:30). Call 828-649-2311 to confirm. The state's household hazardous waste page says paint can be air dried and mixed with litter. It does not say latex paint may then go in the trash, and the county page does not list paint. Call 828-649-2311 to confirm. Call NC DEQ Recycling and Materials Management (DEACS) at 1-877-623-6748.",
+          "sources": [
+            "nc_deq_hhw",
+            "nc_madison_sw"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "The county says batteries can be recycled at the landfill during normal hours, but it does not say which kinds. State pages we read do not cover alkaline. Call 828-649-2311 before you go. Call NC DEQ Recycling and Materials Management (DEACS) at 1-877-623-6748.",
+          "sources": [
+            "nc_madison_sw"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "North Carolina bans lithium-ion batteries from landfills (in effect since Dec 1, 2026). Never put them in trash or recycling. The state says use a store drop-off (The Battery Network locator on the state page) or your local government. The county page says only 'batteries' go to the landfill, so call 828-649-2311 to confirm. Call NC DEQ Recycling and Materials Management (DEACS) at 1-877-623-6748.",
+          "sources": [
+            "nc_deq_batteries",
+            "nc_deq_bans",
+            "nc_madison_sw"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "facility",
+          "facility": "madison_landfill",
+          "why": "Lead-acid batteries are banned from landfills in North Carolina. The county says batteries can be recycled at the landfill during normal hours. Stores that sell them must also take old ones when you buy a new one. Bring your county disposal card.",
+          "sources": [
+            "nc_madison_sw",
+            "nc_deq_leadacid",
+            "nc_deq_bans"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. The county says batteries can be recycled at the landfill during normal hours, but it does not say which kinds. State pages we read do not cover alkaline. Call 828-649-2311 before you go. North Carolina bans lithium-ion batteries from landfills (in effect since Dec 1, 2026). Never put them in trash or recycling. The state says use a store drop-off (The Battery Network locator on the state page) or your local government. The county page says only 'batteries' go to the landfill, so call 828-649-2311 to confirm. Lead-acid batteries are banned from landfills in North Carolina. The county says batteries can be recycled at the landfill during normal hours. Stores that sell them must also take old ones when you buy a new one. Bring your county disposal card. Call NC DEQ Recycling and Materials Management (DEACS) at 1-877-623-6748.",
+          "sources": [
+            "nc_madison_sw",
+            "nc_deq_batteries",
+            "nc_deq_bans",
+            "nc_deq_leadacid"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "facility",
+        "facility": "madison_landfill",
+        "why": "Used oil is banned from landfills in North Carolina. The county takes oil for recycling at the landfill only, during normal hours. Bring your county disposal card.",
+        "sources": [
+          "nc_madison_sw",
+          "nc_deq_bans"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "The county holds household hazardous waste events twice a year: Saturday April 24, 2027 and Saturday Oct 16, 2027, 8:30 am to 4:30 pm. Households only. The county page does not give the location, so call 828-649-2311. Do not mix chemicals. Call NC DEQ Recycling and Materials Management (DEACS) at 1-877-623-6748.",
+        "sources": [
+          "nc_madison_sw",
+          "nc_deq_hhw"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The county and state pages we read do not say where to take clothing and textiles. Call Madison County Solid Waste at 828-649-2311. Call NC DEQ Recycling and Materials Management (DEACS) at 1-877-623-6748.",
+        "sources": [
+          "nc_madison_sw"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "home",
+        "why": "No trip needed: the county does not accept yard waste or land clearing debris at its sites. North Carolina bans yard trash from landfills. Compost it at home. For composting help call 828-649-2311.",
+        "sources": [
+          "nc_madison_sw",
+          "nc_deq_bans"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "nc_madison_sw",
+          "nc_madison_recycle",
+          "nc_madison_card"
+        ],
+        "why": "OneTrip couldn't confirm Township 4, Beech Glenn's curbside pickup for paper and cardboard. Call NC DEQ Recycling and Materials Management (DEACS) at 1-877-623-6748."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The county and state pages we read do not say how to handle empty aerosol cans. The county accepts aluminum and steel cans for recycling, but does not mention aerosols. Call 828-649-2311. Call NC DEQ Recycling and Materials Management (DEACS) at 1-877-623-6748.",
+          "sources": [
+            "nc_madison_sw"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "Spray paint with product left is household hazardous waste. The county's next events are April 24, 2027 and Oct 16, 2027, but its page does not list aerosols or give a location. Call 828-649-2311. Call NC DEQ Recycling and Materials Management (DEACS) at 1-877-623-6748.",
+          "sources": [
+            "nc_deq_hhw",
+            "nc_madison_sw"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "Aerosols with product left may count as household hazardous waste. The county page does not list them. The next events are April 24, 2027 and Oct 16, 2027. Call 828-649-2311. Call NC DEQ Recycling and Materials Management (DEACS) at 1-877-623-6748.",
+          "sources": [
+            "nc_madison_sw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. Spray paint with product left is household hazardous waste. The county's next events are April 24, 2027 and Oct 16, 2027, but its page does not list aerosols or give a location. Call 828-649-2311. Aerosols with product left may count as household hazardous waste. The county page does not list them. The next events are April 24, 2027 and Oct 16, 2027. Call 828-649-2311. Call NC DEQ Recycling and Materials Management (DEACS) at 1-877-623-6748.",
+          "sources": [
+            "nc_deq_hhw",
+            "nc_madison_sw"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Township 4, Beech Glenn's policy for bottles and cans, so it won't guess. Call NC DEQ Recycling and Materials Management (DEACS) at 1-877-623-6748.",
+        "sources": [
+          "nc_deq_lgcontacts"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Township 4, Beech Glenn's policy for fluorescent tubes, so it won't guess. Call NC DEQ Recycling and Materials Management (DEACS) at 1-877-623-6748.",
+          "sources": [
+            "nc_deq_lgcontacts"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Township 4, Beech Glenn's policy for CFLs, so it won't guess. Call NC DEQ Recycling and Materials Management (DEACS) at 1-877-623-6748.",
+          "sources": [
+            "nc_deq_lgcontacts"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Township 4, Beech Glenn's policy for LED and older-style bulbs, so it won't guess. Call NC DEQ Recycling and Materials Management (DEACS) at 1-877-623-6748.",
+          "sources": [
+            "nc_deq_lgcontacts"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call NC DEQ Recycling and Materials Management (DEACS) at 1-877-623-6748.",
+          "sources": [
+            "nc_deq_lgcontacts"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Township 4, Beech Glenn's policy for car tires, so it won't guess. Call NC DEQ Recycling and Materials Management (DEACS) at 1-877-623-6748.",
+        "sources": [
+          "nc_deq_lgcontacts"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Township 4, Beech Glenn's policy for fridges, freezers and other cooling appliances, so it won't guess. Call NC DEQ Recycling and Materials Management (DEACS) at 1-877-623-6748.",
+          "sources": [
+            "nc_deq_lgcontacts"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Township 4, Beech Glenn's policy for large appliances, so it won't guess. Call NC DEQ Recycling and Materials Management (DEACS) at 1-877-623-6748.",
+          "sources": [
+            "nc_deq_lgcontacts"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Township 4, Beech Glenn's policy for scrap metal, so it won't guess. Call NC DEQ Recycling and Materials Management (DEACS) at 1-877-623-6748.",
+          "sources": [
+            "nc_deq_lgcontacts"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call NC DEQ Recycling and Materials Management (DEACS) at 1-877-623-6748.",
+          "sources": [
+            "nc_deq_lgcontacts"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Township 4, Beech Glenn's policy for propane tanks, so it won't guess. Call NC DEQ Recycling and Materials Management (DEACS) at 1-877-623-6748.",
+          "sources": [
+            "nc_deq_lgcontacts"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Township 4, Beech Glenn sends these, so it won't guess. Never put one in the trash or recycling. Call NC DEQ Recycling and Materials Management (DEACS) at 1-877-623-6748.",
+          "sources": [
+            "nc_madison_sw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call NC DEQ Recycling and Materials Management (DEACS) at 1-877-623-6748.",
+          "sources": [
+            "nc_deq_lgcontacts"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "nc_madison_sw"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

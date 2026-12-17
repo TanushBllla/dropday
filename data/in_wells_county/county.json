@@ -1,0 +1,300 @@
+{
+ "_about": "Wells County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Wells County",
+ "state": "IN",
+ "sources": {
+  "wc_swd_page": {
+   "title": "Wells County Solid Waste District/Recycling Center",
+   "url": "https://www.wellscounty.org/181/Solid-Waste-District",
+   "date": "undated web page (copyright 2026; lists 2026 events)"
+  },
+  "wc_hazmat_2026": {
+   "title": "Wells County HazMat Day flyer, Saturday June 13, 2026",
+   "url": "https://wellscounty.org/wp-content/uploads/2026/02/2026-HazMat.pdf",
+   "date": "2026-02 (file upload date)"
+  },
+  "wc_recyclable": {
+   "title": "Bluffton Recycling Center: What's Recyclable and What's Not (PDF)",
+   "url": "https://wellscounty.org/wp-content/uploads/2024/10/Whats-Recyclable-and-Whats-Not-2.pdf",
+   "date": "undated PDF (uploaded 2024-10)"
+  },
+  "wc_omnisource": {
+   "title": "OmniSource flyer: items recycled (linked from the district page)",
+   "url": "https://wellscounty.org/wp-content/uploads/2024/10/What_OER_Recycles.pdf",
+   "date": "undated PDF (uploaded 2024-10)"
+  },
+  "idem_ecycle": {
+   "title": "IDEM: Electronic Waste (items banned from household trash)",
+   "url": "https://www.in.gov/idem/recycle/electronic-waste",
+   "date": "undated web page"
+  },
+  "idem_ewaste_how": {
+   "title": "IDEM: How Do I Get Rid of Electronic Waste",
+   "url": "https://www.in.gov/idem/recycle/electronic-waste/how-do-i-get-rid-of-electronic-waste",
+   "date": "undated web page"
+  },
+  "idem_recyclable": {
+   "title": "IDEM: What Is Recyclable",
+   "url": "https://www.in.gov/idem/recycle/what-is-recyclable/",
+   "date": "undated web page"
+  },
+  "idem_hhw": {
+   "title": "IDEM: Household Hazardous Waste",
+   "url": "https://www.in.gov/idem/waste/solid-waste/household-hazardous-waste/",
+   "date": "undated web page"
+  },
+  "idem_swmd": {
+   "title": "IDEM: Solid Waste Management Districts",
+   "url": "https://www.in.gov/idem/recycle/solid-waste-management-districts/",
+   "date": "undated web page"
+  },
+  "idem_where": {
+   "title": "IDEM: Where to Recycle",
+   "url": "https://www.in.gov/idem/recycle/where-to-recycle",
+   "date": "undated web page"
+  }
+ },
+ "facilities": {
+  "wells_recycling_center": {
+   "name": "Bluffton Recycling Center (Wells County Solid Waste District)",
+   "address": "702 W Wabash Street, Bluffton, IN 46714",
+   "where": "Drop-off at the county recycling center. Stay in your vehicle; staff will help.",
+   "phone": "(260) 824-4828",
+   "sources": [
+    "wc_swd_page",
+    "wc_recyclable",
+    "wc_omnisource"
+   ],
+   "regular_hours": {
+    "Tue": [
+     [
+      "08:00",
+      "16:30"
+     ]
+    ],
+    "Wed": [
+     [
+      "08:00",
+      "16:30"
+     ]
+    ],
+    "Thu": [
+     [
+      "08:00",
+      "16:30"
+     ]
+    ],
+    "Fri": [
+     [
+      "08:00",
+      "16:30"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:00",
+      "12:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Closed Sunday and Monday.",
+    "The county page does not list holiday closures; call ahead around holidays."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": false,
+   "eligibility": [
+    "The county page does not say who may use the center. It says 'all customers' stay in their vehicles."
+   ],
+   "prep": [
+    "Rinse containers. Sort aluminum cans and foil from other metals, and corrugated cardboard from paper if you can.",
+    "TVs and computer monitors (CRTs) cost $20 each. Buy a ticket first at the Wells County Auditor's Office, 102 West Market Street, Suite 205, Bluffton (Mon-Fri 8:00-4:30, phone 260-824-6470). The Auditor does not take credit or debit cards."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "facility",
+   "facility": "wells_recycling_center",
+   "why": "The county page says OmniSource e-waste containers are at the Bluffton Recycling Center. TVs and CRT monitors cost $20 each; buy a ticket at the Auditor's Office first. Indiana law bans TVs, monitors, computers, laptops and tablets from household trash.",
+   "sources": [
+    "wc_swd_page",
+    "wc_omnisource",
+    "idem_ecycle"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "The Bluffton Recycling Center's list says plastic bags and plastic wrap are not accepted. The county page does not say where else to take them.",
+   "sources": [
+    "wc_swd_page",
+    "wc_recyclable"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "IDEM says used clothing in good condition can be donated through charities. The county page lists no textile drop-off.",
+   "sources": [
+    "idem_recyclable",
+    "wc_swd_page"
+   ]
+  },
+  "yard_waste": {
+   "route": "home",
+   "facility": null,
+   "why": "IDEM says leaves are banned from Indiana landfills and should be composted. The county page lists no yard waste drop-off.",
+   "sources": [
+    "idem_recyclable",
+    "wc_swd_page"
+   ]
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "Wells County's yearly HazMat Day (2026: Saturday June 13, Bluffton Middle School) took this item, and the county has posted no 2027 date yet. Call the Solid Waste District at (260) 824-4828 before planning a trip.",
+   "sources": [
+    "wc_hazmat_2026",
+    "wc_swd_page"
+   ]
+  },
+  "paint_latex": {
+   "route": "verify",
+   "facility": null,
+   "why": "Wells County's yearly HazMat Day (2026: June 13) took paints. The county page does not say whether dried latex paint may go in the trash, and no 2027 date is posted. Call (260) 824-4828.",
+   "sources": [
+    "wc_hazmat_2026",
+    "wc_swd_page"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "verify",
+   "facility": null,
+   "why": "HazMat Day (2026: June 13) took household batteries. Neither the county nor IDEM says alkaline batteries may go in the trash. Call (260) 824-4828.",
+   "sources": [
+    "wc_hazmat_2026",
+    "wc_swd_page"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "verify",
+   "facility": null,
+   "why": "HazMat Day (2026: June 13) took household batteries. A flyer linked from the county page lists rechargeable batteries at the recycling center, with a fee that may apply, but the county page does not list them. Call (260) 824-4828 before you go.",
+   "sources": [
+    "wc_hazmat_2026",
+    "wc_swd_page",
+    "wc_omnisource"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "verify",
+   "facility": null,
+   "why": "HazMat Day (2026: June 13) took auto batteries, and no 2027 date is posted. Call (260) 824-4828.",
+   "sources": [
+    "wc_hazmat_2026",
+    "wc_swd_page"
+   ]
+  },
+  "motor_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "Wells County's yearly HazMat Day (2026: Saturday June 13, Bluffton Middle School) took this item, and the county has posted no 2027 date yet. Call the Solid Waste District at (260) 824-4828 before planning a trip.",
+   "sources": [
+    "wc_hazmat_2026",
+    "wc_swd_page"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "Wells County's yearly HazMat Day (2026: Saturday June 13, Bluffton Middle School) took this item, and the county has posted no 2027 date yet. Call the Solid Waste District at (260) 824-4828 before planning a trip.",
+   "sources": [
+    "wc_hazmat_2026",
+    "wc_swd_page"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "An older Bluffton Recycling Center list says aerosol cans are not accepted. The current county page does not list them. IDEM lists steel aerosol cans as recyclable metal. Call (260) 824-4828.",
+   "sources": [
+    "wc_recyclable",
+    "wc_swd_page",
+    "idem_recyclable"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "Wells County's yearly HazMat Day (2026: Saturday June 13, Bluffton Middle School) took this item, and the county has posted no 2027 date yet. Call the Solid Waste District at (260) 824-4828 before planning a trip.",
+   "sources": [
+    "wc_hazmat_2026",
+    "wc_swd_page"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "Wells County's yearly HazMat Day (2026: Saturday June 13, Bluffton Middle School) took this item, and the county has posted no 2027 date yet. Call the Solid Waste District at (260) 824-4828 before planning a trip.",
+   "sources": [
+    "wc_hazmat_2026",
+    "wc_swd_page"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "facility",
+   "facility": "wells_recycling_center",
+   "why": "The county's list accepts newspaper, magazines, office paper, junk mail, paperboard and corrugated cardboard at the Bluffton Recycling Center. Sorting cardboard from paper helps. Neither the county page nor IDEM says anything about curbside pickup.",
+   "sources": [
+    "wc_swd_page",
+    "wc_recyclable"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "No 2027 event dates",
+   "detail": "HazMat Day 2026 was Saturday June 13 (8:00 AM-1:00 PM, Bluffton Middle School, residents only, no business drop-off). The county has not posted 2027 dates. Shred Day (May 30) and Tire Recycling Day (Aug 28, 2026) are also yearly. HazMat Day charged $20 per standard TV and $25 per large or console TV.",
+   "source": "wc_hazmat_2026"
+  },
+  {
+   "topic": "No year-round household hazardous waste site",
+   "detail": "The county pages list only the yearly HazMat Day for paint, chemicals, oil, batteries and aerosols.",
+   "source": "wc_swd_page"
+  },
+  {
+   "topic": "Recycling center hours",
+   "detail": "The county page lists Tue-Fri 8:00-4:30 and Sat 8:00-noon. An older PDF lists the same hours and says the center is closed Sunday and Monday. Neither lists holiday closures.",
+   "source": "wc_swd_page"
+  },
+  {
+   "topic": "TV ticket",
+   "detail": "TVs and CRT monitors need a $20 ticket per item from the County Auditor before drop-off. Cash or check only; cards are not accepted.",
+   "source": "wc_swd_page"
+  },
+  {
+   "topic": "Medicines and sharps",
+   "detail": "Take medicines and sealed sharps to the Bluffton Police Department or Wells County Sheriff's Department any time of year.",
+   "source": "wc_swd_page"
+  },
+  {
+   "topic": "State law",
+   "detail": "Indiana households may not throw TVs, monitors, computers, laptops, tablets and several other electronics in the trash.",
+   "source": "idem_ecycle"
+  }
+ ],
+ "contact": {
+  "name": "Wells County Solid Waste District / Recycling Center",
+  "phone": "(260) 824-4828",
+  "url": "https://www.wellscounty.org/181/Solid-Waste-District"
+ },
+ "directory": {
+  "title": "IDEM: Solid Waste Management Districts (find your county district)",
+  "url": "https://www.in.gov/idem/recycle/solid-waste-management-districts/",
+  "agency": "Indiana Department of Environmental Management"
+ },
+ "unverified": "The county page does not say who may use the recycling center, and lists no holiday closures. 2027 HazMat Day dates are not posted. IDEM's pages did not state the state rule for lead-acid batteries, paint or mercury bulbs, so those were not filled in. Municipal curbside programs (Bluffton, Ossian, Markle, Zanesville) were not checked. The district's own Facebook posts and any retail drop-offs were not used. Rechargeable batteries appear only on the OmniSource company flyer (fee may apply), not on a county list.",
+ "layer_only": true
+}

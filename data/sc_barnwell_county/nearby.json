@@ -1,0 +1,75 @@
+{
+ "_about": "Which county sites to plan for each area, so residents aren't all sent to one site when a closer one takes the same item. Proposed by an auditor from the county's own text (data/<folder>/county.json) and challenged by a second reader on 2026-12-16. by_site keys are 'site|item'; '*' means every area; by_area puts that area's closest site first. Applied by scripts/build_county_rules.py.",
+ "by_site": {
+  "longbranch|textiles": {
+   "*": [
+    "longbranch",
+    "healing_springs",
+    "snelling",
+    "rosemary"
+   ]
+  },
+  "longbranch|paint_latex": {
+   "*": [
+    "longbranch",
+    "healing_springs",
+    "snelling",
+    "rosemary"
+   ]
+  },
+  "longbranch|battery_lead_acid": {
+   "*": [
+    "longbranch",
+    "healing_springs",
+    "snelling",
+    "rosemary"
+   ]
+  },
+  "longbranch|motor_oil": {
+   "*": [
+    "longbranch",
+    "healing_springs",
+    "snelling",
+    "rosemary"
+   ]
+  },
+  "longbranch|cardboard_paper": {
+   "*": [
+    "longbranch",
+    "healing_springs",
+    "snelling",
+    "rosemary"
+   ]
+  }
+ },
+ "by_area": {
+  "Barnwell area": {
+   "longbranch|textiles": "longbranch",
+   "longbranch|paint_latex": "longbranch",
+   "longbranch|battery_lead_acid": "longbranch",
+   "longbranch|motor_oil": "longbranch",
+   "longbranch|cardboard_paper": "longbranch"
+  },
+  "Blackville area": {
+   "longbranch|textiles": "healing_springs",
+   "longbranch|paint_latex": "healing_springs",
+   "longbranch|battery_lead_acid": "healing_springs",
+   "longbranch|motor_oil": "healing_springs",
+   "longbranch|cardboard_paper": "healing_springs"
+  },
+  "Kline-Snelling area": {
+   "longbranch|textiles": "snelling",
+   "longbranch|paint_latex": "snelling",
+   "longbranch|battery_lead_acid": "snelling",
+   "longbranch|motor_oil": "snelling",
+   "longbranch|cardboard_paper": "snelling"
+  },
+  "Williston area": {
+   "longbranch|textiles": "rosemary",
+   "longbranch|paint_latex": "rosemary",
+   "longbranch|battery_lead_acid": "rosemary",
+   "longbranch|motor_oil": "rosemary",
+   "longbranch|cardboard_paper": "rosemary"
+  }
+ }
+}

@@ -1,0 +1,262 @@
+{
+ "_about": "Arlington County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Arlington County",
+ "state": "VA",
+ "sources": {
+  "va_arl_hhm": {
+   "title": "Arlington County: Household Hazardous Materials (HHM) Facility",
+   "url": "https://www.arlingtonva.us/Government/Programs/Recycling-and-Trash/Household-Hazardous-Materials-HHM",
+   "date": "page says location current as of October 2025; footer 2026"
+  },
+  "va_arl_ecare": {
+   "title": "Arlington County: E-CARE",
+   "url": "https://www.arlingtonva.us/Government/Programs/Recycling-and-Trash/Household-Hazardous-Materials-HHM/E-CARE",
+   "date": "Fall 2026 event Oct 17, 2026; footer 2026"
+  },
+  "va_arl_elec": {
+   "title": "Arlington County: Metal, Appliances and Electronics",
+   "url": "https://www.arlingtonva.us/Government/Programs/Recycling-and-Trash/Residential/Curbside-Recycling-Trash/Electronics-Metal",
+   "date": "undated web page (footer 2026)"
+  },
+  "va_arl_battery": {
+   "title": "Arlington County: Proper Battery Disposal",
+   "url": "https://www.arlingtonva.us/Government/Programs/Recycling-and-Trash/Household-Hazardous-Materials-HHM/Battery-Disposal",
+   "date": "undated web page (footer 2026)"
+  },
+  "va_arl_curbside": {
+   "title": "Arlington County: Curbside Recycling & Trash",
+   "url": "https://www.arlingtonva.us/Government/Programs/Recycling-and-Trash/Residential/Curbside-Recycling-Trash",
+   "date": "undated web page (footer 2026)"
+  },
+  "va_arl_recycleright": {
+   "title": "Arlington County: Recycle Right",
+   "url": "https://www.arlingtonva.us/Government/Programs/Recycling-and-Trash/Resources/Recycle-Right",
+   "date": "undated web page (footer 2026)"
+  },
+  "va_9vac20_81_40": {
+   "title": "9VAC20-81-40 Prohibitions (Virginia Solid Waste Management Regulations)",
+   "url": "https://law.lis.virginia.gov/admincode/title9/agency20/chapter81/section40/",
+   "date": "undated web page"
+  },
+  "va_deq_recycling": {
+   "title": "Virginia DEQ recycling page (blocked, 403)",
+   "url": "https://www.deq.virginia.gov/permits-regulations/permits/waste/solid-waste/recycling",
+   "date": "not read"
+  }
+ },
+ "facilities": {
+  "arl_hhm": {
+   "name": "Arlington Household Hazardous Materials Facility and Electronics Collection and Recycling Center",
+   "address": "565 31st St. S., Arlington, VA 22202",
+   "where": "Surface lot across from the Water Pollution Control Plant.",
+   "phone": "703-228-5000",
+   "sources": [
+    "va_arl_hhm",
+    "va_arl_elec"
+   ],
+   "regular_hours": {
+    "Sat": [
+     [
+      "09:00",
+      "15:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Saturday 9 a.m. to 3 p.m., no appointment needed.",
+    "Monday to Thursday by appointment only (call 703-228-5000, 7 a.m. to 7 p.m. weekdays).",
+    "Closed on spring and fall E-CARE days, and on the Saturday closest to or on Memorial Day, Juneteenth, July 4, Labor Day, Veterans Day, Thanksgiving, Christmas and New Year's Day. The page points to the County Holiday Schedule for dates; exact Saturday dates are not on the page."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Free, for Arlington County residents and employees only.",
+    "Business and commercial waste is not accepted."
+   ],
+   "prep": [
+    "Latex paint more than 25% full only. Bring motor oil in a sealed container.",
+    "Not accepted: ammunition, explosives, friable asbestos, medical waste, prescription drugs."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "facility",
+   "facility": "arl_hhm",
+   "why": "Arlington takes TVs, computers and other electronics at the Household Hazardous Materials Facility on Saturdays, 9 a.m. to 3 p.m. Other electronics are free. CRT TVs cost $20 and CRT monitors $15, paid by check to Arlington County Treasurer at drop-off. You can also schedule a curbside pickup (703-228-5000) or use the spring and fall E-CARE events.",
+   "sources": [
+    "va_arl_elec",
+    "va_arl_hhm",
+    "va_arl_ecare"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "Arlington says plastic bags and films do not go in the recycling cart. Take them to the bins at many grocery and big-box stores. OneTrip cannot pick a store for you.",
+   "sources": [
+    "va_arl_curbside",
+    "va_arl_recycleright"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "The Arlington pages we read do not give a textile drop-off site. An older county guide says to donate clothing and shoes. Check with the county at 703-228-5000.",
+   "sources": [
+    "va_arl_curbside"
+   ]
+  },
+  "yard_waste": {
+   "route": "home",
+   "facility": null,
+   "why": "Arlington collects yard waste year-round in the green curbside cart, together with food scraps.",
+   "sources": [
+    "va_arl_curbside"
+   ]
+  },
+  "paint_oil": {
+   "route": "facility",
+   "facility": "arl_hhm",
+   "why": "The Household Hazardous Materials Facility takes oil-based paint. There is no curbside pickup for it. Go on a Saturday, 9 a.m. to 3 p.m.",
+   "sources": [
+    "va_arl_hhm"
+   ]
+  },
+  "paint_latex": {
+   "route": "facility",
+   "facility": "arl_hhm",
+   "why": "If a latex paint can is 25% full or less, mix in kitty litter until solid and put it in your trash cart. If it is more than 25% full, take it to the Household Hazardous Materials Facility on a Saturday.",
+   "sources": [
+    "va_arl_hhm"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "verify",
+   "facility": null,
+   "why": "Arlington's pages disagree. The HHM and curbside pages say alkaline and zinc carbon batteries can go in the trash. The battery page says keep all batteries out of trash and recycling. Call 703-228-5000 to confirm, or take them to a County fire station or the HHM Facility.",
+   "sources": [
+    "va_arl_hhm",
+    "va_arl_battery"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "facility",
+   "facility": "arl_hhm",
+   "why": "Arlington says rechargeable, lithium and button batteries must not go in curbside carts or trash because of fire risk. Take them to the HHM Facility on a Saturday, or to County fire stations 1, 2, 4, 5, 8 or 9. The page gives no fire station hours, so call 703-228-5000 first.",
+   "sources": [
+    "va_arl_battery",
+    "va_arl_hhm"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "facility",
+   "facility": "arl_hhm",
+   "why": "Virginia law bans used lead-acid batteries from household trash. Arlington takes car batteries at the HHM Facility on a Saturday, or in curbside recycling.",
+   "sources": [
+    "va_9vac20_81_40",
+    "va_arl_battery",
+    "va_arl_hhm"
+   ]
+  },
+  "motor_oil": {
+   "route": "facility",
+   "facility": "arl_hhm",
+   "why": "The HHM Facility takes used motor oil. Pour it from a clean drain pan into a leak-proof container and do not mix it with other fluids. Go on a Saturday, 9 a.m. to 3 p.m.",
+   "sources": [
+    "va_arl_hhm"
+   ]
+  },
+  "household_chemicals": {
+   "route": "facility",
+   "facility": "arl_hhm",
+   "why": "The HHM Facility takes flammable, corrosive and poisonous household products, plus pesticides and fertilizer. Go on a Saturday, 9 a.m. to 3 p.m.",
+   "sources": [
+    "va_arl_hhm"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "The Arlington pages we read do not say about empty aerosol cans. An older county guide puts empty cans in the blue cart. Check the county's Where Does It Go tool or call 703-228-5000.",
+   "sources": [
+    "va_arl_hhm"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "facility",
+   "facility": "arl_hhm",
+   "why": "The HHM Facility takes aerosol products that are flammable, corrosive or poisonous, which includes spray paint. Go on a Saturday, 9 a.m. to 3 p.m.",
+   "sources": [
+    "va_arl_hhm"
+   ]
+  },
+  "aerosol_other": {
+   "route": "facility",
+   "facility": "arl_hhm",
+   "why": "The HHM Facility takes aerosol products that are flammable, corrosive or poisonous. Go on a Saturday, 9 a.m. to 3 p.m.",
+   "sources": [
+    "va_arl_hhm"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "home",
+   "facility": null,
+   "why": "Put cardboard and mixed paper loose in the blue recycling cart. Empty and flatten boxes. Shredded paper does not go in the blue cart.",
+   "sources": [
+    "va_arl_curbside",
+    "va_arl_recycleright"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "No 2027 E-CARE dates",
+   "detail": "The fall 2026 E-CARE was Oct 17, 2026. No 2027 dates are posted yet.",
+   "source": "va_arl_ecare"
+  },
+  {
+   "topic": "Holiday closures",
+   "detail": "The HHM page names holidays but gives no dates. Call 703-228-5000 before a holiday Saturday.",
+   "source": "va_arl_hhm"
+  },
+  {
+   "topic": "Weekday appointments",
+   "detail": "Weekday HHM drop-off is by appointment only, so OneTrip plans Saturdays only.",
+   "source": "va_arl_hhm"
+  },
+  {
+   "topic": "Conflicting battery advice",
+   "detail": "The HHM and curbside pages say alkaline batteries can go in the trash. The battery page says no batteries in trash or recycling.",
+   "source": "va_arl_battery"
+  },
+  {
+   "topic": "CRT fees",
+   "detail": "CRT TVs cost $20 and CRT monitors $15 at drop-off or curbside.",
+   "source": "va_arl_elec"
+  },
+  {
+   "topic": "Virginia electronics law",
+   "detail": "The state rule found only lets a locality bar CRTs from disposal if it runs a CRT recycling program. We found no Arlington ban in the pages read.",
+   "source": "va_9vac20_81_40"
+  },
+  {
+   "topic": "Fire station battery hours",
+   "detail": "The battery page gives no hours for fire stations. Call before going.",
+   "source": "va_arl_battery"
+  }
+ ],
+ "contact": {
+  "name": "Arlington County Solid Waste Bureau customer contact center",
+  "phone": "703-228-5000",
+  "url": "https://www.arlingtonva.us/Government/Programs/Recycling-and-Trash/Household-Hazardous-Materials-HHM"
+ },
+ "directory": {
+  "title": "Virginia DEQ recycling and solid waste",
+  "url": "https://www.deq.virginia.gov/permits-regulations/permits/waste/solid-waste/recycling",
+  "agency": "Virginia Department of Environmental Quality"
+ },
+ "unverified": "arlingtonva.us pages were read through a fetch tool on 2026-12-16 (checker). Virginia DEQ returned 403 and was not read, so the directory link is unchecked. No statewide paint, e-waste or thermostat program was checked. Arlington's Where Does It Go tool and fire station battery hours were not read. Textiles and empty aerosol cans are not covered on the Recycle Right or curbside pages.",
+ "layer_only": true
+}

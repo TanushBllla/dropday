@@ -1,0 +1,408 @@
+{
+  "region": "Carrollton area, Carroll County, KY",
+  "town": {
+    "name": "Carrollton area",
+    "county": "Carroll County, KY",
+    "geoid": "2104190608",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.carrollcountygov.us/solid-waste, call Carroll County Solid Waste (P.J. Knight, county solid waste coordinator) at (502) 525-7461.",
+  "sources": {
+    "ky_swc_directory": {
+      "title": "Solid Waste Coordinators (Kentucky Energy and Environment Cabinet)",
+      "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Documents/Solid%20Waste%20Coordinators.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "ky_recycling_facilities": {
+      "title": "Kentucky Recycling Facilities By County (Cabinet)",
+      "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Documents/RecyclingFacilities.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "carroll_solid_waste": {
+      "title": "Carroll County Solid Waste (Fiscal Court site)",
+      "url": "https://www.carrollcountygov.us/solid-waste",
+      "last_checked": "2026-12-15"
+    },
+    "carroll_road_dept": {
+      "title": "Carroll County Road Department page (does not mention a drop-off)",
+      "url": "https://www.carrollcountygov.us/road-department",
+      "last_checked": "2026-12-15"
+    },
+    "ky_paint_factsheet": {
+      "title": "Paint disposal fact sheet (Kentucky Division of Waste Management)",
+      "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/Fact%20Sheets/Paintdisposalfactsheet.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "ky_battery_factsheet": {
+      "title": "Household Batteries fact sheet (Kentucky Division of Waste Management)",
+      "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/Fact%20Sheets/Fact_sheet_Batteries.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "ky_oil_factsheet": {
+      "title": "Disposal of antifreeze and used oil fact sheet (Kentucky Division of Waste Management)",
+      "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Documents/Disposal%20of%20antifreeze%20and%20used%20oil.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "ky_escrap_laws": {
+      "title": "E-Scrap Laws (Kentucky Energy and Environment Cabinet)",
+      "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Pages/e-scrap-laws.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "ky_recycling_page": {
+      "title": "Recycling and Local Assistance (Kentucky Energy and Environment Cabinet)",
+      "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Pages/default.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "rumpke_carroll": {
+      "title": "Rumpke: Trash & Recycling Services in Carroll County, KY (private hauler, lead only, not cited for any item)",
+      "url": "https://rumpke.com/about-us/service-areas/ky/carroll-county",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No county drop-off found",
+      "detail": "The county Solid Waste page lists only a director, nuisance forms and a phone number. It posts no convenience center, recycling center, hours or accepted items. The state's July 2025 directory lists only the Road Department drop-off (scrap metal, white goods, antifreeze).",
+      "source": "carroll_solid_waste"
+    },
+    {
+      "topic": "No 2027 event dates posted",
+      "detail": "We found no household hazardous waste or electronics collection dates for Carroll County, KY.",
+      "source": "ky_swc_directory"
+    },
+    {
+      "topic": "Waste tire event",
+      "detail": "A web search result listed a fall 2026 waste tire collection at the Road Department, 607 Park Avenue, Sept 10-12. It was not read at its source, so not used as an event. Tires are not a OneTrip item.",
+      "source": "carroll_road_dept"
+    },
+    {
+      "topic": "Oil-based paint and hazardous items",
+      "detail": "The state sends residents to the county solid waste coordinator for oil-based paint.",
+      "source": "ky_paint_factsheet"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Carroll County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "ky_swc_directory"
+    }
+  ],
+  "facilities": {},
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "Kentucky does not ban household electronics from the trash. The state says households may put them in the garbage if the trash collector and landfill accept them. Ask the Carroll County Solid Waste office, (502) 525-7461, if there is a place to recycle them. Call Carroll County Solid Waste (P.J. Knight, county solid waste coordinator) at (502) 525-7461.",
+        "sources": [
+          "ky_escrap_laws",
+          "carroll_solid_waste"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "Kentucky does not ban household electronics from the trash. The state says households may put them in the garbage if the trash collector and landfill accept them. Ask the Carroll County Solid Waste office, (502) 525-7461, if there is a place to recycle them. Call Carroll County Solid Waste (P.J. Knight, county solid waste coordinator) at (502) 525-7461.",
+        "sources": [
+          "ky_escrap_laws",
+          "carroll_solid_waste"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "No Carroll County or state page we found says where to take plastic bags. Ask the county Solid Waste office, (502) 525-7461. Call Carroll County Solid Waste (P.J. Knight, county solid waste coordinator) at (502) 525-7461.",
+        "sources": [
+          "carroll_solid_waste"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "The state says oil-based paint should not be allowed to evaporate because the fumes are toxic and flammable. It tells residents to contact the county solid waste coordinator, P.J. Knight, (502) 525-7461, for the preferred way to handle it. Call Carroll County Solid Waste (P.J. Knight, county solid waste coordinator) at (502) 525-7461.",
+          "sources": [
+            "ky_paint_factsheet",
+            "ky_swc_directory"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "home",
+          "why": "No trip needed: the state says to mix a thickener such as cat litter or sand into small amounts of latex paint and let it dry outside. Once solid, set the open can out for garbage pickup. Do not pour it down a drain or on the ground.",
+          "sources": [
+            "ky_paint_factsheet"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. The state says oil-based paint should not be allowed to evaporate because the fumes are toxic and flammable. It tells residents to contact the county solid waste coordinator, P.J. Knight, (502) 525-7461, for the preferred way to handle it. No trip needed: the state says to mix a thickener such as cat litter or sand into small amounts of latex paint and let it dry outside. Once solid, set the open can out for garbage pickup. Do not pour it down a drain or on the ground. Call Carroll County Solid Waste (P.J. Knight, county solid waste coordinator) at (502) 525-7461.",
+          "sources": [
+            "ky_paint_factsheet",
+            "ky_swc_directory"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "home",
+          "why": "No trip needed: the state says households may put dry-cell batteries, including alkaline, in the garbage. Their only recycling option now is mail-back collection boxes.",
+          "sources": [
+            "ky_battery_factsheet"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "The state says households may put dry-cell batteries in the garbage, and that some stores accept button cells. It names no Carroll County drop-off. Ask the county Solid Waste office, (502) 525-7461. Call Carroll County Solid Waste (P.J. Knight, county solid waste coordinator) at (502) 525-7461.",
+          "sources": [
+            "ky_battery_factsheet",
+            "carroll_solid_waste"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "The state says to take car batteries to the wholesaler or retailer when you buy a new battery. Call the seller to check they will take it. Do not pour out the battery acid. Call Carroll County Solid Waste (P.J. Knight, county solid waste coordinator) at (502) 525-7461.",
+          "sources": [
+            "ky_battery_factsheet"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. No trip needed: the state says households may put dry-cell batteries, including alkaline, in the garbage. Their only recycling option now is mail-back collection boxes. The state says households may put dry-cell batteries in the garbage, and that some stores accept button cells. It names no Carroll County drop-off. Ask the county Solid Waste office, (502) 525-7461. The state says to take car batteries to the wholesaler or retailer when you buy a new battery. Call the seller to check they will take it. Do not pour out the battery acid. Call Carroll County Solid Waste (P.J. Knight, county solid waste coordinator) at (502) 525-7461.",
+          "sources": [
+            "ky_battery_factsheet",
+            "carroll_solid_waste"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "The state says used oil must not go in the garbage or on the ground, and that some service stations and businesses collect it. It names no Carroll County site that OneTrip can confirm. Ask the county Solid Waste office, (502) 525-7461. Call Carroll County Solid Waste (P.J. Knight, county solid waste coordinator) at (502) 525-7461.",
+        "sources": [
+          "ky_oil_factsheet",
+          "carroll_solid_waste"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "We found no posted Carroll County household hazardous waste site or event. Ask the county Solid Waste office, (502) 525-7461, when the next collection is. Call Carroll County Solid Waste (P.J. Knight, county solid waste coordinator) at (502) 525-7461.",
+        "sources": [
+          "carroll_solid_waste",
+          "ky_swc_directory"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "No Carroll County or state page we found lists a place for old clothes or textiles. Ask the county Solid Waste office, (502) 525-7461. Call Carroll County Solid Waste (P.J. Knight, county solid waste coordinator) at (502) 525-7461.",
+        "sources": [
+          "carroll_solid_waste"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "No Carroll County page we found says how to handle yard waste. Ask the county Solid Waste office, (502) 525-7461. Call Carroll County Solid Waste (P.J. Knight, county solid waste coordinator) at (502) 525-7461.",
+        "sources": [
+          "carroll_solid_waste"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "carroll_solid_waste"
+        ],
+        "why": "OneTrip couldn't confirm Carrollton area's curbside pickup for paper and cardboard. Call Carroll County Solid Waste (P.J. Knight, county solid waste coordinator) at (502) 525-7461."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "No Carroll County or state page we found covers empty aerosol cans. Ask the county Solid Waste office, (502) 525-7461. Call Carroll County Solid Waste (P.J. Knight, county solid waste coordinator) at (502) 525-7461.",
+          "sources": [
+            "carroll_solid_waste"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "No Carroll County or state page we found covers cans that are not empty. Ask the county Solid Waste office, (502) 525-7461. Call Carroll County Solid Waste (P.J. Knight, county solid waste coordinator) at (502) 525-7461.",
+          "sources": [
+            "carroll_solid_waste"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "No Carroll County or state page we found covers cans that are not empty. Ask the county Solid Waste office, (502) 525-7461. Call Carroll County Solid Waste (P.J. Knight, county solid waste coordinator) at (502) 525-7461.",
+          "sources": [
+            "carroll_solid_waste"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. No Carroll County or state page we found covers cans that are not empty. Ask the county Solid Waste office, (502) 525-7461. Call Carroll County Solid Waste (P.J. Knight, county solid waste coordinator) at (502) 525-7461.",
+          "sources": [
+            "carroll_solid_waste"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Carrollton area's policy for bottles and cans, so it won't guess. Call Carroll County Solid Waste (P.J. Knight, county solid waste coordinator) at (502) 525-7461.",
+        "sources": [
+          "ky_swc_directory"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Carrollton area's policy for fluorescent tubes, so it won't guess. Call Carroll County Solid Waste (P.J. Knight, county solid waste coordinator) at (502) 525-7461.",
+          "sources": [
+            "ky_swc_directory"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Carrollton area's policy for CFLs, so it won't guess. Call Carroll County Solid Waste (P.J. Knight, county solid waste coordinator) at (502) 525-7461.",
+          "sources": [
+            "ky_swc_directory"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Carrollton area's policy for LED and older-style bulbs, so it won't guess. Call Carroll County Solid Waste (P.J. Knight, county solid waste coordinator) at (502) 525-7461.",
+          "sources": [
+            "ky_swc_directory"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Carroll County Solid Waste (P.J. Knight, county solid waste coordinator) at (502) 525-7461.",
+          "sources": [
+            "ky_swc_directory"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Carrollton area's policy for car tires, so it won't guess. Call Carroll County Solid Waste (P.J. Knight, county solid waste coordinator) at (502) 525-7461.",
+        "sources": [
+          "ky_swc_directory"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Carrollton area's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Carroll County Solid Waste (P.J. Knight, county solid waste coordinator) at (502) 525-7461.",
+          "sources": [
+            "ky_swc_directory"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Carrollton area's policy for large appliances, so it won't guess. Call Carroll County Solid Waste (P.J. Knight, county solid waste coordinator) at (502) 525-7461.",
+          "sources": [
+            "ky_swc_directory"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Carrollton area's policy for scrap metal, so it won't guess. Call Carroll County Solid Waste (P.J. Knight, county solid waste coordinator) at (502) 525-7461.",
+          "sources": [
+            "ky_swc_directory"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Carroll County Solid Waste (P.J. Knight, county solid waste coordinator) at (502) 525-7461.",
+          "sources": [
+            "ky_swc_directory"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Carrollton area's policy for propane tanks, so it won't guess. Call Carroll County Solid Waste (P.J. Knight, county solid waste coordinator) at (502) 525-7461.",
+          "sources": [
+            "ky_swc_directory"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Carrollton area sends these, so it won't guess. Never put one in the trash or recycling. Call Carroll County Solid Waste (P.J. Knight, county solid waste coordinator) at (502) 525-7461.",
+          "sources": [
+            "ky_swc_directory"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Carroll County Solid Waste (P.J. Knight, county solid waste coordinator) at (502) 525-7461.",
+          "sources": [
+            "ky_swc_directory"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "ky_swc_directory"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

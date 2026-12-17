@@ -1,0 +1,500 @@
+{
+  "region": "Salem, Rockingham County, NH",
+  "town": {
+    "name": "Salem",
+    "county": "Rockingham County, NH",
+    "geoid": "3301566660"
+  },
+  "fallback_contact": "Check https://www.des.nh.gov/waste/household-hazardous-waste, call NH Department of Environmental Services (NHDES), Household Hazardous Waste program at 603-271-2047, or ask Salem at 603-890-2164.",
+  "sources": {
+    "nh_rsa_149m": {
+      "title": "NH RSA Chapter 149-M, Solid Waste Management (NH General Court, official statute text)",
+      "url": "https://www.gencourt.state.nh.us/rsa/html/X/149-M/149-M-mrg.htm",
+      "last_checked": "2026-12-15"
+    },
+    "nh_rsa_149m_27": {
+      "title": "NH RSA 149-M:27 Disposal Prohibited",
+      "url": "https://www.gencourt.state.nh.us/rsa/html/X/149-M/149-M-27.htm",
+      "last_checked": "2026-12-15"
+    },
+    "paintcare_states": {
+      "title": "PaintCare States (PaintCare, official program site)",
+      "url": "https://www.paintcare.org/paintcare-states/",
+      "last_checked": "2026-12-15"
+    },
+    "nh_des_hhw": {
+      "title": "NH DES Household Hazardous Waste (blocked: HTTP 403, not read; URL as linked from the City of Manchester and City of Portsmouth official pages)",
+      "url": "https://www.des.nh.gov/waste/household-hazardous-waste",
+      "last_checked": "2026-12-15"
+    },
+    "portsmouth_hhw": {
+      "title": "City of Portsmouth Household Hazardous Waste Day (official city page; gives the NH DES HHW phone)",
+      "url": "https://www.portsmouthnh.gov/publicworks/solid-waste-recycling/household-hazardous-waste-day",
+      "last_checked": "2026-12-15"
+    },
+    "manchester_hhw": {
+      "title": "City of Manchester Hazardous Waste (official city page; links to the NH DES HHW page)",
+      "url": "https://www.manchesternh.gov/Departments/Trash-and-Recycling/Hazardous-Waste",
+      "last_checked": "2026-12-15"
+    },
+    "salem_town": {
+      "title": "Salem: recycling and public works",
+      "url": "https://salemnh.gov/509/Recycling-Information",
+      "last_checked": "2026-12-15"
+    },
+    "salem_source_1": {
+      "title": "Transfer Station / Solid Waste (Town of Salem); Recycling Information; Transfer Station Holiday Hours 2026 and 2027",
+      "url": "https://salemnh.gov/506/Transfer-Station-Solid-Waste",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No statewide facility",
+      "detail": "OneTrip found no drop-off facility open to every New Hampshire resident. Towns mostly run their own transfer stations and household hazardous waste days.",
+      "source": "nh_rsa_149m"
+    },
+    {
+      "topic": "Electronics and batteries banned from the trash",
+      "detail": "State law bans electronic devices, wet-cell (car) batteries and, since July 1, 2025, lithium-ion batteries from landfills and incinerators.",
+      "source": "nh_rsa_149m_27"
+    },
+    {
+      "topic": "Mercury items banned from the trash",
+      "detail": "State law says no one may knowingly throw mercury-added products in landfills, transfer stations or incinerators; they must be kept separate for recycling or hazardous waste disposal.",
+      "source": "nh_rsa_149m"
+    },
+    {
+      "topic": "Yard waste banned from landfills",
+      "detail": "State law bans leaves and yard waste from landfills and incinerators.",
+      "source": "nh_rsa_149m_27"
+    },
+    {
+      "topic": "No PaintCare program",
+      "detail": "New Hampshire is not listed on PaintCare's list of states, so there is no PaintCare paint drop-off network here.",
+      "source": "paintcare_states"
+    },
+    {
+      "topic": "State agency site blocked",
+      "detail": "The NH DES website returned HTTP 403 to OneTrip, so its household hazardous waste collection list and recycling advice were not read.",
+      "source": "nh_des_hhw"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "Tires are on the 'not allowed' list, but the town names no other place for them, so tires is ask.",
+      "source": "salem_town"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "The town lists 'Refrigerators need the door removed', so refrigerators count as taken; air conditioners and freezers are not named.",
+      "source": "salem_town"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "Light bulbs are listed only as non-recyclable, with no instruction, so bulbs are ask.",
+      "source": "salem_town"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "Holiday closures are listed only for dates after 2026-12-15.",
+      "source": "salem_town"
+    }
+  ],
+  "facilities": {
+    "salem_dropoff": {
+      "name": "Salem Transfer Station",
+      "address": "101 to 109 Shannon Road, Salem, NH 03079",
+      "where": "",
+      "regular_hours": {
+        "Tue": [
+          [
+            "07:00",
+            "14:45"
+          ]
+        ],
+        "Wed": [
+          [
+            "07:00",
+            "18:45"
+          ]
+        ],
+        "Thu": [
+          [
+            "07:00",
+            "14:45"
+          ]
+        ],
+        "Fri": [
+          [
+            "07:00",
+            "14:45"
+          ]
+        ],
+        "Sat": [
+          [
+            "07:00",
+            "14:45"
+          ]
+        ]
+      },
+      "phone": "603-890-2164",
+      "sources": [
+        "salem_source_1"
+      ],
+      "schedule_notes": [
+        "Hours as published: Hours of Operation: Tuesday, Thursday through Saturday 7 am - 2:45 pm; Wednesday (Extended Hours) 7 am - 6:45 pm",
+        "Christmas Eve, New Year's Eve and the day after Thanksgiving: open 7a - 2:45p."
+      ],
+      "closures": [
+        "2026-12-25",
+        "2027-01-01",
+        "2027-01-18",
+        "2027-02-15",
+        "2027-05-31",
+        "2027-06-18",
+        "2027-07-04",
+        "2027-07-05",
+        "2027-09-06",
+        "2027-10-11",
+        "2027-11-11",
+        "2027-11-25",
+        "2027-12-25",
+        "2028-01-01"
+      ],
+      "closures_checked": true,
+      "eligibility_known": true,
+      "eligibility": [
+        "The Transfer Station is for residents only. Businesses must make arrangements with private haulers.",
+        "Permit/Stickers are required, permanently affixed inside the top left of the window. Strictly enforced.",
+        "Stickers are sold at the Town Clerk/Collections office in Town Hall with a vehicle registration showing a Salem address (non-residents who own property in Salem show proof of ownership). The permit costs $60 and expires September 30 each year. Residents 65 or older get one free permit for a personal vehicle.",
+        "Each household gets three bulky coupons a year for furniture, mattresses, carpet, etc. Bulky coupons are not needed for metal and brush/leaves.",
+        "A $10 TV/monitor coupon is required for any video device with a screen 4 inches or larger."
+      ],
+      "prep": []
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "facility",
+        "facility": "salem_dropoff",
+        "why": "Salem Transfer Station takes computers or laptops. Electronic waste is taken. Any device with a screen 4 inches or larger needs a $10 TV/monitor coupon from Town Hall.",
+        "sources": [
+          "salem_source_1",
+          "salem_town"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "facility",
+        "facility": "salem_dropoff",
+        "why": "Salem Transfer Station takes TVs or other electronics.",
+        "sources": [
+          "salem_source_1"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip could not find a statewide rule for plastic bags. Check with your town transfer station. Ask Salem at 603-890-2164.",
+        "sources": [
+          "nh_rsa_149m"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "New Hampshire is not on PaintCare's list of states, so there is no PaintCare paint drop-off network here. Ask your town about its household hazardous waste collection day. Ask Salem at 603-890-2164.",
+          "sources": [
+            "paintcare_states"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "Salem Transfer Station takes latex paint only when it is completely dried out. Liquid paint is refused, so dry it out first or check with the transfer station.",
+          "sources": [
+            "salem_source_1"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. New Hampshire is not on PaintCare's list of states, so there is no PaintCare paint drop-off network here. Ask your town about its household hazardous waste collection day. New Hampshire is not on PaintCare's list of states with a paint drop-off program, and OneTrip could not read the state's own advice on latex paint. Ask your town transfer station. Ask Salem at 603-890-2164.",
+          "sources": [
+            "paintcare_states"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "State law limits mercury in alkaline batteries sold in New Hampshire, but OneTrip could not read state advice on throwing them away. Ask your town transfer station. Ask Salem at 603-890-2164.",
+          "sources": [
+            "nh_rsa_149m"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "Since July 1, 2025, New Hampshire law (RSA 149-M:27) bans lithium-ion batteries from landfills and incinerators. Ask your town transfer station or household hazardous waste day how to recycle them; OneTrip found no statewide drop-off site. Ask Salem at 603-890-2164.",
+          "sources": [
+            "nh_rsa_149m_27"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "facility",
+          "facility": "salem_dropoff",
+          "why": "Salem Transfer Station takes car batteries.",
+          "sources": [
+            "salem_source_1"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. State law limits mercury in alkaline batteries sold in New Hampshire, but OneTrip could not read state advice on throwing them away. Ask your town transfer station. Since July 1, 2025, New Hampshire law (RSA 149-M:27) bans lithium-ion batteries from landfills and incinerators. Ask your town transfer station or household hazardous waste day how to recycle them; OneTrip found no statewide drop-off site. New Hampshire law (RSA 149-M:27) bans wet-cell batteries, such as car batteries, from landfills and incinerators. Ask your town transfer station how it takes them. Ask Salem at 603-890-2164.",
+          "sources": [
+            "nh_rsa_149m",
+            "nh_rsa_149m_27"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "State law lets towns fund collection of residents' used motor oil, car batteries and tires (RSA 149-M:18), but each town runs its own. Ask your town transfer station. Ask Salem at 603-890-2164.",
+        "sources": [
+          "nh_rsa_149m"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "In New Hampshire, towns and regions hold their own household hazardous waste collection days. OneTrip could not read the state's list (the NH DES site blocked us), so check your town for dates or call NH DES at 603-271-2047. Ask Salem at 603-890-2164.",
+        "sources": [
+          "nh_des_hhw",
+          "portsmouth_hhw"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip could not find a statewide rule for clothing and textiles. Check with your town transfer station. Ask Salem at 603-890-2164.",
+        "sources": [
+          "nh_rsa_149m"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "facility",
+        "facility": "salem_dropoff",
+        "why": "Salem Transfer Station takes brush or leaves. Brush under 4 inches across goes in the brush pile; leaves and grass in a separate pile.",
+        "sources": [
+          "salem_source_1",
+          "salem_town"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "facility",
+        "facility": "salem_dropoff",
+        "why": "Salem doesn't list cardboard in its curbside pickup, but Salem Transfer Station takes it.",
+        "sources": [
+          "salem_source_1"
+        ]
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "OneTrip could not find a statewide rule for empty aerosol cans. Ask your town transfer station. Ask Salem at 603-890-2164.",
+          "sources": [
+            "nh_rsa_149m"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "OneTrip could not find statewide advice for spray paint cans that are not empty. Ask your town about its household hazardous waste collection day. Ask Salem at 603-890-2164.",
+          "sources": [
+            "nh_rsa_149m"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "OneTrip could not find statewide advice for aerosol cans that are not empty. Ask your town about its household hazardous waste collection day. Ask Salem at 603-890-2164.",
+          "sources": [
+            "nh_rsa_149m"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. OneTrip could not find statewide advice for spray paint cans that are not empty. Ask your town about its household hazardous waste collection day. OneTrip could not find statewide advice for aerosol cans that are not empty. Ask your town about its household hazardous waste collection day. Ask Salem at 603-890-2164.",
+          "sources": [
+            "nh_rsa_149m"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "facility",
+        "facility": "salem_dropoff",
+        "why": "Salem Transfer Station takes bottles and cans. Glass bottles and jars and metal cans go in single-stream recycling at the transfer station. Recycling is mandatory.",
+        "sources": [
+          "salem_town"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Salem's policy for fluorescent tubes, so it won't guess. Ask Salem at 603-890-2164.",
+          "sources": [
+            "salem_source_1"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Salem's policy for CFLs, so it won't guess. Ask Salem at 603-890-2164.",
+          "sources": [
+            "salem_source_1"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Salem's policy for LED and older-style bulbs, so it won't guess. Ask Salem at 603-890-2164.",
+          "sources": [
+            "salem_source_1"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Ask Salem at 603-890-2164.",
+          "sources": [
+            "salem_source_1"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Salem's policy for car tires, so it won't guess. Ask Salem at 603-890-2164.",
+        "sources": [
+          "salem_source_1"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "facility",
+          "facility": "salem_dropoff",
+          "why": "Salem Transfer Station takes fridges, freezers and other cooling appliances. Refrigerators need the door removed. See the attendant.",
+          "sources": [
+            "salem_source_1"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "facility",
+          "facility": "salem_dropoff",
+          "why": "Salem Transfer Station takes large appliances. White goods (washer/dryers) go with scrap metal; no coupon needed. See the attendant.",
+          "sources": [
+            "salem_source_1"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "facility",
+          "facility": "salem_dropoff",
+          "why": "Salem Transfer Station takes scrap metal. Clean scrap metal is taken; no coupon needed. See the attendant.",
+          "sources": [
+            "salem_source_1"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Ask Salem at 603-890-2164.",
+          "sources": [
+            "salem_source_1"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "facility",
+          "facility": "salem_dropoff",
+          "why": "Salem Transfer Station takes propane tanks. Propane tanks are taken with white goods and scrap metal; see the attendant.",
+          "sources": [
+            "salem_source_1"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Salem sends these, so it won't guess. Never put one in the trash or recycling. Ask Salem at 603-890-2164.",
+          "sources": [
+            "nh_rsa_149m"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Ask Salem at 603-890-2164.",
+          "sources": [
+            "salem_source_1"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "nh_rsa_149m"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

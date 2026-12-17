@@ -1,0 +1,246 @@
+{
+ "_about": "Franklin County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Franklin County",
+ "state": "MS",
+ "sources": {
+  "ms_franklin_solidwaste": {
+   "title": "Franklin County Solid Waste",
+   "url": "https://www.franklincountyms.gov/solid-waste",
+   "date": "undated web page (footer (c) 2026)"
+  },
+  "ms_mdeq_ewaste": {
+   "title": "MDEQ Electronic Waste",
+   "url": "https://www.mdeq.ms.gov/land/waste-division/solid-waste-management-programs/electronic-waste/",
+   "date": "undated web page (footer (c) 2026)"
+  },
+  "ms_mdeq_ewaste_local": {
+   "title": "MDEQ Local Government Collection Programs (e-waste)",
+   "url": "https://www.mdeq.ms.gov/land/waste-division/solid-waste-management-programs/electronic-waste/local-government-collection-programs/",
+   "date": "undated web page (footer (c) 2026)"
+  },
+  "ms_mdeq_batteries": {
+   "title": "MDEQ FAQ: Batteries",
+   "url": "https://www.mdeq.ms.gov/land/waste-division/solid-waste-management-programs/recycling/faqs/batteries/",
+   "date": "undated web page (footer (c) 2026)"
+  },
+  "ms_mdeq_recycling": {
+   "title": "MDEQ Recycling and Waste Reduction Programs",
+   "url": "https://www.mdeq.ms.gov/land/waste-division/solid-waste-management-programs/recycling/",
+   "date": "undated web page (footer (c) 2026)"
+  }
+ },
+ "facilities": {
+  "ms_franklin_bude_compactor": {
+   "name": "Bude Compactor (Franklin County transfer station)",
+   "address": "720 D Street, Bude, MS 39630",
+   "where": "Bude",
+   "phone": "601-384-5875",
+   "sources": [
+    "ms_franklin_solidwaste"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "08:30",
+      "17:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "08:30",
+      "17:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "08:30",
+      "17:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "08:30",
+      "17:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "08:30",
+      "17:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:30",
+      "17:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Hours as posted on the county page (Monday to Saturday, 8:30am to 5:00pm). Holiday closures are not listed."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": false,
+   "eligibility": [],
+   "prep": [
+    "Not accepted per county: liquid paint, propane/butane tanks, asbestos, rubbish, car batteries, other harmful materials."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "verify",
+   "facility": null,
+   "why": "MDEQ's e-waste program is informational only and sends residents to local programs. MDEQ lists no Franklin County program (only DeSoto County and a Jackson-area event). Call the county solid waste office at 601-384-5400 to ask.",
+   "sources": [
+    "ms_mdeq_ewaste",
+    "ms_mdeq_ewaste_local"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "Neither the county nor MDEQ pages we found say anything about plastic bags. Call the county solid waste office at 601-384-5400.",
+   "sources": [
+    "ms_franklin_solidwaste"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "Neither the county nor MDEQ pages we found say anything about textiles. Call the county solid waste office at 601-384-5400.",
+   "sources": [
+    "ms_franklin_solidwaste"
+   ]
+  },
+  "yard_waste": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county's solid waste page lists the Bude transfer station but does not say it takes this item. The county page says sticks and rubbish are not picked up at the curb and must go to the transfer station, but it also lists rubbish as not accepted there. Call 601-384-5400 before you go.",
+   "sources": [
+    "ms_franklin_solidwaste"
+   ]
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county page says liquid paint is not accepted at the Bude transfer station. No Franklin County disposal site for oil paint is listed. Call 601-384-5400.",
+   "sources": [
+    "ms_franklin_solidwaste"
+   ]
+  },
+  "paint_latex": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county page says liquid paint is not accepted at the Bude transfer station. No Franklin County disposal site for latex paint is listed. Call 601-384-5400 to ask what to do.",
+   "sources": [
+    "ms_franklin_solidwaste"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "home",
+   "facility": null,
+   "why": "MDEQ says alkaline and carbon zinc batteries can safely go in the regular garbage.",
+   "sources": [
+    "ms_mdeq_batteries"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "verify",
+   "facility": null,
+   "why": "MDEQ says rechargeable and lithium batteries should never go in the garbage. It says to use retail drop-offs (call 1-800-8-BATTERY for the nearest) and to tape the ends of lithium batteries. A store has to be picked by you, so OneTrip can't choose one.",
+   "sources": [
+    "ms_mdeq_batteries"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "verify",
+   "facility": null,
+   "why": "Mississippi bans lead-acid batteries from landfills. MDEQ says to leave the old battery with the retailer where you buy a new one, since the law requires them to take it. Some retailers take old ones without a purchase, so call around. The county page says car batteries are not accepted at the Bude transfer station.",
+   "sources": [
+    "ms_mdeq_batteries",
+    "ms_franklin_solidwaste"
+   ]
+  },
+  "motor_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "No Franklin County motor oil drop-off is listed on the county or MDEQ pages we found. Call 601-384-5400.",
+   "sources": [
+    "ms_franklin_solidwaste"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county page says harmful materials are not accepted at the Bude transfer station. MDEQ says permanent household hazardous waste sites are in the City of Jackson and Jackson County, and lists none in Franklin County. Call 601-384-5400 or MDEQ's recycling coordinator at 601-961-5739.",
+   "sources": [
+    "ms_franklin_solidwaste",
+    "ms_mdeq_recycling"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "No Franklin County or MDEQ page we found covers empty aerosol cans. Call 601-384-5400.",
+   "sources": [
+    "ms_franklin_solidwaste"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county page says liquid paint and harmful materials are not accepted at the Bude transfer station. No other site is listed. Call 601-384-5400.",
+   "sources": [
+    "ms_franklin_solidwaste"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county page says harmful materials are not accepted at the Bude transfer station. No other site is listed. Call 601-384-5400.",
+   "sources": [
+    "ms_franklin_solidwaste"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "verify",
+   "facility": null,
+   "why": "The Franklin County pages we found list no curbside paper or cardboard recycling. MDEQ has a recycling directory by county; check it or call 601-384-5400.",
+   "sources": [
+    "ms_franklin_solidwaste",
+    "ms_mdeq_recycling"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "No item list",
+   "detail": "The county page names the Bude transfer station and what it refuses, but does not list what it accepts, so no item is routed there.",
+   "source": "ms_franklin_solidwaste"
+  },
+  {
+   "topic": "No household hazardous waste program",
+   "detail": "No Franklin County HHW or e-waste site or event was found. MDEQ names permanent HHW sites only in Jackson and Jackson County.",
+   "source": "ms_mdeq_batteries"
+  },
+  {
+   "topic": "Not checked",
+   "detail": "No statewide paint, mercury thermostat or bulb program page was found for Mississippi; no 2027 event dates posted.",
+   "source": "ms_mdeq_recycling"
+  }
+ ],
+ "contact": {
+  "name": "Franklin County Solid Waste (Warren Walker, Director); MDEQ State Recycling Coordinator 601-961-5739",
+  "phone": "601-384-5400",
+  "url": "https://www.franklincountyms.gov/solid-waste"
+ },
+ "directory": {
+  "title": "MDEQ Recycling Directory by County",
+  "url": "https://www.mdeq.ms.gov/land/waste-division/solid-waste-management-programs/recycling/",
+  "agency": "Mississippi Department of Environmental Quality"
+ },
+ "unverified": "Did not fetch the MDEQ recycling directory by county, hazardous waste provider list, or waste tire page. MDEQ recycling coordinator phone 601-961-5739 is from the saved MDEQ recycling page. Bude eligibility not stated. No statewide state-law ban on e-waste or mercury bulbs was found.",
+ "layer_only": true
+}

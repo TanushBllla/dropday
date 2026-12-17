@@ -1,0 +1,459 @@
+{
+  "region": "Valley district, Botetourt County, VA",
+  "town": {
+    "name": "Valley district",
+    "county": "Botetourt County, VA",
+    "geoid": "5102396159",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.botetourtva.gov/362/Solid-Waste, call Botetourt County Solid Waste at 540-928-2500.",
+  "sources": {
+    "va_bt_solidwaste": {
+      "title": "Solid Waste | Botetourt County, VA",
+      "url": "https://www.botetourtva.gov/362/Solid-Waste",
+      "last_checked": "2026-12-15"
+    },
+    "va_bt_recycling": {
+      "title": "Recycling | Botetourt County, VA",
+      "url": "https://www.botetourtva.gov/346/Recycling",
+      "last_checked": "2026-12-15"
+    },
+    "va_bt_hhw_day": {
+      "title": "Household Hazardous Waste Day (County news flash)",
+      "url": "https://www.botetourtva.gov/CivicAlerts.aspx?AID=1257",
+      "last_checked": "2026-12-15"
+    },
+    "va_deq_recycling_guidance": {
+      "title": "Recycling & Disposal Guidance (Virginia DEQ)",
+      "url": "https://www.deq.virginia.gov/land-waste/waste-management/recycling/statewide-recycling-programs/recycling-guidance-by-material",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No 2027 hazardous waste date",
+      "detail": "The county's last Household Hazardous Waste Day was Sat Dec 12, 2026 (12:30-4:30pm, 259 Landfill Rd, Botetourt residents only, no commercial). No 2027 date is posted. Not accepted there: electronics, gasoline/diesel, tires, sharps, containers over 5 gallons.",
+      "source": "va_bt_hhw_day"
+    },
+    {
+      "topic": "Virginia DEQ not read",
+      "detail": "Virginia DEQ pages returned 403 to our tools, so state law (e-waste, mercury, paint, bag policies) is not confirmed. Items depending on it are routed to verify.",
+      "source": "va_deq_recycling_guidance"
+    },
+    {
+      "topic": "Trash is private",
+      "detail": "Trash pickup is by private haulers (GFL, Kelley's, Kessler, WasteCo, C&S in Buchanan). Recycling pickup must be requested from your hauler.",
+      "source": "va_bt_solidwaste"
+    },
+    {
+      "topic": "School recycling sites",
+      "detail": "Cloverdale Elementary drop-off closed July 2026. Other school sites (e.g. Breckinridge, Buchanan, Colonial, Eagle Rock, Greenfield, Troutville Elementary, Lord Botetourt) take paper, plastic, aluminum and tin; no hours were listed.",
+      "source": "va_bt_recycling"
+    },
+    {
+      "topic": "Holiday hours",
+      "detail": "Closed New Year's Day, Memorial Day, July 4, Labor Day, Thanksgiving and Christmas Day. Hours may differ the days around holidays. The county lists holiday names, not dates.",
+      "source": "va_bt_solidwaste"
+    },
+    {
+      "topic": "GFL Cloverdale hours unconfirmed",
+      "detail": "The GFL center's hours come only from a June 2022 opening notice, so they are not shown. Call 540-992-6000.",
+      "source": "va_bt_solidwaste"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Botetourt County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "va_bt_solidwaste"
+    }
+  ],
+  "facilities": {
+    "va_bt_convenience_center": {
+      "name": "Botetourt County Landfill and Convenience Center",
+      "address": "259 Landfill Road, Troutville, VA 24175",
+      "where": "County landfill site on Landfill Road in Troutville.",
+      "regular_hours": {
+        "Mon": [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        "Tue": [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        "Thu": [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        "Fri": [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        "Wed": [
+          [
+            "08:00",
+            "12:00"
+          ]
+        ],
+        "Sat": [
+          [
+            "08:00",
+            "12:00"
+          ]
+        ]
+      },
+      "phone": "540-928-2500",
+      "sources": [
+        "va_bt_solidwaste",
+        "va_bt_recycling"
+      ],
+      "schedule_notes": [
+        "Mon, Tue, Thu, Fri 8am-5pm; Wed and Sat 8am-noon.",
+        "Closed New Year's Day, Memorial Day, July 4, Labor Day, Thanksgiving and Christmas Day. Days before and after holidays may have different hours."
+      ],
+      "closures": [
+        "2026-12-25",
+        "2027-01-01",
+        "2027-05-31",
+        "2027-09-06",
+        "2027-11-25",
+        "2027-12-25"
+      ],
+      "closures_checked": false,
+      "eligibility_known": true,
+      "eligibility": [
+        "Household hazardous items (used motor oil, antifreeze, fluorescent bulbs, propane tanks, car and household batteries) are accepted from Botetourt County residents. No containers over 5 gallons.",
+        "Household electronics are taken during regular business hours."
+      ],
+      "prep": [
+        "Remove personal data from computers.",
+        "County lists trash fees (for example $5 per passenger carload under 80 lb). Call 540-928-2500 to confirm fees."
+      ]
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "facility",
+        "facility": "va_bt_convenience_center",
+        "why": "The county convenience center takes computers, monitors, printers, scanners, cell phones and similar items during regular business hours. Laptops count as computers. TVs are not on the list, so call 540-928-2500 first about a TV. Remove personal data.",
+        "sources": [
+          "va_bt_recycling"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "facility",
+        "facility": "va_bt_convenience_center",
+        "why": "The county convenience center takes computers, monitors, printers, scanners, cell phones and similar items during regular business hours. Laptops count as computers. TVs are not on the list, so call 540-928-2500 first about a TV. Remove personal data.",
+        "sources": [
+          "va_bt_recycling"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The county says plastic bags do NOT go in curbside recycling. It does not say where to drop them off. Call 540-928-2500. Call Botetourt County Solid Waste at 540-928-2500.",
+        "sources": [
+          "va_bt_recycling"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "Oil-based paint was accepted at the county's Household Hazardous Waste Day on Dec 12, 2026. No 2027 date is posted. Call 540-928-2500. Call Botetourt County Solid Waste at 540-928-2500.",
+          "sources": [
+            "va_bt_hhw_day"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "Latex paint was accepted at the Dec 12, 2026 Household Hazardous Waste Day. No 2027 date is posted, and the county does not say if dried latex paint can go in the trash. Call 540-928-2500. Call Botetourt County Solid Waste at 540-928-2500.",
+          "sources": [
+            "va_bt_hhw_day"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. Oil-based paint was accepted at the county's Household Hazardous Waste Day on Dec 12, 2026. No 2027 date is posted. Call 540-928-2500. Latex paint was accepted at the Dec 12, 2026 Household Hazardous Waste Day. No 2027 date is posted, and the county does not say if dried latex paint can go in the trash. Call 540-928-2500. Call Botetourt County Solid Waste at 540-928-2500.",
+          "sources": [
+            "va_bt_hhw_day"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "facility",
+          "facility": "va_bt_convenience_center",
+          "why": "The convenience center takes household batteries during regular hours, for Botetourt residents.",
+          "sources": [
+            "va_bt_recycling"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "facility",
+          "facility": "va_bt_convenience_center",
+          "why": "The county convenience center takes household batteries and sealed dry or wet cell batteries during regular hours. The page does not name lithium or button batteries, so call 540-928-2500 to confirm them.",
+          "sources": [
+            "va_bt_recycling"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "facility",
+          "facility": "va_bt_convenience_center",
+          "why": "The convenience center takes car batteries from Botetourt residents during regular hours.",
+          "sources": [
+            "va_bt_recycling"
+          ]
+        },
+        "Not sure": {
+          "type": "facility",
+          "facility": "va_bt_convenience_center",
+          "why": "The convenience center takes household batteries during regular hours, for Botetourt residents.",
+          "sources": [
+            "va_bt_recycling"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "facility",
+        "facility": "va_bt_convenience_center",
+        "why": "The convenience center takes used motor oil and antifreeze from Botetourt residents during regular hours. Containers must be 5 gallons or smaller.",
+        "sources": [
+          "va_bt_recycling"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "The county only collects these at its Household Hazardous Waste Day, held Dec 12, 2026. No 2027 date is posted. Call 540-928-2500. Accepted last time: cleaners, pesticides, solvents, pool chemicals. Call Botetourt County Solid Waste at 540-928-2500.",
+        "sources": [
+          "va_bt_hhw_day"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The county pages do not list textiles. Call Solid Waste at 540-928-2500. Call Botetourt County Solid Waste at 540-928-2500.",
+        "sources": [
+          "va_bt_recycling"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "The county lists yard waste as accepted at the GFL Cloverdale center, but the only posted hours are from a 2022 notice. Call GFL at 540-992-6000 for hours and fees. Call Botetourt County Solid Waste at 540-928-2500.",
+        "sources": [
+          "va_bt_recycling",
+          "va_bt_solidwaste"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "va_bt_recycling"
+        ],
+        "why": "OneTrip couldn't confirm Valley district's curbside pickup for paper and cardboard. Call Botetourt County Solid Waste at 540-928-2500."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The county pages do not say how to handle empty aerosol cans. Call 540-928-2500. Call Botetourt County Solid Waste at 540-928-2500.",
+          "sources": [
+            "va_bt_recycling"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "The county only collects these at its Household Hazardous Waste Day, held Dec 12, 2026. No 2027 date is posted. Call 540-928-2500. Aerosol cans were accepted last time. Call Botetourt County Solid Waste at 540-928-2500.",
+          "sources": [
+            "va_bt_hhw_day"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "The county only collects these at its Household Hazardous Waste Day, held Dec 12, 2026. No 2027 date is posted. Call 540-928-2500. Aerosol cans were accepted last time. Call Botetourt County Solid Waste at 540-928-2500.",
+          "sources": [
+            "va_bt_hhw_day"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. The county only collects these at its Household Hazardous Waste Day, held Dec 12, 2026. No 2027 date is posted. Call 540-928-2500. Aerosol cans were accepted last time. Call Botetourt County Solid Waste at 540-928-2500.",
+          "sources": [
+            "va_bt_hhw_day"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Valley district's policy for bottles and cans, so it won't guess. Call Botetourt County Solid Waste at 540-928-2500.",
+        "sources": [
+          "va_bt_recycling"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Valley district's policy for fluorescent tubes, so it won't guess. Call Botetourt County Solid Waste at 540-928-2500.",
+          "sources": [
+            "va_bt_recycling"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Valley district's policy for CFLs, so it won't guess. Call Botetourt County Solid Waste at 540-928-2500.",
+          "sources": [
+            "va_bt_recycling"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Valley district's policy for LED and older-style bulbs, so it won't guess. Call Botetourt County Solid Waste at 540-928-2500.",
+          "sources": [
+            "va_bt_recycling"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Botetourt County Solid Waste at 540-928-2500.",
+          "sources": [
+            "va_bt_recycling"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Valley district's policy for car tires, so it won't guess. Call Botetourt County Solid Waste at 540-928-2500.",
+        "sources": [
+          "va_bt_recycling"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Valley district's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Botetourt County Solid Waste at 540-928-2500.",
+          "sources": [
+            "va_bt_recycling"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Valley district's policy for large appliances, so it won't guess. Call Botetourt County Solid Waste at 540-928-2500.",
+          "sources": [
+            "va_bt_recycling"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Valley district's policy for scrap metal, so it won't guess. Call Botetourt County Solid Waste at 540-928-2500.",
+          "sources": [
+            "va_bt_recycling"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Botetourt County Solid Waste at 540-928-2500.",
+          "sources": [
+            "va_bt_recycling"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Valley district's policy for propane tanks, so it won't guess. Call Botetourt County Solid Waste at 540-928-2500.",
+          "sources": [
+            "va_bt_recycling"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Valley district sends these, so it won't guess. Never put one in the trash or recycling. Call Botetourt County Solid Waste at 540-928-2500.",
+          "sources": [
+            "va_bt_solidwaste"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Botetourt County Solid Waste at 540-928-2500.",
+          "sources": [
+            "va_bt_recycling"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "va_bt_solidwaste"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

@@ -1,0 +1,529 @@
+{
+  "region": "Woodstock, Grafton County, NH",
+  "town": {
+    "name": "Woodstock",
+    "county": "Grafton County, NH",
+    "geoid": "3300987060"
+  },
+  "fallback_contact": "Check https://www.des.nh.gov/waste/household-hazardous-waste, call NH Department of Environmental Services (NHDES), Household Hazardous Waste program at 603-271-2047, or ask Woodstock at 603-745-6626.",
+  "sources": {
+    "nh_rsa_149m": {
+      "title": "NH RSA Chapter 149-M, Solid Waste Management (NH General Court, official statute text)",
+      "url": "https://www.gencourt.state.nh.us/rsa/html/X/149-M/149-M-mrg.htm",
+      "last_checked": "2026-12-15"
+    },
+    "nh_rsa_149m_27": {
+      "title": "NH RSA 149-M:27 Disposal Prohibited",
+      "url": "https://www.gencourt.state.nh.us/rsa/html/X/149-M/149-M-27.htm",
+      "last_checked": "2026-12-15"
+    },
+    "paintcare_states": {
+      "title": "PaintCare States (PaintCare, official program site)",
+      "url": "https://www.paintcare.org/paintcare-states/",
+      "last_checked": "2026-12-15"
+    },
+    "nh_des_hhw": {
+      "title": "NH DES Household Hazardous Waste (blocked: HTTP 403, not read; URL as linked from the City of Manchester and City of Portsmouth official pages)",
+      "url": "https://www.des.nh.gov/waste/household-hazardous-waste",
+      "last_checked": "2026-12-15"
+    },
+    "portsmouth_hhw": {
+      "title": "City of Portsmouth Household Hazardous Waste Day (official city page; gives the NH DES HHW phone)",
+      "url": "https://www.portsmouthnh.gov/publicworks/solid-waste-recycling/household-hazardous-waste-day",
+      "last_checked": "2026-12-15"
+    },
+    "manchester_hhw": {
+      "title": "City of Manchester Hazardous Waste (official city page; links to the NH DES HHW page)",
+      "url": "https://www.manchesternh.gov/Departments/Trash-and-Recycling/Hazardous-Waste",
+      "last_checked": "2026-12-15"
+    },
+    "woodstock_town": {
+      "title": "Woodstock: recycling and public works",
+      "url": "https://www.woodstocknh.gov/",
+      "last_checked": "2026-12-15"
+    },
+    "woodstock_source_1": {
+      "title": "Solid Waste | Lincoln, NH; Towns of Lincoln and Woodstock Transfer Station/Recycling Facility Regulations (amended December 1, 2019); Town of Lincoln Recycling Guidelines; Material Schedule (Attachment #1); Solid Waste Fee Schedule (Amended 4/8/26)",
+      "url": "https://www.lincolnnh.gov/1528/Solid-Waste",
+      "last_checked": "2026-12-15"
+    },
+    "woodstock_items_1": {
+      "title": "Woodstock: Town of Lincoln Recycling Guidelines",
+      "url": "https://www.lincolnnh.gov/1853/Town-of-Lincoln-Recycling-Guidelines",
+      "last_checked": "2026-12-15"
+    },
+    "woodstock_items_2": {
+      "title": "Woodstock: Recycling information",
+      "url": "https://www.lincolnnh.gov/DocumentCenter/View/3338/Solid-Waste-Fee-Shedule-04-08-26",
+      "last_checked": "2026-12-15"
+    },
+    "woodstock_items_3": {
+      "title": "Woodstock: Fee schedule chart",
+      "url": "https://www.lincolnnh.gov/DocumentCenter/View/3045/fee_schedule_chart",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No statewide facility",
+      "detail": "OneTrip found no drop-off facility open to every New Hampshire resident. Towns mostly run their own transfer stations and household hazardous waste days.",
+      "source": "nh_rsa_149m"
+    },
+    {
+      "topic": "Electronics and batteries banned from the trash",
+      "detail": "State law bans electronic devices, wet-cell (car) batteries and, since July 1, 2025, lithium-ion batteries from landfills and incinerators.",
+      "source": "nh_rsa_149m_27"
+    },
+    {
+      "topic": "Mercury items banned from the trash",
+      "detail": "State law says no one may knowingly throw mercury-added products in landfills, transfer stations or incinerators; they must be kept separate for recycling or hazardous waste disposal.",
+      "source": "nh_rsa_149m"
+    },
+    {
+      "topic": "Yard waste banned from landfills",
+      "detail": "State law bans leaves and yard waste from landfills and incinerators.",
+      "source": "nh_rsa_149m_27"
+    },
+    {
+      "topic": "No PaintCare program",
+      "detail": "New Hampshire is not listed on PaintCare's list of states, so there is no PaintCare paint drop-off network here.",
+      "source": "paintcare_states"
+    },
+    {
+      "topic": "State agency site blocked",
+      "detail": "The NH DES website returned HTTP 403 to OneTrip, so its household hazardous waste collection list and recycling advice were not read.",
+      "source": "nh_des_hhw"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "Woodstock's own site has no solid waste page; it links to a 'Lincoln-Woodstock Solid Waste Facility' at lincolnnh.org, which now shows a Lincoln, Vermont page and was not used. The Lincoln, NH official site (lincolnnh.gov) was used instead.",
+      "source": "woodstock_town"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "The joint regulations (2019) list hours Monday, Tuesday, Thursday-Sunday; the newer Lincoln page says 7 days a week from July 1, 2024, so the newer hours are used.",
+      "source": "woodstock_town"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "The Lincoln Solid Waste page links a Fee Schedule amended 4/8/26 and a Material Schedule (Attachment #1); these were used for electronics, appliances, fridges/ACs, propane, scrap metal, car batteries, waste oil and yard waste.",
+      "source": "woodstock_town"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "The Recycling Guidelines list 'colored glass' as not accepted but also say clear, brown, blue and green glass is acceptable; the note follows the specific color list.",
+      "source": "woodstock_town"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "Tires are not on the material or fee schedule, so tires stay 'ask'.",
+      "source": "woodstock_town"
+    }
+  ],
+  "facilities": {
+    "woodstock_dropoff": {
+      "name": "Lincoln-Woodstock Solid Waste Facility",
+      "address": "63 Recycle Road, Lincoln, NH 03251",
+      "where": "63 Recycle Road, Lincoln (shared Lincoln-Woodstock facility)",
+      "regular_hours": {
+        "Mon": [
+          [
+            "08:00",
+            "16:30"
+          ]
+        ],
+        "Tue": [
+          [
+            "08:00",
+            "16:30"
+          ]
+        ],
+        "Wed": [
+          [
+            "08:00",
+            "16:30"
+          ]
+        ],
+        "Thu": [
+          [
+            "08:00",
+            "16:30"
+          ]
+        ],
+        "Fri": [
+          [
+            "08:00",
+            "16:30"
+          ]
+        ],
+        "Sat": [
+          [
+            "08:00",
+            "16:30"
+          ]
+        ],
+        "Sun": [
+          [
+            "08:00",
+            "16:30"
+          ]
+        ]
+      },
+      "phone": "603-745-6626",
+      "sources": [
+        "woodstock_source_1"
+      ],
+      "schedule_notes": [
+        "Hours as published: EFFECTIVE MONDAY, JULY 1, 2024 THE SOLID WASTE FACILITY WILL BE OPEN 7 DAYS A WEEK! NEW HOURS: MONDAY - SUNDAY: 8 am - 4:30 pm. THE SOLID WASTE FACILITY WILL BE CLOSED ON ALL MAJOR HOLIDAYS.",
+        "Closed on all major holidays."
+      ],
+      "closures": [
+        "2026-12-25",
+        "2027-01-01",
+        "2027-11-25",
+        "2027-12-25"
+      ],
+      "closures_checked": false,
+      "eligibility_known": true,
+      "eligibility": [
+        "The facility will be open for use by Lincoln and Woodstock residents and non-resident property owners.",
+        "Admission to the facility will be by permit issued at the facility. All permits must be displayed in the right front drivers' side windows of the vehicle and be plainly visible.",
+        "Only material collected within the limits of the Towns of Lincoln and Woodstock shall be disposed of at the facility. RECYCLING IS MANDATORY.",
+        "Unique items such as white goods require payment of a fee for each item.",
+        "All residents must stop at the Scale House to pay the appropriate fees before dropping items off. Checks and credit cards only; cash is no longer accepted.",
+        "Dump stickers are available at the Lincoln Town Hall with proof of residency."
+      ],
+      "prep": []
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "facility",
+        "facility": "woodstock_dropoff",
+        "why": "Lincoln-Woodstock Solid Waste Facility takes computers or laptops. TVs and computers are weighed and cost $0.18 per pound. Electronics must not be broken.",
+        "sources": [
+          "woodstock_source_1",
+          "woodstock_town"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "facility",
+        "facility": "woodstock_dropoff",
+        "why": "Lincoln-Woodstock Solid Waste Facility takes TVs or other electronics.",
+        "sources": [
+          "woodstock_source_1"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip could not find a statewide rule for plastic bags. Check with your town transfer station. Ask Woodstock at 603-745-6626.",
+        "sources": [
+          "nh_rsa_149m"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "New Hampshire is not on PaintCare's list of states, so there is no PaintCare paint drop-off network here. Ask your town about its household hazardous waste collection day. Ask Woodstock at 603-745-6626.",
+          "sources": [
+            "paintcare_states"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "New Hampshire is not on PaintCare's list of states with a paint drop-off program, and OneTrip could not read the state's own advice on latex paint. Ask your town transfer station. Ask Woodstock at 603-745-6626.",
+          "sources": [
+            "paintcare_states"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. New Hampshire is not on PaintCare's list of states, so there is no PaintCare paint drop-off network here. Ask your town about its household hazardous waste collection day. New Hampshire is not on PaintCare's list of states with a paint drop-off program, and OneTrip could not read the state's own advice on latex paint. Ask your town transfer station. Ask Woodstock at 603-745-6626.",
+          "sources": [
+            "paintcare_states"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "State law limits mercury in alkaline batteries sold in New Hampshire, but OneTrip could not read state advice on throwing them away. Ask your town transfer station. Ask Woodstock at 603-745-6626.",
+          "sources": [
+            "nh_rsa_149m"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "Since July 1, 2025, New Hampshire law (RSA 149-M:27) bans lithium-ion batteries from landfills and incinerators. Ask your town transfer station or household hazardous waste day how to recycle them; OneTrip found no statewide drop-off site. Ask Woodstock at 603-745-6626.",
+          "sources": [
+            "nh_rsa_149m_27"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "facility",
+          "facility": "woodstock_dropoff",
+          "why": "Lincoln-Woodstock Solid Waste Facility takes car batteries.",
+          "sources": [
+            "woodstock_source_1"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. State law limits mercury in alkaline batteries sold in New Hampshire, but OneTrip could not read state advice on throwing them away. Ask your town transfer station. Since July 1, 2025, New Hampshire law (RSA 149-M:27) bans lithium-ion batteries from landfills and incinerators. Ask your town transfer station or household hazardous waste day how to recycle them; OneTrip found no statewide drop-off site. New Hampshire law (RSA 149-M:27) bans wet-cell batteries, such as car batteries, from landfills and incinerators. Ask your town transfer station how it takes them. Ask Woodstock at 603-745-6626.",
+          "sources": [
+            "nh_rsa_149m",
+            "nh_rsa_149m_27"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "facility",
+        "facility": "woodstock_dropoff",
+        "why": "Lincoln-Woodstock Solid Waste Facility takes used motor oil.",
+        "sources": [
+          "woodstock_source_1"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "In New Hampshire, towns and regions hold their own household hazardous waste collection days. OneTrip could not read the state's list (the NH DES site blocked us), so check your town for dates or call NH DES at 603-271-2047. Ask Woodstock at 603-745-6626.",
+        "sources": [
+          "nh_des_hhw",
+          "portsmouth_hhw"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "facility",
+        "facility": "woodstock_dropoff",
+        "why": "Lincoln-Woodstock Solid Waste Facility takes clothes or textiles.",
+        "sources": [
+          "woodstock_source_1"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "facility",
+        "facility": "woodstock_dropoff",
+        "why": "Lincoln-Woodstock Solid Waste Facility takes brush and leaves. Bring yard and leaf waste loose; no sticks or branches bigger than 4 feet. Tree limbs and brush are free.",
+        "sources": [
+          "woodstock_source_1",
+          "woodstock_town"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "facility",
+        "facility": "woodstock_dropoff",
+        "why": "Woodstock doesn't list cardboard in its curbside pickup, but Lincoln-Woodstock Solid Waste Facility takes it.",
+        "sources": [
+          "woodstock_source_1"
+        ]
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "OneTrip could not find a statewide rule for empty aerosol cans. Ask your town transfer station. Ask Woodstock at 603-745-6626.",
+          "sources": [
+            "nh_rsa_149m"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "OneTrip could not find statewide advice for spray paint cans that are not empty. Ask your town about its household hazardous waste collection day. Ask Woodstock at 603-745-6626.",
+          "sources": [
+            "nh_rsa_149m"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "OneTrip could not find statewide advice for aerosol cans that are not empty. Ask your town about its household hazardous waste collection day. Ask Woodstock at 603-745-6626.",
+          "sources": [
+            "nh_rsa_149m"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. OneTrip could not find statewide advice for spray paint cans that are not empty. Ask your town about its household hazardous waste collection day. OneTrip could not find statewide advice for aerosol cans that are not empty. Ask your town about its household hazardous waste collection day. Ask Woodstock at 603-745-6626.",
+          "sources": [
+            "nh_rsa_149m"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "facility",
+        "facility": "woodstock_dropoff",
+        "why": "Lincoln-Woodstock Solid Waste Facility takes bottles and cans. Empty and rinse; no lids. Put aluminum and tin cans in a separate clear plastic bag. Clear, brown, blue and green glass bottles and jars are accepted.",
+        "sources": [
+          "woodstock_items_1"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "facility",
+          "facility": "woodstock_dropoff",
+          "why": "Lincoln-Woodstock Solid Waste Facility takes fluorescent tubes. Bring fluorescent bulbs unbroken and not taped. 4-foot tubes cost $0.50, 8-foot $0.75, U-tubes $1.",
+          "sources": [
+            "woodstock_items_2"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "facility",
+          "facility": "woodstock_dropoff",
+          "why": "Lincoln-Woodstock Solid Waste Facility takes CFLs. Bring fluorescent bulbs unbroken and not taped. 4-foot tubes cost $0.50, 8-foot $0.75, U-tubes $1.",
+          "sources": [
+            "woodstock_items_2"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Woodstock's policy for LED and older-style bulbs, so it won't guess. Ask Woodstock at 603-745-6626.",
+          "sources": [
+            "woodstock_items_1"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Ask Woodstock at 603-745-6626.",
+          "sources": [
+            "woodstock_items_2",
+            "woodstock_items_1"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Woodstock's policy for car tires, so it won't guess. Ask Woodstock at 603-745-6626.",
+        "sources": [
+          "woodstock_source_1"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "facility",
+          "facility": "woodstock_dropoff",
+          "why": "Lincoln-Woodstock Solid Waste Facility takes fridges, freezers and other cooling appliances. Refrigerators and air conditioners cost $20 each. Pay at the Scale House first.",
+          "sources": [
+            "woodstock_items_2"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "facility",
+          "facility": "woodstock_dropoff",
+          "why": "Lincoln-Woodstock Solid Waste Facility takes large appliances. Stoves, dishwashers, washing machines and water heaters cost $10 each. Pay at the Scale House first.",
+          "sources": [
+            "woodstock_items_2"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "facility",
+          "facility": "woodstock_dropoff",
+          "why": "Lincoln-Woodstock Solid Waste Facility takes scrap metal. Scrap metal is free. No oils or petroleum products and no chain link fence.",
+          "sources": [
+            "woodstock_items_3"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Ask Woodstock at 603-745-6626.",
+          "sources": [
+            "woodstock_items_2",
+            "woodstock_items_3"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "facility",
+          "facility": "woodstock_dropoff",
+          "why": "Lincoln-Woodstock Solid Waste Facility takes propane tanks. A 20-35 lb propane grill bottle costs $3. Pay at the Scale House first.",
+          "sources": [
+            "woodstock_items_2"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Woodstock sends these, so it won't guess. Never put one in the trash or recycling. Ask Woodstock at 603-745-6626.",
+          "sources": [
+            "nh_rsa_149m"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Ask Woodstock at 603-745-6626.",
+          "sources": [
+            "woodstock_items_2"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "nh_rsa_149m"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

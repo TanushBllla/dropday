@@ -1,0 +1,472 @@
+{
+  "region": "Valley Center area, San Diego County, CA",
+  "town": {
+    "name": "Valley Center area",
+    "county": "San Diego County, CA",
+    "geoid": "0607393540",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.sandiegocounty.gov/content/sdc/dpw/recycling/hhw.html, call County of San Diego Household Hazardous Waste Hotline at 877-713-2784.",
+  "sources": {
+    "ca_sd_hhw": {
+      "title": "County of San Diego: Household Hazardous Waste",
+      "url": "https://www.sandiegocounty.gov/content/sdc/dpw/recycling/hhw.html",
+      "last_checked": "2026-12-15"
+    },
+    "ca_sd_hhwfac": {
+      "title": "County of San Diego: HHW Collection Facilities",
+      "url": "https://www.sandiegocounty.gov/content/sdc/dpw/recycling/hhw/chd_hhwfacilities.html",
+      "last_checked": "2026-12-15"
+    },
+    "ca_sd_events": {
+      "title": "County of San Diego: Recycling Events",
+      "url": "https://www.sandiegocounty.gov/content/sdc/dpw/recycling/Events.html",
+      "last_checked": "2026-12-15"
+    },
+    "ca_sd_uwaste": {
+      "title": "County of San Diego: Universal Waste",
+      "url": "https://www.sandiegocounty.gov/content/sdc/dpw/recycling/hhw/uwaste.html",
+      "last_checked": "2026-12-15"
+    },
+    "ca_sd_batt": {
+      "title": "County of San Diego: Free Battery Collection (libraries) flyer",
+      "url": "https://www.sandiegocounty.gov/content/dam/sdc/dpw/SOLID_WASTE_PLANNING_and_RECYCLING/hhw/Free%20Battery%20Collection%20Flyer%20(libraries).pdf",
+      "last_checked": "2026-12-15"
+    },
+    "ca_sd_brochure": {
+      "title": "County of San Diego: Household Hazardous Waste Guide",
+      "url": "https://www.sandiegocounty.gov/content/dam/sdc/dpw/SOLID_WASTE_PLANNING_and_RECYCLING/hhw/HHW%20Brochure%202025%20FINAL.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "ca_sd_recycleright": {
+      "title": "County of San Diego: Recycle Right newsletter (with WasteFreeSD)",
+      "url": "https://www.sandiegocounty.gov/content/dam/sdc/dpw/SOLID_WASTE_PLANNING_and_RECYCLING/Files/Recycle%20Right_web.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "ca_paintcare": {
+      "title": "PaintCare: California (state paint stewardship program)",
+      "url": "https://www.paintcare.org/states/california/",
+      "last_checked": "2026-12-15"
+    },
+    "ca_wastefreesd": {
+      "title": "WasteFreeSD.org item and location finder (named by the County)",
+      "url": "https://wastefreesd.org/",
+      "last_checked": "2026-12-15"
+    },
+    "ca_sd_recycleright_page": {
+      "title": "County of San Diego: Recycle Right (blue bin rules)",
+      "url": "https://www.sandiegocounty.gov/content/sdc/dpw/recycling/RecycleRight.html",
+      "last_checked": "2026-12-15"
+    },
+    "ca_sd_organics": {
+      "title": "County of San Diego: How to Recycle Organic Waste",
+      "url": "https://www.sandiegocounty.gov/content/sdc/dpw/recycling/OrganicWasteRecycling.html",
+      "last_checked": "2026-12-15"
+    },
+    "ca_sd_resrecycling": {
+      "title": "County of San Diego: Residential Recycling in Densely-Populated Areas",
+      "url": "https://www.sandiegocounty.gov/content/sdc/dpw/recycling/residentialrecycling.html",
+      "last_checked": "2026-12-15"
+    },
+    "ca_sd_dir": {
+      "title": "County of San Diego: Contact a HHW Specialist in Your Area",
+      "url": "https://www.sandiegocounty.gov/content/sdc/dpw/recycling/hhw/hhw-contact-information-san-diego-county-.html",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No countywide HHW site",
+      "detail": "The County's hazardous waste program serves only unincorporated residents. Residents of the 18 cities (San Diego, Chula Vista, Escondido, El Cajon and others) must use their own city's program. No county site was found that every resident may use, so hazardous items route to verify.",
+      "source": "ca_sd_hhwfac"
+    },
+    {
+      "topic": "No 2027 event dates",
+      "detail": "The County's one-day household hazardous and e-waste events (Lakeside Nov 21 and Spring Valley Dec 5, 2026) are over and no new dates are posted. Events are for unincorporated residents only. Call 877-713-2784 to join the notification list.",
+      "source": "ca_sd_events"
+    },
+    {
+      "topic": "Appointment-only sites",
+      "detail": "Ramona and Escondido sites need an appointment; El Cajon is closed to unincorporated residents for now. Only Chula Vista takes walk-ins.",
+      "source": "ca_sd_hhwfac"
+    },
+    {
+      "topic": "Blocked state sites",
+      "detail": "dtsc.ca.gov and calrecycle.ca.gov returned 403 and were blocked, so state-law wording on battery, e-waste and mercury bans was not read there. The County's universal waste page says these may not go in the blue bin.",
+      "source": "ca_sd_uwaste"
+    },
+    {
+      "topic": "WasteFreeSD",
+      "detail": "WasteFreeSD.org is run by I Love A Clean San Diego (a nonprofit) and is named by the County as the place to find drop-offs. Treat it as a pointer to locations, not a rule source.",
+      "source": "ca_wastefreesd"
+    },
+    {
+      "topic": "Library battery sites",
+      "detail": "The 16 library branches have no hours in the flyer (updated Sep 2025), so they are not listed as facilities. Call the branch first.",
+      "source": "ca_sd_batt"
+    },
+    {
+      "topic": "Recycle Right newsletter is old",
+      "detail": "The Recycle Right PDF cites 2018-2019 data; blue bin and yard waste answers were checked against the County's current web pages.",
+      "source": "ca_sd_recycleright_page"
+    },
+    {
+      "topic": "Chula Vista city facility",
+      "detail": "The Chula Vista city page was blocked (403), so the Chula Vista site's policies for Chula Vista residents were not read there.",
+      "source": "ca_sd_hhwfac"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from San Diego County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "ca_sd_hhw"
+    }
+  ],
+  "facilities": {},
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "The County lists computers, monitors and TVs as household hazardous waste and says electronics may not go in the blue recycling bin. The County says electronics can be recycled at many local businesses; call 877-713-2784 or search WasteFreeSD.org. Unincorporated single-family homes also get two free bulky-item pickups a year from their franchised hauler, which can include e-waste. The County's hazardous waste sites serve only people who live in unincorporated San Diego County, and city residents must use their own city's program. Call County of San Diego Household Hazardous Waste Hotline at 877-713-2784.",
+        "sources": [
+          "ca_sd_hhw",
+          "ca_sd_uwaste",
+          "ca_sd_hhwfac",
+          "ca_wastefreesd",
+          "ca_sd_resrecycling"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "The County lists computers, monitors and TVs as household hazardous waste and says electronics may not go in the blue recycling bin. The County says electronics can be recycled at many local businesses; call 877-713-2784 or search WasteFreeSD.org. Unincorporated single-family homes also get two free bulky-item pickups a year from their franchised hauler, which can include e-waste. The County's hazardous waste sites serve only people who live in unincorporated San Diego County, and city residents must use their own city's program. Call County of San Diego Household Hazardous Waste Hotline at 877-713-2784.",
+        "sources": [
+          "ca_sd_hhw",
+          "ca_sd_uwaste",
+          "ca_sd_hhwfac",
+          "ca_wastefreesd",
+          "ca_sd_resrecycling"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The County says plastic bags and other film plastic do not go in the blue bin because they jam sorting machines. It suggests reusing them or returning them to participating retailers; the County's newsletter points to WasteFreeSD.org for locations. Call County of San Diego Household Hazardous Waste Hotline at 877-713-2784.",
+        "sources": [
+          "ca_sd_recycleright_page",
+          "ca_sd_recycleright",
+          "ca_wastefreesd"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "The County sends residents to PaintCare, which takes oil-based paint at hundreds of drop-off sites for all residents, in containers of 5 gallons or less. OneTrip can't pick a store for you. Find one at the PaintCare locator or call 855-724-6809. Call County of San Diego Household Hazardous Waste Hotline at 877-713-2784.",
+          "sources": [
+            "ca_sd_hhw",
+            "ca_sd_brochure",
+            "ca_paintcare"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "The County sends residents to PaintCare, which takes latex paint at hundreds of drop-off sites for all residents, in containers of 5 gallons or less. OneTrip can't pick a store for you. Find one at the PaintCare locator or call 855-724-6809. The County pages do not say whether dried-out paint may go in the trash. Call County of San Diego Household Hazardous Waste Hotline at 877-713-2784.",
+          "sources": [
+            "ca_sd_hhw",
+            "ca_sd_brochure",
+            "ca_paintcare"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. The County sends residents to PaintCare, which takes oil-based paint at hundreds of drop-off sites for all residents, in containers of 5 gallons or less. OneTrip can't pick a store for you. Find one at the PaintCare locator or call 855-724-6809. The County sends residents to PaintCare, which takes latex paint at hundreds of drop-off sites for all residents, in containers of 5 gallons or less. OneTrip can't pick a store for you. Find one at the PaintCare locator or call 855-724-6809. The County pages do not say whether dried-out paint may go in the trash. Call County of San Diego Household Hazardous Waste Hotline at 877-713-2784.",
+          "sources": [
+            "ca_sd_hhw",
+            "ca_sd_brochure",
+            "ca_paintcare"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "The County says household batteries (AA, AAA, C, D, button) may not go in the trash or blue bin. Free drop-off is at 16 County library branches, mostly in unincorporated areas (see flyer, updated Sep 2025), and at big box and hardware stores listed on WasteFreeSD.org. The flyer gives no opening hours, so call the branch first. Call County of San Diego Household Hazardous Waste Hotline at 877-713-2784.",
+          "sources": [
+            "ca_sd_uwaste",
+            "ca_sd_batt",
+            "ca_wastefreesd",
+            "ca_sd_recycleright_page"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "The County says rechargeable, lithium-ion and button batteries may not go in the trash or blue bin. Free drop-off is at 16 County library branches (tape the terminals), and at stores listed on WasteFreeSD.org. The flyer gives no opening hours, so call the branch first. Call County of San Diego Household Hazardous Waste Hotline at 877-713-2784.",
+          "sources": [
+            "ca_sd_uwaste",
+            "ca_sd_batt",
+            "ca_wastefreesd",
+            "ca_sd_recycleright_page"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "The County lists car batteries as household hazardous waste. Unincorporated residents can use its hazardous waste sites; city residents must use their city's program. Call 877-713-2784. Call County of San Diego Household Hazardous Waste Hotline at 877-713-2784.",
+          "sources": [
+            "ca_sd_hhw",
+            "ca_sd_hhwfac"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. The County says household batteries (AA, AAA, C, D, button) may not go in the trash or blue bin. Free drop-off is at 16 County library branches, mostly in unincorporated areas (see flyer, updated Sep 2025), and at big box and hardware stores listed on WasteFreeSD.org. The flyer gives no opening hours, so call the branch first. The County says rechargeable, lithium-ion and button batteries may not go in the trash or blue bin. Free drop-off is at 16 County library branches (tape the terminals), and at stores listed on WasteFreeSD.org. The flyer gives no opening hours, so call the branch first. The County lists car batteries as household hazardous waste. Unincorporated residents can use its hazardous waste sites; city residents must use their city's program. Call 877-713-2784. Call County of San Diego Household Hazardous Waste Hotline at 877-713-2784.",
+          "sources": [
+            "ca_sd_uwaste",
+            "ca_sd_batt",
+            "ca_wastefreesd",
+            "ca_sd_recycleright_page",
+            "ca_sd_hhw",
+            "ca_sd_hhwfac"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "The County says used motor oil and oil filters can be recycled for free at hundreds of drop-off locations across the county. Call 877-713-2784 or search WasteFreeSD.org for the nearest one. Call County of San Diego Household Hazardous Waste Hotline at 877-713-2784.",
+        "sources": [
+          "ca_sd_brochure",
+          "ca_sd_hhwfac",
+          "ca_wastefreesd"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "Household cleaners, pesticides, solvents, pool chemicals and fertilizers are household hazardous waste, and the County says never to put them in the trash or down a drain. The County's hazardous waste sites serve only people who live in unincorporated San Diego County, and city residents must use their own city's program. OneTrip can't pick a site for you. Call the County hotline at 877-713-2784 or ask your city. Call County of San Diego Household Hazardous Waste Hotline at 877-713-2784.",
+        "sources": [
+          "ca_sd_hhw",
+          "ca_sd_hhwfac"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The County says clothing and textiles do not go in the blue bin, and suggests donating clothing and reusable items to thrift stores. It does not name a drop-off site. Call County of San Diego Household Hazardous Waste Hotline at 877-713-2784.",
+        "sources": [
+          "ca_sd_recycleright_page",
+          "ca_sd_recycleright"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "home",
+        "why": "No trip needed: the County says yard trimmings (leaves, grass, branches, untreated wood) go in the green curbside organics bin, not the blue bin. Service varies by hauler, so confirm yours. The County page is written for the unincorporated area; check with your city hauler if you live in a city.",
+        "sources": [
+          "ca_sd_organics",
+          "ca_sd_resrecycling"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "ca_sd_recycleright_page",
+          "ca_sd_recycleright"
+        ],
+        "why": "OneTrip couldn't confirm Valley Center area's curbside pickup for paper and cardboard. Call County of San Diego Household Hazardous Waste Hotline at 877-713-2784."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "home",
+          "why": "No trip needed: the County's blue bin guide lists empty aerosol cans as accepted with metal cans. Only empty cans: aerosols that are not empty are household hazardous waste.",
+          "sources": [
+            "ca_sd_recycleright_page"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "The County lists aerosol cans that are not empty as household hazardous waste. The County's hazardous waste sites serve only people who live in unincorporated San Diego County, and city residents must use their own city's program. OneTrip can't pick a site for you. Call the County hotline at 877-713-2784 or ask your city. Call County of San Diego Household Hazardous Waste Hotline at 877-713-2784.",
+          "sources": [
+            "ca_sd_hhw",
+            "ca_sd_uwaste"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "The County lists aerosol cans that are not empty as household hazardous waste. The County's hazardous waste sites serve only people who live in unincorporated San Diego County, and city residents must use their own city's program. OneTrip can't pick a site for you. Call the County hotline at 877-713-2784 or ask your city. Call County of San Diego Household Hazardous Waste Hotline at 877-713-2784.",
+          "sources": [
+            "ca_sd_hhw",
+            "ca_sd_uwaste"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. The County lists aerosol cans that are not empty as household hazardous waste. The County's hazardous waste sites serve only people who live in unincorporated San Diego County, and city residents must use their own city's program. OneTrip can't pick a site for you. Call the County hotline at 877-713-2784 or ask your city. Call County of San Diego Household Hazardous Waste Hotline at 877-713-2784.",
+          "sources": [
+            "ca_sd_hhw",
+            "ca_sd_uwaste"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Valley Center area's policy for bottles and cans, so it won't guess. Call County of San Diego Household Hazardous Waste Hotline at 877-713-2784.",
+        "sources": [
+          "ca_sd_dir"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Valley Center area's policy for fluorescent tubes, so it won't guess. Call County of San Diego Household Hazardous Waste Hotline at 877-713-2784.",
+          "sources": [
+            "ca_sd_dir"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Valley Center area's policy for CFLs, so it won't guess. Call County of San Diego Household Hazardous Waste Hotline at 877-713-2784.",
+          "sources": [
+            "ca_sd_dir"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Valley Center area's policy for LED and older-style bulbs, so it won't guess. Call County of San Diego Household Hazardous Waste Hotline at 877-713-2784.",
+          "sources": [
+            "ca_sd_dir"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call County of San Diego Household Hazardous Waste Hotline at 877-713-2784.",
+          "sources": [
+            "ca_sd_dir"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Valley Center area's policy for car tires, so it won't guess. Call County of San Diego Household Hazardous Waste Hotline at 877-713-2784.",
+        "sources": [
+          "ca_sd_dir"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Valley Center area's policy for fridges, freezers and other cooling appliances, so it won't guess. Call County of San Diego Household Hazardous Waste Hotline at 877-713-2784.",
+          "sources": [
+            "ca_sd_dir"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Valley Center area's policy for large appliances, so it won't guess. Call County of San Diego Household Hazardous Waste Hotline at 877-713-2784.",
+          "sources": [
+            "ca_sd_dir"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Valley Center area's policy for scrap metal, so it won't guess. Call County of San Diego Household Hazardous Waste Hotline at 877-713-2784.",
+          "sources": [
+            "ca_sd_dir"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call County of San Diego Household Hazardous Waste Hotline at 877-713-2784.",
+          "sources": [
+            "ca_sd_dir"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Valley Center area's policy for propane tanks, so it won't guess. Call County of San Diego Household Hazardous Waste Hotline at 877-713-2784.",
+          "sources": [
+            "ca_sd_dir"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Valley Center area sends these, so it won't guess. Never put one in the trash or recycling. Call County of San Diego Household Hazardous Waste Hotline at 877-713-2784.",
+          "sources": [
+            "ca_sd_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call County of San Diego Household Hazardous Waste Hotline at 877-713-2784.",
+          "sources": [
+            "ca_sd_dir"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "ca_sd_hhw"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

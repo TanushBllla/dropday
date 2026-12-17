@@ -1,0 +1,280 @@
+{
+ "_about": "Ferry County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Ferry County",
+ "state": "WA",
+ "sources": {
+  "wa_ferry_sw": {
+   "title": "Ferry County Solid Waste - Torboy Transfer Station",
+   "url": "https://www.ferrycounty.gov/departments/public_works/solid_waste.php",
+   "date": "undated web page (lists 2026 holidays)"
+  },
+  "wa_ecy_mrw_sites": {
+   "title": "Ecology: Find a moderate risk (household hazardous) waste disposal site",
+   "url": "https://ecology.wa.gov/Waste-Toxics/Community-waste-toxics/Household-hazardous-waste-MRW/Find-a-household-hazardous-waste-site",
+   "date": "undated web page"
+  },
+  "wa_ecy_paint": {
+   "title": "Ecology: Paint stewardship: PaintCare",
+   "url": "https://ecology.wa.gov/waste-toxics/reducing-recycling-waste/our-recycling-programs/paint-stewardship",
+   "date": "undated web page"
+  },
+  "wa_paintcare_sites": {
+   "title": "PaintCare drop-off site locator",
+   "url": "https://www.paintcare.org/drop-off-sites/",
+   "date": "undated web page"
+  },
+  "wa_ecy_ecycle": {
+   "title": "Ecology: E-Cycle Washington (program site)",
+   "url": "https://ecyclewa.org/",
+   "date": "undated web page"
+  },
+  "wa_ecy_battery": {
+   "title": "Ecology: Battery stewardship",
+   "url": "https://ecology.wa.gov/waste-toxics/reducing-recycling-waste/our-recycling-programs/battery-stewardship",
+   "date": "updated after Dec. 14, 2026"
+  },
+  "wa_ecy_lights": {
+   "title": "Ecology: Mercury lights: LightRecycle",
+   "url": "https://ecology.wa.gov/waste-toxics/reducing-recycling-waste/our-recycling-programs/mercury-lights",
+   "date": "undated web page"
+  },
+  "wa_ecy_bags": {
+   "title": "Ecology: Washington's single-use plastic bag ban",
+   "url": "https://ecology.wa.gov/waste-toxics/reducing-recycling-waste/plastic-bag-ban",
+   "date": "undated web page (covers Jan. 2026 changes)"
+  },
+  "wa_ecy_howto": {
+   "title": "Ecology: How to recycle / 1-800-RECYCLE",
+   "url": "https://ecology.wa.gov/waste-toxics/reducing-recycling-waste/how-to-recycle",
+   "date": "undated web page"
+  }
+ },
+ "facilities": {
+  "wa_ferry_torboy": {
+   "name": "Torboy Transfer Station",
+   "address": "105 Torboy Dump Rd, Republic, WA 99166",
+   "where": "Ferry County's transfer station and recycling site, run by Ferry County Solid Waste.",
+   "phone": "(509) 775-8019",
+   "sources": [
+    "wa_ferry_sw",
+    "wa_ecy_mrw_sites"
+   ],
+   "regular_hours": {
+    "Thu": [
+     [
+      "08:00",
+      "15:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "08:00",
+      "15:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:00",
+      "15:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Open to the public Thursday, Friday and Saturday, 8 a.m. to 3 p.m., year round, until further notice.",
+    "Commercial accounts can arrange Wednesday drop-offs with the office.",
+    "The county page also says PaintCare paint is accepted on Wednesdays through Saturdays. Call to confirm Wednesday times."
+   ],
+   "closures": [
+    "2026-12-24",
+    "2026-12-25"
+   ],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "The county page says the station is open to the public. It does not name any residency limit."
+   ],
+   "prep": [
+    "Payment is by cash or check only.",
+    "Secure your load. Unsecured loads cost an extra $20.",
+    "Electronics are free during open hours. Anything that has had freon in it costs $30. Mattresses cost $20. No tires.",
+    "Do not put batteries in household trash."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "facility",
+   "facility": "wa_ferry_torboy",
+   "why": "The county page says Torboy takes laptops, computer towers, computer monitors and TVs for free whenever the station is open. Washington's E-Cycle program also covers tablets, e-readers and portable DVD players, so call about those.",
+   "sources": [
+    "wa_ferry_sw",
+    "wa_ecy_ecycle"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "Washington bans single-use plastic carryout bags at stores, and Ecology says plastic bags clog recycling machinery in bins. Neither the state page nor the county page lists a place that takes used bags or film. Call the county first.",
+   "sources": [
+    "wa_ecy_bags",
+    "wa_ferry_sw"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county and state pages checked do not list textile recycling. Call Ferry County Solid Waste at (509) 775-8019 or search 1-800-RECYCLE.",
+   "sources": [
+    "wa_ferry_sw",
+    "wa_ecy_howto"
+   ]
+  },
+  "yard_waste": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county page does not say what it does with yard waste. Call Ferry County Solid Waste at (509) 775-8019 before you haul it.",
+   "sources": [
+    "wa_ferry_sw"
+   ]
+  },
+  "paint_oil": {
+   "route": "facility",
+   "facility": "wa_ferry_torboy",
+   "why": "The county page says Torboy accepts recycling from PaintCare Washington. PaintCare takes oil-based paint only from households or small businesses, and only when it counts as dangerous waste. Call first to confirm, and keep lids on and original labels. The PaintCare locator lists other sites.",
+   "sources": [
+    "wa_ferry_sw",
+    "wa_ecy_paint",
+    "wa_paintcare_sites"
+   ]
+  },
+  "paint_latex": {
+   "route": "facility",
+   "facility": "wa_ferry_torboy",
+   "why": "The county page says Torboy accepts recycling from PaintCare Washington, and PaintCare takes latex paint from anyone in containers of 5 gallons or less. Call first to confirm, and keep lids on and original labels. The PaintCare locator lists other sites.",
+   "sources": [
+    "wa_ferry_sw",
+    "wa_ecy_paint",
+    "wa_paintcare_sites"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county page says not to put batteries in household trash but lists only auto batteries as accepted. Call (509) 775-8019 to ask about alkaline batteries.",
+   "sources": [
+    "wa_ferry_sw"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county page does not list rechargeable or lithium batteries. Washington's battery program starts accepting portable batteries July 1, 2027. Until then use the Battery Network locator at batterynetwork.org/locator or call 1-800-RECYCLE.",
+   "sources": [
+    "wa_ferry_sw",
+    "wa_ecy_battery"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "facility",
+   "facility": "wa_ferry_torboy",
+   "why": "The county page says auto batteries can be recycled at Torboy and not to put batteries in household trash.",
+   "sources": [
+    "wa_ferry_sw"
+   ]
+  },
+  "motor_oil": {
+   "route": "facility",
+   "facility": "wa_ferry_torboy",
+   "why": "The county page lists used oil and antifreeze as recycled at Torboy. Ecology lists Torboy as taking used oil and antifreeze from households.",
+   "sources": [
+    "wa_ferry_sw",
+    "wa_ecy_mrw_sites"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "Ecology says Ferry County holds collection events for household hazardous waste other than used oil and antifreeze, and to call for information. No event dates are posted. Call (509) 775-8019.",
+   "sources": [
+    "wa_ecy_mrw_sites"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "The pages checked do not say how to handle empty aerosol cans. Call Ferry County Solid Waste at (509) 775-8019.",
+   "sources": [
+    "wa_ferry_sw"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "Ecology says PaintCare does not accept aerosol spray cans. Ferry County takes household hazardous waste only at events, with no dates posted. Call (509) 775-8019.",
+   "sources": [
+    "wa_ecy_paint",
+    "wa_ecy_mrw_sites"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "Ferry County takes household hazardous waste, which may include these cans, only at collection events. No dates are posted. Call (509) 775-8019.",
+   "sources": [
+    "wa_ecy_mrw_sites"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "facility",
+   "facility": "wa_ferry_torboy",
+   "why": "The county page lists cardboard as recycled at Torboy and mentions tin and aluminum cans. It does not describe curbside paper pickup or say whether other paper is accepted. Call to ask.",
+   "sources": [
+    "wa_ferry_sw"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "Hours",
+   "detail": "Torboy is open Thursday to Saturday, 8 a.m. to 3 p.m., 'until further notice'.",
+   "source": "wa_ferry_sw"
+  },
+  {
+   "topic": "Holiday closures",
+   "detail": "Closed Dec. 24 and 25, 2026. The county page lists New Year's closure as '01/01/26', which looks like a typo for 2027. Jan. 1, 2027 is a Friday, so call to confirm.",
+   "source": "wa_ferry_sw"
+  },
+  {
+   "topic": "Household hazardous waste",
+   "detail": "Only used oil and antifreeze are taken year round. Other household hazardous waste is by collection event, and no 2027 event dates are posted.",
+   "source": "wa_ecy_mrw_sites"
+  },
+  {
+   "topic": "Payment",
+   "detail": "Torboy takes cash or check only.",
+   "source": "wa_ferry_sw"
+  },
+  {
+   "topic": "Batteries",
+   "detail": "Washington's battery stewardship collection starts July 1, 2027 for portable batteries. Ecology conditionally approved the plan on Dec. 14, 2026.",
+   "source": "wa_ecy_battery"
+  },
+  {
+   "topic": "Lights",
+   "detail": "Washington's LightRecycle program takes CFLs and fluorescent tubes at collection sites. No Ferry County site was found on the pages checked. Use the LightRecycle locator or 1-800-RECYCLE.",
+   "source": "wa_ecy_lights"
+  }
+ ],
+ "contact": {
+  "name": "Washington Recycles (Ecology), 1-800-RECYCLE; Ferry County Solid Waste (509) 775-8019",
+  "phone": "1-800-732-9253",
+  "url": "https://1800recycle.wa.gov/"
+ },
+ "directory": {
+  "title": "1-800-RECYCLE: where can I recycle this?",
+  "url": "https://1800recycle.wa.gov/",
+  "agency": "Washington State Department of Ecology"
+ },
+ "unverified": "Ferry County's own site was reachable only at ferrycounty.gov (the older co.ferry.wa.us address did not respond). Not found: yard waste, textiles, aerosol, alkaline battery and household chemical event details. Ecology page URLs for E-Cycle came from the program site ecyclewa.org. The county page is undated. Wednesday paint hours not confirmed. Web searches were unavailable, so no search for Ferry County event notices was done.",
+ "layer_only": true
+}

@@ -1,0 +1,210 @@
+{
+ "_about": "Kern County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Kern County",
+ "state": "CA",
+ "sources": {
+  "ca_calrecycle_banned": {
+   "title": "Wastes Banned From the Trash - CalRecycle",
+   "url": "https://calrecycle.ca.gov/homehazwaste/info/",
+   "date": "undated web page"
+  },
+  "ca_calrecycle_ewaste": {
+   "title": "Electronics - CalRecycle",
+   "url": "https://calrecycle.ca.gov/electronics/",
+   "date": "undated web page"
+  },
+  "ca_calrecycle_usedoil": {
+   "title": "Used Oil Recycling - CalRecycle",
+   "url": "https://calrecycle.ca.gov/usedoil/",
+   "date": "undated web page"
+  },
+  "kern_pw_hhw": {
+   "title": "Residential Hazardous Waste - Kern County Public Works (403 to automated fetch; not read)",
+   "url": "https://www.kernpublicworks.com/services/solid-waste/hazardous-waste/residential-hazardous-waste",
+   "date": "undated web page"
+  },
+  "kern_pw_hours_notice": {
+   "title": "Bakersfield Special Waste Facility new hours notice (403 to automated fetch; not read)",
+   "url": "https://www.kernpublicworks.com/Home/Components/News/News/4154/36403",
+   "date": "2025-10"
+  }
+ },
+ "facilities": {
+  "kern_bakersfield_swf": {
+   "name": "Bakersfield Special Waste Facility (Kern County Public Works)",
+   "address": "4951 Standard Street, Bakersfield, CA",
+   "where": null,
+   "phone": "661-862-8900",
+   "sources": [
+    "kern_pw_hhw",
+    "kern_pw_hours_notice"
+   ],
+   "regular_hours": {},
+   "schedule_notes": [
+    "The Kern County site refused automated access (403), so hours could not be confirmed. Call 661-862-8900 before going.",
+    "Closure dates could not be confirmed from an official page. Call 661-862-8900."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": false,
+   "eligibility": [
+    "Eligibility could not be confirmed from an official page. Call 661-862-8900 before going."
+   ],
+   "prep": [
+    "Call first to confirm hours and what is accepted.",
+    "Do not mix chemicals; keep items in original containers."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "verify",
+   "facility": null,
+   "why": "CalRecycle says do not throw electronic devices such as TVs, monitors and laptops in the trash. Use the eRecycle directory on CalRecycle's electronics page to find a collector, or call Kern Public Works at 661-862-8900 to ask about the Bakersfield Special Waste Facility.",
+   "sources": [
+    "ca_calrecycle_banned",
+    "ca_calrecycle_ewaste",
+    "kern_pw_hhw"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "We could not read an official Kern County or CalRecycle page on plastic bags. Do not put bags in curbside recycling unless your hauler says so; ask your hauler or Kern Public Works.",
+   "sources": []
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "We found no official Kern County or state page on textile drop-off. Ask Kern Public Works.",
+   "sources": []
+  },
+  "yard_waste": {
+   "route": "verify",
+   "facility": null,
+   "why": "We could not read the county's yard waste rules. Ask your trash hauler or Kern Public Works.",
+   "sources": []
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "CalRecycle says oil-based paint and solvents should not go in the trash and should go to a household hazardous waste facility. Kern's Bakersfield facility is reported to take paint, but the county page was blocked, so call first. PaintCare also runs California paint drop-offs; use its official locator.",
+   "sources": [
+    "ca_calrecycle_banned",
+    "kern_pw_hhw"
+   ]
+  },
+  "paint_latex": {
+   "route": "verify",
+   "facility": null,
+   "why": "CalRecycle lists latex paint as banned from the trash and does not say whether dried paint is OK. Use a household hazardous waste facility or the PaintCare locator, and ask the county about dried paint.",
+   "sources": [
+    "ca_calrecycle_banned"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "verify",
+   "facility": null,
+   "why": "CalRecycle says all household batteries, including single-use, can leak and should not go in the trash. Take them to a household hazardous waste site; call Kern Public Works at 661-862-8900.",
+   "sources": [
+    "ca_calrecycle_banned"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "verify",
+   "facility": null,
+   "why": "CalRecycle says rechargeable and lithium batteries should not go in the trash because they cause fires. Take them to a hazardous waste site or battery drop-off; call 661-862-8900 to confirm the Bakersfield facility.",
+   "sources": [
+    "ca_calrecycle_banned"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "verify",
+   "facility": null,
+   "why": "CalRecycle says lead-acid car batteries are banned from the trash. Call Kern Public Works at 661-862-8900 or a retailer that takes them.",
+   "sources": [
+    "ca_calrecycle_banned"
+   ]
+  },
+  "motor_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "CalRecycle says take used oil to a certified collection center. Find the nearest one with the CalRecycle locator at https://www2.calrecycle.ca.gov/UsedOil/CertifiedCenters/ or call 1-800-CLEANUP. We did not verify a Kern site.",
+   "sources": [
+    "ca_calrecycle_usedoil",
+    "ca_calrecycle_banned"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "Household chemicals belong at a hazardous waste facility, not the trash. Kern's Bakersfield Special Waste Facility is reported to take them, but we could not read the page. Call 661-862-8900.",
+   "sources": [
+    "ca_calrecycle_banned",
+    "kern_pw_hhw"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "We could not read an official Kern County or state page on empty aerosol cans. Ask Kern Public Works at 661-862-8900.",
+   "sources": []
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "CalRecycle says non-empty aerosol paint or solvent cans must not go in the trash. Take them to a household hazardous waste site; call 661-862-8900.",
+   "sources": [
+    "ca_calrecycle_banned"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "CalRecycle says non-empty aerosol cans with hazardous contents (such as butane) and cans marked toxic or flammable must not go in the trash. Take them to a household hazardous waste site; call 661-862-8900.",
+   "sources": [
+    "ca_calrecycle_banned"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "verify",
+   "facility": null,
+   "why": "We found no official statewide page on curbside paper rules. Collection depends on your hauler; ask Kern Public Works.",
+   "sources": []
+  }
+ },
+ "flags": [
+  {
+   "topic": "Kern County website blocked",
+   "detail": "kerncounty.com and kernpublicworks.com returned 403 Access Denied to curl and WebFetch. No county page was read; I did not work around the block. All facility hours and accepted items are unverified.",
+   "source": "kern_pw_hhw"
+  },
+  {
+   "topic": "One-day events",
+   "detail": "The county may post household hazardous waste collection events, but no dates could be read, so none are listed.",
+   "source": "kern_pw_hhw"
+  },
+  {
+   "topic": "Other permanent sites",
+   "detail": "Other permanent county sites may exist; none could be read, so none are listed.",
+   "source": "kern_pw_hhw"
+  },
+  {
+   "topic": "Retail programs",
+   "detail": "PaintCare and battery take-back programs have many retail sites; use their official locators.",
+   "source": "ca_calrecycle_banned"
+  }
+ ],
+ "contact": {
+  "name": "Kern County Public Works, Waste Management",
+  "phone": "661-862-8900",
+  "url": "https://www.kernpublicworks.com/services/solid-waste"
+ },
+ "directory": {
+  "title": "Household Hazardous Waste Facilities in California",
+  "url": "https://dtsc.ca.gov/household-hazardous-waste/#hhwlist",
+  "agency": "California DTSC (linked from CalRecycle)"
+ },
+ "unverified": "Kern County Public Works and county sites blocked automated access (403). Facility hours, eligibility, accepted items, event dates, closures and the Mojave and Ridgecrest sites are unconfirmed. State pages for plastic bags, PaintCare, DTSC aerosol rules and the CalRecycle HHW page returned 404 or 403.",
+ "layer_only": true
+}

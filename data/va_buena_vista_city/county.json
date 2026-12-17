@@ -1,0 +1,287 @@
+{
+ "_about": "Buena Vista city's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Buena Vista city",
+ "state": "VA",
+ "sources": {
+  "va_bv_trash": {
+   "title": "Trash Collection - City of Buena Vista",
+   "url": "https://buenavistava.gov/government/departments/public-works/trash-collection/",
+   "date": "undated web page (checked 2026-12-16; mentions Christmas and New Year's Day holiday schedule)"
+  },
+  "va_rock_electronics": {
+   "title": "Electronics Recycling - Rockbridge County",
+   "url": "https://www.co.rockbridge.va.us/491/Electronic-Recycling",
+   "date": "undated web page"
+  },
+  "va_rock_centers": {
+   "title": "Staffed Collection Centers - Rockbridge County",
+   "url": "https://www.co.rockbridge.va.us/216/Centers",
+   "date": "undated web page"
+  },
+  "va_rock_accepted": {
+   "title": "Accepted Materials - Rockbridge County Solid Waste and Recycling",
+   "url": "https://www.co.rockbridge.va.us/546/Accepted-Materials",
+   "date": "undated web page"
+  },
+  "va_rock_events": {
+   "title": "Events (Household Hazardous Waste Disposal) - Rockbridge County",
+   "url": "https://www.co.rockbridge.va.us/223/Events",
+   "date": "undated web page; lists the September 26, 2026 event"
+  },
+  "va_rock_hhw_flyer": {
+   "title": "2026 Household Hazardous Waste Collection flyer - Rockbridge County",
+   "url": "https://www.co.rockbridge.va.us/DocumentCenter/View/4245",
+   "date": "2026 (event dated 2026-09-26)"
+  },
+  "va_rock_oil": {
+   "title": "Oil & Anti-Freeze Recycling - Rockbridge County",
+   "url": "https://www.co.rockbridge.va.us/218/Oil-Anti-Freeze-Recycling",
+   "date": "undated web page"
+  }
+ },
+ "facilities": {
+  "va_bv_brra_landfill_center": {
+   "name": "Blue Ridge Resource Authority Landfill Collection Center",
+   "address": "231 Landfill Road, Buena Vista, VA 24416",
+   "where": "Landfill Scale House, Landfill Road, Buena Vista",
+   "phone": "540-264-0213 ext. 0",
+   "sources": [
+    "va_rock_electronics"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "07:00",
+      "15:30"
+     ]
+    ],
+    "Tue": [
+     [
+      "07:00",
+      "15:30"
+     ]
+    ],
+    "Wed": [
+     [
+      "07:00",
+      "15:30"
+     ]
+    ],
+    "Thu": [
+     [
+      "07:00",
+      "15:30"
+     ]
+    ],
+    "Fri": [
+     [
+      "07:00",
+      "15:30"
+     ]
+    ],
+    "Sat": [
+     [
+      "07:00",
+      "15:30"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Open Monday to Saturday 7:00am to 3:30pm. Closed Sunday.",
+    "The county page does not list holiday closures for this site. Call before going on a holiday."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Electronics service is open to all citizens of Rockbridge County and the cities of Buena Vista and Lexington."
+   ],
+   "prep": [
+    "Call 540-264-0213 ext. 0 if unsure whether an item is accepted."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "facility",
+   "facility": "va_bv_brra_landfill_center",
+   "why": "Rockbridge County says computers, monitors, printers, TVs and other electronics are accepted only at the Blue Ridge Resource Authority landfill collection center, and that Buena Vista residents may use it. The county's Fairfield and Natural Bridge sites are for county residents only.",
+   "sources": [
+    "va_rock_electronics",
+    "va_rock_centers"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "No official page says where Buena Vista residents can recycle plastic bags. The city no longer collects recycling and the county's staffed centers take only plastic bottles and jugs (#1 and #2) from county residents. Call Buena Vista Public Works (540-261-1444) to ask.",
+   "sources": [
+    "va_bv_trash",
+    "va_rock_accepted"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "No official Buena Vista or Rockbridge County page lists a textile drop-off. Ask Buena Vista Public Works (540-261-1444).",
+   "sources": [
+    "va_bv_trash"
+   ]
+  },
+  "yard_waste": {
+   "route": "home",
+   "facility": null,
+   "why": "The city picks up brush with its regular collection if bundles are no more than 5 feet long and 1.5 feet across. Leaves and loose yard debris must be in a suitable container or the city may charge extra.",
+   "sources": [
+    "va_bv_trash"
+   ]
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county's yearly hazardous waste event takes oil-based paint only, but the 2026 event was held September 26 and no 2027 date is posted yet. Ask the county solid waste office (540-460-7331) about other options.",
+   "sources": [
+    "va_rock_accepted",
+    "va_rock_hhw_flyer",
+    "va_rock_events"
+   ]
+  },
+  "paint_latex": {
+   "route": "home",
+   "facility": null,
+   "why": "Rockbridge County says latex paint can be dried out and hardened. Once it is solid, it can go in the household trash. Do not put liquid paint in the trash. The county's hazardous waste event does not take latex paint.",
+   "sources": [
+    "va_rock_accepted",
+    "va_rock_hhw_flyer"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "home",
+   "facility": null,
+   "why": "Rockbridge County says alkaline batteries are no longer recycled. Tape the ends and put them in the household trash.",
+   "sources": [
+    "va_rock_accepted",
+    "va_rock_hhw_flyer"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "verify",
+   "facility": null,
+   "why": "Lithium and NiCad batteries are taken at Rockbridge County's staffed centers, but those are for county residents only. The yearly hazardous waste event takes them with the connectors taped, but no 2027 date is posted. Ask Buena Vista Public Works (540-261-1444) or the county (540-460-7331) where city residents can take them.",
+   "sources": [
+    "va_rock_centers",
+    "va_rock_accepted",
+    "va_rock_hhw_flyer"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "verify",
+   "facility": null,
+   "why": "No official page found for Buena Vista residents lists lead-acid car batteries. Ask the county solid waste office (540-460-7331).",
+   "sources": [
+    "va_rock_accepted"
+   ]
+  },
+  "motor_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county lists local merchants that accept used oil, including Advance Auto Parts at 318 W. 29th St. in Buena Vista (540-261-2400). OneTrip cannot confirm their hours, so call first. The yearly hazardous waste event also takes used oil and antifreeze, but no 2027 date is posted yet.",
+   "sources": [
+    "va_rock_oil",
+    "va_rock_accepted",
+    "va_rock_hhw_flyer"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county hosts a household hazardous waste day once a year, open to Rockbridge County, Lexington and Buena Vista residents. The 2026 event was September 26 and no 2027 date is posted yet. Contact the county (540-460-7331). Fluorescent bulbs and tires are not taken at the event.",
+   "sources": [
+    "va_rock_events",
+    "va_rock_hhw_flyer",
+    "va_rock_accepted"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "No official page found for Buena Vista residents says how to handle aerosol cans. Ask the county solid waste office (540-460-7331). The yearly hazardous waste event is the only program listed, and no 2027 date is posted yet.",
+   "sources": [
+    "va_rock_events"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "No official page found for Buena Vista residents says how to handle aerosol cans. Ask the county solid waste office (540-460-7331). The yearly hazardous waste event is the only program listed, and no 2027 date is posted yet.",
+   "sources": [
+    "va_rock_events"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "No official page found for Buena Vista residents says how to handle aerosol cans. Ask the county solid waste office (540-460-7331). The yearly hazardous waste event is the only program listed, and no 2027 date is posted yet.",
+   "sources": [
+    "va_rock_events"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "verify",
+   "facility": null,
+   "why": "The city of Buena Vista no longer collects recycling, and anything set out at the curb goes to the landfill. A private company, Auto Recyclers at 1400 Sycamore Avenue, takes aluminum cans and corrugated cardboard, but not mixed paper (call 540-261-9991).",
+   "sources": [
+    "va_bv_trash"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "No 2027 hazardous waste date",
+   "detail": "The yearly household hazardous waste day was September 26, 2026 at Maury River Middle School in Lexington. No 2027 date is posted yet. Re-check in 2027.",
+   "source": "va_rock_events"
+  },
+  {
+   "topic": "County centers are not open to city residents",
+   "detail": "Rockbridge County's staffed collection centers are for county residents only. Buena Vista residents may use the landfill electronics drop-off and the yearly hazardous waste day.",
+   "source": "va_rock_centers"
+  },
+  {
+   "topic": "No city recycling",
+   "detail": "Buena Vista no longer collects recycling. Items set out for recycling are taken to the landfill.",
+   "source": "va_bv_trash"
+  },
+  {
+   "topic": "Holiday trash collection",
+   "detail": "City trash collection does not run on Christmas Day or New Year's Day.",
+   "source": "va_bv_trash"
+  },
+  {
+   "topic": "State pages blocked",
+   "detail": "The Virginia DEQ website returned 403 Forbidden, so state law on electronics, bulbs and similar items was not checked.",
+   "source": "va_bv_trash"
+  },
+  {
+   "topic": "Bulbs and tires",
+   "detail": "The county's hazardous waste flyer says fluorescent bulbs and tires are not taken at the event and must go straight to the landfill.",
+   "source": "va_rock_hhw_flyer"
+  },
+  {
+   "topic": "Electronics page is mixed",
+   "detail": "The county electronics page also says county residents may leave electronics at the Fairfield and Natural Bridge centers, but then says items are accepted only at the landfill center. Buena Vista residents should use the landfill center. White goods (refrigerators, washers, dryers) are also listed there.",
+   "source": "va_rock_electronics"
+  }
+ ],
+ "contact": {
+  "name": "Rockbridge County Solid Waste and Recycling (Daniel Miear, manager)",
+  "phone": "540-460-7331",
+  "url": "https://www.co.rockbridge.va.us/178/Recycling"
+ },
+ "directory": {
+  "title": "Rockbridge County Solid Waste and Recycling (serves Buena Vista for electronics and hazardous waste day)",
+  "url": "https://www.co.rockbridge.va.us/178/Recycling",
+  "agency": "Rockbridge County"
+ },
+ "unverified": "Virginia DEQ and statewide programs were blocked (403), so state law, statewide paint or battery programs and a statewide directory were not checked. The landfill collection center's holiday closures and whether it takes other items (tires, bulbs) were not found. Buena Vista Public Works phone is 540-261-1444 (city trash page). The landfill center's ZIP is not printed on the county page; 24416 is the Buena Vista ZIP. Rockbridge County has no 2027 hazardous waste date yet.",
+ "layer_only": true
+}

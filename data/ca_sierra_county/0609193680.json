@@ -1,0 +1,440 @@
+{
+  "region": "West Sierra area, Sierra County, CA",
+  "town": {
+    "name": "West Sierra area",
+    "county": "Sierra County, CA",
+    "geoid": "0609193680",
+    "area": true
+  },
+  "fallback_contact": "Check https://sierracounty.ca.gov/293/Solid-Waste-Operations, call Sierra County Public Works and Transportation at 530-289-3201.",
+  "sources": {
+    "ca_sierra_ops": {
+      "title": "Solid Waste Operations (Sierra County Public Works)",
+      "url": "https://sierracounty.ca.gov/293/Solid-Waste-Operations",
+      "last_checked": "2026-12-15"
+    },
+    "ca_sierra_hhw": {
+      "title": "Hazardous Waste and Electronic Waste (Sierra County Public Works)",
+      "url": "https://sierracounty.ca.gov/295/Hazardous-Electronic-Waste",
+      "last_checked": "2026-12-15"
+    },
+    "ca_paintcare": {
+      "title": "PaintCare California program page",
+      "url": "https://www.paintcare.org/states/california/",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "Residents only",
+      "detail": "The county says hazardous waste and electronic waste drop-off is for Sierra County residents only.",
+      "source": "ca_sierra_hhw"
+    },
+    {
+      "topic": "Holiday closures",
+      "detail": "All county sites close on county holidays including Easter, Admissions Day (Sept 9) and the Friday after Thanksgiving. Closure dates in the plan were computed from the county's rule list; the county says observance days can shift, so call 530-289-3201 to confirm.",
+      "source": "ca_sierra_ops"
+    },
+    {
+      "topic": "No scheduled events",
+      "detail": "The county page mentions a Household Hazardous Waste Event heading but posts no event dates.",
+      "source": "ca_sierra_hhw"
+    },
+    {
+      "topic": "Address mismatch",
+      "detail": "Ramshorn Transfer Station has two addresses on county pages.",
+      "source": "ca_sierra_ops"
+    },
+    {
+      "topic": "State sources blocked",
+      "detail": "CalRecycle and DTSC pages returned a block page (403/Cloudflare) so state law on electronics, bulbs and batteries was not read.",
+      "source": "ca_sierra_ops"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Sierra County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "ca_sierra_ops"
+    }
+  ],
+  "facilities": {
+    "ca_sierra_loyalton": {
+      "name": "Loyalton Transfer Station",
+      "address": "1 Garbage Pit Road, Loyalton, CA 96118",
+      "where": "Loyalton, western Sierra Valley",
+      "regular_hours": {
+        "Sat": [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        "Sun": [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        "Mon": [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ]
+      },
+      "phone": "530-289-3201 (Sierra County Public Works)",
+      "sources": [
+        "ca_sierra_ops",
+        "ca_sierra_hhw"
+      ],
+      "schedule_notes": [
+        "Open only on the days shown. Closed on county holidays; call Public Works to confirm holiday closures.",
+        "The county lists 5 transfer stations; hours differ by site.",
+        "The county lists holiday policies (not dates); 2026-27 closure dates here were worked out from those policies and may shift. Call 530-289-3201 to confirm."
+      ],
+      "closures": [
+        "2026-12-24",
+        "2026-12-25",
+        "2027-01-01",
+        "2027-01-18",
+        "2027-02-08",
+        "2027-02-15",
+        "2027-03-28",
+        "2027-05-31",
+        "2027-07-04",
+        "2027-09-06",
+        "2027-09-09",
+        "2027-11-11",
+        "2027-11-25",
+        "2027-11-26",
+        "2027-12-24",
+        "2027-12-25"
+      ],
+      "closures_checked": false,
+      "eligibility_known": true,
+      "eligibility": [
+        "Hazardous waste and electronic waste drop-off is for Sierra County residents only (county page)."
+      ],
+      "prep": [
+        "Bring only household amounts of antifreeze, batteries, used oil and oil filters, house paint, and electronics.",
+        "Call 530-289-3201 if you are unsure the site takes your item."
+      ]
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "facility",
+        "facility": "ca_sierra_loyalton",
+        "why": "The county page says electronic waste is accepted free from Sierra County residents (residents only) at all five county transfer stations. Start with Loyalton Transfer Station. Other county sites that also take this: Ramshorn Transfer Station (Downieville), Sattley Transfer Station (Calpine), Sierra City Transfer Station, Alleghany Transfer Station.",
+        "sources": [
+          "ca_sierra_hhw"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "facility",
+        "facility": "ca_sierra_loyalton",
+        "why": "The county page says electronic waste is accepted free from Sierra County residents (residents only) at all five county transfer stations. Start with Loyalton Transfer Station. Other county sites that also take this: Ramshorn Transfer Station (Downieville), Sattley Transfer Station (Calpine), Sierra City Transfer Station, Alleghany Transfer Station.",
+        "sources": [
+          "ca_sierra_hhw"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "Sierra County's pages do not list this item. Call Public Works at 530-289-3201 before you go. Call Sierra County Public Works and Transportation at 530-289-3201.",
+        "sources": [
+          "ca_sierra_ops"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "The county page says house paint, primers, stains, sealers and clear coatings are accepted at all five county sites (residents only), but it does not say whether oil-based paint is taken. Call 530-289-3201 first. PaintCare also lists drop-off sites at paintcare.org/drop-off-sites/ (none shown for Sierra County). Call Sierra County Public Works and Transportation at 530-289-3201.",
+          "sources": [
+            "ca_sierra_hhw",
+            "ca_paintcare"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "facility",
+          "facility": "ca_sierra_loyalton",
+          "why": "The county page says house paint is accepted at all five county sites (residents only). The county page does not say whether dried latex paint may go in the trash. PaintCare also lists drop-off sites statewide at paintcare.org/drop-off-sites/ (none shown for Sierra County). Other county sites that also take this: Ramshorn Transfer Station (Downieville), Sattley Transfer Station (Calpine), Sierra City Transfer Station, Alleghany Transfer Station.",
+          "sources": [
+            "ca_sierra_hhw",
+            "ca_paintcare"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. The county page says house paint, primers, stains, sealers and clear coatings are accepted at all five county sites (residents only), but it does not say whether oil-based paint is taken. Call 530-289-3201 first. PaintCare also lists drop-off sites at paintcare.org/drop-off-sites/ (none shown for Sierra County). The county page says house paint is accepted at all five county sites (residents only). The county page does not say whether dried latex paint may go in the trash. PaintCare also lists drop-off sites statewide at paintcare.org/drop-off-sites/ (none shown for Sierra County). Other county sites that also take this: Ramshorn Transfer Station (Downieville), Sattley Transfer Station (Calpine), Sierra City Transfer Station, Alleghany Transfer Station. Call Sierra County Public Works and Transportation at 530-289-3201.",
+          "sources": [
+            "ca_sierra_hhw",
+            "ca_paintcare"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "The county page says batteries are accepted at all five transfer stations but does not say which types. Call 530-289-3201 to ask whether alkaline batteries are taken at Loyalton or another site. Call Sierra County Public Works and Transportation at 530-289-3201.",
+          "sources": [
+            "ca_sierra_hhw"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "The county page says batteries are accepted at all five transfer stations but does not say which types. Call 530-289-3201 to ask whether rechargeable, lithium or button batteries are taken. Call Sierra County Public Works and Transportation at 530-289-3201.",
+          "sources": [
+            "ca_sierra_hhw"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "The county page says batteries are accepted at all five transfer stations but does not say which types. Call 530-289-3201 to ask whether car batteries are taken. Call Sierra County Public Works and Transportation at 530-289-3201.",
+          "sources": [
+            "ca_sierra_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. The county page says batteries are accepted at all five transfer stations but does not say which types. Call 530-289-3201 to ask whether alkaline batteries are taken at Loyalton or another site. The county page says batteries are accepted at all five transfer stations but does not say which types. Call 530-289-3201 to ask whether rechargeable, lithium or button batteries are taken. The county page says batteries are accepted at all five transfer stations but does not say which types. Call 530-289-3201 to ask whether car batteries are taken. Call Sierra County Public Works and Transportation at 530-289-3201.",
+          "sources": [
+            "ca_sierra_hhw"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "facility",
+        "facility": "ca_sierra_loyalton",
+        "why": "The county page says used oil and oil filters are accepted at all five county sites. Start with Loyalton Transfer Station. Other county sites that also take this: Ramshorn Transfer Station (Downieville), Sattley Transfer Station (Calpine), Sierra City Transfer Station, Alleghany Transfer Station.",
+        "sources": [
+          "ca_sierra_hhw"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "The county page lists only antifreeze, batteries, oil and paint. It does not list other household chemicals, so call 530-289-3201. Call Sierra County Public Works and Transportation at 530-289-3201.",
+        "sources": [
+          "ca_sierra_hhw"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "Sierra County's pages do not list this item. Call Public Works at 530-289-3201 before you go. Call Sierra County Public Works and Transportation at 530-289-3201.",
+        "sources": [
+          "ca_sierra_ops"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "Sierra County's pages do not list this item. Call Public Works at 530-289-3201 before you go. Call Sierra County Public Works and Transportation at 530-289-3201.",
+        "sources": [
+          "ca_sierra_ops"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "ca_sierra_ops"
+        ],
+        "why": "OneTrip couldn't confirm West Sierra area's curbside pickup for paper and cardboard. Call Sierra County Public Works and Transportation at 530-289-3201."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "Sierra County's pages do not list this item. Call Public Works at 530-289-3201 before you go. Call Sierra County Public Works and Transportation at 530-289-3201.",
+          "sources": [
+            "ca_sierra_ops"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "Sierra County's pages do not list this item. Call Public Works at 530-289-3201 before you go. Call Sierra County Public Works and Transportation at 530-289-3201.",
+          "sources": [
+            "ca_sierra_ops"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "Sierra County's pages do not list this item. Call Public Works at 530-289-3201 before you go. Call Sierra County Public Works and Transportation at 530-289-3201.",
+          "sources": [
+            "ca_sierra_ops"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. Sierra County's pages do not list this item. Call Public Works at 530-289-3201 before you go. Call Sierra County Public Works and Transportation at 530-289-3201.",
+          "sources": [
+            "ca_sierra_ops"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find West Sierra area's policy for bottles and cans, so it won't guess. Call Sierra County Public Works and Transportation at 530-289-3201.",
+        "sources": [
+          "ca_sierra_ops"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find West Sierra area's policy for fluorescent tubes, so it won't guess. Call Sierra County Public Works and Transportation at 530-289-3201.",
+          "sources": [
+            "ca_sierra_ops"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find West Sierra area's policy for CFLs, so it won't guess. Call Sierra County Public Works and Transportation at 530-289-3201.",
+          "sources": [
+            "ca_sierra_ops"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find West Sierra area's policy for LED and older-style bulbs, so it won't guess. Call Sierra County Public Works and Transportation at 530-289-3201.",
+          "sources": [
+            "ca_sierra_ops"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Sierra County Public Works and Transportation at 530-289-3201.",
+          "sources": [
+            "ca_sierra_ops"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find West Sierra area's policy for car tires, so it won't guess. Call Sierra County Public Works and Transportation at 530-289-3201.",
+        "sources": [
+          "ca_sierra_ops"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find West Sierra area's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Sierra County Public Works and Transportation at 530-289-3201.",
+          "sources": [
+            "ca_sierra_ops"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find West Sierra area's policy for large appliances, so it won't guess. Call Sierra County Public Works and Transportation at 530-289-3201.",
+          "sources": [
+            "ca_sierra_ops"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find West Sierra area's policy for scrap metal, so it won't guess. Call Sierra County Public Works and Transportation at 530-289-3201.",
+          "sources": [
+            "ca_sierra_ops"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Sierra County Public Works and Transportation at 530-289-3201.",
+          "sources": [
+            "ca_sierra_ops"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find West Sierra area's policy for propane tanks, so it won't guess. Call Sierra County Public Works and Transportation at 530-289-3201.",
+          "sources": [
+            "ca_sierra_ops"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where West Sierra area sends these, so it won't guess. Never put one in the trash or recycling. Call Sierra County Public Works and Transportation at 530-289-3201.",
+          "sources": [
+            "ca_sierra_ops"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Sierra County Public Works and Transportation at 530-289-3201.",
+          "sources": [
+            "ca_sierra_ops"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "ca_sierra_ops"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

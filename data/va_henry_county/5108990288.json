@@ -1,0 +1,465 @@
+{
+  "region": "Blackberry district, Henry County, VA",
+  "town": {
+    "name": "Blackberry district",
+    "county": "Henry County, VA",
+    "geoid": "5108990288",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.henrycountyva.gov/230/Refuse, call Henry County Refuse Department (Adam Roop, Director) at 276-634-2503.",
+  "sources": {
+    "va_henry_refuse": {
+      "title": "Henry County Refuse (convenience centers, HHW Day)",
+      "url": "https://www.henrycountyva.gov/230/Refuse",
+      "last_checked": "2026-12-15"
+    },
+    "va_henry_faq": {
+      "title": "Frequently Asked Questions at Convenience Center Sites (PDF)",
+      "url": "https://www.henrycountyva.gov/DocumentCenter/View/326",
+      "last_checked": "2026-12-15"
+    },
+    "va_henry_swmp": {
+      "title": "Henry County Regional Solid Waste Management Plan page",
+      "url": "https://www.henrycountyva.gov/231/Regional-Solid-Waste-Management-Plan",
+      "last_checked": "2026-12-15"
+    },
+    "blackberry_district_items_1": {
+      "title": "Blackberry district: Recycling information",
+      "url": "https://www.deq.virginia.gov",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No 2027 HHW dates",
+      "detail": "The county page says Household Hazardous Waste Days are usually a Saturday in April and October at 2285 Fairystone Park Highway, Bassett, and dates are set about six weeks ahead. No 2027 dates were posted on the fetched page.",
+      "source": "va_henry_refuse"
+    },
+    {
+      "topic": "Sticker required",
+      "detail": "Convenience centers need a free County sticker on your car, and the FAQ says you must be current on County taxes.",
+      "source": "va_henry_faq"
+    },
+    {
+      "topic": "Martinsville city",
+      "detail": "Martinsville is an independent city and its residents use the city's own layer. Both share the HHW Days.",
+      "source": "va_henry_refuse"
+    },
+    {
+      "topic": "State pages blocked",
+      "detail": "Virginia DEQ returned 403 Access Denied, so no state law items (e-waste, mercury, paint, batteries) were checked.",
+      "source": "va_henry_refuse"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Henry County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "va_henry_refuse"
+    }
+  ],
+  "facilities": {
+    "va_henry_axton_road": {
+      "name": "Axton Road convenience center",
+      "address": "125 Axton Road, Axton, VA (ZIP not given on county page)",
+      "where": "Henry County Refuse Department site",
+      "regular_hours": {
+        "Mon": [
+          [
+            "07:00",
+            "19:00"
+          ]
+        ],
+        "Tue": [
+          [
+            "07:00",
+            "19:00"
+          ]
+        ],
+        "Wed": [
+          [
+            "07:00",
+            "19:00"
+          ]
+        ],
+        "Thu": [
+          [
+            "07:00",
+            "19:00"
+          ]
+        ],
+        "Fri": [
+          [
+            "07:00",
+            "19:00"
+          ]
+        ],
+        "Sat": [
+          [
+            "07:00",
+            "19:00"
+          ]
+        ]
+      },
+      "phone": "276-634-2503",
+      "sources": [
+        "va_henry_refuse",
+        "va_henry_faq"
+      ],
+      "schedule_notes": [
+        "Open Monday to Saturday, 7 am to 7 pm. Closed Sundays, Thanksgiving Day, Christmas Day and New Year's Day. If Christmas or New Year's falls on a Sunday, the site closes the Saturday or Monday instead.",
+        "The county does not list its holiday closure dates. Dates here follow its holiday rule."
+      ],
+      "closures": [
+        "2026-12-25",
+        "2027-01-01",
+        "2027-11-25",
+        "2027-12-25"
+      ],
+      "closures_checked": false,
+      "eligibility_known": true,
+      "eligibility": [
+        "Henry County residents only. No businesses or non-County residents.",
+        "You need a free County trash sticker on your car. Site monitors give them out after checking your registration. The FAQ says you must be current on County taxes."
+      ],
+      "prep": [
+        "Put household trash in plastic bags.",
+        "Sites are gated when closed. Do not leave items at the gate.",
+        "Oil, antifreeze and batteries: bring them in a sealed container no larger than 3 gallons."
+      ]
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "facility",
+        "facility": "va_henry_axton_road",
+        "why": "The county says any manned convenience center takes computers, TVs 20 inches and smaller, and most basic household electrical items. Bigger TVs go to the First Piedmont Transfer Station (276-638-3794, fees). The same items are taken at the other six convenience centers too.",
+        "sources": [
+          "va_henry_refuse",
+          "va_henry_faq"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "facility",
+        "facility": "va_henry_axton_road",
+        "why": "The county says any manned convenience center takes computers, TVs 20 inches and smaller, and most basic household electrical items. Bigger TVs go to the First Piedmont Transfer Station (276-638-3794, fees). The same items are taken at the other six convenience centers too.",
+        "sources": [
+          "va_henry_refuse",
+          "va_henry_faq"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The county page does not mention plastic bags. It takes No. 1 and No. 2 plastic, rinsed with tops removed. Call 276-634-2503 to ask about bags. Call Henry County Refuse Department (Adam Roop, Director) at 276-634-2503.",
+        "sources": [
+          "va_henry_refuse",
+          "va_henry_faq"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "facility",
+          "facility": "va_henry_axton_road",
+          "why": "The county FAQ says the centers take paint waste once it is hardened. Mix it with kitty litter or sand. Liquid paint can go to a Household Hazardous Waste Day, usually in April and October. The same items are taken at the other six convenience centers too.",
+          "sources": [
+            "va_henry_refuse",
+            "va_henry_faq"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "facility",
+          "facility": "va_henry_axton_road",
+          "why": "The county FAQ says the centers take paint waste once it is hardened. Mix it with kitty litter or sand. Liquid paint can go to a Household Hazardous Waste Day, usually in April and October. The same items are taken at the other six convenience centers too.",
+          "sources": [
+            "va_henry_refuse",
+            "va_henry_faq"
+          ]
+        },
+        "Not sure": {
+          "type": "facility",
+          "facility": "va_henry_axton_road",
+          "why": "The county FAQ says the centers take paint waste once it is hardened. Mix it with kitty litter or sand. Liquid paint can go to a Household Hazardous Waste Day, usually in April and October. The same items are taken at the other six convenience centers too.",
+          "sources": [
+            "va_henry_refuse",
+            "va_henry_faq"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "The county pages do not name alkaline batteries. Household Hazardous Waste Day takes batteries. Call 276-634-2503. Call Henry County Refuse Department (Adam Roop, Director) at 276-634-2503.",
+          "sources": [
+            "va_henry_refuse",
+            "va_henry_faq"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "The county FAQ says 'batteries' go to the Axton and Red Oak sites in a sealed container up to 3 gallons, but does not say which kinds. Household Hazardous Waste Day also takes batteries. Call 276-634-2503 before you go. Call Henry County Refuse Department (Adam Roop, Director) at 276-634-2503.",
+          "sources": [
+            "va_henry_refuse",
+            "va_henry_faq"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "The county FAQ says 'batteries' go to the Axton and Red Oak sites in a sealed container up to 3 gallons, but does not say car batteries. Call 276-634-2503 to confirm. Call Henry County Refuse Department (Adam Roop, Director) at 276-634-2503.",
+          "sources": [
+            "va_henry_refuse",
+            "va_henry_faq"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. The county pages do not name alkaline batteries. Household Hazardous Waste Day takes batteries. Call 276-634-2503. The county FAQ says 'batteries' go to the Axton and Red Oak sites in a sealed container up to 3 gallons, but does not say which kinds. Household Hazardous Waste Day also takes batteries. Call 276-634-2503 before you go. The county FAQ says 'batteries' go to the Axton and Red Oak sites in a sealed container up to 3 gallons, but does not say car batteries. Call 276-634-2503 to confirm. Call Henry County Refuse Department (Adam Roop, Director) at 276-634-2503.",
+          "sources": [
+            "va_henry_refuse",
+            "va_henry_faq"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "facility",
+        "facility": "va_henry_axton_road",
+        "why": "The county FAQ lists Axton, Red Oak and a 'Refuse Road' site for oil. Bring it in a sealed container no larger than 3 gallons. Red Oak, 595 Red Oak Road, also takes it.",
+        "sources": [
+          "va_henry_refuse",
+          "va_henry_faq"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "Henry County and Martinsville hold two Household Hazardous Waste Days a year, usually a Saturday in April and October, at 2285 Fairystone Park Highway, Bassett. It takes solvents, fuels, automotive fluids and more. No 2027 dates are posted. Call 276-634-2503. Call Henry County Refuse Department (Adam Roop, Director) at 276-634-2503.",
+        "sources": [
+          "va_henry_refuse",
+          "va_henry_faq"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The county pages do not list used clothing or textiles. Call 276-634-2503. Call Henry County Refuse Department (Adam Roop, Director) at 276-634-2503.",
+        "sources": [
+          "va_henry_refuse",
+          "va_henry_faq"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "The county FAQ says the convenience centers do not accept yard waste of any kind. It does not say where yard waste can go. Call 276-634-2503. Call Henry County Refuse Department (Adam Roop, Director) at 276-634-2503.",
+        "sources": [
+          "va_henry_refuse",
+          "va_henry_faq"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "va_henry_refuse",
+          "va_henry_faq"
+        ],
+        "why": "OneTrip couldn't confirm Blackberry district's curbside pickup for paper and cardboard. Call Henry County Refuse Department (Adam Roop, Director) at 276-634-2503."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The county pages do not mention aerosol cans. Call 276-634-2503. Cans, tanks and gas containers are not taken at the centers. Call Henry County Refuse Department (Adam Roop, Director) at 276-634-2503.",
+          "sources": [
+            "va_henry_refuse",
+            "va_henry_faq"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "Not stated by the county. Household Hazardous Waste Day takes paints, but no 2027 dates are posted. Call 276-634-2503. Call Henry County Refuse Department (Adam Roop, Director) at 276-634-2503.",
+          "sources": [
+            "va_henry_refuse",
+            "va_henry_faq"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "Not stated by the county. Ask at Household Hazardous Waste Day or call 276-634-2503. No 2027 dates are posted. Call Henry County Refuse Department (Adam Roop, Director) at 276-634-2503.",
+          "sources": [
+            "va_henry_refuse",
+            "va_henry_faq"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. Not stated by the county. Household Hazardous Waste Day takes paints, but no 2027 dates are posted. Call 276-634-2503. Not stated by the county. Ask at Household Hazardous Waste Day or call 276-634-2503. No 2027 dates are posted. Call Henry County Refuse Department (Adam Roop, Director) at 276-634-2503.",
+          "sources": [
+            "va_henry_refuse",
+            "va_henry_faq"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Blackberry district's policy for bottles and cans, so it won't guess. Call Henry County Refuse Department (Adam Roop, Director) at 276-634-2503.",
+        "sources": [
+          "blackberry_district_items_1"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Blackberry district's policy for fluorescent tubes, so it won't guess. Call Henry County Refuse Department (Adam Roop, Director) at 276-634-2503.",
+          "sources": [
+            "blackberry_district_items_1"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Blackberry district's policy for CFLs, so it won't guess. Call Henry County Refuse Department (Adam Roop, Director) at 276-634-2503.",
+          "sources": [
+            "blackberry_district_items_1"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Blackberry district's policy for LED and older-style bulbs, so it won't guess. Call Henry County Refuse Department (Adam Roop, Director) at 276-634-2503.",
+          "sources": [
+            "blackberry_district_items_1"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Henry County Refuse Department (Adam Roop, Director) at 276-634-2503.",
+          "sources": [
+            "blackberry_district_items_1"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Blackberry district's policy for car tires, so it won't guess. Call Henry County Refuse Department (Adam Roop, Director) at 276-634-2503.",
+        "sources": [
+          "blackberry_district_items_1"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Blackberry district's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Henry County Refuse Department (Adam Roop, Director) at 276-634-2503.",
+          "sources": [
+            "blackberry_district_items_1"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Blackberry district's policy for large appliances, so it won't guess. Call Henry County Refuse Department (Adam Roop, Director) at 276-634-2503.",
+          "sources": [
+            "blackberry_district_items_1"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Blackberry district's policy for scrap metal, so it won't guess. Call Henry County Refuse Department (Adam Roop, Director) at 276-634-2503.",
+          "sources": [
+            "blackberry_district_items_1"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Henry County Refuse Department (Adam Roop, Director) at 276-634-2503.",
+          "sources": [
+            "blackberry_district_items_1"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Blackberry district's policy for propane tanks, so it won't guess. Call Henry County Refuse Department (Adam Roop, Director) at 276-634-2503.",
+          "sources": [
+            "blackberry_district_items_1"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Blackberry district sends these, so it won't guess. Never put one in the trash or recycling. Call Henry County Refuse Department (Adam Roop, Director) at 276-634-2503.",
+          "sources": [
+            "va_henry_refuse"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Henry County Refuse Department (Adam Roop, Director) at 276-634-2503.",
+          "sources": [
+            "blackberry_district_items_1"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "va_henry_refuse"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

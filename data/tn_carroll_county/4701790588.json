@@ -1,0 +1,397 @@
+{
+  "region": "District 4 area, Carroll County, TN",
+  "town": {
+    "name": "District 4 area",
+    "county": "Carroll County, TN",
+    "geoid": "4701790588",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.carrollcountytn.gov/contact.html, call Carroll County Solid Waste Office at (731) 986-1943.",
+  "sources": {
+    "tn_bopae": {
+      "title": "TDEC: Household Batteries, Oil, Paint, Antifreeze, and Electronics (BOPAE)",
+      "url": "https://www.tn.gov/environment/program-areas/solid-waste/materials-management/bopae.html",
+      "last_checked": "2026-12-15"
+    },
+    "tn_hhw": {
+      "title": "TDEC: Household Hazardous Waste Program",
+      "url": "https://www.tn.gov/environment/program-areas/solid-waste/materials-management/hhw-program.html",
+      "last_checked": "2026-12-15"
+    },
+    "tn_hhw_2026": {
+      "title": "TDEC: 2026 Household Hazardous Waste Schedule (no Carroll County event)",
+      "url": "https://www.tn.gov/content/dam/tn/environment/solid-waste/documents/materials-management/remediated/mm-hhw-collections/2026-hhw-events.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "tn_paint_guidance": {
+      "title": "TDEC: Household Paint Management Guidance",
+      "url": "https://www.tn.gov/content/dam/tn/environment/solid-waste/documents/materials-management/remediated/sw_paintguidance.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "tn_tire_sites": {
+      "title": "TDEC: Waste Tire Collection Sites (page returned 403; not read, not used for any value)",
+      "url": "https://tn.gov/environment/program-areas/sw-mm-waste-tire-program/sw-mm-waste-tire-collection-sites.html",
+      "last_checked": "2026-12-15"
+    },
+    "carroll_contact": {
+      "title": "Carroll County, Tennessee: Contact (Solid Waste Office)",
+      "url": "https://www.carrollcountytn.gov/contact.html",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No official hours",
+      "detail": "The county's website does not list convenience center hours or accepted items, so OneTrip does not route any item to the center. Unofficial business listings show weekday daytime hours, but they are not a source.",
+      "source": "carroll_contact"
+    },
+    {
+      "topic": "No 2027 HHW dates",
+      "detail": "TDEC's 2026 mobile household hazardous waste schedule has no Carroll County event. TDEC says the spring schedule is posted by February and the fall schedule by August. Check again early 2027.",
+      "source": "tn_hhw_2026"
+    },
+    {
+      "topic": "Number of centers unknown",
+      "detail": "The county does not post a list of other convenience centers. Ask the Solid Waste Office whether there are more than one.",
+      "source": "carroll_contact"
+    },
+    {
+      "topic": "Blocked pages",
+      "detail": "Several tn.gov pages (event schedule page, waste tire sites) returned 403, and the county site blocked curl (406) and only partly loaded by another tool. The address of the convenience center could not be confirmed. A holidays.pdf found earlier was a 2011 document from another city and was not used.",
+      "source": "carroll_contact"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Carroll County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "tn_bopae"
+    }
+  ],
+  "facilities": {},
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "TDEC says computers and TVs can often be recycled through your local solid waste department or a private recycler, and that the state's mobile hazardous waste events no longer take electronics. Carroll County posts no list of what it takes. Call the Solid Waste Office at (731) 986-1943 to ask. Call Carroll County Solid Waste Office at (731) 986-1943.",
+        "sources": [
+          "tn_bopae",
+          "tn_hhw",
+          "carroll_contact"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "TDEC says computers and TVs can often be recycled through your local solid waste department or a private recycler, and that the state's mobile hazardous waste events no longer take electronics. Carroll County posts no list of what it takes. Call the Solid Waste Office at (731) 986-1943 to ask. Call Carroll County Solid Waste Office at (731) 986-1943.",
+        "sources": [
+          "tn_bopae",
+          "tn_hhw",
+          "carroll_contact"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The state pages do not cover plastic bags and Carroll County posts nothing. Ask the Solid Waste Office at (731) 986-1943 or your store's bag drop. Call Carroll County Solid Waste Office at (731) 986-1943.",
+        "sources": [
+          "carroll_contact"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "TDEC says oil-based paint is hazardous, cannot go in the trash, and should be used up, given away, or taken to a county paint collection site if one exists. State mobile events no longer take paint. Carroll County does not post whether it has a paint site. Call the Solid Waste Office at (731) 986-1943 to ask. Call Carroll County Solid Waste Office at (731) 986-1943.",
+          "sources": [
+            "tn_bopae",
+            "tn_hhw"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "home",
+          "why": "No trip needed: TDEC says latex paint is not hazardous. Use it up or give it away first. Wet latex paint is illegal in Tennessee landfills, so dry it with kitty litter, sawdust, or shredded paper, then put it in the trash.",
+          "sources": [
+            "tn_bopae"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. TDEC says oil-based paint is hazardous, cannot go in the trash, and should be used up, given away, or taken to a county paint collection site if one exists. State mobile events no longer take paint. Carroll County does not post whether it has a paint site. Call the Solid Waste Office at (731) 986-1943 to ask. No trip needed: TDEC says latex paint is not hazardous. Use it up or give it away first. Wet latex paint is illegal in Tennessee landfills, so dry it with kitty litter, sawdust, or shredded paper, then put it in the trash. Call Carroll County Solid Waste Office at (731) 986-1943.",
+          "sources": [
+            "tn_bopae",
+            "tn_hhw"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "home",
+          "why": "No trip needed: TDEC says alkaline batteries sold after May 13, 1996 have no mercury and can go in the regular trash.",
+          "sources": [
+            "tn_bopae",
+            "tn_hhw"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "TDEC says Ni-Cd, Ni-MH, and lithium batteries must be recycled, and lithium batteries must never go in the trash or curbside recycling. Tape the terminals. TDEC points to Call2Recycle and other store locators, and does not name a Carroll County site. Mobile hazardous waste events are the only other state option and none is posted for Carroll County. Call Carroll County Solid Waste Office at (731) 986-1943.",
+          "sources": [
+            "tn_bopae",
+            "tn_hhw"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "TDEC says lead-acid (car) batteries can be recycled through your local solid waste department or at many auto parts stores such as AutoZone, Advance Auto Parts and NAPA. Carroll County does not post whether its center takes them. Call the Solid Waste Office at (731) 986-1943 to ask. Call Carroll County Solid Waste Office at (731) 986-1943.",
+          "sources": [
+            "tn_hhw",
+            "carroll_contact"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. No trip needed: TDEC says alkaline batteries sold after May 13, 1996 have no mercury and can go in the regular trash. TDEC says Ni-Cd, Ni-MH, and lithium batteries must be recycled, and lithium batteries must never go in the trash or curbside recycling. Tape the terminals. TDEC points to Call2Recycle and other store locators, and does not name a Carroll County site. Mobile hazardous waste events are the only other state option and none is posted for Carroll County. TDEC says lead-acid (car) batteries can be recycled through your local solid waste department or at many auto parts stores such as AutoZone, Advance Auto Parts and NAPA. Carroll County does not post whether its center takes them. Call the Solid Waste Office at (731) 986-1943 to ask. Call Carroll County Solid Waste Office at (731) 986-1943.",
+          "sources": [
+            "tn_bopae",
+            "tn_hhw",
+            "carroll_contact"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "TDEC says used oil goes to a used oil collection center, which takes up to 5 gallons a day from do-it-yourselfers, and has an interactive map of centers. Carroll County does not post whether its center takes oil. Call the Solid Waste Office at (731) 986-1943 to ask. Call Carroll County Solid Waste Office at (731) 986-1943.",
+        "sources": [
+          "tn_bopae",
+          "carroll_contact"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "TDEC runs free household hazardous waste mobile events each spring and fall, open to any Tennessee household. The 2026 schedule lists no Carroll County event, and the 2027 schedule is not posted yet. Ask the Solid Waste Office, or watch TDEC's event schedule. Call Carroll County Solid Waste Office at (731) 986-1943.",
+        "sources": [
+          "tn_hhw",
+          "tn_hhw_2026"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The state pages do not cover clothing or textiles and Carroll County posts nothing. Donate usable items or ask the Solid Waste Office at (731) 986-1943. Call Carroll County Solid Waste Office at (731) 986-1943.",
+        "sources": [
+          "carroll_contact"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "Neither TDEC's pages nor Carroll County's posted pages say how yard waste is handled here. Ask the Solid Waste Office at (731) 986-1943. Call Carroll County Solid Waste Office at (731) 986-1943.",
+        "sources": [
+          "carroll_contact"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "carroll_contact"
+        ],
+        "why": "OneTrip couldn't confirm District 4 area's curbside pickup for paper and cardboard. Call Carroll County Solid Waste Office at (731) 986-1943."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "Neither TDEC nor Carroll County says how empty aerosol cans are handled here. TDEC does not list empty containers as accepted at mobile events. Ask the Solid Waste Office at (731) 986-1943. Call Carroll County Solid Waste Office at (731) 986-1943.",
+          "sources": [
+            "tn_hhw",
+            "carroll_contact"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "TDEC accepts aerosols at household hazardous waste mobile events, but none is posted for Carroll County in 2026. Do not put cans with contents in the trash. Ask the Solid Waste Office at (731) 986-1943. Call Carroll County Solid Waste Office at (731) 986-1943.",
+          "sources": [
+            "tn_hhw",
+            "tn_hhw_2026"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "TDEC accepts aerosols at household hazardous waste mobile events, but none is posted for Carroll County in 2026. Do not put cans with contents in the trash. Ask the Solid Waste Office at (731) 986-1943. Call Carroll County Solid Waste Office at (731) 986-1943.",
+          "sources": [
+            "tn_hhw",
+            "tn_hhw_2026"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. TDEC accepts aerosols at household hazardous waste mobile events, but none is posted for Carroll County in 2026. Do not put cans with contents in the trash. Ask the Solid Waste Office at (731) 986-1943. Call Carroll County Solid Waste Office at (731) 986-1943.",
+          "sources": [
+            "tn_hhw",
+            "tn_hhw_2026"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find District 4 area's policy for bottles and cans, so it won't guess. Call Carroll County Solid Waste Office at (731) 986-1943.",
+        "sources": [
+          "tn_bopae"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 4 area's policy for fluorescent tubes, so it won't guess. Call Carroll County Solid Waste Office at (731) 986-1943.",
+          "sources": [
+            "tn_bopae"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 4 area's policy for CFLs, so it won't guess. Call Carroll County Solid Waste Office at (731) 986-1943.",
+          "sources": [
+            "tn_bopae"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 4 area's policy for LED and older-style bulbs, so it won't guess. Call Carroll County Solid Waste Office at (731) 986-1943.",
+          "sources": [
+            "tn_bopae"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Carroll County Solid Waste Office at (731) 986-1943.",
+          "sources": [
+            "tn_bopae"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find District 4 area's policy for car tires, so it won't guess. Call Carroll County Solid Waste Office at (731) 986-1943.",
+        "sources": [
+          "tn_bopae"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 4 area's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Carroll County Solid Waste Office at (731) 986-1943.",
+          "sources": [
+            "tn_bopae"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 4 area's policy for large appliances, so it won't guess. Call Carroll County Solid Waste Office at (731) 986-1943.",
+          "sources": [
+            "tn_bopae"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 4 area's policy for scrap metal, so it won't guess. Call Carroll County Solid Waste Office at (731) 986-1943.",
+          "sources": [
+            "tn_bopae"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Carroll County Solid Waste Office at (731) 986-1943.",
+          "sources": [
+            "tn_bopae"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 4 area's policy for propane tanks, so it won't guess. Call Carroll County Solid Waste Office at (731) 986-1943.",
+          "sources": [
+            "tn_bopae"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where District 4 area sends these, so it won't guess. Never put one in the trash or recycling. Call Carroll County Solid Waste Office at (731) 986-1943.",
+          "sources": [
+            "tn_bopae"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Carroll County Solid Waste Office at (731) 986-1943.",
+          "sources": [
+            "tn_bopae"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "tn_bopae"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

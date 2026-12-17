@@ -1,0 +1,84 @@
+{
+ "_about": "Which county sites to plan for each area, so residents aren't all sent to one site when a closer one takes the same item. Proposed by an auditor from the county's own text (data/<folder>/county.json) and challenged by a second reader on 2026-12-15. by_site keys are 'site|item'; '*' means every area; by_area puts that area's closest site first. Applied by scripts/build_county_rules.py.",
+ "by_site": {
+  "hi_cc_waimanalo|electronics": {
+   "*": [
+    "hi_cc_waimanalo",
+    "hi_cc_waianae",
+    "hi_cc_waipahu",
+    "hi_cc_ewa",
+    "hi_cc_kapolei",
+    "hi_cc_laie",
+    "hi_cc_wahiawa",
+    "hi_ts_kapaa",
+    "hi_ts_kawailoa",
+    "hi_ts_keehi"
+   ]
+  },
+  "hi_cc_waimanalo|battery_rechargeable": {
+   "*": [
+    "hi_cc_waimanalo",
+    "hi_cc_waianae",
+    "hi_cc_waipahu",
+    "hi_cc_ewa",
+    "hi_cc_kapolei",
+    "hi_cc_laie",
+    "hi_cc_wahiawa",
+    "hi_ts_kapaa",
+    "hi_ts_kawailoa",
+    "hi_ts_keehi"
+   ]
+  },
+  "hi_cc_waimanalo|battery_lead_acid": {
+   "*": [
+    "hi_cc_waimanalo",
+    "hi_cc_waianae",
+    "hi_cc_waipahu",
+    "hi_cc_ewa",
+    "hi_cc_kapolei",
+    "hi_cc_laie",
+    "hi_cc_wahiawa",
+    "hi_ts_kapaa",
+    "hi_ts_kawailoa",
+    "hi_ts_keehi"
+   ]
+  }
+ },
+ "by_area": {
+  "Ewa area": {
+   "hi_cc_waimanalo|electronics": "hi_cc_waipahu",
+   "hi_cc_waimanalo|battery_rechargeable": "hi_cc_waipahu",
+   "hi_cc_waimanalo|battery_lead_acid": "hi_cc_waipahu"
+  },
+  "Honolulu area": {
+   "hi_cc_waimanalo|electronics": "hi_ts_keehi",
+   "hi_cc_waimanalo|battery_rechargeable": "hi_ts_keehi",
+   "hi_cc_waimanalo|battery_lead_acid": "hi_ts_keehi"
+  },
+  "Koolauloa area": {
+   "hi_cc_waimanalo|electronics": "hi_cc_laie",
+   "hi_cc_waimanalo|battery_rechargeable": "hi_cc_laie",
+   "hi_cc_waimanalo|battery_lead_acid": "hi_cc_laie"
+  },
+  "Koolaupoko area": {
+   "hi_cc_waimanalo|electronics": "hi_ts_kapaa",
+   "hi_cc_waimanalo|battery_rechargeable": "hi_ts_kapaa",
+   "hi_cc_waimanalo|battery_lead_acid": "hi_ts_kapaa"
+  },
+  "Wahiawa area": {
+   "hi_cc_waimanalo|electronics": "hi_cc_wahiawa",
+   "hi_cc_waimanalo|battery_rechargeable": "hi_cc_wahiawa",
+   "hi_cc_waimanalo|battery_lead_acid": "hi_cc_wahiawa"
+  },
+  "Waialua area": {
+   "hi_cc_waimanalo|electronics": "hi_ts_kawailoa",
+   "hi_cc_waimanalo|battery_rechargeable": "hi_ts_kawailoa",
+   "hi_cc_waimanalo|battery_lead_acid": "hi_ts_kawailoa"
+  },
+  "Waianae area": {
+   "hi_cc_waimanalo|electronics": "hi_cc_waianae",
+   "hi_cc_waimanalo|battery_rechargeable": "hi_cc_waianae",
+   "hi_cc_waimanalo|battery_lead_acid": "hi_cc_waianae"
+  }
+ }
+}

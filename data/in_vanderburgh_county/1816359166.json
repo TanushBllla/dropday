@@ -1,0 +1,402 @@
+{
+  "region": "Perry township, Vanderburgh County, IN",
+  "town": {
+    "name": "Perry township",
+    "county": "Vanderburgh County, IN",
+    "geoid": "1816359166",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.evansville.in.gov/293/Solid-Waste-Management, call Vanderburgh County Solid Waste District at 812-436-7800.",
+  "sources": {
+    "in_vcswd": {
+      "title": "Solid Waste Management (Vanderburgh County Solid Waste District)",
+      "url": "https://www.evansville.in.gov/293/Solid-Waste-Management",
+      "last_checked": "2026-12-15"
+    },
+    "in_vc_tox": {
+      "title": "Tox Away Day (Vanderburgh County household hazardous waste)",
+      "url": "https://www.evansville.in.gov/300/Tox-Away-Day",
+      "last_checked": "2026-12-15"
+    },
+    "in_vc_ewaste": {
+      "title": "2027 Electronics Recycling Collections",
+      "url": "https://www.evansville.in.gov/295/Electronics-Recycling",
+      "last_checked": "2026-12-15"
+    },
+    "in_vc_heavy": {
+      "title": "Heavy Trash Collection (City of Evansville)",
+      "url": "https://www.evansville.in.gov/296/Heavy-Trash-Collection",
+      "last_checked": "2026-12-15"
+    },
+    "in_idem_ecycle": {
+      "title": "Indiana E-Cycle (IDEM)",
+      "url": "https://www.in.gov/idem/recycle/indiana-e-cycle",
+      "last_checked": "2026-12-15"
+    },
+    "in_idem_ewaste": {
+      "title": "Electronic Waste (IDEM)",
+      "url": "https://www.in.gov/idem/recycle/electronic-waste",
+      "last_checked": "2026-12-15"
+    },
+    "in_idem_hhw": {
+      "title": "Household Hazardous Waste (IDEM)",
+      "url": "https://www.in.gov/idem/health/household-hazardous-wastes",
+      "last_checked": "2026-12-15"
+    },
+    "in_idem_districts": {
+      "title": "Solid Waste Management Districts (IDEM)",
+      "url": "https://www.in.gov/idem/recycle/solid-waste-management-districts",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No 2027 event dates",
+      "detail": "Spring and Fall 2027 Tox-Away Day and electronics collection dates and places are still to be determined. Check back or call 812-436-7800.",
+      "source": "in_vc_tox"
+    },
+    {
+      "topic": "Drop-off eligibility not stated",
+      "detail": "The county page does not say whether non-city county residents may use Tri-State Resource Recovery or Laubscher Meadows Landfill recycling. Both are listed as Vanderburgh County Solid Waste District recycling drop-offs. Confirm by phone.",
+      "source": "in_vcswd"
+    },
+    {
+      "topic": "Households only",
+      "detail": "Tox-Away Day, electronics collection and paper shredding are for Vanderburgh County households only. No businesses.",
+      "source": "in_vc_tox"
+    },
+    {
+      "topic": "Holiday closures",
+      "detail": "The pages do not list holiday closure dates for the two drop-offs.",
+      "source": "in_vcswd"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Vanderburgh County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "in_vcswd"
+    }
+  ],
+  "facilities": {},
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "Indiana law bans households from throwing out TVs, monitors, computers, printers and DVD players. The county holds free electronics collections each spring and fall for Vanderburgh County households only, but the 2027 dates and places are still to be determined. Call the Solid Waste District at 812-436-7800. Call Vanderburgh County Solid Waste District at 812-436-7800.",
+        "sources": [
+          "in_idem_ecycle",
+          "in_idem_ewaste",
+          "in_vc_ewaste",
+          "in_vcswd"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "Indiana law bans households from throwing out TVs, monitors, computers, printers and DVD players. The county holds free electronics collections each spring and fall for Vanderburgh County households only, but the 2027 dates and places are still to be determined. Call the Solid Waste District at 812-436-7800. Call Vanderburgh County Solid Waste District at 812-436-7800.",
+        "sources": [
+          "in_idem_ecycle",
+          "in_idem_ewaste",
+          "in_vc_ewaste",
+          "in_vcswd"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The county drop-off lists take plastics marked 1-7 but do not mention plastic bags or film. Ask the Solid Waste District at 812-436-7800. Call Vanderburgh County Solid Waste District at 812-436-7800.",
+        "sources": [
+          "in_vcswd"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "Oil-based paint is accepted at the county Tox-Away Days for Vanderburgh County households only. The Spring and Fall 2027 dates and places are still to be determined. Call 812-436-7800. Call Vanderburgh County Solid Waste District at 812-436-7800.",
+          "sources": [
+            "in_vc_tox"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "home",
+          "why": "No trip needed: the county says latex paint is not accepted at Tox-Away Day. It can go in the regular trash once hard. Air-dry it or mix in kitty litter or sawdust.",
+          "sources": [
+            "in_vc_tox",
+            "in_idem_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. Oil-based paint is accepted at the county Tox-Away Days for Vanderburgh County households only. The Spring and Fall 2027 dates and places are still to be determined. Call 812-436-7800. No trip needed: the county says latex paint is not accepted at Tox-Away Day. It can go in the regular trash once hard. Air-dry it or mix in kitty litter or sawdust. Call Vanderburgh County Solid Waste District at 812-436-7800.",
+          "sources": [
+            "in_vc_tox",
+            "in_idem_hhw"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "The county and state pages checked do not say how to handle alkaline batteries. Ask the Solid Waste District at 812-436-7800. Call Vanderburgh County Solid Waste District at 812-436-7800.",
+          "sources": [
+            "in_vc_tox"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "Rechargeable batteries are accepted at the county Tox-Away Days for Vanderburgh County households only. The 2027 dates and places are still to be determined. Call 812-436-7800. Call Vanderburgh County Solid Waste District at 812-436-7800.",
+          "sources": [
+            "in_vc_tox"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "IDEM says lead-acid batteries may not go in landfills and dealers must take an old battery when you buy a new one. Automotive batteries are also accepted at county Tox-Away Days, dates still to be determined. Call Vanderburgh County Solid Waste District at 812-436-7800.",
+          "sources": [
+            "in_idem_hhw",
+            "in_vc_tox"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. The county and state pages checked do not say how to handle alkaline batteries. Ask the Solid Waste District at 812-436-7800. Rechargeable batteries are accepted at the county Tox-Away Days for Vanderburgh County households only. The 2027 dates and places are still to be determined. Call 812-436-7800. IDEM says lead-acid batteries may not go in landfills and dealers must take an old battery when you buy a new one. Automotive batteries are also accepted at county Tox-Away Days, dates still to be determined. Call Vanderburgh County Solid Waste District at 812-436-7800.",
+          "sources": [
+            "in_vc_tox",
+            "in_idem_hhw"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "IDEM says many oil change and service centers take used motor oil. The county Tox-Away Day also accepts motor oil and filters for county households, 2027 dates still to be determined. Call Vanderburgh County Solid Waste District at 812-436-7800.",
+        "sources": [
+          "in_idem_hhw",
+          "in_vc_tox"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "Household cleaners, solvents, pesticides, pool chemicals and similar items are accepted at the county Tox-Away Days for Vanderburgh County households only. The 2027 dates and places are still to be determined. Call 812-436-7800. Call Vanderburgh County Solid Waste District at 812-436-7800.",
+        "sources": [
+          "in_vc_tox",
+          "in_vcswd"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The county and state pages checked do not list textiles. Ask the Solid Waste District at 812-436-7800. Call Vanderburgh County Solid Waste District at 812-436-7800.",
+        "sources": [
+          "in_vcswd"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "City of Evansville trash customers get spring yard waste collection in April and leaf collection in November and the first two weeks of December. County residents should ask their trash hauler or the Solid Waste District. Call Vanderburgh County Solid Waste District at 812-436-7800.",
+        "sources": [
+          "in_vc_heavy"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "in_vcswd"
+        ],
+        "why": "OneTrip couldn't confirm Perry township's curbside pickup for paper and cardboard. Call Vanderburgh County Solid Waste District at 812-436-7800."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The pages checked do not say what to do with empty aerosol cans. Ask the Solid Waste District at 812-436-7800. Call Vanderburgh County Solid Waste District at 812-436-7800.",
+          "sources": [
+            "in_vc_tox"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "Aerosol cans are accepted at county Tox-Away Days for Vanderburgh County households only. The 2027 dates and places are still to be determined. Call Vanderburgh County Solid Waste District at 812-436-7800.",
+          "sources": [
+            "in_vc_tox"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "Aerosol cans are accepted at county Tox-Away Days for Vanderburgh County households only. The 2027 dates and places are still to be determined. Call Vanderburgh County Solid Waste District at 812-436-7800.",
+          "sources": [
+            "in_vc_tox"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. Aerosol cans are accepted at county Tox-Away Days for Vanderburgh County households only. The 2027 dates and places are still to be determined. Call Vanderburgh County Solid Waste District at 812-436-7800.",
+          "sources": [
+            "in_vc_tox"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Perry township's policy for bottles and cans, so it won't guess. Call Vanderburgh County Solid Waste District at 812-436-7800.",
+        "sources": [
+          "in_idem_districts"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Perry township's policy for fluorescent tubes, so it won't guess. Call Vanderburgh County Solid Waste District at 812-436-7800.",
+          "sources": [
+            "in_idem_districts"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Perry township's policy for CFLs, so it won't guess. Call Vanderburgh County Solid Waste District at 812-436-7800.",
+          "sources": [
+            "in_idem_districts"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Perry township's policy for LED and older-style bulbs, so it won't guess. Call Vanderburgh County Solid Waste District at 812-436-7800.",
+          "sources": [
+            "in_idem_districts"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Vanderburgh County Solid Waste District at 812-436-7800.",
+          "sources": [
+            "in_idem_districts"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Perry township's policy for car tires, so it won't guess. Call Vanderburgh County Solid Waste District at 812-436-7800.",
+        "sources": [
+          "in_idem_districts"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Perry township's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Vanderburgh County Solid Waste District at 812-436-7800.",
+          "sources": [
+            "in_idem_districts"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Perry township's policy for large appliances, so it won't guess. Call Vanderburgh County Solid Waste District at 812-436-7800.",
+          "sources": [
+            "in_idem_districts"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Perry township's policy for scrap metal, so it won't guess. Call Vanderburgh County Solid Waste District at 812-436-7800.",
+          "sources": [
+            "in_idem_districts"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Vanderburgh County Solid Waste District at 812-436-7800.",
+          "sources": [
+            "in_idem_districts"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Perry township's policy for propane tanks, so it won't guess. Call Vanderburgh County Solid Waste District at 812-436-7800.",
+          "sources": [
+            "in_idem_districts"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Perry township sends these, so it won't guess. Never put one in the trash or recycling. Call Vanderburgh County Solid Waste District at 812-436-7800.",
+          "sources": [
+            "in_vcswd"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Vanderburgh County Solid Waste District at 812-436-7800.",
+          "sources": [
+            "in_idem_districts"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "in_vcswd"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

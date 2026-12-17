@@ -1,0 +1,90 @@
+{
+ "_about": "Which county sites to plan for each area, so residents aren't all sent to one site when a closer one takes the same item. Proposed by an auditor from the county's own text (data/<folder>/county.json) and challenged by a second reader on 2026-12-16. by_site keys are 'site|item'; '*' means every area; by_area puts that area's closest site first. Applied by scripts/build_county_rules.py.",
+ "by_site": {
+  "augusta_road|yard_waste": {
+   "*": [
+    "augusta_road",
+    "ball_park",
+    "bush_river",
+    "chapin",
+    "edmund_center",
+    "sandhills",
+    "edmund_landfill"
+   ]
+  },
+  "augusta_road|battery_lead_acid": {
+   "*": [
+    "augusta_road",
+    "ball_park",
+    "bush_river",
+    "chapin",
+    "edmund_center",
+    "hollow_creek",
+    "leesville",
+    "pelion",
+    "sandhills",
+    "southeast",
+    "summit",
+    "edmund_landfill"
+   ]
+  },
+  "augusta_road|motor_oil": {
+   "*": [
+    "augusta_road",
+    "ball_park",
+    "bush_river",
+    "chapin",
+    "edmund_center",
+    "hollow_creek",
+    "leesville",
+    "pelion",
+    "sandhills",
+    "southeast",
+    "summit",
+    "edmund_landfill"
+   ]
+  }
+ },
+ "by_area": {
+  "Batesburg-Leesville area": {
+   "augusta_road|yard_waste": "augusta_road",
+   "augusta_road|battery_lead_acid": "leesville",
+   "augusta_road|motor_oil": "leesville"
+  },
+  "Chapin area": {
+   "augusta_road|yard_waste": "chapin",
+   "augusta_road|battery_lead_acid": "chapin",
+   "augusta_road|motor_oil": "chapin"
+  },
+  "Gilbert area": {
+   "augusta_road|yard_waste": "augusta_road",
+   "augusta_road|battery_lead_acid": "hollow_creek",
+   "augusta_road|motor_oil": "hollow_creek"
+  },
+  "Irmo area": {
+   "augusta_road|yard_waste": "bush_river",
+   "augusta_road|battery_lead_acid": "bush_river",
+   "augusta_road|motor_oil": "bush_river"
+  },
+  "Lexington area": {
+   "augusta_road|yard_waste": "ball_park",
+   "augusta_road|battery_lead_acid": "ball_park",
+   "augusta_road|motor_oil": "ball_park"
+  },
+  "Pelion area": {
+   "augusta_road|yard_waste": "edmund_center",
+   "augusta_road|battery_lead_acid": "pelion",
+   "augusta_road|motor_oil": "pelion"
+  },
+  "Swansea area": {
+   "augusta_road|yard_waste": "edmund_center",
+   "augusta_road|battery_lead_acid": "southeast",
+   "augusta_road|motor_oil": "southeast"
+  },
+  "West Columbia-Cayce area": {
+   "augusta_road|yard_waste": "sandhills",
+   "augusta_road|battery_lead_acid": "sandhills",
+   "augusta_road|motor_oil": "sandhills"
+  }
+ }
+}

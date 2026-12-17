@@ -1,0 +1,472 @@
+{
+  "region": "Reedy Church district, Caroline County, VA",
+  "town": {
+    "name": "Reedy Church district",
+    "county": "Caroline County, VA",
+    "geoid": "5103395271",
+    "area": true
+  },
+  "fallback_contact": "Check https://co.caroline.va.us/277/Solid-Waste-Recycling, call Caroline County Public Works, Solid Waste at 804-633-4386.",
+  "sources": {
+    "va_caroline_sites": {
+      "title": "Convenience Sites (Caroline County Public Works)",
+      "url": "https://co.caroline.va.us/276/Convenience-Sites",
+      "last_checked": "2026-12-15"
+    },
+    "va_caroline_swr": {
+      "title": "Solid Waste & Recycling (Caroline County)",
+      "url": "https://co.caroline.va.us/277/Solid-Waste-Recycling",
+      "last_checked": "2026-12-15"
+    },
+    "va_caroline_sop": {
+      "title": "Convenience Site Standard Operating Procedures Manual",
+      "url": "https://co.caroline.va.us/DocumentCenter/View/501",
+      "last_checked": "2026-12-15"
+    },
+    "va_caroline_guide": {
+      "title": "Guide to Recycling (Caroline County Public Works)",
+      "url": "https://co.caroline.va.us/DocumentCenter/View/1397",
+      "last_checked": "2026-12-15"
+    },
+    "va_deq_guidance": {
+      "title": "Recycling & Disposal Guidance (Virginia DEQ)",
+      "url": "https://www.deq.virginia.gov/land-waste/waste-management/recycling/statewide-recycling-programs/recycling-guidance-by-material",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "Virginia DEQ pages blocked",
+      "detail": "Virginia DEQ pages returned 403 (blocked), so state policies on electronics, paint, batteries and household hazardous waste were not read.",
+      "source": "va_deq_guidance"
+    },
+    {
+      "topic": "Residents only",
+      "detail": "The county's manual says its convenience sites are for Caroline County residents only.",
+      "source": "va_caroline_sop"
+    },
+    {
+      "topic": "Old source dates",
+      "detail": "The operating manual was last revised in 2018 and the recycling guide is undated. Confirm with Public Works.",
+      "source": "va_caroline_sop"
+    },
+    {
+      "topic": "No household hazardous waste event found",
+      "detail": "No county household hazardous waste days or electronics program were found on the county's pages.",
+      "source": "va_caroline_swr"
+    },
+    {
+      "topic": "Animal Shelter site address",
+      "detail": "The county web page says Ruther Glen, VA 22546; the manual says Milford, VA 22514.",
+      "source": "va_caroline_sites"
+    },
+    {
+      "topic": "Paint rules are from a 2018 manual",
+      "detail": "The county's convenience sites page still points residents to this manual, but call Public Works at 804-633-4386 to confirm before you bring paint.",
+      "source": "va_caroline_sop"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Caroline County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "va_caroline_sites"
+    }
+  ],
+  "facilities": {
+    "caroline_bowling_green": {
+      "name": "Bowling Green Convenience Site",
+      "address": "18280 Lakewood Road, Bowling Green, VA 22427",
+      "where": "At the front of the old sanitary landfill (behind New Yorker).",
+      "regular_hours": {
+        "Mon": [
+          [
+            "07:00",
+            "19:00"
+          ]
+        ],
+        "Tue": [
+          [
+            "07:00",
+            "19:00"
+          ]
+        ],
+        "Thu": [
+          [
+            "07:00",
+            "19:00"
+          ]
+        ],
+        "Fri": [
+          [
+            "07:00",
+            "19:00"
+          ]
+        ],
+        "Sat": [
+          [
+            "07:00",
+            "19:00"
+          ]
+        ],
+        "Sun": [
+          [
+            "13:00",
+            "17:00"
+          ]
+        ]
+      },
+      "phone": "804-633-4386",
+      "sources": [
+        "va_caroline_sites",
+        "va_caroline_swr",
+        "va_caroline_sop"
+      ],
+      "schedule_notes": [
+        "Open Mon, Tue, Thu, Fri, Sat 7 a.m. to 7 p.m. and Sun 1 p.m. to 5 p.m. Closed Wednesdays, Easter Sunday, Thanksgiving Day and Christmas Day. Other holidays are open.",
+        "Public Works office line is 804-633-4386, Mon-Fri 8:30 a.m. to 5 p.m.",
+        "A 2018 manual page lists 804-633-9690 for this site; use the Public Works line, which the county's recycling guide lists."
+      ],
+      "closures": [
+        "2026-12-25",
+        "2027-03-28",
+        "2027-11-25",
+        "2027-12-25"
+      ],
+      "closures_checked": true,
+      "eligibility_known": true,
+      "eligibility": [
+        "Caroline County residents only."
+      ],
+      "prep": [
+        "Households may bring about a low-sided pickup load of trash.",
+        "Break down cardboard boxes.",
+        "Paint must be opened and dried out; no free liquids."
+      ]
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "The county's list of accepted items does not include computers or TVs. Working electronics may go in the reuse area at Bowling Green, Port Royal and Ladysmith. Call Public Works at 804-633-4386 to ask about recycling. Virginia's state page was blocked, so state policies were not checked. Call Caroline County Public Works, Solid Waste at 804-633-4386.",
+        "sources": [
+          "va_caroline_sop"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "The county's list of accepted items does not include computers or TVs. Working electronics may go in the reuse area at Bowling Green, Port Royal and Ladysmith. Call Public Works at 804-633-4386 to ask about recycling. Virginia's state page was blocked, so state policies were not checked. Call Caroline County Public Works, Solid Waste at 804-633-4386.",
+        "sources": [
+          "va_caroline_sop"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The county takes recyclable plastic in its single-stream boxes, but its pages do not mention plastic bags. Call Public Works at 804-633-4386 before you bring them. Call Caroline County Public Works, Solid Waste at 804-633-4386.",
+        "sources": [
+          "va_caroline_guide",
+          "va_caroline_sop"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "facility",
+          "facility": "caroline_bowling_green",
+          "why": "The county's operating manual (adopted 2018) says the county takes oil-based paint only if it is opened and dried out, up to 5 gallons a day. Liquid paint, thinners and unopened cans are not accepted. The six other county sites also take it.",
+          "sources": [
+            "va_caroline_sop",
+            "va_caroline_sites"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "facility",
+          "facility": "caroline_bowling_green",
+          "why": "The county's operating manual (adopted 2018) says the county takes latex paint only if it is opened and dried out, up to 5 gallons a day. Liquid paint and unopened cans are not accepted. The six other county sites also take it.",
+          "sources": [
+            "va_caroline_sop",
+            "va_caroline_sites"
+          ]
+        },
+        "Not sure": {
+          "type": "facility",
+          "facility": "caroline_bowling_green",
+          "why": "The county's operating manual (adopted 2018) says the county takes oil-based paint only if it is opened and dried out, up to 5 gallons a day. Liquid paint, thinners and unopened cans are not accepted. The six other county sites also take it.",
+          "sources": [
+            "va_caroline_sop",
+            "va_caroline_sites"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "The county's manual lists only auto, truck, equipment and lawn batteries. It does not list household alkaline batteries. Call Public Works at 804-633-4386. Call Caroline County Public Works, Solid Waste at 804-633-4386.",
+          "sources": [
+            "va_caroline_sop"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "The county's manual lists only auto, truck, equipment and lawn batteries, not household rechargeable, lithium or button batteries. Call Public Works at 804-633-4386. Call Caroline County Public Works, Solid Waste at 804-633-4386.",
+          "sources": [
+            "va_caroline_sop"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "facility",
+          "facility": "caroline_bowling_green",
+          "why": "All seven county sites take used auto, truck, equipment and lawn batteries for recycling. Keep them separate from the trash.",
+          "sources": [
+            "va_caroline_sop",
+            "va_caroline_sites"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. The county's manual lists only auto, truck, equipment and lawn batteries. It does not list household alkaline batteries. Call Public Works at 804-633-4386. The county's manual lists only auto, truck, equipment and lawn batteries, not household rechargeable, lithium or button batteries. Call Public Works at 804-633-4386. All seven county sites take used auto, truck, equipment and lawn batteries for recycling. Keep them separate from the trash. Call Caroline County Public Works, Solid Waste at 804-633-4386.",
+          "sources": [
+            "va_caroline_sop",
+            "va_caroline_sites"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "facility",
+        "facility": "caroline_bowling_green",
+        "why": "Used motor oil is taken at all seven sites, up to 5 gallons a day, from households only. Transmission and hydraulic oil are also taken.",
+        "sources": [
+          "va_caroline_sop",
+          "va_caroline_sites",
+          "va_caroline_guide"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "The county does not accept hazardous or flammable waste such as solvents, thinners or gasoline. We found no county household hazardous waste day. Call Public Works at 804-633-4386. Call Caroline County Public Works, Solid Waste at 804-633-4386.",
+        "sources": [
+          "va_caroline_sop"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The county's pages do not list clothing or textiles for recycling. Call Public Works at 804-633-4386. Call Caroline County Public Works, Solid Waste at 804-633-4386.",
+        "sources": [
+          "va_caroline_sop"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "facility",
+        "facility": "caroline_bowling_green",
+        "why": "All sites take bagged leaves and grass, up to six 55-gallon bags a day. Only the Bowling Green site takes brush, cut tree trunks and loose leaves. Stumps are not accepted anywhere.",
+        "sources": [
+          "va_caroline_sop",
+          "va_caroline_sites"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "va_caroline_sop",
+          "va_caroline_guide"
+        ],
+        "why": "OneTrip couldn't confirm Reedy Church district's curbside pickup for paper and cardboard. Call Caroline County Public Works, Solid Waste at 804-633-4386."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The county's pages do not say how to handle aerosol cans. Call Public Works at 804-633-4386. Call Caroline County Public Works, Solid Waste at 804-633-4386.",
+          "sources": [
+            "va_caroline_sop"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "The county does not accept hazardous or flammable waste, and its pages do not list spray paint. Call Public Works at 804-633-4386. Call Caroline County Public Works, Solid Waste at 804-633-4386.",
+          "sources": [
+            "va_caroline_sop"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "The county does not accept hazardous or flammable waste, and its pages do not list aerosol cans. Call Public Works at 804-633-4386. Call Caroline County Public Works, Solid Waste at 804-633-4386.",
+          "sources": [
+            "va_caroline_sop"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. The county does not accept hazardous or flammable waste, and its pages do not list spray paint. Call Public Works at 804-633-4386. The county does not accept hazardous or flammable waste, and its pages do not list aerosol cans. Call Public Works at 804-633-4386. Call Caroline County Public Works, Solid Waste at 804-633-4386.",
+          "sources": [
+            "va_caroline_sop"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Reedy Church district's policy for bottles and cans, so it won't guess. Call Caroline County Public Works, Solid Waste at 804-633-4386.",
+        "sources": [
+          "va_deq_guidance"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Reedy Church district's policy for fluorescent tubes, so it won't guess. Call Caroline County Public Works, Solid Waste at 804-633-4386.",
+          "sources": [
+            "va_deq_guidance"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Reedy Church district's policy for CFLs, so it won't guess. Call Caroline County Public Works, Solid Waste at 804-633-4386.",
+          "sources": [
+            "va_deq_guidance"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Reedy Church district's policy for LED and older-style bulbs, so it won't guess. Call Caroline County Public Works, Solid Waste at 804-633-4386.",
+          "sources": [
+            "va_deq_guidance"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Caroline County Public Works, Solid Waste at 804-633-4386.",
+          "sources": [
+            "va_deq_guidance"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Reedy Church district's policy for car tires, so it won't guess. Call Caroline County Public Works, Solid Waste at 804-633-4386.",
+        "sources": [
+          "va_deq_guidance"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Reedy Church district's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Caroline County Public Works, Solid Waste at 804-633-4386.",
+          "sources": [
+            "va_deq_guidance"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Reedy Church district's policy for large appliances, so it won't guess. Call Caroline County Public Works, Solid Waste at 804-633-4386.",
+          "sources": [
+            "va_deq_guidance"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Reedy Church district's policy for scrap metal, so it won't guess. Call Caroline County Public Works, Solid Waste at 804-633-4386.",
+          "sources": [
+            "va_deq_guidance"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Caroline County Public Works, Solid Waste at 804-633-4386.",
+          "sources": [
+            "va_deq_guidance"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Reedy Church district's policy for propane tanks, so it won't guess. Call Caroline County Public Works, Solid Waste at 804-633-4386.",
+          "sources": [
+            "va_deq_guidance"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Reedy Church district sends these, so it won't guess. Never put one in the trash or recycling. Call Caroline County Public Works, Solid Waste at 804-633-4386.",
+          "sources": [
+            "va_caroline_sites"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Caroline County Public Works, Solid Waste at 804-633-4386.",
+          "sources": [
+            "va_deq_guidance"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "va_caroline_sites"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

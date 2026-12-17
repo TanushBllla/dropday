@@ -1,0 +1,306 @@
+{
+ "_about": "Grant County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Grant County",
+ "state": "IN",
+ "sources": {
+  "in_grant_brochure": {
+   "title": "Grant County Recycle Center brochure (accepted items, hours, fees)",
+   "url": "https://www.in.gov/counties/grant/files/RecycleCenter2025Brochure.pdf",
+   "date": "2025 brochure (PDF created 2025-03-13)"
+  },
+  "in_grant_rc_page": {
+   "title": "Grant County: Recycle Center (county Highway Department page)",
+   "url": "https://www.in.gov/counties/grant/county-offices/highway-department/recycle-center/",
+   "date": "undated web page"
+  },
+  "in_eciswd_green_guide": {
+   "title": "East Central Indiana Solid Waste District: Where to Take It (Green Guide)",
+   "url": "http://www.eciswd.org/assets/2025_Updated_Green_guide.pdf",
+   "date": "2025 (PDF created 2025-10-14)"
+  },
+  "in_eciswd_home": {
+   "title": "East Central Indiana Solid Waste District (serves Delaware, Grant, Madison counties)",
+   "url": "http://www.eciswd.org/",
+   "date": "undated web page"
+  },
+  "in_eciswd_sites": {
+   "title": "ECISWD Recycling Sites (Elwood, Alexandria and Marion run their own centers)",
+   "url": "http://www.eciswd.org/recycling-sites.html",
+   "date": "undated web page"
+  },
+  "in_marion_util": {
+   "title": "Marion Municipal Utilities Recycling Center",
+   "url": "https://www.marionutilities.com/recycling-center",
+   "date": "undated web page"
+  },
+  "in_idem_ewaste": {
+   "title": "IDEM: Electronic Waste (Indiana E-Cycle)",
+   "url": "https://www.in.gov/idem/recycle/electronic-waste",
+   "date": "undated web page (site copyright 2026)"
+  },
+  "in_idem_hhw": {
+   "title": "IDEM: Household Hazardous Wastes",
+   "url": "https://www.in.gov/idem/health/household-hazardous-wastes/",
+   "date": "undated web page (site copyright 2026)"
+  },
+  "in_idem_oil": {
+   "title": "IDEM: Motor Oil, Oil Filters and Antifreeze",
+   "url": "https://www.in.gov/idem/recycle/resources/motor-oil-oil-filters-and-antifreeze",
+   "date": "undated web page"
+  },
+  "in_idem_mercury": {
+   "title": "IDEM: Mercury",
+   "url": "https://www.in.gov/idem/health/common-environmental-health-threats/mercury",
+   "date": "undated web page"
+  },
+  "in_idem_swmd": {
+   "title": "IDEM: Solid Waste Management Districts",
+   "url": "https://www.in.gov/idem/recycle/solid-waste-management-districts/",
+   "date": "undated web page (site copyright 2026)"
+  },
+  "in_idem_where": {
+   "title": "IDEM: Where to Recycle",
+   "url": "https://www.in.gov/idem/recycle/where-to-recycle/",
+   "date": "undated web page (site copyright 2026)"
+  }
+ },
+ "facilities": {
+  "in_grant_recycle_center": {
+   "name": "Grant County Recycle Center",
+   "address": "3939 South Garthwaite Road, Gas City, IN",
+   "where": "County recycling center run with the East Central Indiana Solid Waste District and the Grant County Commissioners. An attendant is on duty.",
+   "phone": "(765) 677-6044",
+   "sources": [
+    "in_grant_brochure",
+    "in_eciswd_green_guide",
+    "in_grant_rc_page"
+   ],
+   "regular_hours": {
+    "Tue": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "08:00",
+      "18:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:00",
+      "13:00"
+     ]
+    ]
+   },
+   "event_dates": {},
+   "schedule_notes": [
+    "Closed Monday and Friday.",
+    "Hours are from the 2025 brochure. Holiday closure dates are not posted. Call before you go on a holiday week."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Serves Grant County and surrounding areas. The district says its recycling is available to all residents of Delaware, Grant and Madison counties."
+   ],
+   "prep": [
+    "Fees: TVs $10; computers, laptops and monitors $5; yard waste $10 to $100 by load (brush) or $10 to $50 (grass and leaves); oil-based paint $0.25 to $1.00; fluorescent bulbs $0.10 per linear foot; appliances with Freon $15.",
+    "Rinse recyclables. No garbage, styrofoam or oil-soiled rags.",
+    "Used motor oil: up to 60 weight. Ask the attendant where to dump yard waste."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "facility",
+   "facility": "in_grant_recycle_center",
+   "why": "Indiana law bars households from throwing away TVs, computers, laptops, monitors, printers and similar devices. The Grant County Recycle Center takes TVs ($10 fee) and computers, laptops and monitors ($5 fee). Marion Utilities does not list electronics.",
+   "sources": [
+    "in_idem_ewaste",
+    "in_grant_brochure",
+    "in_eciswd_green_guide"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "The district's guide says many stores take plastic bags, such as Meijer, Target and Kohls. Look near the entrance or customer service. The county center does not list bags, so OneTrip cannot pick a store for you.",
+   "sources": [
+    "in_eciswd_green_guide"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "The district's guide lists thrift stores for usable clothing, such as Goodwill (3164 S. Western Ave., Marion, (765) 662-9345) and ReNEWed Boutique and Thrift (702 S. Adams St., Marion, (765) 664-2501). Call to check what they take. Neither is a county or district site.",
+   "sources": [
+    "in_eciswd_green_guide"
+   ]
+  },
+  "yard_waste": {
+   "route": "facility",
+   "facility": "in_grant_recycle_center",
+   "why": "The Grant County Recycle Center takes brush, grass and leaves for a fee by load size ($10 to $100). Ask the attendant where to dump.",
+   "sources": [
+    "in_grant_brochure",
+    "in_eciswd_green_guide"
+   ]
+  },
+  "paint_oil": {
+   "route": "facility",
+   "facility": "in_grant_recycle_center",
+   "why": "The Grant County Recycle Center takes oil-based paint for a small fee ($0.25 to $1.00). The district guide lists paint products at this center for non-latex paint only.",
+   "sources": [
+    "in_grant_brochure",
+    "in_eciswd_green_guide"
+   ]
+  },
+  "paint_latex": {
+   "route": "home",
+   "facility": null,
+   "why": "IDEM says paint can go in the trash only when it is completely dry. Let latex paint dry out, and add cat litter to speed it up. The county center does not take latex paint. Usable paint can go to a Habitat ReStore (call first).",
+   "sources": [
+    "in_idem_hhw",
+    "in_eciswd_green_guide"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "verify",
+   "facility": null,
+   "why": "Neither IDEM nor the district says what to do with alkaline batteries. Call the East Central Indiana Solid Waste District at (765) 640-2535.",
+   "sources": [
+    "in_idem_hhw",
+    "in_eciswd_home"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "facility",
+   "facility": "in_grant_recycle_center",
+   "why": "The Grant County Recycle Center takes rechargeable, button-cell and lithium-ion batteries during its open hours.",
+   "sources": [
+    "in_grant_brochure",
+    "in_eciswd_green_guide"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "facility",
+   "facility": "in_grant_recycle_center",
+   "why": "IDEM bars car batteries from landfills. Sellers must take an old battery when you buy a new one. The Grant County Recycle Center also takes car batteries.",
+   "sources": [
+    "in_idem_hhw",
+    "in_grant_brochure",
+    "in_eciswd_green_guide"
+   ]
+  },
+  "motor_oil": {
+   "route": "facility",
+   "facility": "in_grant_recycle_center",
+   "why": "The Grant County Recycle Center takes used motor oil and transmission fluid (up to 60 weight). IDEM says many oil-change shops also take it.",
+   "sources": [
+    "in_grant_brochure",
+    "in_idem_oil"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "The Grant County Recycle Center lists pesticides, fertilizers, fire extinguishers, automotive fluids and oil-based paint. No household hazardous waste day or site for other cleaners and solvents is posted. IDEM says to ask the district. Call (765) 640-2535 first.",
+   "sources": [
+    "in_eciswd_green_guide",
+    "in_idem_hhw"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "No Indiana or district page covers empty aerosol cans. Call the district at (765) 640-2535 or the Grant County Recycle Center at (765) 677-6044.",
+   "sources": [
+    "in_eciswd_green_guide"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "No Indiana or district page covers spray paint that is not empty. IDEM says to ask the district about household hazardous waste. Call (765) 640-2535.",
+   "sources": [
+    "in_idem_hhw"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "No Indiana or district page covers aerosol cans that are not empty. IDEM says to ask the district about household hazardous waste. Call (765) 640-2535.",
+   "sources": [
+    "in_idem_hhw"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "facility",
+   "facility": "in_grant_recycle_center",
+   "why": "The Grant County Recycle Center takes cardboard, mixed paper, magazines, books and shredded paper. The state pages do not describe curbside paper rules. Marion Utilities also runs a city drop-off (Mon and Thu, 11 am-6 pm).",
+   "sources": [
+    "in_grant_brochure",
+    "in_marion_util",
+    "in_eciswd_green_guide"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "Household hazardous waste",
+   "detail": "No Tox-Away day, event date or household hazardous waste site for Grant County is posted on the district or county pages. Ask the East Central Indiana Solid Waste District at (765) 640-2535 before you go. No 2027 event dates are posted.",
+   "source": "in_eciswd_home"
+  },
+  {
+   "topic": "State law: electronics",
+   "detail": "Indiana households may not throw away TVs, computers, monitors, e-readers, printers, DVD players, cameras and similar devices.",
+   "source": "in_idem_ewaste"
+  },
+  {
+   "topic": "State law: mercury and lead-acid batteries",
+   "detail": "IDEM says mercury items should never go in the trash. Lead-acid batteries may not go to landfills. Mercury items can go to the local solid waste district.",
+   "source": "in_idem_mercury"
+  },
+  {
+   "topic": "Fees",
+   "detail": "The Grant County Recycle Center charges for TVs, computers, yard waste, oil-based paint, bulbs, tires and Freon appliances. Bring payment.",
+   "source": "in_grant_brochure"
+  },
+  {
+   "topic": "Holiday closures",
+   "detail": "The county center does not post holiday closure dates. Call (765) 677-6044 on holiday weeks.",
+   "source": "in_grant_brochure"
+  },
+  {
+   "topic": "City of Marion center",
+   "detail": "Marion Municipal Utilities runs its own paper, glass, metal and plastic drop-off at 1300 N. Washington St., Mon and Thu 11 am-6 pm. It says it does not take special waste. The district guide shows 1540 N. Washington St., so confirm the address. Its rules for non-Marion residents are not posted, so it is not listed as a county facility.",
+   "source": "in_marion_util"
+  },
+  {
+   "topic": "Plans use the hours in the 2025 brochure",
+   "detail": "The center's hours come from the 2025 brochure on the county site. Confirm them by phone.",
+   "source": "in_grant_brochure"
+  }
+ ],
+ "contact": {
+  "name": "East Central Indiana Solid Waste District",
+  "phone": "(765) 640-2535",
+  "url": "http://www.eciswd.org/"
+ },
+ "directory": {
+  "title": "IDEM: Solid Waste Management Districts (find your county's district)",
+  "url": "https://www.in.gov/idem/recycle/solid-waste-management-districts/",
+  "agency": "Indiana Department of Environmental Management"
+ },
+ "unverified": "Not found: any Tox-Away or household hazardous waste event or site for Grant County; ZIP code for the center (not printed in the sources); holiday closure dates; alkaline battery, aerosol, textile and plastic bag guidance from an official source; statewide paint and thermostat stewardship programs (none checked; Indiana has no PaintCare site found). The ECISWD special-waste page was unreadable (spam content) and its Grant County page is photos only. The Indiana Household Hazardous Waste Task Force district finder returned 403.",
+ "layer_only": true
+}

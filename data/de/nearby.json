@@ -1,0 +1,18 @@
+{
+ "_about": "Which DSWA sites to plan for each Delaware county, so a Kent or Sussex County resident isn't sent to New Castle when a closer DSWA site takes the same item. Keyed by the site the state layer names first; each list is only sites the state layer's own text (data/de/county.json, from DSWA's pages, 2026-12-15) says take those items. The first site is planned; the others are offered when it's closed that day. Applied by scripts/build_county_rules.py.",
+ "by_site": {
+  "de_drc": {"New Castle County": ["de_drc", "de_newark"], "Kent County": ["de_cheswold"], "Sussex County": ["de_southern"]},
+  "de_drc_hhw": {"New Castle County": ["de_drc_hhw", "de_newark_hhw"], "Kent County": ["de_cheswold_hhw"], "Sussex County": ["de_southern_hhw"]},
+  "de_cheswold": {"New Castle County": ["de_pinetree", "de_cheswold"], "Kent County": ["de_cheswold"],
+                  "Sussex County": ["de_bridgeville", "de_ellendale", "de_longneck", "de_omar", "de_rt5", "de_milford"]}
+ },
+ "by_area": {
+  "_about": "Sussex County areas whose own DSWA station is named for them: that station goes first.",
+  "Bridgeville-Greenwood area": {"de_cheswold": "de_bridgeville"},
+  "Milford South area": {"de_cheswold": "de_milford"},
+  "Millsboro area": {"de_cheswold": "de_longneck"},
+  "Selbyville-Frankford area": {"de_cheswold": "de_omar"},
+  "Lewes area": {"de_cheswold": "de_rt5"},
+  "Georgetown area": {"de_cheswold": "de_rt5"}
+ }
+}

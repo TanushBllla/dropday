@@ -1,0 +1,291 @@
+{
+ "_about": "Humboldt County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Humboldt County",
+ "state": "NV",
+ "sources": {
+  "nv_hum_landfill": {
+   "title": "Humboldt County Regional Landfill",
+   "url": "https://www.humboldtcountynv.gov/343/Landfill",
+   "date": "undated web page"
+  },
+  "nv_hum_recycling": {
+   "title": "Humboldt County Recycling",
+   "url": "https://www.humboldtcountynv.gov/344/Recycling",
+   "date": "undated web page"
+  },
+  "nv_hum_alert": {
+   "title": "Alert: Recycling at Landfill Suspended",
+   "url": "https://www.humboldtcountynv.gov/AlertCenter.aspx",
+   "date": "alert posted August 9, 2019; page undated"
+  },
+  "nv_ndep_where": {
+   "title": "NDEP: Where Can I Recycle & Take My Waste? (Humboldt County)",
+   "url": "https://ndep.nv.gov/nevada-recycles/recycle/where-can-i-recycle/",
+   "date": "undated web page"
+  },
+  "nv_ndep_what": {
+   "title": "NDEP: What Can I Recycle?",
+   "url": "https://ndep.nv.gov/nevada-recycles/recycle/what-can-i-recycle/",
+   "date": "undated web page"
+  },
+  "nv_ndep_special": {
+   "title": "NDEP: Special Waste (e-waste, household hazardous waste)",
+   "url": "https://ndep.nv.gov/nevada-recycles/recycle/special-waste/",
+   "date": "undated web page"
+  },
+  "nv_ndep_mercury": {
+   "title": "NDEP: Mercury Recycling/Disposal",
+   "url": "https://ndep.nv.gov/land/mercury/recycling-disposal",
+   "date": "undated web page"
+  }
+ },
+ "facilities": {
+  "humboldt_landfill": {
+   "name": "Humboldt County Regional Landfill",
+   "address": "4025 Winnemucca Mountain Road, Winnemucca, NV 89445",
+   "where": "North slope of Winnemucca Mountain, off US Highway 95, about 3.5 miles north-northwest of Winnemucca.",
+   "phone": "775-304-0692",
+   "sources": [
+    "nv_hum_landfill",
+    "nv_hum_recycling"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ],
+    "Sun": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Open 7 days a week all year. Nov-Apr 8:00 a.m. to 5:00 p.m.; May-Oct 8:00 a.m. to 6:00 p.m. The hours here are the 8-5 window that applies in both seasons.",
+    "Closed Thanksgiving Day, Christmas Day and New Year's Day.",
+    "Operator: Delong Construction and Drilling, 833 E. 4th Street, Winnemucca, NV 89445, 775-623-2985."
+   ],
+   "closures": [
+    "2026-12-25",
+    "2027-01-01",
+    "2027-11-25",
+    "2027-12-25"
+   ],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Household and yard waste is free for Humboldt County residents.",
+    "People outside Humboldt County need prior approval from the Humboldt County Manager, 775-623-6300.",
+    "Tires are accepted for a fee. Liquids and large amounts of hazardous waste are not accepted."
+   ],
+   "prep": [
+    "Vehicle oil and antifreeze: no more than 2 gallons per person per day.",
+    "Call 775-623-2985 before bringing hazardous items or recyclables; the county says landfill recycling is suspended."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "verify",
+   "facility": null,
+   "why": "Humboldt County's pages do not list a drop-off for computers, laptops or TVs. The state says to contact local stores, or use an R2 or e-Stewards certified recycler. Nevada's state pages do not say these items are banned from the trash.",
+   "sources": [
+    "nv_ndep_what",
+    "nv_ndep_special",
+    "nv_hum_landfill"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "The state says to take plastic bags and wrap to your local grocery store. The county landfill does not take plastic shopping bags as recycling. OneTrip can't pick a store for you.",
+   "sources": [
+    "nv_ndep_what",
+    "nv_hum_recycling"
+   ]
+  },
+  "textiles": {
+   "route": "home",
+   "facility": null,
+   "why": "The state says clothing can be donated or put in the trash (landfill). No trip is needed. A thrift store is the better choice for clothes in good shape.",
+   "sources": [
+    "nv_ndep_what"
+   ]
+  },
+  "yard_waste": {
+   "route": "facility",
+   "facility": "humboldt_landfill",
+   "why": "The county says the Humboldt County Regional Landfill takes household and yard waste from Humboldt County residents free of charge.",
+   "sources": [
+    "nv_hum_landfill"
+   ]
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "Neither Humboldt County nor the state pages list this item. Call the landfill contractor, Delong Construction and Drilling, at 775-623-2985 to confirm before you go.",
+   "sources": [
+    "nv_hum_landfill",
+    "nv_ndep_where"
+   ]
+  },
+  "paint_latex": {
+   "route": "verify",
+   "facility": null,
+   "why": "Neither Humboldt County nor the state pages list this item. Call the landfill contractor, Delong Construction and Drilling, at 775-623-2985 to confirm before you go.",
+   "sources": [
+    "nv_hum_landfill",
+    "nv_ndep_where"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "verify",
+   "facility": null,
+   "why": "The state says electronics and batteries: contact your local stores. The county pages do not list household batteries. Call the landfill contractor, Delong Construction and Drilling, at 775-623-2985 to confirm before you go.",
+   "sources": [
+    "nv_ndep_what",
+    "nv_ndep_where"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "verify",
+   "facility": null,
+   "why": "The state says to contact your local stores for batteries. The county pages do not list rechargeable, lithium or button batteries. Call the landfill contractor, Delong Construction and Drilling, at 775-623-2985 to confirm before you go.",
+   "sources": [
+    "nv_ndep_what",
+    "nv_ndep_where"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "facility",
+   "facility": "humboldt_landfill",
+   "why": "The county says the landfill takes vehicle batteries. The state also says the landfill collects batteries and used motor oil. The county has said landfill recycling is suspended, so call first.",
+   "sources": [
+    "nv_hum_recycling",
+    "nv_ndep_where",
+    "nv_hum_alert"
+   ]
+  },
+  "motor_oil": {
+   "route": "facility",
+   "facility": "humboldt_landfill",
+   "why": "The county says the landfill takes vehicle oil and antifreeze, up to 2 gallons per person per day. The state also says the landfill collects used motor oil. Call first, because the county has said landfill recycling is suspended.",
+   "sources": [
+    "nv_hum_recycling",
+    "nv_ndep_where",
+    "nv_hum_alert"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county says the landfill accepts hazardous waste only in household quantities, but does not list which products. The state says some local businesses also collect household hazardous waste. Call the landfill contractor, Delong Construction and Drilling, at 775-623-2985 to confirm before you go.",
+   "sources": [
+    "nv_hum_landfill",
+    "nv_ndep_where"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "Neither Humboldt County nor the state pages list this item. Call the landfill contractor, Delong Construction and Drilling, at 775-623-2985 to confirm before you go.",
+   "sources": [
+    "nv_hum_landfill"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "Not-empty spray paint is household hazardous waste. The county says the landfill takes it only in household quantities but does not list products. Call the landfill contractor, Delong Construction and Drilling, at 775-623-2985 to confirm before you go.",
+   "sources": [
+    "nv_hum_landfill",
+    "nv_ndep_special"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "Not-empty aerosols are household hazardous waste. The county says the landfill takes it only in household quantities but does not list products. Call the landfill contractor, Delong Construction and Drilling, at 775-623-2985 to confirm before you go.",
+   "sources": [
+    "nv_hum_landfill",
+    "nv_ndep_special"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "home",
+   "facility": null,
+   "why": "The county says landfill recycling is suspended and asks residents to put recyclables in their regular trash bins. Haulers in the county are Hoss Disposal and Desert Disposal.",
+   "sources": [
+    "nv_hum_landfill",
+    "nv_ndep_where"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "Recycling suspended",
+   "detail": "The county says the landfill no longer accepts recyclables until further notice. Its Recycling page still lists items the landfill accepts, so the two county pages disagree. NDEP says recycling at the landfill was suspended in 2019 except scrap metal. Call 775-623-2985 first.",
+   "source": "nv_hum_alert"
+  },
+  {
+   "topic": "No county hazardous waste program",
+   "detail": "NDEP says some local businesses collect household hazardous waste. No permanent county household hazardous waste site or event dates were found.",
+   "source": "nv_ndep_where"
+  },
+  {
+   "topic": "Scrap metal",
+   "detail": "County pages name Robinson Metal Recycling and Nevada Metal & Recycling (125 E. Stanford, Golconda, 775-623-6757) for metal. Hours were not found.",
+   "source": "nv_hum_recycling"
+  },
+  {
+   "topic": "No 2027 event dates",
+   "detail": "No one-day collection events were found.",
+   "source": "nv_hum_landfill"
+  }
+ ],
+ "contact": {
+  "name": "Nevada Division of Environmental Protection (NDEP)",
+  "phone": "800-597-5865",
+  "url": "https://ndep.nv.gov/nevada-recycles/recycle/where-can-i-recycle/"
+ },
+ "directory": {
+  "title": "Where Can I Recycle & Take My Waste? (by county)",
+  "url": "https://ndep.nv.gov/nevada-recycles/recycle/where-can-i-recycle/",
+  "agency": "Nevada Division of Environmental Protection"
+ },
+ "unverified": "Not found: any county or state page on paint, household batteries, electronics drop-off, or aerosols; the landfill's winter vs summer hours were taken from the county page; whether Nevada bans any item from the trash was not found on the pages read. Hoss Disposal and Desert Disposal curbside service was not checked.",
+ "layer_only": true
+}

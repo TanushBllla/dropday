@@ -1,0 +1,303 @@
+{
+ "_about": "Martinsville city's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Martinsville city",
+ "state": "VA",
+ "sources": {
+  "mv_recycling": {
+   "title": "Recycling | City of Martinsville, VA",
+   "url": "https://www.martinsville-va.gov/358/Recycling",
+   "date": "undated web page"
+  },
+  "mv_bulk": {
+   "title": "Bulk Trash Collection Program | City of Martinsville, VA (includes 'What to Do with Unaccepted Items')",
+   "url": "https://www.martinsville-va.gov/408/Bulk-Trash-Collection-Program",
+   "date": "undated web page (2026 brush schedule linked)"
+  },
+  "mv_refuse": {
+   "title": "Refuse Collection | City of Martinsville, VA",
+   "url": "https://www.martinsville-va.gov/640/Trash-Pickup",
+   "date": "undated web page (rates effective 2025-12-16)"
+  },
+  "mv_solid_waste": {
+   "title": "Solid Waste Disposal | City of Martinsville, VA",
+   "url": "https://www.martinsville-va.gov/411/Solid-Waste-Disposal",
+   "date": "undated web page"
+  },
+  "mv_directory": {
+   "title": "Staff Directory | City of Martinsville, VA",
+   "url": "https://www.martinsville-va.gov/directory.aspx",
+   "date": "undated web page"
+  }
+ },
+ "facilities": {
+  "mv_recycling_center": {
+   "name": "Martinsville Drop-off Recycling Center",
+   "address": "Market Street at Ellsworth Street, Martinsville, VA 24112",
+   "where": "Across from Martinsville Middle School.",
+   "phone": "276-403-5154",
+   "sources": [
+    "mv_recycling"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "00:00",
+      "23:59"
+     ]
+    ],
+    "Tue": [
+     [
+      "00:00",
+      "23:59"
+     ]
+    ],
+    "Wed": [
+     [
+      "00:00",
+      "23:59"
+     ]
+    ],
+    "Thu": [
+     [
+      "00:00",
+      "23:59"
+     ]
+    ],
+    "Fri": [
+     [
+      "00:00",
+      "23:59"
+     ]
+    ],
+    "Sat": [
+     [
+      "00:00",
+      "23:59"
+     ]
+    ],
+    "Sun": [
+     [
+      "00:00",
+      "23:59"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Open 24 hours a day except when containers are being emptied (no times posted).",
+    "Takes #1 and #2 plastics, aluminum and steel cans, newsprint and mixed paper, corrugated cardboard."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": false,
+   "eligibility": [
+    "The city page says it is for citizens of the city; it does not say whether others may use it."
+   ],
+   "prep": [
+    "Sort items into the labeled containers.",
+    "Do not leave garbage at the site."
+   ]
+  },
+  "mv_transfer_station": {
+   "name": "Martinsville Solid Waste Transfer Station (First Piedmont Corporation)",
+   "address": "1 Progress Drive, Martinsville, VA 24112",
+   "where": "On the site of the old city landfill, off Clearview Drive.",
+   "phone": "276-638-3792",
+   "sources": [
+    "mv_solid_waste",
+    "mv_bulk"
+   ],
+   "regular_hours": {},
+   "schedule_notes": [
+    "Open to the public for items not accepted in normal garbage. Hours and accepted items not posted.",
+    "The city's bulk trash page gives the address as 225 Arden Circle; the Solid Waste Disposal page says 1 Progress Drive. Confirm with First Piedmont (276-638-3792) before going.",
+    "Call First Piedmont for fees and hours."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": false,
+   "eligibility": [],
+   "prep": []
+  }
+ },
+ "items": {
+  "cardboard_paper": {
+   "route": "facility",
+   "facility": "mv_recycling_center",
+   "why": "The city's drop-off recycling center takes newsprint, mixed paper and corrugated cardboard. It is open 24 hours a day except when containers are being emptied. The city pages do not describe curbside paper pickup.",
+   "sources": [
+    "mv_recycling"
+   ]
+  },
+  "yard_waste": {
+   "route": "home",
+   "facility": null,
+   "why": "The city picks up brush and small limbs (under 4 inches thick, cut to 8 feet or less) once a month. Call 276-403-5141 to schedule. Bagged leaves and grass clippings go in the bulk trash pickup, which you book at 276-403-5419 by noon the day before your garbage day.",
+   "sources": [
+    "mv_bulk"
+   ]
+  },
+  "electronics": {
+   "route": "verify",
+   "facility": null,
+   "why": "The city pages do not list this item. Call Public Works at 276-403-5154 before you go. The transfer station (First Piedmont, 276-638-3792) takes items not accepted in regular garbage, but posts no hours or accepted items.",
+   "sources": [
+    "mv_recycling",
+    "mv_solid_waste",
+    "mv_bulk"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "The city recycling center takes plastics #1 and #2 only, not plastic bags. Call Public Works at 276-403-5154 to ask about bags.",
+   "sources": [
+    "mv_recycling",
+    "mv_solid_waste",
+    "mv_bulk"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "The City of Martinsville pages do not list this item. Call Public Works at 276-403-5154 before you go.",
+   "sources": [
+    "mv_recycling",
+    "mv_solid_waste",
+    "mv_bulk"
+   ]
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "The city's pages do not list this item by name. The city's bulk trash page says paint, solvents and petroleum products are collected at a Household Hazardous Waste Day held each spring (contact listed: 276-634-4674). No date is posted yet. Unaccepted items may also go to the First Piedmont transfer station (276-638-3792), which posts no hours. Call before you go.",
+   "sources": [
+    "mv_bulk",
+    "mv_solid_waste"
+   ]
+  },
+  "paint_latex": {
+   "route": "verify",
+   "facility": null,
+   "why": "The city's pages do not list this item by name. The city's bulk trash page says paint, solvents and petroleum products are collected at a Household Hazardous Waste Day held each spring (contact listed: 276-634-4674). No date is posted yet. Unaccepted items may also go to the First Piedmont transfer station (276-638-3792), which posts no hours. Call before you go.",
+   "sources": [
+    "mv_bulk",
+    "mv_solid_waste"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "verify",
+   "facility": null,
+   "why": "The City of Martinsville pages do not list this item. Call Public Works at 276-403-5154 before you go.",
+   "sources": [
+    "mv_recycling",
+    "mv_solid_waste",
+    "mv_bulk"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "verify",
+   "facility": null,
+   "why": "The City of Martinsville pages do not list this item. Call Public Works at 276-403-5154 before you go.",
+   "sources": [
+    "mv_recycling",
+    "mv_solid_waste",
+    "mv_bulk"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "verify",
+   "facility": null,
+   "why": "The City of Martinsville pages do not list this item. Call Public Works at 276-403-5154 before you go.",
+   "sources": [
+    "mv_recycling",
+    "mv_solid_waste",
+    "mv_bulk"
+   ]
+  },
+  "motor_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "The city's pages do not list this item by name. The city's bulk trash page says paint, solvents and petroleum products are collected at a Household Hazardous Waste Day held each spring (contact listed: 276-634-4674). No date is posted yet. Unaccepted items may also go to the First Piedmont transfer station (276-638-3792), which posts no hours. Call before you go.",
+   "sources": [
+    "mv_bulk",
+    "mv_solid_waste"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "The city's pages do not list this item by name. The city's bulk trash page says paint, solvents and petroleum products are collected at a Household Hazardous Waste Day held each spring (contact listed: 276-634-4674). No date is posted yet. Unaccepted items may also go to the First Piedmont transfer station (276-638-3792), which posts no hours. Call before you go.",
+   "sources": [
+    "mv_bulk",
+    "mv_solid_waste"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "The city pages do not say whether empty aerosol cans can go in the trash or recycling. Call Public Works at 276-403-5154.",
+   "sources": [
+    "mv_recycling",
+    "mv_solid_waste",
+    "mv_bulk"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "The city's pages do not list this item by name. The city's bulk trash page says paint, solvents and petroleum products are collected at a Household Hazardous Waste Day held each spring (contact listed: 276-634-4674). No date is posted yet. Unaccepted items may also go to the First Piedmont transfer station (276-638-3792), which posts no hours. Call before you go.",
+   "sources": [
+    "mv_bulk",
+    "mv_solid_waste"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "The city's pages do not list this item by name. The city's bulk trash page says paint, solvents and petroleum products are collected at a Household Hazardous Waste Day held each spring (contact listed: 276-634-4674). No date is posted yet. Unaccepted items may also go to the First Piedmont transfer station (276-638-3792), which posts no hours. Call before you go.",
+   "sources": [
+    "mv_bulk",
+    "mv_solid_waste"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "State pages not read",
+   "detail": "Virginia DEQ pages returned 403 (blocked), so state law (electronics, hazardous waste, paint, batteries) is not checked. Items are set to verify.",
+   "source": "mv_recycling"
+  },
+  {
+   "topic": "Curbside service",
+   "detail": "Weekly garbage pickup. Bulk items (furniture, appliances, up to 4 tires) are picked up by calling 276-403-5419 by noon the day before garbage day. Not available to Henry County customers.",
+   "source": "mv_bulk"
+  },
+  {
+   "topic": "Christmas trees",
+   "detail": "Live trees are recycled in January: curb pickup by calling 276-403-5419, or drop off at the City Farm on Clearview Drive.",
+   "source": "mv_recycling"
+  },
+  {
+   "topic": "Spring household hazardous waste day",
+   "detail": "The bulk trash page says paint, solvents and petroleum products go to a Household Hazardous Waste Day held each spring (276-634-4674). No date is posted. No city page lists an electronics or battery program.",
+   "source": "mv_bulk"
+  },
+  {
+   "topic": "Transfer station address",
+   "detail": "City pages give two addresses: 1 Progress Drive and 225 Arden Circle. Call to confirm.",
+   "source": "mv_bulk"
+  }
+ ],
+ "contact": {
+  "name": "City of Martinsville Public Works",
+  "phone": "276-403-5154",
+  "url": "https://www.martinsville-va.gov/358/Recycling"
+ },
+ "directory": {
+  "title": "Virginia DEQ recycling and waste information (not read; blocked)",
+  "url": "https://www.deq.virginia.gov/permits-regulations/permits/waste/recycling",
+  "agency": "Virginia DEQ"
+ },
+ "unverified": "Virginia DEQ returned 403, so no state sources were read. No household hazardous waste, electronics, battery, paint or oil program was found on city pages. Henry County pages were not checked. Recycling center eligibility and emptying times unknown. Checker could not read DEQ pages (403, blocked) and did not search for state programs. Hazardous waste day date and sponsor details are not posted.",
+ "layer_only": true
+}

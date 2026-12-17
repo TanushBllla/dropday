@@ -1,0 +1,297 @@
+{
+ "_about": "Huntington County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Huntington County",
+ "state": "IN",
+ "sources": {
+  "in_hc_hmf": {
+   "title": "Huntington County: Hazardous Materials Facility",
+   "url": "https://www.huntington.in.us/county/departments/solid_waste_management/hazardous_materials_facility.php",
+   "date": "undated web page (site footer 2026)"
+  },
+  "in_hc_swm": {
+   "title": "Huntington County: Solid Waste Management (district)",
+   "url": "https://www.huntington.in.us/county/departments/solid_waste_management/index.php",
+   "date": "undated web page (site footer 2026)"
+  },
+  "in_hc_dropoff": {
+   "title": "Huntington: Drop-Off Recycling Center (West Park Drive)",
+   "url": "https://www.huntington.in.us/city/departments/landfill/drop_off_recycling_center.php",
+   "date": "undated web page (site footer 2026)"
+  },
+  "in_huntington_curbside": {
+   "title": "City of Huntington: Trash & Curbside Recycling",
+   "url": "https://www.huntington.in.us/city/departments/street_department/trash_curbside_recycling.php",
+   "date": "undated web page (site footer 2026)"
+  },
+  "in_huntington_yard": {
+   "title": "City of Huntington: Yard Waste Management (Brown Bag)",
+   "url": "https://www.huntington.in.us/city/departments/street_department/yard_waste_management.php",
+   "date": "undated web page (site footer 2026)"
+  },
+  "in_idem_hhw": {
+   "title": "IDEM: Household Hazardous Wastes",
+   "url": "https://www.in.gov/idem/health/household-hazardous-wastes",
+   "date": "undated web page"
+  },
+  "in_idem_ecycle": {
+   "title": "IDEM: Indiana E-Cycle",
+   "url": "https://www.in.gov/idem/recycle/indiana-e-cycle",
+   "date": "undated web page"
+  },
+  "in_idem_swmd": {
+   "title": "IDEM: Solid Waste Management Districts",
+   "url": "https://www.in.gov/idem/recycle/solid-waste-management-districts/",
+   "date": "undated web page"
+  }
+ },
+ "facilities": {
+  "in_huntington_hmf": {
+   "name": "Huntington County Hazardous Materials Facility",
+   "address": "517 S 300 W, Huntington, IN 46750",
+   "where": "Next to the City of Huntington Landfill",
+   "phone": "260-358-4886",
+   "sources": [
+    "in_hc_hmf",
+    "in_hc_dropoff",
+    "in_hc_swm"
+   ],
+   "regular_hours": {
+    "Wed": [
+     [
+      "07:00",
+      "15:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Also open the 1st and 3rd Saturday of each month, 8 a.m. to 11:30 a.m. (the county gives the rule, not a dated list).",
+    "Thursdays are by appointment only. Call 260-358-4886.",
+    "Businesses and non-profits must be pre-approved and come by appointment."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Free for all Huntington County residents.",
+    "Monthly limits: 220 lbs hazardous and universal waste, 50 gal (220 lbs) paint, 3 cubic yards electronics, 800 ft fluorescent tubes. Yearly: 660 lbs, 150 gal paint, 9 cubic yards, 2,400 ft."
+   ],
+   "prep": [
+    "Also takes recycling: plastics #3-#7, cans, flattened cardboard, paper, glass. Keep recyclables out of plastic bags."
+   ]
+  },
+  "in_huntington_dropoff": {
+   "name": "West Park Drive Drop-Off Recycling Center",
+   "address": "1201 W Park Drive, Huntington, IN 46750",
+   "where": "Across from Memorial Park",
+   "phone": "260-358-4886",
+   "sources": [
+    "in_hc_dropoff"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "07:00",
+      "15:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "10:00",
+      "18:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "10:00",
+      "18:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "07:00",
+      "15:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Also open the 2nd Saturday of the month, 8 a.m. to noon."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": false,
+   "eligibility": [],
+   "prep": [
+    "Empty, clean, dry. Loose in the cart, not in plastic bags.",
+    "Does not take plastic bags, foam, clothing, batteries, electronics or hazardous waste."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "facility",
+   "facility": "in_huntington_hmf",
+   "why": "The county Hazardous Materials Facility takes computers (CPUs), monitors, printers, TVs, stereos and small copiers for free from county residents. Laptops are not named on the county page, so call first. Indiana E-Cycle law bars TVs, monitors, laptops and tablets from household trash.",
+   "sources": [
+    "in_hc_hmf",
+    "in_idem_ecycle"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "The West Park Drive center says it does not take plastic bags or wrap. No county page names a drop-off for them. Put them in the trash or call 260-358-4886.",
+   "sources": [
+    "in_hc_dropoff"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county drop-off says it does not take clothing and shoes. No official page lists a textile drop-off. Call 260-358-4886.",
+   "sources": [
+    "in_hc_dropoff"
+   ]
+  },
+  "yard_waste": {
+   "route": "verify",
+   "facility": null,
+   "why": "The City of Huntington runs a Brown Bag yard waste pickup for city residents only (call 260-356-4720). No county page lists a yard waste site for other residents. Call 260-358-4886.",
+   "sources": [
+    "in_huntington_yard"
+   ]
+  },
+  "paint_oil": {
+   "route": "facility",
+   "facility": "in_huntington_hmf",
+   "why": "The county facility takes oil-based and latex paint, thinners and driveway sealer, up to about 50 gallons a month.",
+   "sources": [
+    "in_hc_hmf"
+   ]
+  },
+  "paint_latex": {
+   "route": "facility",
+   "facility": "in_huntington_hmf",
+   "why": "The county facility takes latex paint for free. Indiana's state page also says paint that is completely dry may go in the regular trash.",
+   "sources": [
+    "in_hc_hmf",
+    "in_idem_hhw"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "verify",
+   "facility": null,
+   "why": "Alkaline batteries are not on the county facility's list, and the state page does not say they can go in the trash. Call 260-358-4886.",
+   "sources": [
+    "in_hc_hmf",
+    "in_idem_hhw"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "facility",
+   "facility": "in_huntington_hmf",
+   "why": "The county facility takes rechargeable and cell phone batteries. Lithium and button cells are not named on the page, so call first.",
+   "sources": [
+    "in_hc_hmf"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "facility",
+   "facility": "in_huntington_hmf",
+   "why": "The county facility takes car and motorcycle batteries with no limit. The state says lead-acid batteries cannot go in a landfill, and sellers must take an old one back when you buy a new one.",
+   "sources": [
+    "in_hc_hmf",
+    "in_idem_hhw"
+   ]
+  },
+  "motor_oil": {
+   "route": "facility",
+   "facility": "in_huntington_hmf",
+   "why": "The county facility takes used motor oil with no limit. Oil change shops may also take it.",
+   "sources": [
+    "in_hc_hmf",
+    "in_idem_hhw"
+   ]
+  },
+  "household_chemicals": {
+   "route": "facility",
+   "facility": "in_huntington_hmf",
+   "why": "The county facility takes pesticides, herbicides, antifreeze, poisons, corrosives, oxidizers and flammables for free from county residents.",
+   "sources": [
+    "in_hc_hmf"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "facility",
+   "facility": "in_huntington_hmf",
+   "why": "The county facility lists aerosol cans among what it takes. The page does not say whether empty cans can go in recycling.",
+   "sources": [
+    "in_hc_hmf"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "facility",
+   "facility": "in_huntington_hmf",
+   "why": "The county facility takes aerosol cans, including ones that still hold paint.",
+   "sources": [
+    "in_hc_hmf"
+   ]
+  },
+  "aerosol_other": {
+   "route": "facility",
+   "facility": "in_huntington_hmf",
+   "why": "The county facility takes aerosol cans that are not empty.",
+   "sources": [
+    "in_hc_hmf"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "facility",
+   "facility": "in_huntington_hmf",
+   "why": "The West Park Drive drop-off, across from Memorial Park, takes flattened cardboard, paper, newspaper and magazines (Mon, Tue, Thu, Fri, and 2nd Saturday). The county facility on S 300 W accepts the same materials on its open days, per the West Park Drive page. City of Huntington homes also have curbside recycling.",
+   "sources": [
+    "in_hc_dropoff",
+    "in_hc_hmf",
+    "in_huntington_curbside"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "No event dates",
+   "detail": "No dated 2027 events are posted. The Saturday hours follow a monthly rule.",
+   "source": "in_hc_hmf"
+  },
+  {
+   "topic": "Appointment day",
+   "detail": "Thursdays at the Hazardous Materials Facility are by appointment only.",
+   "source": "in_hc_hmf"
+  },
+  {
+   "topic": "Hours source",
+   "detail": "The county pages are undated and list no holiday closures. Call before you go.",
+   "source": "in_hc_hmf"
+  },
+  {
+   "topic": "District",
+   "detail": "Huntington County has its own Solid Waste Management District, run by the county. IDEM's district page does not name it.",
+   "source": "in_hc_swm"
+  },
+  {
+   "topic": "Paint and battery programs",
+   "detail": "PaintCare, Call2Recycle and similar retail programs were not checked; nothing was verified for them.",
+   "source": "in_hc_hmf"
+  }
+ ],
+ "contact": {
+  "name": "Huntington County Solid Waste Management",
+  "phone": "260-358-4886",
+  "url": "https://www.huntington.in.us/county/departments/solid_waste_management/index.php"
+ },
+ "directory": {
+  "title": "Solid Waste Management Districts",
+  "url": "https://www.in.gov/idem/recycle/solid-waste-management-districts/",
+  "agency": "IDEM"
+ },
+ "unverified": "WebSearch was unavailable, so only county and IDEM pages reached by direct links were read. Not checked: the IDEM e-cycle collector list PDF, statewide paint/mercury/battery programs, other county drop-offs, holiday closures, whether the West Park center is open to all county residents. Checker re-read all county and IDEM pages on 2026-12-16 and found no newer posted dates; county pages are undated and give no holiday closure dates.",
+ "layer_only": true
+}

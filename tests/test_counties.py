@@ -12,6 +12,7 @@ from datetime import date
 from pathlib import Path
 
 import app
+import places as pl
 import rules as rl
 
 DATA = Path(__file__).resolve().parent.parent / "data"
@@ -41,18 +42,24 @@ class CountyTests(unittest.TestCase):
     def test_county_inputs_name_a_real_county(self):
         for folder in FOLDERS:
             county = json.loads((DATA / folder / "county.json").read_text(encoding="utf-8"))
-            self.assertIn(county["county"], {r["county"] for r in TOWNS_CSV}, folder)
+            if county.get("state", "NJ") == "NJ":
+                self.assertIn(county["county"], {r["county"] for r in TOWNS_CSV}, folder)
+            else:                                   # a state layer names its state; a county layer, one of its counties
+                counties = {row["county"].rsplit(", ", 1)[0] for row in pl.TOWNS.values() if row["state"] == county["state"]}
+                self.assertIn(county["county"], counties | {pl.STATE_NAMES[county["state"]]}, folder)
             for sid, src in county["sources"].items():
                 self.assertTrue(src["url"].startswith("http"), (folder, sid))
 
     def test_every_town_file_is_complete_and_consistent(self):
         for folder in FOLDERS:
-            county = json.loads((DATA / folder / "county.json").read_text(encoding="utf-8"))["county"]
-            names = {r["geoid"]: r["county"] for r in TOWNS_CSV}
+            layer = json.loads((DATA / folder / "county.json").read_text(encoding="utf-8"))
             for geoid, r in built(folder).items():
                 where = (folder, r["town"]["name"])
-                self.assertEqual(names[geoid], county, where)
-                self.assertEqual(r["town"]["county"], county, where)
+                self.assertEqual(r["town"]["county"], pl.TOWNS[geoid]["county"], where)
+                if layer.get("state", "NJ") == "NJ":
+                    self.assertEqual(r["town"]["county"], layer["county"], where)
+                else:
+                    self.assertEqual(pl.state_of(geoid), layer["state"], where)
                 self.assertEqual(set(r["items"]), set(app.RULES["items"]), where)
                 for sid, src in r["sources"].items():
                     self.assertTrue(src["url"].startswith("http"), (*where, sid))
@@ -130,7 +137,7 @@ class CountyBuilderTests(unittest.TestCase):
         self.assertTrue(fixed["items"]["motor_oil"]["route"]["facility"].startswith("camden_hhw_events"))  # the county stop stays
         gone = b.apply_fixes(json.loads(json.dumps(r)), [{"facility": fid, "action": "drop_site_hours", "items": [],
                                                          "why": "Call the town first."}])
-        self.assertEqual(gone["facilities"][fid]["regular_hours"], {})
+        self.assertEqual(gone["facilities"].get(fid, {}).get("regular_hours", {}), {})   # emptied, or gone if nothing uses it
         for item, info in gone["items"].items():
             for _, route in routes(info):
                 if not route.get("backup"):
@@ -143,8 +150,13 @@ class CountyBuilderTests(unittest.TestCase):
                 continue
             towns = built(folder)
             for fx in json.loads(path.read_text(encoding="utf-8"))["fixes"]:
+                if fx["geoid"] == "*":   # a county-layer fix: the site is the layer's own
+                    layer = json.loads((DATA / folder / "county.json").read_text(encoding="utf-8"))
+                    self.assertIn(fx["facility"], layer["facilities"], (folder, fx))
+                    continue
                 self.assertIn(fx["geoid"], towns, (folder, fx))
-                self.assertIn(fx["facility"], towns[fx["geoid"]]["facilities"], (folder, fx))
+                if fx["action"] != "drop_site_hours":   # a site left with no hours and no stops is dropped from the plan
+                    self.assertIn(fx["facility"], towns[fx["geoid"]]["facilities"], (folder, fx))
                 self.assertNotRegex(fx["why"], r"\bverified\b|\brules\b|\bnull\b", (folder, fx))
 
 

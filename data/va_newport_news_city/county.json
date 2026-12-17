@@ -1,0 +1,287 @@
+{
+ "_about": "Newport News city's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Newport News city",
+ "state": "VA",
+ "sources": {
+  "nn_hhw": {
+   "title": "Newport News Household Hazardous Waste",
+   "url": "https://www.nnva.gov/906/Household-Hazardous-Waste",
+   "date": "undated web page (lists 2026 events)"
+  },
+  "nn_roc": {
+   "title": "Newport News Recovery Operations Center",
+   "url": "https://www.nnva.gov/909/Recovery-Operations-Center",
+   "date": "undated web page"
+  },
+  "nn_alt": {
+   "title": "Newport News HHW and Electronics Disposal Alternatives",
+   "url": "https://www.nnva.gov/2644/HHW-and-Electronics-Disposal-Alternative",
+   "date": "undated web page"
+  },
+  "nn_tv": {
+   "title": "Newport News Unwanted TVs & Computer Monitors",
+   "url": "https://www.nnva.gov/908/Unwanted-TVs-Computer-Monitors",
+   "date": "undated web page"
+  },
+  "nn_recycle": {
+   "title": "Newport News Residential Recycling Program Information",
+   "url": "https://www.nnva.gov/948/Residential-Recycling-Program-Informatio",
+   "date": "undated web page"
+  },
+  "nn_dropoff": {
+   "title": "Newport News Collection & Drop-off Sites",
+   "url": "https://www.nnva.gov/958/Collection-Drop-off-Sites",
+   "date": "undated web page (mentions 2026 holiday schedule)"
+  },
+  "nn_bulk": {
+   "title": "Newport News Bulk Waste Program",
+   "url": "https://www.nnva.gov/717/Bulk-Waste-Program",
+   "date": "undated web page"
+  },
+  "nn_solid": {
+   "title": "Newport News Solid Waste",
+   "url": "https://www.nnva.gov/708/Solid-Waste",
+   "date": "undated web page"
+  }
+ },
+ "facilities": {
+  "nn_roc": {
+   "name": "Recovery Operations Center (ROC)",
+   "address": "520 Atkinson Blvd., Newport News, VA 23608",
+   "where": "About one mile north of Denbigh Boulevard, off Warwick Boulevard.",
+   "phone": "757-933-2311",
+   "sources": [
+    "nn_roc",
+    "nn_hhw",
+    "nn_dropoff"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ]
+   },
+   "event_dates": {},
+   "schedule_notes": [
+    "Open Monday to Saturday, 8 AM to 4 PM, except City observed holidays.",
+    "Household hazardous waste is NOT taken here between events. The city holds four HHW weeks a year (2026: Mar 16-21, Jun 8-13, Sep 14-19, Dec 7-12, 8 AM-4 PM). No 2027 dates were posted on the city page as of 2026-12-16."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Proof of Newport News residency must be shown at the window to drop off anything.",
+    "Recycling, latex paint and e-cycling are open to all Newport News residents; trash and tires only for residents paying the Solid Waste User Fee.",
+    "No commercial properties. Latex paint: max 5 gallons per week."
+   ],
+   "prep": [
+    "Bring proof of residency.",
+    "Latex paint and electronics are taken Monday to Saturday during normal hours."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "facility",
+   "facility": "nn_roc",
+   "why": "The city's Recovery Operations Center takes TVs, computers, monitors and printers Monday to Saturday for Newport News residents. Goodwill at 12638 Jefferson Ave. and 11061 Warwick Blvd. also takes non-CRT electronics.",
+   "sources": [
+    "nn_roc",
+    "nn_tv"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "The city says no plastic bags in curbside recycling. The city pages do not list a bag drop-off, so call 757-933-2311.",
+   "sources": [
+    "nn_recycle"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "The city says no clothing or shoes in curbside recycling. It does not list a textile drop-off; Goodwill, Disabled American Veterans and CHKD Thrift Stores are named only for electronics. Call 757-933-2311.",
+   "sources": [
+    "nn_recycle",
+    "nn_alt"
+   ]
+  },
+  "yard_waste": {
+   "route": "facility",
+   "facility": "nn_roc",
+   "why": "Residents may drop off unlimited residential vegetative waste (brush, limbs, leaves) at the Recovery Operations Center for free. No stumps, roots, logs over 6 in. by 6 ft, or bagged waste. Curbside bulk pickup of bagged yard waste in clear bags is also offered.",
+   "sources": [
+    "nn_roc",
+    "nn_bulk"
+   ]
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "Oil-based paint is taken only at the city's quarterly HHW weeks, not at the ROC between events. No 2027 dates were posted yet; check nnva.gov/906 or call 757-933-2311.",
+   "sources": [
+    "nn_hhw",
+    "nn_alt"
+   ]
+  },
+  "paint_latex": {
+   "route": "facility",
+   "facility": "nn_roc",
+   "why": "The Recovery Operations Center takes latex paint Monday to Saturday, up to 5 gallons a week, from Newport News residents with proof of residency.",
+   "sources": [
+    "nn_roc",
+    "nn_hhw"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "home",
+   "facility": null,
+   "why": "The city says alkaline batteries can go in the household trash.",
+   "sources": [
+    "nn_hhw",
+    "nn_alt"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "verify",
+   "facility": null,
+   "why": "Rechargeable, lithium, nickel and Ni-cad batteries are taken at the city's HHW weeks (no 2027 dates posted yet). Batteries Plus also takes rechargeable tool and button batteries; call ahead.",
+   "sources": [
+    "nn_hhw",
+    "nn_alt"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "verify",
+   "facility": null,
+   "why": "The city's HHW weeks take auto batteries (no 2027 dates posted yet). The city also lists AutoZone, Advance Auto Parts, NAPA, O'Reilly, Pep Boys and Batteries Plus as taking lead-acid batteries; some may charge or ask you to call first.",
+   "sources": [
+    "nn_hhw",
+    "nn_alt"
+   ]
+  },
+  "motor_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "The city says most auto parts stores (AutoZone, Advance Auto Parts, NAPA, O'Reilly, Pep Boys) take used motor oil; big box stores often do not. Call ahead. The Recovery Operations Center does not take oil between HHW weeks, and city recycling does not take empty oil containers.",
+   "sources": [
+    "nn_alt",
+    "nn_hhw"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "Household chemicals are taken only at the city's quarterly HHW weeks (up to 75 lb solids and 5 gal liquids per household, original labeled containers). The ROC does not take them between events. No 2027 dates posted yet.",
+   "sources": [
+    "nn_hhw",
+    "nn_alt"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "The city pages do not mention aerosol cans. Call 757-933-2311 before putting them in recycling or trash.",
+   "sources": [
+    "nn_recycle"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "The city lists oil paints and related maintenance products for HHW weeks but does not name spray paint. Call 757-933-2311.",
+   "sources": [
+    "nn_hhw"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "The city pages do not name other aerosol products. Call 757-933-2311 to ask about HHW weeks.",
+   "sources": [
+    "nn_hhw"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "home",
+   "facility": null,
+   "why": "Cardboard and paper go in the curbside recycling container loose, not in bags. Flatten boxes to no larger than 3 ft by 3 ft. If you are not served by curbside, use a city drop-off site (open 24 hours) or the ROC.",
+   "sources": [
+    "nn_recycle",
+    "nn_dropoff"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "No 2027 HHW dates",
+   "detail": "The city page lists four 2026 HHW weeks; the last (Dec 7-12) has passed and no 2027 dates are posted. The page says to check back to confirm dates.",
+   "source": "nn_hhw"
+  },
+  {
+   "topic": "HHW limits",
+   "detail": "Per household per event: up to 75 lb of solids and 5 gallons of liquids, in original labeled containers.",
+   "source": "nn_hhw"
+  },
+  {
+   "topic": "Proof of residency",
+   "detail": "The ROC requires proof of Newport News residency for any drop-off.",
+   "source": "nn_roc"
+  },
+  {
+   "topic": "Unlisted drop-off sites",
+   "detail": "Curbside recycling is the main program. Drop-off sites open 24 hours (Main Street Library, 110 Main St.; Fire Stations 4, 6, 7 and 10) are for residents not served by curbside; they were not made facilities because their hours are not weekly set hours.",
+   "source": "nn_dropoff"
+  },
+  {
+   "topic": "State pages blocked",
+   "detail": "Virginia DEQ pages returned 403, so state law on electronics, bulbs and batteries was not checked.",
+   "source": "nn_alt"
+  }
+ ],
+ "contact": {
+  "name": "Newport News Solid Waste Division (311 Contact Center)",
+  "phone": "757-933-2311",
+  "url": "https://www.nnva.gov/708/Solid-Waste"
+ },
+ "directory": {
+  "title": "Newport News Solid Waste (city recycling, HHW and drop-off)",
+  "url": "https://www.nnva.gov/708/Solid-Waste",
+  "agency": "City of Newport News"
+ },
+ "unverified": "Virginia DEQ (deq.virginia.gov) returned 403 Access Denied, so no state pages were read: state trash bans, statewide paint, e-waste, thermostat or battery programs and a statewide directory are unchecked. ROC holiday closure dates are not listed. Goodwill hours not checked. Retail battery and oil drop-offs are not facilities. Checked again 2026-12-16: city pages unchanged; the 2026 holiday schedule document covers recycling bin collection only, not ROC closures. The TV page spells the ROC address as 520 Atkinson Way; the ROC, HHW and drop-off pages say 520 Atkinson Blvd.",
+ "layer_only": true
+}

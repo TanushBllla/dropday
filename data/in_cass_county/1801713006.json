@@ -1,0 +1,411 @@
+{
+  "region": "Clay township, Cass County, IN",
+  "town": {
+    "name": "Clay township",
+    "county": "Cass County, IN",
+    "geoid": "1801713006",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.in.gov/counties/cass/departments/recycling-district, call Cass County Recycling District (Director Brena Pearson) at (574) 732-9253.",
+  "sources": {
+    "in_cass_swmd": {
+      "title": "Cass County Recycling District (Cass County Solid Waste Management District) page",
+      "url": "https://www.in.gov/counties/cass/departments/recycling-district",
+      "last_checked": "2026-12-15"
+    },
+    "in_idem_ecycle": {
+      "title": "IDEM Electronic Waste (Indiana E-Cycle)",
+      "url": "https://www.in.gov/idem/recycle/electronic-waste/",
+      "last_checked": "2026-12-15"
+    },
+    "in_idem_hhw": {
+      "title": "IDEM Household Hazardous Wastes",
+      "url": "https://www.in.gov/idem/health/household-hazardous-wastes",
+      "last_checked": "2026-12-15"
+    },
+    "in_idem_swmd": {
+      "title": "IDEM Solid Waste Management Districts",
+      "url": "https://www.in.gov/idem/recycle/solid-waste-management-districts/",
+      "last_checked": "2026-12-15"
+    },
+    "in_idem_compost": {
+      "title": "IDEM Composting (Indiana yard waste disposal ban since 1994)",
+      "url": "https://www.in.gov/idem/health/greening-our-backyards/composting/",
+      "last_checked": "2026-12-15"
+    },
+    "in_cass_hhw_flyer": {
+      "title": "Cass County Household Hazardous Waste Day flyer (PDF)",
+      "url": "https://www.in.gov/dA/b5ecf73b7b/HHW-Day.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "in_cass_binpull": {
+      "title": "Cass County Recycling District January-December 2026 Bin Pull Schedule (PDF)",
+      "url": "https://www.in.gov/counties/cass/files/December%20%202026%20bin%20pull%20schedule%20(002).pdf",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No 2027 HHW date",
+      "detail": "The annual Household Hazardous Waste Day is held in October at Logansport High School, 9 am-12 pm. The 2026 event was Saturday, October 3. No 2027 date is posted, so no event is listed after 2026-12-15.",
+      "source": "in_cass_hhw_flyer"
+    },
+    {
+      "topic": "Appointment only",
+      "detail": "Electronics and batteries are accepted by appointment only at the district office. The page gives conflicting tire months (April-July and October-November, or March-November); tires are by appointment, residents and farmers only.",
+      "source": "in_cass_swmd"
+    },
+    {
+      "topic": "Indiana e-waste ban",
+      "detail": "Households may not throw away TVs, computers, monitors, printers and other listed electronics.",
+      "source": "in_idem_ecycle"
+    },
+    {
+      "topic": "Old address on page",
+      "detail": "The district page's FAQ still gives 518 High St for electronics, but its contact block and program sections say 15 Biddle St, Logansport. Use 15 Biddle St and confirm when you call for your appointment.",
+      "source": "in_cass_swmd"
+    },
+    {
+      "topic": "Mercury bulbs",
+      "detail": "The district takes fluorescent and other bulbs free from residents at its office, and IDEM warns against putting mercury products in the trash.",
+      "source": "in_cass_swmd"
+    },
+    {
+      "topic": "Bin schedule",
+      "detail": "The district posts a 2026 calendar of when each roll-off bin is emptied, not when bins are open. No 2027 calendar is posted yet.",
+      "source": "in_cass_binpull"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Cass County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "in_cass_swmd"
+    }
+  ],
+  "facilities": {},
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "Indiana law bars households from throwing away TVs, computers, laptops and other listed electronics. The Cass County district takes them free from residents five days a week, but you must call 574-732-9253 for an appointment first. It does not pick them up. Call Cass County Recycling District (Director Brena Pearson) at (574) 732-9253.",
+        "sources": [
+          "in_cass_swmd",
+          "in_idem_ecycle"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "Indiana law bars households from throwing away TVs, computers, laptops and other listed electronics. The Cass County district takes them free from residents five days a week, but you must call 574-732-9253 for an appointment first. It does not pick them up. Call Cass County Recycling District (Director Brena Pearson) at (574) 732-9253.",
+        "sources": [
+          "in_cass_swmd",
+          "in_idem_ecycle"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The district's bins list plastics numbered 1-7 and flexible packaging such as toilet paper wrappers, but the page does not say whether grocery bags are taken. Call the district at 574-732-9253. Call Cass County Recycling District (Director Brena Pearson) at (574) 732-9253.",
+        "sources": [
+          "in_cass_swmd"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "The district takes oil-based paint and stains at its yearly Household Hazardous Waste Day in October, free for Cass County residents. The 2026 event was October 3 and no 2027 date is posted yet. Call 574-732-9253. Call Cass County Recycling District (Director Brena Pearson) at (574) 732-9253.",
+          "sources": [
+            "in_cass_swmd",
+            "in_cass_hhw_flyer"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "home",
+          "why": "No trip needed: the district says latex paint is not toxic and is not taken at HHW Day. Dry it out with the lid off, kitty litter helps, then put it in your regular trash. IDEM says the same.",
+          "sources": [
+            "in_cass_swmd",
+            "in_idem_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. The district takes oil-based paint and stains at its yearly Household Hazardous Waste Day in October, free for Cass County residents. The 2026 event was October 3 and no 2027 date is posted yet. Call 574-732-9253. No trip needed: the district says latex paint is not toxic and is not taken at HHW Day. Dry it out with the lid off, kitty litter helps, then put it in your regular trash. IDEM says the same. Call Cass County Recycling District (Director Brena Pearson) at (574) 732-9253.",
+          "sources": [
+            "in_cass_swmd",
+            "in_cass_hhw_flyer",
+            "in_idem_hhw"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "home",
+          "why": "No trip needed: the district says alkaline batteries are safe in your regular trash, and it does not accept them.",
+          "sources": [
+            "in_cass_swmd"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "The district takes all batteries except alkaline and car batteries from Cass County residents, including laptop, cell phone and hearing aid batteries. Drop off small amounts at 15 Biddle St, Logansport, by appointment only. Call 574-732-9253. Call Cass County Recycling District (Director Brena Pearson) at (574) 732-9253.",
+          "sources": [
+            "in_cass_swmd"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "Indiana law bars car batteries from landfills, and sellers must take an old one when you buy a new one. The district office does not take car batteries. Return it to a seller. Call Cass County Recycling District (Director Brena Pearson) at (574) 732-9253.",
+          "sources": [
+            "in_idem_hhw",
+            "in_cass_swmd"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. No trip needed: the district says alkaline batteries are safe in your regular trash, and it does not accept them. The district takes all batteries except alkaline and car batteries from Cass County residents, including laptop, cell phone and hearing aid batteries. Drop off small amounts at 15 Biddle St, Logansport, by appointment only. Call 574-732-9253. Indiana law bars car batteries from landfills, and sellers must take an old one when you buy a new one. The district office does not take car batteries. Return it to a seller. Call Cass County Recycling District (Director Brena Pearson) at (574) 732-9253.",
+          "sources": [
+            "in_cass_swmd",
+            "in_idem_hhw"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "The district takes used oil, oil filters and antifreeze at its yearly Household Hazardous Waste Day in October (October 3 in 2026). No 2027 date is posted yet. IDEM says many oil change shops also take used oil. Call 574-732-9253. Call Cass County Recycling District (Director Brena Pearson) at (574) 732-9253.",
+        "sources": [
+          "in_cass_swmd",
+          "in_idem_hhw",
+          "in_cass_hhw_flyer"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "Cleaners, pesticides, pool chemicals, solvents and similar products are taken free from Cass County residents at the yearly Household Hazardous Waste Day in October (October 3 in 2026). No 2027 date is posted yet. Call 574-732-9253. Call Cass County Recycling District (Director Brena Pearson) at (574) 732-9253.",
+        "sources": [
+          "in_cass_swmd",
+          "in_idem_hhw",
+          "in_cass_hhw_flyer"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The Cass County district page does not list clothing or textiles, and says fabrics are not accepted in its recycling bins. Call 574-732-9253. Call Cass County Recycling District (Director Brena Pearson) at (574) 732-9253.",
+        "sources": [
+          "in_cass_swmd"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "Indiana bans yard waste from landfills. Logansport Public Works picks up yard debris in 2-ply biodegradable 30-gallon bags from April 1 to November 30, and by call-in at other times. People outside the city must make an appointment with Logansport Public Works (574-753-4610) to bring it to the compost site. Call Cass County Recycling District (Director Brena Pearson) at (574) 732-9253.",
+        "sources": [
+          "in_cass_swmd",
+          "in_idem_compost"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "in_cass_swmd"
+        ],
+        "why": "OneTrip couldn't confirm Clay township's curbside pickup for paper and cardboard. Call Cass County Recycling District (Director Brena Pearson) at (574) 732-9253."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The district's recycling bins do not take spray cans. The page does not say how to dispose of empty ones. Call 574-732-9253. Call Cass County Recycling District (Director Brena Pearson) at (574) 732-9253.",
+          "sources": [
+            "in_cass_swmd"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "Aerosols are listed as accepted at the district's yearly Household Hazardous Waste Day in October (October 3 in 2026). No 2027 date is posted yet. Call 574-732-9253. Call Cass County Recycling District (Director Brena Pearson) at (574) 732-9253.",
+          "sources": [
+            "in_cass_swmd",
+            "in_cass_hhw_flyer"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "Aerosols are listed as accepted at the district's yearly Household Hazardous Waste Day in October (October 3 in 2026). No 2027 date is posted yet. Call 574-732-9253. Call Cass County Recycling District (Director Brena Pearson) at (574) 732-9253.",
+          "sources": [
+            "in_cass_swmd",
+            "in_cass_hhw_flyer"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. Aerosols are listed as accepted at the district's yearly Household Hazardous Waste Day in October (October 3 in 2026). No 2027 date is posted yet. Call 574-732-9253. Call Cass County Recycling District (Director Brena Pearson) at (574) 732-9253.",
+          "sources": [
+            "in_cass_swmd",
+            "in_cass_hhw_flyer"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Clay township's policy for bottles and cans, so it won't guess. Call Cass County Recycling District (Director Brena Pearson) at (574) 732-9253.",
+        "sources": [
+          "in_idem_swmd"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Clay township's policy for fluorescent tubes, so it won't guess. Call Cass County Recycling District (Director Brena Pearson) at (574) 732-9253.",
+          "sources": [
+            "in_idem_swmd"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Clay township's policy for CFLs, so it won't guess. Call Cass County Recycling District (Director Brena Pearson) at (574) 732-9253.",
+          "sources": [
+            "in_idem_swmd"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Clay township's policy for LED and older-style bulbs, so it won't guess. Call Cass County Recycling District (Director Brena Pearson) at (574) 732-9253.",
+          "sources": [
+            "in_idem_swmd"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Cass County Recycling District (Director Brena Pearson) at (574) 732-9253.",
+          "sources": [
+            "in_idem_swmd"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Clay township's policy for car tires, so it won't guess. Call Cass County Recycling District (Director Brena Pearson) at (574) 732-9253.",
+        "sources": [
+          "in_idem_swmd"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Clay township's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Cass County Recycling District (Director Brena Pearson) at (574) 732-9253.",
+          "sources": [
+            "in_idem_swmd"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Clay township's policy for large appliances, so it won't guess. Call Cass County Recycling District (Director Brena Pearson) at (574) 732-9253.",
+          "sources": [
+            "in_idem_swmd"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Clay township's policy for scrap metal, so it won't guess. Call Cass County Recycling District (Director Brena Pearson) at (574) 732-9253.",
+          "sources": [
+            "in_idem_swmd"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Cass County Recycling District (Director Brena Pearson) at (574) 732-9253.",
+          "sources": [
+            "in_idem_swmd"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Clay township's policy for propane tanks, so it won't guess. Call Cass County Recycling District (Director Brena Pearson) at (574) 732-9253.",
+          "sources": [
+            "in_idem_swmd"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Clay township sends these, so it won't guess. Never put one in the trash or recycling. Call Cass County Recycling District (Director Brena Pearson) at (574) 732-9253.",
+          "sources": [
+            "in_cass_swmd"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Cass County Recycling District (Director Brena Pearson) at (574) 732-9253.",
+          "sources": [
+            "in_idem_swmd"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "in_cass_swmd"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

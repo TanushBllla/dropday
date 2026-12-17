@@ -1,0 +1,680 @@
+{
+ "_about": "Sevier County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Sevier County",
+ "state": "AR",
+ "sources": {
+  "ar_deq_rswmd": {
+   "title": "DEQ: Regional Solid Waste Management Districts (district and county lookup; the county-to-district match is a dropdown the saved page does not show)",
+   "url": "https://www.adeq.state.ar.us/sw/programs/rswmd.aspx",
+   "date": "undated web page"
+  },
+  "ar_deq_electronics": {
+   "title": "DEQ: Electronics Reuse and Recycling",
+   "url": "https://www.adeq.state.ar.us/poa/recycling/electronics.aspx",
+   "date": "undated web page"
+  },
+  "ar_deq_hhw": {
+   "title": "DEQ: Household Hazardous Waste Collection Centers",
+   "url": "https://www.adeq.state.ar.us/poa/recycling/hazwaste.aspx",
+   "date": "undated web page"
+  },
+  "ar_deq_ewaste_db": {
+   "title": "DEQ: E-waste Collection Centers database (Sevier County search: no records)",
+   "url": "https://www.adeq.state.ar.us/poa/recycling/ewaste.aspx",
+   "date": "data current as of 2026-12-16"
+  },
+  "ar_deq_mercury": {
+   "title": "DEQ: Mercury (thermostats, lamps, button batteries; points to HHW and e-waste centers)",
+   "url": "https://www.adeq.state.ar.us/sw/programs/mercury/",
+   "date": "undated web page"
+  },
+  "ar_sevier_recycling": {
+   "title": "Sevier County: Waste Disposal & Recycling",
+   "url": "https://seviercountyar.org/residents/community/recycling",
+   "date": "undated web page"
+  },
+  "ar_uswrswmd_ewaste": {
+   "title": "Upper Southwest RSWMD: Electronic Waste Recycling",
+   "url": "https://upperswrswmd.com/electronic-waste-recycling",
+   "date": "undated web page"
+  },
+  "ar_uswrswmd_hours": {
+   "title": "Upper Southwest RSWMD: Location & Hours",
+   "url": "https://upperswrswmd.com/location-and-hours",
+   "date": "undated web page"
+  },
+  "ar_uswrswmd_holiday": {
+   "title": "Upper Southwest RSWMD: Holiday Schedule",
+   "url": "https://upperswrswmd.com/holiday-schedule",
+   "date": "undated web page"
+  },
+  "ar_uswrswmd_calendars": {
+   "title": "Upper Southwest RSWMD: Calendars (recycling and hazardous waste calendars not yet posted)",
+   "url": "https://upperswrswmd.com/calendars",
+   "date": "undated web page"
+  }
+ },
+ "facilities": {
+  "sevier_landfill": {
+   "name": "Sevier County Landfill (De Queen)",
+   "address": "796 Piney Rd, De Queen, AR 71832",
+   "where": "County landfill; the county page lists cardboard, newsprint, aluminum cans and metal recycling here.",
+   "phone": null,
+   "sources": [
+    "ar_sevier_recycling"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "07:30",
+      "17:30"
+     ]
+    ],
+    "Tue": [
+     [
+      "07:30",
+      "17:30"
+     ]
+    ],
+    "Wed": [
+     [
+      "07:30",
+      "17:30"
+     ]
+    ],
+    "Thu": [
+     [
+      "07:30",
+      "17:30"
+     ]
+    ],
+    "Fri": [
+     [
+      "07:30",
+      "17:30"
+     ]
+    ],
+    "Sat": [
+     [
+      "07:30",
+      "17:30"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "County page: open Monday to Saturday, 7:30 am to 5:30 pm. Some locations are closed for holidays; no dates listed."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": false,
+   "eligibility": [],
+   "prep": [
+    "Call the county judge's office at 870-642-2425 with questions."
+   ]
+  },
+  "sevier_airport_station": {
+   "name": "Sevier County Airport satellite waste station (e-waste site)",
+   "address": "1864 Hwy 70 W, De Queen, AR 71832",
+   "where": "Satellite station at the county airport. The only county station that takes e-waste.",
+   "phone": null,
+   "sources": [
+    "ar_sevier_recycling",
+    "ar_uswrswmd_ewaste"
+   ],
+   "regular_hours": {
+    "Tue": [
+     [
+      "07:00",
+      "12:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "13:00",
+      "17:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "07:00",
+      "17:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "County page: Tuesday 7:00 am to noon, Thursday 1:00 pm to 6:00 pm (winter hours noon to 5:00 pm), Saturday 7:00 am to 5:00 pm. The hours here use the shorter Thursday window so they hold in winter and summer.",
+    "County page says some locations are closed for holidays and does not list dates.",
+    "The Upper Southwest district lists this site for e-waste on Tuesday 7:00 am to noon and Thursday 1:00 pm to 5:00 pm. It says it takes flat screen TVs, computers and monitors."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": false,
+   "eligibility": [],
+   "prep": [
+    "Household waste, cardboard and newsprint are also taken at satellite stations per the county page."
+   ]
+  },
+  "sevier_sat_provo": {
+   "name": "Sevier County Provo satellite waste station",
+   "address": "109 Community Rd, Lockesburg, AR (ZIP not printed on the county page)",
+   "where": "County satellite station. Takes household waste, cardboard and newsprint.",
+   "phone": null,
+   "sources": [
+    "ar_sevier_recycling"
+   ],
+   "regular_hours": {
+    "Tue": [
+     [
+      "07:00",
+      "12:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "13:00",
+      "17:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "07:00",
+      "17:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "County page: Tuesday 7:00 am to noon, Thursday 1:00 pm to 6:00 pm (winter hours noon to 5:00 pm), Saturday 7:00 am to 5:00 pm. The hours here use the shorter Thursday window so they hold in winter and summer.",
+    "County page says some locations are closed for holidays and does not list dates."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": false,
+   "eligibility": [],
+   "prep": []
+  },
+  "sevier_sat_gillham": {
+   "name": "Sevier County Gillham satellite waste station",
+   "address": "1769 Hwy 71 N, Gillham, AR (ZIP not printed on the county page)",
+   "where": "County satellite station. Takes household waste, cardboard and newsprint.",
+   "phone": null,
+   "sources": [
+    "ar_sevier_recycling"
+   ],
+   "regular_hours": {
+    "Tue": [
+     [
+      "07:00",
+      "12:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "13:00",
+      "17:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "07:00",
+      "17:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "County page: Tuesday 7:00 am to noon, Thursday 1:00 pm to 6:00 pm (winter hours noon to 5:00 pm), Saturday 7:00 am to 5:00 pm. The hours here use the shorter Thursday window so they hold in winter and summer.",
+    "County page says some locations are closed for holidays and does not list dates."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": false,
+   "eligibility": [],
+   "prep": []
+  },
+  "sevier_sat_cowlingsville": {
+   "name": "Sevier County Cowlingsville satellite waste station",
+   "address": "2388 Hwy 317 S, Ben Lomond, AR (ZIP not printed on the county page)",
+   "where": "County satellite station. Takes household waste, cardboard and newsprint.",
+   "phone": null,
+   "sources": [
+    "ar_sevier_recycling"
+   ],
+   "regular_hours": {
+    "Tue": [
+     [
+      "07:00",
+      "12:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "13:00",
+      "17:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "07:00",
+      "17:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "County page: Tuesday 7:00 am to noon, Thursday 1:00 pm to 6:00 pm (winter hours noon to 5:00 pm), Saturday 7:00 am to 5:00 pm. The hours here use the shorter Thursday window so they hold in winter and summer.",
+    "County page says some locations are closed for holidays and does not list dates."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": false,
+   "eligibility": [],
+   "prep": []
+  },
+  "sevier_sat_lockesburg": {
+   "name": "Sevier County Lockesburg satellite waste station (near Baker's Store)",
+   "address": "122 Hwy 317, Lockesburg, AR (ZIP not printed on the county page)",
+   "where": "County satellite station. Takes household waste, cardboard and newsprint.",
+   "phone": null,
+   "sources": [
+    "ar_sevier_recycling"
+   ],
+   "regular_hours": {
+    "Tue": [
+     [
+      "07:00",
+      "12:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "13:00",
+      "17:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "07:00",
+      "17:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "County page: Tuesday 7:00 am to noon, Thursday 1:00 pm to 6:00 pm (winter hours noon to 5:00 pm), Saturday 7:00 am to 5:00 pm. The hours here use the shorter Thursday window so they hold in winter and summer.",
+    "County page says some locations are closed for holidays and does not list dates."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": false,
+   "eligibility": [],
+   "prep": []
+  },
+  "sevier_sat_central": {
+   "name": "Sevier County Central satellite waste station",
+   "address": "107 Bradley Chapel Rd, Horatio, AR (ZIP not printed on the county page)",
+   "where": "County satellite station. Takes household waste, cardboard and newsprint.",
+   "phone": null,
+   "sources": [
+    "ar_sevier_recycling"
+   ],
+   "regular_hours": {
+    "Tue": [
+     [
+      "07:00",
+      "12:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "13:00",
+      "17:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "07:00",
+      "17:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "County page: Tuesday 7:00 am to noon, Thursday 1:00 pm to 6:00 pm (winter hours noon to 5:00 pm), Saturday 7:00 am to 5:00 pm. The hours here use the shorter Thursday window so they hold in winter and summer.",
+    "County page says some locations are closed for holidays and does not list dates."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": false,
+   "eligibility": [],
+   "prep": []
+  },
+  "sevier_sat_crosstrails": {
+   "name": "Sevier County Crosstrails satellite waste station",
+   "address": "479 Crosstrails Rd, De Queen, AR 71832",
+   "where": "County satellite station. Takes household waste, cardboard and newsprint.",
+   "phone": null,
+   "sources": [
+    "ar_sevier_recycling"
+   ],
+   "regular_hours": {
+    "Tue": [
+     [
+      "07:00",
+      "12:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "13:00",
+      "17:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "07:00",
+      "17:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "County page: Tuesday 7:00 am to noon, Thursday 1:00 pm to 6:00 pm (winter hours noon to 5:00 pm), Saturday 7:00 am to 5:00 pm. The hours here use the shorter Thursday window so they hold in winter and summer.",
+    "County page says some locations are closed for holidays and does not list dates."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": false,
+   "eligibility": [],
+   "prep": []
+  },
+  "sevier_sat_farm_to_market": {
+   "name": "Sevier County Farm to Market satellite waste station",
+   "address": "579 Farm to Market Rd, De Queen, AR 71832",
+   "where": "County satellite station. Takes household waste, cardboard and newsprint.",
+   "phone": null,
+   "sources": [
+    "ar_sevier_recycling"
+   ],
+   "regular_hours": {
+    "Tue": [
+     [
+      "07:00",
+      "12:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "13:00",
+      "17:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "07:00",
+      "17:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "County page: Tuesday 7:00 am to noon, Thursday 1:00 pm to 6:00 pm (winter hours noon to 5:00 pm), Saturday 7:00 am to 5:00 pm. The hours here use the shorter Thursday window so they hold in winter and summer.",
+    "County page says some locations are closed for holidays and does not list dates."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": false,
+   "eligibility": [],
+   "prep": []
+  },
+  "dequeen_fire_dept": {
+   "name": "De Queen Fire Department (e-waste drop-off)",
+   "address": "219 N 2nd St, De Queen, AR 71832",
+   "where": "Listed by the Upper Southwest district as an e-waste drop-off in Sevier County.",
+   "phone": null,
+   "sources": [
+    "ar_uswrswmd_ewaste"
+   ],
+   "regular_hours": {},
+   "schedule_notes": [
+    "The district page gives no hours for this site. Call before you go."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": false,
+   "eligibility": [],
+   "prep": []
+  },
+  "uswrswmd_office": {
+   "name": "Upper Southwest RSWMD office (Nashville, Howard County)",
+   "address": "319 Landfill Rd, Nashville, AR 71852",
+   "where": "District office and landfill in the next county. It lists e-waste drop-off here.",
+   "phone": "870-845-2866",
+   "sources": [
+    "ar_uswrswmd_ewaste",
+    "ar_uswrswmd_hours",
+    "ar_uswrswmd_holiday"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "07:00",
+      "17:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "07:00",
+      "17:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "07:00",
+      "17:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "07:00",
+      "17:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "07:00",
+      "17:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "District page: office hours Monday to Friday, 7:00 am to 5:00 pm. Closed for all federal holidays."
+   ],
+   "closures": [
+    "2026-12-25",
+    "2027-01-01",
+    "2027-01-18"
+   ],
+   "closures_checked": false,
+   "eligibility_known": false,
+   "eligibility": [],
+   "prep": [
+    "The page does not say whether Sevier County residents may use this site. Call first."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "facility",
+   "facility": "sevier_airport_station",
+   "why": "The Sevier County page says e-waste goes to the County Airport station on Tuesday mornings and Thursday afternoons (the county page also lists Saturday). The Upper Southwest district says it takes flat screen TVs, computers and monitors. The De Queen Fire Department (219 N 2nd St) and the district office in Nashville (Mon-Fri, 7-5) are also listed, but neither page says whether Sevier residents may use the Nashville site. State law: Arkansas has not put its e-waste landfill ban in place.",
+   "sources": [
+    "ar_sevier_recycling",
+    "ar_uswrswmd_ewaste",
+    "ar_deq_electronics"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "None of the official Sevier County, district or state pages we read mention plastic bags. Ask the Upper Southwest district at 870-845-2866.",
+   "sources": [
+    "ar_sevier_recycling",
+    "ar_uswrswmd_ewaste"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "None of the official pages we read mention clothing or textiles. Ask the Upper Southwest district at 870-845-2866.",
+   "sources": [
+    "ar_sevier_recycling"
+   ]
+  },
+  "yard_waste": {
+   "route": "verify",
+   "facility": null,
+   "why": "None of the official pages we read say how to dispose of yard waste in Sevier County. The county lists household waste and recycling stations only. Ask the county judge's office at 870-642-2425 or the district at 870-845-2866.",
+   "sources": [
+    "ar_sevier_recycling"
+   ]
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "No Sevier County facility is listed for oil-based paint. The state household hazardous waste list has no site in Sevier County, and the district's hazardous waste calendar is not posted yet. Call the Upper Southwest district at 870-845-2866.",
+   "sources": [
+    "ar_deq_hhw",
+    "ar_uswrswmd_calendars"
+   ]
+  },
+  "paint_latex": {
+   "route": "verify",
+   "facility": null,
+   "why": "Arkansas pages we read do not say whether dried latex paint may go in the trash. No Sevier County paint drop-off is listed. Call the Upper Southwest district at 870-845-2866.",
+   "sources": [
+    "ar_deq_hhw",
+    "ar_uswrswmd_calendars"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "verify",
+   "facility": null,
+   "why": "The pages we read do not say whether alkaline batteries may go in the trash. Call the Upper Southwest district at 870-845-2866.",
+   "sources": [
+    "ar_deq_hhw"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "verify",
+   "facility": null,
+   "why": "No Sevier County drop-off for rechargeable, lithium or button batteries is listed. DEQ points to household hazardous waste centers and says button cell batteries contain mercury. The state HHW list has no Sevier County site. Call the Upper Southwest district at 870-845-2866.",
+   "sources": [
+    "ar_deq_mercury",
+    "ar_deq_hhw"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "verify",
+   "facility": null,
+   "why": "The pages we read do not say where Sevier County residents can take car batteries. Call the Upper Southwest district at 870-845-2866.",
+   "sources": [
+    "ar_deq_hhw"
+   ]
+  },
+  "motor_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "No Sevier County facility is listed for used motor oil. The state household hazardous waste list has no site in Sevier County, and the district's hazardous waste calendar is not posted yet. Call the Upper Southwest district at 870-845-2866.",
+   "sources": [
+    "ar_deq_hhw",
+    "ar_uswrswmd_calendars"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "No Sevier County facility is listed for household chemicals. The state household hazardous waste list has no site in Sevier County, and the district's hazardous waste calendar is not posted yet. Call the Upper Southwest district at 870-845-2866.",
+   "sources": [
+    "ar_deq_hhw",
+    "ar_uswrswmd_calendars"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "The pages we read do not say how to dispose of empty aerosol cans in Sevier County. Ask the Upper Southwest district at 870-845-2866.",
+   "sources": [
+    "ar_sevier_recycling"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "No Sevier County facility is listed for spray paint. The state household hazardous waste list has no site in Sevier County, and the district's hazardous waste calendar is not posted yet. Call the Upper Southwest district at 870-845-2866.",
+   "sources": [
+    "ar_deq_hhw",
+    "ar_uswrswmd_calendars"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "No Sevier County facility is listed for aerosol cans that are not empty. The state household hazardous waste list has no site in Sevier County, and the district's hazardous waste calendar is not posted yet. Call the Upper Southwest district at 870-845-2866.",
+   "sources": [
+    "ar_deq_hhw",
+    "ar_uswrswmd_calendars"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "facility",
+   "facility": "sevier_landfill",
+   "why": "The Sevier County page says the county landfill (796 Piney Rd, De Queen) takes cardboard and newsprint Monday to Saturday, 7:30 am to 5:30 pm. Satellite stations (Provo, Gillham, Cowlingsville, Lockesburg, Central, Crosstrails, Farm to Market, Airport) take cardboard and newsprint on Tuesday, Thursday and Saturday. Bins at the Gillham and Lockesburg fire stations stay out at all times for cardboard, newsprint and aluminum cans. Our pages do not describe curbside pickup.",
+   "sources": [
+    "ar_sevier_recycling"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "No hazardous waste program found",
+   "detail": "The state household hazardous waste list has no site in Sevier County. The Upper Southwest district says its recycling and hazardous waste calendars are coming soon.",
+   "source": "ar_deq_hhw"
+  },
+  {
+   "topic": "Eligibility not stated",
+   "detail": "The county and district pages do not say who may use these sites. They appear to serve Sevier County residents, but call to confirm.",
+   "source": "ar_sevier_recycling"
+  },
+  {
+   "topic": "Hours differ between pages",
+   "detail": "The district lists the airport e-waste site Tuesday 7-noon and Thursday 1-5. The county lists Thursday 1-6 (winter noon-5) and Saturday 7-5. We used the hours both pages agree on, plus Saturday from the county page.",
+   "source": "ar_uswrswmd_ewaste"
+  },
+  {
+   "topic": "Holiday closures",
+   "detail": "The county says some locations close for holidays but gives no dates. The district office is closed for federal holidays.",
+   "source": "ar_sevier_recycling"
+  },
+  {
+   "topic": "No 2027 event dates posted",
+   "detail": "No one-day collection events are posted for Sevier County.",
+   "source": "ar_uswrswmd_calendars"
+  },
+  {
+   "topic": "E-waste state law",
+   "detail": "Arkansas has not put its e-waste landfill ban in place, so e-waste is not banned from the trash. Recycling is still encouraged.",
+   "source": "ar_deq_electronics"
+  },
+  {
+   "topic": "Paint, thermostats, batteries statewide programs",
+   "detail": "We found no official statewide drop-off site list for paint or batteries on the pages read. DEQ points to the Thermostat Recycling Corporation locator for mercury thermostats.",
+   "source": "ar_deq_mercury"
+  }
+ ],
+ "contact": {
+  "name": "Upper Southwest Regional Solid Waste Management District",
+  "phone": "870-845-2866",
+  "url": "https://upperswrswmd.com/contact-us"
+ },
+ "directory": {
+  "title": "Regional Solid Waste Management Districts (find your district and its contacts)",
+  "url": "https://www.adeq.state.ar.us/sw/programs/rswmd.aspx",
+  "agency": "Arkansas Division of Environmental Quality"
+ },
+ "unverified": "Not checked: Arkansas laws on lead-acid batteries, yard waste and paint (no official page read), the Sevier County Facebook or sheriff notices, and the district FAQ page (it loaded empty). Phone numbers for county sites are not printed. ZIP codes for six satellite stations are not on the county page. Dates of the county pages are not shown. Checker: the Upper Southwest district page lists Sevier County drop-offs, which is how Sevier is tied to that district.",
+ "layer_only": true
+}

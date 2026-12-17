@@ -1,0 +1,524 @@
+{
+  "region": "York district, Gloucester County, VA",
+  "town": {
+    "name": "York district",
+    "county": "Gloucester County, VA",
+    "geoid": "5107396471",
+    "area": true
+  },
+  "fallback_contact": "Check https://gloucesterva.gov/clean-community, call Gloucester County Waste Management at 804-792-6009.",
+  "sources": {
+    "va_glou_clean": {
+      "title": "Clean Community (convenience centers, recycling, harmful waste)",
+      "url": "https://gloucesterva.gov/clean-community",
+      "last_checked": "2026-12-15"
+    },
+    "va_glou_eng": {
+      "title": "Engineering Services (solid waste management)",
+      "url": "https://gloucesterva.gov/engineering-services",
+      "last_checked": "2026-12-15"
+    },
+    "va_glou_events": {
+      "title": "Clean Community Events",
+      "url": "https://gloucesterva.gov/clean-community/events",
+      "last_checked": "2026-12-15"
+    },
+    "va_glou_event_spr27": {
+      "title": "Spring 2027 Household Harmful Waste Collection",
+      "url": "https://gloucesterva.gov/clean-community/events/household-harmful-waste-collection-fall-2023-ea6ny-xxf5w-dkegy-6jcc2",
+      "last_checked": "2026-12-15"
+    },
+    "va_glou_recycle_else": {
+      "title": "What can be recycled elsewhere in the community?",
+      "url": "https://gloucesterva.gov/clean-community/blog/what-can-be-recycled-elsewhere-in-the-community",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "State pages blocked",
+      "detail": "Virginia DEQ pages returned 403 Access Denied, so no state law on trash bans (electronics, bulbs, batteries) was read. Nothing is claimed about state bans.",
+      "source": "va_glou_clean"
+    },
+    {
+      "topic": "Harmful waste days",
+      "detail": "Only two collection days a year. The next is April 17, 2027, 9 a.m. to 3 p.m. at Hayes. The county asks residents to email to verify the date and time.",
+      "source": "va_glou_event_spr27"
+    },
+    {
+      "topic": "No curbside",
+      "detail": "The county has no curbside trash or recycling pickup. Private haulers serve trash only and do not take recycling.",
+      "source": "va_glou_clean"
+    },
+    {
+      "topic": "Recycling limits",
+      "detail": "No glass. Plastic only #1 and #2 bottles and jugs with a neck smaller than the body.",
+      "source": "va_glou_clean"
+    },
+    {
+      "topic": "Paint guide blocked",
+      "detail": "The county's old-paint PDF refused access (403) and was not read.",
+      "source": "va_glou_clean"
+    },
+    {
+      "topic": "Holiday closures",
+      "detail": "The county lists holiday names, not dates. Closure dates in the file are computed from the names, and a holiday that falls on a weekend may shift.",
+      "source": "va_glou_clean"
+    },
+    {
+      "topic": "Dutton address",
+      "detail": "The two county pages print different street numbers (10430 and 10403 Burkes Pond Road).",
+      "source": "va_glou_eng"
+    },
+    {
+      "topic": "Fifth convenience center",
+      "detail": "The engineering page lists five convenience centers, including one at 3603 Waste Management Way at the landfill. The Clean Community page lists four plus the landfill at 3714 Waste Management Way. Call 804-792-6009 before using the landfill site.",
+      "source": "va_glou_eng"
+    },
+    {
+      "topic": "Recheck",
+      "detail": "Checked 2026-12-16 against the county pages: hours, collection day (April 17, 2027, 9 a.m. to 3 p.m., Hayes), resident-only rule and accepted items all match. Blog post date year is not shown.",
+      "source": "va_glou_clean"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Gloucester County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "va_glou_clean"
+    }
+  ],
+  "facilities": {
+    "gloucester_belroi_cc": {
+      "name": "Belroi (Gum Fork) Convenience Center",
+      "address": "5122 Hickory Fork Road, Gloucester, VA 23061",
+      "where": "Gum Fork area, Gloucester County",
+      "regular_hours": {
+        "Mon": [
+          [
+            "08:00",
+            "19:00"
+          ]
+        ],
+        "Tue": [
+          [
+            "08:00",
+            "19:00"
+          ]
+        ],
+        "Wed": [
+          [
+            "08:00",
+            "19:00"
+          ]
+        ],
+        "Thu": [
+          [
+            "08:00",
+            "19:00"
+          ]
+        ],
+        "Fri": [
+          [
+            "08:00",
+            "19:00"
+          ]
+        ],
+        "Sat": [
+          [
+            "07:00",
+            "19:00"
+          ]
+        ]
+      },
+      "phone": "804-792-6009",
+      "sources": [
+        "va_glou_clean",
+        "va_glou_eng"
+      ],
+      "schedule_notes": [
+        "Open Monday to Friday 8 a.m. to 7 p.m. and Saturday 7 a.m. to 7 p.m. Closed Sundays.",
+        "Closed on New Year's Day, Memorial Day, Independence Day, Labor Day, Thanksgiving and Christmas. Other changes are posted at the centers."
+      ],
+      "closures": [
+        "2026-12-25",
+        "2027-01-01",
+        "2027-05-31",
+        "2027-09-06",
+        "2027-11-25"
+      ],
+      "closures_checked": false,
+      "eligibility_known": true,
+      "eligibility": [
+        "Gloucester County residents may use the convenience centers. Businesses must have generated the waste in Gloucester County.",
+        "Residents of other counties must use the Middle Peninsula Landfill and Recycling Center."
+      ],
+      "prep": [
+        "Recycling must be clean and dry. No glass. Plastic only #1 or #2 bottles and jugs with a neck smaller than the body.",
+        "Yard waste limit is four cubic yards (about a pickup load). Tires: 4 per day, 12 per year per resident."
+      ]
+    },
+    "gloucester_hhw_event": {
+      "name": "Household Harmful Waste Collection Day (Hayes Convenience Center)",
+      "address": "7599 Guinea Road, Hayes, VA 23072",
+      "where": "Hayes Convenience Center, Guinea Road",
+      "regular_hours": {},
+      "phone": "804-792-6009",
+      "sources": [
+        "va_glou_event_spr27",
+        "va_glou_clean"
+      ],
+      "schedule_notes": [
+        "Free collection held twice a year, usually the third Saturday of April and October. The fall 2026 collection was October 17, 2026.",
+        "The county asks you to email cleancommunity@gloucesterva.info to verify the date and time before you go."
+      ],
+      "closures": [],
+      "closures_checked": false,
+      "eligibility_known": true,
+      "eligibility": [
+        "Open to Gloucester County residents only. No businesses or commercial amounts."
+      ],
+      "prep": [
+        "Not accepted: ammunition, explosives, fireworks, flares, asbestos, medicines and medical waste, household trash."
+      ],
+      "event_dates": {
+        "2027-04-17": [
+          [
+            "09:00",
+            "15:00"
+          ]
+        ]
+      }
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "facility",
+        "facility": "gloucester_hhw_event",
+        "why": "The county's collection day lists electronics as accepted. The next one is April 17, 2027, 9 a.m. to 3 p.m., Gloucester residents only. The county says TVs may also go to a convenience center. Best Buy and Franktronics also take electronics.",
+        "sources": [
+          "va_glou_event_spr27",
+          "va_glou_clean",
+          "va_glou_recycle_else"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "facility",
+        "facility": "gloucester_hhw_event",
+        "why": "The county's collection day lists electronics as accepted. The next one is April 17, 2027, 9 a.m. to 3 p.m., Gloucester residents only. The county says TVs may also go to a convenience center. Best Buy and Franktronics also take electronics.",
+        "sources": [
+          "va_glou_event_spr27",
+          "va_glou_clean",
+          "va_glou_recycle_else"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The county says stores such as Food Lion, Kroger, Walmart and Lowe's have bins for plastic bags and wrap, and both library branches have collection boxes. Use the plasticfilmrecycling.org drop-off locator. Convenience centers do not list plastic bags. Call Gloucester County Waste Management at 804-792-6009.",
+        "sources": [
+          "va_glou_recycle_else"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "facility",
+          "facility": "gloucester_hhw_event",
+          "why": "The county says oil-based paint and thinners go to the free collection day, next on April 17, 2027, 9 a.m. to 3 p.m. Veolia (804-233-6980) takes it for a fee at other times. Clean Harbors in West Point also takes paint for a fee.",
+          "sources": [
+            "va_glou_event_spr27",
+            "va_glou_recycle_else"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "facility",
+          "facility": "gloucester_belroi_cc",
+          "why": "The county says water-based paint, 5 gallons or less, that is dried hard with kitty litter, dirt or sand can go to a convenience center. Liquid paint or larger amounts wait for the collection day.",
+          "sources": [
+            "va_glou_recycle_else",
+            "va_glou_clean"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. The county says oil-based paint and thinners go to the free collection day, next on April 17, 2027, 9 a.m. to 3 p.m. Veolia (804-233-6980) takes it for a fee at other times. Clean Harbors in West Point also takes paint for a fee. The county says water-based paint, 5 gallons or less, that is dried hard with kitty litter, dirt or sand can go to a convenience center. Liquid paint or larger amounts wait for the collection day. Call Gloucester County Waste Management at 804-792-6009.",
+          "sources": [
+            "va_glou_event_spr27",
+            "va_glou_recycle_else",
+            "va_glou_clean"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "home",
+          "why": "No trip needed: the county says regular household alkaline batteries can go in the regular trash. It suggests taping the ends.",
+          "sources": [
+            "va_glou_clean"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "facility",
+          "facility": "gloucester_hhw_event",
+          "why": "The county says lithium, rechargeable and button batteries go to the collection day, next on April 17, 2027, 9 a.m. to 3 p.m. Rechargeable tool batteries can also go to Home Depot or Lowe's.",
+          "sources": [
+            "va_glou_clean",
+            "va_glou_event_spr27"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "The county says car and boat batteries can be returned to the store when you buy a new one. Most Gloucester auto parts stores take them, and so do Home Depot and Lowe's. The county does not list a drop-off site. Call Gloucester County Waste Management at 804-792-6009.",
+          "sources": [
+            "va_glou_clean"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. No trip needed: the county says regular household alkaline batteries can go in the regular trash. It suggests taping the ends. The county says lithium, rechargeable and button batteries go to the collection day, next on April 17, 2027, 9 a.m. to 3 p.m. Rechargeable tool batteries can also go to Home Depot or Lowe's. The county says car and boat batteries can be returned to the store when you buy a new one. Most Gloucester auto parts stores take them, and so do Home Depot and Lowe's. The county does not list a drop-off site. Call Gloucester County Waste Management at 804-792-6009.",
+          "sources": [
+            "va_glou_clean",
+            "va_glou_event_spr27"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "The county says motor oil can go to a local AutoZone, or ask a local mechanic. The county collection day lists other car fluids but not motor oil by name. Call Gloucester County Waste Management at 804-792-6009.",
+        "sources": [
+          "va_glou_recycle_else",
+          "va_glou_event_spr27"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "facility",
+        "facility": "gloucester_hhw_event",
+        "why": "The county says toxic cleaners, drain cleaners, pesticides and pool chemicals go to the free collection day, next on April 17, 2027, 9 a.m. to 3 p.m. Veolia (804-233-6980) takes them for a fee at other times.",
+        "sources": [
+          "va_glou_event_spr27",
+          "va_glou_clean"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The county pages do not list a textile recycling site. Call Waste Management at 804-792-6009 to ask. Call Gloucester County Waste Management at 804-792-6009.",
+        "sources": [
+          "va_glou_clean"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "facility",
+        "facility": "gloucester_belroi_cc",
+        "why": "The county says yard waste such as brush, limbs and pine needles can go to any convenience center, up to four cubic yards (about a pickup load). The Court House, Dutton and Hayes centers also take it. Whole trees go to the landfill.",
+        "sources": [
+          "va_glou_clean"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "va_glou_clean"
+        ],
+        "why": "OneTrip couldn't confirm York district's curbside pickup for paper and cardboard. Call Gloucester County Waste Management at 804-792-6009."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "facility",
+          "facility": "gloucester_belroi_cc",
+          "why": "The county says empty aerosol cans, with no slosh or hiss, can go in the metal recycling bins at the convenience centers.",
+          "sources": [
+            "va_glou_clean"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "The county collection day lists paints but does not name aerosol spray paint. Email cleancommunity@gloucesterva.info before you go. Call Gloucester County Waste Management at 804-792-6009.",
+          "sources": [
+            "va_glou_event_spr27"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "The county pages do not say where non-empty aerosol cans go. Email cleancommunity@gloucesterva.info or call 804-792-6009. Call Gloucester County Waste Management at 804-792-6009.",
+          "sources": [
+            "va_glou_event_spr27",
+            "va_glou_clean"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. The county collection day lists paints but does not name aerosol spray paint. Email cleancommunity@gloucesterva.info before you go. The county pages do not say where non-empty aerosol cans go. Email cleancommunity@gloucesterva.info or call 804-792-6009. Call Gloucester County Waste Management at 804-792-6009.",
+          "sources": [
+            "va_glou_event_spr27",
+            "va_glou_clean"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find York district's policy for bottles and cans, so it won't guess. Call Gloucester County Waste Management at 804-792-6009.",
+        "sources": [
+          "va_glou_clean"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find York district's policy for fluorescent tubes, so it won't guess. Call Gloucester County Waste Management at 804-792-6009.",
+          "sources": [
+            "va_glou_clean"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find York district's policy for CFLs, so it won't guess. Call Gloucester County Waste Management at 804-792-6009.",
+          "sources": [
+            "va_glou_clean"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find York district's policy for LED and older-style bulbs, so it won't guess. Call Gloucester County Waste Management at 804-792-6009.",
+          "sources": [
+            "va_glou_clean"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Gloucester County Waste Management at 804-792-6009.",
+          "sources": [
+            "va_glou_clean"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find York district's policy for car tires, so it won't guess. Call Gloucester County Waste Management at 804-792-6009.",
+        "sources": [
+          "va_glou_clean"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find York district's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Gloucester County Waste Management at 804-792-6009.",
+          "sources": [
+            "va_glou_clean"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find York district's policy for large appliances, so it won't guess. Call Gloucester County Waste Management at 804-792-6009.",
+          "sources": [
+            "va_glou_clean"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find York district's policy for scrap metal, so it won't guess. Call Gloucester County Waste Management at 804-792-6009.",
+          "sources": [
+            "va_glou_clean"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Gloucester County Waste Management at 804-792-6009.",
+          "sources": [
+            "va_glou_clean"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find York district's policy for propane tanks, so it won't guess. Call Gloucester County Waste Management at 804-792-6009.",
+          "sources": [
+            "va_glou_clean"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where York district sends these, so it won't guess. Never put one in the trash or recycling. Call Gloucester County Waste Management at 804-792-6009.",
+          "sources": [
+            "va_glou_clean"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Gloucester County Waste Management at 804-792-6009.",
+          "sources": [
+            "va_glou_clean"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "va_glou_clean"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

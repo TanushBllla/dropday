@@ -1,0 +1,761 @@
+{
+  "_about": "Corrections from the 2026-12-15 sanity audit: an auditor read every planned town stop against the town's own words, and a second reader tried to refute each fix. Only fixes that survived are here. scripts/build_county_rules.py applies them.",
+  "checked": "2026-12-16",
+  "fixes": [
+    {
+      "geoid": "2501102095",
+      "town": "Ashfield",
+      "action": "verify_item",
+      "facility": "ashfield_dropoff",
+      "items": [
+        "laptop"
+      ],
+      "why": "The Ashfield Transfer Station price list names TVs and computer monitors, but not laptops or computers. Call the transfer station or Town Hall before you bring a laptop.",
+      "evidence": "The resident-facing why text says \"Laptops are not listed.\" The accepts_quote electronics section lists only \"TV- Old/Small $5.00; TV- Large $20.00; Computer Monitor $5.00\" (https://www.ashfield.org/2167/Transfer-Station-Recycling-Center)."
+    },
+    {
+      "geoid": "2502701885",
+      "town": "Ashburnham",
+      "action": "verify_item",
+      "facility": "ashburnham_dropoff",
+      "items": [
+        "laptop"
+      ],
+      "why": "Ashburnham's transfer station list names only CRT TVs and computer screens under electronics. It does not mention laptops or computers. Ask the town before you bring one.",
+      "evidence": "The accepts_quote bulk list has only \"CRT- TV and computer screens: $50\" and \"Speakers\", with no computers or laptops (https://www.ashburnham-ma.gov/367/Transfer-Station). The laptop why text also mentions only CRT TVs and screens."
+    },
+    {
+      "geoid": "2501704615",
+      "town": "Bedford",
+      "action": "verify_item",
+      "facility": "bedford_dropoff",
+      "items": [
+        "propane_tank|Grill tank (about 20 pounds)"
+      ],
+      "why": "Bedford takes propane tanks only at its monthly special collection events, and you have to sign up ahead. They are not taken during the regular Wednesday and Saturday hours. Check the town's Special Collection Events page or call the DPW at 781-275-7605 before you go.",
+      "evidence": "Bedford BRC accepts_quote (bedfordma.gov/481): 'No full-size appliances or propane tanks ... Electronics, Propane Tanks/Fire Extinguishers & Tires : These categories can be dropped off at least once per month, free of charge, by appointment.' The schedule note and the why text also say 'only by appointment at monthly special events'. item_hours gates only electronics, so propane is still planned at the weekly hours."
+    },
+    {
+      "geoid": "2501707350",
+      "town": "Boxborough",
+      "action": "verify_item",
+      "facility": "boxborough_dropoff",
+      "items": [
+        "laptop"
+      ],
+      "why": "Boxborough's Transfer Station list names old tube TVs and monitors, but it does not name laptops or computers. Call the DPW at 978-264-1793 before you bring one.",
+      "evidence": "Boxborough accepts_quote (Rules FY21 and web page) names only 'Cathode Ray Tubes (\"CRTs\"), (televisions – see Attendant...)' in the Mercury Shed, with no computers or laptops. The planned why text itself says 'The town's list names TVs/CRTs but not laptops or computers; ask the attendant.'"
+    },
+    {
+      "geoid": "2502706015",
+      "town": "Blackstone",
+      "action": "verify_item",
+      "facility": "blackstone_dropoff",
+      "items": [
+        "laptop"
+      ],
+      "why": "The Blackstone Recycling Center's fee list names computer monitors, printers and TVs, but it does not name laptops or computers. Call the Town of Blackstone at 508-883-1500 to check before you bring one.",
+      "evidence": "Blackstone accepts_quote (townofblackstone.org/325): 'Computer Monitors / Printers – $30.00; Televisions (32 inches or less) – $50.00 ...'. It does not mention computers, CPUs or laptops anywhere, and the planned why cites only monitors and printers."
+    },
+    {
+      "geoid": "2502107740",
+      "town": "Braintree",
+      "action": "verify_item",
+      "facility": "braintree_dropoff",
+      "items": [
+        "light_bulbs|LED, halogen, or old-style"
+      ],
+      "why": "The Braintree Drop-Off Center lists halogen bulbs with its mercury items, but the town does not say where LED or regular incandescent bulbs go. Call the Drop-Off Center at 781-794-8088 before you bring them.",
+      "evidence": "Braintree accepts_quote (braintreema.gov/208): 'Mercury Products Acceptable Items: Thermostats, glass thermometers, fluorescent & halogen bulbs.' The planned why itself says 'The town does not say where LED or incandescent bulbs go.'"
+    },
+    {
+      "geoid": "2502712715",
+      "town": "Charlton",
+      "action": "verify_item",
+      "facility": "charlton_dropoff",
+      "items": [
+        "yard_waste"
+      ],
+      "why": "The Spencer compost area for grass and leaves is open only on some days, depending on staff. Ask the Spencer Transfer Station attendant (508-885-7515) when it is open before you bring them.",
+      "evidence": "Spencer accepts_quote: 'Grass & leaves accepted in designated compost area during designated times.' The planned why itself says 'Spencer takes grass and leaves at designated times.'"
+    },
+    {
+      "geoid": "2501711525",
+      "town": "Carlisle",
+      "action": "verify_item",
+      "facility": "carlisle_dropoff",
+      "items": [
+        "yard_waste"
+      ],
+      "why": "Carlisle takes only brush, from December 1 to April 30, at the brush pile in the DPW yard off Morse Road. It does not take leaves or grass clippings. Check with the town before you go.",
+      "evidence": "Carlisle accepts_quote: 'Brush ... Bring to Transfer Station from December 1 - April 30.' dropday_decisions: 'Brush is only taken December 1 to April 30, so yard waste has no all-year weekly hours; it is kept in schedule notes only.' Yet yard_waste is planned at the site."
+    },
+    {
+      "geoid": "2502111315",
+      "town": "Canton",
+      "action": "verify_item",
+      "facility": "canton_dropoff",
+      "items": [
+        "laptop"
+      ],
+      "why": "The Pine Street container takes only TVs and computer monitors, not computers. Ask Canton DPW where laptops can go.",
+      "evidence": "Canton accepts_quote: 'A Container is available for Televisions and Computer Monitors (CRT's) only. NO disposing of computer hard drives, computer modems, and/or computer towers.' The why itself says the bin 'takes TVs and computer monitors only'."
+    },
+    {
+      "geoid": "2502311665",
+      "town": "Carver",
+      "action": "verify_item",
+      "facility": "carver_dropoff_2",
+      "items": [
+        "metal_appliances|Fridge, freezer, AC, or dehumidifier"
+      ],
+      "why": "The Wareham Recycling Center does not take refrigerators. It takes air conditioners ($20) and dehumidifiers ($10). Check with Wareham before bringing a fridge or freezer.",
+      "evidence": "Wareham Recycling Center rack card: '$20.00 Air Conditioners, other Items containing Freon except refrigerators' and 'WHAT WE DON'T TAKE: ... Refrigerators'. The planned why says 'Refrigerators are NOT taken.'"
+    },
+    {
+      "geoid": "2501711000",
+      "town": "Cambridge",
+      "action": "verify_item",
+      "facility": "cambridge_dropoff",
+      "items": [
+        "electronics"
+      ],
+      "why": "The Cambridge Recycling Center takes small electronics like phones and computers. TVs and monitors go out at the curb on trash day instead; ones over 20 inches need a paid permit. Check with Cambridge DPW before bringing a TV.",
+      "evidence": "Cambridge accepts_quote: 'Electronics (small appliances, computers, cell phones, string lights, and other small electronics)'. item_notes laptop: 'TVs and monitors over 20 inches need a paid curbside permit; 20 inches or less go to the curb free on trash day.' The electronics item is labeled 'TV, monitor, or other electronics'."
+    },
+    {
+      "geoid": "2501112505",
+      "town": "Charlemont",
+      "action": "verify_item",
+      "facility": "charlemont_dropoff",
+      "items": [
+        "laptop"
+      ],
+      "why": "Charlemont's Transfer Station lists only computer monitors and small TVs, for a fee. Ask the attendant before bringing a laptop.",
+      "evidence": "Charlemont accepts_quote: 'Computers monitors and small televisions are taken for a fee ... Contact the attendant for availability.' item_notes laptop names only monitors and small TVs."
+    },
+    {
+      "geoid": "2500314010",
+      "town": "Clarksburg",
+      "action": "verify_item",
+      "facility": "clarksburg_dropoff",
+      "items": [
+        "laptop"
+      ],
+      "why": "The North Adams Transfer Station lists TVs and computer monitors, not computers or laptops. Call the North Adams Transfer Station (413-662-3147) before bringing a laptop.",
+      "evidence": "North Adams accepts_quote: 'now accepts both televisions and computer monitors for a fee. Flat screen TVs and monitors are also accepted.' No computers or laptops are named; the planned why only mentions TVs and monitors."
+    },
+    {
+      "geoid": "2501715060",
+      "town": "Concord",
+      "action": "verify_item",
+      "facility": "concord_dropoff",
+      "items": [
+        "light_bulbs|LED, halogen, or old-style",
+        "metal_appliances|Fridge, freezer, AC, or dehumidifier",
+        "metal_appliances|Washer, dryer, stove, or dishwasher",
+        "metal_appliances|Pipes, pots, tools, or other metal",
+        "propane_tank|Grill tank (about 20 pounds)"
+      ],
+      "why": "Concord Public Works takes these only at its DropOff/SwapOff events in May and October, which need sign-up and payment in advance. They are not taken during regular weekday hours. Check the next event date with Concord Public Works.",
+      "evidence": "dropday_decisions: 'Scrap metal, appliances, propane tanks and LED bulbs are only taken at the twice-yearly DropOff/SwapOff events at 133 Keyes Road'. The why text for each item also says 'Only at the DropOff/SwapOff events'."
+    },
+    {
+      "geoid": "2501115200",
+      "town": "Conway",
+      "action": "verify_item",
+      "facility": "conway_dropoff",
+      "items": [
+        "light_bulbs|Fluorescent tube",
+        "light_bulbs|Compact fluorescent (CFL, the spiral kind)"
+      ],
+      "why": "Conway takes fluorescent bulbs only at its Limited Hazardous Waste Collection on the first Saturday of the month, 11 a.m. to 2 p.m., not during regular transfer station hours. Check the collection date with the town.",
+      "evidence": "schedule_notes: 'Motor oil, oil filters, anti-freeze, fluorescent lamps, ballasts and oil-based paint are taken only at the Limited Hazardous Waste Collection, first Saturday of the month, 11 a.m. to 2 p.m.' dropday_decisions says the same."
+    },
+    {
+      "geoid": "2501319645",
+      "town": "East Longmeadow",
+      "action": "verify_item",
+      "facility": "east_longmeadow_dropoff",
+      "items": [
+        "battery|Rechargeable, lithium-ion, or button cell"
+      ],
+      "why": "The Transfer Station takes small batteries like hearing aid batteries, but the town sends lithium batteries to the Fire Station (Wednesdays 9am to 5pm) or Town Hall. Check with the DPW where your type of rechargeable battery goes.",
+      "evidence": "The why text itself says: 'Lithium batteries go to the Fire Station on Wednesdays 9am-5pm or Town Hall, not the Transfer Station.' The sticker list names only 'Small Batteries (hearing aid, rechargeable mercury, etc.)'."
+    },
+    {
+      "geoid": "2500321360",
+      "town": "Egremont",
+      "action": "verify_item",
+      "facility": "egremont_dropoff",
+      "items": [
+        "laptop"
+      ],
+      "why": "Egremont tells residents to take computers to Staples. The transfer station takes only TVs and small electronics. Check with the town before bringing a laptop.",
+      "evidence": "accepts_quote: 'Take computers and computer peripherals, cell phones, and cables to Staples for free drop-off.' The laptop why text repeats this."
+    },
+    {
+      "geoid": "2500316180",
+      "town": "Dalton",
+      "action": "verify_item",
+      "facility": "dalton_dropoff",
+      "items": [
+        "laptop"
+      ],
+      "why": "Dalton's transfer station page lists only TVs ($30 each). It does not say computers are taken, so call the DPW before bringing a laptop.",
+      "evidence": "Laptop why text: 'The town page lists TVs ($30 each) only. It does not say computers are taken.' unverified: 'Whether computers ... are taken at the transfer station.'"
+    },
+    {
+      "geoid": "2500516425",
+      "town": "Dartmouth",
+      "action": "verify_item",
+      "facility": "dartmouth_dropoff",
+      "items": [
+        "laptop"
+      ],
+      "why": "Dartmouth's transfer station lists only TVs and computer monitors. For other electronics the town points to Staples and Best Buy, so check with the town before bringing a laptop.",
+      "evidence": "accepts_quote: 'ELECTRONIC WASTE (TVs - $10 each; computer monitors - $10 each; other electronics - Staples and Best Buy accept many electronics)'. The laptop why text says the same."
+    },
+    {
+      "geoid": "2500119295",
+      "town": "Eastham",
+      "action": "verify_item",
+      "facility": "eastham_dropoff",
+      "items": [
+        "laptop"
+      ],
+      "why": "Eastham's fee list names only old-style tube TVs and computer monitors as electronics. Laptops are not listed, so ask the transfer station before bringing one.",
+      "evidence": "accepts_quote electronics entry: 'CRTs Televisions $15.00 each, Computer Monitors $15.00 each'. No computers or laptops are named anywhere in the Eastham research."
+    },
+    {
+      "geoid": "2501125730",
+      "town": "Gill",
+      "action": "drop_site_hours",
+      "facility": "gill_dropoff",
+      "items": [],
+      "why": "Greenfield's own web pages give two different sets of weekday hours for the transfer station (10 am to 1:30 pm on one page, 11 am to 2:30 pm on another). Call the Greenfield DPW to confirm the hours before you go.",
+      "evidence": "greenfield-ma.gov transfer_station_.php (the page cited for Gill): 'Tuesday through Friday: 10 AM - 1:30 PM; Saturday: 7:30 AM - 1 PM'. greenfield-ma.gov transfer_station.php (the page cited for Erving), fetched today: 'Tuesday-Friday, 11 a.m. - 2:30 p.m. Saturday, 7:30 a.m. - 2 p.m.'. The two official pages conflict, so a planned weekday 10:00-11:00 visit is not supported by the other page."
+    },
+    {
+      "geoid": "2501121780",
+      "town": "Erving",
+      "action": "drop_site_hours",
+      "facility": "erving_dropoff_2",
+      "items": [],
+      "why": "Greenfield's own web pages give two different sets of weekday hours for the transfer station (11 am to 2:30 pm on one page, 10 am to 1:30 pm on another). Call the Greenfield DPW to confirm the hours before you go.",
+      "evidence": "greenfield-ma.gov transfer_station.php: 'Tuesday-Friday, 11 a.m. - 2:30 p.m.'. greenfield-ma.gov transfer_station_.php: 'Tuesday through Friday: 10 AM - 1:30 PM; Saturday: 7:30 AM - 1 PM'. The two pages conflict, so planned weekday visits between 1:30 and 2:30 pm are not supported by both."
+    },
+    {
+      "geoid": "2500523000",
+      "town": "Fall River",
+      "action": "verify_item",
+      "facility": "fall_river_dropoff",
+      "items": [
+        "laptop"
+      ],
+      "why": "The city's bulky-item price list names computer monitors and TVs but not laptops. Ask the attendant at the Lewiston Street facility before you bring a laptop.",
+      "evidence": "The why text itself says: 'The city's bulky item price list names computer monitors ($10) and TVs ($10-$20); laptops are not named.' The accepts_quote lists only Computer Monitor and TV."
+    },
+    {
+      "geoid": "2500525240",
+      "town": "Freetown",
+      "action": "verify_item",
+      "facility": "freetown_dropoff",
+      "items": [
+        "laptop"
+      ],
+      "why": "The transfer station fee sheet lists only TVs and computer monitors. Call the Freetown Transfer Station to ask whether it takes laptops.",
+      "evidence": "The why says 'The fee sheet lists only computer monitors ($20) and TVs ($20-$35).' The researchers' decision says: 'Electronics left null: only monitors and TVs are listed.'"
+    },
+    {
+      "geoid": "2501724960",
+      "town": "Framingham",
+      "action": "verify_item",
+      "facility": "framingham_dropoff_hours_1",
+      "items": [
+        "laptop"
+      ],
+      "why": "The Recycling Drop-Off Center lists only old tube-style (CRT) TVs and computer monitors. Ask the city about laptops, or wait for its yearly Electronics Recycling Day.",
+      "evidence": "The why says 'The drop-off center lists only CRT TVs and computer monitors ($15).' The decision says: 'Electronics left null: only CRT TVs and monitors are listed, not laptops or other e-waste.'"
+    },
+    {
+      "geoid": "2502723875",
+      "town": "Fitchburg",
+      "action": "verify_item",
+      "facility": "fitchburg_dropoff",
+      "items": [
+        "laptop"
+      ],
+      "why": "The landfill price list names TVs and computer monitors but not laptops. Ask the Health Department before you bring a laptop.",
+      "evidence": "The why says 'The landfill price list names TVs and computer monitors ($30); laptops are not named.' The accepts_quote lists only 'Console and Monitor TV: $30 Monitors (computer): $30'."
+    },
+    {
+      "geoid": "2500921850",
+      "town": "Essex",
+      "action": "verify_item",
+      "facility": "essex_dropoff",
+      "items": [
+        "laptop"
+      ],
+      "why": "The Essex price list charges only for old tube-style (CRT) TVs and computers. Ask the DPW office whether it takes laptops.",
+      "evidence": "The accepts_quote says 'Cathode Ray Tubes (CRT's): $15 TV's Computers'. Laptops have no CRT, and the town's Transfer Station page (essexma.org/1203), fetched today, does not mention electronics."
+    },
+    {
+      "geoid": "2502125172",
+      "town": "Franklin",
+      "action": "verify_item",
+      "facility": "franklin_dropoff",
+      "items": [
+        "light_bulbs|LED, halogen, or old-style"
+      ],
+      "why": "The Recycling Center lists fluorescent and halogen bulbs only. Ask at the Recycling Center before you bring LED or regular incandescent bulbs.",
+      "evidence": "The accepts_quote says 'Fluorescent and halogen bulbs - All sizes.' The why says 'LED and incandescent bulbs are not mentioned.'"
+    },
+    {
+      "geoid": "2500929405",
+      "town": "Haverhill",
+      "action": "verify_item",
+      "facility": "haverhill_dropoff",
+      "items": [
+        "yard_waste"
+      ],
+      "why": "Haverhill's yard waste area is open only part of the year (April 10 to mid-December; in 2027, April 10 to December 11), and you need a Yard Waste Sticker. Brush is taken only on Wednesdays and Saturdays. Check with the Haverhill DPW that the yard area is open before you bring leaves or brush.",
+      "evidence": "accepts_quote: 'Yard Open for Leaves, Grass and Brush April 10th - December 12th *You'll need the 2025 Yard Waste Sticker.' schedule_notes: 'Yard waste area is seasonal (2026: April 10 to December 12; 2027: opens 4/10/27...)'; decision: 'The yard waste area is seasonal, so its hours are not in regular_hours.' The site's weekly Wed/Sat hours are used for it all year."
+    },
+    {
+      "geoid": "2502330210",
+      "town": "Hingham",
+      "action": "verify_item",
+      "facility": "hingham_dropoff",
+      "items": [
+        "tires"
+      ],
+      "why": "Hingham's town pages don't agree on tires. One lists tire fees during regular hours, and another says tires are taken only on special Tire Collection Days. Call Hingham Public Works (781-741-1430) before you bring tires, or leave old tires with your tire shop when you buy new ones.",
+      "evidence": "schedule_notes: 'Tires are only accepted on designated Tire Collection Days (Policies & Regulations, Section 7).' dropday_decisions: 'Tires are accepted for a fee per the Tires page, but the Rules say only on designated Tire Collection Days.'"
+    },
+    {
+      "geoid": "2501129475",
+      "town": "Hawley",
+      "action": "verify_item",
+      "facility": "hawley_dropoff",
+      "items": [
+        "laptop"
+      ],
+      "why": "The Ashfield Transfer Station price list names TVs and computer monitors but not laptops. Ask the Ashfield attendant whether laptops are taken before you go.",
+      "evidence": "why text: 'Ashfield's price list names TVs and computer monitors but not laptops; ask the attendant.' accepts_quote: 'Electronics Recycling: TV- Old/Small $5.00; TV- Large $20.00; Computer Monitor $5.00.'"
+    },
+    {
+      "geoid": "2502327795",
+      "town": "Halifax",
+      "action": "verify_item",
+      "facility": "halifax_dropoff",
+      "items": [
+        "laptop"
+      ],
+      "why": "The Halifax Recycling Center fee list names computer monitors and TVs but not laptops or computers. Call the Recycling Center office (781-293-1732, Monday to Thursday 9 am to 2 pm) to ask whether laptops are taken.",
+      "evidence": "accepts_quote fee schedule: 'Computer monitor; ... Television' with no laptop or computer listed; why text only says 'Computer monitors are $10 (small) or $15 (large)'."
+    },
+    {
+      "geoid": "2501731540",
+      "town": "Hudson",
+      "action": "verify_item",
+      "facility": "hudson_dropoff",
+      "items": [
+        "laptop"
+      ],
+      "why": "Hudson's transfer station price list names only TVs and CRT monitors, not laptops or computers. Call the transfer station (978-567-9694) before you bring a laptop.",
+      "evidence": "Hudson research accepts_quote (price list effective Dec 1, 2025): 'TELEVISIONS AND CRT TERMINALS: $50.00 each.' Research unverified: 'Whether electronics other than TVs/CRT monitors (e.g. laptops) are taken is not stated; electronics=true is based on TELEVISIONS AND CRT TERMINALS.'"
+    },
+    {
+      "geoid": "2501731540",
+      "town": "Hudson",
+      "action": "verify_item",
+      "facility": "hudson_dropoff",
+      "items": [
+        "metal_appliances|Pipes, pots, tools, or other metal"
+      ],
+      "why": "Hudson's price list names only gas grills and push lawn mowers. It does not mention pipes, pots, tools or other scrap metal. Call the transfer station (978-567-9694) before you bring other metal.",
+      "evidence": "Hudson dropday_decisions: 'Scrap metal uses only the items the price list names (gas grills, push lawn mowers); other metal items are not confirmed.'"
+    },
+    {
+      "geoid": "2500937490",
+      "town": "Lynn",
+      "action": "verify_item",
+      "facility": "lynn_dropoff",
+      "items": [
+        "laptop"
+      ],
+      "why": "The city lists computer monitors, TVs and propane tanks for drop-off at the DPW, but not laptops or computers. Call the Lynn DPW before bringing a laptop.",
+      "evidence": "Lynn DPW accepts_quote (2026-27 DPW calendar): \"Computer monitors, TVs and propane tanks can be dropped off at 250 Commercial St.\". Laptops and computers are not named anywhere in the site quotes."
+    },
+    {
+      "geoid": "2500538225",
+      "town": "Mansfield",
+      "action": "verify_item",
+      "facility": "mansfield_dropoff",
+      "items": [
+        "laptop"
+      ],
+      "why": "The Mansfield Green's list names TVs and computer monitors but not laptops or computers. Ask the Mansfield DPW whether laptops are taken before you go.",
+      "evidence": "Mansfield Green accepts_quote: \"TVs and computer monitors (sticker purchase required)\". The official page (mansfieldma.com/252) was checked with WebFetch, and it names no laptops, computers or CPUs."
+    },
+    {
+      "geoid": "2502338540",
+      "town": "Marion",
+      "action": "verify_item",
+      "facility": "marion_dropoff",
+      "items": [
+        "laptop"
+      ],
+      "why": "The Transfer Station lists televisions and computer monitors as paid items but does not name laptops or computers. Check with the Marion DPW office before you bring one.",
+      "evidence": "Marion Transfer Station accepts_quote: \"Televisions and computer monitors - $50.00\". The official page (marionma.gov/835) was checked with WebFetch, and it names no laptops or computers."
+    },
+    {
+      "geoid": "2502141690",
+      "town": "Milton",
+      "action": "verify_item",
+      "facility": "milton_dropoff_2",
+      "items": [
+        "electronics"
+      ],
+      "why": "The mini recycle drop-off at the DPW takes only small electronics, not TVs or other large items. Bring a TV to Milton's Recycling Center, which opens the first Saturday of each month, or check with the DPW first.",
+      "evidence": "Mini Recycle Center accepts_quote (Milton research site 1): 'Small electronics and IT equipment! ... Please do not bring car batteries or any larger items'. The site's own schedule note says it takes small items only, and the laptop why says TVs go to the monthly Recycling Center."
+    },
+    {
+      "geoid": "2500345420",
+      "town": "New Marlborough",
+      "action": "verify_item",
+      "facility": "new_marlborough_dropoff",
+      "items": [
+        "light_bulbs|Fluorescent tube"
+      ],
+      "why": "The town page names CFL bulbs as the mercury items it collects but does not mention long fluorescent tubes. Ask the transfer station attendant before bringing tubes.",
+      "evidence": "The why text for this item says 'The page names CFLs only, not long tubes.' dropday_decisions says 'Fluorescent is set from the Mercury Containing Items page, which names CFL bulbs only.'"
+    },
+    {
+      "geoid": "2500750390",
+      "town": "Oak Bluffs",
+      "action": "verify_item",
+      "facility": "oak_bluffs_dropoff",
+      "items": [
+        "laptop"
+      ],
+      "why": "Oak Bluffs lists computers as not accepted at the Local Drop-Off, and the transfer station price list names only TVs. Call the Oak Bluffs Local Drop-Off before bringing a laptop or computer.",
+      "evidence": "Research accepts_quote: 'Unacceptable Materials: Batteries, Cell phones, Ceramics, Computers, ...'. The price list names only CRT/TV and Flat Screen TV. The why text itself says 'Computers are not taken in the LDO recycling. The transfer station price list shows TVs only.'"
+    },
+    {
+      "geoid": "2502746925",
+      "town": "Northbridge",
+      "action": "verify_item",
+      "facility": "northbridge_dropoff",
+      "items": [
+        "laptop"
+      ],
+      "why": "The Blackstone Valley Recycling Center fee list names monitors, printers and TVs but not laptops or computers. Call the Blackstone Valley Recycling Center before bringing a laptop.",
+      "evidence": "Blackstone accepts_quote fees: 'Computer Monitors / Printers - $30.00; Televisions ...'. No computers or laptops are listed. The why text says 'laptops are not listed.'"
+    },
+    {
+      "geoid": "2501546330",
+      "town": "Northampton",
+      "action": "verify_item",
+      "facility": "northampton_dropoff",
+      "items": [
+        "light_bulbs|Fluorescent tube"
+      ],
+      "why": "Locust Street takes only CFL bulbs. Fluorescent tubes go to the Glendale Road Gate 1 site, which opens only on the 1st and 3rd Saturdays of each month (7 to 11:45 am) and the 1st Monday of every other month. Check those dates with the city before you go.",
+      "evidence": "Locust Street fee sheet: 'CFL Bulbs - $2.00 (all other fluorescent bulbs must go to Glendale Road Transfer Station)'. Glendale Gate 1 hours: '1st and 3rd Saturdays of each month, 7:00 am - 11:45 am...'. The why text also says tubes go to Glendale Road Gate 1."
+    },
+    {
+      "geoid": "2502150250",
+      "town": "Norwood",
+      "action": "verify_item",
+      "facility": "norwood_dropoff",
+      "items": [
+        "light_bulbs|Fluorescent tube"
+      ],
+      "why": "Norwood's Winter Street facility lists only compact fluorescent bulbs (CFLs), not fluorescent tubes. Ask the Norwood DPW where to take tubes before you go.",
+      "evidence": "Winter Street accepts_quote: 'Mercury devices: thermostats, mercury switches, thermometers, button cell batteries; Compact Florescent Light Bulbs (CFLs).' No tubes are named. The why text says 'Compact fluorescent bulbs (CFLs) are collected at Winter Street on Saturdays.'"
+    },
+    {
+      "geoid": "2502146050",
+      "town": "Norfolk",
+      "action": "verify_item",
+      "facility": "norfolk_dropoff",
+      "items": [
+        "motor_oil"
+      ],
+      "why": "Norfolk's transfer station list includes waste oil, but the town's hazardous waste page lists motor oil only from April to September, on Wednesdays from 11:30 am to 6 pm, for a fee. Call the Norfolk Transfer Station to ask when you can bring used motor oil.",
+      "evidence": "Norfolk schedule_notes: 'Household hazardous waste (including motor oil, oil-based paint and Ni-cad, lithium and button batteries) is taken April 1 to September 30, Wednesdays only, 11:30 am to 6:00 pm, $50 half car / $75 full car.' The general accepted list also says 'Waste oil', so the sources conflict."
+    },
+    {
+      "geoid": "2502352630",
+      "town": "Pembroke",
+      "action": "verify_item",
+      "facility": "pembroke_dropoff",
+      "items": [
+        "yard_waste"
+      ],
+      "why": "Pembroke's leaf and grass compost area at the Recycling Center is open only from April 15 to December 15 each year, so it is closed for the season right now. Check with the town before bringing leaves or grass.",
+      "evidence": "accepts_quote (Pembroke fee list/town page): 'Compost area: leaf and grass clipping disposal April 15 to December 15.'; schedule_notes: 'Leaf and Grass Compost Area is open seasonally only, from April 15th to December 15th each year.'; the why text itself says 'Leaves and grass clippings only, April 15 to December 15.'"
+    },
+    {
+      "geoid": "2501554030",
+      "town": "Plainfield",
+      "action": "verify_item",
+      "facility": "plainfield_dropoff",
+      "items": [
+        "metal_appliances|Pipes, pots, tools, or other metal"
+      ],
+      "why": "Plainfield's transfer station takes scrap metal only part of the year, and the season isn't published. Ask the attendant or the town whether scrap metal is being taken before you go.",
+      "evidence": "accepts_quote (Hilltown Resource Management Cooperative page for Plainfield): 'Scrap Metal Yes/Free(seasonal)'; schedule_notes: 'Scrap metal and construction/demo are seasonal.'; why text: 'Scrap metal is free but seasonal; check with the attendant.'"
+    },
+    {
+      "geoid": "2501756130",
+      "town": "Reading",
+      "action": "verify_item",
+      "facility": "reading_dropoff",
+      "items": [
+        "light_bulbs|Fluorescent tube",
+        "light_bulbs|Compact fluorescent (CFL, the spiral kind)"
+      ],
+      "why": "Reading's FAQ says mercury items like fluorescent bulbs go to the DPW on weekdays, 8 am to 2:30 pm, and doesn't list Saturday. Call the Reading DPW to confirm when to bring them before you go.",
+      "evidence": "dropday_decisions: 'The FAQ says mercury items go to the DPW Garage 8 am. to 2:30 pm (Monday through Friday), while the electronics page gives 7:30 AM to 2:30 PM plus Saturday 9-12 ... fluorescent bulbs are listed without separate hours.' The site's weekly hours include Saturday 9-12, which no fluorescent-bulb source supports."
+    },
+    {
+      "geoid": "2502357600",
+      "town": "Rochester",
+      "action": "verify_item",
+      "facility": "rochester_dropoff_2",
+      "items": [
+        "yard_waste"
+      ],
+      "why": "The Marion Transfer Station takes grass clippings and leaves during its regular hours, Wednesdays and Saturdays from 8 am to 3 pm. It takes brush, tree limbs and branches only on the second Saturday of each month. Before you bring branches, call 508-748-3500 to confirm the next brush day. You need a Marion Transfer Station sticker.",
+      "evidence": "Marion accepts_quote (data/ma/towns.json, Rochester site 1): 'NEW - Starting July 11, 2026 (and every second Saturday of each month) DPW will be accepting residential: Brush Tree limbs Tree branches'. The planned why text itself says 'brush, tree limbs and branches only on the second Saturday of each month', yet the item 'Brush or leaves' is planned on the weekly Wed/Sat 8-3 hours."
+    },
+    {
+      "geoid": "2501762535",
+      "town": "Somerville",
+      "action": "verify_item",
+      "facility": "somerville_dropoff",
+      "items": [
+        "light_bulbs|Fluorescent tube",
+        "light_bulbs|Compact fluorescent (CFL, the spiral kind)",
+        "tires"
+      ],
+      "why": "The DPW Yard takes fluorescent bulbs and tires only at its household hazardous waste events (2nd Saturday of the month, April to November, 9 AM to 12 PM), not during regular weekday hours. This year's events are over, so check the next event date with Somerville DPW before you go.",
+      "evidence": "accepts_quote (Somerville DPW Yard): 'HHW events (2nd Saturday of each month, April - November): Latex paint; TVs; Tires; ... fluorescent bulbs'. The why text itself says bulbs are 'taken at the DPW Yard only during household hazardous waste events'. dropday_decisions: 'tires are tied to the events only'. Weekly hours are Mon-Fri only."
+    },
+    {
+      "geoid": "2502766105",
+      "town": "Spencer",
+      "action": "verify_item",
+      "facility": "spencer_dropoff",
+      "items": [
+        "laptop",
+        "electronics",
+        "yard_waste"
+      ],
+      "why": "Spencer Transfer Station takes electronics, laptops, grass and leaves only at set times that the town does not publish. Ask the Transfer Station attendant when these are taken before you go.",
+      "evidence": "accepts_quote: 'Transfer Station accepts electronics year-round during designated times. Grass & leaves accepted in designated compost area during designated times.' unverified: 'Specific \"designated times\" for electronics and yard waste are not printed.'"
+    },
+    {
+      "geoid": "2502768610",
+      "town": "Sutton",
+      "action": "verify_item",
+      "facility": "sutton_dropoff",
+      "items": [
+        "laptop"
+      ],
+      "why": "Sutton Transfer Station's permit list names TVs but not computers or laptops. Ask the Transfer Station attendant whether they take laptops before you go.",
+      "evidence": "Why text: 'Computers are not listed; ask the attendant.' dropday_decisions: 'Tires and computers are not on the special permit list ... computers are noted as ask the attendant'. accepts_quote special permits list TVs only."
+    },
+    {
+      "geoid": "2502768155",
+      "town": "Sturbridge",
+      "action": "verify_item",
+      "facility": "sturbridge_dropoff",
+      "items": [
+        "light_bulbs|Compact fluorescent (CFL, the spiral kind)"
+      ],
+      "why": "Sturbridge's price list only names fluorescent tubes 4 feet and longer; spiral CFL bulbs are not mentioned. Call Town Hall (508-347-2500) to ask before bringing CFLs.",
+      "evidence": "accepts_quote price list: 'Fluorescent Bulb: 4-ft + Cost per bulb if 10+ bulbs $2.00.' No CFL listed; household hazardous waste days (which may take them) are over for 2026."
+    },
+    {
+      "geoid": "2502372985",
+      "town": "Wareham",
+      "action": "verify_item",
+      "facility": "wareham_dropoff_3",
+      "items": [
+        "metal_appliances|Fridge, freezer, AC, or dehumidifier"
+      ],
+      "why": "The Wareham Recycling Center takes air conditioners and other Freon appliances for $20 and dehumidifiers for $10, but it does not take refrigerators. Call the town before bringing a fridge.",
+      "evidence": "Wareham Recycling Center accepts_quote: '$20.00 Air Conditioners, other Items containing Freon except refrigerators' and 'WHAT WE DON'T TAKE: ... Refrigerators'. The planned why text also says 'Refrigerators are NOT taken.'"
+    },
+    {
+      "geoid": "2502771620",
+      "town": "Uxbridge",
+      "action": "verify_item",
+      "facility": "uxbridge_dropoff_2",
+      "items": [
+        "laptop"
+      ],
+      "why": "Blackstone's recycling center charges for computer monitors, printers and TVs, but its list doesn't mention computers or laptops. Check with Uxbridge or Blackstone (508-883-1500) before bringing a laptop.",
+      "evidence": "Blackstone fee list in accepts_quote: 'Computer Monitors / Printers – $30.00; Televisions (32 inches or less) – $50.00'. Computers are not listed. The planned why text itself says 'Blackstone's recycling center takes monitors and TVs for a fee; the Veolia/NEDT center in Sutton takes computers'."
+    },
+    {
+      "geoid": "2500974595",
+      "town": "Wenham",
+      "action": "verify_item",
+      "facility": "wenham_dropoff",
+      "items": [
+        "metal_appliances|Fridge, freezer, AC, or dehumidifier",
+        "metal_appliances|Washer, dryer, stove, or dishwasher",
+        "metal_appliances|Pipes, pots, tools, or other metal",
+        "propane_tank|Grill tank (about 20 pounds)"
+      ],
+      "why": "Wenham's DPW Garage takes appliances, scrap metal and propane tanks only on the first Saturday of the month, and you need a fee receipt from Town Hall (138 Main Street) first. Check the date and get the receipt before you go.",
+      "evidence": "Schedule note and why text: 'Electronics and metals (including appliances, fridges, AC units and propane tanks) are taken only on the first Saturday of each month' and 'Only on the first Saturday of the month; get a receipt (fee) at Town Hall first.' But the weekly hours are Mon-Fri 8-2, which comes from the 'Large Hard Plastics & Textiles Hours' quote."
+    },
+    {
+      "geoid": "2500974595",
+      "town": "Wenham",
+      "action": "verify_item",
+      "facility": "wenham_dropoff",
+      "items": [
+        "light_bulbs|Fluorescent tube",
+        "light_bulbs|Compact fluorescent (CFL, the spiral kind)"
+      ],
+      "why": "Wenham takes fluorescent bulbs only at its yearly Hazardous Waste Day, and the 2026 event is over. Check with the Wenham DPW for the next date.",
+      "evidence": "Why text: 'Only at the annual Hazardous Waste Day at the DPW, $5 per bulb. The 2026 event is over.' The weekly Mon-Fri hours are for hard plastics and textiles."
+    },
+    {
+      "geoid": "2501773790",
+      "town": "Wayland",
+      "action": "verify_item",
+      "facility": "wayland_dropoff",
+      "items": [
+        "metal_appliances|Fridge, freezer, AC, or dehumidifier"
+      ],
+      "why": "Wayland takes fridges, freezers, ACs and dehumidifiers only on the first Saturday of the month, 8 am to 4 pm. Check the date with the transfer station before you go.",
+      "evidence": "Schedule note: 'Electronics, TVs, refrigerators, freezers, dehumidifiers and air conditioners are taken only on the first Saturday of each month, 8 am to 4 pm.' The why text says 'Only on the first Saturday of each month.' The decisions also say freon appliances are not in the weekly hours."
+    },
+    {
+      "geoid": "2501377890",
+      "town": "West Springfield",
+      "action": "verify_item",
+      "facility": "west_springfield_dropoff",
+      "items": [
+        "metal_appliances|Washer, dryer, stove, or dishwasher"
+      ],
+      "why": "The DPW Town Yard takes washers, dryers and stoves without a glass cooktop, but not dishwashers. Check with West Springfield DPW before you bring a dishwasher or a glass-top stove.",
+      "evidence": "accepts_quote: 'Scrap Metal (toasters, dryers, clothes washers, stoves WITHOUT glass cook top). Not accepted: Appliances; ... Dishwashers.' The why text also says 'Dishwashers are not taken there.'"
+    },
+    {
+      "geoid": "2502773090",
+      "town": "Warren",
+      "action": "verify_item",
+      "facility": "warren_dropoff",
+      "items": [
+        "laptop"
+      ],
+      "why": "The Warren transfer station price sheet lists old tube TVs and computer monitors but not laptops or computers. Ask the transfer station before you bring a laptop.",
+      "evidence": "accepts_quote lists only 'CRT's: (Televisions/Computer Monitors)'. The why text says 'The transfer station price sheet lists only CRT TVs and computer monitors.'"
+    },
+    {
+      "geoid": "2502773895",
+      "town": "Webster",
+      "action": "verify_item",
+      "facility": "webster_dropoff",
+      "items": [
+        "laptop"
+      ],
+      "why": "The Webster transfer station price list names TVs and computer monitors but not laptops or computers. Ask the transfer station before you bring a laptop.",
+      "evidence": "accepts_quote: 'TV's and Computer Monitors; ...', with no computers or laptops listed. The why text says 'The transfer station price list names only TVs and computer monitors.'"
+    },
+    {
+      "geoid": "2502775015",
+      "town": "Westborough",
+      "action": "verify_item",
+      "facility": "westborough_dropoff",
+      "items": [
+        "laptop"
+      ],
+      "why": "The Westborough transfer station lists a $50 charge for TVs and old tube monitors but does not mention laptops or computers. Ask the transfer station or the town before you bring a laptop.",
+      "evidence": "accepts_quote: 'Extra Charge Items: ... CRT / Television $50', with no computers or laptops named. The why text says only 'CRTs and TVs are $50 each.'"
+    },
+    {
+      "geoid": "2502782000",
+      "town": "Worcester",
+      "action": "verify_item",
+      "facility": "worcester_dropoff",
+      "items": [
+        "tires",
+        "metal_appliances|Fridge, freezer, AC, or dehumidifier",
+        "metal_appliances|Washer, dryer, stove, or dishwasher",
+        "metal_appliances|Pipes, pots, tools, or other metal",
+        "propane_tank|Grill tank (about 20 pounds)"
+      ],
+      "why": "Worcester takes these only as bulk waste, by appointment, from April to November or December, on Wednesdays and Saturdays. Book a bulk-waste appointment online or by calling 311 before you go.",
+      "evidence": "accepts_quote: 'Bulk Waste (by appointment, $5 each): Appliances & White Goods...'; item_hours note: 'Bulk waste drop-off ($5 each) by appointment only, April - November/December ... Wednesday ... Saturday'; the why texts themselves say 'by bulk-waste appointment, April - November/December'."
+    },
+    {
+      "geoid": "2501582175",
+      "town": "Worthington",
+      "action": "verify_item",
+      "facility": "worthington_dropoff",
+      "items": [
+        "tires",
+        "metal_appliances|Fridge, freezer, AC, or dehumidifier",
+        "metal_appliances|Washer, dryer, stove, or dishwasher"
+      ],
+      "why": "Worthington does not take tires or large appliances from November 1 to April 1. Check with the transfer station attendant before bringing them.",
+      "evidence": "schedule_notes: 'No large appliances and no tires Nov 1 - April 1 (check with attendant).'; dropday_decisions: 'the fee schedule's standing rule (none Nov 1 - April 1) is used.'; why texts repeat the Nov 1 - April 1 ban."
+    },
+    {
+      "geoid": "2501579915",
+      "town": "Williamsburg",
+      "action": "verify_item",
+      "facility": "williamsburg_dropoff",
+      "items": [
+        "light_bulbs|Fluorescent tube",
+        "light_bulbs|Compact fluorescent (CFL, the spiral kind)"
+      ],
+      "why": "Fluorescent bulbs are only taken from May 1 to October 15. Check with the Williamsburg transfer station attendant before bringing them.",
+      "evidence": "why text: 'HRMC says all member towns accept intact fluorescent bulbs for recycling between May 1st and October 15th'; dropday_decisions: 'Fluorescent bulbs are seasonal (May 1 to October 15) per HRMC'."
+    },
+    {
+      "geoid": "2500182525",
+      "town": "Yarmouth",
+      "action": "verify_item",
+      "facility": "yarmouth_dropoff",
+      "items": [
+        "laptop",
+        "electronics"
+      ],
+      "why": "Yarmouth's fee list names only old tube TVs and computer monitors. Ask at the Gate House whether laptops, flat-screen TVs and other electronics are taken.",
+      "evidence": "dropday_decisions: 'Electronics is marked true only because the fee list takes CRTs (televisions, computer monitors). No page says laptops or other e-waste are taken.'; unverified: 'whether laptops, flat-screen TVs ... are taken'; laptop why: 'Ask at the gate house about laptops and flat screens.'"
+    },
+    {
+      "geoid": "2502178972",
+      "town": "Weymouth",
+      "action": "verify_item",
+      "facility": "weymouth_dropoff",
+      "items": [
+        "laptop"
+      ],
+      "why": "The Weymouth DPW drop-off lists only TVs and computer monitors, not laptops or computers. Call the DPW before bringing a laptop.",
+      "evidence": "accepts_quote: 'can drop off televisions, computer monitors, propane tanks, fire extinguishers, OIL-BASED paint ...'; laptop why: 'other computers are not listed.'"
+    },
+    {
+      "geoid": "2502777010",
+      "town": "Westminster",
+      "action": "verify_item",
+      "facility": "westminster_dropoff",
+      "items": [
+        "laptop"
+      ],
+      "why": "The Westminster drop-off center lists only TVs and computer monitors as electronics, and those need a $20 permit from the DPW. Ask the DPW whether laptops are taken.",
+      "evidence": "accepts_quote special permit list: '$20.00 Television's & Computer Monitors' (no computers/laptops); dropday_decisions: 'Electronics is true only for TVs and computer monitors, which have a listed fee.'"
+    }
+  ]
+}

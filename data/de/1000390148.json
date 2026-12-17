@@ -1,0 +1,957 @@
+{
+  "region": "Brandywine area, New Castle County, DE",
+  "town": {
+    "name": "Brandywine area",
+    "county": "New Castle County, DE",
+    "geoid": "1000390148",
+    "area": true
+  },
+  "fallback_contact": "Check https://dswa.com/, call Delaware Solid Waste Authority Citizens' Response Line at 1-800-404-7080.",
+  "sources": {
+    "de_paintcare_states": {
+      "title": "PaintCare States",
+      "url": "https://www.paintcare.org/paintcare-states/",
+      "last_checked": "2026-12-15"
+    },
+    "de_dswa_hhw": {
+      "title": "DSWA Household Hazardous Waste",
+      "url": "https://dswa.com/programs/household-hazardous/",
+      "last_checked": "2026-12-15"
+    },
+    "de_dswa_recycling_centers": {
+      "title": "DSWA Recycling Centers",
+      "url": "https://dswa.com/recycling-centers/",
+      "last_checked": "2026-12-15"
+    },
+    "de_dswa_collection_stations": {
+      "title": "DSWA Collection Stations",
+      "url": "https://dswa.com/collection-stations/",
+      "last_checked": "2026-12-15"
+    },
+    "de_dswa_transfer_stations": {
+      "title": "DSWA Transfer Stations",
+      "url": "https://dswa.com/transfer-stations/",
+      "last_checked": "2026-12-15"
+    },
+    "de_dswa_landfills": {
+      "title": "DSWA Landfills",
+      "url": "https://dswa.com/landfills/",
+      "last_checked": "2026-12-15"
+    },
+    "de_dswa_electronics": {
+      "title": "DSWA Electronic Goods Recycling",
+      "url": "https://dswa.com/programs/electronic-goods/",
+      "last_checked": "2026-12-15"
+    },
+    "de_dswa_oil": {
+      "title": "DSWA Used Oil & Oil Filters",
+      "url": "https://dswa.com/programs/oil-oil-filters/",
+      "last_checked": "2026-12-15"
+    },
+    "de_dswa_batteries": {
+      "title": "DSWA Household Battery Recycling",
+      "url": "https://dswa.com/batteries/",
+      "last_checked": "2026-12-15"
+    },
+    "de_dswa_latex": {
+      "title": "DSWA Latex Paint Collection",
+      "url": "https://dswa.com/programs/latex-paint-collection/",
+      "last_checked": "2026-12-15"
+    },
+    "de_dswa_single_stream": {
+      "title": "DSWA Single-Stream Recycling",
+      "url": "https://dswa.com/programs/single-stream-recycling/",
+      "last_checked": "2026-12-15"
+    },
+    "de_dswa_faq": {
+      "title": "DSWA Frequently Asked Questions",
+      "url": "https://dswa.com/resources/frequently-asked-questions/",
+      "last_checked": "2026-12-15"
+    },
+    "de_dswa_holidays": {
+      "title": "DSWA Facility Holiday Schedule",
+      "url": "https://dswa.com/facility-holidays/",
+      "last_checked": "2026-12-15"
+    },
+    "de_dswa_events_2026": {
+      "title": "DSWA 2026 Collection Event Schedule",
+      "url": "https://dswa.com/collection-event-schedule/",
+      "last_checked": "2026-12-15"
+    },
+    "de_dnrec_hhw": {
+      "title": "DNREC Household Hazardous Waste",
+      "url": "https://dnrec.delaware.gov/waste-hazardous/management/household/",
+      "last_checked": "2026-12-15"
+    },
+    "de_dnrec_recycling": {
+      "title": "DNREC Delaware Recycles",
+      "url": "https://dnrec.delaware.gov/waste-hazardous/recycling/",
+      "last_checked": "2026-12-15"
+    },
+    "de_dnrec_yard_dropoff": {
+      "title": "DNREC Yard Waste Drop-off Sites",
+      "url": "https://dnrec.delaware.gov/waste-hazardous/yard-waste/drop-off-sites/",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "no 2027 schedule",
+      "detail": "DSWA's 2026 Saturday collection events ended November 14, 2026, and no 2027 event schedule or 2027 holiday list is posted yet. The weekly household hazardous waste days at the four recycling centers continue (DSWA lists dates through December 21, 2026).",
+      "source": "de_dswa_hhw"
+    },
+    {
+      "topic": "holiday closures",
+      "detail": "DSWA's holiday list covers 2026 only. All DSWA facilities close Christmas Day, December 25, 2026. 2027 holiday dates are not posted.",
+      "source": "de_dswa_holidays"
+    },
+    {
+      "topic": "Delaware residents only",
+      "detail": "DSWA facilities accept waste generated in Delaware only; recycling, electronics and household hazardous waste drop-off are free for Delaware residents. Trash and yard waste have fees.",
+      "source": "de_dswa_recycling_centers"
+    },
+    {
+      "topic": "yard waste ban",
+      "detail": "Yard waste is banned from Delaware landfills and may not go in your trash.",
+      "source": "de_dnrec_yard_dropoff"
+    },
+    {
+      "topic": "no paint program",
+      "detail": "PaintCare lists 12 states plus DC and Delaware is not one of them, so there are no PaintCare drop-off sites in Delaware.",
+      "source": "de_paintcare_states"
+    },
+    {
+      "topic": "not accepted at hazardous waste days",
+      "detail": "Ammunition, gunpowder, fireworks, smoke detectors and prescription drugs are not taken at DSWA household hazardous waste collection.",
+      "source": "de_dswa_hhw"
+    },
+    {
+      "topic": "blocked",
+      "detail": "curl to dswa.com got a Cloudflare 403 and dnrec.delaware.gov returned 'Request Rejected' on 2026-12-15, but both sites were read with a plain web fetch; the DSWA Facility Locator (dswa.com/locator/) loads by script and could not be read.",
+      "source": "de_paintcare_states"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Delaware's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "de_paintcare_states"
+    }
+  ],
+  "facilities": {
+    "de_drc": {
+      "name": "DSWA Delaware Recycling Center",
+      "address": "1101 Lambson Lane, New Castle, DE 19720",
+      "where": "New Castle County",
+      "regular_hours": {
+        "Mon": [
+          [
+            "08:30",
+            "15:30"
+          ]
+        ],
+        "Tue": [
+          [
+            "08:30",
+            "15:30"
+          ]
+        ],
+        "Wed": [
+          [
+            "08:30",
+            "15:30"
+          ]
+        ],
+        "Thu": [
+          [
+            "08:30",
+            "15:30"
+          ]
+        ],
+        "Fri": [
+          [
+            "08:30",
+            "15:30"
+          ]
+        ],
+        "Sat": [
+          [
+            "08:30",
+            "14:00"
+          ]
+        ]
+      },
+      "phone": "1-800-404-7080 (DSWA Citizens' Response Line)",
+      "sources": [
+        "de_dswa_recycling_centers",
+        "de_dswa_electronics",
+        "de_dswa_holidays"
+      ],
+      "schedule_notes": [
+        "Electronics: Mon-Fri 8:30am-3:30pm, Sat 8:30am-2pm.",
+        "Household hazardous waste only on Saturdays 8:30am-2pm (see the separate HHW record).",
+        "Latex paint only on the last Saturday of each month, 8:30am-2pm.",
+        "Paper shredding on the 1st Saturday of each month, 8:30am-2pm.",
+        "DSWA's posted holiday list covers 2026 only (Christmas Day, Friday December 25, 2026: all facilities closed). No 2027 holiday dates are posted yet; in 2026 all facilities closed on New Year's Day, Labor Day and Thanksgiving, so call 1-800-404-7080 before going on a holiday."
+      ],
+      "closures": [
+        "2026-12-25"
+      ],
+      "closures_checked": false,
+      "eligibility_known": true,
+      "eligibility": [
+        "Delaware residents; DSWA takes waste generated in Delaware only (no out-of-state material).",
+        "Recycling drop-off is free for Delaware residents."
+      ],
+      "prep": []
+    },
+    "de_drc_hhw": {
+      "name": "DSWA Delaware Recycling Center - household hazardous waste collection",
+      "address": "1101 Lambson Lane, New Castle, DE 19720",
+      "where": "New Castle County",
+      "regular_hours": {
+        "Sat": [
+          [
+            "08:30",
+            "14:00"
+          ]
+        ]
+      },
+      "phone": "1-800-404-7080 (DSWA Citizens' Response Line)",
+      "sources": [
+        "de_dswa_hhw",
+        "de_dswa_recycling_centers",
+        "de_dswa_holidays"
+      ],
+      "schedule_notes": [
+        "Household hazardous waste is taken here every Saturday 8:30am-2pm only.",
+        "DSWA's posted holiday list covers 2026 only (Christmas Day, Friday December 25, 2026: all facilities closed). No 2027 holiday dates are posted yet; in 2026 all facilities closed on New Year's Day, Labor Day and Thanksgiving, so call 1-800-404-7080 before going on a holiday."
+      ],
+      "closures": [
+        "2026-12-25"
+      ],
+      "closures_checked": false,
+      "eligibility_known": true,
+      "eligibility": [
+        "Delaware residents, free. Household waste only."
+      ],
+      "prep": [
+        "Bring products in original, sealed containers.",
+        "Do not mix products in one container.",
+        "Pack separately in absorbent material or triple bag to prevent leaks.",
+        "Not accepted: ammunition, gunpowder, fireworks, smoke detectors, prescription drugs, friable asbestos, unknown items over 1 gallon or 8 pounds."
+      ]
+    },
+    "de_cheswold": {
+      "name": "DSWA Cheswold Recycling Center and Collection Station",
+      "address": "54 Fork Branch Road, Dover, DE 19904",
+      "where": "Kent County (DSWA's Recycling Centers page gives the address as Cheswold, DE 19936)",
+      "regular_hours": {
+        "Mon": [
+          [
+            "08:30",
+            "15:30"
+          ]
+        ],
+        "Tue": [
+          [
+            "08:30",
+            "15:30"
+          ]
+        ],
+        "Wed": [
+          [
+            "08:30",
+            "15:30"
+          ]
+        ],
+        "Thu": [
+          [
+            "08:30",
+            "15:30"
+          ]
+        ],
+        "Fri": [
+          [
+            "08:30",
+            "15:30"
+          ]
+        ],
+        "Sat": [
+          [
+            "08:30",
+            "15:30"
+          ]
+        ]
+      },
+      "phone": "1-800-404-7080 (DSWA Citizens' Response Line)",
+      "sources": [
+        "de_dswa_recycling_centers",
+        "de_dswa_collection_stations",
+        "de_dswa_electronics",
+        "de_dnrec_yard_dropoff",
+        "de_dswa_holidays"
+      ],
+      "schedule_notes": [
+        "Takes yard waste (fee: $1 per bag, $7.50 loose pickup bed or trailer; credit cards only), household used oil and filters, household batteries, electronics and single-stream recycling.",
+        "Household hazardous waste only on Fridays 10am-2pm (see the separate HHW record).",
+        "Latex paint only on the last Friday of each month, 10am-2pm.",
+        "DSWA's posted holiday list covers 2026 only (Christmas Day, Friday December 25, 2026: all facilities closed). No 2027 holiday dates are posted yet; in 2026 all facilities closed on New Year's Day, Labor Day and Thanksgiving, so call 1-800-404-7080 before going on a holiday."
+      ],
+      "closures": [
+        "2026-12-25"
+      ],
+      "closures_checked": false,
+      "eligibility_known": true,
+      "eligibility": [
+        "Delaware residents; DSWA takes waste generated in Delaware only (no out-of-state material).",
+        "Recycling drop-off is free for Delaware residents."
+      ],
+      "prep": []
+    },
+    "de_newark": {
+      "name": "DSWA Newark Recycling Center",
+      "address": "470 Corporate Blvd., Newark, DE 19702",
+      "where": "New Castle County",
+      "regular_hours": {
+        "Mon": [
+          [
+            "08:30",
+            "15:30"
+          ]
+        ],
+        "Tue": [
+          [
+            "08:30",
+            "15:30"
+          ]
+        ],
+        "Wed": [
+          [
+            "08:30",
+            "15:30"
+          ]
+        ],
+        "Thu": [
+          [
+            "08:30",
+            "15:30"
+          ]
+        ],
+        "Fri": [
+          [
+            "08:30",
+            "15:30"
+          ]
+        ],
+        "Sat": [
+          [
+            "08:30",
+            "15:30"
+          ]
+        ]
+      },
+      "phone": "1-800-404-7080 (DSWA Citizens' Response Line)",
+      "sources": [
+        "de_dswa_recycling_centers",
+        "de_dswa_electronics",
+        "de_dswa_holidays"
+      ],
+      "schedule_notes": [
+        "Household hazardous waste only on Wednesdays 10am-2pm (see the separate HHW record).",
+        "Latex paint only on the last Wednesday of each month, 10am-2pm.",
+        "DSWA's posted holiday list covers 2026 only (Christmas Day, Friday December 25, 2026: all facilities closed). No 2027 holiday dates are posted yet; in 2026 all facilities closed on New Year's Day, Labor Day and Thanksgiving, so call 1-800-404-7080 before going on a holiday."
+      ],
+      "closures": [
+        "2026-12-25"
+      ],
+      "closures_checked": false,
+      "eligibility_known": true,
+      "eligibility": [
+        "Delaware residents; DSWA takes waste generated in Delaware only (no out-of-state material).",
+        "Recycling drop-off is free for Delaware residents."
+      ],
+      "prep": []
+    },
+    "de_newark_hhw": {
+      "name": "DSWA Newark Recycling Center - household hazardous waste collection",
+      "address": "470 Corporate Blvd., Newark, DE 19702",
+      "where": "New Castle County",
+      "regular_hours": {
+        "Wed": [
+          [
+            "10:00",
+            "14:00"
+          ]
+        ]
+      },
+      "phone": "1-800-404-7080 (DSWA Citizens' Response Line)",
+      "sources": [
+        "de_dswa_hhw",
+        "de_dswa_recycling_centers",
+        "de_dswa_holidays"
+      ],
+      "schedule_notes": [
+        "Household hazardous waste is taken here every Wednesday 10am-2pm only.",
+        "DSWA's posted holiday list covers 2026 only (Christmas Day, Friday December 25, 2026: all facilities closed). No 2027 holiday dates are posted yet; in 2026 all facilities closed on New Year's Day, Labor Day and Thanksgiving, so call 1-800-404-7080 before going on a holiday."
+      ],
+      "closures": [
+        "2026-12-25"
+      ],
+      "closures_checked": false,
+      "eligibility_known": true,
+      "eligibility": [
+        "Delaware residents, free. Household waste only."
+      ],
+      "prep": [
+        "Bring products in original, sealed containers.",
+        "Do not mix products in one container.",
+        "Pack separately in absorbent material or triple bag to prevent leaks.",
+        "Not accepted: ammunition, gunpowder, fireworks, smoke detectors, prescription drugs, friable asbestos, unknown items over 1 gallon or 8 pounds."
+      ]
+    },
+    "de_pinetree": {
+      "name": "DSWA Pine Tree Transfer Station",
+      "address": "276 Pine Tree Road, Townsend, DE 19734",
+      "where": "New Castle County",
+      "regular_hours": {
+        "Mon": [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ],
+        "Tue": [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ],
+        "Wed": [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ],
+        "Thu": [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ],
+        "Fri": [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ],
+        "Sat": [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ]
+      },
+      "phone": "1-800-404-7080 (DSWA Citizens' Response Line)",
+      "sources": [
+        "de_dswa_transfer_stations",
+        "de_dswa_holidays"
+      ],
+      "schedule_notes": [
+        "Takes separated yard waste, household used oil and filters, household batteries and single-stream recycling; trash and yard waste fees are by scale weight.",
+        "Electronics are not listed here.",
+        "DSWA's posted holiday list covers 2026 only (Christmas Day, Friday December 25, 2026: all facilities closed). No 2027 holiday dates are posted yet; in 2026 all facilities closed on New Year's Day, Labor Day and Thanksgiving, so call 1-800-404-7080 before going on a holiday."
+      ],
+      "closures": [
+        "2026-12-25"
+      ],
+      "closures_checked": false,
+      "eligibility_known": true,
+      "eligibility": [
+        "Delaware residents; DSWA takes waste generated in Delaware only (no out-of-state material).",
+        "Recycling drop-off is free for Delaware residents."
+      ],
+      "prep": []
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "facility",
+        "facility": "de_drc",
+        "why": "Closest for New Castle County: DSWA Delaware Recycling Center. DSWA takes computers, laptops, monitors and TVs free from Delaware residents at the Delaware Recycling Center (Mon-Fri 8:30am-3:30pm, Sat 8:30am-2pm). The Newark and Cheswold recycling centers and the Southern Recycling Center at Jones Crossroads also take them Mon-Sat 8:30am-3:30pm; they do not go in curbside recycling.",
+        "sources": [
+          "de_dswa_electronics",
+          "de_dswa_recycling_centers",
+          "de_dswa_single_stream"
+        ],
+        "alternatives": [
+          {
+            "type": "facility",
+            "facility": "de_newark",
+            "why": "Closest for New Castle County: DSWA Delaware Recycling Center. DSWA takes computers, laptops, monitors and TVs free from Delaware residents at the Delaware Recycling Center (Mon-Fri 8:30am-3:30pm, Sat 8:30am-2pm). The Newark and Cheswold recycling centers and the Southern Recycling Center at Jones Crossroads also take them Mon-Sat 8:30am-3:30pm; they do not go in curbside recycling.",
+            "sources": [
+              "de_dswa_electronics",
+              "de_dswa_recycling_centers",
+              "de_dswa_single_stream"
+            ]
+          }
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "facility",
+        "facility": "de_drc",
+        "why": "Closest for New Castle County: DSWA Delaware Recycling Center. DSWA takes computers, laptops, monitors and TVs free from Delaware residents at the Delaware Recycling Center (Mon-Fri 8:30am-3:30pm, Sat 8:30am-2pm). The Newark and Cheswold recycling centers and the Southern Recycling Center at Jones Crossroads also take them Mon-Sat 8:30am-3:30pm; they do not go in curbside recycling.",
+        "sources": [
+          "de_dswa_electronics",
+          "de_dswa_recycling_centers",
+          "de_dswa_single_stream"
+        ],
+        "alternatives": [
+          {
+            "type": "facility",
+            "facility": "de_newark",
+            "why": "Closest for New Castle County: DSWA Delaware Recycling Center. DSWA takes computers, laptops, monitors and TVs free from Delaware residents at the Delaware Recycling Center (Mon-Fri 8:30am-3:30pm, Sat 8:30am-2pm). The Newark and Cheswold recycling centers and the Southern Recycling Center at Jones Crossroads also take them Mon-Sat 8:30am-3:30pm; they do not go in curbside recycling.",
+            "sources": [
+              "de_dswa_electronics",
+              "de_dswa_recycling_centers",
+              "de_dswa_single_stream"
+            ]
+          }
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "Plastic bags are not accepted in Delaware curbside recycling. DNREC says to return them to the drop-off bins at stores; OneTrip can't pick a store for you. Call Delaware Solid Waste Authority Citizens' Response Line at 1-800-404-7080.",
+        "sources": [
+          "de_dswa_single_stream",
+          "de_dnrec_recycling"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "facility",
+          "facility": "de_drc_hhw",
+          "why": "Closest for New Castle County: DSWA Delaware Recycling Center - household hazardous waste collection. Oil-based paint is household hazardous waste. DSWA takes it free from Delaware residents at the Delaware Recycling Center every Saturday 8:30am-2pm. Other DSWA weekly household hazardous waste days: Newark Recycling Center Wednesdays 10am-2pm, Cheswold Collection Station Fridays 10am-2pm, Jones Crossroads Landfill (Georgetown) Mondays 10am-2pm. Free for Delaware residents. There is no PaintCare program in Delaware.",
+          "sources": [
+            "de_dswa_hhw",
+            "de_dnrec_hhw",
+            "de_paintcare_states"
+          ],
+          "alternatives": [
+            {
+              "type": "facility",
+              "facility": "de_newark_hhw",
+              "why": "Closest for New Castle County: DSWA Delaware Recycling Center - household hazardous waste collection. Oil-based paint is household hazardous waste. DSWA takes it free from Delaware residents at the Delaware Recycling Center every Saturday 8:30am-2pm. Other DSWA weekly household hazardous waste days: Newark Recycling Center Wednesdays 10am-2pm, Cheswold Collection Station Fridays 10am-2pm, Jones Crossroads Landfill (Georgetown) Mondays 10am-2pm. Free for Delaware residents. There is no PaintCare program in Delaware.",
+              "sources": [
+                "de_dswa_hhw",
+                "de_dnrec_hhw",
+                "de_paintcare_states"
+              ]
+            }
+          ]
+        },
+        "Latex or water-based": {
+          "type": "home",
+          "why": "No trip needed: DSWA says latex paint can go in the regular trash once it is solidified (mix in kitty litter or shredded newspaper). DSWA also takes liquid latex paint free one day a month: the last Saturday at the Delaware Recycling Center, last Wednesday at Newark, last Friday at Cheswold and last Monday at Jones Crossroads.",
+          "sources": [
+            "de_dswa_faq",
+            "de_dswa_latex",
+            "de_dnrec_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. Oil-based paint is household hazardous waste. DSWA takes it free from Delaware residents at the Delaware Recycling Center every Saturday 8:30am-2pm. Other DSWA weekly household hazardous waste days: Newark Recycling Center Wednesdays 10am-2pm, Cheswold Collection Station Fridays 10am-2pm, Jones Crossroads Landfill (Georgetown) Mondays 10am-2pm. Free for Delaware residents. There is no PaintCare program in Delaware. No trip needed: DSWA says latex paint can go in the regular trash once it is solidified (mix in kitty litter or shredded newspaper). DSWA also takes liquid latex paint free one day a month: the last Saturday at the Delaware Recycling Center, last Wednesday at Newark, last Friday at Cheswold and last Monday at Jones Crossroads. Call Delaware Solid Waste Authority Citizens' Response Line at 1-800-404-7080.",
+          "sources": [
+            "de_dswa_hhw",
+            "de_dnrec_hhw",
+            "de_paintcare_states",
+            "de_dswa_faq",
+            "de_dswa_latex"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "facility",
+          "facility": "de_pinetree",
+          "why": "Closest for New Castle County: DSWA Pine Tree Transfer Station. Batteries are not allowed in Delaware curbside recycling. DSWA collection stations, including Cheswold (Mon-Sat 8:30am-3:30pm), take household batteries such as AA, AAA, C, D and button cells; the other collection stations, the transfer stations and Jones Crossroads take them too.",
+          "sources": [
+            "de_dswa_single_stream",
+            "de_dswa_collection_stations",
+            "de_dswa_batteries"
+          ],
+          "alternatives": [
+            {
+              "type": "facility",
+              "facility": "de_cheswold",
+              "why": "Closest for New Castle County: DSWA Pine Tree Transfer Station. Batteries are not allowed in Delaware curbside recycling. DSWA collection stations, including Cheswold (Mon-Sat 8:30am-3:30pm), take household batteries such as AA, AAA, C, D and button cells; the other collection stations, the transfer stations and Jones Crossroads take them too.",
+              "sources": [
+                "de_dswa_single_stream",
+                "de_dswa_collection_stations",
+                "de_dswa_batteries"
+              ]
+            }
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "DSWA collection stations take household batteries including button cells, and DSWA works with Call2Recycle on rechargeable batteries, but no DSWA page says which sites take lithium or other rechargeable batteries. Call 1-800-404-7080 or use the Call2Recycle locator (call2recycle.org); never put them in curbside recycling. Call Delaware Solid Waste Authority Citizens' Response Line at 1-800-404-7080.",
+          "sources": [
+            "de_dswa_batteries",
+            "de_dswa_collection_stations",
+            "de_dnrec_hhw"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "facility",
+          "facility": "de_drc_hhw",
+          "why": "Closest for New Castle County: DSWA Delaware Recycling Center - household hazardous waste collection. DSWA takes car batteries at its household hazardous waste collection, at the Delaware Recycling Center every Saturday 8:30am-2pm. Other DSWA weekly household hazardous waste days: Newark Recycling Center Wednesdays 10am-2pm, Cheswold Collection Station Fridays 10am-2pm, Jones Crossroads Landfill (Georgetown) Mondays 10am-2pm. Free for Delaware residents. DNREC says you can also return them to the store that sells them.",
+          "sources": [
+            "de_dswa_hhw",
+            "de_dnrec_hhw"
+          ],
+          "alternatives": [
+            {
+              "type": "facility",
+              "facility": "de_newark_hhw",
+              "why": "Closest for New Castle County: DSWA Delaware Recycling Center - household hazardous waste collection. DSWA takes car batteries at its household hazardous waste collection, at the Delaware Recycling Center every Saturday 8:30am-2pm. Other DSWA weekly household hazardous waste days: Newark Recycling Center Wednesdays 10am-2pm, Cheswold Collection Station Fridays 10am-2pm, Jones Crossroads Landfill (Georgetown) Mondays 10am-2pm. Free for Delaware residents. DNREC says you can also return them to the store that sells them.",
+              "sources": [
+                "de_dswa_hhw",
+                "de_dnrec_hhw"
+              ]
+            }
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. Batteries are not allowed in Delaware curbside recycling. DSWA collection stations, including Cheswold (Mon-Sat 8:30am-3:30pm), take household batteries such as AA, AAA, C, D and button cells; the other collection stations, the transfer stations and Jones Crossroads take them too. DSWA collection stations take household batteries including button cells, and DSWA works with Call2Recycle on rechargeable batteries, but no DSWA page says which sites take lithium or other rechargeable batteries. Call 1-800-404-7080 or use the Call2Recycle locator (call2recycle.org); never put them in curbside recycling. DSWA takes car batteries at its household hazardous waste collection, at the Delaware Recycling Center every Saturday 8:30am-2pm. Other DSWA weekly household hazardous waste days: Newark Recycling Center Wednesdays 10am-2pm, Cheswold Collection Station Fridays 10am-2pm, Jones Crossroads Landfill (Georgetown) Mondays 10am-2pm. Free for Delaware residents. DNREC says you can also return them to the store that sells them. Call Delaware Solid Waste Authority Citizens' Response Line at 1-800-404-7080.",
+          "sources": [
+            "de_dswa_single_stream",
+            "de_dswa_collection_stations",
+            "de_dswa_batteries",
+            "de_dnrec_hhw",
+            "de_dswa_hhw"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "facility",
+        "facility": "de_pinetree",
+        "why": "Closest for New Castle County: DSWA Pine Tree Transfer Station. DSWA takes used motor oil and drained oil filters from households at its collection stations, including Cheswold (Mon-Sat 8:30am-3:30pm); bring it in a sealed container and do not mix it with other fluids. Other collection stations, the transfer stations and Jones Crossroads take it too; oil mixed with gas or other fluids goes to a household hazardous waste day.",
+        "sources": [
+          "de_dswa_collection_stations",
+          "de_dswa_oil",
+          "de_dnrec_hhw"
+        ],
+        "alternatives": [
+          {
+            "type": "facility",
+            "facility": "de_cheswold",
+            "why": "Closest for New Castle County: DSWA Pine Tree Transfer Station. DSWA takes used motor oil and drained oil filters from households at its collection stations, including Cheswold (Mon-Sat 8:30am-3:30pm); bring it in a sealed container and do not mix it with other fluids. Other collection stations, the transfer stations and Jones Crossroads take it too; oil mixed with gas or other fluids goes to a household hazardous waste day.",
+            "sources": [
+              "de_dswa_collection_stations",
+              "de_dswa_oil",
+              "de_dnrec_hhw"
+            ]
+          }
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "facility",
+        "facility": "de_drc_hhw",
+        "why": "Closest for New Castle County: DSWA Delaware Recycling Center - household hazardous waste collection. DSWA takes household chemicals like cleaners, pesticides and pool chemicals free at the Delaware Recycling Center every Saturday 8:30am-2pm. Other DSWA weekly household hazardous waste days: Newark Recycling Center Wednesdays 10am-2pm, Cheswold Collection Station Fridays 10am-2pm, Jones Crossroads Landfill (Georgetown) Mondays 10am-2pm. Free for Delaware residents.",
+        "sources": [
+          "de_dswa_hhw",
+          "de_dnrec_hhw"
+        ],
+        "alternatives": [
+          {
+            "type": "facility",
+            "facility": "de_newark_hhw",
+            "why": "Closest for New Castle County: DSWA Delaware Recycling Center - household hazardous waste collection. DSWA takes household chemicals like cleaners, pesticides and pool chemicals free at the Delaware Recycling Center every Saturday 8:30am-2pm. Other DSWA weekly household hazardous waste days: Newark Recycling Center Wednesdays 10am-2pm, Cheswold Collection Station Fridays 10am-2pm, Jones Crossroads Landfill (Georgetown) Mondays 10am-2pm. Free for Delaware residents.",
+            "sources": [
+              "de_dswa_hhw",
+              "de_dnrec_hhw"
+            ]
+          }
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip found no DSWA or DNREC page that says where clothes and fabric go. Call DSWA's Citizens' Response Line at 1-800-404-7080. Call Delaware Solid Waste Authority Citizens' Response Line at 1-800-404-7080.",
+        "sources": [
+          "de_paintcare_states"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "facility",
+        "facility": "de_pinetree",
+        "why": "Closest for New Castle County: DSWA Pine Tree Transfer Station. Yard waste is banned from Delaware landfills and from your trash. DSWA collection stations, including Cheswold (Mon-Sat 8:30am-3:30pm), take it for a fee ($1 per bag, credit cards only); Bridgeville, Ellendale, Long Neck, Omar and the Pine Tree, Milford and Rt. 5 transfer stations also take it, or ask your trash hauler.",
+        "sources": [
+          "de_dnrec_recycling",
+          "de_dnrec_yard_dropoff",
+          "de_dswa_collection_stations",
+          "de_dswa_transfer_stations"
+        ],
+        "alternatives": [
+          {
+            "type": "facility",
+            "facility": "de_cheswold",
+            "why": "Closest for New Castle County: DSWA Pine Tree Transfer Station. Yard waste is banned from Delaware landfills and from your trash. DSWA collection stations, including Cheswold (Mon-Sat 8:30am-3:30pm), take it for a fee ($1 per bag, credit cards only); Bridgeville, Ellendale, Long Neck, Omar and the Pine Tree, Milford and Rt. 5 transfer stations also take it, or ask your trash hauler.",
+            "sources": [
+              "de_dnrec_recycling",
+              "de_dnrec_yard_dropoff",
+              "de_dswa_collection_stations",
+              "de_dswa_transfer_stations"
+            ]
+          }
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "de_dnrec_recycling",
+          "de_dswa_single_stream"
+        ],
+        "why": "OneTrip couldn't confirm Brandywine area's curbside pickup for paper and cardboard. Call Delaware Solid Waste Authority Citizens' Response Line at 1-800-404-7080."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "home",
+          "why": "No trip needed: DSWA says containers with less than 1 inch of material left can go in your regular trash. Aerosol cans are not on DSWA's curbside recycling list.",
+          "sources": [
+            "de_dswa_hhw",
+            "de_dswa_single_stream"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "facility",
+          "facility": "de_drc_hhw",
+          "why": "Closest for New Castle County: DSWA Delaware Recycling Center - household hazardous waste collection. DSWA takes full aerosol cans, including spray paint, at the Delaware Recycling Center every Saturday 8:30am-2pm. Other DSWA weekly household hazardous waste days: Newark Recycling Center Wednesdays 10am-2pm, Cheswold Collection Station Fridays 10am-2pm, Jones Crossroads Landfill (Georgetown) Mondays 10am-2pm. Free for Delaware residents.",
+          "sources": [
+            "de_dswa_hhw",
+            "de_dnrec_hhw"
+          ],
+          "alternatives": [
+            {
+              "type": "facility",
+              "facility": "de_newark_hhw",
+              "why": "Closest for New Castle County: DSWA Delaware Recycling Center - household hazardous waste collection. DSWA takes full aerosol cans, including spray paint, at the Delaware Recycling Center every Saturday 8:30am-2pm. Other DSWA weekly household hazardous waste days: Newark Recycling Center Wednesdays 10am-2pm, Cheswold Collection Station Fridays 10am-2pm, Jones Crossroads Landfill (Georgetown) Mondays 10am-2pm. Free for Delaware residents.",
+              "sources": [
+                "de_dswa_hhw",
+                "de_dnrec_hhw"
+              ]
+            }
+          ]
+        },
+        "Something else, not empty": {
+          "type": "facility",
+          "facility": "de_drc_hhw",
+          "why": "Closest for New Castle County: DSWA Delaware Recycling Center - household hazardous waste collection. DSWA takes full aerosol cans at the Delaware Recycling Center every Saturday 8:30am-2pm. Other DSWA weekly household hazardous waste days: Newark Recycling Center Wednesdays 10am-2pm, Cheswold Collection Station Fridays 10am-2pm, Jones Crossroads Landfill (Georgetown) Mondays 10am-2pm. Free for Delaware residents.",
+          "sources": [
+            "de_dswa_hhw",
+            "de_dnrec_hhw"
+          ],
+          "alternatives": [
+            {
+              "type": "facility",
+              "facility": "de_newark_hhw",
+              "why": "Closest for New Castle County: DSWA Delaware Recycling Center - household hazardous waste collection. DSWA takes full aerosol cans at the Delaware Recycling Center every Saturday 8:30am-2pm. Other DSWA weekly household hazardous waste days: Newark Recycling Center Wednesdays 10am-2pm, Cheswold Collection Station Fridays 10am-2pm, Jones Crossroads Landfill (Georgetown) Mondays 10am-2pm. Free for Delaware residents.",
+              "sources": [
+                "de_dswa_hhw",
+                "de_dnrec_hhw"
+              ]
+            }
+          ]
+        },
+        "Not sure": {
+          "type": "facility",
+          "facility": "de_drc_hhw",
+          "why": "Closest for New Castle County: DSWA Delaware Recycling Center - household hazardous waste collection. DSWA takes full aerosol cans, including spray paint, at the Delaware Recycling Center every Saturday 8:30am-2pm. Other DSWA weekly household hazardous waste days: Newark Recycling Center Wednesdays 10am-2pm, Cheswold Collection Station Fridays 10am-2pm, Jones Crossroads Landfill (Georgetown) Mondays 10am-2pm. Free for Delaware residents.",
+          "sources": [
+            "de_dswa_hhw",
+            "de_dnrec_hhw"
+          ],
+          "alternatives": [
+            {
+              "type": "facility",
+              "facility": "de_newark_hhw",
+              "why": "Closest for New Castle County: DSWA Delaware Recycling Center - household hazardous waste collection. DSWA takes full aerosol cans, including spray paint, at the Delaware Recycling Center every Saturday 8:30am-2pm. Other DSWA weekly household hazardous waste days: Newark Recycling Center Wednesdays 10am-2pm, Cheswold Collection Station Fridays 10am-2pm, Jones Crossroads Landfill (Georgetown) Mondays 10am-2pm. Free for Delaware residents.",
+              "sources": [
+                "de_dswa_hhw",
+                "de_dnrec_hhw"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Brandywine area's policy for bottles and cans, so it won't guess. Call Delaware Solid Waste Authority Citizens' Response Line at 1-800-404-7080.",
+        "sources": [
+          "de_dnrec_recycling"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Brandywine area's policy for fluorescent tubes, so it won't guess. Call Delaware Solid Waste Authority Citizens' Response Line at 1-800-404-7080.",
+          "sources": [
+            "de_dnrec_recycling"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Brandywine area's policy for CFLs, so it won't guess. Call Delaware Solid Waste Authority Citizens' Response Line at 1-800-404-7080.",
+          "sources": [
+            "de_dnrec_recycling"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Brandywine area's policy for LED and older-style bulbs, so it won't guess. Call Delaware Solid Waste Authority Citizens' Response Line at 1-800-404-7080.",
+          "sources": [
+            "de_dnrec_recycling"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Delaware Solid Waste Authority Citizens' Response Line at 1-800-404-7080.",
+          "sources": [
+            "de_dnrec_recycling"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Brandywine area's policy for car tires, so it won't guess. Call Delaware Solid Waste Authority Citizens' Response Line at 1-800-404-7080.",
+        "sources": [
+          "de_dnrec_recycling"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Brandywine area's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Delaware Solid Waste Authority Citizens' Response Line at 1-800-404-7080.",
+          "sources": [
+            "de_dnrec_recycling"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Brandywine area's policy for large appliances, so it won't guess. Call Delaware Solid Waste Authority Citizens' Response Line at 1-800-404-7080.",
+          "sources": [
+            "de_dnrec_recycling"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Brandywine area's policy for scrap metal, so it won't guess. Call Delaware Solid Waste Authority Citizens' Response Line at 1-800-404-7080.",
+          "sources": [
+            "de_dnrec_recycling"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Delaware Solid Waste Authority Citizens' Response Line at 1-800-404-7080.",
+          "sources": [
+            "de_dnrec_recycling"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Brandywine area's policy for propane tanks, so it won't guess. Call Delaware Solid Waste Authority Citizens' Response Line at 1-800-404-7080.",
+          "sources": [
+            "de_dnrec_recycling"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Brandywine area sends these, so it won't guess. Never put one in the trash or recycling. Call Delaware Solid Waste Authority Citizens' Response Line at 1-800-404-7080.",
+          "sources": [
+            "de_paintcare_states"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Delaware Solid Waste Authority Citizens' Response Line at 1-800-404-7080.",
+          "sources": [
+            "de_dnrec_recycling"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "de_paintcare_states"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

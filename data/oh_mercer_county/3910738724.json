@@ -1,0 +1,445 @@
+{
+  "region": "Jefferson township, Mercer County, OH",
+  "town": {
+    "name": "Jefferson township",
+    "county": "Mercer County, OH",
+    "geoid": "3910738724",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.mercercountyoh.gov/county-services/solid-waste-management/, call Mercer Co. Sanitary Dept. / Solid Waste Management District at (419) 584-1982.",
+  "sources": {
+    "oh_mercer_dropoff": {
+      "title": "Mercer County Solid Waste: Drop off Locations",
+      "url": "https://www.mercercountyoh.gov/county-services/solid-waste-management/drop-off-locations/",
+      "last_checked": "2026-12-15"
+    },
+    "oh_mercer_events": {
+      "title": "Mercer County Solid Waste: Events",
+      "url": "https://www.mercercountyoh.gov/county-services/solid-waste-management/events/",
+      "last_checked": "2026-12-15"
+    },
+    "oh_mercer_recycling": {
+      "title": "Mercer County Solid Waste: Recycling (curbside 2-bag system)",
+      "url": "https://www.mercercountyoh.gov/county-services/solid-waste-management/recycling/",
+      "last_checked": "2026-12-15"
+    },
+    "oh_mercer_home": {
+      "title": "Mercer County Solid Waste Management (plan 2026-2040 ratified 02/10/2026)",
+      "url": "https://www.mercercountyoh.gov/county-services/solid-waste-management/",
+      "last_checked": "2026-12-15"
+    },
+    "oh_epa_hhw_guide": {
+      "title": "Ohio EPA: Handling Household Hazardous Waste",
+      "url": "https://dam.assets.ohio.gov/image/upload/epa.ohio.gov/Portals/41/p2/HouseholdHW.pdf",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No upcoming event dates",
+      "detail": "The only posted hazardous waste and steel drop-off day was Sept 12, 2026 at the Mercer County Fairgrounds ($1 per can of paint). The county calls it biennial and posts no later date.",
+      "source": "oh_mercer_events"
+    },
+    {
+      "topic": "Hours may be for recycling bins",
+      "detail": "County page shows Ohio Recycling 'Presorted 24/7' for recycling and weekday/Saturday hours for the business.",
+      "source": "oh_mercer_dropoff"
+    },
+    {
+      "topic": "Old state guide",
+      "detail": "Ohio EPA household guide used for state advice is dated April 2015.",
+      "source": "oh_epa_hhw_guide"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Mercer County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "oh_mercer_dropoff"
+    }
+  ],
+  "facilities": {
+    "ohio_recycling_chickasaw": {
+      "name": "Ohio Recycling",
+      "address": "7837 State Route 274, Chickasaw, OH 45826",
+      "where": "Chickasaw, listed by the county as a drop-off site",
+      "regular_hours": {
+        "Mon": [
+          [
+            "08:30",
+            "16:30"
+          ]
+        ],
+        "Tue": [
+          [
+            "08:30",
+            "16:30"
+          ]
+        ],
+        "Wed": [
+          [
+            "08:30",
+            "16:30"
+          ]
+        ],
+        "Thu": [
+          [
+            "08:30",
+            "16:30"
+          ]
+        ],
+        "Fri": [
+          [
+            "08:30",
+            "16:30"
+          ]
+        ],
+        "Sat": [
+          [
+            "08:00",
+            "11:30"
+          ]
+        ]
+      },
+      "phone": "(419) 925-4444",
+      "sources": [
+        "oh_mercer_dropoff"
+      ],
+      "schedule_notes": [
+        "County page lists Mon-Fri 8:30 a.m. to 4:30 p.m. and Sat 8:00 to 11:30 a.m.",
+        "Presorted recyclables can be left 24/7 per the county page."
+      ],
+      "closures": [],
+      "closures_checked": false,
+      "eligibility_known": false,
+      "eligibility": [
+        "Who may use this site isn't stated on the county's page."
+      ],
+      "prep": [
+        "County page lists this site for appliances, lead-acid batteries and computers. It does not list fees; call first."
+      ]
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "facility",
+        "facility": "ohio_recycling_chickasaw",
+        "why": "The county lists computers and computer equipment at Ohio Recycling in Chickasaw. It also lists Goodwill in Celina. The county page does not name TVs, so call before bringing one. Ohio EPA says to use recyclers or collection days for electronics.",
+        "sources": [
+          "oh_mercer_dropoff",
+          "oh_epa_hhw_guide"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "facility",
+        "facility": "ohio_recycling_chickasaw",
+        "why": "The county lists computers and computer equipment at Ohio Recycling in Chickasaw. It also lists Goodwill in Celina. The county page does not name TVs, so call before bringing one. Ohio EPA says to use recyclers or collection days for electronics.",
+        "sources": [
+          "oh_mercer_dropoff",
+          "oh_epa_hhw_guide"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The county curbside guide says to combine plastic bags into one bag in its second bag. The county also lists Franklin Township's Zuma Park drop-off (open 24/7, no street address given) as taking plastic bags. Call the county office to confirm where to take them. Call Mercer Co. Sanitary Dept. / Solid Waste Management District at (419) 584-1982.",
+        "sources": [
+          "oh_mercer_recycling",
+          "oh_mercer_dropoff"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "The county's hazardous waste day is held every other year; the last was Sept 12, 2026 and no later date is posted. Ohio EPA (2015) says to ask your district whether it takes paint. Call (419) 584-1982. Call Mercer Co. Sanitary Dept. / Solid Waste Management District at (419) 584-1982.",
+          "sources": [
+            "oh_mercer_events",
+            "oh_epa_hhw_guide"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "home",
+          "why": "No trip needed: ohio EPA says small amounts of leftover paint (under about a quarter can) can be dried out in the open can with the lid off, and bigger amounts mixed with kitty litter or sawdust and dried. Set the dried can out with your trash with the lid off. County curbside recycling does not take paint cans.",
+          "sources": [
+            "oh_epa_hhw_guide",
+            "oh_mercer_recycling"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. The county's hazardous waste day is held every other year; the last was Sept 12, 2026 and no later date is posted. Ohio EPA (2015) says to ask your district whether it takes paint. Call (419) 584-1982. No trip needed: ohio EPA says small amounts of leftover paint (under about a quarter can) can be dried out in the open can with the lid off, and bigger amounts mixed with kitty litter or sawdust and dried. Set the dried can out with your trash with the lid off. County curbside recycling does not take paint cans. Call Mercer Co. Sanitary Dept. / Solid Waste Management District at (419) 584-1982.",
+          "sources": [
+            "oh_mercer_events",
+            "oh_epa_hhw_guide",
+            "oh_mercer_recycling"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "home",
+          "why": "No trip needed: ohio EPA says single-use batteries can go in household trash if you cannot recycle them. Never burn or open them.",
+          "sources": [
+            "oh_epa_hhw_guide"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "Ohio EPA says rechargeable batteries (including lithium-ion) can be recycled through stores that join Call2Recycle. Use the locator at call2recycle.org. The county does not list a rechargeable-battery site. Call Mercer Co. Sanitary Dept. / Solid Waste Management District at (419) 584-1982.",
+          "sources": [
+            "oh_epa_hhw_guide"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "facility",
+          "facility": "ohio_recycling_chickasaw",
+          "why": "The county lists Ohio Recycling in Chickasaw for lead-acid batteries. It also lists Advanced Auto Parts, AutoZone, NAPA (Celina, Coldwater, Fort Recovery) and Tractor Supply. Ohio law bans landfilling many vehicle batteries, so they must be recycled.",
+          "sources": [
+            "oh_mercer_dropoff",
+            "oh_epa_hhw_guide"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. No trip needed: ohio EPA says single-use batteries can go in household trash if you cannot recycle them. Never burn or open them. Ohio EPA says rechargeable batteries (including lithium-ion) can be recycled through stores that join Call2Recycle. Use the locator at call2recycle.org. The county does not list a rechargeable-battery site. The county lists Ohio Recycling in Chickasaw for lead-acid batteries. It also lists Advanced Auto Parts, AutoZone, NAPA (Celina, Coldwater, Fort Recovery) and Tractor Supply. Ohio law bans landfilling many vehicle batteries, so they must be recycled. Call Mercer Co. Sanitary Dept. / Solid Waste Management District at (419) 584-1982.",
+          "sources": [
+            "oh_epa_hhw_guide",
+            "oh_mercer_dropoff"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "The county lists Advanced Auto Parts (Celina), AutoZone (Celina), Platinum Auto Group (Celina), Poly Works (Coldwater) and Tractor Supply (Celina) for oil. No hours are posted, so call the store first. Call Mercer Co. Sanitary Dept. / Solid Waste Management District at (419) 584-1982.",
+        "sources": [
+          "oh_mercer_dropoff"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "The county's hazardous waste day is held every other year; the last was Sept 12, 2026 at the fairgrounds and no later date is posted. Call (419) 584-1982 for the next one. Call Mercer Co. Sanitary Dept. / Solid Waste Management District at (419) 584-1982.",
+        "sources": [
+          "oh_mercer_events"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The county pages do not list textiles. Call the county solid waste office at (419) 584-1982. Call Mercer Co. Sanitary Dept. / Solid Waste Management District at (419) 584-1982.",
+        "sources": [
+          "oh_mercer_dropoff"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "The county lists Dues Nursery, 4380 Monroe Road, Celina, (419) 586-1290, for yard waste. No hours are posted, so call first. Call Mercer Co. Sanitary Dept. / Solid Waste Management District at (419) 584-1982.",
+        "sources": [
+          "oh_mercer_dropoff"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "oh_mercer_recycling",
+          "oh_mercer_dropoff"
+        ],
+        "why": "OneTrip couldn't confirm Jefferson township's curbside pickup for paper and cardboard. Call Mercer Co. Sanitary Dept. / Solid Waste Management District at (419) 584-1982."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The county pages do not mention aerosol cans. Call (419) 584-1982. Call Mercer Co. Sanitary Dept. / Solid Waste Management District at (419) 584-1982.",
+          "sources": [
+            "oh_mercer_dropoff"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "The county pages do not mention spray paint. Full cans are household hazardous waste; ask at (419) 584-1982 about the next collection day. Call Mercer Co. Sanitary Dept. / Solid Waste Management District at (419) 584-1982.",
+          "sources": [
+            "oh_mercer_events"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "The county pages do not mention other aerosols. Call (419) 584-1982. Call Mercer Co. Sanitary Dept. / Solid Waste Management District at (419) 584-1982.",
+          "sources": [
+            "oh_mercer_dropoff"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. The county pages do not mention spray paint. Full cans are household hazardous waste; ask at (419) 584-1982 about the next collection day. The county pages do not mention other aerosols. Call (419) 584-1982. Call Mercer Co. Sanitary Dept. / Solid Waste Management District at (419) 584-1982.",
+          "sources": [
+            "oh_mercer_events",
+            "oh_mercer_dropoff"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Jefferson township's policy for bottles and cans, so it won't guess. Call Mercer Co. Sanitary Dept. / Solid Waste Management District at (419) 584-1982.",
+        "sources": [
+          "oh_mercer_dropoff"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Jefferson township's policy for fluorescent tubes, so it won't guess. Call Mercer Co. Sanitary Dept. / Solid Waste Management District at (419) 584-1982.",
+          "sources": [
+            "oh_mercer_dropoff"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Jefferson township's policy for CFLs, so it won't guess. Call Mercer Co. Sanitary Dept. / Solid Waste Management District at (419) 584-1982.",
+          "sources": [
+            "oh_mercer_dropoff"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Jefferson township's policy for LED and older-style bulbs, so it won't guess. Call Mercer Co. Sanitary Dept. / Solid Waste Management District at (419) 584-1982.",
+          "sources": [
+            "oh_mercer_dropoff"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Mercer Co. Sanitary Dept. / Solid Waste Management District at (419) 584-1982.",
+          "sources": [
+            "oh_mercer_dropoff"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Jefferson township's policy for car tires, so it won't guess. Call Mercer Co. Sanitary Dept. / Solid Waste Management District at (419) 584-1982.",
+        "sources": [
+          "oh_mercer_dropoff"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Jefferson township's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Mercer Co. Sanitary Dept. / Solid Waste Management District at (419) 584-1982.",
+          "sources": [
+            "oh_mercer_dropoff"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Jefferson township's policy for large appliances, so it won't guess. Call Mercer Co. Sanitary Dept. / Solid Waste Management District at (419) 584-1982.",
+          "sources": [
+            "oh_mercer_dropoff"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Jefferson township's policy for scrap metal, so it won't guess. Call Mercer Co. Sanitary Dept. / Solid Waste Management District at (419) 584-1982.",
+          "sources": [
+            "oh_mercer_dropoff"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Mercer Co. Sanitary Dept. / Solid Waste Management District at (419) 584-1982.",
+          "sources": [
+            "oh_mercer_dropoff"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Jefferson township's policy for propane tanks, so it won't guess. Call Mercer Co. Sanitary Dept. / Solid Waste Management District at (419) 584-1982.",
+          "sources": [
+            "oh_mercer_dropoff"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Jefferson township sends these, so it won't guess. Never put one in the trash or recycling. Call Mercer Co. Sanitary Dept. / Solid Waste Management District at (419) 584-1982.",
+          "sources": [
+            "oh_mercer_dropoff"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Mercer Co. Sanitary Dept. / Solid Waste Management District at (419) 584-1982.",
+          "sources": [
+            "oh_mercer_dropoff"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "oh_mercer_dropoff"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

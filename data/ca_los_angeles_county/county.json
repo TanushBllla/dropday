@@ -1,0 +1,987 @@
+{
+ "_about": "Los Angeles County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Los Angeles County",
+ "state": "CA",
+ "sources": {
+  "ca_cleanla_hhw": {
+   "title": "CleanLA: Household Hazardous Waste (LA County Public Works)",
+   "url": "https://cleanla.lacounty.gov/hhw/",
+   "date": "page updated 2026-11-24"
+  },
+  "ca_cleanla_centers": {
+   "title": "CleanLA: HHW Collection Centers (permanent centers and S.A.F.E. Centers)",
+   "url": "https://cleanla.lacounty.gov/hhw/collection-centers/",
+   "date": "page updated 2026-11-19"
+  },
+  "ca_cleanla_dec_flyer": {
+   "title": "Countywide HHW and E-Waste Collection Program flyer, December 2026",
+   "url": "https://cleanla.lacounty.gov/wp-content/uploads/sites/15/2026/11/HHW-Dec-2026-3.pdf",
+   "date": "December 2026"
+  },
+  "ca_cleanla_products": {
+   "title": "HHW/E-Waste accepted products flyer (Too Toxic to Trash)",
+   "url": "https://cleanla.lacounty.gov/wp-content/uploads/sites/15/2025/07/HHW-EWaste_Products.pdf",
+   "date": "2025-07"
+  },
+  "ca_cleanla_events": {
+   "title": "CleanLA events calendar (iCal feed)",
+   "url": "https://cleanla.lacounty.gov/events/",
+   "date": "iCal feed read 2026-12-16"
+  },
+  "ca_cleanla_event_page": {
+   "title": "CleanLA event page: City of La Verne Free HHW and E-Waste Collection Event (same eligibility text on all county event pages)",
+   "url": "https://cleanla.lacounty.gov/event/city-of-la-verne-free-hhw-and-e-waste-collection-event-2/",
+   "date": "undated web page"
+  },
+  "ca_cleanla_edco_event": {
+   "title": "CleanLA: Permanent HHW/E-Waste Center, EDCO Environmental Collection Center",
+   "url": "https://cleanla.lacounty.gov/event/permanent-hhw-e-waste-center-edco-environmental-collection-center-57/",
+   "date": "undated web page"
+  },
+  "ca_cleanla_ewaste": {
+   "title": "CleanLA: Electronic Waste",
+   "url": "https://cleanla.lacounty.gov/hhw/electronic-waste/",
+   "date": "page updated 2025-03-19"
+  },
+  "ca_cleanla_batteries": {
+   "title": "CleanLA: Household Batteries",
+   "url": "https://cleanla.lacounty.gov/hhw/household-batteries/",
+   "date": "page updated 2026-04-28"
+  },
+  "ca_cleanla_paint": {
+   "title": "CleanLA: Paint Recycling",
+   "url": "https://cleanla.lacounty.gov/hhw/paint-recycling/",
+   "date": "page updated 2025-08-01"
+  },
+  "ca_cleanla_oil": {
+   "title": "CleanLA: Used Motor Oil Recycling",
+   "url": "https://cleanla.lacounty.gov/used-motor-oil-recyling/",
+   "date": "page updated 2026-11-23"
+  },
+  "ca_cleanla_trash": {
+   "title": "CleanLA: Trash Collection",
+   "url": "https://cleanla.lacounty.gov/trash-collection/",
+   "date": "page updated 2026-11-09"
+  },
+  "ca_cleanla_garden": {
+   "title": "CleanLA: Smart Gardening",
+   "url": "https://cleanla.lacounty.gov/smartgardening/",
+   "date": "page updated 2026-11-09"
+  },
+  "ca_paintcare": {
+   "title": "PaintCare: California paint recycling and drop-off locations",
+   "url": "https://www.paintcare.org/states/california/",
+   "date": "undated web page (mentions fee change effective 2027-05-01)"
+  },
+  "ca_lasan_safe": {
+   "title": "LA Sanitation & Environment: S.A.F.E. Centers (Household Hazardous Waste Disposal)",
+   "url": "https://sanitation.lacity.gov/services/safe-centers-household-hazardous-waste-disposal",
+   "date": "undated web page (copyright 2026)"
+  },
+  "ca_lasan_safe_washington": {
+   "title": "LA Sanitation & Environment facility page: Washington Blvd. S.A.F.E. Center",
+   "url": "https://sanitation.lacity.gov/facilities/east-la-washington-boulevard-safe-center",
+   "date": "undated web page (read 2026-12-16)"
+  },
+  "ca_lasan_safe_randall": {
+   "title": "LA Sanitation & Environment facility page: Randall Street S.A.F.E. Center",
+   "url": "https://sanitation.lacity.gov/facilities/east-valley-randall-street-safe-center",
+   "date": "undated web page (read 2026-12-16)"
+  },
+  "ca_lasan_safe_balboa": {
+   "title": "LA Sanitation & Environment facility page: Nicole Bernson (Balboa) S.A.F.E. Center",
+   "url": "https://sanitation.lacity.gov/facilities/north-valley-nicole-bernson-safe-center",
+   "date": "undated web page (read 2026-12-16)"
+  },
+  "ca_lasan_safe_hyperion": {
+   "title": "LA Sanitation & Environment facility page: Hyperion S.A.F.E. Center",
+   "url": "https://sanitation.lacity.gov/facilities/playa-del-rey-hyperion-safe-center",
+   "date": "undated web page (read 2026-12-16)"
+  },
+  "ca_lasan_safe_gaffey": {
+   "title": "LA Sanitation & Environment facility page: Gaffey Street S.A.F.E. Center",
+   "url": "https://sanitation.lacity.gov/facilities/harbor-gaffey-street-safe-center",
+   "date": "undated web page (read 2026-12-16)"
+  },
+  "ca_lasan_safe_glendale": {
+   "title": "LA Sanitation & Environment facility page: Los Angeles-Glendale S.A.F.E. Center",
+   "url": "https://sanitation.lacity.gov/facilities/central-la-los-angeles-glendale-safe-center",
+   "date": "undated web page (read 2026-12-16)"
+  },
+  "ca_lasan_safe_ucla": {
+   "title": "LA Sanitation & Environment facility page: S.A.F.E. Center at UCLA",
+   "url": "https://sanitation.lacity.gov/facilities/west-la-safe-center-ucla",
+   "date": "undated web page (read 2026-12-16)"
+  }
+ },
+ "facilities": {
+  "safe_washington": {
+   "name": "Washington Blvd. S.A.F.E. Center",
+   "address": "2649 E. Washington Blvd, Los Angeles, CA 90021",
+   "where": "City of Los Angeles S.A.F.E. Center (Solvents/Automotive/Flammables/Electronics)",
+   "phone": "(800) 98-TOXIC",
+   "sources": [
+    "ca_cleanla_centers",
+    "ca_cleanla_dec_flyer",
+    "ca_cleanla_hhw",
+    "ca_lasan_safe",
+    "ca_lasan_safe_washington"
+   ],
+   "regular_hours": {
+    "Sat": [
+     [
+      "09:00",
+      "15:00"
+     ]
+    ],
+    "Sun": [
+     [
+      "09:00",
+      "15:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Free. Open on the days shown, 9 a.m. to 3 p.m.",
+    "Closed Dec 25, 2026 through Jan 8, 2027; normal hours resume Saturday, Jan 9, 2027.",
+    "The City page says centers may close or change hours in bad weather. 2027 holiday closures are not posted yet."
+   ],
+   "closures": [
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02",
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-06",
+    "2027-01-07",
+    "2027-01-08"
+   ],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "Open to every Los Angeles County resident, not only City of Los Angeles residents. The county pages say so, and the City's own facility page says the center is open to City of Los Angeles residents and LA County residents.",
+    "You must give a valid street address; the centers cannot accept waste from people without one.",
+    "Households only. Business waste is not taken without a separate appointment program."
+   ],
+   "prep": [
+    "Limit is 15 gallons or 125 pounds per vehicle.",
+    "Keep items in their original containers if you can, and do not mix chemicals.",
+    "No appointment is listed for households. Staff unload your trunk, so stay in your car."
+   ]
+  },
+  "safe_randall": {
+   "name": "Randall Street S.A.F.E. Center",
+   "address": "11025 Randall St, Sun Valley, CA 91352",
+   "where": "City of Los Angeles S.A.F.E. Center",
+   "phone": "(800) 98-TOXIC",
+   "sources": [
+    "ca_cleanla_centers",
+    "ca_cleanla_dec_flyer",
+    "ca_cleanla_hhw",
+    "ca_lasan_safe",
+    "ca_lasan_safe_randall"
+   ],
+   "regular_hours": {
+    "Sat": [
+     [
+      "09:00",
+      "15:00"
+     ]
+    ],
+    "Sun": [
+     [
+      "09:00",
+      "15:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Free. Open on the days shown, 9 a.m. to 3 p.m.",
+    "Closed Dec 25, 2026 through Jan 8, 2027; normal hours resume Saturday, Jan 9, 2027.",
+    "The City page says centers may close or change hours in bad weather. 2027 holiday closures are not posted yet."
+   ],
+   "closures": [
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02",
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-06",
+    "2027-01-07",
+    "2027-01-08"
+   ],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "Open to every Los Angeles County resident, not only City of Los Angeles residents. The county pages say so, and the City's own facility page says the center is open to City of Los Angeles residents and LA County residents.",
+    "You must give a valid street address; the centers cannot accept waste from people without one.",
+    "Households only. Business waste is not taken without a separate appointment program."
+   ],
+   "prep": [
+    "Limit is 15 gallons or 125 pounds per vehicle.",
+    "Keep items in their original containers if you can, and do not mix chemicals.",
+    "No appointment is listed for households. Staff unload your trunk, so stay in your car."
+   ]
+  },
+  "safe_balboa": {
+   "name": "Nicole Bernson (Balboa) S.A.F.E. Center",
+   "address": "10241 N. Balboa Blvd, Northridge, CA 91325",
+   "where": "City of Los Angeles S.A.F.E. Center",
+   "phone": "(800) 98-TOXIC",
+   "sources": [
+    "ca_cleanla_centers",
+    "ca_cleanla_dec_flyer",
+    "ca_cleanla_hhw",
+    "ca_lasan_safe",
+    "ca_lasan_safe_balboa"
+   ],
+   "regular_hours": {
+    "Sat": [
+     [
+      "09:00",
+      "15:00"
+     ]
+    ],
+    "Sun": [
+     [
+      "09:00",
+      "15:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Free. Open on the days shown, 9 a.m. to 3 p.m.",
+    "Closed Dec 25, 2026 through Jan 8, 2027; normal hours resume Saturday, Jan 9, 2027.",
+    "The City page says centers may close or change hours in bad weather. 2027 holiday closures are not posted yet."
+   ],
+   "closures": [
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02",
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-06",
+    "2027-01-07",
+    "2027-01-08"
+   ],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "Open to every Los Angeles County resident, not only City of Los Angeles residents. The county pages say so, and the City's own facility page says the center is open to City of Los Angeles residents and LA County residents.",
+    "You must give a valid street address; the centers cannot accept waste from people without one.",
+    "Households only. Business waste is not taken without a separate appointment program."
+   ],
+   "prep": [
+    "Limit is 15 gallons or 125 pounds per vehicle.",
+    "Keep items in their original containers if you can, and do not mix chemicals.",
+    "No appointment is listed for households. Staff unload your trunk, so stay in your car."
+   ]
+  },
+  "safe_hyperion": {
+   "name": "Hyperion S.A.F.E. Center",
+   "address": "7660 W. Imperial Hwy, Gate B, Playa Del Rey, CA 90293",
+   "where": "City of Los Angeles S.A.F.E. Center, Hyperion Treatment Plant",
+   "phone": "(800) 98-TOXIC",
+   "sources": [
+    "ca_cleanla_centers",
+    "ca_cleanla_dec_flyer",
+    "ca_cleanla_hhw",
+    "ca_lasan_safe",
+    "ca_lasan_safe_hyperion"
+   ],
+   "regular_hours": {
+    "Sat": [
+     [
+      "09:00",
+      "15:00"
+     ]
+    ],
+    "Sun": [
+     [
+      "09:00",
+      "15:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Free. Open on the days shown, 9 a.m. to 3 p.m.",
+    "Closed Dec 25, 2026 through Jan 8, 2027; normal hours resume Saturday, Jan 9, 2027.",
+    "The City page says centers may close or change hours in bad weather. 2027 holiday closures are not posted yet."
+   ],
+   "closures": [
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02",
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-06",
+    "2027-01-07",
+    "2027-01-08"
+   ],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "Open to every Los Angeles County resident, not only City of Los Angeles residents. The county pages say so, and the City's own facility page says the center is open to City of Los Angeles residents and LA County residents.",
+    "You must give a valid street address; the centers cannot accept waste from people without one.",
+    "Households only. Business waste is not taken without a separate appointment program."
+   ],
+   "prep": [
+    "Limit is 15 gallons or 125 pounds per vehicle.",
+    "Keep items in their original containers if you can, and do not mix chemicals.",
+    "No appointment is listed for households. Staff unload your trunk, so stay in your car.",
+    "Security at the plant gate asks for a valid driver's license."
+   ]
+  },
+  "safe_gaffey": {
+   "name": "Gaffey Street S.A.F.E. Center",
+   "address": "1400 N. Gaffey St, San Pedro, CA 90731",
+   "where": "City of Los Angeles S.A.F.E. Center",
+   "phone": "(800) 98-TOXIC",
+   "sources": [
+    "ca_cleanla_centers",
+    "ca_cleanla_dec_flyer",
+    "ca_cleanla_hhw",
+    "ca_lasan_safe",
+    "ca_lasan_safe_gaffey"
+   ],
+   "regular_hours": {
+    "Sat": [
+     [
+      "09:00",
+      "15:00"
+     ]
+    ],
+    "Sun": [
+     [
+      "09:00",
+      "15:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Free. Open on the days shown, 9 a.m. to 3 p.m.",
+    "Closed Dec 25, 2026 through Jan 8, 2027; normal hours resume Saturday, Jan 9, 2027.",
+    "The City page says centers may close or change hours in bad weather. 2027 holiday closures are not posted yet."
+   ],
+   "closures": [
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02",
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-06",
+    "2027-01-07",
+    "2027-01-08"
+   ],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "Open to every Los Angeles County resident, not only City of Los Angeles residents. The county pages say so, and the City's own facility page says the center is open to City of Los Angeles residents and LA County residents.",
+    "You must give a valid street address; the centers cannot accept waste from people without one.",
+    "Households only. Business waste is not taken without a separate appointment program."
+   ],
+   "prep": [
+    "Limit is 15 gallons or 125 pounds per vehicle.",
+    "Keep items in their original containers if you can, and do not mix chemicals.",
+    "No appointment is listed for households. Staff unload your trunk, so stay in your car."
+   ]
+  },
+  "safe_glendale": {
+   "name": "Los Angeles-Glendale S.A.F.E. Center",
+   "address": "4600 Colorado Blvd, Los Angeles, CA 90039",
+   "where": "City of Los Angeles S.A.F.E. Center (Saturdays only)",
+   "phone": "(800) 98-TOXIC",
+   "sources": [
+    "ca_cleanla_centers",
+    "ca_cleanla_dec_flyer",
+    "ca_cleanla_hhw",
+    "ca_lasan_safe",
+    "ca_lasan_safe_glendale"
+   ],
+   "regular_hours": {
+    "Sat": [
+     [
+      "09:00",
+      "15:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Free. Open on the days shown, 9 a.m. to 3 p.m.",
+    "Closed Dec 25, 2026 through Jan 8, 2027; normal hours resume Saturday, Jan 9, 2027.",
+    "The City page says centers may close or change hours in bad weather. 2027 holiday closures are not posted yet."
+   ],
+   "closures": [
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02",
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-06",
+    "2027-01-07",
+    "2027-01-08"
+   ],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "Open to every Los Angeles County resident, not only City of Los Angeles residents. The county pages say so, and the City's own facility page says the center is open to City of Los Angeles residents and LA County residents.",
+    "You must give a valid street address; the centers cannot accept waste from people without one.",
+    "Households only. Business waste is not taken without a separate appointment program."
+   ],
+   "prep": [
+    "Limit is 15 gallons or 125 pounds per vehicle.",
+    "Keep items in their original containers if you can, and do not mix chemicals.",
+    "No appointment is listed for households. Staff unload your trunk, so stay in your car.",
+    "This center is inside a water reclamation plant: bring a state-issued photo ID for the security gate."
+   ]
+  },
+  "safe_ucla": {
+   "name": "S.A.F.E. Center at UCLA",
+   "address": "550 Charles E. Young Dr. West, Los Angeles, CA 90095",
+   "where": "City of Los Angeles S.A.F.E. Center on the UCLA campus",
+   "phone": "(800) 98-TOXIC",
+   "sources": [
+    "ca_cleanla_centers",
+    "ca_cleanla_dec_flyer",
+    "ca_cleanla_hhw",
+    "ca_lasan_safe",
+    "ca_lasan_safe_ucla"
+   ],
+   "regular_hours": {
+    "Fri": [
+     [
+      "09:00",
+      "15:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "09:00",
+      "15:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Free. Open on the days shown, 9 a.m. to 3 p.m.",
+    "Closed Dec 25, 2026 through Jan 8, 2027; normal hours resume Saturday, Jan 9, 2027.",
+    "Also open the first Sunday of each month, 9 a.m. to 3 p.m. (not shown in the weekly hours).",
+    "The City page says centers may close or change hours in bad weather. 2027 holiday closures are not posted yet.",
+    "The county page lists the UCLA winter closure as Dec 25, 2026 to Jan 3, 2027 and the City page as Dec 24 to Jan 3. The county flyer says all S.A.F.E. Centers are closed through Jan 8, 2027, so Jan 8 is treated as closed here.",
+    "First-Sunday dates after Jan 2027 are not posted; the City page listed 2026 Sundays only."
+   ],
+   "closures": [
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02",
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-06",
+    "2027-01-07",
+    "2027-01-08"
+   ],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "Open to every Los Angeles County resident, not only City of Los Angeles residents. The county pages say so, and the City's own facility page says the center is open to City of Los Angeles residents and LA County residents.",
+    "You must give a valid street address; the centers cannot accept waste from people without one.",
+    "Households only. Business waste is not taken without a separate appointment program."
+   ],
+   "prep": [
+    "Limit is 15 gallons or 125 pounds per vehicle.",
+    "Keep items in their original containers if you can, and do not mix chemicals.",
+    "No appointment is listed for households. Staff unload your trunk, so stay in your car."
+   ]
+  },
+  "avecc": {
+   "name": "Antelope Valley Environmental Collection Center (AVECC)",
+   "address": "1200 W. City Ranch Rd, Palmdale, CA 93551",
+   "where": "County permanent HHW/e-waste center",
+   "phone": "(888) 253-2652",
+   "sources": [
+    "ca_cleanla_centers",
+    "ca_cleanla_dec_flyer",
+    "ca_cleanla_events",
+    "ca_cleanla_hhw"
+   ],
+   "regular_hours": {},
+   "event_dates": {
+    "2026-12-19": [
+     [
+      "09:00",
+      "15:00"
+     ]
+    ],
+    "2027-01-16": [
+     [
+      "09:00",
+      "15:00"
+     ]
+    ],
+    "2027-02-06": [
+     [
+      "09:00",
+      "15:00"
+     ]
+    ],
+    "2027-02-20": [
+     [
+      "09:00",
+      "15:00"
+     ]
+    ],
+    "2027-03-06": [
+     [
+      "09:00",
+      "15:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Open the 1st and 3rd Saturday of each month, 9 a.m. to 3 p.m., or until it reaches capacity. Only dates on the county calendar are listed here; the Jan 2, 2027 Saturday is not on the calendar.",
+    "Free. Posted dates only; check CleanLA for changes."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Open to all Los Angeles County residents. No business waste.",
+    "The county page lists no appointment requirement for this center (its collection events say none is needed)."
+   ],
+   "prep": [
+    "Limit is 15 gallons or 125 pounds per trip."
+   ]
+  },
+  "edco": {
+   "name": "EDCO Environmental Collection Center (EDCO Recycling & Transfer Center)",
+   "address": "2755 California Ave, Signal Hill, CA 90755",
+   "where": "County permanent HHW/e-waste center",
+   "phone": "(888) 253-2652",
+   "sources": [
+    "ca_cleanla_centers",
+    "ca_cleanla_edco_event",
+    "ca_cleanla_events",
+    "ca_cleanla_dec_flyer"
+   ],
+   "regular_hours": {},
+   "event_dates": {
+    "2027-01-09": [
+     [
+      "09:00",
+      "14:00"
+     ]
+    ],
+    "2027-02-13": [
+     [
+      "09:00",
+      "14:00"
+     ]
+    ],
+    "2027-03-13": [
+     [
+      "09:00",
+      "14:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Open select Saturdays, 9 a.m. to 2 p.m., or until it reaches capacity. Only dates on the county calendar are listed here.",
+    "Free. Posted dates only; check CleanLA for changes.",
+    "The county event listing says its hours apply to the transfer station only; call (888) 253-2652 if unsure."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Open to all Los Angeles County residents. No business waste.",
+    "The county page lists no appointment requirement for this center (its collection events say none is needed)."
+   ],
+   "prep": [
+    "Limit is 15 gallons or 125 pounds per trip."
+   ]
+  },
+  "event_laverne": {
+   "name": "City of La Verne HHW and E-Waste Collection Event",
+   "address": "Brackett Field, W. McKinley Ave and Fairplex Dr, La Verne, CA 91750",
+   "where": "One-day collection event",
+   "phone": "(888) 253-2652",
+   "sources": [
+    "ca_cleanla_events",
+    "ca_cleanla_event_page",
+    "ca_cleanla_dec_flyer"
+   ],
+   "regular_hours": {},
+   "event_dates": {
+    "2026-12-19": [
+     [
+      "09:00",
+      "15:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Free. Posted dates only; check CleanLA for changes."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Open to all Los Angeles County residents. The county says no appointment is needed. No business waste."
+   ],
+   "prep": [
+    "Limit is 15 gallons or 125 pounds per trip."
+   ]
+  },
+  "event_south_whittier": {
+   "name": "Unincorporated South Whittier HHW and E-Waste Collection Event",
+   "address": "Liberty Community Plaza, 14181 Telegraph Rd, Whittier, CA 90604",
+   "where": "One-day collection event",
+   "phone": "(888) 253-2652",
+   "sources": [
+    "ca_cleanla_events",
+    "ca_cleanla_event_page",
+    "ca_cleanla_dec_flyer"
+   ],
+   "regular_hours": {},
+   "event_dates": {
+    "2026-12-19": [
+     [
+      "09:00",
+      "15:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Free. Posted dates only; check CleanLA for changes.",
+    "The December flyer calls this the City of Whittier event; the county calendar calls it the Unincorporated South Whittier event. Same place and time."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Open to all Los Angeles County residents. The county says no appointment is needed. No business waste."
+   ],
+   "prep": [
+    "Limit is 15 gallons or 125 pounds per trip."
+   ]
+  },
+  "event_hacienda_heights": {
+   "name": "Unincorporated Hacienda Heights HHW and E-Waste Collection Event",
+   "address": "Dibble Adult School, 1600 Pontenova Ave (enter from S. Stimson Ave), Hacienda Heights, CA 91745",
+   "where": "One-day collection event",
+   "phone": "(888) 253-2652",
+   "sources": [
+    "ca_cleanla_events",
+    "ca_cleanla_event_page"
+   ],
+   "regular_hours": {},
+   "event_dates": {
+    "2027-01-16": [
+     [
+      "09:00",
+      "15:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Free. Posted dates only; check CleanLA for changes."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Open to all Los Angeles County residents. The county says no appointment is needed. No business waste."
+   ],
+   "prep": [
+    "Limit is 15 gallons or 125 pounds per trip."
+   ]
+  },
+  "event_el_monte": {
+   "name": "City of El Monte HHW and E-Waste Collection Event",
+   "address": "San Gabriel Valley Airport, 4233 Santa Anita Ave, El Monte, CA 91731",
+   "where": "One-day collection event",
+   "phone": "(888) 253-2652",
+   "sources": [
+    "ca_cleanla_events",
+    "ca_cleanla_event_page"
+   ],
+   "regular_hours": {},
+   "event_dates": {
+    "2027-01-30": [
+     [
+      "09:00",
+      "15:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Free. Posted dates only; check CleanLA for changes."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Open to all Los Angeles County residents. The county says no appointment is needed. No business waste."
+   ],
+   "prep": [
+    "Limit is 15 gallons or 125 pounds per trip."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "facility",
+   "facility": "safe_washington",
+   "why": "The county says computers, TVs, cell phones and other e-waste can be dropped off free at S.A.F.E. Centers and county events. The county says never put HHW or e-waste in the household garbage. Washington Blvd. S.A.F.E. Center is open Saturday and Sunday. Other places that take it: the other S.A.F.E. Centers, the Antelope Valley center in Palmdale and the EDCO center in Signal Hill (both open only on posted Saturdays), and one-day county events listed on CleanLA.",
+   "sources": [
+    "ca_cleanla_products",
+    "ca_cleanla_centers",
+    "ca_cleanla_ewaste",
+    "ca_lasan_safe"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "The LA County pages we could read do not say where to take plastic bags. Check with your city or trash hauler, or the county at (888) 253-2652.",
+   "sources": [
+    "ca_cleanla_trash"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "The LA County pages we could read do not say where to take clothes or textiles. Call (888) 253-2652 or ask your city or trash hauler. The state recycling agency page was blocked to us.",
+   "sources": [
+    "ca_cleanla_trash"
+   ]
+  },
+  "yard_waste": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county promotes backyard composting. Green-waste pickup depends on your city or trash hauler, so check with them. County franchise and garbage-district areas have their own haulers.",
+   "sources": [
+    "ca_cleanla_garden",
+    "ca_cleanla_trash"
+   ]
+  },
+  "paint_oil": {
+   "route": "facility",
+   "facility": "safe_washington",
+   "why": "The county and City pages say unused paint can go to a county HHW event or permanent center, and PaintCare retail sites take paint for free at www.paintcare.org or (855) 724-6809. PaintCare takes house paint, stains, sealers and varnish. Washington Blvd. S.A.F.E. Center is the first listed site; stains and varnishes are on the accepted list. Other places that take it: the other S.A.F.E. Centers, the Antelope Valley center in Palmdale and the EDCO center in Signal Hill (both open only on posted Saturdays), and one-day county events listed on CleanLA.",
+   "sources": [
+    "ca_cleanla_paint",
+    "ca_cleanla_products",
+    "ca_paintcare",
+    "ca_lasan_safe"
+   ]
+  },
+  "paint_latex": {
+   "route": "facility",
+   "facility": "safe_washington",
+   "why": "The county says leftover paint can go to a county HHW event or permanent center, or to a free PaintCare retail drop-off (www.paintcare.org or (855) 724-6809). The official pages do not say that dried latex paint may go in the trash, so do not put liquid paint in it. Other places that take it: the other S.A.F.E. Centers, the Antelope Valley center in Palmdale and the EDCO center in Signal Hill (both open only on posted Saturdays), and one-day county events listed on CleanLA.",
+   "sources": [
+    "ca_cleanla_paint",
+    "ca_cleanla_products",
+    "ca_paintcare",
+    "ca_lasan_safe"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "facility",
+   "facility": "safe_washington",
+   "why": "The county accepts household batteries at S.A.F.E. Centers and county events, and the City of Los Angeles page lists alkaline AA, AAA, C and D batteries as accepted. Do not put batteries in household trash or recycling. Designated County Library branches also take small household batteries (check library hours). Tape the terminals if you can. Other places that take it: the other S.A.F.E. Centers, the Antelope Valley center in Palmdale and the EDCO center in Signal Hill (both open only on posted Saturdays), and one-day county events listed on CleanLA.",
+   "sources": [
+    "ca_cleanla_batteries",
+    "ca_cleanla_products",
+    "ca_lasan_safe"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "facility",
+   "facility": "safe_washington",
+   "why": "The county accepts household batteries at S.A.F.E. Centers and county events, and the City page lists lithium-ion, button and e-bike batteries as accepted. The county also points to electronics stores, phone providers and designated County Library branches for rechargeables. Libraries do not take vape pens, light bulbs, phones or e-waste. Do not put batteries in the trash. Other places that take it: the other S.A.F.E. Centers, the Antelope Valley center in Palmdale and the EDCO center in Signal Hill (both open only on posted Saturdays), and one-day county events listed on CleanLA.",
+   "sources": [
+    "ca_cleanla_batteries",
+    "ca_cleanla_products",
+    "ca_lasan_safe"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "facility",
+   "facility": "safe_washington",
+   "why": "The county flyer lists car batteries as accepted at S.A.F.E. Centers and county HHW events, and the City page lists car, motorcycle, RV and boat batteries. Other places that take it: the other S.A.F.E. Centers, the Antelope Valley center in Palmdale and the EDCO center in Signal Hill (both open only on posted Saturdays), and one-day county events listed on CleanLA.",
+   "sources": [
+    "ca_cleanla_products",
+    "ca_cleanla_centers",
+    "ca_lasan_safe"
+   ]
+  },
+  "motor_oil": {
+   "route": "facility",
+   "facility": "safe_washington",
+   "why": "The county flyer lists used motor oil and oil filters as accepted at S.A.F.E. Centers. The county also lists weekday used-oil sites (county maintenance yards in Altadena, Baldwin Park, Sun Valley, Palmdale, Santa Fe Springs and Canyon Country, up to 5 gallons per visit; see the county oil page for hours) and AutoZone, Kragen and O'Reilly stores. Other places that take it: the other S.A.F.E. Centers, the Antelope Valley center in Palmdale and the EDCO center in Signal Hill (both open only on posted Saturdays), and one-day county events listed on CleanLA.",
+   "sources": [
+    "ca_cleanla_oil",
+    "ca_cleanla_products",
+    "ca_lasan_safe"
+   ]
+  },
+  "household_chemicals": {
+   "route": "facility",
+   "facility": "safe_washington",
+   "why": "The county flyer lists cleaners, solvents, pesticides, antifreeze, pool chemicals and similar products as accepted. Limit 15 gallons or 125 pounds per vehicle. No business waste. Other places that take it: the other S.A.F.E. Centers, the Antelope Valley center in Palmdale and the EDCO center in Signal Hill (both open only on posted Saturdays), and one-day county events listed on CleanLA.",
+   "sources": [
+    "ca_cleanla_products",
+    "ca_cleanla_centers",
+    "ca_lasan_safe"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages we could read do not say how to handle empty aerosol cans. Check with your city or trash hauler before putting them in recycling.",
+   "sources": [
+    "ca_cleanla_products"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "facility",
+   "facility": "safe_washington",
+   "why": "The county flyer lists spray paints as accepted. Cans that still have product should not go in the trash. Other places that take it: the other S.A.F.E. Centers, the Antelope Valley center in Palmdale and the EDCO center in Signal Hill (both open only on posted Saturdays), and one-day county events listed on CleanLA.",
+   "sources": [
+    "ca_cleanla_products",
+    "ca_lasan_safe"
+   ]
+  },
+  "aerosol_other": {
+   "route": "facility",
+   "facility": "safe_washington",
+   "why": "The county flyer lists hair spray, bug spray, air fresheners and similar products as accepted when they are household hazardous waste. Other places that take it: the other S.A.F.E. Centers, the Antelope Valley center in Palmdale and the EDCO center in Signal Hill (both open only on posted Saturdays), and one-day county events listed on CleanLA.",
+   "sources": [
+    "ca_cleanla_products",
+    "ca_lasan_safe"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "verify",
+   "facility": null,
+   "why": "Curbside paper and cardboard rules depend on your city or trash hauler. The county pages we could read do not list them. Contact your hauler, or call (888) 253-2652 for unincorporated areas.",
+   "sources": [
+    "ca_cleanla_trash"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "State agency pages blocked",
+   "detail": "CalRecycle and DTSC (state environmental agency) returned 403 blocked, so no state-law facts (e-waste, battery, bag-ban, organics rules) were taken from them. Only county pages and the county flyer were used.",
+   "source": "https://calrecycle.ca.gov/"
+  },
+  {
+   "topic": "Washington Blvd. S.A.F.E. Center is City-run",
+   "detail": "S.A.F.E. Centers are run by the City of Los Angeles but the county program lists them for all county residents. You must give a valid street address.",
+   "source": "https://cleanla.lacounty.gov/hhw/collection-centers/"
+  },
+  {
+   "topic": "Holiday closure",
+   "detail": "All S.A.F.E. Centers are closed Dec 25, 2026 through Jan 8, 2027; they reopen Saturday, Jan 9, 2027.",
+   "source": "https://cleanla.lacounty.gov/hhw/collection-centers/"
+  },
+  {
+   "topic": "Limits",
+   "detail": "Up to 15 gallons or 125 pounds per vehicle. Tires, white goods, explosives, ammunition and business waste are not accepted.",
+   "source": "https://cleanla.lacounty.gov/wp-content/uploads/sites/15/2025/07/HHW-EWaste_Products.pdf"
+  },
+  {
+   "topic": "Permanent centers open only some Saturdays",
+   "detail": "Palmdale (AVECC) opens 1st and 3rd Saturdays; EDCO in Signal Hill opens select Saturdays. Only calendar dates through March 2027 are listed.",
+   "source": "https://cleanla.lacounty.gov/events/"
+  },
+  {
+   "topic": "Paint and retail programs",
+   "detail": "PaintCare takes paint at many retail stores; use www.paintcare.org to find one. OneTrip cannot pick a store.",
+   "source": "https://www.paintcare.org/states/california/"
+  },
+  {
+   "topic": "Solar panels",
+   "detail": "Solar panels are not accepted at county events or centers.",
+   "source": "https://cleanla.lacounty.gov/hhw/"
+  },
+  {
+   "topic": "Holiday closure dates differ",
+   "detail": "The county says all S.A.F.E. Centers close Dec 25, 2026 to Jan 8, 2027 (UCLA Dec 25 to Jan 3 on its own page). The City pages say Dec 24 to Jan 3. The longer county closure is used.",
+   "source": "https://sanitation.lacity.gov/facilities/west-la-safe-center-ucla"
+  },
+  {
+   "topic": "Photo ID at some centers",
+   "detail": "Glendale and Hyperion S.A.F.E. Centers are inside treatment plants and ask for photo ID at the gate.",
+   "source": "https://sanitation.lacity.gov/facilities/central-la-los-angeles-glendale-safe-center"
+  },
+  {
+   "topic": "Weekday used-oil sites",
+   "detail": "County maintenance yards take used motor oil and filters on weekdays (up to 5 gallons). Hours are on the county oil page; one site is by appointment part of the week.",
+   "source": "https://cleanla.lacounty.gov/used-motor-oil-recyling/"
+  }
+ ],
+ "contact": {
+  "name": "CleanLA (LA County Public Works Environmental Programs)",
+  "phone": "(888) 253-2652",
+  "url": "https://cleanla.lacounty.gov/"
+ },
+ "directory": {
+  "title": "CleanLA: Household Hazardous Waste events and collection centers",
+  "url": "https://cleanla.lacounty.gov/hhw/",
+  "agency": "LA County Public Works Environmental Programs Division"
+ },
+ "unverified": "CalRecycle and DTSC pages were blocked (403). Not checked: state e-waste, battery, plastic bag, textile and organics law; whether dried latex paint may go in the trash; empty aerosol rules; curbside paper rules per city. UCLA first-Sunday hours not put in weekly hours. County library battery sites have no posted hours here. Facilities in other counties' cities were not covered. Events before Dec 16, 2026 were left out. Rechecked 2026-12-16: CalRecycle and DTSC still return 403. Appointment rules for AVECC and EDCO are not stated on their own pages. The weekday used-oil yards were not added as facilities because their eligibility and holiday closures are not stated.",
+ "layer_only": true
+}

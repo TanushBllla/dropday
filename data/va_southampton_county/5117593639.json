@@ -1,0 +1,433 @@
+{
+  "region": "Franklin district, Southampton County, VA",
+  "town": {
+    "name": "Franklin district",
+    "county": "Southampton County, VA",
+    "geoid": "5117593639",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.southamptoncounty.org/departments/public_works/index.php, call Southampton County Public Works / County Administration at 757-653-3015.",
+  "sources": {
+    "va_sh_brochure": {
+      "title": "Southampton County Refuse Collection Sites brochure (hours, accepted items, HHW and e-waste dates)",
+      "url": "https://cms7files1.revize.com/southamptoncountyva/Solid%20Waste%20Brochure%20rev.%2004162026.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "va_sh_publicworks": {
+      "title": "Southampton County Public Works - Solid Waste Refuse",
+      "url": "https://www.southamptoncounty.org/departments/public_works/index.php",
+      "last_checked": "2026-12-15"
+    },
+    "va_sh_berlin": {
+      "title": "Notice of temporary closure: Berlin Refuse Site",
+      "url": "https://www.southamptoncounty.org/Berlin%20Refuse%20Site.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "va_sh_recycle_back": {
+      "title": "Southampton County recycling back page (recycling containers by site, accepted and not accepted items)",
+      "url": "https://www.southamptoncounty.org/Recycle%20Info%20Back%20Page_Updated%200416226.pdf",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "Resident ID",
+      "detail": "Refuse sites require a Southampton County or town decal, a license showing the county or a town, or a Temporary Pass (757-653-3015).",
+      "source": "va_sh_brochure"
+    },
+    {
+      "topic": "Berlin site closed",
+      "detail": "Berlin Refuse Site is closed for about two months starting around 2026-12-15. Unity is open Tue-Sun 7am-7pm meanwhile.",
+      "source": "va_sh_berlin"
+    },
+    {
+      "topic": "Holiday closures",
+      "detail": "All refuse sites close New Year's Day, Juneteenth, Independence Day, Easter, Thanksgiving and Christmas. Dates in closures are the calendar dates of those holidays; the county lists names only.",
+      "source": "va_sh_brochure"
+    },
+    {
+      "topic": "HHW and e-waste dates",
+      "detail": "Only four days a year (last Thursday of Jan, Apr, Jul, Oct, 9am-12pm). Exact 2027 dates are not posted, so OneTrip lists no event dates. Call 757-961-3882.",
+      "source": "va_sh_brochure"
+    },
+    {
+      "topic": "Blocked sites",
+      "detail": "spsa.com and deq.virginia.gov were not readable (403), so no state or SPSA pages were read.",
+      "source": "va_sh_publicworks"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Southampton County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "va_sh_brochure"
+    }
+  ],
+  "facilities": {
+    "refuse_sedley": {
+      "name": "Southampton County Refuse Site - Sedley",
+      "address": "17158 Johnsons Mill Rd, Sedley, VA 23878",
+      "where": "County refuse collection site, Sedley",
+      "regular_hours": {
+        "Tue": [
+          [
+            "07:00",
+            "19:00"
+          ]
+        ],
+        "Thu": [
+          [
+            "07:00",
+            "19:00"
+          ]
+        ],
+        "Sat": [
+          [
+            "07:00",
+            "19:00"
+          ]
+        ]
+      },
+      "phone": "757-653-3015",
+      "sources": [
+        "va_sh_brochure",
+        "va_sh_publicworks",
+        "va_sh_recycle_back"
+      ],
+      "schedule_notes": [
+        "Open Tue/Thu/Sat 7am-7pm per the county brochure.",
+        "Takes used motor oil.",
+        "Recycling bins here take: newspapers, paper, magazines, junk mail, phone books, aluminum cans, glass bottles and jars, plastic bottles and tubs (rinsed, no caps), steel cans, cardboard, cereal and food boxes. Not taken: pizza boxes, plastic bags, clothing, light bulbs, broken glass, paint cans, hazardous materials."
+      ],
+      "closures": [
+        "2026-12-25",
+        "2027-01-01",
+        "2027-03-28",
+        "2027-06-19",
+        "2027-07-04",
+        "2027-11-25",
+        "2027-12-25"
+      ],
+      "closures_checked": false,
+      "eligibility_known": true,
+      "eligibility": [
+        "You must live in Southampton County, including its six towns. Bring a county or town decal on your vehicle, or a driver's license showing Southampton County or a town. Otherwise get a Temporary Pass from the County Administrator's Office, 757-653-3015."
+      ],
+      "prep": [
+        "Bag loose trash so it cannot blow out of your vehicle.",
+        "Not accepted here: business waste, construction debris, auto parts and tires, flammables, hazardous materials, paint cans or chemical containers, dead animals, Freon appliances, and limbs over 6 feet long or 6 inches wide."
+      ]
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "The county brochure says household hazardous waste and e-waste are taken at the Franklin Transfer Station (757-961-3882) on the last Thursday of January, April, July and October, 9am-12pm. Exact 2027 dates are not posted, so call to confirm before going. The refuse sites list televisions as accepted with household trash. I could not read Virginia's own e-waste policies. Call Southampton County Public Works / County Administration at 757-653-3015.",
+        "sources": [
+          "va_sh_brochure"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "The county brochure says household hazardous waste and e-waste are taken at the Franklin Transfer Station (757-961-3882) on the last Thursday of January, April, July and October, 9am-12pm. Exact 2027 dates are not posted, so call to confirm before going. The refuse sites list televisions as accepted with household trash. I could not read Virginia's own e-waste policies. Call Southampton County Public Works / County Administration at 757-653-3015.",
+        "sources": [
+          "va_sh_brochure"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The county recycling page says plastic bags are NOT accepted in the recycling bins. Call 757-653-3015 to ask where to take them. Call Southampton County Public Works / County Administration at 757-653-3015.",
+        "sources": [
+          "va_sh_recycle_back"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "The county brochure says household hazardous waste and e-waste are taken at the Franklin Transfer Station (757-961-3882) on the last Thursday of January, April, July and October, 9am-12pm. Exact 2027 dates are not posted, so call to confirm before going. The refuse sites do not take paint cans or chemical containers. Call Southampton County Public Works / County Administration at 757-653-3015.",
+          "sources": [
+            "va_sh_brochure"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "The county brochure says household hazardous waste and e-waste are taken at the Franklin Transfer Station (757-961-3882) on the last Thursday of January, April, July and October, 9am-12pm. Exact 2027 dates are not posted, so call to confirm before going. The refuse sites do not take paint cans or chemical containers. No official page I could read says whether dried latex paint may go in the trash. Call Southampton County Public Works / County Administration at 757-653-3015.",
+          "sources": [
+            "va_sh_brochure"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. The county brochure says household hazardous waste and e-waste are taken at the Franklin Transfer Station (757-961-3882) on the last Thursday of January, April, July and October, 9am-12pm. Exact 2027 dates are not posted, so call to confirm before going. The refuse sites do not take paint cans or chemical containers. The county brochure says household hazardous waste and e-waste are taken at the Franklin Transfer Station (757-961-3882) on the last Thursday of January, April, July and October, 9am-12pm. Exact 2027 dates are not posted, so call to confirm before going. The refuse sites do not take paint cans or chemical containers. No official page I could read says whether dried latex paint may go in the trash. Call Southampton County Public Works / County Administration at 757-653-3015.",
+          "sources": [
+            "va_sh_brochure"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "The county brochure does not list this item. Call Southampton County at 757-653-3015 to ask. Call Southampton County Public Works / County Administration at 757-653-3015.",
+          "sources": [
+            "va_sh_brochure"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "The county brochure does not list this item. Call Southampton County at 757-653-3015 to ask. Call Southampton County Public Works / County Administration at 757-653-3015.",
+          "sources": [
+            "va_sh_brochure"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "The county brochure says auto parts are not accepted at the refuse sites and lists the Suffolk Regional Landfill for auto parts. It does not mention car batteries. Call 757-653-3015 or the landfill at 757-961-3683. Call Southampton County Public Works / County Administration at 757-653-3015.",
+          "sources": [
+            "va_sh_brochure"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. The county brochure does not list this item. Call Southampton County at 757-653-3015 to ask. The county brochure says auto parts are not accepted at the refuse sites and lists the Suffolk Regional Landfill for auto parts. It does not mention car batteries. Call 757-653-3015 or the landfill at 757-961-3683. Call Southampton County Public Works / County Administration at 757-653-3015.",
+          "sources": [
+            "va_sh_brochure"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "facility",
+        "facility": "refuse_sedley",
+        "why": "The county brochure marks used motor oil as accepted at the refuse sites marked (M). Sedley is first on the list. Others with oil include Flaggy Run, Southampton Meadows, Capron, Adams Grove, Newsoms, Boykins, Joyner's Bridge, Sebrell, Monroe, Courtland, Drewryville, Branchville, Ivor and Unity. Berlin is closed for construction from about December 15, 2026.",
+        "sources": [
+          "va_sh_brochure"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "The county brochure says household hazardous waste and e-waste are taken at the Franklin Transfer Station (757-961-3882) on the last Thursday of January, April, July and October, 9am-12pm. Exact 2027 dates are not posted, so call to confirm before going. The refuse sites do not take paint cans or chemical containers. Call Southampton County Public Works / County Administration at 757-653-3015.",
+        "sources": [
+          "va_sh_brochure"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The county recycling page says clothing is NOT accepted in the recycling bins. The brochure does not list a textile drop-off. Call 757-653-3015 to ask. Call Southampton County Public Works / County Administration at 757-653-3015.",
+        "sources": [
+          "va_sh_recycle_back",
+          "va_sh_brochure"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "The county brochure says limbs under 6 feet long and 6 inches wide are accepted at the refuse sites. It does not mention leaves or grass. Call 757-653-3015 to ask. Call Southampton County Public Works / County Administration at 757-653-3015.",
+        "sources": [
+          "va_sh_brochure"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "va_sh_recycle_back",
+          "va_sh_brochure"
+        ],
+        "why": "OneTrip couldn't confirm Franklin district's curbside pickup for paper and cardboard. Call Southampton County Public Works / County Administration at 757-653-3015."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The county brochure does not list this item. Call Southampton County at 757-653-3015 to ask. Call Southampton County Public Works / County Administration at 757-653-3015.",
+          "sources": [
+            "va_sh_brochure"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "The county brochure says household hazardous waste and e-waste are taken at the Franklin Transfer Station (757-961-3882) on the last Thursday of January, April, July and October, 9am-12pm. Exact 2027 dates are not posted, so call to confirm before going. The refuse sites do not take paint cans or chemical containers. Call Southampton County Public Works / County Administration at 757-653-3015.",
+          "sources": [
+            "va_sh_brochure"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "The county brochure says household hazardous waste and e-waste are taken at the Franklin Transfer Station (757-961-3882) on the last Thursday of January, April, July and October, 9am-12pm. Exact 2027 dates are not posted, so call to confirm before going. The refuse sites do not take paint cans or chemical containers. Call Southampton County Public Works / County Administration at 757-653-3015.",
+          "sources": [
+            "va_sh_brochure"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. The county brochure says household hazardous waste and e-waste are taken at the Franklin Transfer Station (757-961-3882) on the last Thursday of January, April, July and October, 9am-12pm. Exact 2027 dates are not posted, so call to confirm before going. The refuse sites do not take paint cans or chemical containers. Call Southampton County Public Works / County Administration at 757-653-3015.",
+          "sources": [
+            "va_sh_brochure"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Franklin district's policy for bottles and cans, so it won't guess. Call Southampton County Public Works / County Administration at 757-653-3015.",
+        "sources": [
+          "va_sh_publicworks"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Franklin district's policy for fluorescent tubes, so it won't guess. Call Southampton County Public Works / County Administration at 757-653-3015.",
+          "sources": [
+            "va_sh_publicworks"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Franklin district's policy for CFLs, so it won't guess. Call Southampton County Public Works / County Administration at 757-653-3015.",
+          "sources": [
+            "va_sh_publicworks"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Franklin district's policy for LED and older-style bulbs, so it won't guess. Call Southampton County Public Works / County Administration at 757-653-3015.",
+          "sources": [
+            "va_sh_publicworks"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Southampton County Public Works / County Administration at 757-653-3015.",
+          "sources": [
+            "va_sh_publicworks"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Franklin district's policy for car tires, so it won't guess. Call Southampton County Public Works / County Administration at 757-653-3015.",
+        "sources": [
+          "va_sh_publicworks"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Franklin district's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Southampton County Public Works / County Administration at 757-653-3015.",
+          "sources": [
+            "va_sh_publicworks"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Franklin district's policy for large appliances, so it won't guess. Call Southampton County Public Works / County Administration at 757-653-3015.",
+          "sources": [
+            "va_sh_publicworks"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Franklin district's policy for scrap metal, so it won't guess. Call Southampton County Public Works / County Administration at 757-653-3015.",
+          "sources": [
+            "va_sh_publicworks"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Southampton County Public Works / County Administration at 757-653-3015.",
+          "sources": [
+            "va_sh_publicworks"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Franklin district's policy for propane tanks, so it won't guess. Call Southampton County Public Works / County Administration at 757-653-3015.",
+          "sources": [
+            "va_sh_publicworks"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Franklin district sends these, so it won't guess. Never put one in the trash or recycling. Call Southampton County Public Works / County Administration at 757-653-3015.",
+          "sources": [
+            "va_sh_brochure"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Southampton County Public Works / County Administration at 757-653-3015.",
+          "sources": [
+            "va_sh_publicworks"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "va_sh_brochure"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

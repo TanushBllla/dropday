@@ -1,0 +1,506 @@
+{
+  "region": "Tyler district, Washington County, VA",
+  "town": {
+    "name": "Tyler district",
+    "county": "Washington County, VA",
+    "geoid": "5119196143",
+    "area": true
+  },
+  "fallback_contact": "Check https://washcova.gov/solid-waste, call Washington County Solid Waste at (276) 623-1044.",
+  "sources": {
+    "va_wash_sw": {
+      "title": "Washington County Solid Waste",
+      "url": "https://washcova.gov/solid-waste",
+      "last_checked": "2026-12-15"
+    },
+    "va_wash_stations": {
+      "title": "Solid waste convenience station locations and hours",
+      "url": "https://washcova.gov/solid-waste-transfer-stations",
+      "last_checked": "2026-12-15"
+    },
+    "va_wash_holiday": {
+      "title": "2026 holiday schedule",
+      "url": "https://washcova.gov/holiday-schedule",
+      "last_checked": "2026-12-15"
+    },
+    "va_wash_search": {
+      "title": "Washington County site search result: Household Hazardous Waste Collection Day 2026",
+      "url": "https://washcova.gov/search?q=hazardous",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No 2027 dates",
+      "detail": "The county holiday list covers 2026 only. No 2027 closure dates and no 2027 household hazardous waste date were found.",
+      "source": "va_wash_holiday"
+    },
+    {
+      "topic": "Recycling suspended",
+      "detail": "Recycling is suspended at all county convenience stations until further notice because of market conditions.",
+      "source": "va_wash_sw"
+    },
+    {
+      "topic": "Transfer station not for residents",
+      "detail": "The Bristol transfer station is limited to permitted haulers and contractors, so no item is routed there.",
+      "source": "va_wash_sw"
+    },
+    {
+      "topic": "Addresses lack ZIP",
+      "detail": "The county lists street and route only, with no town or ZIP for most stations.",
+      "source": "va_wash_stations"
+    },
+    {
+      "topic": "State site blocked",
+      "detail": "Virginia DEQ pages returned 403 to automated fetch, so state policies on electronics, batteries, paint and trash bans were not read.",
+      "source": "va_wash_sw"
+    },
+    {
+      "topic": "Past hazardous waste day",
+      "detail": "A Household Hazardous Waste Collection Day was held May 9, 2026 at MXI Environmental Services, Abingdon. Only the search snippet was read.",
+      "source": "va_wash_search"
+    },
+    {
+      "topic": "Hours conflict",
+      "detail": "The county says stations close Wednesdays, but the Abingdon Area station line lists Monday to Saturday. Wednesday is not listed as open here. Glade Spring Area station hours are not listed.",
+      "source": "va_wash_stations"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Washington County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "va_wash_sw"
+    }
+  ],
+  "facilities": {
+    "va_wash_benhams_mcs": {
+      "name": "Benhams Community Convenience Station",
+      "address": "20498 Haskell Station Road (State Route 658), Washington County, VA",
+      "where": "Manned convenience station, first on the county list",
+      "regular_hours": {
+        "Mon": [
+          [
+            "12:00",
+            "19:00"
+          ]
+        ],
+        "Tue": [
+          [
+            "09:00",
+            "18:00"
+          ]
+        ],
+        "Thu": [
+          [
+            "09:00",
+            "18:00"
+          ]
+        ],
+        "Fri": [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        "Sat": [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ]
+      },
+      "phone": "(276) 623-1044",
+      "sources": [
+        "va_wash_stations",
+        "va_wash_sw"
+      ],
+      "schedule_notes": [
+        "Closed Wednesday and Sunday.",
+        "Hours are the county's standard weekly schedule. Closed on major county holidays."
+      ],
+      "closures": [
+        "2026-12-24",
+        "2026-12-25"
+      ],
+      "closures_checked": true,
+      "eligibility_known": true,
+      "eligibility": [
+        "County convenience stations are for Washington County residents; the page does not state a proof-of-residency rule."
+      ],
+      "prep": [
+        "Used motor oil or cooking oil only in the oil tank; no gasoline tanks."
+      ]
+    },
+    "va_wash_abingdon_mcs": {
+      "name": "Abingdon Area (Old Landfill) Convenience Station",
+      "address": "27263 Porter Lane (off State Route 705, Watauga Road), Abingdon, VA",
+      "where": "Manned convenience station",
+      "regular_hours": {
+        "Mon": [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        "Tue": [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        "Thu": [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        "Fri": [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        "Sat": [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ]
+      },
+      "phone": "(276) 623-1044",
+      "sources": [
+        "va_wash_stations",
+        "va_wash_sw"
+      ],
+      "schedule_notes": [
+        "The station's own line says Monday to Saturday 8am-5pm, but the county says convenience stations are closed Wednesdays. Wednesday is left out until the county confirms; call (276) 623-1044.",
+        "Closed Sunday."
+      ],
+      "closures": [
+        "2026-12-24",
+        "2026-12-25"
+      ],
+      "closures_checked": true,
+      "eligibility_known": true,
+      "eligibility": [
+        "County convenience stations are for Washington County residents; the page does not state a proof-of-residency rule."
+      ],
+      "prep": [
+        "Brush no larger than 6 inches across and 4 feet long, no trash or metal mixed in.",
+        "Appliances with refrigerant need the refrigerant removed; $20 extraction fee here."
+      ]
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "The county page does not list computers, laptops or TVs at the convenience stations. Call Washington County Solid Waste at (276) 623-1044. The state rule could not be checked (state site blocked).",
+        "sources": [
+          "va_wash_sw"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "The county page does not list computers, laptops or TVs at the convenience stations. Call Washington County Solid Waste at (276) 623-1044. The state rule could not be checked (state site blocked).",
+        "sources": [
+          "va_wash_sw"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The county page does not mention plastic bags. Recycling is suspended at all county convenience stations. Call Washington County Solid Waste at (276) 623-1044.",
+        "sources": [
+          "va_wash_sw"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "The county page does not list paint. Call Washington County Solid Waste at (276) 623-1044. The county held a one-day hazardous waste event at MXI Environmental Services in Abingdon on May 9, 2026; no 2027 date was found.",
+          "sources": [
+            "va_wash_sw"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "The county page does not list paint. Call Washington County Solid Waste at (276) 623-1044. The state rule on dried latex paint could not be checked.",
+          "sources": [
+            "va_wash_sw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. The county page does not list paint. Call Washington County Solid Waste at (276) 623-1044. The county held a one-day hazardous waste event at MXI Environmental Services in Abingdon on May 9, 2026; no 2027 date was found. The county page does not list paint. Call Washington County Solid Waste at (276) 623-1044. The state rule on dried latex paint could not be checked. Call Washington County Solid Waste at (276) 623-1044.",
+          "sources": [
+            "va_wash_sw"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "The county page does not list batteries, and the state rule could not be checked. Call Washington County Solid Waste at (276) 623-1044.",
+          "sources": [
+            "va_wash_sw"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "The county page does not list rechargeable or lithium batteries. Call Washington County Solid Waste at (276) 623-1044. Do not put them in the trash until you have asked.",
+          "sources": [
+            "va_wash_sw"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "The county page does not list car batteries. Call Washington County Solid Waste at (276) 623-1044.",
+          "sources": [
+            "va_wash_sw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. The county page does not list batteries, and the state rule could not be checked. Call Washington County Solid Waste at (276) 623-1044. The county page does not list rechargeable or lithium batteries. Call Washington County Solid Waste at (276) 623-1044. Do not put them in the trash until you have asked. The county page does not list car batteries. Call Washington County Solid Waste at (276) 623-1044. Call Washington County Solid Waste at (276) 623-1044.",
+          "sources": [
+            "va_wash_sw"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "facility",
+        "facility": "va_wash_benhams_mcs",
+        "why": "The county page says each convenience station has a tank for used motor oil or cooking oil only. Benhams is listed first; every other station has the same tank. No gasoline tanks are accepted.",
+        "sources": [
+          "va_wash_sw"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "The county page does not list household chemicals. The county held a hazardous waste collection day at MXI Environmental Services in Abingdon on May 9, 2026; no later date was found. Call Washington County Solid Waste at (276) 623-1044.",
+        "sources": [
+          "va_wash_sw",
+          "va_wash_search"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The county page does not mention clothing or textiles. Call Washington County Solid Waste at (276) 623-1044.",
+        "sources": [
+          "va_wash_sw"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "facility",
+        "facility": "va_wash_abingdon_mcs",
+        "why": "Only the Abingdon Area convenience station takes clean brush and tree trimmings (no more than 6 inches across and 4 feet long), with no trash or metal mixed in. Other stations do not take brush.",
+        "sources": [
+          "va_wash_sw"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "va_wash_sw"
+        ],
+        "why": "OneTrip couldn't confirm Tyler district's curbside pickup for paper and cardboard. Call Washington County Solid Waste at (276) 623-1044."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The county page does not mention aerosol cans. Call Washington County Solid Waste at (276) 623-1044.",
+          "sources": [
+            "va_wash_sw"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "The county page does not mention spray paint. Call Washington County Solid Waste at (276) 623-1044. The May 9, 2026 hazardous waste day (MXI, Abingdon) is over.",
+          "sources": [
+            "va_wash_sw"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "The county page does not mention aerosol cans. Call Washington County Solid Waste at (276) 623-1044.",
+          "sources": [
+            "va_wash_sw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. The county page does not mention spray paint. Call Washington County Solid Waste at (276) 623-1044. The May 9, 2026 hazardous waste day (MXI, Abingdon) is over. The county page does not mention aerosol cans. Call Washington County Solid Waste at (276) 623-1044. Call Washington County Solid Waste at (276) 623-1044.",
+          "sources": [
+            "va_wash_sw"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Tyler district's policy for bottles and cans, so it won't guess. Call Washington County Solid Waste at (276) 623-1044.",
+        "sources": [
+          "va_wash_stations"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Tyler district's policy for fluorescent tubes, so it won't guess. Call Washington County Solid Waste at (276) 623-1044.",
+          "sources": [
+            "va_wash_stations"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Tyler district's policy for CFLs, so it won't guess. Call Washington County Solid Waste at (276) 623-1044.",
+          "sources": [
+            "va_wash_stations"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Tyler district's policy for LED and older-style bulbs, so it won't guess. Call Washington County Solid Waste at (276) 623-1044.",
+          "sources": [
+            "va_wash_stations"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Washington County Solid Waste at (276) 623-1044.",
+          "sources": [
+            "va_wash_stations"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Tyler district's policy for car tires, so it won't guess. Call Washington County Solid Waste at (276) 623-1044.",
+        "sources": [
+          "va_wash_stations"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Tyler district's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Washington County Solid Waste at (276) 623-1044.",
+          "sources": [
+            "va_wash_stations"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Tyler district's policy for large appliances, so it won't guess. Call Washington County Solid Waste at (276) 623-1044.",
+          "sources": [
+            "va_wash_stations"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Tyler district's policy for scrap metal, so it won't guess. Call Washington County Solid Waste at (276) 623-1044.",
+          "sources": [
+            "va_wash_stations"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Washington County Solid Waste at (276) 623-1044.",
+          "sources": [
+            "va_wash_stations"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Tyler district's policy for propane tanks, so it won't guess. Call Washington County Solid Waste at (276) 623-1044.",
+          "sources": [
+            "va_wash_stations"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Tyler district sends these, so it won't guess. Never put one in the trash or recycling. Call Washington County Solid Waste at (276) 623-1044.",
+          "sources": [
+            "va_wash_sw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Washington County Solid Waste at (276) 623-1044.",
+          "sources": [
+            "va_wash_stations"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "va_wash_sw"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

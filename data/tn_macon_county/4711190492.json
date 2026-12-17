@@ -1,0 +1,447 @@
+{
+  "region": "District 3 area, Macon County, TN",
+  "town": {
+    "name": "District 3 area",
+    "county": "Macon County, TN",
+    "geoid": "4711190492",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.maconcountytn.gov/visitors/departments/solid_waste_management.php, call Macon County Solid Waste at 615-699-3707.",
+  "sources": {
+    "tn_macon_sw_page": {
+      "title": "Macon County Solid Waste Management",
+      "url": "https://www.maconcountytn.gov/visitors/departments/solid_waste_management.php",
+      "last_checked": "2026-12-15"
+    },
+    "tn_macon_sw_hours": {
+      "title": "Macon County Solid Waste hours and procedures (July 2025 revised)",
+      "url": "https://cms2.revize.com/revize/maconcountytn/Documents/Visitors/Solid%20Waste%20Hours%20%20Procedures%20July%202025%20Revised.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "tn_tdec_bopae": {
+      "title": "TDEC Household Batteries, Oil, Paint, Antifreeze, and Electronics (BOPAE) in Tennessee",
+      "url": "https://www.tn.gov/environment/program-areas/solid-waste/materials-management/bopae.html",
+      "last_checked": "2026-12-15"
+    },
+    "tn_tdec_hhw": {
+      "title": "TDEC Tennessee Household Hazardous Waste Program (HHW)",
+      "url": "https://www.tn.gov/environment/program-areas/solid-waste/materials-management/hhw-program.html",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No 2027 household hazardous waste date",
+      "detail": "The state HHW page lists no Macon County event and no 2027 schedule. The 2026 schedule is in a PDF that could not be opened. State mobile events take household chemicals, aerosols, antifreeze and fluorescent bulbs, but not paint, electronics or alkaline batteries. Check again in early 2027.",
+      "source": "tn_tdec_hhw"
+    },
+    {
+      "topic": "Recycling bin sites not listed",
+      "detail": "The county says it has seven public red recycling-bin sites open 24 hours a day, but no addresses are posted.",
+      "source": "tn_macon_sw_hours"
+    },
+    {
+      "topic": "Residents only, cash or check",
+      "detail": "The Transfer Station takes Macon County residents and businesses only. It takes cash or a local-bank check, not cards.",
+      "source": "tn_macon_sw_hours"
+    },
+    {
+      "topic": "Holiday closure dates not posted",
+      "detail": "The hours sheet says closed holidays but gives no dates.",
+      "source": "tn_macon_sw_hours"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Macon County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "tn_macon_sw_page"
+    }
+  ],
+  "facilities": {
+    "tn_macon_transfer_station": {
+      "name": "Macon County Transfer Station (Solid Waste)",
+      "address": "1319 Heady Ridge Road, Red Boiling Springs, TN 37150",
+      "where": "On Heady Ridge Road, about one mile from the Macon Bank & Trust office in Red Boiling Springs. Weigh in at the scale, then unload.",
+      "regular_hours": {
+        "Mon": [
+          [
+            "08:00",
+            "15:00"
+          ]
+        ],
+        "Tue": [
+          [
+            "09:00",
+            "16:30"
+          ]
+        ],
+        "Wed": [
+          [
+            "08:00",
+            "15:00"
+          ]
+        ],
+        "Thu": [
+          [
+            "09:00",
+            "16:30"
+          ]
+        ],
+        "Fri": [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ]
+      },
+      "phone": "615-699-3707",
+      "sources": [
+        "tn_macon_sw_page",
+        "tn_macon_sw_hours"
+      ],
+      "schedule_notes": [
+        "Also open the 2nd Saturday of each month, 8:00 am to 12:00 noon.",
+        "Closed holidays; the county does not list the dates.",
+        "The county site lists only this one staffed site. It also has seven unstaffed red recycling-bin sites, with no addresses posted."
+      ],
+      "closures": [
+        "2026-12-25",
+        "2027-01-01"
+      ],
+      "closures_checked": false,
+      "eligibility_known": true,
+      "eligibility": [
+        "Macon County residents and businesses only. No other areas."
+      ],
+      "prep": [
+        "Pay by cash or check on a local bank. No debit or credit cards.",
+        "Fees: trash $100 per ton, minimum $7. Mattresses $20 each. Tires $135 per ton.",
+        "Bag household trash. Sort electronics, appliances, metal and tires apart from furniture and building materials.",
+        "Tell the attendant before unloading if you have paint, antifreeze, fluorescent bulbs, car batteries or rechargeable batteries.",
+        "Cover your load."
+      ]
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "facility",
+        "facility": "tn_macon_transfer_station",
+        "why": "The county asks you to sort electronics apart from other waste at the Transfer Station. Fees are charged by weight, and the county does not list a separate electronics fee. Call 615-699-3707 to confirm before you haul a large load.",
+        "sources": [
+          "tn_macon_sw_hours",
+          "tn_tdec_bopae"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "facility",
+        "facility": "tn_macon_transfer_station",
+        "why": "The county asks you to sort electronics apart from other waste at the Transfer Station. Fees are charged by weight, and the county does not list a separate electronics fee. Call 615-699-3707 to confirm before you haul a large load.",
+        "sources": [
+          "tn_macon_sw_hours",
+          "tn_tdec_bopae"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The county's page and hours sheet do not say whether plastic bags can be recycled. Its red bins take plastic #1 and #2 bottles and jugs, paper, cans and cardboard. Call 615-699-3707. Call Macon County Solid Waste at 615-699-3707.",
+        "sources": [
+          "tn_macon_sw_hours"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "The county says paint cannot go in the regular trash and to tell the attendant, but it does not say the Transfer Station takes oil-based paint. The state says oil-based paint cannot go in the trash. Call 615-699-3707 before you go. Call Macon County Solid Waste at 615-699-3707.",
+          "sources": [
+            "tn_macon_sw_hours",
+            "tn_tdec_bopae"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "home",
+          "why": "No trip needed: the state says latex paint is not hazardous. Wet latex paint is illegal in landfills. Dry it out fully and it may go in the regular trash.",
+          "sources": [
+            "tn_tdec_bopae"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. The county says paint cannot go in the regular trash and to tell the attendant, but it does not say the Transfer Station takes oil-based paint. The state says oil-based paint cannot go in the trash. Call 615-699-3707 before you go. No trip needed: the state says latex paint is not hazardous. Wet latex paint is illegal in landfills. Dry it out fully and it may go in the regular trash. Call Macon County Solid Waste at 615-699-3707.",
+          "sources": [
+            "tn_macon_sw_hours",
+            "tn_tdec_bopae"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "home",
+          "why": "No trip needed: the state says alkaline batteries may be discarded in the regular trash.",
+          "sources": [
+            "tn_tdec_bopae"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "facility",
+          "facility": "tn_macon_transfer_station",
+          "why": "The county says rechargeable batteries cannot go in the regular trash. Tell the attendant at the Transfer Station. The state says lithium batteries must be recycled and kept out of household trash and recycling bins.",
+          "sources": [
+            "tn_macon_sw_hours",
+            "tn_tdec_bopae"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "facility",
+          "facility": "tn_macon_transfer_station",
+          "why": "The county says car batteries cannot go in the regular trash. Tell the attendant at the Transfer Station.",
+          "sources": [
+            "tn_macon_sw_hours",
+            "tn_tdec_bopae"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. No trip needed: the state says alkaline batteries may be discarded in the regular trash. The county says rechargeable batteries cannot go in the regular trash. Tell the attendant at the Transfer Station. The state says lithium batteries must be recycled and kept out of household trash and recycling bins. The county says car batteries cannot go in the regular trash. Tell the attendant at the Transfer Station. Call Macon County Solid Waste at 615-699-3707.",
+          "sources": [
+            "tn_tdec_bopae",
+            "tn_macon_sw_hours"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "The Transfer Station does not accept auto fluids except antifreeze. The state says used-oil collection centers take up to 5 gallons a day from do-it-yourselfers, but the county lists none. Call 615-699-3707. Call Macon County Solid Waste at 615-699-3707.",
+        "sources": [
+          "tn_macon_sw_hours",
+          "tn_tdec_bopae"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "The Transfer Station does not accept hazardous waste. The state runs household hazardous waste collection days in some counties, and its page lists no Macon County event or 2027 schedule. Call 615-699-3707. Call Macon County Solid Waste at 615-699-3707.",
+        "sources": [
+          "tn_macon_sw_hours",
+          "tn_tdec_hhw"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The county does not list textiles. Call 615-699-3707 or ask a local charity. Call Macon County Solid Waste at 615-699-3707.",
+        "sources": [
+          "tn_macon_sw_hours"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "The Transfer Station does not accept brush, leaves or other yard waste. The county does not say where to take it. Call 615-699-3707. Call Macon County Solid Waste at 615-699-3707.",
+        "sources": [
+          "tn_macon_sw_hours"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "tn_macon_sw_hours"
+        ],
+        "why": "OneTrip couldn't confirm District 3 area's curbside pickup for paper and cardboard. Call Macon County Solid Waste at 615-699-3707."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The county and state pages do not say how to dispose of empty aerosol cans. Call 615-699-3707. Call Macon County Solid Waste at 615-699-3707.",
+          "sources": [
+            "tn_macon_sw_hours"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "The county says paint cannot go in the regular trash, but it does not list spray paint cans. Ask the Transfer Station attendant at 615-699-3707 before you go. Call Macon County Solid Waste at 615-699-3707.",
+          "sources": [
+            "tn_macon_sw_hours"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "The Transfer Station does not accept hazardous waste, and the county does not list other aerosols. Call 615-699-3707. Call Macon County Solid Waste at 615-699-3707.",
+          "sources": [
+            "tn_macon_sw_hours"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. The county says paint cannot go in the regular trash, but it does not list spray paint cans. Ask the Transfer Station attendant at 615-699-3707 before you go. The Transfer Station does not accept hazardous waste, and the county does not list other aerosols. Call 615-699-3707. Call Macon County Solid Waste at 615-699-3707.",
+          "sources": [
+            "tn_macon_sw_hours"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find District 3 area's policy for bottles and cans, so it won't guess. Call Macon County Solid Waste at 615-699-3707.",
+        "sources": [
+          "tn_tdec_bopae"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 3 area's policy for fluorescent tubes, so it won't guess. Call Macon County Solid Waste at 615-699-3707.",
+          "sources": [
+            "tn_tdec_bopae"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 3 area's policy for CFLs, so it won't guess. Call Macon County Solid Waste at 615-699-3707.",
+          "sources": [
+            "tn_tdec_bopae"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 3 area's policy for LED and older-style bulbs, so it won't guess. Call Macon County Solid Waste at 615-699-3707.",
+          "sources": [
+            "tn_tdec_bopae"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Macon County Solid Waste at 615-699-3707.",
+          "sources": [
+            "tn_tdec_bopae"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find District 3 area's policy for car tires, so it won't guess. Call Macon County Solid Waste at 615-699-3707.",
+        "sources": [
+          "tn_tdec_bopae"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 3 area's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Macon County Solid Waste at 615-699-3707.",
+          "sources": [
+            "tn_tdec_bopae"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 3 area's policy for large appliances, so it won't guess. Call Macon County Solid Waste at 615-699-3707.",
+          "sources": [
+            "tn_tdec_bopae"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 3 area's policy for scrap metal, so it won't guess. Call Macon County Solid Waste at 615-699-3707.",
+          "sources": [
+            "tn_tdec_bopae"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Macon County Solid Waste at 615-699-3707.",
+          "sources": [
+            "tn_tdec_bopae"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 3 area's policy for propane tanks, so it won't guess. Call Macon County Solid Waste at 615-699-3707.",
+          "sources": [
+            "tn_tdec_bopae"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where District 3 area sends these, so it won't guess. Never put one in the trash or recycling. Call Macon County Solid Waste at 615-699-3707.",
+          "sources": [
+            "tn_macon_sw_page"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Macon County Solid Waste at 615-699-3707.",
+          "sources": [
+            "tn_tdec_bopae"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "tn_macon_sw_page"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

@@ -1,0 +1,422 @@
+{
+  "region": "Prairie township, Warren County, IN",
+  "town": {
+    "name": "Prairie township",
+    "county": "Warren County, IN",
+    "geoid": "1817161632",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.warrencounty.in.gov/departments/solid_waste_recycle.php, call Warren County Solid Waste Management District (Jenny Hobaugh) at 765-762-1433.",
+  "sources": {
+    "in_warren_recycle": {
+      "title": "Warren County, Indiana: Solid Waste / Recycle (Recycling Center)",
+      "url": "https://www.warrencounty.in.gov/departments/solid_waste_recycle.php",
+      "last_checked": "2026-12-15"
+    },
+    "in_hhw_find": {
+      "title": "Indiana Household Hazardous Waste Task Force: Find Your District (Warren County SWMD)",
+      "url": "https://indianahhw.org/find-your-district/contact/jenny-hobaugh/",
+      "last_checked": "2026-12-15"
+    },
+    "in_idem_ecycle_list": {
+      "title": "IDEM: Indiana Registered E-Cycle Collectors by County (lists Warren County SWMD, 425 W. Washington St., Williamsport, 765-762-1433)",
+      "url": "https://www.in.gov/dA/1de523f66c/ewaste_collectors_list.pdf?language_id=1",
+      "last_checked": "2026-12-15"
+    },
+    "in_idem_ecycle": {
+      "title": "IDEM: Indiana E-Cycle",
+      "url": "https://www.in.gov/idem/recycle/indiana-e-cycle",
+      "last_checked": "2026-12-15"
+    },
+    "in_idem_ewaste_how": {
+      "title": "IDEM: How Do I Get Rid of Electronic Waste?",
+      "url": "https://www.in.gov/idem/recycle/electronic-waste/how-do-i-get-rid-of-electronic-waste",
+      "last_checked": "2026-12-15"
+    },
+    "in_idem_hhw": {
+      "title": "IDEM: Household Hazardous Waste",
+      "url": "https://www.in.gov/idem/health/household-hazardous-wastes",
+      "last_checked": "2026-12-15"
+    },
+    "in_idem_where": {
+      "title": "IDEM: Where to Recycle",
+      "url": "https://www.in.gov/idem/recycle/where-to-recycle",
+      "last_checked": "2026-12-15"
+    },
+    "in_idem_recyclable": {
+      "title": "IDEM: What Is Recyclable",
+      "url": "https://www.in.gov/idem/recycle/what-is-recyclable",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No posted hours",
+      "detail": "The Warren County Recycling Center page shows a blank hours table, so OneTrip cannot route anyone there without a call.",
+      "source": "in_warren_recycle"
+    },
+    {
+      "topic": "Household hazardous waste",
+      "detail": "No Warren County household hazardous waste site or event dates were found on the county page. The state HHW Task Force district page returned 403 on recheck, so it could not be read.",
+      "source": "in_hhw_find"
+    },
+    {
+      "topic": "Electronics law",
+      "detail": "Indiana E-Cycle bars households, small businesses and public schools from landfilling covered electronics. The county Recycling Center is on IDEM's registered collector list (June 2026).",
+      "source": "in_idem_ecycle"
+    },
+    {
+      "topic": "Local bins",
+      "detail": "The county refers to 'local bins' but does not list where they are.",
+      "source": "in_warren_recycle"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Warren County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "in_warren_recycle"
+    }
+  ],
+  "facilities": {},
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "The county Recycling Center in Williamsport lists computers, monitors and televisions as accepted, but it posts no hours. Call 765-762-1433 or 765-762-6181 before you go. Indiana law bars households from putting TVs, monitors, computers and similar electronics in the landfill trash. Call Warren County Solid Waste Management District (Jenny Hobaugh) at 765-762-1433.",
+        "sources": [
+          "in_warren_recycle",
+          "in_idem_ecycle",
+          "in_idem_ecycle_list"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "The county Recycling Center in Williamsport lists computers, monitors and televisions as accepted, but it posts no hours. Call 765-762-1433 or 765-762-6181 before you go. Indiana law bars households from putting TVs, monitors, computers and similar electronics in the landfill trash. Call Warren County Solid Waste Management District (Jenny Hobaugh) at 765-762-1433.",
+        "sources": [
+          "in_warren_recycle",
+          "in_idem_ecycle",
+          "in_idem_ecycle_list"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The county says plastic shopping bags are not accepted at the Recycling Center or in the local bins. The county page does not name another place for them. Call Warren County Solid Waste Management District (Jenny Hobaugh) at 765-762-1433.",
+        "sources": [
+          "in_warren_recycle"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "IDEM says paint should not go down the drain or in the trash unless it is completely dry, and points to the local solid waste district for hazardous waste. The county pages list no paint drop-off. Call the Warren County Solid Waste District at 765-762-1433 to ask. Indiana has no state paint program listed. Call Warren County Solid Waste Management District (Jenny Hobaugh) at 765-762-1433.",
+          "sources": [
+            "in_idem_hhw",
+            "in_hhw_find",
+            "in_idem_ecycle_list"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "home",
+          "why": "No trip needed: IDEM says paint may go in the regular garbage only when it is completely dry. Let it dry out, and mix in cat litter to speed that up. Use up or give away usable paint.",
+          "sources": [
+            "in_idem_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. IDEM says paint should not go down the drain or in the trash unless it is completely dry, and points to the local solid waste district for hazardous waste. The county pages list no paint drop-off. Call the Warren County Solid Waste District at 765-762-1433 to ask. Indiana has no state paint program listed. No trip needed: IDEM says paint may go in the regular garbage only when it is completely dry. Let it dry out, and mix in cat litter to speed that up. Use up or give away usable paint. Call Warren County Solid Waste Management District (Jenny Hobaugh) at 765-762-1433.",
+          "sources": [
+            "in_idem_hhw",
+            "in_hhw_find",
+            "in_idem_ecycle_list"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "The state and county pages we checked do not say how to dispose of single-use alkaline batteries. Ask the Warren County Solid Waste District at 765-762-1433. Call Warren County Solid Waste Management District (Jenny Hobaugh) at 765-762-1433.",
+          "sources": [
+            "in_hhw_find",
+            "in_idem_recyclable",
+            "in_idem_ecycle_list"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "IDEM lists rechargeable batteries (nickel-cadmium, nickel-metal hydride, lithium-ion, small sealed lead-acid) as recyclable but names no Warren County drop-off. The county Recycling Center does not list batteries. Ask the district at 765-762-1433. Call Warren County Solid Waste Management District (Jenny Hobaugh) at 765-762-1433.",
+          "sources": [
+            "in_idem_recyclable",
+            "in_warren_recycle",
+            "in_idem_ecycle_list"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "IDEM says spent lead-acid batteries may not go in landfills. Indiana sellers must take an old battery back when you buy a new one. Household hazardous waste programs often take them too. Call Warren County Solid Waste Management District (Jenny Hobaugh) at 765-762-1433.",
+          "sources": [
+            "in_idem_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. The state and county pages we checked do not say how to dispose of single-use alkaline batteries. Ask the Warren County Solid Waste District at 765-762-1433. IDEM lists rechargeable batteries (nickel-cadmium, nickel-metal hydride, lithium-ion, small sealed lead-acid) as recyclable but names no Warren County drop-off. The county Recycling Center does not list batteries. Ask the district at 765-762-1433. IDEM says spent lead-acid batteries may not go in landfills. Indiana sellers must take an old battery back when you buy a new one. Household hazardous waste programs often take them too. Call Warren County Solid Waste Management District (Jenny Hobaugh) at 765-762-1433.",
+          "sources": [
+            "in_hhw_find",
+            "in_idem_recyclable",
+            "in_idem_ecycle_list",
+            "in_warren_recycle",
+            "in_idem_hhw"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "IDEM says many oil change and service centers accept used motor oil, and household hazardous waste programs and recycling sites also take it. The county pages list no oil drop-off. Ask the district at 765-762-1433. Call Warren County Solid Waste Management District (Jenny Hobaugh) at 765-762-1433.",
+        "sources": [
+          "in_idem_hhw",
+          "in_warren_recycle",
+          "in_idem_ecycle_list"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "IDEM says households should use their solid waste district's hazardous waste program, which may run daily collection or events. The Warren County pages we found list no collection dates or site. Call 765-762-1433. Call Warren County Solid Waste Management District (Jenny Hobaugh) at 765-762-1433.",
+        "sources": [
+          "in_idem_hhw",
+          "in_hhw_find",
+          "in_idem_ecycle_list"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The county says clothing and bedding are not accepted at the Recycling Center or the local bins. IDEM says clothing in good condition can be donated for reuse. Call Warren County Solid Waste Management District (Jenny Hobaugh) at 765-762-1433.",
+        "sources": [
+          "in_warren_recycle",
+          "in_idem_recyclable"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "IDEM says leaves are banned from Indiana landfills and should be composted. The county Recycling Center does not accept weeds, plants or Christmas trees. Call the Warren County Solid Waste District at 765-762-1433 to ask about yard waste options. Call Warren County Solid Waste Management District (Jenny Hobaugh) at 765-762-1433.",
+        "sources": [
+          "in_idem_recyclable",
+          "in_warren_recycle",
+          "in_idem_ecycle_list"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "in_warren_recycle",
+          "in_idem_recyclable"
+        ],
+        "why": "OneTrip couldn't confirm Prairie township's curbside pickup for paper and cardboard. Call Warren County Solid Waste Management District (Jenny Hobaugh) at 765-762-1433."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "IDEM lists aerosol cans under steel cans that can be recycled. The county Recycling Center lists tin cans but does not name aerosol cans. Ask the district at 765-762-1433. Call Warren County Solid Waste Management District (Jenny Hobaugh) at 765-762-1433.",
+          "sources": [
+            "in_idem_recyclable",
+            "in_warren_recycle",
+            "in_idem_ecycle_list"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "No Warren County or IDEM page we found covers cans that are not empty. Treat them as household hazardous waste and ask the district at 765-762-1433. Call Warren County Solid Waste Management District (Jenny Hobaugh) at 765-762-1433.",
+          "sources": [
+            "in_idem_hhw",
+            "in_hhw_find",
+            "in_idem_ecycle_list"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "No Warren County or IDEM page we found covers cans that are not empty. Treat them as household hazardous waste and ask the district at 765-762-1433. Call Warren County Solid Waste Management District (Jenny Hobaugh) at 765-762-1433.",
+          "sources": [
+            "in_idem_hhw",
+            "in_hhw_find",
+            "in_idem_ecycle_list"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. No Warren County or IDEM page we found covers cans that are not empty. Treat them as household hazardous waste and ask the district at 765-762-1433. Call Warren County Solid Waste Management District (Jenny Hobaugh) at 765-762-1433.",
+          "sources": [
+            "in_idem_hhw",
+            "in_hhw_find",
+            "in_idem_ecycle_list"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Prairie township's policy for bottles and cans, so it won't guess. Call Warren County Solid Waste Management District (Jenny Hobaugh) at 765-762-1433.",
+        "sources": [
+          "in_idem_where"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Prairie township's policy for fluorescent tubes, so it won't guess. Call Warren County Solid Waste Management District (Jenny Hobaugh) at 765-762-1433.",
+          "sources": [
+            "in_idem_where"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Prairie township's policy for CFLs, so it won't guess. Call Warren County Solid Waste Management District (Jenny Hobaugh) at 765-762-1433.",
+          "sources": [
+            "in_idem_where"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Prairie township's policy for LED and older-style bulbs, so it won't guess. Call Warren County Solid Waste Management District (Jenny Hobaugh) at 765-762-1433.",
+          "sources": [
+            "in_idem_where"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Warren County Solid Waste Management District (Jenny Hobaugh) at 765-762-1433.",
+          "sources": [
+            "in_idem_where"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Prairie township's policy for car tires, so it won't guess. Call Warren County Solid Waste Management District (Jenny Hobaugh) at 765-762-1433.",
+        "sources": [
+          "in_idem_where"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Prairie township's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Warren County Solid Waste Management District (Jenny Hobaugh) at 765-762-1433.",
+          "sources": [
+            "in_idem_where"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Prairie township's policy for large appliances, so it won't guess. Call Warren County Solid Waste Management District (Jenny Hobaugh) at 765-762-1433.",
+          "sources": [
+            "in_idem_where"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Prairie township's policy for scrap metal, so it won't guess. Call Warren County Solid Waste Management District (Jenny Hobaugh) at 765-762-1433.",
+          "sources": [
+            "in_idem_where"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Warren County Solid Waste Management District (Jenny Hobaugh) at 765-762-1433.",
+          "sources": [
+            "in_idem_where"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Prairie township's policy for propane tanks, so it won't guess. Call Warren County Solid Waste Management District (Jenny Hobaugh) at 765-762-1433.",
+          "sources": [
+            "in_idem_where"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Prairie township sends these, so it won't guess. Never put one in the trash or recycling. Call Warren County Solid Waste Management District (Jenny Hobaugh) at 765-762-1433.",
+          "sources": [
+            "in_warren_recycle"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Warren County Solid Waste Management District (Jenny Hobaugh) at 765-762-1433.",
+          "sources": [
+            "in_idem_where"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "in_warren_recycle"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

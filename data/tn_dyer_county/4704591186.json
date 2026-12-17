@@ -1,0 +1,382 @@
+{
+  "region": "District 7 area, Dyer County, TN",
+  "town": {
+    "name": "District 7 area",
+    "county": "Dyer County, TN",
+    "geoid": "4704591186",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.tn.gov/environment/program-areas/solid-waste/materials-management/hhw-program.html.",
+  "sources": {
+    "tn_hhw_schedule": {
+      "title": "TDEC Household Hazardous Waste Collection Event Schedule (and 2026 HHW events PDF)",
+      "url": "https://www.tn.gov/environment/program-areas/solid-waste/materials-management/hhw-program/hhw-event-schedule.html",
+      "last_checked": "2026-12-15"
+    },
+    "tn_hhw_program": {
+      "title": "Tennessee Household Hazardous Waste Program",
+      "url": "https://www.tn.gov/environment/program-areas/solid-waste/materials-management/hhw-program.html",
+      "last_checked": "2026-12-15"
+    },
+    "tn_bopae": {
+      "title": "Household Batteries, Oil, Paint, Antifreeze, and Electronics (BOPAE) in Tennessee",
+      "url": "https://www.tn.gov/environment/program-areas/solid-waste/materials-management/bopae.html",
+      "last_checked": "2026-12-15"
+    },
+    "tn_tire_sites": {
+      "title": "TDEC Waste Tire Collection Sites",
+      "url": "https://tn.gov/environment/program-areas/sw-mm-waste-tire-program/sw-mm-waste-tire-collection-sites.html",
+      "last_checked": "2026-12-15"
+    },
+    "tn_dyer_na": {
+      "title": "TDEC Dyer County solid waste needs assessment",
+      "url": "https://tennessee.gov/content/dam/tn/environment/solid-waste/documents/counties/sw_dyerna.pdf",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "Official county site not reached",
+      "detail": "Dyer County's own website could not be reached (connection failed) and tn.gov pages returned 403. Most facts came from search excerpts. No weekly hours were confirmed, so no item routes to a facility.",
+      "source": "tn_hhw_schedule"
+    },
+    {
+      "topic": "No 2027 hazardous waste date found",
+      "detail": "Dyer County's 2026 event was April 25, 2026, 8:00-12:00, Dyer County Community Complex, 1200 Community Park, Dyersburg. TDEC posts spring dates by February. Households only.",
+      "source": "tn_hhw_schedule"
+    },
+    {
+      "topic": "Other possible sites not confirmed",
+      "detail": "A chamber of commerce listing (not official) mentions a Sorrell Chapel Convenience Center taking batteries and electronics, and paint by appointment at the county building office. Not confirmed by an official source.",
+      "source": "tn_dyer_na"
+    },
+    {
+      "topic": "Checker could not re-verify",
+      "detail": "On 2026-12-16 the tn.gov pages returned 403, the county website did not resolve, and the tire-site list and needs assessment were not reachable. The county phone number and HHW contact name came only from search excerpts, so they were removed. No facility routes were added.",
+      "source": "tn_hhw_schedule"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Dyer County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "tn_hhw_schedule"
+    }
+  ],
+  "facilities": {},
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "Tennessee's mobile hazardous waste events no longer take electronics. Ask the Dyer County solid waste office where electronics are taken and when. Check the state's recycling page.",
+        "sources": [
+          "tn_hhw_schedule",
+          "tn_bopae"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "Tennessee's mobile hazardous waste events no longer take electronics. Ask the Dyer County solid waste office where electronics are taken and when. Check the state's recycling page.",
+        "sources": [
+          "tn_hhw_schedule",
+          "tn_bopae"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "No official Dyer County or state page found on plastic bag recycling. Call the county solid waste office. Check the state's recycling page.",
+        "sources": [
+          "tn_hhw_schedule"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "The state says oil-based paint should be used up, given away, or taken to the county paint collection facility if there is one. Mobile hazardous waste events no longer take paint. Call the Dyer County solid waste office to ask. Check the state's recycling page.",
+          "sources": [
+            "tn_hhw_program",
+            "tn_bopae"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "home",
+          "why": "No trip needed: the state says latex paint should be used up, given away, or dried out (kitty litter, sawdust or shredded paper) and put in the regular garbage.",
+          "sources": [
+            "tn_hhw_program"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. The state says oil-based paint should be used up, given away, or taken to the county paint collection facility if there is one. Mobile hazardous waste events no longer take paint. Call the Dyer County solid waste office to ask. No trip needed: the state says latex paint should be used up, given away, or dried out (kitty litter, sawdust or shredded paper) and put in the regular garbage. Check the state's recycling page.",
+          "sources": [
+            "tn_hhw_program",
+            "tn_bopae"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "home",
+          "why": "No trip needed: the state says alkaline batteries sold after May 13, 1996 have no added mercury and may go in the regular trash.",
+          "sources": [
+            "tn_bopae"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "The state says lithium batteries of any kind do not go in household trash, and rechargeable batteries may be recycled. No official Dyer County drop-off with posted hours was found. Call the Dyer County solid waste office. Check the state's recycling page.",
+          "sources": [
+            "tn_bopae"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "No official Dyer County page found for car batteries. Call the county solid waste office. Check the state's recycling page.",
+          "sources": [
+            "tn_hhw_schedule"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. No trip needed: the state says alkaline batteries sold after May 13, 1996 have no added mercury and may go in the regular trash. The state says lithium batteries of any kind do not go in household trash, and rechargeable batteries may be recycled. No official Dyer County drop-off with posted hours was found. Call the Dyer County solid waste office. No official Dyer County page found for car batteries. Call the county solid waste office. Check the state's recycling page.",
+          "sources": [
+            "tn_bopae",
+            "tn_hhw_schedule"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "The state tells residents to check with their local solid waste department for used oil sites. No official Dyer County site found. Check the state's recycling page.",
+        "sources": [
+          "tn_bopae"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "TDEC holds free household hazardous waste collections for any Tennessee resident, in spring and fall. Dyer County's 2026 event was April 25, 2026. No later date was found. Check the state's recycling page.",
+        "sources": [
+          "tn_hhw_schedule",
+          "tn_hhw_program"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "No official Dyer County or state page found on textile drop-off. Check the state's recycling page.",
+        "sources": [
+          "tn_hhw_schedule"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "No official Dyer County page found on yard waste. Call the county solid waste office. Check the state's recycling page.",
+        "sources": [
+          "tn_hhw_schedule"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "tn_hhw_schedule"
+        ],
+        "why": "OneTrip couldn't confirm District 7 area's curbside pickup for paper and cardboard. Check the state's recycling page."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "No official Dyer County or state page found on empty aerosol cans. Check the state's recycling page.",
+          "sources": [
+            "tn_hhw_schedule"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "Paint is no longer taken at mobile events. Call the Dyer County solid waste office. Check the state's recycling page.",
+          "sources": [
+            "tn_hhw_program"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "Take it to a household hazardous waste event when one is posted. Households only; no business waste. Check the state's recycling page.",
+          "sources": [
+            "tn_hhw_schedule"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. Paint is no longer taken at mobile events. Call the Dyer County solid waste office. Take it to a household hazardous waste event when one is posted. Households only; no business waste. Check the state's recycling page.",
+          "sources": [
+            "tn_hhw_program",
+            "tn_hhw_schedule"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find District 7 area's policy for bottles and cans, so it won't guess. Check the state's recycling page.",
+        "sources": [
+          "tn_hhw_program"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 7 area's policy for fluorescent tubes, so it won't guess. Check the state's recycling page.",
+          "sources": [
+            "tn_hhw_program"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 7 area's policy for CFLs, so it won't guess. Check the state's recycling page.",
+          "sources": [
+            "tn_hhw_program"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 7 area's policy for LED and older-style bulbs, so it won't guess. Check the state's recycling page.",
+          "sources": [
+            "tn_hhw_program"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Check the state's recycling page.",
+          "sources": [
+            "tn_hhw_program"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find District 7 area's policy for car tires, so it won't guess. Check the state's recycling page.",
+        "sources": [
+          "tn_hhw_program"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 7 area's policy for fridges, freezers and other cooling appliances, so it won't guess. Check the state's recycling page.",
+          "sources": [
+            "tn_hhw_program"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 7 area's policy for large appliances, so it won't guess. Check the state's recycling page.",
+          "sources": [
+            "tn_hhw_program"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 7 area's policy for scrap metal, so it won't guess. Check the state's recycling page.",
+          "sources": [
+            "tn_hhw_program"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Check the state's recycling page.",
+          "sources": [
+            "tn_hhw_program"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 7 area's policy for propane tanks, so it won't guess. Check the state's recycling page.",
+          "sources": [
+            "tn_hhw_program"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where District 7 area sends these, so it won't guess. Never put one in the trash or recycling. Check the state's recycling page.",
+          "sources": [
+            "tn_hhw_schedule"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Check the state's recycling page.",
+          "sources": [
+            "tn_hhw_program"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "tn_hhw_schedule"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

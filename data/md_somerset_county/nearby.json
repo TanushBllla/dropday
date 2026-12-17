@@ -1,0 +1,61 @@
+{
+ "_about": "Which county sites to plan for each area, so residents aren't all sent to one site when a closer one takes the same item. Proposed by an auditor from the county's own text (data/<folder>/county.json) and challenged by a second reader on 2026-12-15. by_site keys are 'site|item'; '*' means every area; by_area puts that area's closest site first. Applied by scripts/build_county_rules.py.",
+ "by_site": {
+  "somerset_westover_transfer|motor_oil": {
+   "*": [
+    "somerset_westover_transfer",
+    "somerset_mt_vernon_transfer",
+    "somerset_deal_island_transfer",
+    "somerset_crisfield_transfer",
+    "somerset_dublin_costen_transfer"
+   ]
+  },
+  "somerset_westover_transfer|cardboard_paper": {
+   "*": [
+    "somerset_westover_transfer",
+    "somerset_mt_vernon_transfer",
+    "somerset_deal_island_transfer",
+    "somerset_crisfield_transfer",
+    "somerset_dublin_costen_transfer"
+   ]
+  }
+ },
+ "by_area": {
+  "West Princess Anne area (District 1)": {
+   "somerset_westover_transfer|motor_oil": "somerset_mt_vernon_transfer",
+   "somerset_westover_transfer|cardboard_paper": "somerset_mt_vernon_transfer"
+  },
+  "Dublin area (District 4)": {
+   "somerset_westover_transfer|motor_oil": "somerset_dublin_costen_transfer",
+   "somerset_westover_transfer|cardboard_paper": "somerset_dublin_costen_transfer"
+  },
+  "Mount Vernon area (District 5)": {
+   "somerset_westover_transfer|motor_oil": "somerset_mt_vernon_transfer",
+   "somerset_westover_transfer|cardboard_paper": "somerset_mt_vernon_transfer"
+  },
+  "Crisfield area (District 7)": {
+   "somerset_westover_transfer|motor_oil": "somerset_crisfield_transfer",
+   "somerset_westover_transfer|cardboard_paper": "somerset_crisfield_transfer"
+  },
+  "Lawsons area (District 8)": {
+   "somerset_westover_transfer|motor_oil": "somerset_crisfield_transfer",
+   "somerset_westover_transfer|cardboard_paper": "somerset_crisfield_transfer"
+  },
+  "Smith Island area (District 10)": {
+   "somerset_westover_transfer|motor_oil": "somerset_crisfield_transfer",
+   "somerset_westover_transfer|cardboard_paper": "somerset_crisfield_transfer"
+  },
+  "Dames Quarter area (District 11)": {
+   "somerset_westover_transfer|motor_oil": "somerset_deal_island_transfer",
+   "somerset_westover_transfer|cardboard_paper": "somerset_deal_island_transfer"
+  },
+  "Asbury area (District 12)": {
+   "somerset_westover_transfer|motor_oil": "somerset_crisfield_transfer",
+   "somerset_westover_transfer|cardboard_paper": "somerset_crisfield_transfer"
+  },
+  "Deal Island area (District 14)": {
+   "somerset_westover_transfer|motor_oil": "somerset_deal_island_transfer",
+   "somerset_westover_transfer|cardboard_paper": "somerset_deal_island_transfer"
+  }
+ }
+}

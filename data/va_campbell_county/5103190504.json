@@ -1,0 +1,620 @@
+{
+  "region": "Brookneal district, Campbell County, VA",
+  "town": {
+    "name": "Brookneal district",
+    "county": "Campbell County, VA",
+    "geoid": "5103190504",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.campbellcountyva.gov/357/Waste-Management-and-Recycling, call Campbell County Public Works, Solid Waste at (434) 332-9528.",
+  "sources": {
+    "va_cc_recycle": {
+      "title": "Recycle, Campbell! (Campbell County)",
+      "url": "https://www.campbellcountyva.gov/recycle",
+      "last_checked": "2026-12-15"
+    },
+    "va_cc_conv": {
+      "title": "Convenience Centers (Campbell County Public Works)",
+      "url": "https://www.campbellcountyva.gov/819/Convenience-Centers",
+      "last_checked": "2026-12-15"
+    },
+    "va_cc_livestock": {
+      "title": "Livestock Road Convenience Center (Campbell County)",
+      "url": "https://www.campbellcountyva.gov/820/Livestock-Road-Convenience-Center",
+      "last_checked": "2026-12-15"
+    },
+    "va_cc_items": {
+      "title": "Items for Recycling (Campbell County)",
+      "url": "https://www.campbellcountyva.gov/361/Items-for-Recycling",
+      "last_checked": "2026-12-15"
+    },
+    "va_cc_code": {
+      "title": "Load Size, Tires, Brush and Yard Waste Code (Campbell County)",
+      "url": "https://www.campbellcountyva.gov/362/Load-Size-Tires-Brush-and-Yard-Waste-Cod",
+      "last_checked": "2026-12-15"
+    },
+    "va_cc_waste": {
+      "title": "Waste Management and Recycling (Campbell County)",
+      "url": "https://www.campbellcountyva.gov/357/Waste-Management-and-Recycling",
+      "last_checked": "2026-12-15"
+    },
+    "va_cc_debris": {
+      "title": "Debris Disposal (Campbell County Public Safety emergency page; older, lists landfill hours and recyclables)",
+      "url": "https://www.campbellvirginia.com/230/Debris-Disposal",
+      "last_checked": "2026-12-15"
+    },
+    "va_cc_hhwpage": {
+      "title": "Household Hazardous Waste Disposal (Campbell County; shows only a 2023 date)",
+      "url": "https://www.campbellcountyva.gov/360/Household-Hazardous-Waste-Disposal",
+      "last_checked": "2026-12-15"
+    },
+    "va_lyn_hhw": {
+      "title": "Household Hazardous Waste & Electronics Recycling (City of Lynchburg)",
+      "url": "https://www.lynchburgva.gov/629/Household-Hazardous-Waste-Electronics-Re",
+      "last_checked": "2026-12-15"
+    },
+    "va_r2k_hhw": {
+      "title": "Household Hazardous and Electronic Waste (Region 2000 Services Authority)",
+      "url": "https://www.region2000servicesauthority.org/residential/household-hazardous-and-electronic-waste",
+      "last_checked": "2026-12-15"
+    },
+    "va_r2k_loc": {
+      "title": "Location & Hours (Region 2000 Services Authority)",
+      "url": "https://www.region2000servicesauthority.org/locations-hours",
+      "last_checked": "2026-12-15"
+    },
+    "va_r2k_landfill": {
+      "title": "Region 2000 Livestock Road Regional Landfill residential guidelines",
+      "url": "https://www.region2000servicesauthority.org/residential/residential-guidelines/residential-guidelines/region-2000-livestock-road-regional-landfill",
+      "last_checked": "2026-12-15"
+    },
+    "va_r2k_faq": {
+      "title": "FAQs (Region 2000 Services Authority)",
+      "url": "https://www.region2000servicesauthority.org/faq",
+      "last_checked": "2026-12-15"
+    },
+    "va_deq_guidance": {
+      "title": "Recycling & Disposal Guidance (Virginia DEQ)",
+      "url": "https://www.deq.virginia.gov/our-programs/land-waste/recycling/statewide-recycling-programs/recycling-guidance-by-material",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "Only one hazardous waste day",
+      "detail": "The next posted day is Saturday, April 10, 2027, 8 a.m. to noon in Lynchburg. Nothing else is posted for 2027. Time is subject to change.",
+      "source": "va_lyn_hhw"
+    },
+    {
+      "topic": "Stale county page",
+      "detail": "The county's own hazardous waste page still shows October 14, 2023. Use the City of Lynchburg page for dates.",
+      "source": "va_cc_hhwpage"
+    },
+    {
+      "topic": "Yard waste days",
+      "detail": "Brush and yard waste only Saturday, Sunday, Monday at the Livestock Road site since July 1, 2026.",
+      "source": "va_cc_conv"
+    },
+    {
+      "topic": "Other county sites",
+      "detail": "Seven sites are listed as gated and open 6:30 a.m. to 7:30 p.m. daily (Altavista, Brookneal, Concord, Evington, Falling River, Three Forks, Gladys); the page says six. Hodges has set hours (closed Tue and Thu). Bulky items, tires, appliances and brush go to Livestock Road. Co-mingled recycling is at Concord, Altavista, Evington and Livestock Road.",
+      "source": "va_cc_conv"
+    },
+    {
+      "topic": "Address mismatch",
+      "detail": "Livestock Road is 427 on county facility pages and 238 on the recycling page. The regional landfill is 361 Livestock Road (one county page says 427).",
+      "source": "va_cc_recycle"
+    },
+    {
+      "topic": "State law not checked",
+      "detail": "Virginia DEQ pages returned 403, so state policies (e-waste, bans, paint and thermostat programs) are not confirmed.",
+      "source": "va_deq_guidance"
+    },
+    {
+      "topic": "Batteries unclear",
+      "detail": "The county pages do not say which battery types are taken. Call (434) 332-9528.",
+      "source": "va_lyn_hhw"
+    },
+    {
+      "topic": "Region 2000 landfill not confirmed",
+      "detail": "The Region 2000 site did not load, so landfill hours, fees and holidays are not confirmed.",
+      "source": "va_cc_debris"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Campbell County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "va_cc_recycle"
+    }
+  ],
+  "facilities": {
+    "va_cc_livestock_road": {
+      "name": "Campbell County Livestock Road Convenience Center (transfer site)",
+      "address": "427 Livestock Road, Rustburg, VA 24588",
+      "where": "Across from the livestock market. Staffed; follow the attendant for tires, brush and appliances.",
+      "regular_hours": {
+        "Mon": [
+          [
+            "06:30",
+            "21:00"
+          ]
+        ],
+        "Tue": [
+          [
+            "06:30",
+            "21:00"
+          ]
+        ],
+        "Wed": [
+          [
+            "06:30",
+            "21:00"
+          ]
+        ],
+        "Thu": [
+          [
+            "06:30",
+            "21:00"
+          ]
+        ],
+        "Fri": [
+          [
+            "06:30",
+            "21:00"
+          ]
+        ],
+        "Sat": [
+          [
+            "06:30",
+            "21:00"
+          ]
+        ],
+        "Sun": [
+          [
+            "06:30",
+            "21:00"
+          ]
+        ]
+      },
+      "phone": "(434) 332-9528",
+      "sources": [
+        "va_cc_livestock",
+        "va_cc_conv",
+        "va_cc_items",
+        "va_cc_recycle"
+      ],
+      "schedule_notes": [
+        "Open 6:30 a.m. to 9 p.m. daily per the county page.",
+        "Brush and yard waste are taken only Saturday, Sunday and Monday (see the yard waste site).",
+        "The county recycling page prints the address as 238 Livestock Rd; the facility pages say 427."
+      ],
+      "closures": [],
+      "closures_checked": false,
+      "eligibility_known": true,
+      "eligibility": [
+        "Campbell County residents, including the Towns of Altavista and Brookneal. Household waste only; no commercial loads."
+      ],
+      "prep": [
+        "Recycling: aluminum and steel cans, mixed paper, newsprint (keep paper dry, remove staples). Follow the posted signs.",
+        "Used motor oil: bring it in closed containers, not mixed with antifreeze.",
+        "Loads are limited to about a pickup bed (60 cubic feet) per day.",
+        "Latex paint is accepted only dried with sawdust or cat litter. Fluorescent bulbs, gas cylinders and hazardous materials are not accepted."
+      ]
+    },
+    "va_cc_livestock_yard": {
+      "name": "Campbell County Livestock Road transfer site: brush and yard waste days",
+      "address": "427 Livestock Road, Rustburg, VA 24588",
+      "where": "Same site as the Livestock Road Convenience Center.",
+      "regular_hours": {
+        "Sat": [
+          [
+            "06:30",
+            "21:00"
+          ]
+        ],
+        "Sun": [
+          [
+            "06:30",
+            "21:00"
+          ]
+        ],
+        "Mon": [
+          [
+            "06:30",
+            "21:00"
+          ]
+        ]
+      },
+      "phone": "(434) 332-9528",
+      "sources": [
+        "va_cc_livestock",
+        "va_cc_conv",
+        "va_cc_waste",
+        "va_cc_code"
+      ],
+      "schedule_notes": [
+        "Since July 1, 2026, brush and yard waste are accepted only Saturday, Sunday and Monday, 6:30 a.m. to 9 p.m."
+      ],
+      "closures": [],
+      "closures_checked": false,
+      "eligibility_known": true,
+      "eligibility": [
+        "Campbell County residents hauling their own residential brush and yard waste. Commercial haulers must use the Region 2000 landfill."
+      ],
+      "prep": []
+    },
+    "va_lynchburg_hhw_day": {
+      "name": "Region 2000 / Lynchburg Household Hazardous Waste and Electronics Collection Day",
+      "address": "Concord Turnpike Convenience Center, 2525 Concord Turnpike, Lynchburg, VA 24504",
+      "where": "City of Lynchburg convenience center. One day a year.",
+      "regular_hours": {},
+      "phone": "434-856-2489",
+      "sources": [
+        "va_lyn_hhw",
+        "va_cc_hhwpage"
+      ],
+      "schedule_notes": [
+        "Saturday, April 10, 2027, 8 a.m. to noon (the city says the time is subject to change).",
+        "The 2026 day was April 11. This is the only collection day posted.",
+        "The county's own page lists only a 2023 date; the City of Lynchburg page is the current one."
+      ],
+      "closures": [],
+      "closures_checked": false,
+      "eligibility_known": true,
+      "eligibility": [
+        "Free for Lynchburg and Campbell County residents (including Altavista and Brookneal) only. Photo ID required."
+      ],
+      "prep": [
+        "Bring a photo ID and the filled-in Household Hazardous Waste/E-Waste Verification Form (PDF on the city page).",
+        "Bring items in non-returnable containers. No trailers or box trucks.",
+        "Do not bring latex paint, garbage, recyclables, gas cylinders or smoke detectors."
+      ],
+      "event_dates": {
+        "2027-04-10": [
+          [
+            "08:00",
+            "12:00"
+          ]
+        ]
+      }
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "facility",
+        "facility": "va_lynchburg_hhw_day",
+        "why": "The Lynchburg and Campbell County collection day takes computers, laptops, monitors and TVs free from Campbell residents, once a year (April 10, 2027, 8 a.m. to noon). Bring photo ID and the verification form.",
+        "sources": [
+          "va_lyn_hhw",
+          "va_cc_hhwpage"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "facility",
+        "facility": "va_lynchburg_hhw_day",
+        "why": "The Lynchburg and Campbell County collection day takes computers, laptops, monitors and TVs free from Campbell residents, once a year (April 10, 2027, 8 a.m. to noon). Bring photo ID and the verification form.",
+        "sources": [
+          "va_lyn_hhw",
+          "va_cc_hhwpage"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The Campbell County pages do not say if plastic bags can be recycled. Call Public Works at (434) 332-9528. Call Campbell County Public Works, Solid Waste at (434) 332-9528.",
+        "sources": [
+          "va_cc_recycle"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "facility",
+          "facility": "va_lynchburg_hhw_day",
+          "why": "Oil-based paint is accepted at the yearly collection day on April 10, 2027, 8 a.m. to noon.",
+          "sources": [
+            "va_lyn_hhw",
+            "va_cc_hhwpage"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "home",
+          "why": "No trip needed: do not take latex paint to the collection day. Dry it with cat litter or sand and put it in your regular trash. The county's Livestock Road site also takes latex paint dried with sawdust or cat litter.",
+          "sources": [
+            "va_lyn_hhw",
+            "va_cc_livestock"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. Oil-based paint is accepted at the yearly collection day on April 10, 2027, 8 a.m. to noon. No trip needed: do not take latex paint to the collection day. Dry it with cat litter or sand and put it in your regular trash. The county's Livestock Road site also takes latex paint dried with sawdust or cat litter. Call Campbell County Public Works, Solid Waste at (434) 332-9528.",
+          "sources": [
+            "va_lyn_hhw",
+            "va_cc_hhwpage",
+            "va_cc_livestock"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "The April 10, 2027 collection day lists 'batteries' without naming types, and the current county site pages do not list them. Call Public Works at (434) 332-9528 to ask about alkaline batteries. Call Campbell County Public Works, Solid Waste at (434) 332-9528.",
+          "sources": [
+            "va_lyn_hhw",
+            "va_cc_items"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "The April 10, 2027 collection day lists 'batteries' without naming types, and the current county site pages do not list them. Call Public Works at (434) 332-9528 to ask about rechargeable, lithium or button batteries. Call Campbell County Public Works, Solid Waste at (434) 332-9528.",
+          "sources": [
+            "va_lyn_hhw",
+            "va_cc_items"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "The April 10, 2027 collection day lists 'batteries' without naming types, and the current county site pages do not list them. Call Public Works at (434) 332-9528 to ask about car (lead-acid) batteries. Call Campbell County Public Works, Solid Waste at (434) 332-9528.",
+          "sources": [
+            "va_lyn_hhw",
+            "va_cc_items"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. The April 10, 2027 collection day lists 'batteries' without naming types, and the current county site pages do not list them. Call Public Works at (434) 332-9528 to ask about alkaline batteries. The April 10, 2027 collection day lists 'batteries' without naming types, and the current county site pages do not list them. Call Public Works at (434) 332-9528 to ask about rechargeable, lithium or button batteries. The April 10, 2027 collection day lists 'batteries' without naming types, and the current county site pages do not list them. Call Public Works at (434) 332-9528 to ask about car (lead-acid) batteries. Call Campbell County Public Works, Solid Waste at (434) 332-9528.",
+          "sources": [
+            "va_lyn_hhw",
+            "va_cc_items"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "facility",
+        "facility": "va_cc_livestock_road",
+        "why": "The county takes used motor oil at the Livestock Road site, open 6:30 a.m. to 9 p.m. daily. Bring it in closed containers, not mixed with antifreeze. The yearly collection day also takes it.",
+        "sources": [
+          "va_cc_items",
+          "va_cc_livestock",
+          "va_lyn_hhw"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "facility",
+        "facility": "va_lynchburg_hhw_day",
+        "why": "Cleaners, drain openers, pesticides, pool chemicals, solvents and similar items go to the yearly collection day on April 10, 2027. Not accepted at county convenience centers.",
+        "sources": [
+          "va_lyn_hhw",
+          "va_cc_hhwpage"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "No Campbell County or Region 2000 page lists clothing or textiles. Call Public Works at (434) 332-9528. Call Campbell County Public Works, Solid Waste at (434) 332-9528.",
+        "sources": [
+          "va_cc_waste"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "facility",
+        "facility": "va_cc_livestock_yard",
+        "why": "Campbell residents may bring their own brush and yard waste to the Livestock Road transfer site only on Saturday, Sunday and Monday, 6:30 a.m. to 9 p.m. On other days the county says to use the Region 2000 landfill or come back on an open day.",
+        "sources": [
+          "va_cc_conv",
+          "va_cc_code",
+          "va_cc_livestock"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "va_cc_items",
+          "va_cc_debris",
+          "va_cc_recycle"
+        ],
+        "why": "OneTrip couldn't confirm Brookneal district's curbside pickup for paper and cardboard. Call Campbell County Public Works, Solid Waste at (434) 332-9528."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "No Campbell page says if empty aerosol cans can be recycled. Ask Public Works at (434) 332-9528. Call Campbell County Public Works, Solid Waste at (434) 332-9528.",
+          "sources": [
+            "va_cc_items"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "facility",
+          "facility": "va_lynchburg_hhw_day",
+          "why": "The collection day accepts aerosols. Take spray paint with contents there on April 10, 2027.",
+          "sources": [
+            "va_lyn_hhw",
+            "va_cc_hhwpage"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "facility",
+          "facility": "va_lynchburg_hhw_day",
+          "why": "The collection day accepts aerosols. Take cans with contents there on April 10, 2027.",
+          "sources": [
+            "va_lyn_hhw",
+            "va_cc_hhwpage"
+          ]
+        },
+        "Not sure": {
+          "type": "facility",
+          "facility": "va_lynchburg_hhw_day",
+          "why": "The collection day accepts aerosols. Take spray paint with contents there on April 10, 2027.",
+          "sources": [
+            "va_lyn_hhw",
+            "va_cc_hhwpage"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Brookneal district's policy for bottles and cans, so it won't guess. Call Campbell County Public Works, Solid Waste at (434) 332-9528.",
+        "sources": [
+          "va_deq_guidance"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Brookneal district's policy for fluorescent tubes, so it won't guess. Call Campbell County Public Works, Solid Waste at (434) 332-9528.",
+          "sources": [
+            "va_deq_guidance"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Brookneal district's policy for CFLs, so it won't guess. Call Campbell County Public Works, Solid Waste at (434) 332-9528.",
+          "sources": [
+            "va_deq_guidance"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Brookneal district's policy for LED and older-style bulbs, so it won't guess. Call Campbell County Public Works, Solid Waste at (434) 332-9528.",
+          "sources": [
+            "va_deq_guidance"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Campbell County Public Works, Solid Waste at (434) 332-9528.",
+          "sources": [
+            "va_deq_guidance"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Brookneal district's policy for car tires, so it won't guess. Call Campbell County Public Works, Solid Waste at (434) 332-9528.",
+        "sources": [
+          "va_deq_guidance"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Brookneal district's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Campbell County Public Works, Solid Waste at (434) 332-9528.",
+          "sources": [
+            "va_deq_guidance"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Brookneal district's policy for large appliances, so it won't guess. Call Campbell County Public Works, Solid Waste at (434) 332-9528.",
+          "sources": [
+            "va_deq_guidance"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Brookneal district's policy for scrap metal, so it won't guess. Call Campbell County Public Works, Solid Waste at (434) 332-9528.",
+          "sources": [
+            "va_deq_guidance"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Campbell County Public Works, Solid Waste at (434) 332-9528.",
+          "sources": [
+            "va_deq_guidance"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Brookneal district's policy for propane tanks, so it won't guess. Call Campbell County Public Works, Solid Waste at (434) 332-9528.",
+          "sources": [
+            "va_deq_guidance"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Brookneal district sends these, so it won't guess. Never put one in the trash or recycling. Call Campbell County Public Works, Solid Waste at (434) 332-9528.",
+          "sources": [
+            "va_cc_recycle"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Campbell County Public Works, Solid Waste at (434) 332-9528.",
+          "sources": [
+            "va_deq_guidance"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "va_cc_recycle"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

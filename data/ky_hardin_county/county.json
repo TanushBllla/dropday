@@ -1,0 +1,791 @@
+{
+ "_about": "Hardin County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Hardin County",
+ "state": "KY",
+ "sources": {
+  "ky_hardin_solidwaste": {
+   "title": "Hardin County: Solid Waste, Recycling, & Landfill",
+   "url": "https://hardincountyky.gov/360/Solid-Waste-Recycling-Landfill",
+   "date": "undated web page (lists 2027 events; read 2026-12-16)"
+  },
+  "ky_hardin_recycling": {
+   "title": "Hardin County: Recycling (drop-off trailers, HHW and e-waste)",
+   "url": "https://hardincountyky.gov/347/Recycling",
+   "date": "undated web page"
+  },
+  "ky_hardin_events": {
+   "title": "Hardin County: Free Disposal Events",
+   "url": "https://hardincountyky.gov/569/Free-Disposal-Events",
+   "date": "undated web page (lists 2027 and 2028 events)"
+  },
+  "ky_hardin_trailer_map": {
+   "title": "Hardin County recycling trailer locations (county ArcGIS layer behind its lookup page)",
+   "url": "https://services1.arcgis.com/fYwcHOBzInDTQxh0/arcgis/rest/services/Recycle_Trailer_Locations/FeatureServer/0",
+   "date": "undated web map; read 2026-12-16"
+  },
+  "ky_hardin_trailer_page": {
+   "title": "Hardin County: Find a Recycling Drop-Off Location",
+   "url": "https://hardincountyky.gov/568/Find-a-Recycling-Drop-Off-Location-Near-",
+   "date": "undated web page"
+  },
+  "ky_hardin_ewaste_flyer": {
+   "title": "Hardin County Electronic Scrap event flyer, April 24, 2027",
+   "url": "https://hardincountyky.gov/DocumentCenter/View/3228",
+   "date": "PDF modified 2026-07-10"
+  },
+  "ky_hardin_hhw_flyer_2026": {
+   "title": "Hardin County Household Hazardous Waste event flyer, August 8, 2026",
+   "url": "https://hardincountyky.gov/DocumentCenter/View/3229",
+   "date": "PDF modified 2026-04-28"
+  },
+  "ky_hardin_hhw_brochure": {
+   "title": "Hardin County Household Hazardous Waste / E-waste brochure (What & Where to Recycle)",
+   "url": "https://hardincountyky.gov/DocumentCenter/View/3201",
+   "date": "undated brochure; PDF created 2025-03"
+  },
+  "ky_hardin_landfill_brochure": {
+   "title": "Pearl Hollow Landfill brochure (2027 free service days)",
+   "url": "https://hardincountyky.gov/DocumentCenter/View/3225",
+   "date": "2027 calendar; PDF modified 2026-12-03"
+  },
+  "ky_hardin_bulky": {
+   "title": "Bulky Item Pick-Up Service flyer (Unified Disposal Partners)",
+   "url": "https://hardincountyky.gov/DocumentCenter/View/3386",
+   "date": "PDF modified 2026-11-25"
+  },
+  "ky_eec_recycling": {
+   "title": "KY Energy and Environment Cabinet: Recycling, Composting, Household Hazardous Waste Management",
+   "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Pages/default.aspx",
+   "date": "undated web page (mentions May 2026 grants)"
+  },
+  "ky_eec_electronics": {
+   "title": "KY Energy and Environment Cabinet: Electronics Recycling",
+   "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Pages/electronics-recycling.aspx",
+   "date": "undated web page"
+  },
+  "ky_eec_oil": {
+   "title": "KY Dept for Environmental Protection fact sheet: Disposal of antifreeze and used oil",
+   "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Documents/Disposal%20of%20antifreeze%20and%20used%20oil.pdf",
+   "date": "2017-04-05"
+  },
+  "ky_eec_coordinators": {
+   "title": "KY Energy and Environment Cabinet: Solid Waste Coordinators directory",
+   "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/Documents/Solid%20Waste%20Coordinators.pdf",
+   "date": "Updated 12-11-26 as printed"
+  }
+ },
+ "facilities": {
+  "ky_hardin_trailer_eastview": {
+   "name": "Eastview recycling trailer",
+   "address": "21129 Sonora Hardin Springs Rd, Eastview, KY",
+   "where": "Eastview. Address from the county trailer map.",
+   "phone": "270-360-9207",
+   "sources": [
+    "ky_hardin_trailer_map",
+    "ky_hardin_recycling",
+    "ky_hardin_trailer_page",
+    "ky_hardin_solidwaste"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "00:00",
+      "23:59"
+     ]
+    ],
+    "Tue": [
+     [
+      "00:00",
+      "23:59"
+     ]
+    ],
+    "Wed": [
+     [
+      "00:00",
+      "23:59"
+     ]
+    ],
+    "Thu": [
+     [
+      "00:00",
+      "23:59"
+     ]
+    ],
+    "Fri": [
+     [
+      "00:00",
+      "23:59"
+     ]
+    ],
+    "Sat": [
+     [
+      "00:00",
+      "23:59"
+     ]
+    ],
+    "Sun": [
+     [
+      "00:00",
+      "23:59"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Open 24 hours a day, 7 days a week, no staff or appointment."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Open to all Hardin County residents, in unincorporated areas or within city limits (county solid waste page)."
+   ],
+   "prep": [
+    "Rinse containers.",
+    "Only plastic #1 and #2, aluminum and tin cans, non-greasy cardboard, non-waxy coated paper, newspaper and mixed paper.",
+    "County map says no glass, Styrofoam, magazines, phone books, food wrappers, plastics 3-7, electronics, batteries or appliances."
+   ]
+  },
+  "ky_hardin_trailer_etown_mulberry": {
+   "name": "Elizabethtown recycling trailer",
+   "address": "808 North Mulberry Street, Elizabethtown, KY",
+   "where": "Address from the county trailer map.",
+   "phone": "270-360-9207",
+   "sources": [
+    "ky_hardin_trailer_map",
+    "ky_hardin_recycling",
+    "ky_hardin_trailer_page",
+    "ky_hardin_solidwaste"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "00:00",
+      "23:59"
+     ]
+    ],
+    "Tue": [
+     [
+      "00:00",
+      "23:59"
+     ]
+    ],
+    "Wed": [
+     [
+      "00:00",
+      "23:59"
+     ]
+    ],
+    "Thu": [
+     [
+      "00:00",
+      "23:59"
+     ]
+    ],
+    "Fri": [
+     [
+      "00:00",
+      "23:59"
+     ]
+    ],
+    "Sat": [
+     [
+      "00:00",
+      "23:59"
+     ]
+    ],
+    "Sun": [
+     [
+      "00:00",
+      "23:59"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Open 24 hours a day, 7 days a week, no staff or appointment."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Open to all Hardin County residents, in unincorporated areas or within city limits (county solid waste page)."
+   ],
+   "prep": [
+    "Rinse containers.",
+    "Only plastic #1 and #2, aluminum and tin cans, non-greasy cardboard, non-waxy coated paper, newspaper and mixed paper.",
+    "County map says no glass, Styrofoam, magazines, phone books, food wrappers, plastics 3-7, electronics, batteries or appliances."
+   ]
+  },
+  "ky_hardin_trailer_etown_farmers": {
+   "name": "Elizabethtown Farmers Market recycling trailer",
+   "address": "Corner of Leitchfield Rd (Hwy 62) and Peterson Dr, Elizabethtown, KY",
+   "where": "Elizabethtown Farmers Market, corner of Leitchfield Rd and Peterson Dr.",
+   "phone": "270-360-9207",
+   "sources": [
+    "ky_hardin_trailer_map",
+    "ky_hardin_recycling",
+    "ky_hardin_trailer_page",
+    "ky_hardin_solidwaste"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "00:00",
+      "23:59"
+     ]
+    ],
+    "Tue": [
+     [
+      "00:00",
+      "23:59"
+     ]
+    ],
+    "Wed": [
+     [
+      "00:00",
+      "23:59"
+     ]
+    ],
+    "Thu": [
+     [
+      "00:00",
+      "23:59"
+     ]
+    ],
+    "Fri": [
+     [
+      "00:00",
+      "23:59"
+     ]
+    ],
+    "Sat": [
+     [
+      "00:00",
+      "23:59"
+     ]
+    ],
+    "Sun": [
+     [
+      "00:00",
+      "23:59"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Open 24 hours a day, 7 days a week, no staff or appointment."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Open to all Hardin County residents, in unincorporated areas or within city limits (county solid waste page)."
+   ],
+   "prep": [
+    "Rinse containers.",
+    "Only plastic #1 and #2, aluminum and tin cans, non-greasy cardboard, non-waxy coated paper, newspaper and mixed paper.",
+    "County map says no glass, Styrofoam, magazines, phone books, food wrappers, plastics 3-7, electronics, batteries or appliances."
+   ]
+  },
+  "ky_hardin_trailer_glendale": {
+   "name": "Glendale recycling trailer",
+   "address": "129 College St, Glendale, KY",
+   "where": "Behind East Hardin Middle School.",
+   "phone": "270-360-9207",
+   "sources": [
+    "ky_hardin_trailer_map",
+    "ky_hardin_recycling",
+    "ky_hardin_trailer_page",
+    "ky_hardin_solidwaste"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "00:00",
+      "23:59"
+     ]
+    ],
+    "Tue": [
+     [
+      "00:00",
+      "23:59"
+     ]
+    ],
+    "Wed": [
+     [
+      "00:00",
+      "23:59"
+     ]
+    ],
+    "Thu": [
+     [
+      "00:00",
+      "23:59"
+     ]
+    ],
+    "Fri": [
+     [
+      "00:00",
+      "23:59"
+     ]
+    ],
+    "Sat": [
+     [
+      "00:00",
+      "23:59"
+     ]
+    ],
+    "Sun": [
+     [
+      "00:00",
+      "23:59"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Open 24 hours a day, 7 days a week, no staff or appointment."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Open to all Hardin County residents, in unincorporated areas or within city limits (county solid waste page)."
+   ],
+   "prep": [
+    "Rinse containers.",
+    "Only plastic #1 and #2, aluminum and tin cans, non-greasy cardboard, non-waxy coated paper, newspaper and mixed paper.",
+    "County map says no glass, Styrofoam, magazines, phone books, food wrappers, plastics 3-7, electronics, batteries or appliances."
+   ]
+  },
+  "ky_hardin_trailer_radcliff": {
+   "name": "Radcliff recycling trailer (Public Works)",
+   "address": "610 South Wilson Rd, Radcliff, KY",
+   "where": "Radcliff Public Works. Address from the county trailer map.",
+   "phone": "270-360-9207",
+   "sources": [
+    "ky_hardin_trailer_map",
+    "ky_hardin_recycling",
+    "ky_hardin_trailer_page",
+    "ky_hardin_solidwaste"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "00:00",
+      "23:59"
+     ]
+    ],
+    "Tue": [
+     [
+      "00:00",
+      "23:59"
+     ]
+    ],
+    "Wed": [
+     [
+      "00:00",
+      "23:59"
+     ]
+    ],
+    "Thu": [
+     [
+      "00:00",
+      "23:59"
+     ]
+    ],
+    "Fri": [
+     [
+      "00:00",
+      "23:59"
+     ]
+    ],
+    "Sat": [
+     [
+      "00:00",
+      "23:59"
+     ]
+    ],
+    "Sun": [
+     [
+      "00:00",
+      "23:59"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Open 24 hours a day, 7 days a week, no staff or appointment."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Open to all Hardin County residents, in unincorporated areas or within city limits (county solid waste page)."
+   ],
+   "prep": [
+    "Rinse containers.",
+    "Only plastic #1 and #2, aluminum and tin cans, non-greasy cardboard, non-waxy coated paper, newspaper and mixed paper.",
+    "County map says no glass, Styrofoam, magazines, phone books, food wrappers, plastics 3-7, electronics, batteries or appliances."
+   ]
+  },
+  "ky_hardin_trailer_sonora": {
+   "name": "Sonora recycling trailer",
+   "address": "121 North Maple St, Sonora, KY",
+   "where": "Sonora. Address from the county trailer map.",
+   "phone": "270-360-9207",
+   "sources": [
+    "ky_hardin_trailer_map",
+    "ky_hardin_recycling",
+    "ky_hardin_trailer_page",
+    "ky_hardin_solidwaste"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "00:00",
+      "23:59"
+     ]
+    ],
+    "Tue": [
+     [
+      "00:00",
+      "23:59"
+     ]
+    ],
+    "Wed": [
+     [
+      "00:00",
+      "23:59"
+     ]
+    ],
+    "Thu": [
+     [
+      "00:00",
+      "23:59"
+     ]
+    ],
+    "Fri": [
+     [
+      "00:00",
+      "23:59"
+     ]
+    ],
+    "Sat": [
+     [
+      "00:00",
+      "23:59"
+     ]
+    ],
+    "Sun": [
+     [
+      "00:00",
+      "23:59"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Open 24 hours a day, 7 days a week, no staff or appointment."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Open to all Hardin County residents, in unincorporated areas or within city limits (county solid waste page)."
+   ],
+   "prep": [
+    "Rinse containers.",
+    "Only plastic #1 and #2, aluminum and tin cans, non-greasy cardboard, non-waxy coated paper, newspaper and mixed paper.",
+    "County map says no glass, Styrofoam, magazines, phone books, food wrappers, plastics 3-7, electronics, batteries or appliances."
+   ]
+  },
+  "ky_hardin_trailer_vinegrove": {
+   "name": "Vine Grove recycling trailer",
+   "address": "857 Crume Rd, Vine Grove, KY",
+   "where": "Vine Grove. Address from the county trailer map.",
+   "phone": "270-360-9207",
+   "sources": [
+    "ky_hardin_trailer_map",
+    "ky_hardin_recycling",
+    "ky_hardin_trailer_page",
+    "ky_hardin_solidwaste"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "00:00",
+      "23:59"
+     ]
+    ],
+    "Tue": [
+     [
+      "00:00",
+      "23:59"
+     ]
+    ],
+    "Wed": [
+     [
+      "00:00",
+      "23:59"
+     ]
+    ],
+    "Thu": [
+     [
+      "00:00",
+      "23:59"
+     ]
+    ],
+    "Fri": [
+     [
+      "00:00",
+      "23:59"
+     ]
+    ],
+    "Sat": [
+     [
+      "00:00",
+      "23:59"
+     ]
+    ],
+    "Sun": [
+     [
+      "00:00",
+      "23:59"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Open 24 hours a day, 7 days a week, no staff or appointment."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Open to all Hardin County residents, in unincorporated areas or within city limits (county solid waste page)."
+   ],
+   "prep": [
+    "Rinse containers.",
+    "Only plastic #1 and #2, aluminum and tin cans, non-greasy cardboard, non-waxy coated paper, newspaper and mixed paper.",
+    "County map says no glass, Styrofoam, magazines, phone books, food wrappers, plastics 3-7, electronics, batteries or appliances."
+   ]
+  },
+  "ky_hardin_ewaste_event_2027": {
+   "name": "Hardin County Electronic Scrap Disposal event (April 24, 2027)",
+   "address": "AGC Automotive Americas Plant, Hardin County, KY (street address and ZIP not printed on the flyer)",
+   "where": "Drive-through event at the AGC Automotive Americas plant. Stay in your vehicle.",
+   "phone": "270-360-9207",
+   "sources": [
+    "ky_hardin_ewaste_flyer",
+    "ky_hardin_events"
+   ],
+   "regular_hours": {},
+   "event_dates": {
+    "2027-04-24": [
+     [
+      "08:00",
+      "14:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "One free event a year. Sponsored by AGC Automotive Americas, Tri State Escrap and Altec.",
+    "Flyer says residents only; no businesses or organizations. Drive-through; stay in your vehicle."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Hardin County residents only. No businesses or organizations."
+   ],
+   "prep": [
+    "Stay in your vehicle.",
+    "Wipe personal data from devices first (county tip).",
+    "Not accepted: paint, liquids, mercury items such as thermostats, refrigerators, AC units, food waste, PCB ballasts, toxic waste. Batteries and light bulbs are accepted."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "facility",
+   "facility": "ky_hardin_ewaste_event_2027",
+   "why": "Hardin County's free electronics event is April 24, 2027, 8 AM to 2 PM, for county residents only. It takes computers, laptops, tablets, TVs, printers and phones. The county page says to keep electronics out of the trash. The flyer does not print a street address, so call 270-360-9207 to confirm. Unified Disposal Partners also picks up some computers and TVs up to 60 inches free, up to 3 items a month (270-769-0211).",
+   "sources": [
+    "ky_hardin_ewaste_flyer",
+    "ky_hardin_events",
+    "ky_hardin_recycling",
+    "ky_hardin_bulky"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county recycling trailers do not take plastic bags. The county brochure (undated) lists Best Buy, Lowe's, Walmart and Kroger for plastic bags. Call a store to confirm.",
+   "sources": [
+    "ky_hardin_recycling",
+    "ky_hardin_hhw_brochure"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county and state pages we read do not list a place for clothes or textiles. Call the county solid waste office at 270-360-9207.",
+   "sources": [
+    "ky_hardin_recycling"
+   ]
+  },
+  "yard_waste": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages we read do not say where yard waste goes. Pearl Hollow Landfill takes residential waste for a fee (about $40.84 a load until April 2027), but its page does not list yard waste by name. Call 270-360-9207 or your trash hauler.",
+   "sources": [
+    "ky_hardin_landfill_brochure",
+    "ky_hardin_solidwaste"
+   ]
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "Oil-based paint is taken at the county's yearly household hazardous waste event. Hardin County holds one free household hazardous waste event a year for county residents. The 2027 date is not posted yet (the last one was August 8, 2026). Call 270-360-9207 or text hardincounty to 91896 for the date. The landfill does not take paint.",
+   "sources": [
+    "ky_hardin_hhw_brochure",
+    "ky_hardin_hhw_flyer_2026",
+    "ky_hardin_events",
+    "ky_hardin_landfill_brochure"
+   ]
+  },
+  "paint_latex": {
+   "route": "home",
+   "facility": null,
+   "why": "The county brochure says to take the lid off, let the paint harden (hardware stores sell paint hardener), then put it in your regular trash pickup.",
+   "sources": [
+    "ky_hardin_hhw_brochure"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county page does not say alkaline batteries may go in the trash. Household batteries are taken at the yearly household hazardous waste event. Hardin County holds one free household hazardous waste event a year for county residents. The 2027 date is not posted yet (the last one was August 8, 2026). Call 270-360-9207 or text hardincounty to 91896 for the date.",
+   "sources": [
+    "ky_hardin_hhw_brochure",
+    "ky_hardin_hhw_flyer_2026",
+    "ky_hardin_recycling"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county brochure (undated, PDF created 2025) lists the Hardin County Solid Waste office (Government Center, 150 N Provident Way, Suite 223), Lowe's, Best Buy and Batteries Plus for rechargeable batteries. No walk-in hours are posted for the county office, so call 270-360-9207 first. Batteries are also on the April 24, 2027 electronics event flyer.",
+   "sources": [
+    "ky_hardin_hhw_brochure",
+    "ky_hardin_ewaste_flyer"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county brochure lists E-Town Scrap, John Nichols Used Cars, Batteries Plus and L&G Enterprises for car batteries. The landfill does not take batteries. Call ahead.",
+   "sources": [
+    "ky_hardin_hhw_brochure",
+    "ky_hardin_landfill_brochure"
+   ]
+  },
+  "motor_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "Kentucky says dumping used oil is illegal. The county says used oil may be taken year-round at select auto parts stores, so call ahead. The landfill does not take motor oil. The older county brochure names Meade County Recycling (270-422-2868).",
+   "sources": [
+    "ky_eec_oil",
+    "ky_hardin_recycling",
+    "ky_hardin_landfill_brochure",
+    "ky_hardin_hhw_brochure"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "Cleaners, pesticides, pool chemicals, solvents and similar items are taken at the yearly household hazardous waste event. Hardin County holds one free household hazardous waste event a year for county residents. The 2027 date is not posted yet (the last one was August 8, 2026). Call 270-360-9207 or text hardincounty to 91896 for the date. Never pour them down drains or put them in the trash.",
+   "sources": [
+    "ky_hardin_hhw_brochure",
+    "ky_hardin_hhw_flyer_2026",
+    "ky_hardin_recycling"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages we read do not say what to do with empty spray cans. The recycling trailers take only the listed cans, paper and plastics #1 and #2. Call 270-360-9207.",
+   "sources": [
+    "ky_hardin_recycling",
+    "ky_hardin_trailer_map"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county lists aerosol spray cans as accepted at the yearly household hazardous waste event. Hardin County holds one free household hazardous waste event a year for county residents. The 2027 date is not posted yet (the last one was August 8, 2026). Call 270-360-9207 or text hardincounty to 91896 for the date.",
+   "sources": [
+    "ky_hardin_hhw_brochure",
+    "ky_hardin_events"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county lists aerosol spray cans as accepted at the yearly household hazardous waste event. Hardin County holds one free household hazardous waste event a year for county residents. The 2027 date is not posted yet (the last one was August 8, 2026). Call 270-360-9207 or text hardincounty to 91896 for the date.",
+   "sources": [
+    "ky_hardin_hhw_brochure",
+    "ky_hardin_events"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "facility",
+   "facility": "ky_hardin_trailer_etown_mulberry",
+   "why": "Hardin County has no curbside recycling listed. Its free recycling trailers take non-greasy cardboard, non-waxy coated paper, newspaper and mixed paper 24 hours a day, for all county residents. Not accepted: magazines and phone books. Other trailers: Elizabethtown Farmers Market, Eastview, Glendale, Radcliff, Sonora and Vine Grove.",
+   "sources": [
+    "ky_hardin_solidwaste",
+    "ky_hardin_recycling",
+    "ky_hardin_trailer_map"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "No 2027 household hazardous waste date yet",
+   "detail": "The county says the 2027 household hazardous waste event date is not posted. The county Free Disposal Events page says 'stay tuned for the 2028 event date', while the solid waste page says 2027. The last event was August 8, 2026, 8 AM to 2 PM at Metalsa, 750 N Black Branch Rd, Elizabethtown, residents only. Text hardincounty to 91896 for alerts.",
+   "source": "ky_hardin_events"
+  },
+  {
+   "topic": "Electronics only at one yearly event",
+   "detail": "No year-round county electronics drop-off was found. The event is April 24, 2027, and the flyer prints no street address.",
+   "source": "ky_hardin_ewaste_flyer"
+  },
+  {
+   "topic": "Pearl Hollow Landfill",
+   "detail": "1620 Audubon Trace Rd, Elizabethtown, KY 42701, 270-506-1062. Open Mon-Fri 6 AM to 5 PM and one Saturday a month 7 AM to 2 PM (2027 dates printed in the brochure). Residential loads cost a fee (about $40.84 until April 2027). Free days for county residents (Saturdays): June 5 and September 11, 2027, 7 AM to 2 PM, with no tires, batteries, antifreeze, motor oil or paint. Not routed for any item here.",
+   "source": "ky_hardin_landfill_brochure"
+  },
+  {
+   "topic": "Free bulky item pickup",
+   "detail": "Unified Disposal Partners picks up up to 3 bulky items a month free (mattresses, washers, computers, TVs up to 60 inches). Trash service in unincorporated Hardin County is run by Unified Disposal Partners, 270-769-0211. City residents should ask their city.",
+   "source": "ky_hardin_bulky"
+  },
+  {
+   "topic": "State electronics rules",
+   "detail": "The state page says the public should contact their local Solid Waste Coordinator about e-scrap and that electronics contain hazardous parts. It does not say household electronics are banned from the trash.",
+   "source": "ky_eec_electronics"
+  },
+  {
+   "topic": "Statewide product stewardship",
+   "detail": "No Kentucky statewide paint, battery or thermostat program page was checked or found, so none is cited.",
+   "source": "ky_eec_recycling"
+  }
+ ],
+ "contact": {
+  "name": "Hardin County Solid Waste Department (Stephanie Givens, Solid Waste Coordinator)",
+  "phone": "270-360-9207",
+  "url": "https://hardincountyky.gov/360/Solid-Waste-Recycling-Landfill"
+ },
+ "directory": {
+  "title": "Kentucky Solid Waste Coordinators directory (county contacts)",
+  "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/Documents/Solid%20Waste%20Coordinators.pdf",
+  "agency": "Kentucky Energy and Environment Cabinet, Division of Waste Management"
+ },
+ "unverified": "No ZIP codes were printed by the county for the trailers or event, so addresses have none (Eastview and Elizabethtown listed without ZIP). The county brochure listing where to recycle batteries, oil, plastic bags and tires is undated (PDF created March 2025) and lists private stores. No statewide paint, battery or thermostat stewardship program was checked. State used oil fact sheet is dated 2017. The county events page and solid waste page disagree on whether the next HHW event is 2027 or 2028.",
+ "layer_only": true
+}

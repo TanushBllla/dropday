@@ -1,0 +1,379 @@
+{
+  "region": "District 3 area, Hardeman County, TN",
+  "town": {
+    "name": "District 3 area",
+    "county": "Hardeman County, TN",
+    "geoid": "4706990450",
+    "area": true
+  },
+  "fallback_contact": "Check https://hardemancounty.org/departments-services/solid-waste-landfill/, call Hardeman County Solid Waste & Landfill at (731) 658-6138.",
+  "sources": {
+    "tn_hardeman_sw": {
+      "title": "Solid Waste & Landfill, Hardeman County, Tennessee",
+      "url": "https://hardemancounty.org/departments-services/solid-waste-landfill/",
+      "last_checked": "2026-12-15"
+    },
+    "tn_hhw": {
+      "title": "Household Hazardous Waste Program (HHW), TDEC",
+      "url": "https://www.tn.gov/environment/program-areas/solid-waste/materials-management/hhw-program.html",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "Powell Chapel closed",
+      "detail": "The Powell Chapel Convenience Center is temporarily closed while moving. Call 731-658-3266 (option 4) or 731-658-6138.",
+      "source": "tn_hardeman_sw"
+    },
+    {
+      "topic": "Holidays",
+      "detail": "No 2026 holiday closure dates were found on the county page. Call (731) 658-6138 before a holiday trip.",
+      "source": "tn_hardeman_sw"
+    },
+    {
+      "topic": "Page is undated",
+      "detail": "The county solid waste page has no date, so hours may have changed.",
+      "source": "tn_hardeman_sw"
+    },
+    {
+      "topic": "No event dates",
+      "detail": "The state's 2026 household hazardous waste schedule PDF returned 403 (blocked), and the state page does not mention Hardeman County. No event date is confirmed.",
+      "source": "tn_hhw"
+    },
+    {
+      "topic": "Which site takes what",
+      "detail": "The county names recycling materials but not which site takes each, so no item is routed to a facility. Facilities charge a $10.50 monthly residential fee; who may use each site is not stated.",
+      "source": "tn_hardeman_sw"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Hardeman County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "tn_hardeman_sw"
+    }
+  ],
+  "facilities": {},
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "The county lists recycling of paper, oil, batteries, paints, aluminum cans, tires, cardboard, scrap metal and e-waste, but its page does not say which site takes each material, or whether the landfill (which charges fees) or convenience centers take them from every resident. The state says e-waste is not taken at its mobile hazardous waste events; contact your local solid waste department. Call (731) 658-6138 before you go. Call Hardeman County Solid Waste & Landfill at (731) 658-6138.",
+        "sources": [
+          "tn_hardeman_sw",
+          "tn_hhw"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "The county lists recycling of paper, oil, batteries, paints, aluminum cans, tires, cardboard, scrap metal and e-waste, but its page does not say which site takes each material, or whether the landfill (which charges fees) or convenience centers take them from every resident. The state says e-waste is not taken at its mobile hazardous waste events; contact your local solid waste department. Call (731) 658-6138 before you go. Call Hardeman County Solid Waste & Landfill at (731) 658-6138.",
+        "sources": [
+          "tn_hardeman_sw",
+          "tn_hhw"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The county page does not mention plastic bags. Call (731) 658-6138. Call Hardeman County Solid Waste & Landfill at (731) 658-6138.",
+        "sources": [
+          "tn_hardeman_sw"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "The county lists paints as recycling but not which kinds or which site. The state says oil-based paint is collected only at fixed sites such as convenience or recycling centers. Call (731) 658-6138 before you go. Call Hardeman County Solid Waste & Landfill at (731) 658-6138.",
+          "sources": [
+            "tn_hardeman_sw",
+            "tn_hhw"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "home",
+          "why": "No trip needed: the state says you can use up latex paint, give it away, or dry it out and put it in the regular garbage. Mobile hazardous waste events do not take paint.",
+          "sources": [
+            "tn_hardeman_sw",
+            "tn_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. The county lists paints as recycling but not which kinds or which site. The state says oil-based paint is collected only at fixed sites such as convenience or recycling centers. Call (731) 658-6138 before you go. No trip needed: the state says you can use up latex paint, give it away, or dry it out and put it in the regular garbage. Mobile hazardous waste events do not take paint. Call Hardeman County Solid Waste & Landfill at (731) 658-6138.",
+          "sources": [
+            "tn_hardeman_sw",
+            "tn_hhw"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "home",
+          "why": "No trip needed: the state says alkaline batteries can go in the trash. They are no longer taken at state mobile events.",
+          "sources": [
+            "tn_hardeman_sw",
+            "tn_hhw"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "The state says rechargeable batteries (Ni-Cd, Ni-MH, lithium-ion) are not taken at its mobile events and can be recycled through Call2Recycle. The county lists batteries as recycling but not which types. Call (731) 658-6138 before you go. Call Hardeman County Solid Waste & Landfill at (731) 658-6138.",
+          "sources": [
+            "tn_hardeman_sw",
+            "tn_hhw"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "The state says lead-acid batteries go to local solid waste departments or auto parts retailers. The county lists batteries as recycling but not which types or site. Call (731) 658-6138 before you go. Call Hardeman County Solid Waste & Landfill at (731) 658-6138.",
+          "sources": [
+            "tn_hardeman_sw",
+            "tn_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. No trip needed: the state says alkaline batteries can go in the trash. They are no longer taken at state mobile events. The state says rechargeable batteries (Ni-Cd, Ni-MH, lithium-ion) are not taken at its mobile events and can be recycled through Call2Recycle. The county lists batteries as recycling but not which types. Call (731) 658-6138 before you go. The state says lead-acid batteries go to local solid waste departments or auto parts retailers. The county lists batteries as recycling but not which types or site. Call (731) 658-6138 before you go. Call Hardeman County Solid Waste & Landfill at (731) 658-6138.",
+          "sources": [
+            "tn_hardeman_sw",
+            "tn_hhw"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "The county lists recycling of paper, oil, batteries, paints, aluminum cans, tires, cardboard, scrap metal and e-waste, but its page does not say which site takes each material, or whether the landfill (which charges fees) or convenience centers take them from every resident. Call (731) 658-6138 before you go. Call Hardeman County Solid Waste & Landfill at (731) 658-6138.",
+        "sources": [
+          "tn_hardeman_sw",
+          "tn_hhw"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "The county page does not list household chemicals. The state runs household hazardous waste mobile events, but its 2026 schedule PDF could not be read (blocked), so no Hardeman County date is confirmed. Check the state page or call the county. Call Hardeman County Solid Waste & Landfill at (731) 658-6138.",
+        "sources": [
+          "tn_hardeman_sw",
+          "tn_hhw"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The county page does not mention clothing or textiles. Call (731) 658-6138. Call Hardeman County Solid Waste & Landfill at (731) 658-6138.",
+        "sources": [
+          "tn_hardeman_sw"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "The county page does not list yard waste. Call (731) 658-6138 to ask whether convenience centers take it. Call Hardeman County Solid Waste & Landfill at (731) 658-6138.",
+        "sources": [
+          "tn_hardeman_sw"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "tn_hardeman_sw"
+        ],
+        "why": "OneTrip couldn't confirm District 3 area's curbside pickup for paper and cardboard. Call Hardeman County Solid Waste & Landfill at (731) 658-6138."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The county page does not mention aerosol cans. Call (731) 658-6138 before you go. Call Hardeman County Solid Waste & Landfill at (731) 658-6138.",
+          "sources": [
+            "tn_hardeman_sw"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "The county page does not mention spray paint. The state lists aerosols as accepted at its mobile events, but no Hardeman County date was confirmed. Call (731) 658-6138 before you go. Call Hardeman County Solid Waste & Landfill at (731) 658-6138.",
+          "sources": [
+            "tn_hardeman_sw",
+            "tn_hhw"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "The county page does not mention aerosol cans. The state lists aerosols as accepted at its mobile events, but no Hardeman County date was confirmed. Call (731) 658-6138 before you go. Call Hardeman County Solid Waste & Landfill at (731) 658-6138.",
+          "sources": [
+            "tn_hardeman_sw",
+            "tn_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. The county page does not mention spray paint. The state lists aerosols as accepted at its mobile events, but no Hardeman County date was confirmed. Call (731) 658-6138 before you go. The county page does not mention aerosol cans. The state lists aerosols as accepted at its mobile events, but no Hardeman County date was confirmed. Call (731) 658-6138 before you go. Call Hardeman County Solid Waste & Landfill at (731) 658-6138.",
+          "sources": [
+            "tn_hardeman_sw",
+            "tn_hhw"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find District 3 area's policy for bottles and cans, so it won't guess. Call Hardeman County Solid Waste & Landfill at (731) 658-6138.",
+        "sources": [
+          "tn_hhw"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 3 area's policy for fluorescent tubes, so it won't guess. Call Hardeman County Solid Waste & Landfill at (731) 658-6138.",
+          "sources": [
+            "tn_hhw"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 3 area's policy for CFLs, so it won't guess. Call Hardeman County Solid Waste & Landfill at (731) 658-6138.",
+          "sources": [
+            "tn_hhw"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 3 area's policy for LED and older-style bulbs, so it won't guess. Call Hardeman County Solid Waste & Landfill at (731) 658-6138.",
+          "sources": [
+            "tn_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Hardeman County Solid Waste & Landfill at (731) 658-6138.",
+          "sources": [
+            "tn_hhw"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find District 3 area's policy for car tires, so it won't guess. Call Hardeman County Solid Waste & Landfill at (731) 658-6138.",
+        "sources": [
+          "tn_hhw"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 3 area's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Hardeman County Solid Waste & Landfill at (731) 658-6138.",
+          "sources": [
+            "tn_hhw"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 3 area's policy for large appliances, so it won't guess. Call Hardeman County Solid Waste & Landfill at (731) 658-6138.",
+          "sources": [
+            "tn_hhw"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 3 area's policy for scrap metal, so it won't guess. Call Hardeman County Solid Waste & Landfill at (731) 658-6138.",
+          "sources": [
+            "tn_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Hardeman County Solid Waste & Landfill at (731) 658-6138.",
+          "sources": [
+            "tn_hhw"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 3 area's policy for propane tanks, so it won't guess. Call Hardeman County Solid Waste & Landfill at (731) 658-6138.",
+          "sources": [
+            "tn_hhw"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where District 3 area sends these, so it won't guess. Never put one in the trash or recycling. Call Hardeman County Solid Waste & Landfill at (731) 658-6138.",
+          "sources": [
+            "tn_hardeman_sw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Hardeman County Solid Waste & Landfill at (731) 658-6138.",
+          "sources": [
+            "tn_hhw"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "tn_hardeman_sw"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

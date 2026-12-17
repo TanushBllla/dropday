@@ -1,0 +1,535 @@
+{
+  "region": "Manastash Ridge area, Kittitas County, WA",
+  "town": {
+    "name": "Manastash Ridge area",
+    "county": "Kittitas County, WA",
+    "geoid": "5303791890",
+    "area": true
+  },
+  "fallback_contact": "Check https://1800recycle.wa.gov/, call Washington Recycles (Ecology) 1-800-RECYCLE at 1-800-732-9253.",
+  "sources": {
+    "wa_kit_transfer": {
+      "title": "Kittitas County Solid Waste: Transfer Stations (Self Haul)",
+      "url": "https://www.co.kittitas.wa.us/solid-waste/transfer-stations.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "wa_kit_mrw": {
+      "title": "Kittitas County Solid Waste: Moderate Risk Waste",
+      "url": "https://www.co.kittitas.wa.us/solid-waste/moderate-risk.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "wa_kit_battery": {
+      "title": "Kittitas County Solid Waste: Battery Recycling",
+      "url": "https://www.co.kittitas.wa.us/solid-waste/battery-recycling.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "wa_kit_prevention": {
+      "title": "Kittitas County Solid Waste: Waste Prevention and Recycling",
+      "url": "https://www.co.kittitas.wa.us/solid-waste/waste-prevention.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "wa_kit_compost": {
+      "title": "Kittitas County Solid Waste: Composting",
+      "url": "https://www.co.kittitas.wa.us/solid-waste/composting.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "wa_kit_special": {
+      "title": "Kittitas County Solid Waste: Special Wastes",
+      "url": "https://www.co.kittitas.wa.us/solid-waste/special-waste.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "wa_kit_holidays": {
+      "title": "Kittitas County courthouse holiday schedule (Closures link on the transfer station page)",
+      "url": "https://www.co.kittitas.wa.us/boc/closures.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "wa_ecy_ecycle": {
+      "title": "Ecology: E-Cycle Washington",
+      "url": "https://ecology.wa.gov/waste-toxics/reducing-recycling-waste/our-recycling-programs/electronics-e-cycle",
+      "last_checked": "2026-12-15"
+    },
+    "wa_ecy_paint": {
+      "title": "Ecology: Paint stewardship (PaintCare Washington)",
+      "url": "https://ecology.wa.gov/waste-toxics/reducing-recycling-waste/our-recycling-programs/paint-stewardship",
+      "last_checked": "2026-12-15"
+    },
+    "wa_ecy_battery": {
+      "title": "Ecology: Battery stewardship",
+      "url": "https://ecology.wa.gov/waste-toxics/reducing-recycling-waste/our-recycling-programs/battery-stewardship",
+      "last_checked": "2026-12-15"
+    },
+    "wa_ecy_lights": {
+      "title": "Ecology: Mercury lights (LightRecycle)",
+      "url": "https://ecology.wa.gov/waste-toxics/reducing-recycling-waste/our-recycling-programs/mercury-lights",
+      "last_checked": "2026-12-15"
+    },
+    "wa_ecy_hhw": {
+      "title": "Ecology: Find a moderate risk waste disposal site",
+      "url": "https://ecology.wa.gov/Waste-Toxics/Community-waste-toxics/Household-hazardous-waste-MRW/Find-a-household-hazardous-waste-site",
+      "last_checked": "2026-12-15"
+    },
+    "wa_ecy_bags": {
+      "title": "Ecology: Plastic bag ban",
+      "url": "https://ecology.wa.gov/waste-toxics/reducing-recycling-waste/plastic-bag-ban",
+      "last_checked": "2026-12-15"
+    },
+    "wa_ecy_rra": {
+      "title": "Ecology: Recycling Reform Act",
+      "url": "https://ecology.wa.gov/waste-toxics/reducing-recycling-waste/our-recycling-programs/recycling-reform-act",
+      "last_checked": "2026-12-15"
+    },
+    "manastash_ridge_area_items_1": {
+      "title": "Manastash Ridge area: Recycling information",
+      "url": "https://1800recycle.wa.gov/",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "Appointment only",
+      "detail": "The county hazardous waste facility (925 Industrial Way, Ellensburg) takes residents only by appointment. Call 509-962-7542.",
+      "source": "wa_kit_mrw"
+    },
+    {
+      "topic": "No holiday closure list",
+      "detail": "The transfer station pages link to the courthouse holiday schedule, which does not name the transfer stations. Closure dates were not recorded; call before a holiday.",
+      "source": "wa_kit_holidays"
+    },
+    {
+      "topic": "No event dates",
+      "detail": "No one-day collection events were posted on the county pages checked.",
+      "source": "wa_kit_mrw"
+    },
+    {
+      "topic": "Statewide battery program",
+      "detail": "Washington's battery stewardship collection sites begin accepting portable batteries July 1, 2027. Ecology conditionally approved the plan on 2026-12-14.",
+      "source": "wa_ecy_battery"
+    },
+    {
+      "topic": "Electronics",
+      "detail": "E-Cycle Washington is free for TVs, computers, laptops, monitors, tablets, e-readers and portable DVD players. Keyboards, printers and mice are not covered. Some sites turn away badly damaged items.",
+      "source": "wa_ecy_ecycle"
+    },
+    {
+      "topic": "Electric vehicle batteries",
+      "detail": "The county cannot accept EV batteries; contact the car maker.",
+      "source": "wa_kit_battery"
+    },
+    {
+      "topic": "Jerrol's battery drop-off",
+      "detail": "Jerrol's, 111 E University Way, Ellensburg, takes batteries (not lead acid) but is a private store with no posted hours, so it is not listed as a facility.",
+      "source": "wa_kit_battery"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Kittitas County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "wa_kit_transfer"
+    }
+  ],
+  "facilities": {
+    "wa_kit_ellensburg_ts": {
+      "name": "Ellensburg Transfer Station and Solid Waste Programs office",
+      "address": "2603 W Green Ave, Ellensburg, WA 98926",
+      "where": "County-owned transfer station; recycling bins are at the approach, compost facility on site.",
+      "regular_hours": {
+        "Mon": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "Tue": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "Wed": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "Thu": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "Fri": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "Sat": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ]
+      },
+      "phone": "509-962-7072",
+      "sources": [
+        "wa_kit_transfer",
+        "wa_kit_battery",
+        "wa_kit_mrw",
+        "wa_kit_prevention",
+        "wa_kit_compost"
+      ],
+      "schedule_notes": [
+        "Mon to Sat, 8 am to 4 pm, as posted by the county.",
+        "The page links a Closures page; it is the courthouse holiday list, which does not name the transfer stations. Call before a holiday."
+      ],
+      "closures": [],
+      "closures_checked": false,
+      "eligibility_known": true,
+      "eligibility": [
+        "Open to self-haulers (people who bring their own materials). The page posts no residency rule for the recycling, battery, oil or yard waste drop-offs."
+      ],
+      "prep": [
+        "Yard waste must be kept separate from garbage; contaminated loads are charged the garbage rate.",
+        "Garbage and yard waste have fees (yard waste $96 per ton, $8 minimum, as of 2025-10-01). Recycling drop-off is free.",
+        "Lead acid batteries go on the pallets outside by the used oil tanks."
+      ]
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "E-Cycle Washington takes TVs, computers, laptops and monitors for free, but at its own sites, not the county ones. Find a site at https://ecyclewa.org/ or call 1-800-RECYCLE. The county says TVs and electronics are not accepted in its transfer station recycling. Call Washington Recycles (Ecology) 1-800-RECYCLE at 1-800-732-9253.",
+        "sources": [
+          "wa_ecy_ecycle",
+          "wa_kit_prevention",
+          "wa_kit_special"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "E-Cycle Washington takes TVs, computers, laptops and monitors for free, but at its own sites, not the county ones. Find a site at https://ecyclewa.org/ or call 1-800-RECYCLE. The county says TVs and electronics are not accepted in its transfer station recycling. Call Washington Recycles (Ecology) 1-800-RECYCLE at 1-800-732-9253.",
+        "sources": [
+          "wa_ecy_ecycle",
+          "wa_kit_prevention",
+          "wa_kit_special"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The county lists plastic bags and film as not accepted in its drop-off recycling. The state page does not say where used bags should go. Washington bans single-use plastic carryout bags in stores, so reuse thick reusable bags. Call Kittitas County Solid Waste at 509-962-7542. Call Washington Recycles (Ecology) 1-800-RECYCLE at 1-800-732-9253.",
+        "sources": [
+          "wa_kit_prevention",
+          "wa_ecy_bags"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "The county takes oil-based paint at its moderate risk waste facility, by appointment only. Call 509-962-7542 to book. PaintCare also takes oil-based paint from households at drop-off sites; find one at https://www.paintcare.org/drop-off-sites/ and call first. Call Washington Recycles (Ecology) 1-800-RECYCLE at 1-800-732-9253.",
+          "sources": [
+            "wa_kit_mrw",
+            "wa_ecy_paint"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "home",
+          "why": "No trip needed: the county says latex paint can be dried out with cat litter or sawdust, then go in the regular trash with the lid off. PaintCare also takes latex paint for free at drop-off sites (https://www.paintcare.org/drop-off-sites/) if you would rather not dry it.",
+          "sources": [
+            "wa_kit_mrw",
+            "wa_ecy_paint"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. The county takes oil-based paint at its moderate risk waste facility, by appointment only. Call 509-962-7542 to book. PaintCare also takes oil-based paint from households at drop-off sites; find one at https://www.paintcare.org/drop-off-sites/ and call first. No trip needed: the county says latex paint can be dried out with cat litter or sawdust, then go in the regular trash with the lid off. PaintCare also takes latex paint for free at drop-off sites (https://www.paintcare.org/drop-off-sites/) if you would rather not dry it. Call Washington Recycles (Ecology) 1-800-RECYCLE at 1-800-732-9253.",
+          "sources": [
+            "wa_kit_mrw",
+            "wa_ecy_paint"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "facility",
+          "facility": "wa_kit_ellensburg_ts",
+          "why": "The county takes household (dry cell) batteries at its battery drop-offs. Ellensburg is the Solid Waste office; others are Cle Elum Transfer Station and Jerrol's, 111 E University Way, Ellensburg (store hours not posted). No need to sort or tape.",
+          "sources": [
+            "wa_kit_battery",
+            "wa_kit_prevention"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "facility",
+          "facility": "wa_kit_ellensburg_ts",
+          "why": "The county's OneDrum program takes single-use and rechargeable batteries, including coin cells, in one drum with no sorting or taping. Also at Cle Elum Transfer Station and Jerrol's in Ellensburg. Electric vehicle batteries are not accepted; call the car maker. The statewide battery program starts collecting July 1, 2027.",
+          "sources": [
+            "wa_kit_battery",
+            "wa_ecy_battery"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "facility",
+          "facility": "wa_kit_ellensburg_ts",
+          "why": "Car, tractor, four-wheeler and motorbike batteries are taken at the Solid Waste office in Ellensburg; leave them on the pallets outside by the used oil tanks. Also at Cle Elum Transfer Station. Not accepted at Jerrol's.",
+          "sources": [
+            "wa_kit_battery",
+            "wa_kit_mrw"
+          ]
+        },
+        "Not sure": {
+          "type": "facility",
+          "facility": "wa_kit_ellensburg_ts",
+          "why": "The county takes household (dry cell) batteries at its battery drop-offs. Ellensburg is the Solid Waste office; others are Cle Elum Transfer Station and Jerrol's, 111 E University Way, Ellensburg (store hours not posted). No need to sort or tape.",
+          "sources": [
+            "wa_kit_battery",
+            "wa_kit_prevention"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "facility",
+        "facility": "wa_kit_ellensburg_ts",
+        "why": "Used oil can go in the self-serve recycling tanks at the Solid Waste Programs site in Ellensburg. Also at the Cle Elum Transfer Station. Antifreeze is taken at both too.",
+        "sources": [
+          "wa_kit_mrw",
+          "wa_kit_battery"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "Household hazardous waste (paints, thinners, cleaners, automotive and garden products) goes to the county moderate risk waste facility, 925 Industrial Way, Ellensburg, free for residents but by appointment only. Call 509-962-7542 to book. Mercury lights can go to a LightRecycle site; find one at https://www.lightrecycle.org/collection-site-locator/. Call Washington Recycles (Ecology) 1-800-RECYCLE at 1-800-732-9253.",
+        "sources": [
+          "wa_kit_mrw",
+          "wa_ecy_hhw",
+          "wa_ecy_lights"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The county and state pages checked do not list clothing or textiles. Ask Kittitas County Solid Waste at 509-962-7542 or call 1-800-RECYCLE. Call Washington Recycles (Ecology) 1-800-RECYCLE at 1-800-732-9253.",
+        "sources": [
+          "wa_kit_prevention",
+          "wa_ecy_hhw"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "facility",
+        "facility": "wa_kit_ellensburg_ts",
+        "why": "The county takes yard waste at both transfer stations, kept separate from garbage and without plastic bags. There is a fee (yard waste $96 per ton, $8 minimum, as of 2025-10-01). Also at Cle Elum Transfer Station. Paper yard waste bags are fine.",
+        "sources": [
+          "wa_kit_compost",
+          "wa_kit_transfer"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "wa_kit_prevention",
+          "wa_kit_transfer",
+          "wa_ecy_rra"
+        ],
+        "why": "OneTrip couldn't confirm Manastash Ridge area's curbside pickup for paper and cardboard. Call Washington Recycles (Ecology) 1-800-RECYCLE at 1-800-732-9253."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The county pages do not say what to do with empty spray cans. Ask Kittitas County Solid Waste at 509-962-7542. Call Washington Recycles (Ecology) 1-800-RECYCLE at 1-800-732-9253.",
+          "sources": [
+            "wa_kit_mrw",
+            "wa_kit_prevention"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "PaintCare does not accept aerosol spray cans. The county lists paints and similar products for its moderate risk waste facility (by appointment, 509-962-7542) but does not name spray paint, so ask them first. Call Washington Recycles (Ecology) 1-800-RECYCLE at 1-800-732-9253.",
+          "sources": [
+            "wa_ecy_paint",
+            "wa_kit_mrw"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "The county lists household hazardous products for its moderate risk waste facility (by appointment, 509-962-7542) but does not name aerosol cans. Ask before you go. Call Washington Recycles (Ecology) 1-800-RECYCLE at 1-800-732-9253.",
+          "sources": [
+            "wa_kit_mrw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. PaintCare does not accept aerosol spray cans. The county lists paints and similar products for its moderate risk waste facility (by appointment, 509-962-7542) but does not name spray paint, so ask them first. The county lists household hazardous products for its moderate risk waste facility (by appointment, 509-962-7542) but does not name aerosol cans. Ask before you go. Call Washington Recycles (Ecology) 1-800-RECYCLE at 1-800-732-9253.",
+          "sources": [
+            "wa_ecy_paint",
+            "wa_kit_mrw"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Manastash Ridge area's policy for bottles and cans, so it won't guess. Call Washington Recycles (Ecology) 1-800-RECYCLE at 1-800-732-9253.",
+        "sources": [
+          "manastash_ridge_area_items_1"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Manastash Ridge area's policy for fluorescent tubes, so it won't guess. Call Washington Recycles (Ecology) 1-800-RECYCLE at 1-800-732-9253.",
+          "sources": [
+            "manastash_ridge_area_items_1"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Manastash Ridge area's policy for CFLs, so it won't guess. Call Washington Recycles (Ecology) 1-800-RECYCLE at 1-800-732-9253.",
+          "sources": [
+            "manastash_ridge_area_items_1"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Manastash Ridge area's policy for LED and older-style bulbs, so it won't guess. Call Washington Recycles (Ecology) 1-800-RECYCLE at 1-800-732-9253.",
+          "sources": [
+            "manastash_ridge_area_items_1"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Washington Recycles (Ecology) 1-800-RECYCLE at 1-800-732-9253.",
+          "sources": [
+            "manastash_ridge_area_items_1"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Manastash Ridge area's policy for car tires, so it won't guess. Call Washington Recycles (Ecology) 1-800-RECYCLE at 1-800-732-9253.",
+        "sources": [
+          "manastash_ridge_area_items_1"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Manastash Ridge area's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Washington Recycles (Ecology) 1-800-RECYCLE at 1-800-732-9253.",
+          "sources": [
+            "manastash_ridge_area_items_1"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Manastash Ridge area's policy for large appliances, so it won't guess. Call Washington Recycles (Ecology) 1-800-RECYCLE at 1-800-732-9253.",
+          "sources": [
+            "manastash_ridge_area_items_1"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Manastash Ridge area's policy for scrap metal, so it won't guess. Call Washington Recycles (Ecology) 1-800-RECYCLE at 1-800-732-9253.",
+          "sources": [
+            "manastash_ridge_area_items_1"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Washington Recycles (Ecology) 1-800-RECYCLE at 1-800-732-9253.",
+          "sources": [
+            "manastash_ridge_area_items_1"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Manastash Ridge area's policy for propane tanks, so it won't guess. Call Washington Recycles (Ecology) 1-800-RECYCLE at 1-800-732-9253.",
+          "sources": [
+            "manastash_ridge_area_items_1"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Manastash Ridge area sends these, so it won't guess. Never put one in the trash or recycling. Call Washington Recycles (Ecology) 1-800-RECYCLE at 1-800-732-9253.",
+          "sources": [
+            "wa_kit_transfer"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Washington Recycles (Ecology) 1-800-RECYCLE at 1-800-732-9253.",
+          "sources": [
+            "manastash_ridge_area_items_1"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "wa_kit_transfer"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

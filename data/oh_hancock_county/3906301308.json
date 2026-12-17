@@ -1,0 +1,717 @@
+{
+  "region": "Allen township, Hancock County, OH",
+  "town": {
+    "name": "Allen township",
+    "county": "Hancock County, OH",
+    "geoid": "3906301308",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.co.hancock.oh.us/280/Solid-Waste-Recycling, call Hancock County Solid Waste Management District at 419-424-7210.",
+  "sources": {
+    "oh_hancock_recycling_bins": {
+      "title": "Hancock County SWMD - Recycling Bins (drop-off unit list, accepted items, textile bins)",
+      "url": "https://www.co.hancock.oh.us/292/Recycling-Bins",
+      "last_checked": "2026-12-15"
+    },
+    "oh_hancock_community": {
+      "title": "Hancock County SWMD - Community Recycling (remote units, HHW/paint, electronics, tires, trees)",
+      "url": "https://www.co.hancock.oh.us/290/Community-Recycling",
+      "last_checked": "2026-12-15"
+    },
+    "oh_hancock_landfill": {
+      "title": "Hancock County Sanitary Landfill page (hours, guidelines, 2026 holiday hours)",
+      "url": "https://www.co.hancock.oh.us/283/Landfill",
+      "last_checked": "2026-12-15"
+    },
+    "oh_hancock_swr": {
+      "title": "Hancock County Solid Waste / Recycling main page",
+      "url": "https://www.co.hancock.oh.us/280/Solid-Waste-Recycling",
+      "last_checked": "2026-12-15"
+    },
+    "oh_hancock_compost": {
+      "title": "Hancock County SWMD - Compost (registered yard waste composting sites)",
+      "url": "https://www.co.hancock.oh.us/281/Compost",
+      "last_checked": "2026-12-15"
+    },
+    "oh_hancock_directory": {
+      "title": "Hancock County SWMD Household Recycling Directory: Recycling/Disposal Options",
+      "url": "https://www.co.hancock.oh.us/DocumentCenter/View/1536",
+      "last_checked": "2026-12-15"
+    },
+    "oh_hancock_unitmap": {
+      "title": "Rumpke / Hancock County SWMD Recycling Unit Location map",
+      "url": "https://www.co.hancock.oh.us/DocumentCenter/View/1114",
+      "last_checked": "2026-12-15"
+    },
+    "oh_epa_battery": {
+      "title": "Ohio EPA: Safe Recycling and Disposal of Household Batteries",
+      "url": "https://dam.assets.ohio.gov/image/upload/epa.ohio.gov/Portals/31/document/general/Battery-Disposal-FS.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "oh_epa_leadacid": {
+      "title": "Ohio EPA: Lead-Acid Batteries Must be Recycled (ORC 3734.91-.915)",
+      "url": "https://dam.assets.ohio.gov/image/upload/epa.ohio.gov/Portals/32/pdf/LeadAcidBatteryGuidance.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "oh_epa_hhwevents": {
+      "title": "Ohio EPA: Special Collection Events by solid waste district",
+      "url": "https://dam.assets.ohio.gov/image/upload/epa.ohio.gov/Portals/34/document/general/HHW%20collection%20events.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "oh_epa_swmd_report": {
+      "title": "Ohio EPA SWMD Coordinator/Director Report (lists every solid waste district with phone and website)",
+      "url": "https://dam.assets.ohio.gov/image/upload/epa.ohio.gov/Portals/34/document/general/swmd_contacts.pdf",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "2027 event dates not posted",
+      "detail": "The household hazardous waste, paint and electronics event (Hancock County Fairgrounds, 1017 E. Sandusky St) is listed as June 2027, TBD. Paper shredding and tire events are also TBD. Hancock County residents only; proof of residency required; no businesses.",
+      "source": "oh_hancock_community"
+    },
+    {
+      "topic": "Out-of-date state list",
+      "detail": "Ohio EPA's Dec 2021 events list says electronics are taken year-round at Litter Landing and HHW weekly. The county's current page says electronics are event-only. OneTrip uses the county page.",
+      "source": "oh_epa_hhwevents"
+    },
+    {
+      "topic": "Recycling bin sites",
+      "detail": "The recycling units are single-stream, emptied on set days, and sites can be full or delayed in holidays and winter weather. The Findlay Green Waste Site unit (330 N. Cory St) is new as of 3/09/26.",
+      "source": "oh_hancock_unitmap"
+    },
+    {
+      "topic": "Christmas trees",
+      "detail": "Bare trees accepted Dec 26 2026 to Jan 16 2027 at the landfill (3763 CR 140) and Kaleidoscope Farms (14841 CR 54, Mt. Cory).",
+      "source": "oh_hancock_community"
+    },
+    {
+      "topic": "Tires",
+      "detail": "Free tire event is TBD for 2027 (up to 4 car or light-truck tires, 17 inches or less, off the rim). Tires can also be dropped for a fee at the landfill.",
+      "source": "oh_hancock_community"
+    },
+    {
+      "topic": "Retail businesses",
+      "detail": "Auto parts, grocery and thrift stores are private businesses taken from the county directory (updated 9/23/2025). Hours are as printed; ZIP codes were not printed. Call to confirm.",
+      "source": "oh_hancock_directory"
+    },
+    {
+      "topic": "Mailing and office address",
+      "detail": "District office: 300 S Main St, Findlay, OH 45840; recycling hub (former Litter Landing): 1720 E Sandusky St. The hub's hours and accepted items are not posted on the pages read.",
+      "source": "oh_hancock_recycling_bins"
+    },
+    {
+      "topic": "Landfill holiday hours conflict",
+      "detail": "Closed Dec 25 2026 and Jan 1 2027. For Dec 24 and Dec 31 the landfill page shows both 'open 7:00 to 11:30 am' and 'closed'. Call 419-299-3638. 2027 holiday closures are not posted.",
+      "source": "oh_hancock_landfill"
+    },
+    {
+      "topic": "State locator link not working",
+      "detail": "Ohio EPA's battery fact sheet points to a Recycling Facility Locator and the EPA's district list page, but those epa.ohio.gov pages returned 'not found' on Dec 16 2026. OneTrip links the Ohio EPA district contact report instead.",
+      "source": "oh_epa_swmd_report"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Hancock County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "oh_hancock_recycling_bins"
+    }
+  ],
+  "facilities": {
+    "oh_hancock_county_building_unit": {
+      "name": "Hancock County Building recycling unit (SWMD/Rumpke)",
+      "address": "401 Olive Street, Findlay, OH 45840",
+      "where": "Single-stream recycling bin at the county building",
+      "regular_hours": {
+        "Mon": [
+          [
+            "00:00",
+            "23:59"
+          ]
+        ],
+        "Tue": [
+          [
+            "00:00",
+            "23:59"
+          ]
+        ],
+        "Wed": [
+          [
+            "00:00",
+            "23:59"
+          ]
+        ],
+        "Thu": [
+          [
+            "00:00",
+            "23:59"
+          ]
+        ],
+        "Fri": [
+          [
+            "00:00",
+            "23:59"
+          ]
+        ],
+        "Sat": [
+          [
+            "00:00",
+            "23:59"
+          ]
+        ],
+        "Sun": [
+          [
+            "00:00",
+            "23:59"
+          ]
+        ]
+      },
+      "phone": "419-424-7210",
+      "sources": [
+        "oh_hancock_recycling_bins",
+        "oh_hancock_community",
+        "oh_hancock_unitmap"
+      ],
+      "schedule_notes": [
+        "County page says units are open 24/7; the bins are emptied on set days (this one Tue/Fri) and may be full or delayed in holidays and winter weather. About 17 units are listed countywide; use another if full."
+      ],
+      "closures": [],
+      "closures_checked": false,
+      "eligibility_known": true,
+      "eligibility": [
+        "Open to anyone; no restriction stated."
+      ],
+      "prep": [
+        "Do not bag recyclables. Flatten cardboard. Glass bottles and jars only, lids off.",
+        "Put everything inside the bin, not on the ground.",
+        "No plastic bags, Styrofoam, batteries or electronics."
+      ]
+    },
+    "oh_advanced_auto_1": {
+      "name": "Advanced Auto Parts (Tiffin Ave)",
+      "address": "932 Tiffin Ave, Findlay, OH",
+      "where": "Retail auto parts store",
+      "regular_hours": {
+        "Mon": [
+          [
+            "08:00",
+            "21:00"
+          ]
+        ],
+        "Tue": [
+          [
+            "08:00",
+            "21:00"
+          ]
+        ],
+        "Wed": [
+          [
+            "08:00",
+            "21:00"
+          ]
+        ],
+        "Thu": [
+          [
+            "08:00",
+            "21:00"
+          ]
+        ],
+        "Fri": [
+          [
+            "08:00",
+            "21:00"
+          ]
+        ],
+        "Sat": [
+          [
+            "08:00",
+            "21:00"
+          ]
+        ],
+        "Sun": [
+          [
+            "09:00",
+            "19:00"
+          ]
+        ]
+      },
+      "phone": "419-425-9933",
+      "sources": [
+        "oh_hancock_directory"
+      ],
+      "schedule_notes": [
+        "Hours as printed in the county directory (M-S 8-9, Sun 9-7). The directory prints no ZIP code."
+      ],
+      "closures": [],
+      "closures_checked": false,
+      "eligibility_known": false,
+      "eligibility": [
+        "Private business listed in the county's household recycling directory; call to confirm what it takes and any limits."
+      ],
+      "prep": [
+        "Call first to confirm limits for used oil and old batteries."
+      ]
+    },
+    "oh_kroger_tiffin": {
+      "name": "Kroger (Tiffin Ave)",
+      "address": "1996 Tiffin Ave, Findlay, OH",
+      "where": "Grocery store",
+      "regular_hours": {
+        "Mon": [
+          [
+            "00:00",
+            "23:59"
+          ]
+        ],
+        "Tue": [
+          [
+            "00:00",
+            "23:59"
+          ]
+        ],
+        "Wed": [
+          [
+            "00:00",
+            "23:59"
+          ]
+        ],
+        "Thu": [
+          [
+            "00:00",
+            "23:59"
+          ]
+        ],
+        "Fri": [
+          [
+            "00:00",
+            "23:59"
+          ]
+        ],
+        "Sat": [
+          [
+            "00:00",
+            "23:59"
+          ]
+        ],
+        "Sun": [
+          [
+            "00:00",
+            "23:59"
+          ]
+        ]
+      },
+      "phone": "419-422-1163",
+      "sources": [
+        "oh_hancock_directory"
+      ],
+      "schedule_notes": [
+        "County directory (9/23/2025) prints this store as open 24 hours; the store's own hours were not checked and the bag bin may be inside the store. The directory prints no ZIP code."
+      ],
+      "closures": [],
+      "closures_checked": false,
+      "eligibility_known": false,
+      "eligibility": [
+        "Private business listed in the county's household recycling directory; call to confirm what it takes and any limits."
+      ],
+      "prep": [
+        "Bring clean, dry plastic grocery bags."
+      ]
+    },
+    "oh_goodwill_tiffin": {
+      "name": "Goodwill Industries",
+      "address": "1925 Tiffin Ave, Findlay, OH",
+      "where": "Donation center and thrift store",
+      "regular_hours": {
+        "Mon": [
+          [
+            "09:00",
+            "21:00"
+          ]
+        ],
+        "Tue": [
+          [
+            "09:00",
+            "21:00"
+          ]
+        ],
+        "Wed": [
+          [
+            "09:00",
+            "21:00"
+          ]
+        ],
+        "Thu": [
+          [
+            "09:00",
+            "21:00"
+          ]
+        ],
+        "Fri": [
+          [
+            "09:00",
+            "21:00"
+          ]
+        ],
+        "Sat": [
+          [
+            "09:00",
+            "21:00"
+          ]
+        ],
+        "Sun": [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ]
+      },
+      "phone": "419-424-1361",
+      "sources": [
+        "oh_hancock_directory"
+      ],
+      "schedule_notes": [
+        "Hours as printed in the county directory (M-S 9-9, Sun 10-6). The directory prints no ZIP code."
+      ],
+      "closures": [],
+      "closures_checked": false,
+      "eligibility_known": false,
+      "eligibility": [
+        "Private business listed in the county's household recycling directory; call to confirm what it takes and any limits."
+      ],
+      "prep": [
+        "Bring clean clothes that someone can still wear."
+      ]
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "The county takes TVs, computers, printers and phones from Hancock County households at one yearly event at the fairgrounds (1017 E. Sandusky St). The 2027 date is not posted yet (listed as June 2027, TBD). Electronics are not taken at the recycling bins. The landfill (3763 CR 140) says it accepts TVs of all types for a fee. Call 419-424-7210. Call Hancock County Solid Waste Management District at 419-424-7210.",
+        "sources": [
+          "oh_hancock_community",
+          "oh_hancock_landfill"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "The county takes TVs, computers, printers and phones from Hancock County households at one yearly event at the fairgrounds (1017 E. Sandusky St). The 2027 date is not posted yet (listed as June 2027, TBD). Electronics are not taken at the recycling bins. The landfill (3763 CR 140) says it accepts TVs of all types for a fee. Call 419-424-7210. Call Hancock County Solid Waste Management District at 419-424-7210.",
+        "sources": [
+          "oh_hancock_community",
+          "oh_hancock_landfill"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "facility",
+        "facility": "oh_kroger_tiffin",
+        "why": "The county directory lists Kroger on Tiffin Ave for plastic grocery bags. The county recycling bins do not take plastic bags, so keep them out of those bins.",
+        "sources": [
+          "oh_hancock_directory",
+          "oh_hancock_recycling_bins"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "The county takes oil-based paint, thinners, stains and varnishes at its yearly household hazardous waste event for Hancock County residents. The 2027 date is not posted yet (June 2027, TBD). Bring proof of residency. Call 419-424-7210. Call Hancock County Solid Waste Management District at 419-424-7210.",
+          "sources": [
+            "oh_hancock_community"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "home",
+          "why": "No trip needed: the county says latex paint can be dried out and put in the regular trash. Floor-dry, sawdust or kitty litter helps it dry faster. The yearly hazardous waste event also takes latex paint, up to 10 one-gallon cans per vehicle.",
+          "sources": [
+            "oh_hancock_community"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. The county takes oil-based paint, thinners, stains and varnishes at its yearly household hazardous waste event for Hancock County residents. The 2027 date is not posted yet (June 2027, TBD). Bring proof of residency. Call 419-424-7210. No trip needed: the county says latex paint can be dried out and put in the regular trash. Floor-dry, sawdust or kitty litter helps it dry faster. The yearly hazardous waste event also takes latex paint, up to 10 one-gallon cans per vehicle. Call Hancock County Solid Waste Management District at 419-424-7210.",
+          "sources": [
+            "oh_hancock_community"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "home",
+          "why": "No trip needed: ohio EPA says single-use alkaline and zinc-carbon batteries can safely go in household trash. Do not put them in the recycling bins.",
+          "sources": [
+            "oh_epa_battery"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "Ohio EPA says rechargeable, lithium and button batteries do not go in trash or recycling bins; use a store take-back program or a hazardous waste collection. The county page says rechargeable batteries can be dropped at Lowe's and Home Depot. OneTrip cannot pick a store for you. Tape the ends first. Call Hancock County Solid Waste Management District at 419-424-7210.",
+          "sources": [
+            "oh_epa_battery",
+            "oh_hancock_community"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "facility",
+          "facility": "oh_advanced_auto_1",
+          "why": "The county directory lists Advanced Auto Parts (Tiffin Ave) for car batteries. All Recycling Management (10351 TR 107) is also listed. Ohio law bans putting lead-acid batteries in landfills, and sellers must take your old one back when you buy a new one.",
+          "sources": [
+            "oh_hancock_directory",
+            "oh_epa_leadacid"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. No trip needed: ohio EPA says single-use alkaline and zinc-carbon batteries can safely go in household trash. Do not put them in the recycling bins. Ohio EPA says rechargeable, lithium and button batteries do not go in trash or recycling bins; use a store take-back program or a hazardous waste collection. The county page says rechargeable batteries can be dropped at Lowe's and Home Depot. OneTrip cannot pick a store for you. Tape the ends first. The county directory lists Advanced Auto Parts (Tiffin Ave) for car batteries. All Recycling Management (10351 TR 107) is also listed. Ohio law bans putting lead-acid batteries in landfills, and sellers must take your old one back when you buy a new one. Call Hancock County Solid Waste Management District at 419-424-7210.",
+          "sources": [
+            "oh_epa_battery",
+            "oh_hancock_community",
+            "oh_hancock_directory",
+            "oh_epa_leadacid"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "facility",
+        "facility": "oh_advanced_auto_1",
+        "why": "The county directory lists Advanced Auto Parts (Tiffin Ave) for used motor oil. Maralube Express (2410 N. Main St) and Northside Auto & Truck (310 E. Bigelow St) are also listed. The yearly hazardous waste event takes motor oil too. Do not mix it with other fluids.",
+        "sources": [
+          "oh_hancock_directory",
+          "oh_hancock_community"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "The county takes cleaners, acids, bases, pesticides, mercury and other chemicals at its yearly household hazardous waste event for Hancock County residents. The 2027 date is not posted yet (June 2027, TBD). Bring proof of residency. Call 419-424-7210. Call Hancock County Solid Waste Management District at 419-424-7210.",
+        "sources": [
+          "oh_hancock_community"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "facility",
+        "facility": "oh_goodwill_tiffin",
+        "why": "The county directory lists Goodwill (and City Mission, Chopin Hall and Salvation Army) for clothes that can still be worn. Worn-out textiles with no resale value can go in the county's clothing and shoe bins at 401 Olive St and 7814 County Road 140; do not put textiles in the Rumpke recycling bins.",
+        "sources": [
+          "oh_hancock_directory",
+          "oh_hancock_recycling_bins"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "The landfill says it does not accept brush or yard waste. The county lists registered yard waste composting sites, including the City of Findlay Compost Site at 501 Broad Ave (419-424-7181), but no hours or resident policies. Call before you go. Call Hancock County Solid Waste Management District at 419-424-7210.",
+        "sources": [
+          "oh_hancock_landfill",
+          "oh_hancock_compost"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "oh_hancock_community",
+          "oh_hancock_recycling_bins"
+        ],
+        "why": "OneTrip couldn't confirm Allen township's curbside pickup for paper and cardboard. Call Hancock County Solid Waste Management District at 419-424-7210."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "facility",
+          "facility": "oh_hancock_county_building_unit",
+          "why": "The county's recycling bins accept steel aerosol cans, and the county directory also lists All Recycling Management and Variety Recycling for aerosol cans. Only empty, non-hazardous cans belong in the bins.",
+          "sources": [
+            "oh_hancock_recycling_bins",
+            "oh_hancock_directory",
+            "oh_hancock_unitmap"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "The county's hazardous waste event takes aerosols (and aluminum paint) that are not empty. The 2027 date is not posted yet (June 2027, TBD). Do not put cans with contents in the recycling bins. Call 419-424-7210. Call Hancock County Solid Waste Management District at 419-424-7210.",
+          "sources": [
+            "oh_hancock_community",
+            "oh_hancock_unitmap"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "The county's hazardous waste event takes aerosols that are not empty. The 2027 date is not posted yet (June 2027, TBD). Do not put cans with contents in the recycling bins. Call 419-424-7210. Call Hancock County Solid Waste Management District at 419-424-7210.",
+          "sources": [
+            "oh_hancock_community",
+            "oh_hancock_unitmap"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. The county's hazardous waste event takes aerosols (and aluminum paint) that are not empty. The 2027 date is not posted yet (June 2027, TBD). Do not put cans with contents in the recycling bins. Call 419-424-7210. The county's hazardous waste event takes aerosols that are not empty. The 2027 date is not posted yet (June 2027, TBD). Do not put cans with contents in the recycling bins. Call 419-424-7210. Call Hancock County Solid Waste Management District at 419-424-7210.",
+          "sources": [
+            "oh_hancock_community",
+            "oh_hancock_unitmap"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Allen township's policy for bottles and cans, so it won't guess. Call Hancock County Solid Waste Management District at 419-424-7210.",
+        "sources": [
+          "oh_epa_swmd_report"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Allen township's policy for fluorescent tubes, so it won't guess. Call Hancock County Solid Waste Management District at 419-424-7210.",
+          "sources": [
+            "oh_epa_swmd_report"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Allen township's policy for CFLs, so it won't guess. Call Hancock County Solid Waste Management District at 419-424-7210.",
+          "sources": [
+            "oh_epa_swmd_report"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Allen township's policy for LED and older-style bulbs, so it won't guess. Call Hancock County Solid Waste Management District at 419-424-7210.",
+          "sources": [
+            "oh_epa_swmd_report"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Hancock County Solid Waste Management District at 419-424-7210.",
+          "sources": [
+            "oh_epa_swmd_report"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Allen township's policy for car tires, so it won't guess. Call Hancock County Solid Waste Management District at 419-424-7210.",
+        "sources": [
+          "oh_epa_swmd_report"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Allen township's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Hancock County Solid Waste Management District at 419-424-7210.",
+          "sources": [
+            "oh_epa_swmd_report"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Allen township's policy for large appliances, so it won't guess. Call Hancock County Solid Waste Management District at 419-424-7210.",
+          "sources": [
+            "oh_epa_swmd_report"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Allen township's policy for scrap metal, so it won't guess. Call Hancock County Solid Waste Management District at 419-424-7210.",
+          "sources": [
+            "oh_epa_swmd_report"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Hancock County Solid Waste Management District at 419-424-7210.",
+          "sources": [
+            "oh_epa_swmd_report"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Allen township's policy for propane tanks, so it won't guess. Call Hancock County Solid Waste Management District at 419-424-7210.",
+          "sources": [
+            "oh_epa_swmd_report"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Allen township sends these, so it won't guess. Never put one in the trash or recycling. Call Hancock County Solid Waste Management District at 419-424-7210.",
+          "sources": [
+            "oh_hancock_recycling_bins"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Hancock County Solid Waste Management District at 419-424-7210.",
+          "sources": [
+            "oh_epa_swmd_report"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "oh_hancock_recycling_bins"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

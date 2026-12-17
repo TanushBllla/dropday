@@ -1,0 +1,226 @@
+{
+ "_about": "Lonoke County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Lonoke County",
+ "state": "AR",
+ "sources": {
+  "ar_capdd_swd": {
+   "title": "Central Arkansas Regional Solid Waste Management District (CAPDD): recycling center locations, hours, accepted items",
+   "url": "https://www.capdd.org/centralarsolidwastedistrict",
+   "date": "undated web page; could not be re-opened on 2026-12-16 (site shows a bot check)"
+  },
+  "ar_deq_rswmd": {
+   "title": "DEQ: Regional Solid Waste Management Districts (Central Arkansas RSWMD: Lonoke, Monroe, Prairie)",
+   "url": "https://adeq.state.ar.us/sw/programs/rswmd.aspx?D_District=Central%20Arkansas%20RSWMD",
+   "date": "undated web page"
+  },
+  "ar_deq_ewaste_lonoke": {
+   "title": "DEQ: E-waste Collection Centers, Lonoke County listings",
+   "url": "https://adeq.state.ar.us/poa/recycling/ewaste.aspx?D_County=Lonoke",
+   "date": "undated web page (database footer: data current as of 2026-12-16)"
+  },
+  "ar_deq_electronics": {
+   "title": "DEQ: Electronics Reuse and Recycling",
+   "url": "https://adeq.state.ar.us/poa/recycling/electronics.aspx",
+   "date": "undated web page"
+  },
+  "ar_deq_hhw": {
+   "title": "DEQ: Household Hazardous Waste Collection Centers",
+   "url": "https://adeq.state.ar.us/poa/recycling/hazwaste.aspx",
+   "date": "undated web page"
+  },
+  "ar_deq_recycling": {
+   "title": "DEQ: Recycling Information",
+   "url": "https://adeq.state.ar.us/poa/recycling/",
+   "date": "undated web page"
+  }
+ },
+ "facilities": {
+  "ar_central_ar_mrf_lonoke": {
+   "name": "Central Arkansas Recycling Center (MRF Convenience Center), Lonoke",
+   "address": "975 Frontage Road, Lonoke, AR 72086",
+   "where": "Run by the Central Arkansas Regional Solid Waste Management District for Lonoke, Monroe and Prairie counties.",
+   "phone": "501-676-2721",
+   "sources": [
+    "ar_deq_ewaste_lonoke",
+    "ar_deq_rswmd",
+    "ar_capdd_swd"
+   ],
+   "regular_hours": {},
+   "schedule_notes": [
+    "Hours could not be confirmed. The district page (CAPDD) is blocked by a bot check and has no printed date. The district phone is 501-676-2721; call before going.",
+    "The Ward Recycling Center is reported closed by the district page (not re-checked)."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "DEQ lists this site as taking e-waste from residential customers. The district page does not list any limit on who may use the recycling center."
+   ],
+   "prep": []
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "verify",
+   "facility": null,
+   "why": "DEQ lists the Central Arkansas MRF Center at 975 Frontage Road, Lonoke, as taking computers, laptops, monitors and TVs from residents, and Goodwill at 204 S. Rockwood Drive in Cabot as well. No current hours could be confirmed, so call the district at 501-676-2721 first. Arkansas has not put its landfill ban on e-waste into place, but DEQ asks residents to recycle it.",
+   "sources": [
+    "ar_capdd_swd",
+    "ar_deq_ewaste_lonoke",
+    "ar_deq_electronics"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "The district says no plastic bags at the recycling center. The pages checked do not say where to take them. Ask the district at 501-676-2721.",
+   "sources": [
+    "ar_capdd_swd"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "The pages checked do not list used clothing or textiles. Goodwill in Cabot is a listed charity for electronics, but its textile intake was not checked.",
+   "sources": [
+    "ar_deq_ewaste_lonoke"
+   ]
+  },
+  "yard_waste": {
+   "route": "verify",
+   "facility": null,
+   "why": "The district and DEQ pages checked do not cover yard waste. Ask your city or the district at 501-676-2721.",
+   "sources": [
+    "ar_capdd_swd"
+   ]
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "DEQ's list of household hazardous waste collection centers has none in Lonoke County. Call the Central Arkansas district at 501-676-2721 to ask where to take it.",
+   "sources": [
+    "ar_deq_hhw"
+   ]
+  },
+  "paint_latex": {
+   "route": "verify",
+   "facility": null,
+   "why": "DEQ's list of household hazardous waste collection centers has none in Lonoke County. Call the Central Arkansas district at 501-676-2721 to ask where to take it. The pages checked do not say if dried latex paint may go in the trash.",
+   "sources": [
+    "ar_deq_hhw"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "verify",
+   "facility": null,
+   "why": "The pages checked do not say how to dispose of alkaline batteries. DEQ says household hazardous waste centers may take household batteries, but none is listed in Lonoke County.",
+   "sources": [
+    "ar_deq_hhw"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "verify",
+   "facility": null,
+   "why": "DEQ points residents to Call2Recycle for rechargeable batteries; see https://www.call2recycle.org to find a store drop-off. OneTrip cannot pick a store for you. DEQ lists no household hazardous waste center in Lonoke County.",
+   "sources": [
+    "ar_deq_electronics",
+    "ar_deq_hhw"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "verify",
+   "facility": null,
+   "why": "The pages checked do not say where households take car batteries. DEQ lists no household hazardous waste center in Lonoke County. Ask the district at 501-676-2721.",
+   "sources": [
+    "ar_deq_hhw"
+   ]
+  },
+  "motor_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "DEQ's list of household hazardous waste collection centers has none in Lonoke County. Call the Central Arkansas district at 501-676-2721 to ask where to take it.",
+   "sources": [
+    "ar_deq_hhw"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "DEQ's list of household hazardous waste collection centers has none in Lonoke County. Call the Central Arkansas district at 501-676-2721 to ask where to take it.",
+   "sources": [
+    "ar_deq_hhw"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "The pages checked do not say if empty aerosol cans are accepted for recycling. The recycling center lists plastic bottles, aluminum and steel cans, and paper only.",
+   "sources": [
+    "ar_capdd_swd"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "DEQ's list of household hazardous waste collection centers has none in Lonoke County. Call the Central Arkansas district at 501-676-2721 to ask where to take it.",
+   "sources": [
+    "ar_deq_hhw"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "DEQ's list of household hazardous waste collection centers has none in Lonoke County. Call the Central Arkansas district at 501-676-2721 to ask where to take it.",
+   "sources": [
+    "ar_deq_hhw"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "verify",
+   "facility": null,
+   "why": "The district runs a recycling center in Lonoke that has taken paper and cardboard, but its hours could not be confirmed and no curbside program was found. Call the district at 501-676-2721.",
+   "sources": [
+    "ar_capdd_swd"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "Hours not confirmed",
+   "detail": "The district's page listed Tuesday and Friday hours plus a first Saturday, but it could not be re-opened (bot check) and has no printed date. No hours are shown. Call 501-676-2721 first.",
+   "source": "ar_capdd_swd"
+  },
+  {
+   "topic": "No household hazardous waste center",
+   "detail": "DEQ's list of household hazardous waste collection centers has no site in Lonoke County. The Pulaski County district's program (501-340-8787) is listed for Pulaski County areas only.",
+   "source": "ar_deq_hhw"
+  },
+  {
+   "topic": "Other recycling centers",
+   "detail": "The Ward center is closed. The Monroe County center is closed. The Prairie County Des Arc center is out of commission. These are not listed as facilities.",
+   "source": "ar_capdd_swd"
+  },
+  {
+   "topic": "Waste tires",
+   "detail": "Tire dumping is illegal. The district says to use a local waste tire collection center through the Central Arkansas Inter-District Waste Tire Program, run by the Pulaski County district.",
+   "source": "ar_capdd_swd"
+  },
+  {
+   "topic": "No 2027 event dates",
+   "detail": "No one-day collection events were posted on the pages checked.",
+   "source": "ar_capdd_swd"
+  }
+ ],
+ "contact": {
+  "name": "Central Arkansas Regional Solid Waste Management District (CAPDD)",
+  "phone": "501-676-2721",
+  "url": "https://www.capdd.org/centralarsolidwastedistrict"
+ },
+ "directory": {
+  "title": "DEQ: Regional Solid Waste Management Districts (look up your county's district)",
+  "url": "https://adeq.state.ar.us/sw/programs/rswmd.aspx",
+  "agency": "Arkansas Division of Environmental Quality"
+ },
+ "unverified": "The district page shows only e-waste for the 'MRF Convenience Center' and does not say that center is the Lonoke recycling center; DEQ's e-waste list gives both at 975 Frontage Road. No paint, battery, oil, chemical, textile or yard waste source was found for Lonoke County. Web search was unavailable, so the Lonoke County government site (unreachable by curl), city sites and any county paint or battery program were not checked. Hours have no date printed. Checker 2026-12-16: the CAPDD page was blocked by a bot check, so its hours and accepted-items list could not be re-confirmed and were removed. DEQ e-waste, HHW, electronics and district pages were re-read and match.",
+ "layer_only": true
+}

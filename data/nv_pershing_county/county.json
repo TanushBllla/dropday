@@ -1,0 +1,287 @@
+{
+ "_about": "Pershing County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Pershing County",
+ "state": "NV",
+ "sources": {
+  "nv_pershing_roads_landfill": {
+   "title": "Pershing County Road Department/Landfill",
+   "url": "https://www.pershingcounty.net/government/road_department_landfill.php",
+   "date": "undated web page (copyright 2025)"
+  },
+  "nv_pershing_recycling": {
+   "title": "Pershing County Big Meadow Recycling Center",
+   "url": "https://www.pershingcounty.net/residents/recycling/index.php",
+   "date": "undated web page (copyright 2025)"
+  },
+  "nv_ndep_smm": {
+   "title": "NDEP Sustainable Materials Management",
+   "url": "https://ndep.nv.gov/land/waste/",
+   "date": "undated web page"
+  },
+  "nv_ndep_recycles": {
+   "title": "Sustainable Nevada: Reduce, Reuse, Recycle (NDEP)",
+   "url": "https://ndep.nv.gov/nevada-recycles/",
+   "date": "undated web page"
+  }
+ },
+ "facilities": {
+  "pershing_landfill": {
+   "name": "Pershing County Landfill",
+   "address": "3833 Arobio Ln, Lovelock, NV 89419",
+   "where": "Lovelock",
+   "phone": "(775) 273-7334",
+   "sources": [
+    "nv_pershing_roads_landfill"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ],
+    "Sun": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Last load cut-off 4:30 PM.",
+    "Closed on holidays and during high winds.",
+    "The county page prints the town and ZIP for the recycling center only; Lovelock and ZIP 89419 for the landfill come from the Road Department being a Lovelock shop on the same road. Call to confirm if unsure."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": false,
+   "eligibility": [],
+   "prep": [
+    "No asbestos, lead-based paint or other hazardous waste.",
+    "Accepts household waste and construction debris free of hazardous materials."
+   ]
+  },
+  "big_meadow_recycling": {
+   "name": "Big Meadow Recycling Center",
+   "address": "815 8th St, Lovelock, NV 89419",
+   "where": "Corner of Franklin and 8th Street, Lovelock",
+   "phone": null,
+   "sources": [
+    "nv_pershing_recycling"
+   ],
+   "regular_hours": {
+    "Fri": [
+     [
+      "13:00",
+      "16:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "10:00",
+      "13:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Volunteer-run and self-serve. Closed on major holidays."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": false,
+   "eligibility": [],
+   "prep": [
+    "Sort items into the labeled bins yourself; no staff sort for you.",
+    "Break down cardboard. No styrofoam packing.",
+    "Bag shredded paper."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "verify",
+   "facility": null,
+   "why": "Pershing County's landfill and recycling pages do not list computers or TVs. Call the Road Department at (775) 273-7334 before you go.",
+   "sources": [
+    "nv_pershing_roads_landfill",
+    "nv_pershing_recycling"
+   ]
+  },
+  "plastic_bags": {
+   "route": "facility",
+   "facility": "big_meadow_recycling",
+   "why": "The Big Meadow Recycling Center lists household plastic containers and grocery bags or similar, sorted into the labeled bins. Open Friday and Saturday only.",
+   "sources": [
+    "nv_pershing_recycling"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "Neither county page lists clothing or textiles. Ask the Road Department at (775) 273-7334.",
+   "sources": [
+    "nv_pershing_roads_landfill"
+   ]
+  },
+  "yard_waste": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county says small green waste (clippings, grass, leaves, brush) goes to the burn area at each transfer bin site. The county page gives no hours for those sites, so call (775) 273-7334 to confirm.",
+   "sources": [
+    "nv_pershing_roads_landfill"
+   ]
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "The landfill and transfer sites do not accept lead-based paint or other hazardous waste. The county page does not say where to take oil-based paint. Call (775) 273-7334.",
+   "sources": [
+    "nv_pershing_roads_landfill"
+   ]
+  },
+  "paint_latex": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county page does not say how to dispose of latex paint. It bans lead-based paint and hazardous waste. Call (775) 273-7334 first.",
+   "sources": [
+    "nv_pershing_roads_landfill"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages do not mention batteries. Call (775) 273-7334 before putting them in the trash.",
+   "sources": [
+    "nv_pershing_roads_landfill"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages do not list rechargeable, lithium or button batteries, and hazardous waste is not accepted at the landfill. Call (775) 273-7334.",
+   "sources": [
+    "nv_pershing_roads_landfill"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages do not list car batteries. Call (775) 273-7334.",
+   "sources": [
+    "nv_pershing_roads_landfill"
+   ]
+  },
+  "motor_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county page says oil is not accepted at the transfer sites and must be taken to the landfill, but its wording is unclear for household oil. Call (775) 273-7334 to confirm the landfill takes it.",
+   "sources": [
+    "nv_pershing_roads_landfill"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "The landfill and transfer sites do not accept hazardous waste of any kind. The county pages list no household hazardous waste program. Call (775) 273-7334.",
+   "sources": [
+    "nv_pershing_roads_landfill"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages do not mention aerosol cans. Call (775) 273-7334.",
+   "sources": [
+    "nv_pershing_roads_landfill"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages do not mention spray paint. The landfill does not take hazardous waste. Call (775) 273-7334.",
+   "sources": [
+    "nv_pershing_roads_landfill"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages do not mention aerosol cans with product left. The landfill does not take hazardous waste. Call (775) 273-7334.",
+   "sources": [
+    "nv_pershing_roads_landfill"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "facility",
+   "facility": "big_meadow_recycling",
+   "why": "The Big Meadow Recycling Center takes broken-down cardboard, newsprint, magazines and office paper (bag shredded paper). Open Friday and Saturday only. The landfill also accepts paper and cardboard as household waste.",
+   "sources": [
+    "nv_pershing_recycling"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "No household hazardous waste program found",
+   "detail": "The county pages list no household hazardous waste or electronics collection and say hazardous waste of any kind is refused at the landfill and transfer sites.",
+   "source": "nv_pershing_roads_landfill"
+  },
+  {
+   "topic": "Transfer bin sites",
+   "detail": "Pershing County has transfer bin sites for household waste and small green waste, but the county page gives no locations or hours.",
+   "source": "nv_pershing_roads_landfill"
+  },
+  {
+   "topic": "Recycling center is volunteer-run",
+   "detail": "Hours are Friday and Saturday only.",
+   "source": "nv_pershing_recycling"
+  },
+  {
+   "topic": "State pages",
+   "detail": "The NDEP pages checked did not answer state rules for electronics, batteries, paint or mercury items; none were assumed.",
+   "source": "nv_ndep_smm"
+  }
+ ],
+ "contact": {
+  "name": "Pershing County Road Department/Landfill",
+  "phone": "(775) 273-7334",
+  "url": "https://www.pershingcounty.net/government/road_department_landfill.php"
+ },
+ "directory": {
+  "title": "Sustainable Nevada: Reduce, Reuse, Recycle",
+  "url": "https://ndep.nv.gov/nevada-recycles/",
+  "agency": "Nevada Division of Environmental Protection"
+ },
+ "unverified": "State law on electronics, batteries, paint, mercury and statewide stewardship programs was not verified (NDEP pages checked did not state it; web search was unavailable). Transfer site locations/hours, household oil and chemicals handling, and holiday closure dates were not found. Checker re-read both county pages on 2026-12-16: hours, accepted items and phones match; no newer calendar or separate drop-off page found. Landfill town/ZIP not printed on its page.",
+ "layer_only": true
+}

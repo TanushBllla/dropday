@@ -1,0 +1,420 @@
+{
+  "region": "Central district, Webster County, WV",
+  "town": {
+    "name": "Central district",
+    "county": "Webster County, WV",
+    "geoid": "5410190471",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.webstercountywv.com/, call Webster County Commission (no county solid waste authority contact is posted) at 304-847-5780.",
+  "sources": {
+    "wv_swmb_swa_contacts": {
+      "title": "WV Solid Waste Management Board: Solid Waste Authority contacts (Webster County SWA listed, no contact information provided)",
+      "url": "https://swmb.wv.gov/swa-contacts",
+      "last_checked": "2026-12-15"
+    },
+    "wv_swmb_facilities": {
+      "title": "WV Solid Waste Management Board: Facilities (landfills and transfer stations map)",
+      "url": "https://swmb.wv.gov/facilities",
+      "last_checked": "2026-12-15"
+    },
+    "wv_dep_recycling": {
+      "title": "WV DEP REAP: Recycling and Waste Reduction",
+      "url": "https://dep.wv.gov/environmental-advocate/reap/recycling/Pages/default.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "wv_dep_ced": {
+      "title": "WV DEP REAP: Covered Electronic Device Takeback Program",
+      "url": "https://dep.wv.gov/environmental-advocate/reap/cedprogram/Pages/default.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "wv_dep_directory": {
+      "title": "WV Materials Recycling Directory (DEP): Webster County has no listing",
+      "url": "https://dep.wv.gov/environmental-advocate/reap/recycling/Documents/WV%20Recycling%20Directory.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "wv_code_22_15a_22": {
+      "title": "WV Code 22-15A-22: Prohibition on the disposal of certain items",
+      "url": "https://code.wvlegislature.gov/22-15A-22/",
+      "last_checked": "2026-12-15"
+    },
+    "wv_webster_commission": {
+      "title": "Webster County Commission website (home page; no solid waste page found)",
+      "url": "https://www.webstercountywv.com/",
+      "last_checked": "2026-12-15"
+    },
+    "wv_dep_tires": {
+      "title": "WV DEP REAP: Scheduled Tire Collection Events, 2026 schedule by county",
+      "url": "https://dep.wv.gov/environmental-advocate/reap/tires/Pages/TireCollectionEvents.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "wv_dep_ced_landfill_news": {
+      "title": "WV DEP news: Covered Electronic Devices Again Being Accepted at West Virginia Landfills",
+      "url": "https://dep.wv.gov/news/Pages/Covered-Electronic-Devices-Again-Being-Accepted-at-West-Virginia-Landfills.aspx",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No county drop-off found",
+      "detail": "No official page for a Webster County convenience center, transfer station, green box site, recycling center or household hazardous waste program was found, so no facility is listed.",
+      "source": "wv_swmb_swa_contacts"
+    },
+    {
+      "topic": "County solid waste authority has no contact listed",
+      "detail": "The state Solid Waste Management Board lists a Webster County SWA but says contact information was not provided, and no county SWA website was found.",
+      "source": "wv_swmb_swa_contacts"
+    },
+    {
+      "topic": "State recycling directory has no Webster listing",
+      "detail": "The DEP recycling directory (revised 2023) marks Webster County as N/A. The interactive DEP recycling map (by ZIP code) needs JavaScript and was not read.",
+      "source": "wv_dep_directory"
+    },
+    {
+      "topic": "County commission site has no solid waste page",
+      "detail": "The Webster County Commission site lists offices and the commission phone, 304-847-5780, but nothing on trash or recycling.",
+      "source": "wv_webster_commission"
+    },
+    {
+      "topic": "State bans",
+      "detail": "State law bans lead-acid batteries, tires and yard waste from landfills, and lets a county authority ban covered electronics (screens 4 inches or larger) from landfills.",
+      "source": "wv_code_22_15a_22"
+    },
+    {
+      "topic": "Tire collection event already past; no 2027 date",
+      "detail": "The state's 2026 tire collection schedule listed a Webster County event on September 26, 2026 at 6248 Webster Rd, Cowen (Leslie Equipment Lot), WV residents only, 10 tires per person, off the rim. That date has passed and no 2027 date is posted yet.",
+      "source": "wv_dep_tires"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Webster County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "wv_swmb_swa_contacts"
+    }
+  ],
+  "facilities": {},
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "The state DEP keeps a list of TV and computer screen brands (screens 4 inches or larger) whose makers run free takeback programs, many by mail, and suggests your local Staples or Best Buy (call first). State law lets a county solid waste authority ban these screens from landfills, but no page says Webster County has done so. Call the Webster County Commission at 304-847-5780 to ask who runs trash and recycling in your area. Call Webster County Commission (no county solid waste authority contact is posted) at 304-847-5780.",
+        "sources": [
+          "wv_dep_recycling",
+          "wv_dep_ced",
+          "wv_code_22_15a_22",
+          "wv_dep_ced_landfill_news"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "The state DEP keeps a list of TV and computer screen brands (screens 4 inches or larger) whose makers run free takeback programs, many by mail, and suggests your local Staples or Best Buy (call first). State law lets a county solid waste authority ban these screens from landfills, but no page says Webster County has done so. Call the Webster County Commission at 304-847-5780 to ask who runs trash and recycling in your area. Call Webster County Commission (no county solid waste authority contact is posted) at 304-847-5780.",
+        "sources": [
+          "wv_dep_recycling",
+          "wv_dep_ced",
+          "wv_code_22_15a_22",
+          "wv_dep_ced_landfill_news"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The state says to take plastic bags to your local grocery or department store, and to check with the store first. No Webster County site is listed. Call Webster County Commission (no county solid waste authority contact is posted) at 304-847-5780.",
+        "sources": [
+          "wv_dep_recycling"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "No state or Webster County page lists a paint program or a drop-off for oil-based paint. Do not pour it down a drain. Call the Webster County Commission at 304-847-5780 to ask who runs trash and recycling in your area. Call Webster County Commission (no county solid waste authority contact is posted) at 304-847-5780.",
+          "sources": [
+            "wv_dep_recycling",
+            "wv_swmb_swa_contacts"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "No state or Webster County page says whether dried latex paint may go in the trash or where to take it. Call the Webster County Commission at 304-847-5780 to ask who runs trash and recycling in your area. Call Webster County Commission (no county solid waste authority contact is posted) at 304-847-5780.",
+          "sources": [
+            "wv_dep_recycling",
+            "wv_swmb_swa_contacts"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. No state or Webster County page lists a paint program or a drop-off for oil-based paint. Do not pour it down a drain. Call the Webster County Commission at 304-847-5780 to ask who runs trash and recycling in your area. No state or Webster County page says whether dried latex paint may go in the trash or where to take it. Call the Webster County Commission at 304-847-5780 to ask who runs trash and recycling in your area. Call Webster County Commission (no county solid waste authority contact is posted) at 304-847-5780.",
+          "sources": [
+            "wv_dep_recycling",
+            "wv_swmb_swa_contacts"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "The state DEP page links to EPA advice on used household batteries but does not itself say alkaline batteries may go in the trash. No Webster County drop-off is listed. Call the Webster County Commission at 304-847-5780 to ask who runs trash and recycling in your area. Call Webster County Commission (no county solid waste authority contact is posted) at 304-847-5780.",
+          "sources": [
+            "wv_dep_recycling"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "The state DEP page links to EPA guidance on used lithium-ion batteries. No Webster County drop-off is listed. Stores with battery programs are many, so OneTrip cannot pick one for you. Call the Webster County Commission at 304-847-5780 to ask who runs trash and recycling in your area. Call Webster County Commission (no county solid waste authority contact is posted) at 304-847-5780.",
+          "sources": [
+            "wv_dep_recycling"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "State law bans lead-acid (car) batteries from landfills, so do not put them in the trash. No Webster County site is listed. Call the Webster County Commission at 304-847-5780 to ask where to take them. Call Webster County Commission (no county solid waste authority contact is posted) at 304-847-5780.",
+          "sources": [
+            "wv_code_22_15a_22",
+            "wv_dep_directory"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. The state DEP page links to EPA advice on used household batteries but does not itself say alkaline batteries may go in the trash. No Webster County drop-off is listed. Call the Webster County Commission at 304-847-5780 to ask who runs trash and recycling in your area. The state DEP page links to EPA guidance on used lithium-ion batteries. No Webster County drop-off is listed. Stores with battery programs are many, so OneTrip cannot pick one for you. Call the Webster County Commission at 304-847-5780 to ask who runs trash and recycling in your area. State law bans lead-acid (car) batteries from landfills, so do not put them in the trash. No Webster County site is listed. Call the Webster County Commission at 304-847-5780 to ask where to take them. Call Webster County Commission (no county solid waste authority contact is posted) at 304-847-5780.",
+          "sources": [
+            "wv_dep_recycling",
+            "wv_code_22_15a_22",
+            "wv_dep_directory"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "The state says to take used motor oil to local auto shops or parts stores, and to check with them first. No Webster County site is listed. Call Webster County Commission (no county solid waste authority contact is posted) at 304-847-5780.",
+        "sources": [
+          "wv_dep_recycling"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "No state or Webster County page lists a household hazardous waste program or event for Webster County. Call the Webster County Commission at 304-847-5780 to ask who runs trash and recycling in your area. Call Webster County Commission (no county solid waste authority contact is posted) at 304-847-5780.",
+        "sources": [
+          "wv_dep_recycling",
+          "wv_swmb_swa_contacts"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "No state or Webster County page lists a textile drop-off. Call the Webster County Commission at 304-847-5780 to ask who runs trash and recycling in your area. Call Webster County Commission (no county solid waste authority contact is posted) at 304-847-5780.",
+        "sources": [
+          "wv_dep_directory",
+          "wv_webster_commission"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "home",
+        "why": "No trip needed: state law bans yard waste from solid waste facilities such as landfills. It allows composting on your own land or a neighbor's with consent, or open burning where it is not prohibited. A landfill may take small amounts only if none of those options exist. No Webster County yard waste site is listed.",
+        "sources": [
+          "wv_code_22_15a_22"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "wv_dep_directory",
+          "wv_webster_commission"
+        ],
+        "why": "OneTrip couldn't confirm Central district's curbside pickup for paper and cardboard. Call Webster County Commission (no county solid waste authority contact is posted) at 304-847-5780."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "No state or Webster County page says how to dispose of empty aerosol cans here. Call the Webster County Commission at 304-847-5780 to ask who runs trash and recycling in your area. Call Webster County Commission (no county solid waste authority contact is posted) at 304-847-5780.",
+          "sources": [
+            "wv_dep_recycling"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "No state or Webster County page says where to take spray paint cans that are not empty. Call the Webster County Commission at 304-847-5780 to ask who runs trash and recycling in your area. Call Webster County Commission (no county solid waste authority contact is posted) at 304-847-5780.",
+          "sources": [
+            "wv_dep_recycling"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "No state or Webster County page says where to take aerosol cans that are not empty. Call the Webster County Commission at 304-847-5780 to ask who runs trash and recycling in your area. Call Webster County Commission (no county solid waste authority contact is posted) at 304-847-5780.",
+          "sources": [
+            "wv_dep_recycling"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. No state or Webster County page says where to take spray paint cans that are not empty. Call the Webster County Commission at 304-847-5780 to ask who runs trash and recycling in your area. No state or Webster County page says where to take aerosol cans that are not empty. Call the Webster County Commission at 304-847-5780 to ask who runs trash and recycling in your area. Call Webster County Commission (no county solid waste authority contact is posted) at 304-847-5780.",
+          "sources": [
+            "wv_dep_recycling"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Central district's policy for bottles and cans, so it won't guess. Call Webster County Commission (no county solid waste authority contact is posted) at 304-847-5780.",
+        "sources": [
+          "wv_dep_recycling"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Central district's policy for fluorescent tubes, so it won't guess. Call Webster County Commission (no county solid waste authority contact is posted) at 304-847-5780.",
+          "sources": [
+            "wv_dep_recycling"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Central district's policy for CFLs, so it won't guess. Call Webster County Commission (no county solid waste authority contact is posted) at 304-847-5780.",
+          "sources": [
+            "wv_dep_recycling"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Central district's policy for LED and older-style bulbs, so it won't guess. Call Webster County Commission (no county solid waste authority contact is posted) at 304-847-5780.",
+          "sources": [
+            "wv_dep_recycling"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Webster County Commission (no county solid waste authority contact is posted) at 304-847-5780.",
+          "sources": [
+            "wv_dep_recycling"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Central district's policy for car tires, so it won't guess. Call Webster County Commission (no county solid waste authority contact is posted) at 304-847-5780.",
+        "sources": [
+          "wv_dep_recycling"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Central district's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Webster County Commission (no county solid waste authority contact is posted) at 304-847-5780.",
+          "sources": [
+            "wv_dep_recycling"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Central district's policy for large appliances, so it won't guess. Call Webster County Commission (no county solid waste authority contact is posted) at 304-847-5780.",
+          "sources": [
+            "wv_dep_recycling"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Central district's policy for scrap metal, so it won't guess. Call Webster County Commission (no county solid waste authority contact is posted) at 304-847-5780.",
+          "sources": [
+            "wv_dep_recycling"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Webster County Commission (no county solid waste authority contact is posted) at 304-847-5780.",
+          "sources": [
+            "wv_dep_recycling"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Central district's policy for propane tanks, so it won't guess. Call Webster County Commission (no county solid waste authority contact is posted) at 304-847-5780.",
+          "sources": [
+            "wv_dep_recycling"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Central district sends these, so it won't guess. Never put one in the trash or recycling. Call Webster County Commission (no county solid waste authority contact is posted) at 304-847-5780.",
+          "sources": [
+            "wv_swmb_swa_contacts"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Webster County Commission (no county solid waste authority contact is posted) at 304-847-5780.",
+          "sources": [
+            "wv_dep_recycling"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "wv_swmb_swa_contacts"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

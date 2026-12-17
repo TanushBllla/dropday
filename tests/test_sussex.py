@@ -111,7 +111,10 @@ class SussexTownTests(unittest.TestCase):
 
     def test_banner_counts_every_verified_town(self):
         band = app.hook_sign()
-        self.assertIn(f"{len(app.RULESETS)} NJ towns. Different plans.", band)
+        self.assertIn(f"{app.coverage_count()}. Different plans.", band)
+        # Statewide-only (light) places are planned but not counted: the banner counts places with local plans.
+        self.assertEqual(sum(int(n.replace(",", "")) for n in __import__("re").findall(r"[\d,]+\d", app.coverage_count())), len(app.FULL))
+        self.assertTrue(app.LIGHT.isdisjoint(app.FULL))
         self.assertNotIn("Two NJ towns", band)
         for name, detail in [("Sussex County", "all 24 towns"), ("Ocean County", "all 33 towns"), ("Monmouth County", "all 53 towns"),
                              ("Burlington County", "35 towns"), ("Middlesex County", f"{len(app.BY_COUNTY['Middlesex County'])} towns")]:

@@ -1,0 +1,707 @@
+{
+ "_about": "Snohomish County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Snohomish County",
+ "state": "WA",
+ "sources": {
+  "wa_sno_facilities": {
+   "title": "Snohomish County Solid Waste: Facility Locations & Hours",
+   "url": "https://snohomishcountywa.gov/465/Facility-Locations",
+   "date": "undated web page (fetched 2026-12-16)"
+  },
+  "wa_sno_hhw": {
+   "title": "Snohomish County Solid Waste: Hazardous Waste (household hazardous waste drop-off)",
+   "url": "https://snohomishcountywa.gov/477/Hazardous-Waste",
+   "date": "undated web page (fetched 2026-12-16)"
+  },
+  "wa_sno_accept": {
+   "title": "Snohomish County Solid Waste: Waste Acceptance Guidelines",
+   "url": "https://snohomishcountywa.gov/6815/Waste-Acceptance-Guidelines",
+   "date": "undated web page (fetched 2026-12-16)"
+  },
+  "wa_sno_curbside": {
+   "title": "Snohomish County Solid Waste: Curbside Collection (service provider map)",
+   "url": "https://snohomishcountywa.gov/482/Curbside-Collection",
+   "date": "undated web page (fetched 2026-12-16)"
+  },
+  "wa_sno_solidwaste": {
+   "title": "Snohomish County Solid Waste home page",
+   "url": "https://snohomishcountywa.gov/solidwaste",
+   "date": "undated web page (fetched 2026-12-16)"
+  },
+  "wa_ecy_ecycle": {
+   "title": "Washington Ecology: Electronics: E-Cycle Washington",
+   "url": "https://ecology.wa.gov/waste-toxics/reducing-recycling-waste/our-recycling-programs/electronics-e-cycle",
+   "date": "undated web page (fetched 2026-12-16)"
+  },
+  "wa_ecy_battery": {
+   "title": "Washington Ecology: Battery stewardship",
+   "url": "https://ecology.wa.gov/waste-toxics/reducing-recycling-waste/our-recycling-programs/battery-stewardship",
+   "date": "updated after Dec. 14, 2026 (page text)"
+  },
+  "wa_ecy_mercury": {
+   "title": "Washington Ecology: Mercury lights: LightRecycle",
+   "url": "https://ecology.wa.gov/waste-toxics/reducing-recycling-waste/our-recycling-programs/mercury-lights",
+   "date": "undated web page (fetched 2026-12-16)"
+  },
+  "wa_ecy_paint": {
+   "title": "Washington Ecology: Paint stewardship: PaintCare Washington",
+   "url": "https://ecology.wa.gov/waste-toxics/reducing-recycling-waste/our-recycling-programs/paint-stewardship",
+   "date": "undated web page (fetched 2026-12-16)"
+  },
+  "wa_paintcare": {
+   "title": "PaintCare Washington (program page with drop-off locator)",
+   "url": "https://www.paintcare.org/states/washington/",
+   "date": "undated web page; includes 2025 annual report"
+  },
+  "wa_sno_fees": {
+   "title": "Snohomish County Solid Waste: Fees (household hazardous waste fee table, effective 1/1/2026)",
+   "url": "https://snohomishcountywa.gov/467/Fees",
+   "date": "fee table labeled effective 1/1/2026 (fetched 2026-12-16)"
+  }
+ },
+ "facilities": {
+  "wa_hhw_everett": {
+   "name": "Snohomish County Household Hazardous Waste Drop-Off Station",
+   "address": "3434 McDougall Avenue, Everett, WA 98201",
+   "where": "Everett (north of downtown)",
+   "phone": "425-388-6050",
+   "sources": [
+    "wa_sno_hhw",
+    "wa_sno_facilities",
+    "wa_sno_fees"
+   ],
+   "regular_hours": {
+    "Wed": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Households: Wednesday to Saturday, 8 a.m. to 4 p.m.",
+    "Businesses: appointment only (Wed to Fri, 8 a.m. to 3 p.m.).",
+    "Closed New Year's Day, Juneteenth, Independence Day, Veterans Day, Thanksgiving and the Friday and Saturday after, and Christmas Day. The county lists holiday names, not dates."
+   ],
+   "closures": [
+    "2026-12-25",
+    "2027-01-01"
+   ],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Free to residential customers, except latex paint, which has a fee: $10 for 1 to 5 containers of 1 gallon or smaller, $20 for 6 to 10, $30 for 11 to 15, or $10 per 5-gallon container.",
+    "Households only on regular days; for loads larger than 40 gallons, call before you come.",
+    "Electronics, empty containers, medicine, refrigerators and microwaves are not accepted."
+   ],
+   "prep": [
+    "Keep products in original containers when you can.",
+    "Do not mix chemicals."
+   ]
+  },
+  "wa_arts": {
+   "name": "Airport Road Recycling & Transfer Station (ARTS)",
+   "address": "10700 Minuteman Drive, Everett, WA 98204",
+   "where": "Everett (Paine Field area)",
+   "phone": "425-388-3425",
+   "sources": [
+    "wa_sno_facilities",
+    "wa_sno_accept"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "07:00",
+      "16:30"
+     ]
+    ],
+    "Tue": [
+     [
+      "07:00",
+      "16:30"
+     ]
+    ],
+    "Wed": [
+     [
+      "07:00",
+      "16:30"
+     ]
+    ],
+    "Thu": [
+     [
+      "07:00",
+      "16:30"
+     ]
+    ],
+    "Fri": [
+     [
+      "07:00",
+      "16:30"
+     ]
+    ],
+    "Sat": [
+     [
+      "07:00",
+      "16:30"
+     ]
+    ],
+    "Sun": [
+     [
+      "07:00",
+      "16:30"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "7 days a week, 7 a.m. to 4:30 p.m.",
+    "Closed New Year's Day, Independence Day, Thanksgiving Day and Christmas Day."
+   ],
+   "closures": [
+    "2026-12-25",
+    "2027-01-01"
+   ],
+   "closures_checked": false,
+   "eligibility_known": false,
+   "eligibility": [
+    "Open to residents of unincorporated Snohomish County and participating cities per the county; the county page does not list which cities participate, so check before going.",
+    "Recycling area is for residential customers only."
+   ],
+   "prep": [
+    "Arrive at least 30 minutes before closing.",
+    "You unload your own vehicle.",
+    "Garbage fee applies: $30 minimum for 360 lbs or less."
+   ]
+  },
+  "wa_ncrts": {
+   "name": "North County Recycling & Transfer Station (NCRTS)",
+   "address": "19600 63rd Avenue NE, Arlington, WA 98223",
+   "where": "Arlington",
+   "phone": "425-388-3425",
+   "sources": [
+    "wa_sno_facilities",
+    "wa_sno_accept"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "07:00",
+      "16:30"
+     ]
+    ],
+    "Tue": [
+     [
+      "07:00",
+      "16:30"
+     ]
+    ],
+    "Wed": [
+     [
+      "07:00",
+      "16:30"
+     ]
+    ],
+    "Thu": [
+     [
+      "07:00",
+      "16:30"
+     ]
+    ],
+    "Fri": [
+     [
+      "07:00",
+      "16:30"
+     ]
+    ],
+    "Sat": [
+     [
+      "07:00",
+      "16:30"
+     ]
+    ],
+    "Sun": [
+     [
+      "07:00",
+      "16:30"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "7 days a week, 7 a.m. to 4:30 p.m.",
+    "Closed New Year's Day, Independence Day, Thanksgiving Day and Christmas Day."
+   ],
+   "closures": [
+    "2026-12-25",
+    "2027-01-01"
+   ],
+   "closures_checked": false,
+   "eligibility_known": false,
+   "eligibility": [
+    "Open to residents of unincorporated Snohomish County and participating cities per the county; the county page does not list which cities participate, so check before going.",
+    "Recycling area is for residential customers only."
+   ],
+   "prep": [
+    "Arrive at least 30 minutes before closing.",
+    "You unload your own vehicle.",
+    "Garbage fee applies: $30 minimum for 360 lbs or less."
+   ]
+  },
+  "wa_swrts": {
+   "name": "Southwest Recycling & Transfer Station (SWRTS)",
+   "address": "21311 61st Place West, Mountlake Terrace, WA 98043",
+   "where": "Mountlake Terrace",
+   "phone": "425-388-3425",
+   "sources": [
+    "wa_sno_facilities",
+    "wa_sno_accept"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "07:00",
+      "16:30"
+     ]
+    ],
+    "Tue": [
+     [
+      "07:00",
+      "16:30"
+     ]
+    ],
+    "Wed": [
+     [
+      "07:00",
+      "16:30"
+     ]
+    ],
+    "Thu": [
+     [
+      "07:00",
+      "16:30"
+     ]
+    ],
+    "Fri": [
+     [
+      "07:00",
+      "16:30"
+     ]
+    ],
+    "Sat": [
+     [
+      "07:00",
+      "16:30"
+     ]
+    ],
+    "Sun": [
+     [
+      "07:00",
+      "16:30"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "7 days a week, 7 a.m. to 4:30 p.m.",
+    "Closed New Year's Day, Independence Day, Thanksgiving Day and Christmas Day."
+   ],
+   "closures": [
+    "2026-12-25",
+    "2027-01-01"
+   ],
+   "closures_checked": false,
+   "eligibility_known": false,
+   "eligibility": [
+    "Open to residents of unincorporated Snohomish County and participating cities per the county; the county page does not list which cities participate, so check before going.",
+    "Recycling area is for residential customers only."
+   ],
+   "prep": [
+    "Arrive at least 30 minutes before closing.",
+    "You unload your own vehicle.",
+    "Garbage fee applies: $30 minimum for 360 lbs or less."
+   ]
+  },
+  "wa_dubuque": {
+   "name": "Dubuque Road Drop Box (formerly Lake Roesiger)",
+   "address": "19619 Dubuque Road, Snohomish, WA 98290",
+   "where": "Snohomish area",
+   "phone": "425-388-3425",
+   "sources": [
+    "wa_sno_facilities"
+   ],
+   "regular_hours": {
+    "Fri": [
+     [
+      "07:00",
+      "16:30"
+     ]
+    ],
+    "Sat": [
+     [
+      "07:00",
+      "16:30"
+     ]
+    ],
+    "Sun": [
+     [
+      "07:00",
+      "16:30"
+     ]
+    ],
+    "Mon": [
+     [
+      "07:00",
+      "16:30"
+     ]
+    ],
+    "Tue": [
+     [
+      "07:00",
+      "16:30"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Friday to Tuesday, 7 a.m. to 4:30 p.m.",
+    "Closed New Year's Day, Independence Day, Thanksgiving Day and Christmas Day."
+   ],
+   "closures": [
+    "2026-12-25",
+    "2027-01-01"
+   ],
+   "closures_checked": false,
+   "eligibility_known": false,
+   "eligibility": [
+    "Open to residents of unincorporated Snohomish County and participating cities per the county; the county page does not list which cities participate, so check before going.",
+    "Recycling area is for residential customers only.",
+    "Hand unloading only."
+   ],
+   "prep": [
+    "Arrive at least 30 minutes before closing.",
+    "Garbage: $30 minimum per cubic yard, up to 5 cubic yards."
+   ]
+  },
+  "wa_granite_falls": {
+   "name": "Granite Falls Drop Box",
+   "address": "7526 Menzel Lake Road, Granite Falls, WA 98252",
+   "where": "Granite Falls",
+   "phone": "425-388-3425",
+   "sources": [
+    "wa_sno_facilities"
+   ],
+   "regular_hours": {
+    "Thu": [
+     [
+      "07:00",
+      "16:30"
+     ]
+    ],
+    "Sat": [
+     [
+      "07:00",
+      "16:30"
+     ]
+    ],
+    "Sun": [
+     [
+      "07:00",
+      "16:30"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Thursday, Saturday and Sunday, 7 a.m. to 4:30 p.m.",
+    "Closed New Year's Day, Independence Day, Thanksgiving Day and Christmas Day."
+   ],
+   "closures": [
+    "2027-01-01"
+   ],
+   "closures_checked": false,
+   "eligibility_known": false,
+   "eligibility": [
+    "Open to residents of unincorporated Snohomish County and participating cities per the county; the county page does not list which cities participate, so check before going.",
+    "Recycling area is for residential customers only.",
+    "Hand unloading only."
+   ],
+   "prep": [
+    "Arrive at least 30 minutes before closing.",
+    "Garbage: $30 minimum per cubic yard, up to 5 cubic yards."
+   ]
+  },
+  "wa_sultan": {
+   "name": "Sultan Drop Box",
+   "address": "33014 Cascade View Drive, Sultan, WA 98294",
+   "where": "Sultan",
+   "phone": "425-388-3425",
+   "sources": [
+    "wa_sno_facilities"
+   ],
+   "regular_hours": {
+    "Wed": [
+     [
+      "07:00",
+      "16:30"
+     ]
+    ],
+    "Thu": [
+     [
+      "07:00",
+      "16:30"
+     ]
+    ],
+    "Fri": [
+     [
+      "07:00",
+      "16:30"
+     ]
+    ],
+    "Sat": [
+     [
+      "07:00",
+      "16:30"
+     ]
+    ],
+    "Sun": [
+     [
+      "07:00",
+      "16:30"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Wednesday to Sunday, 7 a.m. to 4:30 p.m.",
+    "Closed New Year's Day, Independence Day, Thanksgiving Day and Christmas Day."
+   ],
+   "closures": [
+    "2026-12-25",
+    "2027-01-01"
+   ],
+   "closures_checked": false,
+   "eligibility_known": false,
+   "eligibility": [
+    "Open to residents of unincorporated Snohomish County and participating cities per the county; the county page does not list which cities participate, so check before going.",
+    "Recycling area is for residential customers only.",
+    "Hand unloading only."
+   ],
+   "prep": [
+    "Arrive at least 30 minutes before closing.",
+    "Garbage: $30 minimum per cubic yard, up to 5 cubic yards."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county says TVs, computers and monitors are not accepted at its solid waste facilities and tells you to use an electronics recycler. Washington's free E-Cycle program takes TVs, computers, laptops, monitors, tablets and e-readers; use the Ecology locator or call 1-800-RECYCLE (1-800-732-9253) to find a drop-off near you.",
+   "sources": [
+    "wa_sno_accept",
+    "wa_ecy_ecycle"
+   ]
+  },
+  "plastic_bags": {
+   "route": "home",
+   "facility": null,
+   "why": "The county lists plastic bags as accepted in the garbage and suggests recycling them at grocery stores if you can.",
+   "sources": [
+    "wa_sno_accept"
+   ]
+  },
+  "textiles": {
+   "route": "home",
+   "facility": null,
+   "why": "The county lists clothes as accepted in the garbage, and suggests donating them or sending them to a textile recycler first.",
+   "sources": [
+    "wa_sno_accept"
+   ]
+  },
+  "yard_waste": {
+   "route": "verify",
+   "facility": null,
+   "why": "County transfer stations and drop boxes do not take yard debris, grass, leaves or clean wood. The county points you to its map of yard debris and organics recyclers; your curbside hauler may also offer yard waste service.",
+   "sources": [
+    "wa_sno_facilities",
+    "wa_sno_accept",
+    "wa_sno_curbside"
+   ]
+  },
+  "paint_oil": {
+   "route": "facility",
+   "facility": "wa_hhw_everett",
+   "why": "The county household hazardous waste station accepts oil-based paint, varnish and stains, free for residential customers. PaintCare also runs free drop-off sites around the state; use its locator to find one closer to you.",
+   "sources": [
+    "wa_sno_hhw",
+    "wa_sno_accept",
+    "wa_ecy_paint",
+    "wa_paintcare"
+   ]
+  },
+  "paint_latex": {
+   "route": "facility",
+   "facility": "wa_hhw_everett",
+   "why": "The county household hazardous waste station accepts latex paint from households for a fee (about $10 for 1 to 5 containers of 1 gallon or smaller). PaintCare takes latex paint from anyone at free drop-off sites around the state; use its locator to find one near you.",
+   "sources": [
+    "wa_sno_hhw",
+    "wa_sno_fees",
+    "wa_sno_accept",
+    "wa_ecy_paint",
+    "wa_paintcare"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "facility",
+   "facility": "wa_hhw_everett",
+   "why": "The county says do not put batteries of any kind in the garbage. The household hazardous waste station takes household batteries. The county also lists its transfer stations (Airport Road in Everett, North County in Arlington, Southwest in Mountlake Terrace) and the Dubuque Road, Granite Falls and Sultan drop boxes for this; those are open to residents of unincorporated areas and participating cities only.",
+   "sources": [
+    "wa_sno_hhw",
+    "wa_sno_accept"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "facility",
+   "facility": "wa_hhw_everett",
+   "why": "The county lists rechargeable and lithium batteries as accepted at the household hazardous waste station and at the recycling areas of its stations. Do not put them in the garbage. Washington's statewide battery program starts collecting portable batteries July 1, 2027; until then use the county sites.",
+   "sources": [
+    "wa_sno_hhw",
+    "wa_sno_accept",
+    "wa_ecy_battery"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "facility",
+   "facility": "wa_hhw_everett",
+   "why": "The county lists auto batteries as accepted at the household hazardous waste station and at transfer-station recycling areas (limit 3 per visit, no hybrid vehicle batteries). Hybrid batteries: contact a battery recycler.",
+   "sources": [
+    "wa_sno_hhw",
+    "wa_sno_accept"
+   ]
+  },
+  "motor_oil": {
+   "route": "facility",
+   "facility": "wa_hhw_everett",
+   "why": "The county household hazardous waste station accepts motor oil. The county's transfer-station recycling areas take 10 gallons or less, but those are open only to residents of unincorporated areas and participating cities, and many auto parts stores take it too, per the county.",
+   "sources": [
+    "wa_sno_hhw",
+    "wa_sno_accept"
+   ]
+  },
+  "household_chemicals": {
+   "route": "facility",
+   "facility": "wa_hhw_everett",
+   "why": "The county household hazardous waste station accepts cleaners, solvents, pesticides, pool chemicals, drain cleaner and similar products, free for residential customers. Loads over 40 gallons: call 425-388-6050 first.",
+   "sources": [
+    "wa_sno_hhw",
+    "wa_sno_accept"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "home",
+   "facility": null,
+   "why": "The county lists empty aerosol spray cans as accepted in the garbage.",
+   "sources": [
+    "wa_sno_accept"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "facility",
+   "facility": "wa_hhw_everett",
+   "why": "The county lists aerosol spray cans that are not empty as household hazardous waste, accepted at the Everett station.",
+   "sources": [
+    "wa_sno_hhw",
+    "wa_sno_accept"
+   ]
+  },
+  "aerosol_other": {
+   "route": "facility",
+   "facility": "wa_hhw_everett",
+   "why": "The county lists aerosol spray cans that are not empty as household hazardous waste, accepted at the Everett station.",
+   "sources": [
+    "wa_sno_hhw",
+    "wa_sno_accept"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county does not run curbside collection; your hauler depends on your address (see the county's service provider map) and its rules may differ. County recycling areas accept cardboard and mixed paper from residents of unincorporated areas and participating cities; pizza boxes go in the garbage.",
+   "sources": [
+    "wa_sno_curbside",
+    "wa_sno_accept"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "Who may use county transfer stations",
+   "detail": "The county says its transfer stations and drop boxes serve residents of unincorporated Snohomish County and participating cities. It does not list the participating cities on the pages read, so only the household hazardous waste station is routed for items.",
+   "source": "wa_sno_accept"
+  },
+  {
+   "topic": "Holiday closures",
+   "detail": "The county lists closure holidays by name only, not exact dates, so closures_checked is false. Christmas Day and New Year's Day are listed as closed at all sites.",
+   "source": "wa_sno_facilities"
+  },
+  {
+   "topic": "Statewide battery program",
+   "detail": "Ecology conditionally approved the battery stewardship plan on Dec. 14, 2026. Collection of portable batteries begins July 1, 2027. Retail battery drop-off sites are not available through that program yet.",
+   "source": "wa_ecy_battery"
+  },
+  {
+   "topic": "Mercury lights",
+   "detail": "LightRecycle Washington takes CFLs and fluorescent tubes bought at retail in Washington; call 1-800-RECYCLE to find a site. The county HHW station and transfer-station recycling areas also take them (limit 10 per visit at transfer stations).",
+   "source": "wa_ecy_mercury"
+  },
+  {
+   "topic": "No event dates",
+   "detail": "No one-day collection events for 2027 were found on the county pages read.",
+   "source": "wa_sno_hhw"
+  },
+  {
+   "topic": "State electronics law",
+   "detail": "Ecology says E-Cycle is free for TVs, computers, laptops, monitors, tablets and e-readers. The pages read did not state a trash ban, so none is claimed here.",
+   "source": "wa_ecy_ecycle"
+  },
+  {
+   "topic": "Blocked site",
+   "detail": "ecyclewa.org returned a Cloudflare block (blocked), so the E-Cycle collector locator there was not read.",
+   "source": "wa_ecy_ecycle"
+  },
+  {
+   "topic": "Latex paint fee",
+   "detail": "The county charges households a fee for latex paint at the household hazardous waste station; other household items are free.",
+   "source": "wa_sno_fees"
+  },
+  {
+   "topic": "Household hazardous waste limit",
+   "detail": "Residential limit is 40 gallons; call 425-388-6050 before bringing more.",
+   "source": "wa_sno_accept"
+  }
+ ],
+ "contact": {
+  "name": "Washington Recycles (Department of Ecology), 1-800-RECYCLE",
+  "phone": "1-800-732-9253",
+  "url": "http://1800recycle.wa.gov/"
+ },
+ "directory": {
+  "title": "1-800-RECYCLE: Washington recycling database",
+  "url": "http://1800recycle.wa.gov/",
+  "agency": "Washington State Department of Ecology"
+ },
+ "unverified": "Holiday closure dates are not published by the county as exact dates. Participating cities for county transfer stations are not listed on the pages read. Official e-waste collector list (ecyclewa.org) was blocked. County yard debris recycler map (ArcGIS) and PaintCare retail locator were not read. Cardboard/paper curbside rules depend on each hauler.",
+ "layer_only": true
+}

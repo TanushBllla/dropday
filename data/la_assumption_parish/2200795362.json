@@ -1,0 +1,394 @@
+{
+  "region": "District 9 area, Assumption Parish, LA",
+  "town": {
+    "name": "District 9 area",
+    "county": "Assumption Parish, LA",
+    "geoid": "2200795362",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.assumptionla.com, call Assumption Parish Police Jury at 985-369-7435.",
+  "sources": {
+    "la_ap_bulky": {
+      "title": "Assumption Parish Bulky Waste Pickup Info and Schedule (Waste Depot notice, posted as an image)",
+      "url": "https://www.assumptionla.com/CivicAlerts.aspx?AID=97",
+      "last_checked": "2026-12-15"
+    },
+    "la_ap_home": {
+      "title": "Assumption Parish Police Jury (home, contact)",
+      "url": "https://www.assumptionla.com",
+      "last_checked": "2026-12-15"
+    },
+    "la_deq_recyc": {
+      "title": "LDEQ Recycling Resources and Recyclers",
+      "url": "https://www.deq.louisiana.gov/page/recycling-resources-and-recyclers",
+      "last_checked": "2026-12-15"
+    },
+    "la_deq_events": {
+      "title": "LDEQ Events (household hazardous material collection day filter)",
+      "url": "https://deq.louisiana.gov/calendar/category/26",
+      "last_checked": "2026-12-15"
+    },
+    "la_ap_publicworks": {
+      "title": "Assumption Parish Police Jury, Public Works",
+      "url": "https://www.assumptionla.com/162/Public-Works",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No parish drop-off site found",
+      "detail": "No convenience center, transfer station or household hazardous waste site for Assumption Parish residents was found on the parish or LDEQ pages. The parish Services page has no content.",
+      "source": "la_ap_home"
+    },
+    {
+      "topic": "Curbside trash and bulk pickup",
+      "detail": "The parish Public Works page says to call Waste Management for trash pickup at 800-284-2451 or 985-369-7742. The bulky and yard debris notice (Nov. 2024) names Waste Depot, 225-320-3444, not taking tires, auto parts, metal, roofing, gas tanks, household garbage, concrete or contractor debris. Vendor names differ between pages, so confirm with the Police Jury.",
+      "source": "la_ap_publicworks"
+    },
+    {
+      "topic": "No household hazardous waste event dates",
+      "detail": "No Assumption Parish collection day was found on the LDEQ events calendar (the page loads events by script, so it may be incomplete). No 2027 dates are posted.",
+      "source": "la_deq_events"
+    },
+    {
+      "topic": "State rules not checked",
+      "detail": "No official page was found that states Louisiana trash bans or statewide paint, battery or e-waste drop-off programs, so no state-law claims are made.",
+      "source": "la_deq_recyc"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Assumption Parish's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "la_ap_bulky"
+    }
+  ],
+  "facilities": {},
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "Louisiana DEQ's recycling page lists no Assumption Parish drop-off site for this. Call the Assumption Parish Police Jury at 985-369-7435 (Mon-Fri 8 am-4 pm) to ask what is available. Louisiana DEQ's list names a Baton Rouge-area computer recycler, but it is not an Assumption Parish site. Call Assumption Parish Police Jury at 985-369-7435.",
+        "sources": [
+          "la_deq_recyc",
+          "la_ap_home"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "Louisiana DEQ's recycling page lists no Assumption Parish drop-off site for this. Call the Assumption Parish Police Jury at 985-369-7435 (Mon-Fri 8 am-4 pm) to ask what is available. Louisiana DEQ's list names a Baton Rouge-area computer recycler, but it is not an Assumption Parish site. Call Assumption Parish Police Jury at 985-369-7435.",
+        "sources": [
+          "la_deq_recyc",
+          "la_ap_home"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "Louisiana DEQ's recycling page lists no Assumption Parish drop-off site for this. Call the Assumption Parish Police Jury at 985-369-7435 (Mon-Fri 8 am-4 pm) to ask what is available. Call Assumption Parish Police Jury at 985-369-7435.",
+        "sources": [
+          "la_deq_recyc",
+          "la_ap_home"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "Louisiana DEQ's recycling page lists no Assumption Parish drop-off site for this. Call the Assumption Parish Police Jury at 985-369-7435 (Mon-Fri 8 am-4 pm) to ask what is available. Call Assumption Parish Police Jury at 985-369-7435.",
+          "sources": [
+            "la_deq_recyc",
+            "la_ap_home"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "Louisiana DEQ's recycling page lists no Assumption Parish drop-off site for this. Call the Assumption Parish Police Jury at 985-369-7435 (Mon-Fri 8 am-4 pm) to ask what is available. Call Assumption Parish Police Jury at 985-369-7435.",
+          "sources": [
+            "la_deq_recyc",
+            "la_ap_home"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. Louisiana DEQ's recycling page lists no Assumption Parish drop-off site for this. Call the Assumption Parish Police Jury at 985-369-7435 (Mon-Fri 8 am-4 pm) to ask what is available. Call Assumption Parish Police Jury at 985-369-7435.",
+          "sources": [
+            "la_deq_recyc",
+            "la_ap_home"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "Louisiana DEQ's recycling page lists no Assumption Parish drop-off site for this. Call the Assumption Parish Police Jury at 985-369-7435 (Mon-Fri 8 am-4 pm) to ask what is available. Call Assumption Parish Police Jury at 985-369-7435.",
+          "sources": [
+            "la_deq_recyc",
+            "la_ap_home"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "Louisiana DEQ's recycling page lists no Assumption Parish drop-off site for this. Call the Assumption Parish Police Jury at 985-369-7435 (Mon-Fri 8 am-4 pm) to ask what is available. Call Assumption Parish Police Jury at 985-369-7435.",
+          "sources": [
+            "la_deq_recyc",
+            "la_ap_home"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "Louisiana DEQ's recycling page lists no Assumption Parish drop-off site for this. Call the Assumption Parish Police Jury at 985-369-7435 (Mon-Fri 8 am-4 pm) to ask what is available. Call Assumption Parish Police Jury at 985-369-7435.",
+          "sources": [
+            "la_deq_recyc",
+            "la_ap_home"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. Louisiana DEQ's recycling page lists no Assumption Parish drop-off site for this. Call the Assumption Parish Police Jury at 985-369-7435 (Mon-Fri 8 am-4 pm) to ask what is available. Call Assumption Parish Police Jury at 985-369-7435.",
+          "sources": [
+            "la_deq_recyc",
+            "la_ap_home"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "Louisiana DEQ's recycling page lists no Assumption Parish drop-off site for this. Call the Assumption Parish Police Jury at 985-369-7435 (Mon-Fri 8 am-4 pm) to ask what is available. Call Assumption Parish Police Jury at 985-369-7435.",
+        "sources": [
+          "la_deq_recyc",
+          "la_ap_home"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "LDEQ's calendar lists household hazardous collection days by parish, and none for Assumption Parish was found. Call the Police Jury at 985-369-7435 to ask about a collection day. Do not put chemicals in your cart. Call Assumption Parish Police Jury at 985-369-7435.",
+        "sources": [
+          "la_deq_events",
+          "la_ap_home"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "Louisiana DEQ's recycling page lists no Assumption Parish drop-off site for this. Call the Assumption Parish Police Jury at 985-369-7435 (Mon-Fri 8 am-4 pm) to ask what is available. Call Assumption Parish Police Jury at 985-369-7435.",
+        "sources": [
+          "la_deq_recyc",
+          "la_ap_home"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "home",
+        "why": "No trip needed: the parish's Nov. 2024 notice says Waste Depot picks up limbs and yard debris at the curb, so no trip is needed. Pickup is the first full week and the third week of each month: Wednesday south of LA 401 (Napoleonville, Labadieville, Pierre Part) and Thursday north of LA 401. Up to 4 cubic yards per household; limbs up to 45 lbs and 6 feet long. Call 985-369-7742 to confirm.",
+        "sources": [
+          "la_ap_bulky",
+          "la_ap_publicworks"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "la_deq_recyc",
+          "la_ap_home"
+        ],
+        "why": "OneTrip couldn't confirm District 9 area's curbside pickup for paper and cardboard. Call Assumption Parish Police Jury at 985-369-7435."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "Louisiana DEQ's recycling page lists no Assumption Parish drop-off site for this. Call the Assumption Parish Police Jury at 985-369-7435 (Mon-Fri 8 am-4 pm) to ask what is available. Call Assumption Parish Police Jury at 985-369-7435.",
+          "sources": [
+            "la_deq_recyc",
+            "la_ap_home"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "Louisiana DEQ's recycling page lists no Assumption Parish drop-off site for this. Call the Assumption Parish Police Jury at 985-369-7435 (Mon-Fri 8 am-4 pm) to ask what is available. Call Assumption Parish Police Jury at 985-369-7435.",
+          "sources": [
+            "la_deq_recyc",
+            "la_ap_home"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "Louisiana DEQ's recycling page lists no Assumption Parish drop-off site for this. Call the Assumption Parish Police Jury at 985-369-7435 (Mon-Fri 8 am-4 pm) to ask what is available. Call Assumption Parish Police Jury at 985-369-7435.",
+          "sources": [
+            "la_deq_recyc",
+            "la_ap_home"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. Louisiana DEQ's recycling page lists no Assumption Parish drop-off site for this. Call the Assumption Parish Police Jury at 985-369-7435 (Mon-Fri 8 am-4 pm) to ask what is available. Call Assumption Parish Police Jury at 985-369-7435.",
+          "sources": [
+            "la_deq_recyc",
+            "la_ap_home"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find District 9 area's policy for bottles and cans, so it won't guess. Call Assumption Parish Police Jury at 985-369-7435.",
+        "sources": [
+          "la_deq_recyc"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 9 area's policy for fluorescent tubes, so it won't guess. Call Assumption Parish Police Jury at 985-369-7435.",
+          "sources": [
+            "la_deq_recyc"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 9 area's policy for CFLs, so it won't guess. Call Assumption Parish Police Jury at 985-369-7435.",
+          "sources": [
+            "la_deq_recyc"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 9 area's policy for LED and older-style bulbs, so it won't guess. Call Assumption Parish Police Jury at 985-369-7435.",
+          "sources": [
+            "la_deq_recyc"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Assumption Parish Police Jury at 985-369-7435.",
+          "sources": [
+            "la_deq_recyc"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find District 9 area's policy for car tires, so it won't guess. Call Assumption Parish Police Jury at 985-369-7435.",
+        "sources": [
+          "la_deq_recyc"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 9 area's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Assumption Parish Police Jury at 985-369-7435.",
+          "sources": [
+            "la_deq_recyc"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 9 area's policy for large appliances, so it won't guess. Call Assumption Parish Police Jury at 985-369-7435.",
+          "sources": [
+            "la_deq_recyc"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 9 area's policy for scrap metal, so it won't guess. Call Assumption Parish Police Jury at 985-369-7435.",
+          "sources": [
+            "la_deq_recyc"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Assumption Parish Police Jury at 985-369-7435.",
+          "sources": [
+            "la_deq_recyc"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 9 area's policy for propane tanks, so it won't guess. Call Assumption Parish Police Jury at 985-369-7435.",
+          "sources": [
+            "la_deq_recyc"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where District 9 area sends these, so it won't guess. Never put one in the trash or recycling. Call Assumption Parish Police Jury at 985-369-7435.",
+          "sources": [
+            "la_ap_bulky"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Assumption Parish Police Jury at 985-369-7435.",
+          "sources": [
+            "la_deq_recyc"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "la_ap_bulky"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

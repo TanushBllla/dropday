@@ -1,0 +1,756 @@
+{
+ "_about": "Hancock County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Hancock County",
+ "state": "OH",
+ "sources": {
+  "oh_hancock_recycling_bins": {
+   "title": "Hancock County SWMD - Recycling Bins (drop-off unit list, accepted items, textile bins)",
+   "url": "https://www.co.hancock.oh.us/292/Recycling-Bins",
+   "date": "undated web page (unit list shows a site added 3/09/26)"
+  },
+  "oh_hancock_community": {
+   "title": "Hancock County SWMD - Community Recycling (remote units, HHW/paint, electronics, tires, trees)",
+   "url": "https://www.co.hancock.oh.us/290/Community-Recycling",
+   "date": "undated web page (lists 2027 events as TBD, tree dates Dec 26 2026 to Jan 16 2027)"
+  },
+  "oh_hancock_landfill": {
+   "title": "Hancock County Sanitary Landfill page (hours, guidelines, 2026 holiday hours)",
+   "url": "https://www.co.hancock.oh.us/283/Landfill",
+   "date": "undated web page (fees effective July 1, 2026)"
+  },
+  "oh_hancock_swr": {
+   "title": "Hancock County Solid Waste / Recycling main page",
+   "url": "https://www.co.hancock.oh.us/280/Solid-Waste-Recycling",
+   "date": "undated web page"
+  },
+  "oh_hancock_compost": {
+   "title": "Hancock County SWMD - Compost (registered yard waste composting sites)",
+   "url": "https://www.co.hancock.oh.us/281/Compost",
+   "date": "undated web page"
+  },
+  "oh_hancock_directory": {
+   "title": "Hancock County SWMD Household Recycling Directory: Recycling/Disposal Options",
+   "url": "https://www.co.hancock.oh.us/DocumentCenter/View/1536",
+   "date": "Last Updated 9/23/2025"
+  },
+  "oh_hancock_unitmap": {
+   "title": "Rumpke / Hancock County SWMD Recycling Unit Location map",
+   "url": "https://www.co.hancock.oh.us/DocumentCenter/View/1114",
+   "date": "Updated as of 4/21/26"
+  },
+  "oh_epa_battery": {
+   "title": "Ohio EPA: Safe Recycling and Disposal of Household Batteries",
+   "url": "https://dam.assets.ohio.gov/image/upload/epa.ohio.gov/Portals/31/document/general/Battery-Disposal-FS.pdf",
+   "date": "undated PDF fact sheet"
+  },
+  "oh_epa_leadacid": {
+   "title": "Ohio EPA: Lead-Acid Batteries Must be Recycled (ORC 3734.91-.915)",
+   "url": "https://dam.assets.ohio.gov/image/upload/epa.ohio.gov/Portals/32/pdf/LeadAcidBatteryGuidance.pdf",
+   "date": "July 2023"
+  },
+  "oh_epa_hhwevents": {
+   "title": "Ohio EPA: Special Collection Events by solid waste district",
+   "url": "https://dam.assets.ohio.gov/image/upload/epa.ohio.gov/Portals/34/document/general/HHW%20collection%20events.pdf",
+   "date": "December 2021 (out of date for Hancock; county page used instead)"
+  },
+  "oh_epa_swmd_report": {
+   "title": "Ohio EPA SWMD Coordinator/Director Report (lists every solid waste district with phone and website)",
+   "url": "https://dam.assets.ohio.gov/image/upload/epa.ohio.gov/Portals/34/document/general/swmd_contacts.pdf",
+   "date": "data for 2024, generated Aug 11, 2025"
+  }
+ },
+ "facilities": {
+  "oh_hancock_landfill_site": {
+   "name": "Hancock County Sanitary Landfill",
+   "address": "3763 CR 140, Findlay, OH 45840",
+   "where": "County landfill off CR 140",
+   "phone": "419-299-3638",
+   "sources": [
+    "oh_hancock_landfill",
+    "oh_hancock_directory"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "07:00",
+      "15:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "07:00",
+      "15:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "07:00",
+      "15:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "07:00",
+      "15:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "07:00",
+      "15:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "07:00",
+      "11:30"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "The page contradicts itself for Dec 24 and Dec 31 2026: a banner says open 7:00 to 11:30 am, but the holiday list says closed. Call 419-299-3638 before going those days.",
+    "Closed Dec 25 2026 and Jan 1 2027. The older 2025 county directory prints weekday hours to 4:30 pm; the current landfill page says 3:00 pm, which is used here.",
+    "Fees apply: $20 minimum covers up to 1,000 pounds; then $1.50 per 100 pounds. Extra $15 per mattress, box spring or sleeper sofa (effective July 1, 2026).",
+    "Loads must be covered or secured or a $25 fee applies.",
+    "Free Christmas tree drop-off (bare trees only) in the south lot Dec 26 2026 to Jan 16 2027 during posted hours.",
+    "Does not take brush, yard waste or hazardous waste."
+   ],
+   "closures": [
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-31",
+    "2027-01-01"
+   ],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "The page lists a county rate for trash made in Hancock County; no resident restriction is stated."
+   ],
+   "prep": [
+    "Cover or secure your load."
+   ]
+  },
+  "oh_hancock_county_building_unit": {
+   "name": "Hancock County Building recycling unit (SWMD/Rumpke)",
+   "address": "401 Olive Street, Findlay, OH 45840",
+   "where": "Single-stream recycling bin at the county building",
+   "phone": "419-424-7210",
+   "sources": [
+    "oh_hancock_recycling_bins",
+    "oh_hancock_community",
+    "oh_hancock_unitmap"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "00:00",
+      "23:59"
+     ]
+    ],
+    "Tue": [
+     [
+      "00:00",
+      "23:59"
+     ]
+    ],
+    "Wed": [
+     [
+      "00:00",
+      "23:59"
+     ]
+    ],
+    "Thu": [
+     [
+      "00:00",
+      "23:59"
+     ]
+    ],
+    "Fri": [
+     [
+      "00:00",
+      "23:59"
+     ]
+    ],
+    "Sat": [
+     [
+      "00:00",
+      "23:59"
+     ]
+    ],
+    "Sun": [
+     [
+      "00:00",
+      "23:59"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "County page says units are open 24/7; the bins are emptied on set days (this one Tue/Fri) and may be full or delayed in holidays and winter weather. About 17 units are listed countywide; use another if full."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Open to anyone; no restriction stated."
+   ],
+   "prep": [
+    "Do not bag recyclables. Flatten cardboard. Glass bottles and jars only, lids off.",
+    "Put everything inside the bin, not on the ground.",
+    "No plastic bags, Styrofoam, batteries or electronics."
+   ]
+  },
+  "oh_advanced_auto_1": {
+   "name": "Advanced Auto Parts (Tiffin Ave)",
+   "address": "932 Tiffin Ave, Findlay, OH",
+   "where": "Retail auto parts store",
+   "phone": "419-425-9933",
+   "sources": [
+    "oh_hancock_directory"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "08:00",
+      "21:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "08:00",
+      "21:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "08:00",
+      "21:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "08:00",
+      "21:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "08:00",
+      "21:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:00",
+      "21:00"
+     ]
+    ],
+    "Sun": [
+     [
+      "09:00",
+      "19:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Hours as printed in the county directory (M-S 8-9, Sun 9-7). The directory prints no ZIP code."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": false,
+   "eligibility": [
+    "Private business listed in the county's household recycling directory; call to confirm what it takes and any limits."
+   ],
+   "prep": [
+    "Call first to confirm limits for used oil and old batteries."
+   ]
+  },
+  "oh_all_recycling_mgmt": {
+   "name": "All Recycling Management",
+   "address": "10351 TR 107, Findlay, OH",
+   "where": "Scrap and recycling yard",
+   "phone": "419-581-4205",
+   "sources": [
+    "oh_hancock_directory"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:00",
+      "12:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Hours as printed in the county directory. The directory prints no ZIP code."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": false,
+   "eligibility": [
+    "Private business listed in the county's household recycling directory; call to confirm what it takes and any limits."
+   ],
+   "prep": []
+  },
+  "oh_maralube": {
+   "name": "Maralube Express",
+   "address": "2410 N. Main St, Findlay, OH",
+   "where": "Quick-lube shop",
+   "phone": "419-425-LUBE",
+   "sources": [
+    "oh_hancock_directory"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:00",
+      "12:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Hours as printed in the county directory. The directory prints no ZIP code."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": false,
+   "eligibility": [
+    "Private business listed in the county's household recycling directory; call to confirm what it takes and any limits."
+   ],
+   "prep": []
+  },
+  "oh_northside_auto": {
+   "name": "Northside Auto & Truck",
+   "address": "310 E. Bigelow St, Findlay, OH",
+   "where": "Auto repair shop",
+   "phone": "419-423-5931",
+   "sources": [
+    "oh_hancock_directory"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "08:00",
+      "18:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "08:00",
+      "18:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "08:00",
+      "18:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "08:00",
+      "18:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "08:00",
+      "18:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Hours as printed in the county directory. The directory prints no ZIP code."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": false,
+   "eligibility": [
+    "Private business listed in the county's household recycling directory; call to confirm what it takes and any limits."
+   ],
+   "prep": []
+  },
+  "oh_kroger_tiffin": {
+   "name": "Kroger (Tiffin Ave)",
+   "address": "1996 Tiffin Ave, Findlay, OH",
+   "where": "Grocery store",
+   "phone": "419-422-1163",
+   "sources": [
+    "oh_hancock_directory"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "00:00",
+      "23:59"
+     ]
+    ],
+    "Tue": [
+     [
+      "00:00",
+      "23:59"
+     ]
+    ],
+    "Wed": [
+     [
+      "00:00",
+      "23:59"
+     ]
+    ],
+    "Thu": [
+     [
+      "00:00",
+      "23:59"
+     ]
+    ],
+    "Fri": [
+     [
+      "00:00",
+      "23:59"
+     ]
+    ],
+    "Sat": [
+     [
+      "00:00",
+      "23:59"
+     ]
+    ],
+    "Sun": [
+     [
+      "00:00",
+      "23:59"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "County directory (9/23/2025) prints this store as open 24 hours; the store's own hours were not checked and the bag bin may be inside the store. The directory prints no ZIP code."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": false,
+   "eligibility": [
+    "Private business listed in the county's household recycling directory; call to confirm what it takes and any limits."
+   ],
+   "prep": [
+    "Bring clean, dry plastic grocery bags."
+   ]
+  },
+  "oh_goodwill_tiffin": {
+   "name": "Goodwill Industries",
+   "address": "1925 Tiffin Ave, Findlay, OH",
+   "where": "Donation center and thrift store",
+   "phone": "419-424-1361",
+   "sources": [
+    "oh_hancock_directory"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "09:00",
+      "21:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "09:00",
+      "21:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "09:00",
+      "21:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "09:00",
+      "21:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "09:00",
+      "21:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "09:00",
+      "21:00"
+     ]
+    ],
+    "Sun": [
+     [
+      "10:00",
+      "18:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Hours as printed in the county directory (M-S 9-9, Sun 10-6). The directory prints no ZIP code."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": false,
+   "eligibility": [
+    "Private business listed in the county's household recycling directory; call to confirm what it takes and any limits."
+   ],
+   "prep": [
+    "Bring clean clothes that someone can still wear."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county takes TVs, computers, printers and phones from Hancock County households at one yearly event at the fairgrounds (1017 E. Sandusky St). The 2027 date is not posted yet (listed as June 2027, TBD). Electronics are not taken at the recycling bins. The landfill (3763 CR 140) says it accepts TVs of all types for a fee. Call 419-424-7210.",
+   "sources": [
+    "oh_hancock_community",
+    "oh_hancock_landfill"
+   ]
+  },
+  "plastic_bags": {
+   "route": "facility",
+   "facility": "oh_kroger_tiffin",
+   "why": "The county directory lists Kroger on Tiffin Ave for plastic grocery bags. The county recycling bins do not take plastic bags, so keep them out of those bins.",
+   "sources": [
+    "oh_hancock_directory",
+    "oh_hancock_recycling_bins"
+   ]
+  },
+  "textiles": {
+   "route": "facility",
+   "facility": "oh_goodwill_tiffin",
+   "why": "The county directory lists Goodwill (and City Mission, Chopin Hall and Salvation Army) for clothes that can still be worn. Worn-out textiles with no resale value can go in the county's clothing and shoe bins at 401 Olive St and 7814 County Road 140; do not put textiles in the Rumpke recycling bins.",
+   "sources": [
+    "oh_hancock_directory",
+    "oh_hancock_recycling_bins"
+   ]
+  },
+  "yard_waste": {
+   "route": "verify",
+   "facility": null,
+   "why": "The landfill says it does not accept brush or yard waste. The county lists registered yard waste composting sites, including the City of Findlay Compost Site at 501 Broad Ave (419-424-7181), but no hours or resident rules. Call before you go.",
+   "sources": [
+    "oh_hancock_landfill",
+    "oh_hancock_compost"
+   ]
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county takes oil-based paint, thinners, stains and varnishes at its yearly household hazardous waste event for Hancock County residents. The 2027 date is not posted yet (June 2027, TBD). Bring proof of residency. Call 419-424-7210.",
+   "sources": [
+    "oh_hancock_community"
+   ]
+  },
+  "paint_latex": {
+   "route": "home",
+   "facility": null,
+   "why": "The county says latex paint can be dried out and put in the regular trash. Floor-dry, sawdust or kitty litter helps it dry faster. The yearly hazardous waste event also takes latex paint, up to 10 one-gallon cans per vehicle.",
+   "sources": [
+    "oh_hancock_community"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "home",
+   "facility": null,
+   "why": "Ohio EPA says single-use alkaline and zinc-carbon batteries can safely go in household trash. Do not put them in the recycling bins.",
+   "sources": [
+    "oh_epa_battery"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "verify",
+   "facility": null,
+   "why": "Ohio EPA says rechargeable, lithium and button batteries do not go in trash or recycling bins; use a store take-back program or a hazardous waste collection. The county page says rechargeable batteries can be dropped at Lowe's and Home Depot. OneTrip cannot pick a store for you. Tape the ends first.",
+   "sources": [
+    "oh_epa_battery",
+    "oh_hancock_community"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "facility",
+   "facility": "oh_advanced_auto_1",
+   "why": "The county directory lists Advanced Auto Parts (Tiffin Ave) for car batteries. All Recycling Management (10351 TR 107) is also listed. Ohio law bans putting lead-acid batteries in landfills, and sellers must take your old one back when you buy a new one.",
+   "sources": [
+    "oh_hancock_directory",
+    "oh_epa_leadacid"
+   ]
+  },
+  "motor_oil": {
+   "route": "facility",
+   "facility": "oh_advanced_auto_1",
+   "why": "The county directory lists Advanced Auto Parts (Tiffin Ave) for used motor oil. Maralube Express (2410 N. Main St) and Northside Auto & Truck (310 E. Bigelow St) are also listed. The yearly hazardous waste event takes motor oil too. Do not mix it with other fluids.",
+   "sources": [
+    "oh_hancock_directory",
+    "oh_hancock_community"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county takes cleaners, acids, bases, pesticides, mercury and other chemicals at its yearly household hazardous waste event for Hancock County residents. The 2027 date is not posted yet (June 2027, TBD). Bring proof of residency. Call 419-424-7210.",
+   "sources": [
+    "oh_hancock_community"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "facility",
+   "facility": "oh_hancock_county_building_unit",
+   "why": "The county's recycling bins accept steel aerosol cans, and the county directory also lists All Recycling Management and Variety Recycling for aerosol cans. Only empty, non-hazardous cans belong in the bins.",
+   "sources": [
+    "oh_hancock_recycling_bins",
+    "oh_hancock_directory",
+    "oh_hancock_unitmap"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county's hazardous waste event takes aerosols (and aluminum paint) that are not empty. The 2027 date is not posted yet (June 2027, TBD). Do not put cans with contents in the recycling bins. Call 419-424-7210.",
+   "sources": [
+    "oh_hancock_community",
+    "oh_hancock_unitmap"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county's hazardous waste event takes aerosols that are not empty. The 2027 date is not posted yet (June 2027, TBD). Do not put cans with contents in the recycling bins. Call 419-424-7210.",
+   "sources": [
+    "oh_hancock_community",
+    "oh_hancock_unitmap"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "facility",
+   "facility": "oh_hancock_county_building_unit",
+   "why": "The page says the City of Findlay has no curbside collection, so residents hire a private hauler or use the county's recycling bins. The bins take cardboard, paperboard, newspapers, magazines, office paper and books. Flatten boxes and do not bag them. About 17 bin sites are listed.",
+   "sources": [
+    "oh_hancock_community",
+    "oh_hancock_recycling_bins"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "2027 event dates not posted",
+   "detail": "The household hazardous waste, paint and electronics event (Hancock County Fairgrounds, 1017 E. Sandusky St) is listed as June 2027, TBD. Paper shredding and tire events are also TBD. Hancock County residents only; proof of residency required; no businesses.",
+   "source": "oh_hancock_community"
+  },
+  {
+   "topic": "Out-of-date state list",
+   "detail": "Ohio EPA's Dec 2021 events list says electronics are taken year-round at Litter Landing and HHW weekly. The county's current page says electronics are event-only. OneTrip uses the county page.",
+   "source": "oh_epa_hhwevents"
+  },
+  {
+   "topic": "Recycling bin sites",
+   "detail": "The recycling units are single-stream, emptied on set days, and sites can be full or delayed in holidays and winter weather. The Findlay Green Waste Site unit (330 N. Cory St) is new as of 3/09/26.",
+   "source": "oh_hancock_unitmap"
+  },
+  {
+   "topic": "Christmas trees",
+   "detail": "Bare trees accepted Dec 26 2026 to Jan 16 2027 at the landfill (3763 CR 140) and Kaleidoscope Farms (14841 CR 54, Mt. Cory).",
+   "source": "oh_hancock_community"
+  },
+  {
+   "topic": "Tires",
+   "detail": "Free tire event is TBD for 2027 (up to 4 car or light-truck tires, 17 inches or less, off the rim). Tires can also be dropped for a fee at the landfill.",
+   "source": "oh_hancock_community"
+  },
+  {
+   "topic": "Retail businesses",
+   "detail": "Auto parts, grocery and thrift stores are private businesses taken from the county directory (updated 9/23/2025). Hours are as printed; ZIP codes were not printed. Call to confirm.",
+   "source": "oh_hancock_directory"
+  },
+  {
+   "topic": "Mailing and office address",
+   "detail": "District office: 300 S Main St, Findlay, OH 45840; recycling hub (former Litter Landing): 1720 E Sandusky St. The hub's hours and accepted items are not posted on the pages read.",
+   "source": "oh_hancock_recycling_bins"
+  },
+  {
+   "topic": "Landfill holiday hours conflict",
+   "detail": "Closed Dec 25 2026 and Jan 1 2027. For Dec 24 and Dec 31 the landfill page shows both 'open 7:00 to 11:30 am' and 'closed'. Call 419-299-3638. 2027 holiday closures are not posted.",
+   "source": "oh_hancock_landfill"
+  },
+  {
+   "topic": "State locator link not working",
+   "detail": "Ohio EPA's battery fact sheet points to a Recycling Facility Locator and the EPA's district list page, but those epa.ohio.gov pages returned 'not found' on Dec 16 2026. OneTrip links the Ohio EPA district contact report instead.",
+   "source": "oh_epa_swmd_report"
+  }
+ ],
+ "contact": {
+  "name": "Hancock County Solid Waste Management District",
+  "phone": "419-424-7210",
+  "url": "https://www.co.hancock.oh.us/280/Solid-Waste-Recycling"
+ },
+ "directory": {
+  "title": "Ohio EPA: Solid Waste Management District contacts (find your county's district, phone and website)",
+  "url": "https://dam.assets.ohio.gov/image/upload/epa.ohio.gov/Portals/34/document/general/swmd_contacts.pdf",
+  "agency": "Ohio EPA"
+ },
+ "unverified": "No 2027 event dates are posted. Hours for the Recycling Hub (1720 E Sandusky St), the end-of-life textile bins and the City of Findlay compost and green waste sites are not on the pages read. Findlay city site (findlayohio.gov) returned Access Denied (blocked), so city bulk-trash details were not read. Ohio EPA pages for the facility locator and district list (epa.ohio.gov returned 404 on 2026-12-16) and an Ohio e-waste program were not found. No statewide paint or battery stewardship program with an Ohio site list was found. Retail store hours and limits come from a Sept 2025 county directory and were not rechecked. Landfill Dec 24 and Dec 31 2026 hours conflict on the county page. The directory prints no ZIP codes for the private businesses, so none are given.",
+ "layer_only": true
+}

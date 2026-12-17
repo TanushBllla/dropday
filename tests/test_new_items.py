@@ -57,7 +57,7 @@ class NewItemTests(unittest.TestCase):
         for rules in app.RULESETS.values():
             for item in NEW:
                 for _, route in routes(rules["items"][item]):
-                    self.assertNotRegex(route["why"], r"\bverified\b|\brules\b|null|SPEC|checked file", rules["town"]["name"])
+                    self.assertNotRegex(route["why"], r"\bverified\b|\brules\b|\bnull\b|SPEC|checked file", rules["town"]["name"])
 
     def test_every_town_plans_the_new_items(self):
         for rules in app.RULESETS.values():

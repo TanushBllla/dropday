@@ -1,0 +1,408 @@
+{
+  "region": "District 5 area, Smith County, MS",
+  "town": {
+    "name": "District 5 area",
+    "county": "Smith County, MS",
+    "geoid": "2812993537",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.mdeq.ms.gov/land/waste-division/solid-waste-management-programs/recycling/, call MDEQ Recycling and Waste Reduction Program (State Recycling Coordinator) at 601-961-5739.",
+  "sources": {
+    "ms_mdeq_hhw": {
+      "title": "MDEQ: Household Hazardous Waste (paint, pesticides, gasoline, antifreeze)",
+      "url": "https://www.mdeq.ms.gov/household-hazardous-waste/",
+      "last_checked": "2026-12-15"
+    },
+    "ms_mdeq_batteries": {
+      "title": "MDEQ FAQ: Batteries",
+      "url": "https://www.mdeq.ms.gov/land/waste-division/solid-waste-management-programs/recycling/faqs/batteries/",
+      "last_checked": "2026-12-15"
+    },
+    "ms_mdeq_motor_oil": {
+      "title": "MDEQ FAQ: Used Motor Oil",
+      "url": "https://www.mdeq.ms.gov/land/waste-division/solid-waste-management-programs/recycling/faqs/motor-oil/",
+      "last_checked": "2026-12-15"
+    },
+    "ms_mdeq_ewaste": {
+      "title": "MDEQ: Electronic Waste",
+      "url": "https://www.mdeq.ms.gov/land/waste-division/solid-waste-management-programs/electronic-waste/",
+      "last_checked": "2026-12-15"
+    },
+    "ms_mdeq_ewaste_local": {
+      "title": "MDEQ: Local Government Electronics Recycling Programs",
+      "url": "https://www.mdeq.ms.gov/land/waste-division/solid-waste-management-programs/electronic-waste/local-government-collection-programs/",
+      "last_checked": "2026-12-15"
+    },
+    "ms_mdeq_ewaste_retail": {
+      "title": "MDEQ: Retailer Take-Back Programs (electronics)",
+      "url": "https://www.mdeq.ms.gov/land/waste-division/solid-waste-management-programs/electronic-waste/retailer-take-back-programs/",
+      "last_checked": "2026-12-15"
+    },
+    "ms_mdeq_recycling": {
+      "title": "MDEQ: Recycling and Waste Reduction Programs",
+      "url": "https://www.mdeq.ms.gov/land/waste-division/solid-waste-management-programs/recycling/",
+      "last_checked": "2026-12-15"
+    },
+    "ms_mdeq_recycling_dir": {
+      "title": "MDEQ: Mississippi Recycling Directory (by county)",
+      "url": "https://www.mdeq.ms.gov/land/waste-division/solid-waste-management-programs/recycling/recycling-directory/",
+      "last_checked": "2026-12-15"
+    },
+    "ms_mdeq_composting": {
+      "title": "MDEQ: Composting",
+      "url": "https://www.mdeq.ms.gov/land/waste-division/solid-waste-management-programs/recycling/composting/",
+      "last_checked": "2026-12-15"
+    },
+    "ms_mdeq_solid_waste": {
+      "title": "MDEQ: Solid Waste Management and Recycling Programs",
+      "url": "https://www.mdeq.ms.gov/land/waste-division/solid-waste-management-programs/",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No statewide drop-off sites",
+      "detail": "No statewide household hazardous waste facility, paint stewardship program, or e-waste law with a public site list was found on MDEQ pages. MDEQ says household hazardous waste events or permanent sites exist only in some communities.",
+      "source": "ms_mdeq_hhw"
+    },
+    {
+      "topic": "Local-only sites left out",
+      "detail": "MDEQ mentions DeSoto County e-waste drop-offs and a Jackson Metro tri-county household hazardous waste facility (MDEQ says Jackson and Jackson County have permanent sites). These serve local residents only, so they are not listed as statewide facilities.",
+      "source": "ms_mdeq_batteries"
+    },
+    {
+      "topic": "Recycling not available everywhere",
+      "detail": "MDEQ's county recycling directory says community recycling programs are not currently available in some counties.",
+      "source": "ms_mdeq_recycling_dir"
+    },
+    {
+      "topic": "No 2027 events posted",
+      "detail": "No 2027 event dates were found. MDEQ's Waste Day Events page was empty or gone (404 on 2026-12-16). MDEQ's e-waste page links a fall 2026 Jackson-area business e-waste day image, which has passed.",
+      "source": "ms_mdeq_ewaste"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Mississippi's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "ms_mdeq_hhw"
+    }
+  ],
+  "facilities": {},
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "MDEQ's electronics page lists local-government e-waste programs (only DeSoto County and a Jackson-area event are listed) and store take-back programs (Best Buy, Office Depot, Staples; some charge fees). Ask your county or city solid waste office, or use the MDEQ recycling directory for your county. The state e-waste law we read applies to state agencies only; the pages do not say households must keep electronics out of the trash. Call MDEQ Recycling and Waste Reduction Program (State Recycling Coordinator) at 601-961-5739.",
+        "sources": [
+          "ms_mdeq_ewaste",
+          "ms_mdeq_ewaste_local",
+          "ms_mdeq_ewaste_retail",
+          "ms_mdeq_recycling_dir"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "MDEQ's electronics page lists local-government e-waste programs (only DeSoto County and a Jackson-area event are listed) and store take-back programs (Best Buy, Office Depot, Staples; some charge fees). Ask your county or city solid waste office, or use the MDEQ recycling directory for your county. The state e-waste law we read applies to state agencies only; the pages do not say households must keep electronics out of the trash. Call MDEQ Recycling and Waste Reduction Program (State Recycling Coordinator) at 601-961-5739.",
+        "sources": [
+          "ms_mdeq_ewaste",
+          "ms_mdeq_ewaste_local",
+          "ms_mdeq_ewaste_retail",
+          "ms_mdeq_recycling_dir"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The state pages we read do not cover plastic bags. Check MDEQ's recycling directory for your county, or ask your city or county. Call MDEQ Recycling and Waste Reduction Program (State Recycling Coordinator) at 601-961-5739.",
+        "sources": [
+          "ms_mdeq_recycling_dir"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "MDEQ says to use up paint, give it away, or take it to a household hazardous waste event or permanent site if your area has one. MDEQ lists no statewide drop-off site. As a last resort MDEQ says oil-based paint can be mixed with oil dry, sawdust or kitty litter, bagged and put in the garbage. Ask your county or city first. Call MDEQ Recycling and Waste Reduction Program (State Recycling Coordinator) at 601-961-5739.",
+          "sources": [
+            "ms_mdeq_hhw"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "home",
+          "why": "No trip needed: MDEQ says that if no paint collection event or site is available, latex or water-based paint can be left open to dry out until only the pigment is left, then the can goes out with the garbage. You can also mix it with oil dry, sawdust or kitty litter and bag it.",
+          "sources": [
+            "ms_mdeq_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. MDEQ says to use up paint, give it away, or take it to a household hazardous waste event or permanent site if your area has one. MDEQ lists no statewide drop-off site. As a last resort MDEQ says oil-based paint can be mixed with oil dry, sawdust or kitty litter, bagged and put in the garbage. Ask your county or city first. No trip needed: MDEQ says that if no paint collection event or site is available, latex or water-based paint can be left open to dry out until only the pigment is left, then the can goes out with the garbage. You can also mix it with oil dry, sawdust or kitty litter and bag it. Call MDEQ Recycling and Waste Reduction Program (State Recycling Coordinator) at 601-961-5739.",
+          "sources": [
+            "ms_mdeq_hhw"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "home",
+          "why": "No trip needed: MDEQ says alkaline and carbon zinc batteries can safely go in the regular garbage. Few sites in the state recycle them.",
+          "sources": [
+            "ms_mdeq_batteries"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "MDEQ says rechargeable batteries (nickel cadmium, nickel-metal hydride, lithium ion) should never go in household garbage. MDEQ says many stores take them and gives the phone line 1-800-8-BATTERY for the nearest drop-off. The store list on that page is old, so call first. OneTrip cannot pick a store for you. Tape the ends of lithium batteries first. Call MDEQ Recycling and Waste Reduction Program (State Recycling Coordinator) at 601-961-5739.",
+          "sources": [
+            "ms_mdeq_batteries"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "MDEQ says lead-acid batteries are banned from landfills in Mississippi. The store that sold you a new battery must take the old one. Some stores take old ones without a purchase, so call first. Call MDEQ Recycling and Waste Reduction Program (State Recycling Coordinator) at 601-961-5739.",
+          "sources": [
+            "ms_mdeq_batteries"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. No trip needed: MDEQ says alkaline and carbon zinc batteries can safely go in the regular garbage. Few sites in the state recycle them. MDEQ says rechargeable batteries (nickel cadmium, nickel-metal hydride, lithium ion) should never go in household garbage. MDEQ says many stores take them and gives the phone line 1-800-8-BATTERY for the nearest drop-off. The store list on that page is old, so call first. OneTrip cannot pick a store for you. Tape the ends of lithium batteries first. MDEQ says lead-acid batteries are banned from landfills in Mississippi. The store that sold you a new battery must take the old one. Some stores take old ones without a purchase, so call first. Call MDEQ Recycling and Waste Reduction Program (State Recycling Coordinator) at 601-961-5739.",
+          "sources": [
+            "ms_mdeq_batteries"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "MDEQ says used motor oil may not go in the trash or on the ground. Up to 3 gallons can be taken to Advance Auto Parts, AutoZone or a Walmart Tire & Lube Center, and some quick-lube shops and local government shops also accept it. MDEQ keeps a used-oil recycling directory by county. Call the store first. Call MDEQ Recycling and Waste Reduction Program (State Recycling Coordinator) at 601-961-5739.",
+        "sources": [
+          "ms_mdeq_motor_oil",
+          "ms_mdeq_recycling"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "MDEQ says to take pesticides, gasoline, antifreeze and similar chemicals to a household hazardous waste event or permanent site if your community has one. MDEQ does not list one statewide site. Ask your county or city solid waste office. Antifreeze may also be taken by car dealers or repair shops. Call MDEQ Recycling and Waste Reduction Program (State Recycling Coordinator) at 601-961-5739.",
+        "sources": [
+          "ms_mdeq_hhw"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The state pages we read do not cover clothing or textiles. Check MDEQ's recycling directory for your county, or ask your city or county. Call MDEQ Recycling and Waste Reduction Program (State Recycling Coordinator) at 601-961-5739.",
+        "sources": [
+          "ms_mdeq_recycling_dir"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "MDEQ encourages composting leaves, grass clippings and wood chips at home, but does not set a statewide yard waste pickup or drop-off rule. Ask your city or county solid waste office. Call MDEQ Recycling and Waste Reduction Program (State Recycling Coordinator) at 601-961-5739.",
+        "sources": [
+          "ms_mdeq_composting",
+          "ms_mdeq_recycling_dir"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "ms_mdeq_recycling_dir"
+        ],
+        "why": "OneTrip couldn't confirm District 5 area's curbside pickup for paper and cardboard. Call MDEQ Recycling and Waste Reduction Program (State Recycling Coordinator) at 601-961-5739."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The state pages we read do not cover empty aerosol cans. Ask your city or county what your trash or recycling service takes. Call MDEQ Recycling and Waste Reduction Program (State Recycling Coordinator) at 601-961-5739.",
+          "sources": [
+            "ms_mdeq_recycling_dir"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "MDEQ treats paint as household hazardous waste. For cans that still have spray paint, ask your county or city about a household hazardous waste event or permanent site. Call MDEQ Recycling and Waste Reduction Program (State Recycling Coordinator) at 601-961-5739.",
+          "sources": [
+            "ms_mdeq_hhw"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "The state pages we read do not cover aerosol cans that are not empty. MDEQ says household hazardous waste goes to an event or permanent site if your community has one. Ask your county or city. Call MDEQ Recycling and Waste Reduction Program (State Recycling Coordinator) at 601-961-5739.",
+          "sources": [
+            "ms_mdeq_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. MDEQ treats paint as household hazardous waste. For cans that still have spray paint, ask your county or city about a household hazardous waste event or permanent site. The state pages we read do not cover aerosol cans that are not empty. MDEQ says household hazardous waste goes to an event or permanent site if your community has one. Ask your county or city. Call MDEQ Recycling and Waste Reduction Program (State Recycling Coordinator) at 601-961-5739.",
+          "sources": [
+            "ms_mdeq_hhw"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find District 5 area's policy for bottles and cans, so it won't guess. Call MDEQ Recycling and Waste Reduction Program (State Recycling Coordinator) at 601-961-5739.",
+        "sources": [
+          "ms_mdeq_recycling_dir"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 5 area's policy for fluorescent tubes, so it won't guess. Call MDEQ Recycling and Waste Reduction Program (State Recycling Coordinator) at 601-961-5739.",
+          "sources": [
+            "ms_mdeq_recycling_dir"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 5 area's policy for CFLs, so it won't guess. Call MDEQ Recycling and Waste Reduction Program (State Recycling Coordinator) at 601-961-5739.",
+          "sources": [
+            "ms_mdeq_recycling_dir"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 5 area's policy for LED and older-style bulbs, so it won't guess. Call MDEQ Recycling and Waste Reduction Program (State Recycling Coordinator) at 601-961-5739.",
+          "sources": [
+            "ms_mdeq_recycling_dir"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call MDEQ Recycling and Waste Reduction Program (State Recycling Coordinator) at 601-961-5739.",
+          "sources": [
+            "ms_mdeq_recycling_dir"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find District 5 area's policy for car tires, so it won't guess. Call MDEQ Recycling and Waste Reduction Program (State Recycling Coordinator) at 601-961-5739.",
+        "sources": [
+          "ms_mdeq_recycling_dir"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 5 area's policy for fridges, freezers and other cooling appliances, so it won't guess. Call MDEQ Recycling and Waste Reduction Program (State Recycling Coordinator) at 601-961-5739.",
+          "sources": [
+            "ms_mdeq_recycling_dir"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 5 area's policy for large appliances, so it won't guess. Call MDEQ Recycling and Waste Reduction Program (State Recycling Coordinator) at 601-961-5739.",
+          "sources": [
+            "ms_mdeq_recycling_dir"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 5 area's policy for scrap metal, so it won't guess. Call MDEQ Recycling and Waste Reduction Program (State Recycling Coordinator) at 601-961-5739.",
+          "sources": [
+            "ms_mdeq_recycling_dir"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call MDEQ Recycling and Waste Reduction Program (State Recycling Coordinator) at 601-961-5739.",
+          "sources": [
+            "ms_mdeq_recycling_dir"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 5 area's policy for propane tanks, so it won't guess. Call MDEQ Recycling and Waste Reduction Program (State Recycling Coordinator) at 601-961-5739.",
+          "sources": [
+            "ms_mdeq_recycling_dir"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where District 5 area sends these, so it won't guess. Never put one in the trash or recycling. Call MDEQ Recycling and Waste Reduction Program (State Recycling Coordinator) at 601-961-5739.",
+          "sources": [
+            "ms_mdeq_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call MDEQ Recycling and Waste Reduction Program (State Recycling Coordinator) at 601-961-5739.",
+          "sources": [
+            "ms_mdeq_recycling_dir"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "ms_mdeq_hhw"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

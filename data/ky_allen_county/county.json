@@ -1,0 +1,301 @@
+{
+ "_about": "Allen County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Allen County",
+ "state": "KY",
+ "sources": {
+  "ky_allen_swm": {
+   "title": "Allen County Solid Waste",
+   "url": "https://www.allencountykentucky.com/offices/allen-county-solid-waste",
+   "date": "undated web page"
+  },
+  "ky_allen_hhw": {
+   "title": "Allen County Household Hazardous Waste Collection",
+   "url": "https://www.allencountykentucky.com/household-hazardous-waste",
+   "date": "undated web page (2026 events)"
+  },
+  "ky_recfac_dir": {
+   "title": "Kentucky Recycling Facilities By County (Energy and Environment Cabinet)",
+   "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Documents/RecyclingFacilities.pdf",
+   "date": "2025-07-11"
+  },
+  "ky_eec_coord": {
+   "title": "Solid Waste Coordinators (Energy and Environment Cabinet)",
+   "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Documents/Solid%20Waste%20Coordinators.pdf",
+   "date": "2026-04-02"
+  },
+  "ky_eec_escrap": {
+   "title": "E-Scrap Laws (Energy and Environment Cabinet)",
+   "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Pages/e-scrap-laws.aspx",
+   "date": "undated web page"
+  },
+  "ky_eec_universal": {
+   "title": "Fact Sheet: The Universal Waste Rule",
+   "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/Fact%20Sheets/Universalwastefactsheet.pdf",
+   "date": "2017-07"
+  },
+  "ky_eec_oil": {
+   "title": "Fact Sheet: Disposal of antifreeze and used oil",
+   "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Documents/Disposal%20of%20antifreeze%20and%20used%20oil.pdf",
+   "date": "2017 (file date)"
+  },
+  "ky_krs_224_50_410": {
+   "title": "KRS 224.50-410 Disposal of lead acid batteries",
+   "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=10467",
+   "date": "undated web page"
+  },
+  "ky_sb49": {
+   "title": "2026 SB 49 (Acts Chapter 87), covered battery stewardship",
+   "url": "https://apps.legislature.ky.gov/law/acts/26RS/documents/0087.pdf",
+   "date": "2026"
+  },
+  "ky_eec_recycling": {
+   "title": "Recycling (Energy and Environment Cabinet)",
+   "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Pages/default.aspx",
+   "date": "undated web page"
+  }
+ },
+ "facilities": {
+  "allen_transfer_station": {
+   "name": "Allen County Transfer Station",
+   "address": "100 Transfer Station Road, Scottsville, KY 42164",
+   "where": "On US 31-E between Hwy 231 and Hwy 101.",
+   "phone": "270-622-5867",
+   "sources": [
+    "ky_allen_swm",
+    "ky_recfac_dir"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "07:30",
+      "15:30"
+     ]
+    ],
+    "Tue": [
+     [
+      "07:30",
+      "15:30"
+     ]
+    ],
+    "Wed": [
+     [
+      "07:30",
+      "15:30"
+     ]
+    ],
+    "Thu": [
+     [
+      "07:30",
+      "15:30"
+     ]
+    ],
+    "Fri": [
+     [
+      "07:30",
+      "15:30"
+     ]
+    ],
+    "Sat": [
+     [
+      "07:00",
+      "11:30"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "The county page gives hours but no holiday closures.",
+    "Trash fee is $100 per ton normally (county HHW page); no per-visit fee list is posted.",
+    "Hours are the same on the county page as checked 2026-12-16. Hours at holidays are not posted."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": false,
+   "eligibility": [
+    "The county pages do not say who may use the Transfer Station. The state directory says it serves the county. The county's hazardous waste day was for Allen County residents only."
+   ],
+   "prep": [
+    "Call first to confirm which items are accepted and any fees."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "verify",
+   "facility": null,
+   "why": "Kentucky does not ban household electronics from the trash. The county pages do not list a computer, laptop or TV drop-off. Call the Transfer Station at 270-622-5867 to ask.",
+   "sources": [
+    "ky_eec_escrap",
+    "ky_allen_swm",
+    "ky_allen_hhw"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages do not list plastic bags. Call the Transfer Station at 270-622-5867 to ask what the recycling trailers take.",
+   "sources": [
+    "ky_allen_swm"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county and state pages do not list clothing or textiles. Call the Transfer Station at 270-622-5867.",
+   "sources": [
+    "ky_allen_swm"
+   ]
+  },
+  "yard_waste": {
+   "route": "facility",
+   "facility": "allen_transfer_station",
+   "why": "The state recycling directory lists yard waste at the Allen County Transfer Station. The county page does not list items or fees, so call 270-622-5867 first.",
+   "sources": [
+    "ky_recfac_dir",
+    "ky_allen_swm"
+   ]
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "Oil-based paint was accepted only at the county's household hazardous waste day. Allen County's last posted household hazardous waste day was March 21, 2026, and no later date is posted. Call the Transfer Station at 270-622-5867 for the next one. Kentucky has no statewide paint program in the sources checked.",
+   "sources": [
+    "ky_allen_hhw"
+   ]
+  },
+  "paint_latex": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county's household hazardous waste day does not accept latex or water-based paint. The county and state pages do not say how to dispose of it, so call 270-622-5867.",
+   "sources": [
+    "ky_allen_hhw"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "verify",
+   "facility": null,
+   "why": "Dry cell batteries, including alkaline, were accepted at the county's hazardous waste day. Allen County's last posted household hazardous waste day was March 21, 2026, and no later date is posted. Call the Transfer Station at 270-622-5867 for the next one. The state pages checked do not say if alkaline may go in the trash.",
+   "sources": [
+    "ky_allen_hhw",
+    "ky_eec_universal"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "verify",
+   "facility": null,
+   "why": "Lithium (with taped contacts) and NiCad batteries were accepted at the county's hazardous waste day. Allen County's last posted household hazardous waste day was March 21, 2026, and no later date is posted. Call the Transfer Station at 270-622-5867 for the next one. Starting June 30, 2027, Kentucky law bars covered batteries from curbside trash and recycling containers.",
+   "sources": [
+    "ky_allen_hhw",
+    "ky_sb49"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "verify",
+   "facility": null,
+   "why": "Kentucky law says lead-acid batteries may not be put in mixed trash. Take them to a store that sells new batteries or a recycler. The county's hazardous waste day also accepted them, but no later date is posted.",
+   "sources": [
+    "ky_krs_224_50_410",
+    "ky_allen_hhw"
+   ]
+  },
+  "motor_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "Kentucky bans dumping used oil. The state says to take it to a collection center. The county pages list no used oil site, so call 270-622-5867.",
+   "sources": [
+    "ky_eec_oil",
+    "ky_allen_swm"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "Household cleaners, pesticides, pool chemicals and solvents were accepted at the county's hazardous waste day. Allen County's last posted household hazardous waste day was March 21, 2026, and no later date is posted. Call the Transfer Station at 270-622-5867 for the next one.",
+   "sources": [
+    "ky_allen_hhw"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county and state pages do not say how to dispose of empty aerosol cans. Call 270-622-5867.",
+   "sources": [
+    "ky_allen_swm"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages do not list spray paint cans. Oil-based paint and solvents were accepted at the hazardous waste day. Allen County's last posted household hazardous waste day was March 21, 2026, and no later date is posted. Call the Transfer Station at 270-622-5867 for the next one.",
+   "sources": [
+    "ky_allen_hhw"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages do not list other aerosol cans that are not empty. Call 270-622-5867 before bringing them.",
+   "sources": [
+    "ky_allen_hhw"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "facility",
+   "facility": "allen_transfer_station",
+   "why": "The state recycling directory lists cardboard and newspaper at the Allen County Transfer Station. County recycling trailers at fire stations and Burnley Road also take regular recyclables. The state page gives no curbside rule.",
+   "sources": [
+    "ky_recfac_dir",
+    "ky_allen_swm",
+    "ky_allen_hhw"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "No hazardous waste date",
+   "detail": "The county's posted household hazardous waste day was March 21, 2026. No 2027 date is posted.",
+   "source": "ky_allen_hhw"
+  },
+  {
+   "topic": "Recycling trailers",
+   "detail": "Recycling trailers rotate among fire stations by day of month (1st-10th: Cedar Springs No. 1, Adolphus VFD, East Allen VFD; 11th-20th: Halifax VFD, Stony Point VFD, New Bethel Church (Bunkham); 21st-30th: Meador VFD, Trammel VFD, South Allen VFD). They take regular recyclables only, no hazardous items. The state directory also lists two trailers at 40 Burnley Road next to the Dollar Market.",
+   "source": "ky_allen_swm"
+  },
+  {
+   "topic": "Accepted items not posted",
+   "detail": "The county Transfer Station page lists no accepted items or fees. Item routing relies on the 2025 state directory.",
+   "source": "ky_recfac_dir"
+  },
+  {
+   "topic": "Electronics",
+   "detail": "Kentucky does not ban household electronics from landfills.",
+   "source": "ky_eec_escrap"
+  },
+  {
+   "topic": "Lead-acid batteries",
+   "detail": "State law bars putting them in mixed trash. A 2017 state fact sheet says households may trash universal wastes; the statute is stricter for lead-acid batteries.",
+   "source": "ky_krs_224_50_410"
+  },
+  {
+   "topic": "Battery law change",
+   "detail": "From June 30, 2027, covered batteries may not go in curbside trash or recycling containers. The state program must be set up by March 31, 2027.",
+   "source": "ky_sb49"
+  },
+  {
+   "topic": "Hazardous waste day rules",
+   "detail": "The 2026 day (Mar 21, 8 AM-noon, Allen County Fairgrounds) was free and for Allen County residents only. It took oil-based paint, solvents, pesticides, cleaners, antifreeze, gasoline, fluorescent bulbs, mercury items, dry cell, lithium and NiCad batteries and lead-acid batteries. It did not take latex paint.",
+   "source": "ky_allen_hhw"
+  }
+ ],
+ "contact": {
+  "name": "Allen County Solid Waste Coordinator (Aylee Lovett) / Transfer Station",
+  "phone": "270-622-5867",
+  "url": "https://www.allencountykentucky.com/offices/allen-county-solid-waste"
+ },
+ "directory": {
+  "title": "Solid Waste Coordinators and Kentucky Recycling Facilities By County",
+  "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Pages/default.aspx",
+  "agency": "Kentucky Energy and Environment Cabinet, Division of Waste Management"
+ },
+ "unverified": "Not found: accepted-items list and fees for the Transfer Station, holiday closures, any 2027 hazardous waste date, electronics/textile/plastic bag drop-offs, and a statewide paint program. County coordinator phone on the state list is 270-237-3631; hours not verified by a second source. Nothing was blocked.",
+ "layer_only": true
+}

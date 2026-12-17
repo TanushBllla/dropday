@@ -1,0 +1,293 @@
+{
+ "_about": "Greenlee County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Greenlee County",
+ "state": "AZ",
+ "sources": {
+  "az_greenlee_landfill": {
+   "title": "Greenlee County Public Works: Landfill (hours, holidays)",
+   "url": "https://greenlee.az.gov/landfill/",
+   "date": "undated web page (county site)"
+  },
+  "az_greenlee_hours_pdf": {
+   "title": "Greenlee County Loma Linda Landfill public notice (Landfill-Hours.pdf)",
+   "url": "https://greenlee.az.gov/wp-content/uploads/2020/07/Landfill-Hours.pdf",
+   "date": "undated PDF, posted to county site 2020-07 folder; page listed Sept 20, 2023"
+  },
+  "az_greenlee_fees": {
+   "title": "Greenlee County Solid Waste Fees, Appendix A",
+   "url": "https://greenlee.az.gov/wp-content/uploads/2020/07/APPENDIX-A-Adopted-10-22-19.pdf",
+   "date": "adopted October 22, 2019"
+  },
+  "az_greenlee_ordinance": {
+   "title": "Greenlee County Solid Waste Fee Ordinance (Amendment 2)",
+   "url": "https://greenlee.az.gov/wp-content/uploads/2020/07/SolidWasteOrdinance.pdf",
+   "date": "adopted June 19, 2006"
+  },
+  "az_greenlee_pw": {
+   "title": "Greenlee County Public Works",
+   "url": "https://greenlee.az.gov/ova_dep/public-works/",
+   "date": "undated web page (county site)"
+  },
+  "az_adeq_hhw": {
+   "title": "ADEQ Household Hazardous Waste (HHW)",
+   "url": "https://azdeq.gov/household-hazardous-waste-hhw",
+   "date": "undated web page; blocked (403), not read"
+  },
+  "az_adeq_toolkit": {
+   "title": "ADEQ Recycling Toolkit",
+   "url": "https://azdeq.gov/recycling-toolkit-community-resources",
+   "date": "undated web page; blocked (403), not read"
+  },
+  "az_adeq_battery": {
+   "title": "ADEQ consumer battery guide",
+   "url": "https://static.azdeq.gov/wpd/hazwaste/battery_consumer.pdf",
+   "date": "FS-25-06, revised March 2025 per search excerpt; azdeq.gov blocked direct fetch (403)"
+  }
+ },
+ "facilities": {
+  "az_greenlee_loma_linda": {
+   "name": "Greenlee County Loma Linda Landfill",
+   "address": "2930 Skyline View Road, Greenlee County, AZ (town and ZIP not printed on the county notice)",
+   "where": "About 1.8 miles northeast of US 191 mile marker 157.5, per the county's public notice.",
+   "phone": "(928) 865-4762",
+   "sources": [
+    "az_greenlee_landfill",
+    "az_greenlee_hours_pdf",
+    "az_greenlee_fees",
+    "az_greenlee_ordinance"
+   ],
+   "regular_hours": {
+    "Tue": [
+     [
+      "09:00",
+      "16:45"
+     ]
+    ],
+    "Wed": [
+     [
+      "09:00",
+      "16:45"
+     ]
+    ],
+    "Thu": [
+     [
+      "09:00",
+      "16:45"
+     ]
+    ],
+    "Fri": [
+     [
+      "09:00",
+      "16:45"
+     ]
+    ],
+    "Sat": [
+     [
+      "09:00",
+      "16:45"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Open Tuesday to Saturday, 9:00 a.m. to 4:45 p.m. Closed Sunday and Monday.",
+    "The notice says hours may differ on major holidays 'or by appointment'. Call first if you need a different time.",
+    "The county notice says it is considering restructuring the fee schedule."
+   ],
+   "closures": [
+    "2026-12-25",
+    "2027-01-01",
+    "2027-07-04",
+    "2027-11-11",
+    "2027-11-25",
+    "2027-11-26",
+    "2027-12-25"
+   ],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "County-run landfill. The ordinance accepts waste generated inside Greenlee County; waste from outside the county carried by an individual pays an extra fee, and staff may ask for ID to check residency.",
+    "Fee is cash only at the gate. Individual access is $5 to $40 per visit by vehicle and trailer size (2019 schedule).",
+    "Loads must be tied or covered or a $40 unsecured load fee applies."
+   ],
+   "prep": [
+    "Bring cash.",
+    "Cover and secure your load.",
+    "Call (928) 865-4762 before bringing anything other than household trash or construction debris.",
+    "Not taken per the 2019 fee schedule: used antifreeze and other automotive fluids, asbestos."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "verify",
+   "facility": null,
+   "why": "We found no Greenlee County electronics drop-off and could not read an Arizona state rule on electronics. Call Greenlee County Public Works at (928) 687-2004.",
+   "sources": [
+    "az_greenlee_hours_pdf"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "Neither the county landfill page nor the state pages we could read say where plastic bags go. Ask Greenlee County Public Works at (928) 687-2004.",
+   "sources": [
+    "az_greenlee_pw"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "Neither the county nor the state pages we could read list textile recycling. Ask Greenlee County Public Works at (928) 687-2004.",
+   "sources": [
+    "az_greenlee_pw"
+   ]
+  },
+  "yard_waste": {
+   "route": "verify",
+   "facility": null,
+   "why": "The landfill notice lists household waste and construction debris and does not mention yard waste. Call the landfill at (928) 865-4762.",
+   "sources": [
+    "az_greenlee_hours_pdf"
+   ]
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "This is household hazardous waste. The county landfill notice says it accepts household waste and construction debris, and the county ordinance excludes hazardous waste from its trash definition. We found no Greenlee County hazardous waste program or event. Call Greenlee County Public Works at (928) 687-2004.",
+   "sources": [
+    "az_greenlee_hours_pdf",
+    "az_greenlee_ordinance"
+   ]
+  },
+  "paint_latex": {
+   "route": "verify",
+   "facility": null,
+   "why": "We found no Greenlee County or readable state rule on drying latex paint for the trash. Call Greenlee County Public Works at (928) 687-2004.",
+   "sources": [
+    "az_greenlee_hours_pdf"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "home",
+   "facility": null,
+   "why": "ADEQ's consumer battery guide says to keep batteries out of the trash and recycling, except alkaline batteries. Alkaline batteries may go in the household trash.",
+   "sources": [
+    "az_adeq_battery"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "verify",
+   "facility": null,
+   "why": "ADEQ's consumer battery guide says rechargeable and lithium batteries should not go in the trash or recycling. Take them to a battery collection or household hazardous waste site. The county fee schedule lists only 'batteries' with no type, so we cannot say the landfill takes these. Find a drop-off at https://www.call2recycle.org/locator/ (many store sites) or call Public Works at (928) 687-2004.",
+   "sources": [
+    "az_adeq_battery",
+    "az_greenlee_fees"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county's 2019 fee schedule lists 'waste oil and batteries' at the landfill with no extra charge, but it does not say which battery types, and the current landfill notice says it accepts only household waste and construction debris. Call the landfill at (928) 865-4762 before going.",
+   "sources": [
+    "az_greenlee_fees",
+    "az_greenlee_hours_pdf"
+   ]
+  },
+  "motor_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county's 2019 fee schedule lists waste oil at the landfill with no extra charge, but the current landfill notice says it accepts only household waste and construction debris. Call the landfill at (928) 865-4762 before going. Used antifreeze and other automotive fluids are listed as not taken.",
+   "sources": [
+    "az_greenlee_fees",
+    "az_greenlee_hours_pdf"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "This is household hazardous waste. The county landfill notice says it accepts household waste and construction debris, and the county ordinance excludes hazardous waste from its trash definition. We found no Greenlee County hazardous waste program or event. Call Greenlee County Public Works at (928) 687-2004.",
+   "sources": [
+    "az_greenlee_hours_pdf",
+    "az_greenlee_ordinance"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "Neither the county nor the state pages we could read say whether empty aerosol cans go in the trash or recycling. Call Greenlee County Public Works at (928) 687-2004.",
+   "sources": [
+    "az_greenlee_pw"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "Not-empty spray paint is household hazardous waste. The county landfill notice says it accepts household waste and construction debris, and the county ordinance excludes hazardous waste from its trash definition. We found no Greenlee County hazardous waste program or event. Call Greenlee County Public Works at (928) 687-2004.",
+   "sources": [
+    "az_greenlee_hours_pdf",
+    "az_greenlee_ordinance"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "Not-empty aerosols can be household hazardous waste. The county landfill notice says it accepts household waste and construction debris, and the county ordinance excludes hazardous waste from its trash definition. We found no Greenlee County hazardous waste program or event. Call Greenlee County Public Works at (928) 687-2004.",
+   "sources": [
+    "az_greenlee_hours_pdf",
+    "az_greenlee_ordinance"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "verify",
+   "facility": null,
+   "why": "We found no Greenlee County or state page on curbside paper or cardboard. Ask your trash hauler or Greenlee County Public Works at (928) 687-2004.",
+   "sources": [
+    "az_greenlee_pw"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "No county hazardous waste program found",
+   "detail": "Greenlee County pages list no household hazardous waste, electronics or recycling drop-off, and no event dates. Landfill notice says it accepts household waste and construction debris.",
+   "source": "az_greenlee_hours_pdf"
+  },
+  {
+   "topic": "Holiday closures",
+   "detail": "Landfill closed New Year's Day, July 4, Nov 11, Thanksgiving, the day after Thanksgiving and Christmas.",
+   "source": "az_greenlee_landfill"
+  },
+  {
+   "topic": "No 2027 event dates posted",
+   "detail": "No county or ADEQ collection events for Greenlee County were found.",
+   "source": "az_greenlee_pw"
+  },
+  {
+   "topic": "Official ADEQ pages blocked",
+   "detail": "azdeq.gov returned 403 to direct fetch, so ADEQ statements come from earlier search excerpts and should be rechecked.",
+   "source": "az_adeq_hhw"
+  },
+  {
+   "topic": "Website notice",
+   "detail": "The county site says it may be temporarily unavailable for maintenance.",
+   "source": "az_greenlee_landfill"
+  },
+  {
+   "topic": "Oil and batteries unconfirmed",
+   "detail": "Only the 2019 fee schedule mentions oil and batteries; the current landfill notice lists household waste and construction debris only. Call (928) 865-4762.",
+   "source": "az_greenlee_fees"
+  }
+ ],
+ "contact": {
+  "name": "Greenlee County Public Works (landfill)",
+  "phone": "(928) 687-2004",
+  "url": "https://greenlee.az.gov/ova_dep/public-works/"
+ },
+ "directory": {
+  "title": "ADEQ Household Hazardous Waste (HHW) (could not be opened; blocked 403)",
+  "url": "https://azdeq.gov/household-hazardous-waste-hhw",
+  "agency": "Arizona Department of Environmental Quality"
+ },
+ "unverified": "ADEQ pages returned 403 to every fetch; only the battery guidance was seen in a search excerpt, and the statewide HHW-by-locality point was not confirmed from ADEQ. Landfill town and ZIP are not printed on the county notice. Oil and battery acceptance comes only from a 2019 fee schedule. No town (Clifton, Duncan, Morenci) pages were checked for extra drop-offs.",
+ "layer_only": true
+}

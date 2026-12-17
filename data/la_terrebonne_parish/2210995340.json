@@ -1,0 +1,549 @@
+{
+  "region": "District 8 area, Terrebonne Parish, LA",
+  "town": {
+    "name": "District 8 area",
+    "county": "Terrebonne Parish, LA",
+    "geoid": "2210995340",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.deq.louisiana.gov/recycling, call LDEQ Waste Permits Division (state recycling office) at 225-219-3070.",
+  "sources": {
+    "la_tpcg_dropoff": {
+      "title": "TPCG Garbage Drop-off Locations & Hours",
+      "url": "https://www.tpcg.org/solidwaste/dropoff",
+      "last_checked": "2026-12-15"
+    },
+    "la_tpcg_collection": {
+      "title": "TPCG Solid Waste Collection (pickup exclusions)",
+      "url": "https://www.tpcg.org/solidwaste/collection",
+      "last_checked": "2026-12-15"
+    },
+    "la_tpcg_holidays": {
+      "title": "TPCG Solid Waste Holiday Schedule 2026",
+      "url": "https://www.tpcg.org/solidwaste/holidays",
+      "last_checked": "2026-12-15"
+    },
+    "la_tpcg_bulky": {
+      "title": "TPCG Bulky Debris Pickup",
+      "url": "https://www.tpcg.org/solidwaste/bulkywaste",
+      "last_checked": "2026-12-15"
+    },
+    "la_tpcg_recycling": {
+      "title": "TPCG Recycling Guideline and Locations",
+      "url": "https://www.tpcg.org/solidwaste/recycling",
+      "last_checked": "2026-12-15"
+    },
+    "la_tpcg_swdept": {
+      "title": "TPCG Department of Solid, Hazardous, and Recycling Waste",
+      "url": "https://www.tpcg.org/SolidWaste",
+      "last_checked": "2026-12-15"
+    },
+    "la_ldeq_recycling": {
+      "title": "LDEQ Recycling in Louisiana",
+      "url": "https://www.deq.louisiana.gov/recycling",
+      "last_checked": "2026-12-15"
+    },
+    "la_ldeq_resources": {
+      "title": "LDEQ Recycling Resources and Recyclers (parish list)",
+      "url": "https://www.deq.louisiana.gov/page/recycling-resources-and-recyclers",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No household hazardous waste program found",
+      "detail": "The parish department is named 'Solid, Hazardous, and Recycling Waste', but its pages list no household hazardous waste, paint or electronics drop-off or event dates.",
+      "source": "la_tpcg_swdept"
+    },
+    {
+      "topic": "2027 holiday closures not posted",
+      "detail": "The parish holiday page lists 2026 only. Dec 25, 2026 is closed. 2027 closures are not posted yet.",
+      "source": "la_tpcg_holidays"
+    },
+    {
+      "topic": "Community recycling bins have no posted hours",
+      "detail": "Ten community bins (e.g. Civic Center, Southland Mall, Bayou Cane) take paper, cans, plastics and bags but are not staffed, so they are not listed as facilities.",
+      "source": "la_tpcg_recycling"
+    },
+    {
+      "topic": "Ashland hours",
+      "detail": "Residential drop-off at Ashland is posted dawn to dusk, 7 days. OneTrip plans with the narrower Mon-Fri 7-4 and Sat 7-noon window, which matches the parish's office and 'regular working hours' for used oil.",
+      "source": "la_tpcg_dropoff"
+    },
+    {
+      "topic": "Holiday hours",
+      "detail": "On some 2026 holidays Schriever and Crochetville close early. Only full closures are listed.",
+      "source": "la_tpcg_holidays"
+    },
+    {
+      "topic": "Schriever and Montegut hours",
+      "detail": "Open Mon-Sat 7 AM-5 PM, closed Sunday. Jan 1, 2027 and Mardi Gras 2027 closures are not posted yet.",
+      "source": "la_tpcg_holidays"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Terrebonne Parish's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "la_tpcg_dropoff"
+    }
+  ],
+  "facilities": {
+    "la_schriever": {
+      "name": "Schriever residential drop-off (Terrebonne Parish)",
+      "address": "651 Isle of Cuba Road, Schriever, LA 70395",
+      "where": "Parish drop-off site for vegetative debris, bulk waste, batteries and tires.",
+      "regular_hours": {
+        "Mon": [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ],
+        "Tue": [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ],
+        "Wed": [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ],
+        "Thu": [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ],
+        "Fri": [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ],
+        "Sat": [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ]
+      },
+      "phone": "(985) 446-5465",
+      "sources": [
+        "la_tpcg_dropoff",
+        "la_tpcg_holidays"
+      ],
+      "schedule_notes": [
+        "Open Monday to Saturday 7 AM to 5 PM.",
+        "Tires: limit 4 per person per day."
+      ],
+      "closures": [
+        "2026-12-25"
+      ],
+      "closures_checked": true,
+      "eligibility_known": false,
+      "eligibility": [
+        "The parish page calls this a residential drop-off and does not state a residency rule. It lists a higher per-ton rate only for non-Terrebonne commercial and non-residential loads."
+      ],
+      "prep": []
+    },
+    "la_ashland": {
+      "name": "Ashland Landfill residential drop-off and used-oil site (Terrebonne Parish)",
+      "address": "277 Ashland Landfill Road, Houma, LA 70363",
+      "where": "Main parish drop-off. Takes vegetative debris, bulk waste, batteries, tires, antifreeze and used oil.",
+      "regular_hours": {
+        "Mon": [
+          [
+            "07:00",
+            "16:00"
+          ]
+        ],
+        "Tue": [
+          [
+            "07:00",
+            "16:00"
+          ]
+        ],
+        "Wed": [
+          [
+            "07:00",
+            "16:00"
+          ]
+        ],
+        "Thu": [
+          [
+            "07:00",
+            "16:00"
+          ]
+        ],
+        "Fri": [
+          [
+            "07:00",
+            "16:00"
+          ]
+        ],
+        "Sat": [
+          [
+            "07:00",
+            "12:00"
+          ]
+        ]
+      },
+      "phone": "(985) 873-6844",
+      "sources": [
+        "la_tpcg_dropoff",
+        "la_tpcg_collection",
+        "la_tpcg_swdept",
+        "la_tpcg_holidays"
+      ],
+      "schedule_notes": [
+        "The parish posts residential drop-off at Ashland as dawn to dusk, 7 days a week. The hours encoded here (Mon-Fri 7 AM-4 PM, Sat 7 AM-noon) are the parish's posted office, garbage cart and transfer station hours, kept as a safe window inside dawn to dusk.",
+        "Used oil, antifreeze and batteries are to be brought 'during regular working hours' (collection page).",
+        "Closed Dec 25, 2026 (holiday page)."
+      ],
+      "closures": [
+        "2026-12-25"
+      ],
+      "closures_checked": true,
+      "eligibility_known": false,
+      "eligibility": [
+        "The parish page calls this a residential drop-off and does not state a residency rule. It lists a higher per-ton rate only for non-Terrebonne commercial and non-residential loads."
+      ],
+      "prep": []
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "The parish says its community recycling bins do not take computers, cell phones or other electronics. The parish and LDEQ pages I checked list no electronics drop-off or state trash ban. Call (985) 873-6739 to ask. Call LDEQ Waste Permits Division (state recycling office) at 225-219-3070.",
+        "sources": [
+          "la_tpcg_recycling",
+          "la_ldeq_resources"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "The parish says its community recycling bins do not take computers, cell phones or other electronics. The parish and LDEQ pages I checked list no electronics drop-off or state trash ban. Call (985) 873-6739 to ask. Call LDEQ Waste Permits Division (state recycling office) at 225-219-3070.",
+        "sources": [
+          "la_tpcg_recycling",
+          "la_ldeq_resources"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "Parish community recycling bins take most retail and grocery bags. The bins are unstaffed and the parish posts no hours, so OneTrip can't confirm a time. See the bin locations map on the parish recycling page. Call LDEQ Waste Permits Division (state recycling office) at 225-219-3070.",
+        "sources": [
+          "la_tpcg_recycling"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "The parish says unsolidified paint is household hazardous waste and not taken at curbside bulky pickup, and 'hazardous waste' is not accepted at its disposal facilities. No paint drop-off was found. Call (985) 873-6739. Call LDEQ Waste Permits Division (state recycling office) at 225-219-3070.",
+          "sources": [
+            "la_tpcg_bulky",
+            "la_tpcg_collection"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "The parish says unsolidified paint is not taken at curbside bulky pickup and paint is not allowed in its recycling bins. The pages do not say if dried latex paint may go in the trash. Call (985) 873-6739. Call LDEQ Waste Permits Division (state recycling office) at 225-219-3070.",
+          "sources": [
+            "la_tpcg_bulky",
+            "la_tpcg_recycling"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. The parish says unsolidified paint is household hazardous waste and not taken at curbside bulky pickup, and 'hazardous waste' is not accepted at its disposal facilities. No paint drop-off was found. Call (985) 873-6739. The parish says unsolidified paint is not taken at curbside bulky pickup and paint is not allowed in its recycling bins. The pages do not say if dried latex paint may go in the trash. Call (985) 873-6739. Call LDEQ Waste Permits Division (state recycling office) at 225-219-3070.",
+          "sources": [
+            "la_tpcg_bulky",
+            "la_tpcg_collection",
+            "la_tpcg_recycling"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "The parish lists 'batteries' at its drop-off sites without naming types, and says batteries do not go in recycling bins or bulky pickup. Call to ask whether alkaline batteries are taken. Call LDEQ Waste Permits Division (state recycling office) at 225-219-3070.",
+          "sources": [
+            "la_tpcg_dropoff",
+            "la_tpcg_recycling",
+            "la_tpcg_bulky"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "The parish lists 'batteries' at its drop-off sites without naming types, and says batteries do not go in recycling bins. LDEQ points to Call2Recycle (call2recycle.org) for battery recycling but lists no site. Call (985) 873-6739 or check Call2Recycle's locator. Call LDEQ Waste Permits Division (state recycling office) at 225-219-3070.",
+          "sources": [
+            "la_tpcg_dropoff",
+            "la_tpcg_recycling",
+            "la_ldeq_resources"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "facility",
+          "facility": "la_schriever",
+          "why": "The parish lists 'batteries' (no types named) as accepted at its three residential drop-off sites, Schriever, Montegut (Crochetville) and Ashland. It says batteries are not picked up at curbside. Call (985) 873-6739 if you want to confirm car batteries.",
+          "sources": [
+            "la_tpcg_dropoff",
+            "la_tpcg_collection"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. The parish lists 'batteries' at its drop-off sites without naming types, and says batteries do not go in recycling bins or bulky pickup. Call to ask whether alkaline batteries are taken. The parish lists 'batteries' at its drop-off sites without naming types, and says batteries do not go in recycling bins. LDEQ points to Call2Recycle (call2recycle.org) for battery recycling but lists no site. Call (985) 873-6739 or check Call2Recycle's locator. The parish lists 'batteries' (no types named) as accepted at its three residential drop-off sites, Schriever, Montegut (Crochetville) and Ashland. It says batteries are not picked up at curbside. Call (985) 873-6739 if you want to confirm car batteries. Call LDEQ Waste Permits Division (state recycling office) at 225-219-3070.",
+          "sources": [
+            "la_tpcg_dropoff",
+            "la_tpcg_recycling",
+            "la_tpcg_bulky",
+            "la_ldeq_resources",
+            "la_tpcg_collection"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "facility",
+        "facility": "la_ashland",
+        "why": "The parish says used oil may be brought to the Ashland facility during regular working hours. It lists oil as not eligible for curbside pickup.",
+        "sources": [
+          "la_tpcg_collection",
+          "la_tpcg_swdept"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "The parish says liquid or powder chemicals and hazardous waste are not accepted for pickup or at any of its disposal facilities. No household hazardous waste event was found on its pages. Call (985) 873-6739. Call LDEQ Waste Permits Division (state recycling office) at 225-219-3070.",
+        "sources": [
+          "la_tpcg_collection"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The parish and LDEQ pages I checked do not say where to take this. Call TPCG Solid Waste at (985) 873-6739 before you go. Call LDEQ Waste Permits Division (state recycling office) at 225-219-3070.",
+        "sources": [
+          "la_tpcg_swdept"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "facility",
+        "facility": "la_schriever",
+        "why": "Parish drop-off sites take vegetative debris. Also taken at Montegut (Crochetville) and Ashland. Curbside bulky pickup takes bagged leaves and limited vegetative debris.",
+        "sources": [
+          "la_tpcg_dropoff",
+          "la_tpcg_bulky"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "la_tpcg_recycling"
+        ],
+        "why": "OneTrip couldn't confirm District 8 area's curbside pickup for paper and cardboard. Call LDEQ Waste Permits Division (state recycling office) at 225-219-3070."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The parish and LDEQ pages I checked do not say where to take this. Call TPCG Solid Waste at (985) 873-6739 before you go. Call LDEQ Waste Permits Division (state recycling office) at 225-219-3070.",
+          "sources": [
+            "la_tpcg_swdept"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "Paint and hazardous waste are not accepted at parish disposal facilities. Call (985) 873-6739 about spray paint cans that are not empty. Call LDEQ Waste Permits Division (state recycling office) at 225-219-3070.",
+          "sources": [
+            "la_tpcg_collection",
+            "la_tpcg_recycling"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "The parish and LDEQ pages I checked do not say where to take this. Call TPCG Solid Waste at (985) 873-6739 before you go. Call LDEQ Waste Permits Division (state recycling office) at 225-219-3070.",
+          "sources": [
+            "la_tpcg_swdept"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. Paint and hazardous waste are not accepted at parish disposal facilities. Call (985) 873-6739 about spray paint cans that are not empty. The parish and LDEQ pages I checked do not say where to take this. Call TPCG Solid Waste at (985) 873-6739 before you go. Call LDEQ Waste Permits Division (state recycling office) at 225-219-3070.",
+          "sources": [
+            "la_tpcg_collection",
+            "la_tpcg_recycling",
+            "la_tpcg_swdept"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find District 8 area's policy for bottles and cans, so it won't guess. Call LDEQ Waste Permits Division (state recycling office) at 225-219-3070.",
+        "sources": [
+          "la_ldeq_resources"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 8 area's policy for fluorescent tubes, so it won't guess. Call LDEQ Waste Permits Division (state recycling office) at 225-219-3070.",
+          "sources": [
+            "la_ldeq_resources"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 8 area's policy for CFLs, so it won't guess. Call LDEQ Waste Permits Division (state recycling office) at 225-219-3070.",
+          "sources": [
+            "la_ldeq_resources"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 8 area's policy for LED and older-style bulbs, so it won't guess. Call LDEQ Waste Permits Division (state recycling office) at 225-219-3070.",
+          "sources": [
+            "la_ldeq_resources"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call LDEQ Waste Permits Division (state recycling office) at 225-219-3070.",
+          "sources": [
+            "la_ldeq_resources"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find District 8 area's policy for car tires, so it won't guess. Call LDEQ Waste Permits Division (state recycling office) at 225-219-3070.",
+        "sources": [
+          "la_ldeq_resources"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 8 area's policy for fridges, freezers and other cooling appliances, so it won't guess. Call LDEQ Waste Permits Division (state recycling office) at 225-219-3070.",
+          "sources": [
+            "la_ldeq_resources"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 8 area's policy for large appliances, so it won't guess. Call LDEQ Waste Permits Division (state recycling office) at 225-219-3070.",
+          "sources": [
+            "la_ldeq_resources"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 8 area's policy for scrap metal, so it won't guess. Call LDEQ Waste Permits Division (state recycling office) at 225-219-3070.",
+          "sources": [
+            "la_ldeq_resources"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call LDEQ Waste Permits Division (state recycling office) at 225-219-3070.",
+          "sources": [
+            "la_ldeq_resources"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 8 area's policy for propane tanks, so it won't guess. Call LDEQ Waste Permits Division (state recycling office) at 225-219-3070.",
+          "sources": [
+            "la_ldeq_resources"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where District 8 area sends these, so it won't guess. Never put one in the trash or recycling. Call LDEQ Waste Permits Division (state recycling office) at 225-219-3070.",
+          "sources": [
+            "la_tpcg_dropoff"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call LDEQ Waste Permits Division (state recycling office) at 225-219-3070.",
+          "sources": [
+            "la_ldeq_resources"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "la_tpcg_dropoff"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

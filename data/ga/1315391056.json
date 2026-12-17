@@ -1,0 +1,370 @@
+{
+  "region": "Elko area, Houston County, GA",
+  "town": {
+    "name": "Elko area",
+    "county": "Houston County, GA",
+    "geoid": "1315391056",
+    "area": true
+  },
+  "fallback_contact": "Check https://epd.georgia.gov/recycling-and-waste-reduction-resources, call Georgia EPD Land Protection Branch at (404) 657-8600.",
+  "sources": {
+    "ga_epd_hhw": {
+      "title": "Georgia EPD: Household Hazardous Waste",
+      "url": "https://epd.georgia.gov/land-protection-branch/hazardous-waste/household-hazardous-waste",
+      "last_checked": "2026-12-15"
+    },
+    "ga_epd_yard": {
+      "title": "Georgia EPD: Yard Trimmings Management",
+      "url": "https://epd.georgia.gov/rules-laws-enforcement/existing-rules-and-corresponding-laws/yard-trimmings-management",
+      "last_checked": "2026-12-15"
+    },
+    "ga_epd_resources": {
+      "title": "Georgia EPD: Recycling and Waste Reduction Resources",
+      "url": "https://epd.georgia.gov/recycling-and-waste-reduction-resources",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No statewide HHW program",
+      "detail": "Georgia EPD says reuse and recycling options for household hazardous waste are extremely limited in Georgia. It names no statewide drop-off list. It lists CHaRM (Atlanta and Athens, some fees may apply) and Atlanta Paint Disposal (fee) as other resources, but they are local and not open-hours confirmed, so OneTrip does not list them.",
+      "source": "ga_epd_hhw"
+    },
+    {
+      "topic": "Liquids in trash",
+      "detail": "EPD says liquid household hazardous waste may not go in the trash. Solids may. EPD describes solidifying liquids with cat litter or sawdust for regular trash.",
+      "source": "ga_epd_hhw"
+    },
+    {
+      "topic": "Yard trimmings",
+      "detail": "Yard trimmings are banned from lined municipal solid waste landfills. Cities and counties must require them to be separated.",
+      "source": "ga_epd_yard"
+    },
+    {
+      "topic": "Scrap tires",
+      "detail": "Scrap tires are banned from Georgia landfills. EPD has a scrap tire collection event calendar.",
+      "source": "ga_epd_resources"
+    },
+    {
+      "topic": "Not checked",
+      "detail": "No official Georgia page on electronics, batteries, paint stewardship, or used oil was found in this light pass. Georgia Recycling Coalition and Earth911 are not official sources and were not used.",
+      "source": "ga_epd_resources"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Georgia's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "ga_epd_hhw"
+    }
+  ],
+  "facilities": {},
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "The Georgia EPD pages we read do not list statewide electronics drop-off sites or say electronics are banned from the trash. EPD's resources page points to electronics recycling guides only. Ask your county or city solid waste office where to take computers and TVs. Call Georgia EPD Land Protection Branch at (404) 657-8600.",
+        "sources": [
+          "ga_epd_resources"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "The Georgia EPD pages we read do not list statewide electronics drop-off sites or say electronics are banned from the trash. EPD's resources page points to electronics recycling guides only. Ask your county or city solid waste office where to take computers and TVs. Call Georgia EPD Land Protection Branch at (404) 657-8600.",
+        "sources": [
+          "ga_epd_resources"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The Georgia EPD pages we read say nothing about plastic bags. Check with your county or city recycling office; many curbside programs do not take bags. Call Georgia EPD Land Protection Branch at (404) 657-8600.",
+        "sources": [
+          "ga_epd_resources"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "Georgia EPD's household hazardous waste page says reuse and recycling options for these items are very limited in Georgia. It does not name a statewide program or drop-off list for oil-based paint. EPD lists the CHaRM centers in Atlanta and Athens (some fees may apply) and says to ask your city or county about amnesty days. Its Atlanta Paint Disposal link is described only for latex paint. Call Georgia EPD Land Protection Branch at (404) 657-8600.",
+          "sources": [
+            "ga_epd_hhw"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "Georgia EPD says households may put solid waste in the trash but not liquids, and that latex paint options are limited. EPD says you can solidify liquids with cat litter or sawdust and then put them in your regular trash. Ask your local trash hauler first. EPD notes Atlanta Paint Disposal takes latex paint for a fee. Call Georgia EPD Land Protection Branch at (404) 657-8600.",
+          "sources": [
+            "ga_epd_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. Georgia EPD's household hazardous waste page says reuse and recycling options for these items are very limited in Georgia. It does not name a statewide program or drop-off list for oil-based paint. EPD lists the CHaRM centers in Atlanta and Athens (some fees may apply) and says to ask your city or county about amnesty days. Its Atlanta Paint Disposal link is described only for latex paint. Georgia EPD says households may put solid waste in the trash but not liquids, and that latex paint options are limited. EPD says you can solidify liquids with cat litter or sawdust and then put them in your regular trash. Ask your local trash hauler first. EPD notes Atlanta Paint Disposal takes latex paint for a fee. Call Georgia EPD Land Protection Branch at (404) 657-8600.",
+          "sources": [
+            "ga_epd_hhw"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "The Georgia EPD pages we read do not say whether alkaline batteries may go in household trash. Ask your county or city solid waste office. Call Georgia EPD Land Protection Branch at (404) 657-8600.",
+          "sources": [
+            "ga_epd_resources"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "The Georgia EPD pages we read do not list a statewide program for rechargeable or lithium batteries. The national Call2Recycle program has its own drop-off locator, but we did not verify it from an official Georgia page. Ask your county or city solid waste office. Call Georgia EPD Land Protection Branch at (404) 657-8600.",
+          "sources": [
+            "ga_epd_resources"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "The Georgia EPD pages we read do not cover car batteries. Ask your county or city solid waste office or the store where you buy a new battery. Call Georgia EPD Land Protection Branch at (404) 657-8600.",
+          "sources": [
+            "ga_epd_resources"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. The Georgia EPD pages we read do not say whether alkaline batteries may go in household trash. Ask your county or city solid waste office. The Georgia EPD pages we read do not list a statewide program for rechargeable or lithium batteries. The national Call2Recycle program has its own drop-off locator, but we did not verify it from an official Georgia page. Ask your county or city solid waste office. The Georgia EPD pages we read do not cover car batteries. Ask your county or city solid waste office or the store where you buy a new battery. Call Georgia EPD Land Protection Branch at (404) 657-8600.",
+          "sources": [
+            "ga_epd_resources"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "The Georgia EPD pages we read do not list public used-oil drop-off sites. Ask your county or city solid waste office where to take used motor oil. Call Georgia EPD Land Protection Branch at (404) 657-8600.",
+        "sources": [
+          "ga_epd_resources"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "Georgia EPD's household hazardous waste page says reuse and recycling options for these items are very limited in Georgia. It does not name a statewide program or drop-off list for this item. Putting liquids in the trash is not allowed. EPD says to use up or donate products, ask your city or county about amnesty days, or use the CHaRM centers in Atlanta and Athens (some fees may apply). Call Georgia EPD Land Protection Branch at (404) 657-8600.",
+        "sources": [
+          "ga_epd_hhw"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The Georgia EPD pages we read say nothing about old clothing or textiles. Check with your county or city recycling office. Call Georgia EPD Land Protection Branch at (404) 657-8600.",
+        "sources": [
+          "ga_epd_resources"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "Georgia law bans yard trimmings from lined municipal landfills, so they must be kept apart from household trash. Each city or county sets its own pickup or drop-off policies. Ask your local solid waste office. Call Georgia EPD Land Protection Branch at (404) 657-8600.",
+        "sources": [
+          "ga_epd_yard"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "ga_epd_resources"
+        ],
+        "why": "OneTrip couldn't confirm Elko area's curbside pickup for paper and cardboard. Call Georgia EPD Land Protection Branch at (404) 657-8600."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The Georgia EPD pages we read do not say how to dispose of empty aerosol cans. Ask your county or city recycling office. Call Georgia EPD Land Protection Branch at (404) 657-8600.",
+          "sources": [
+            "ga_epd_resources"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "Georgia EPD's household hazardous waste page says reuse and recycling options for these items are very limited in Georgia. It does not name a statewide program or drop-off list for this item. Georgia EPD says to ask your city or county about amnesty days. Call your county or city solid waste office, or see the EPD resources page for how to find local options. Call Georgia EPD Land Protection Branch at (404) 657-8600.",
+          "sources": [
+            "ga_epd_hhw"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "Georgia EPD's household hazardous waste page says reuse and recycling options for these items are very limited in Georgia. It does not name a statewide program or drop-off list for this item. Georgia EPD says to ask your city or county about amnesty days. Call your county or city solid waste office, or see the EPD resources page for how to find local options. Call Georgia EPD Land Protection Branch at (404) 657-8600.",
+          "sources": [
+            "ga_epd_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. Georgia EPD's household hazardous waste page says reuse and recycling options for these items are very limited in Georgia. It does not name a statewide program or drop-off list for this item. Georgia EPD says to ask your city or county about amnesty days. Call your county or city solid waste office, or see the EPD resources page for how to find local options. Call Georgia EPD Land Protection Branch at (404) 657-8600.",
+          "sources": [
+            "ga_epd_hhw"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Elko area's policy for bottles and cans, so it won't guess. Call Georgia EPD Land Protection Branch at (404) 657-8600.",
+        "sources": [
+          "ga_epd_resources"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Elko area's policy for fluorescent tubes, so it won't guess. Call Georgia EPD Land Protection Branch at (404) 657-8600.",
+          "sources": [
+            "ga_epd_resources"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Elko area's policy for CFLs, so it won't guess. Call Georgia EPD Land Protection Branch at (404) 657-8600.",
+          "sources": [
+            "ga_epd_resources"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Elko area's policy for LED and older-style bulbs, so it won't guess. Call Georgia EPD Land Protection Branch at (404) 657-8600.",
+          "sources": [
+            "ga_epd_resources"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Georgia EPD Land Protection Branch at (404) 657-8600.",
+          "sources": [
+            "ga_epd_resources"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Elko area's policy for car tires, so it won't guess. Call Georgia EPD Land Protection Branch at (404) 657-8600.",
+        "sources": [
+          "ga_epd_resources"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Elko area's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Georgia EPD Land Protection Branch at (404) 657-8600.",
+          "sources": [
+            "ga_epd_resources"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Elko area's policy for large appliances, so it won't guess. Call Georgia EPD Land Protection Branch at (404) 657-8600.",
+          "sources": [
+            "ga_epd_resources"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Elko area's policy for scrap metal, so it won't guess. Call Georgia EPD Land Protection Branch at (404) 657-8600.",
+          "sources": [
+            "ga_epd_resources"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Georgia EPD Land Protection Branch at (404) 657-8600.",
+          "sources": [
+            "ga_epd_resources"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Elko area's policy for propane tanks, so it won't guess. Call Georgia EPD Land Protection Branch at (404) 657-8600.",
+          "sources": [
+            "ga_epd_resources"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Elko area sends these, so it won't guess. Never put one in the trash or recycling. Call Georgia EPD Land Protection Branch at (404) 657-8600.",
+          "sources": [
+            "ga_epd_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Georgia EPD Land Protection Branch at (404) 657-8600.",
+          "sources": [
+            "ga_epd_resources"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "ga_epd_hhw"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

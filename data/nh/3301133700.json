@@ -1,0 +1,472 @@
+{
+  "region": "Hancock, Hillsborough County, NH",
+  "town": {
+    "name": "Hancock",
+    "county": "Hillsborough County, NH",
+    "geoid": "3301133700"
+  },
+  "fallback_contact": "Check https://www.des.nh.gov/waste/household-hazardous-waste, call NH Department of Environmental Services (NHDES), Household Hazardous Waste program at 603-271-2047, or ask Hancock at (603) 525-4722.",
+  "sources": {
+    "nh_rsa_149m": {
+      "title": "NH RSA Chapter 149-M, Solid Waste Management (NH General Court, official statute text)",
+      "url": "https://www.gencourt.state.nh.us/rsa/html/X/149-M/149-M-mrg.htm",
+      "last_checked": "2026-12-15"
+    },
+    "nh_rsa_149m_27": {
+      "title": "NH RSA 149-M:27 Disposal Prohibited",
+      "url": "https://www.gencourt.state.nh.us/rsa/html/X/149-M/149-M-27.htm",
+      "last_checked": "2026-12-15"
+    },
+    "paintcare_states": {
+      "title": "PaintCare States (PaintCare, official program site)",
+      "url": "https://www.paintcare.org/paintcare-states/",
+      "last_checked": "2026-12-15"
+    },
+    "nh_des_hhw": {
+      "title": "NH DES Household Hazardous Waste (blocked: HTTP 403, not read; URL as linked from the City of Manchester and City of Portsmouth official pages)",
+      "url": "https://www.des.nh.gov/waste/household-hazardous-waste",
+      "last_checked": "2026-12-15"
+    },
+    "portsmouth_hhw": {
+      "title": "City of Portsmouth Household Hazardous Waste Day (official city page; gives the NH DES HHW phone)",
+      "url": "https://www.portsmouthnh.gov/publicworks/solid-waste-recycling/household-hazardous-waste-day",
+      "last_checked": "2026-12-15"
+    },
+    "manchester_hhw": {
+      "title": "City of Manchester Hazardous Waste (official city page; links to the NH DES HHW page)",
+      "url": "https://www.manchesternh.gov/Departments/Trash-and-Recycling/Hazardous-Waste",
+      "last_checked": "2026-12-15"
+    },
+    "hancock_town": {
+      "title": "Hancock: recycling and public works",
+      "url": "https://hancocknh.org/residents/dump_transfer_station_recycling_center/index.php",
+      "last_checked": "2026-12-15"
+    },
+    "hancock_source_1": {
+      "title": "Transfer Station & Recycling Center (town page); Town of Hancock Mandatory Recycling and Transfer Station Ordinance (adopted March 13, 2019)",
+      "url": "https://hancocknh.org/residents/dump_transfer_station_recycling_center/index.php",
+      "last_checked": "2026-12-15"
+    },
+    "hancock_items_1": {
+      "title": "Hancock: Recycling information (PDF)",
+      "url": "https://hancocknh.org/Documents/Departments/Department%20of%20Public%20Works/Dump%20Transfer%20Station%20Recycling%20Center/2019_recycling_ordinance_-_signed_1.pdf",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No statewide facility",
+      "detail": "OneTrip found no drop-off facility open to every New Hampshire resident. Towns mostly run their own transfer stations and household hazardous waste days.",
+      "source": "nh_rsa_149m"
+    },
+    {
+      "topic": "Electronics and batteries banned from the trash",
+      "detail": "State law bans electronic devices, wet-cell (car) batteries and, since July 1, 2025, lithium-ion batteries from landfills and incinerators.",
+      "source": "nh_rsa_149m_27"
+    },
+    {
+      "topic": "Mercury items banned from the trash",
+      "detail": "State law says no one may knowingly throw mercury-added products in landfills, transfer stations or incinerators; they must be kept separate for recycling or hazardous waste disposal.",
+      "source": "nh_rsa_149m"
+    },
+    {
+      "topic": "Yard waste banned from landfills",
+      "detail": "State law bans leaves and yard waste from landfills and incinerators.",
+      "source": "nh_rsa_149m_27"
+    },
+    {
+      "topic": "No PaintCare program",
+      "detail": "New Hampshire is not listed on PaintCare's list of states, so there is no PaintCare paint drop-off network here.",
+      "source": "paintcare_states"
+    },
+    {
+      "topic": "State agency site blocked",
+      "detail": "The NH DES website returned HTTP 403 to OneTrip, so its household hazardous waste collection list and recycling advice were not read.",
+      "source": "nh_des_hhw"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "The town's 2026 Recycling Brochure PDF was blocked (Cloudflare / 403), so accepted items come from the 2019 ordinance appendix still posted on the town page; current fees and any changes since 2019 are not known.",
+      "source": "hancock_town"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "Latex paint: the ordinance only accepts empty latex paint cans with tin cans, so latex paint is left unknown.",
+      "source": "hancock_town"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "The ordinance says hazardous wastes are not taken (except used motor oil) and that HHW collections are at the Keene Recycling Center at no cost to Hancock residents; the town page links Keene's HHW page, which was not checked, so no HHW site is listed.",
+      "source": "hancock_town"
+    }
+  ],
+  "facilities": {
+    "hancock_dropoff": {
+      "name": "Hancock Transfer Station & Recycling Center",
+      "address": "40 Bennington Road Hancock, NH 03449",
+      "where": "Town transfer station and recycling center on Bennington Road",
+      "regular_hours": {
+        "Wed": [
+          [
+            "15:00",
+            "19:00"
+          ]
+        ],
+        "Sat": [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ]
+      },
+      "phone": "(603) 525-4722",
+      "sources": [
+        "hancock_source_1"
+      ],
+      "schedule_notes": [
+        "Hours as published: Hours of Operation Transfer Station Wednesday: 3:00pm to 7:00pm Saturday: 8:00am to 5:00pm",
+        "The burn pile (brush under 5 inches in diameter) is open during normal Transfer Station/Recycling Center operating hours."
+      ],
+      "closures": [],
+      "closures_checked": false,
+      "eligibility_known": true,
+      "eligibility": [
+        "The facility shall be available for use by residents and non-resident landowners of the Town of Hancock for the proper disposal of acceptable solid wastes generated within the Town of Hancock.",
+        "A current Transfer Station/Recycling Center vehicle permit (sticker/card) is required; permits are issued by the Town Clerk, to residents at the time of motor vehicle registration.",
+        "Non-resident landowners and residents without vehicles request permits at Town Hall.",
+        "Commercial haulers are not permitted to use the facility.",
+        "Fees are paid by check to the operator or attendant, or cash at Town Hall for a voucher; tires, Freon-containing appliances and C&D require a fee."
+      ],
+      "prep": []
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "facility",
+        "facility": "hancock_dropoff",
+        "why": "Hancock Transfer Station & Recycling Center takes computers or laptops.",
+        "sources": [
+          "hancock_source_1"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "facility",
+        "facility": "hancock_dropoff",
+        "why": "Hancock Transfer Station & Recycling Center takes TVs or other electronics.",
+        "sources": [
+          "hancock_source_1"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip could not find a statewide rule for plastic bags. Check with your town transfer station. Ask Hancock at (603) 525-4722.",
+        "sources": [
+          "nh_rsa_149m"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "New Hampshire is not on PaintCare's list of states, so there is no PaintCare paint drop-off network here. Ask your town about its household hazardous waste collection day. Ask Hancock at (603) 525-4722.",
+          "sources": [
+            "paintcare_states"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "New Hampshire is not on PaintCare's list of states with a paint drop-off program, and OneTrip could not read the state's own advice on latex paint. Ask your town transfer station. Ask Hancock at (603) 525-4722.",
+          "sources": [
+            "paintcare_states"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. New Hampshire is not on PaintCare's list of states, so there is no PaintCare paint drop-off network here. Ask your town about its household hazardous waste collection day. New Hampshire is not on PaintCare's list of states with a paint drop-off program, and OneTrip could not read the state's own advice on latex paint. Ask your town transfer station. Ask Hancock at (603) 525-4722.",
+          "sources": [
+            "paintcare_states"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "State law limits mercury in alkaline batteries sold in New Hampshire, but OneTrip could not read state advice on throwing them away. Ask your town transfer station. Ask Hancock at (603) 525-4722.",
+          "sources": [
+            "nh_rsa_149m"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "facility",
+          "facility": "hancock_dropoff",
+          "why": "Hancock Transfer Station & Recycling Center takes rechargeable batteries.",
+          "sources": [
+            "hancock_source_1"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "facility",
+          "facility": "hancock_dropoff",
+          "why": "Hancock Transfer Station & Recycling Center takes car batteries.",
+          "sources": [
+            "hancock_source_1"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. State law limits mercury in alkaline batteries sold in New Hampshire, but OneTrip could not read state advice on throwing them away. Ask your town transfer station. Since July 1, 2025, New Hampshire law (RSA 149-M:27) bans lithium-ion batteries from landfills and incinerators. Ask your town transfer station or household hazardous waste day how to recycle them; OneTrip found no statewide drop-off site. New Hampshire law (RSA 149-M:27) bans wet-cell batteries, such as car batteries, from landfills and incinerators. Ask your town transfer station how it takes them. Ask Hancock at (603) 525-4722.",
+          "sources": [
+            "nh_rsa_149m",
+            "nh_rsa_149m_27"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "facility",
+        "facility": "hancock_dropoff",
+        "why": "Hancock Transfer Station & Recycling Center takes used motor oil.",
+        "sources": [
+          "hancock_source_1"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "In New Hampshire, towns and regions hold their own household hazardous waste collection days. OneTrip could not read the state's list (the NH DES site blocked us), so check your town for dates or call NH DES at 603-271-2047. Ask Hancock at (603) 525-4722.",
+        "sources": [
+          "nh_des_hhw",
+          "portsmouth_hhw"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip could not find a statewide rule for clothing and textiles. Check with your town transfer station. Ask Hancock at (603) 525-4722.",
+        "sources": [
+          "nh_rsa_149m"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "facility",
+        "facility": "hancock_dropoff",
+        "why": "Hancock Transfer Station & Recycling Center takes brush. Brush under 5 inches in diameter goes to the burn pile; the ordinance says yard waste goes in a separate designated area.",
+        "sources": [
+          "hancock_source_1",
+          "hancock_town"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "facility",
+        "facility": "hancock_dropoff",
+        "why": "Hancock doesn't list cardboard in its curbside pickup, but Hancock Transfer Station & Recycling Center takes it.",
+        "sources": [
+          "hancock_source_1"
+        ]
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "OneTrip could not find a statewide rule for empty aerosol cans. Ask your town transfer station. Ask Hancock at (603) 525-4722.",
+          "sources": [
+            "nh_rsa_149m"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "OneTrip could not find statewide advice for spray paint cans that are not empty. Ask your town about its household hazardous waste collection day. Ask Hancock at (603) 525-4722.",
+          "sources": [
+            "nh_rsa_149m"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "OneTrip could not find statewide advice for aerosol cans that are not empty. Ask your town about its household hazardous waste collection day. Ask Hancock at (603) 525-4722.",
+          "sources": [
+            "nh_rsa_149m"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. OneTrip could not find statewide advice for spray paint cans that are not empty. Ask your town about its household hazardous waste collection day. OneTrip could not find statewide advice for aerosol cans that are not empty. Ask your town about its household hazardous waste collection day. Ask Hancock at (603) 525-4722.",
+          "sources": [
+            "nh_rsa_149m"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "facility",
+        "facility": "hancock_dropoff",
+        "why": "Hancock Transfer Station & Recycling Center takes bottles and cans. Glass bottles and jars (lids removed), aluminum cans and tin cans are recycled; rinse them clean.",
+        "sources": [
+          "hancock_items_1"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "facility",
+          "facility": "hancock_dropoff",
+          "why": "Hancock Transfer Station & Recycling Center takes fluorescent tubes. Fluorescent bulbs must be deposited in the designated location as directed by the facility operator.",
+          "sources": [
+            "hancock_items_1"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "facility",
+          "facility": "hancock_dropoff",
+          "why": "Hancock Transfer Station & Recycling Center takes CFLs. Fluorescent bulbs must be deposited in the designated location as directed by the facility operator.",
+          "sources": [
+            "hancock_items_1"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Hancock's policy for LED and older-style bulbs, so it won't guess. Ask Hancock at (603) 525-4722.",
+          "sources": [
+            "hancock_town"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Ask Hancock at (603) 525-4722.",
+          "sources": [
+            "hancock_items_1",
+            "hancock_town"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "facility",
+        "facility": "hancock_dropoff",
+        "why": "Hancock Transfer Station & Recycling Center takes car tires. Tires are a chargeable item; no tires on rims.",
+        "sources": [
+          "hancock_items_1"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "facility",
+          "facility": "hancock_dropoff",
+          "why": "Hancock Transfer Station & Recycling Center takes fridges, freezers and other cooling appliances. Refrigerators, freezers, AC units and dehumidifiers are chargeable items; pay the fee before dropping them off.",
+          "sources": [
+            "hancock_items_1"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "facility",
+          "facility": "hancock_dropoff",
+          "why": "Hancock Transfer Station & Recycling Center takes large appliances. Non-Freon appliances may be placed in the metal dumpster.",
+          "sources": [
+            "hancock_items_1"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "facility",
+          "facility": "hancock_dropoff",
+          "why": "Hancock Transfer Station & Recycling Center takes scrap metal. Scrap metal goes in the metal dumpster; engines must be empty of fuel and oil.",
+          "sources": [
+            "hancock_items_1"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Ask Hancock at (603) 525-4722.",
+          "sources": [
+            "hancock_items_1"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "facility",
+          "facility": "hancock_dropoff",
+          "why": "Hancock Transfer Station & Recycling Center takes propane tanks. LP gas cylinders go in the designated location as directed by the facility operator.",
+          "sources": [
+            "hancock_items_1"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Hancock sends these, so it won't guess. Never put one in the trash or recycling. Ask Hancock at (603) 525-4722.",
+          "sources": [
+            "nh_rsa_149m"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Ask Hancock at (603) 525-4722.",
+          "sources": [
+            "hancock_items_1"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "nh_rsa_149m"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

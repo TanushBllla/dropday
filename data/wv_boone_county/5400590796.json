@@ -1,0 +1,420 @@
+{
+  "region": "District 2 area, Boone County, WV",
+  "town": {
+    "name": "District 2 area",
+    "county": "Boone County, WV",
+    "geoid": "5400590796",
+    "area": true
+  },
+  "fallback_contact": "Check https://swmb.wv.gov/swa-contacts, call Boone County Solid Waste Authority (Pamela White, Administrator) at 304-369-7301.",
+  "sources": {
+    "wv_dep_directory": {
+      "title": "West Virginia Materials Recycling Directory (WVDEP REAP), Boone County listings",
+      "url": "https://dep.wv.gov/environmental-advocate/reap/recycling/Documents/WV%20Recycling%20Directory.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "wv_dep_recycling": {
+      "title": "Recycling and Waste Reduction (WVDEP REAP)",
+      "url": "https://dep.wv.gov/environmental-advocate/reap/recycling",
+      "last_checked": "2026-12-15"
+    },
+    "wv_dep_tires": {
+      "title": "Scheduled Tire Collection Events, 2026 Schedule by County (WVDEP REAP)",
+      "url": "https://dep.wv.gov/environmental-advocate/reap/tires/Pages/TireCollectionEvents.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "wv_swmb_swa": {
+      "title": "SWA Contacts (WV Solid Waste Management Board)",
+      "url": "https://swmb.wv.gov/swa-contacts",
+      "last_checked": "2026-12-15"
+    },
+    "wv_code_22_15a_22": {
+      "title": "WV Code 22-15A-22, Prohibition on disposal of certain items in landfills",
+      "url": "https://code.wvlegislature.gov/22-15A-22/",
+      "last_checked": "2026-12-15"
+    },
+    "wv_dep_ced": {
+      "title": "Covered Electronic Device Manufacturer and Retailer Compliance Information (WVDEP REAP)",
+      "url": "https://dep.wv.gov/environmental-advocate/reap/cedprogram/Pages/default.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "boone_county_site": {
+      "title": "Boone County, WV official website (home, directory, commission pages; no solid waste page)",
+      "url": "https://boonecountywv.com/",
+      "last_checked": "2026-12-15"
+    },
+    "wv_dep_locator": {
+      "title": "WVDEP REAP Recycling Locator (interactive map, Boone County entries)",
+      "url": "https://tagis.dep.wv.gov/recycle/",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No county solid waste page",
+      "detail": "Boone County's website lists no solid waste or recycling page. Facility details come from the state's 2023 directory, the state's online Recycling Locator and a 2026 DEP tire page, which disagree on address and hours.",
+      "source": "boone_county_site"
+    },
+    {
+      "topic": "No posted hours",
+      "detail": "The state's Recycling Locator lists the county recycling center as Monday to Friday, 7:00 am to 2:30 pm, but the 2026 tire page says 7:00 am to 2:00 pm at a different address, so no facility route is offered.",
+      "source": "wv_dep_locator"
+    },
+    {
+      "topic": "No 2027 event dates",
+      "detail": "No one-day collection events for Boone County are posted.",
+      "source": "wv_dep_tires"
+    },
+    {
+      "topic": "Tires",
+      "detail": "WVDEP lists ongoing Boone County tire collection Mon-Fri 7:00 am-2:00 pm at 1 Avenue C, Madison. The state's Recycling Locator says tires Tuesdays and Wednesdays only. West Virginia residents only, WV ID, 10 tire limit, no business tires.",
+      "source": "wv_dep_tires"
+    },
+    {
+      "topic": "Electronics law",
+      "detail": "Since July 1, 2016, covered electronic devices may be barred from landfills only where a county or regional solid waste authority finds a cost-effective recycling option. Whether Boone has made that finding was not found.",
+      "source": "wv_code_22_15a_22"
+    },
+    {
+      "topic": "Car batteries and tires",
+      "detail": "State law bans lead-acid batteries and tires from landfills.",
+      "source": "wv_code_22_15a_22"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Boone County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "wv_dep_directory"
+    }
+  ],
+  "facilities": {},
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "West Virginia law lets county solid waste authorities bar TVs and computers from landfills where a cost-effective recycling option exists. WV DEP lists TV and computer brands with free maker take-back programs, many by mail, on its Free Recycling Takeback Program list. No Boone County drop-off is posted; call the Boone County Solid Waste Authority at 304-369-7301. Call Boone County Solid Waste Authority (Pamela White, Administrator) at 304-369-7301.",
+        "sources": [
+          "wv_code_22_15a_22",
+          "wv_dep_ced",
+          "wv_dep_recycling",
+          "wv_swmb_swa"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "West Virginia law lets county solid waste authorities bar TVs and computers from landfills where a cost-effective recycling option exists. WV DEP lists TV and computer brands with free maker take-back programs, many by mail, on its Free Recycling Takeback Program list. No Boone County drop-off is posted; call the Boone County Solid Waste Authority at 304-369-7301. Call Boone County Solid Waste Authority (Pamela White, Administrator) at 304-369-7301.",
+        "sources": [
+          "wv_code_22_15a_22",
+          "wv_dep_ced",
+          "wv_dep_recycling",
+          "wv_swmb_swa"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "WV DEP suggests taking plastic bags back to your local grocery or department store, but OneTrip can't pick a store for you. No Boone County drop-off is posted. Call Boone County Solid Waste Authority (Pamela White, Administrator) at 304-369-7301.",
+        "sources": [
+          "wv_dep_recycling",
+          "wv_dep_directory"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "No official page for Boone County or West Virginia lists a drop-off for oil-based paint. Call the Boone County Solid Waste Authority at 304-369-7301 to ask. Call Boone County Solid Waste Authority (Pamela White, Administrator) at 304-369-7301.",
+          "sources": [
+            "wv_dep_recycling",
+            "wv_swmb_swa"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "No official page for Boone County or West Virginia lists a drop-off for latex paint or says whether it may go in the trash. Call the Boone County Solid Waste Authority at 304-369-7301 to ask. Call Boone County Solid Waste Authority (Pamela White, Administrator) at 304-369-7301.",
+          "sources": [
+            "wv_dep_recycling",
+            "wv_swmb_swa"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. No official page for Boone County or West Virginia lists a drop-off for oil-based paint. Call the Boone County Solid Waste Authority at 304-369-7301 to ask. No official page for Boone County or West Virginia lists a drop-off for latex paint or says whether it may go in the trash. Call the Boone County Solid Waste Authority at 304-369-7301 to ask. Call Boone County Solid Waste Authority (Pamela White, Administrator) at 304-369-7301.",
+          "sources": [
+            "wv_dep_recycling",
+            "wv_swmb_swa"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "No official page for Boone County or West Virginia lists a drop-off for this. The state does not say whether household alkaline batteries may go in the trash. Call the Boone County Solid Waste Authority at 304-369-7301 to ask. Call Boone County Solid Waste Authority (Pamela White, Administrator) at 304-369-7301.",
+          "sources": [
+            "wv_dep_recycling",
+            "wv_swmb_swa"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "No official page for Boone County or West Virginia lists a drop-off for rechargeable batteries. WV DEP links to EPA advice on lithium-ion batteries. Call the Boone County Solid Waste Authority at 304-369-7301 to ask. Call Boone County Solid Waste Authority (Pamela White, Administrator) at 304-369-7301.",
+          "sources": [
+            "wv_dep_recycling",
+            "wv_swmb_swa"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "State law makes it illegal to put car batteries in a landfill. The state lists no Boone County public drop-off; call the Boone County Solid Waste Authority at 304-369-7301 to ask. Call Boone County Solid Waste Authority (Pamela White, Administrator) at 304-369-7301.",
+          "sources": [
+            "wv_code_22_15a_22",
+            "wv_dep_directory"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. No official page for Boone County or West Virginia lists a drop-off for this. The state does not say whether household alkaline batteries may go in the trash. Call the Boone County Solid Waste Authority at 304-369-7301 to ask. No official page for Boone County or West Virginia lists a drop-off for rechargeable batteries. WV DEP links to EPA advice on lithium-ion batteries. Call the Boone County Solid Waste Authority at 304-369-7301 to ask. State law makes it illegal to put car batteries in a landfill. The state lists no Boone County public drop-off; call the Boone County Solid Waste Authority at 304-369-7301 to ask. Call Boone County Solid Waste Authority (Pamela White, Administrator) at 304-369-7301.",
+          "sources": [
+            "wv_dep_recycling",
+            "wv_swmb_swa",
+            "wv_code_22_15a_22",
+            "wv_dep_directory"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "WV DEP says local auto shops or parts stores often take used motor oil, and the state directory says many service centers take it free in resealable containers. No Boone County site is named, so call ahead. Call Boone County Solid Waste Authority (Pamela White, Administrator) at 304-369-7301.",
+        "sources": [
+          "wv_dep_recycling",
+          "wv_dep_directory"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "No Boone County or statewide household hazardous waste collection is listed on official pages. Call the Boone County Solid Waste Authority at 304-369-7301 to ask. Call Boone County Solid Waste Authority (Pamela White, Administrator) at 304-369-7301.",
+        "sources": [
+          "wv_dep_recycling",
+          "wv_swmb_swa"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The state directory says to take clean, dry textiles to local thrift shops such as Goodwill or The Salvation Army. It lists no Boone County textile drop-off. Call Boone County Solid Waste Authority (Pamela White, Administrator) at 304-369-7301.",
+        "sources": [
+          "wv_dep_directory"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "home",
+        "why": "No trip needed: state law bars yard waste from landfills. It allows composting it on your own property, or open burning where it is not prohibited, so check local policies before you burn.",
+        "sources": [
+          "wv_code_22_15a_22"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "wv_dep_directory",
+          "wv_dep_locator",
+          "wv_swmb_swa"
+        ],
+        "why": "OneTrip couldn't confirm District 2 area's curbside pickup for paper and cardboard. Call Boone County Solid Waste Authority (Pamela White, Administrator) at 304-369-7301."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "No official page for Boone County or West Virginia lists a drop-off for this. Call the Boone County Solid Waste Authority at 304-369-7301 to ask. Call Boone County Solid Waste Authority (Pamela White, Administrator) at 304-369-7301.",
+          "sources": [
+            "wv_swmb_swa"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "No official page for Boone County or West Virginia lists a drop-off for this. Call the Boone County Solid Waste Authority at 304-369-7301 to ask. Call Boone County Solid Waste Authority (Pamela White, Administrator) at 304-369-7301.",
+          "sources": [
+            "wv_swmb_swa"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "No official page for Boone County or West Virginia lists a drop-off for this. Call the Boone County Solid Waste Authority at 304-369-7301 to ask. Call Boone County Solid Waste Authority (Pamela White, Administrator) at 304-369-7301.",
+          "sources": [
+            "wv_swmb_swa"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. No official page for Boone County or West Virginia lists a drop-off for this. Call the Boone County Solid Waste Authority at 304-369-7301 to ask. Call Boone County Solid Waste Authority (Pamela White, Administrator) at 304-369-7301.",
+          "sources": [
+            "wv_swmb_swa"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find District 2 area's policy for bottles and cans, so it won't guess. Call Boone County Solid Waste Authority (Pamela White, Administrator) at 304-369-7301.",
+        "sources": [
+          "wv_dep_directory"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 2 area's policy for fluorescent tubes, so it won't guess. Call Boone County Solid Waste Authority (Pamela White, Administrator) at 304-369-7301.",
+          "sources": [
+            "wv_dep_directory"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 2 area's policy for CFLs, so it won't guess. Call Boone County Solid Waste Authority (Pamela White, Administrator) at 304-369-7301.",
+          "sources": [
+            "wv_dep_directory"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 2 area's policy for LED and older-style bulbs, so it won't guess. Call Boone County Solid Waste Authority (Pamela White, Administrator) at 304-369-7301.",
+          "sources": [
+            "wv_dep_directory"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Boone County Solid Waste Authority (Pamela White, Administrator) at 304-369-7301.",
+          "sources": [
+            "wv_dep_directory"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find District 2 area's policy for car tires, so it won't guess. Call Boone County Solid Waste Authority (Pamela White, Administrator) at 304-369-7301.",
+        "sources": [
+          "wv_dep_directory"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 2 area's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Boone County Solid Waste Authority (Pamela White, Administrator) at 304-369-7301.",
+          "sources": [
+            "wv_dep_directory"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 2 area's policy for large appliances, so it won't guess. Call Boone County Solid Waste Authority (Pamela White, Administrator) at 304-369-7301.",
+          "sources": [
+            "wv_dep_directory"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 2 area's policy for scrap metal, so it won't guess. Call Boone County Solid Waste Authority (Pamela White, Administrator) at 304-369-7301.",
+          "sources": [
+            "wv_dep_directory"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Boone County Solid Waste Authority (Pamela White, Administrator) at 304-369-7301.",
+          "sources": [
+            "wv_dep_directory"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 2 area's policy for propane tanks, so it won't guess. Call Boone County Solid Waste Authority (Pamela White, Administrator) at 304-369-7301.",
+          "sources": [
+            "wv_dep_directory"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where District 2 area sends these, so it won't guess. Never put one in the trash or recycling. Call Boone County Solid Waste Authority (Pamela White, Administrator) at 304-369-7301.",
+          "sources": [
+            "wv_dep_directory"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Boone County Solid Waste Authority (Pamela White, Administrator) at 304-369-7301.",
+          "sources": [
+            "wv_dep_directory"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "wv_dep_directory"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

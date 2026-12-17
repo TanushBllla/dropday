@@ -1,0 +1,403 @@
+{
+  "region": "Freemans Creek district, Lewis County, WV",
+  "town": {
+    "name": "Freemans Creek district",
+    "county": "Lewis County, WV",
+    "geoid": "5404191176",
+    "area": true
+  },
+  "fallback_contact": "Check https://go.wv.gov/recycling, call WVDEP REAP (Recycling Assistance Program) at 1-800-322-5530.",
+  "sources": {
+    "wv_dep_recdir": {
+      "title": "WV Materials Recycling Directory (WVDEP REAP), Lewis County section",
+      "url": "https://apps.dep.wv.gov/Documents/REAP/Recycling/WV%20Recycling%20Directory.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "wv_dep_recycling": {
+      "title": "Recycling and Waste Reduction (WVDEP REAP)",
+      "url": "https://go.wv.gov/recycling",
+      "last_checked": "2026-12-15"
+    },
+    "wv_dep_ced": {
+      "title": "Covered Electronic Device Manufacturer and Retailer Compliance Information (WVDEP)",
+      "url": "https://dep.wv.gov/environmental-advocate/reap/cedprogram/Pages/default.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "wv_dep_ewaste_fact": {
+      "title": "E-Waste fact sheet (WVDEP)",
+      "url": "https://dep.wv.gov/pio/Documents/Enviro_Fact_Sheets/EWaste%20Factsheet.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "wv_dep_paint": {
+      "title": "WVDEP and ReStore Collecting Latex Paint For Recycling on Oct. 27 (news release with paint disposal advice)",
+      "url": "https://dep.wv.gov/news/Pages/WVDEP-and-ReStore-Collecting-Latex-Paint-For-Recycling-on-Oct.-27.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "wv_swmb_swa": {
+      "title": "SWA Contacts (WV Solid Waste Management Board)",
+      "url": "https://swmb.wv.gov/swa-contacts",
+      "last_checked": "2026-12-15"
+    },
+    "wv_dep_tires": {
+      "title": "Scheduled Tire Collection Events (WVDEP REAP)",
+      "url": "https://dep.wv.gov/environmental-advocate/reap/tires/Pages/TireCollectionEvents.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "wv_dep_locator": {
+      "title": "WVDEP REAP Recycling Locator (facility data for Lewis County)",
+      "url": "https://tagis.dep.wv.gov/recycle/",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No official county page",
+      "detail": "Lewis County and the Lewis/Gilmer Regional Solid Waste Authority have no official site or contact listed with the state. The Lewis County site returned 403 (blocked) and the state SWA contact list says contact information is not provided.",
+      "source": "wv_swmb_swa"
+    },
+    {
+      "topic": "Bins run by a private company",
+      "detail": "Mountain State Waste, a private company, runs the Weston and Jane Lew drop-off bins. The state locator says they are open 24/7, but the state asks you to call before you go.",
+      "source": "wv_dep_locator"
+    },
+    {
+      "topic": "Tire event",
+      "detail": "WVDEP listed a Lewis County tire collection on 2026-04-22 in Weston. Tires are not one of the items planned here, and no 2027 events are posted.",
+      "source": "wv_dep_tires"
+    },
+    {
+      "topic": "No 2027 event dates",
+      "detail": "No household hazardous waste, paint or electronics event dates were found for Lewis County.",
+      "source": "wv_dep_recycling"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Lewis County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "wv_dep_recdir"
+    }
+  ],
+  "facilities": {},
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "West Virginia law no longer bans TVs and computers from landfills (the 2011 ban was reversed in 2016), but a county or regional solid waste authority may ban them. The state lists TV and computer brands with free take-back or mail-back programs. No Lewis County drop-off with posted hours was found. Call WVDEP REAP (Recycling Assistance Program) at 1-800-322-5530.",
+        "sources": [
+          "wv_dep_ewaste_fact",
+          "wv_dep_ced",
+          "wv_dep_recycling"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "West Virginia law no longer bans TVs and computers from landfills (the 2011 ban was reversed in 2016), but a county or regional solid waste authority may ban them. The state lists TV and computer brands with free take-back or mail-back programs. No Lewis County drop-off with posted hours was found. Call WVDEP REAP (Recycling Assistance Program) at 1-800-322-5530.",
+        "sources": [
+          "wv_dep_ewaste_fact",
+          "wv_dep_ced",
+          "wv_dep_recycling"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The state lists public drop-off bins in Weston and Jane Lew for plastics #1 and #2, cans, paper and cardboard. They do not list plastic bags. Call the state recycling office (REAP) at 1-800-322-5530 to ask where to take them. Call WVDEP REAP (Recycling Assistance Program) at 1-800-322-5530.",
+        "sources": [
+          "wv_dep_recdir",
+          "wv_dep_locator"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "WVDEP says oil-based paint is household hazardous waste and must never go down a drain. Donate it to a group, follow the label, or ask your local recycling center or solid waste authority. No Lewis County collection was found. Call WVDEP REAP (Recycling Assistance Program) at 1-800-322-5530.",
+          "sources": [
+            "wv_dep_paint"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "home",
+          "why": "No trip needed: WVDEP says that if paint can't be donated, harden leftover latex paint with sawdust or cat litter, or use it up on cardboard, then put it in the trash. This advice comes from an undated state news release.",
+          "sources": [
+            "wv_dep_paint"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. WVDEP says oil-based paint is household hazardous waste and must never go down a drain. Donate it to a group, follow the label, or ask your local recycling center or solid waste authority. No Lewis County collection was found. No trip needed: WVDEP says that if paint can't be donated, harden leftover latex paint with sawdust or cat litter, or use it up on cardboard, then put it in the trash. This advice comes from an undated state news release. Call WVDEP REAP (Recycling Assistance Program) at 1-800-322-5530.",
+          "sources": [
+            "wv_dep_paint"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "No Lewis County or state page found that says whether alkaline batteries may go in the trash. The state recycling locator (tagis.dep.wv.gov/recycle, linked from go.wv.gov/recycling) can search drop-offs by ZIP code and material. Call WVDEP REAP (Recycling Assistance Program) at 1-800-322-5530.",
+          "sources": [
+            "wv_dep_recycling",
+            "wv_dep_locator"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "No Lewis County drop-off found. Use the state recycling locator at tagis.dep.wv.gov/recycle (linked from go.wv.gov/recycling), enter your ZIP code and filter by material. Retailers may also take them back. Call WVDEP REAP (Recycling Assistance Program) at 1-800-322-5530.",
+          "sources": [
+            "wv_dep_recycling",
+            "wv_dep_locator"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "The state recycling locator lists Jerry's Salvage in Horner (304-269-3594), a scrap dealer, under batteries, but its material list does not name car batteries. Call first, or ask the state recycling office (REAP) at 1-800-322-5530. Call WVDEP REAP (Recycling Assistance Program) at 1-800-322-5530.",
+          "sources": [
+            "wv_dep_locator",
+            "wv_dep_recdir"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. No Lewis County or state page found that says whether alkaline batteries may go in the trash. The state recycling locator (tagis.dep.wv.gov/recycle, linked from go.wv.gov/recycling) can search drop-offs by ZIP code and material. No Lewis County drop-off found. Use the state recycling locator at tagis.dep.wv.gov/recycle (linked from go.wv.gov/recycling), enter your ZIP code and filter by material. Retailers may also take them back. The state recycling locator lists Jerry's Salvage in Horner (304-269-3594), a scrap dealer, under batteries, but its material list does not name car batteries. Call first, or ask the state recycling office (REAP) at 1-800-322-5530. Call WVDEP REAP (Recycling Assistance Program) at 1-800-322-5530.",
+          "sources": [
+            "wv_dep_recycling",
+            "wv_dep_locator",
+            "wv_dep_recdir"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "No Lewis County used-oil drop-off was found on an official page. Call the state recycling office (REAP) at 1-800-322-5530 to ask where to take it. Call WVDEP REAP (Recycling Assistance Program) at 1-800-322-5530.",
+        "sources": [
+          "wv_dep_recdir"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "No Lewis County household hazardous waste collection was found. WVDEP says to check with your local recycling center or solid waste authority; the state lists no contact for the Lewis/Gilmer Regional Solid Waste Authority. Call the state recycling office (REAP) at 1-800-322-5530 to ask where to take it. Call WVDEP REAP (Recycling Assistance Program) at 1-800-322-5530.",
+        "sources": [
+          "wv_dep_paint",
+          "wv_swmb_swa"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "No official Lewis County or state page found on clothing or textile drop-off. Call the state recycling office (REAP) at 1-800-322-5530 to ask where to take it. Call WVDEP REAP (Recycling Assistance Program) at 1-800-322-5530.",
+        "sources": [
+          "wv_dep_recycling"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "No official Lewis County or state page found on yard waste. Call the state recycling office (REAP) at 1-800-322-5530 to ask where to take it. Call WVDEP REAP (Recycling Assistance Program) at 1-800-322-5530.",
+        "sources": [
+          "wv_dep_recycling"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "wv_dep_locator",
+          "wv_dep_recdir"
+        ],
+        "why": "OneTrip couldn't confirm Freemans Creek district's curbside pickup for paper and cardboard. Call WVDEP REAP (Recycling Assistance Program) at 1-800-322-5530."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "No official Lewis County or state page found on empty aerosol cans. Call WVDEP REAP (Recycling Assistance Program) at 1-800-322-5530.",
+          "sources": [
+            "wv_dep_recycling"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "No official Lewis County or state page found on spray paint cans that still have contents. Call the state recycling office (REAP) at 1-800-322-5530 to ask where to take it. Call WVDEP REAP (Recycling Assistance Program) at 1-800-322-5530.",
+          "sources": [
+            "wv_dep_paint"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "No official Lewis County or state page found on aerosol cans that still have contents. Call the state recycling office (REAP) at 1-800-322-5530 to ask where to take it. Call WVDEP REAP (Recycling Assistance Program) at 1-800-322-5530.",
+          "sources": [
+            "wv_dep_recycling"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. No official Lewis County or state page found on spray paint cans that still have contents. Call the state recycling office (REAP) at 1-800-322-5530 to ask where to take it. No official Lewis County or state page found on aerosol cans that still have contents. Call the state recycling office (REAP) at 1-800-322-5530 to ask where to take it. Call WVDEP REAP (Recycling Assistance Program) at 1-800-322-5530.",
+          "sources": [
+            "wv_dep_paint",
+            "wv_dep_recycling"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Freemans Creek district's policy for bottles and cans, so it won't guess. Call WVDEP REAP (Recycling Assistance Program) at 1-800-322-5530.",
+        "sources": [
+          "wv_dep_recycling"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Freemans Creek district's policy for fluorescent tubes, so it won't guess. Call WVDEP REAP (Recycling Assistance Program) at 1-800-322-5530.",
+          "sources": [
+            "wv_dep_recycling"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Freemans Creek district's policy for CFLs, so it won't guess. Call WVDEP REAP (Recycling Assistance Program) at 1-800-322-5530.",
+          "sources": [
+            "wv_dep_recycling"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Freemans Creek district's policy for LED and older-style bulbs, so it won't guess. Call WVDEP REAP (Recycling Assistance Program) at 1-800-322-5530.",
+          "sources": [
+            "wv_dep_recycling"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call WVDEP REAP (Recycling Assistance Program) at 1-800-322-5530.",
+          "sources": [
+            "wv_dep_recycling"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Freemans Creek district's policy for car tires, so it won't guess. Call WVDEP REAP (Recycling Assistance Program) at 1-800-322-5530.",
+        "sources": [
+          "wv_dep_recycling"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Freemans Creek district's policy for fridges, freezers and other cooling appliances, so it won't guess. Call WVDEP REAP (Recycling Assistance Program) at 1-800-322-5530.",
+          "sources": [
+            "wv_dep_recycling"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Freemans Creek district's policy for large appliances, so it won't guess. Call WVDEP REAP (Recycling Assistance Program) at 1-800-322-5530.",
+          "sources": [
+            "wv_dep_recycling"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Freemans Creek district's policy for scrap metal, so it won't guess. Call WVDEP REAP (Recycling Assistance Program) at 1-800-322-5530.",
+          "sources": [
+            "wv_dep_recycling"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call WVDEP REAP (Recycling Assistance Program) at 1-800-322-5530.",
+          "sources": [
+            "wv_dep_recycling"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Freemans Creek district's policy for propane tanks, so it won't guess. Call WVDEP REAP (Recycling Assistance Program) at 1-800-322-5530.",
+          "sources": [
+            "wv_dep_recycling"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Freemans Creek district sends these, so it won't guess. Never put one in the trash or recycling. Call WVDEP REAP (Recycling Assistance Program) at 1-800-322-5530.",
+          "sources": [
+            "wv_dep_recdir"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call WVDEP REAP (Recycling Assistance Program) at 1-800-322-5530.",
+          "sources": [
+            "wv_dep_recycling"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "wv_dep_recdir"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

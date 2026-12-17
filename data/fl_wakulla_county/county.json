@@ -1,0 +1,262 @@
+{
+ "_about": "Wakulla County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Wakulla County",
+ "state": "FL",
+ "sources": {
+  "fl_wak_announce": {
+   "title": "Public Announcement: Wakulla County Landfill (county news item)",
+   "url": "https://mywakulla.com/news_detail_T29_R1675.php",
+   "date": "undated web page (site footer 2019; old, older than the county solid waste page)"
+  },
+  "fl_wak_fee": {
+   "title": "Public Notice - Waste Pro Transfer Station Fee Schedule Update (county news item)",
+   "url": "https://mywakulla.com/news_detail_T29_R2028.php",
+   "date": "undated web page (older than the county solid waste page; site footer 2019)"
+  },
+  "fl_wak_hhw2019": {
+   "title": "Household Hazardous Waste Day flyer, April 20, 2019",
+   "url": "https://www.mywakulla.com/3%201%20KWCB%20Haz%20Waste%206x10.pdf",
+   "date": "2019 flyer"
+  },
+  "fl_wak_pw": {
+   "title": "Wakulla County Public Works",
+   "url": "https://www.mywakulla.com/departments/public_works/index.php",
+   "date": "undated web page"
+  },
+  "fl_dep_hhw": {
+   "title": "Florida DEP Household Hazardous Waste",
+   "url": "https://floridadep.gov/waste/permitting-compliance-assistance/content/household-hazardous-waste",
+   "date": "Last modified 2026-08-26"
+  },
+  "fl_wak_sw": {
+   "title": "Wakulla County Public Works: Solid Waste & Waste Pro",
+   "url": "https://www.mywakulla.com/departments/public_works/solid_waste.php",
+   "date": "undated web page (mentions the Sept 29, 2025 end of curbside recycling, so it is current)"
+  }
+ },
+ "facilities": {
+  "wakulla_transfer_station": {
+   "name": "Wakulla County Transfer Station (Lower Bridge Landfill)",
+   "address": "159 Landfill Rd, Crawfordville, FL 32327",
+   "where": "County landfill and transfer station",
+   "phone": "850-926-7010",
+   "sources": [
+    "fl_wak_sw",
+    "fl_wak_fee"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:00",
+      "15:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Hours are from the county's Solid Waste page: Mon, Tue, Thu, Fri 8:00 am to 5:00 pm and Sat 8:00 am to 3:00 pm. Older county notices list fewer days, so these are the newest.",
+    "Fees: the county page says a $5 minimum dump fee for anything that is not metal and $100 per ton. An older, undated county notice says $10 minimum. Recyclables, metal, bulk waste, white goods and oil are free. Yard waste, construction debris and tires cost a fee.",
+    "Credit cards and checks only. No cash.",
+    "Holiday closure dates for the landfill are not listed."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": false,
+   "eligibility": [
+    "The county pages do not say who may use the landfill. The county page invites citizens to bring recycling here. Confirm with Waste Pro or Public Works if unsure."
+   ],
+   "prep": [
+    "Call 850-926-7010 to confirm hours and fees.",
+    "Cut cardboard down to 24 by 24 inches.",
+    "Not accepted: hazardous waste, batteries, paint, sludge, hot ashes, household garbage, and fridges or air conditioners that still have freon."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "verify",
+   "facility": null,
+   "why": "The current county pages do not list electronics at the landfill. An old undated county announcement said it took TVs and computers free, but the newer pages do not repeat that. Call the landfill at 850-926-7010 or Public Works at 850-926-7616. Florida DEP says every county has a household hazardous waste program.",
+   "sources": [
+    "fl_wak_sw",
+    "fl_wak_announce",
+    "fl_dep_hhw"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages do not list this item. Call Wakulla County Public Works at 850-926-7616.",
+   "sources": [
+    "fl_wak_sw"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages do not list this item. Call Wakulla County Public Works at 850-926-7616.",
+   "sources": [
+    "fl_wak_sw"
+   ]
+  },
+  "yard_waste": {
+   "route": "facility",
+   "facility": "wakulla_transfer_station",
+   "why": "The county's Solid Waste page says yard waste can be brought to the transfer station (Lower Bridge Landfill) for a fee. It does not take yard waste curbside.",
+   "sources": [
+    "fl_wak_sw"
+   ]
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county says the landfill does not take paint. Hazardous waste is taken only at Amnesty Day events. Call 850-926-7616 for dates. No 2026 or 2027 dates were found.",
+   "sources": [
+    "fl_wak_sw",
+    "fl_wak_fee"
+   ]
+  },
+  "paint_latex": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county says paint is not accepted at the landfill or at curbside. Florida DEP does not say whether dried latex paint may go in the trash. Call 850-926-7616.",
+   "sources": [
+    "fl_wak_sw",
+    "fl_dep_hhw"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county says batteries are not accepted at the landfill or at curbside. A 2019 county hazardous waste day took all batteries, but no current event was found. Call 850-926-7616 for dates.",
+   "sources": [
+    "fl_wak_sw",
+    "fl_wak_hhw2019"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "verify",
+   "facility": null,
+   "why": "Florida DEP says to use Call2Recycle (call2recycle.org) or call 1-877-2RECYCLE for rechargeable batteries and cell phones. OneTrip can't pick a store for you. Do not put e-cigarettes in trash or recycling.",
+   "sources": [
+    "fl_dep_hhw"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county says batteries are not accepted at the landfill or at curbside. Call Wakulla County Public Works at 850-926-7616 about where to take car batteries.",
+   "sources": [
+    "fl_wak_sw"
+   ]
+  },
+  "motor_oil": {
+   "route": "facility",
+   "facility": "wakulla_transfer_station",
+   "why": "The county's Solid Waste page says oil is accepted at the landfill at no cost. Call 850-926-7010 first.",
+   "sources": [
+    "fl_wak_sw"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county says the landfill does not take hazardous waste. It is taken only at Amnesty Day events. Call 850-926-7616 for dates. No 2026 or 2027 dates were found.",
+   "sources": [
+    "fl_wak_sw",
+    "fl_wak_fee"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages do not list this item. Call Wakulla County Public Works at 850-926-7616.",
+   "sources": [
+    "fl_wak_sw"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county says the landfill does not take hazardous waste. A 2019 county hazardous waste day took aerosols. Call 850-926-7616 for the next Amnesty Day.",
+   "sources": [
+    "fl_wak_sw",
+    "fl_wak_hhw2019"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county says the landfill does not take hazardous waste. A 2019 county hazardous waste day took aerosols. Call 850-926-7616 for the next Amnesty Day.",
+   "sources": [
+    "fl_wak_sw",
+    "fl_wak_hhw2019"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "facility",
+   "facility": "wakulla_transfer_station",
+   "why": "Waste Pro ended curbside recycling in Wakulla County on Sept 29, 2025. The county says to bring recycling, including corrugated cardboard cut to 24 by 24 inches, newsprint and magazines, to the landfill at no cost.",
+   "sources": [
+    "fl_wak_sw"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "Hazardous waste",
+   "detail": "Hazardous waste is taken at Amnesty Day events only. Call 850-926-7616 for dates. No 2026 or 2027 dates were found. The only flyer found is from 2019.",
+   "source": "fl_wak_sw"
+  },
+  {
+   "topic": "Curbside recycling ended",
+   "detail": "The county says Waste Pro stopped curbside recycling on Sept 29, 2025. Take recycling to the landfill, free.",
+   "source": "fl_wak_sw"
+  },
+  {
+   "topic": "Conflicting fees",
+   "detail": "The county Solid Waste page says a $5 minimum dump fee. An older county notice says $10. Call before you go.",
+   "source": "fl_wak_sw"
+  },
+  {
+   "topic": "Blocked site",
+   "detail": "Waste Pro's Wakulla page returned a Cloudflare block, so it was not read.",
+   "source": "fl_wak_sw"
+  }
+ ],
+ "contact": {
+  "name": "Wakulla County Public Works",
+  "phone": "850-926-7616",
+  "url": "https://www.mywakulla.com/departments/public_works/index.php"
+ },
+ "directory": {
+  "title": "Florida DEP Household Hazardous Waste",
+  "url": "https://floridadep.gov/waste/permitting-compliance-assistance/content/household-hazardous-waste",
+  "agency": "Florida Department of Environmental Protection"
+ },
+ "unverified": "No current dates for hazardous waste Amnesty Days. No current county page confirms electronics drop-off. Landfill holiday closures and who may use the landfill are not stated. Waste Pro's page was blocked.",
+ "layer_only": true
+}

@@ -1,0 +1,307 @@
+{
+ "_about": "Placer County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Placer County",
+ "state": "CA",
+ "sources": {
+  "ca_wpwma_facilities": {
+   "title": "WPWMA Hours and Location",
+   "url": "https://wpwma.ca.gov/facilities/",
+   "date": "undated web page (footer 2023; lists holiday hours for Dec 2026 and Jan 2027)"
+  },
+  "ca_wpwma_keepout": {
+   "title": "WPWMA Keep it Out / Drop it Off",
+   "url": "https://wpwma.ca.gov/placer-recycles/keep-it-out-drop-it-off/",
+   "date": "undated web page"
+  },
+  "ca_wpwma_hhw": {
+   "title": "WPWMA Properly Identify Household Hazardous Waste",
+   "url": "https://wpwma.ca.gov/placer-recycles/hhw-keep-them-out",
+   "date": "undated web page"
+  },
+  "ca_wpwma_limits": {
+   "title": "WPWMA Dropping Off HHW? Know the Limits",
+   "url": "https://wpwma.ca.gov/dropping-off-household-hazardous-waste-know-the-limits-before-you-go/",
+   "date": "undated web page"
+  },
+  "ca_wpwma_youtoss": {
+   "title": "WPWMA You Toss (what goes in the bins)",
+   "url": "https://wpwma.ca.gov/placer-recycles/you-toss/",
+   "date": "undated web page"
+  },
+  "ca_wpwma_pr": {
+   "title": "WPWMA Placer Recycles",
+   "url": "https://wpwma.ca.gov/placer-recycles",
+   "date": "undated web page"
+  },
+  "ca_calrecycle_ewaste": {
+   "title": "CalRecycle Electronics",
+   "url": "https://calrecycle.ca.gov/electronics/",
+   "date": "undated web page (mentions SB 1215 effective Jan 1, 2026)"
+  },
+  "ca_paintcare": {
+   "title": "PaintCare California",
+   "url": "https://www.paintcare.org/states/california/",
+   "date": "undated web page (2026 footer)"
+  },
+  "ca_wpwma_contact": {
+   "title": "WPWMA Contact Us",
+   "url": "https://wpwma.ca.gov/about-us/contact-us/",
+   "date": "undated web page"
+  }
+ },
+ "facilities": {
+  "ca_wpwma_lincoln": {
+   "name": "WPWMA Household Hazardous Waste and E-Waste Drop-Off (Materials Recovery Facility)",
+   "address": "3195 Athens Avenue, Lincoln, CA 95648",
+   "where": "Disposal Facility Entrance",
+   "phone": "(916) 543-3960",
+   "sources": [
+    "ca_wpwma_facilities",
+    "ca_wpwma_hhw",
+    "ca_wpwma_limits",
+    "ca_wpwma_contact"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ],
+    "Sun": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Household hazardous waste and e-waste are open daily 8 a.m. to 5 p.m.; the page lists no separate e-waste hours.",
+    "Dec 24 and Dec 31, 2026: open 7 a.m. to 3 p.m.",
+    "Closed Dec 25, 2026 and Jan 1, 2027. The site also closes on Thanksgiving, July 4 and Labor Day (2027 dates not posted).",
+    "Holiday hours are posted on the WPWMA home page a week before each holiday.",
+    "Limit 15 gallons or 125 pounds per visit.",
+    "Phone (916) 543-3960 is the WPWMA main line on its Contact Us page."
+   ],
+   "closures": [
+    "2026-12-25",
+    "2027-01-01"
+   ],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "Free for Placer County residents.",
+    "Businesses may only bring small amounts (up to 220 lbs a month) for a fee."
+   ],
+   "prep": [
+    "Keep items in original containers where you can.",
+    "Do not exceed 15 gallons or 125 pounds."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "facility",
+   "facility": "ca_wpwma_lincoln",
+   "why": "WPWMA lists TVs, computers, stereos and phones as household hazardous waste and says to keep them out of the trash. E-waste is free for residents every day. California law treats broken TVs and monitors (CRTs) and mercury bulbs as hazardous waste.",
+   "sources": [
+    "ca_wpwma_hhw",
+    "ca_wpwma_facilities",
+    "ca_calrecycle_ewaste"
+   ]
+  },
+  "plastic_bags": {
+   "route": "home",
+   "facility": null,
+   "why": "WPWMA says plastic bags go in your garbage bin only, not in green waste.",
+   "sources": [
+    "ca_wpwma_youtoss"
+   ]
+  },
+  "textiles": {
+   "route": "home",
+   "facility": null,
+   "why": "WPWMA's bin guide lists textiles under the garbage bin. Donate usable items if you can.",
+   "sources": [
+    "ca_wpwma_youtoss"
+   ]
+  },
+  "yard_waste": {
+   "route": "home",
+   "facility": null,
+   "why": "Yard clippings, trimmings, leaves and weeds go in your green waste bin.",
+   "sources": [
+    "ca_wpwma_youtoss"
+   ]
+  },
+  "paint_oil": {
+   "route": "facility",
+   "facility": "ca_wpwma_lincoln",
+   "why": "WPWMA lists paint of all types as household hazardous waste. Take it to the Lincoln site. PaintCare also takes house paint at retail sites: https://www.paintcare.org/drop-off-sites/",
+   "sources": [
+    "ca_wpwma_hhw",
+    "ca_paintcare"
+   ]
+  },
+  "paint_latex": {
+   "route": "facility",
+   "facility": "ca_wpwma_lincoln",
+   "why": "WPWMA lists latex and all other paint as household hazardous waste, not trash. The page does not say dried latex paint may go in the trash. PaintCare also takes house paint at retail sites: https://www.paintcare.org/drop-off-sites/",
+   "sources": [
+    "ca_wpwma_hhw",
+    "ca_paintcare"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "facility",
+   "facility": "ca_wpwma_lincoln",
+   "why": "WPWMA says batteries must stay out of the bin and be dropped off at the Lincoln site. The page does not separate alkaline from other types.",
+   "sources": [
+    "ca_wpwma_keepout",
+    "ca_wpwma_pr"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "facility",
+   "facility": "ca_wpwma_lincoln",
+   "why": "WPWMA lists batteries as household hazardous waste and says to keep them out of your bin. Take rechargeable and lithium batteries to the Lincoln site.",
+   "sources": [
+    "ca_wpwma_keepout",
+    "ca_wpwma_hhw"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "facility",
+   "facility": "ca_wpwma_lincoln",
+   "why": "WPWMA says batteries cannot go in your bin and are household hazardous waste, free for residents at the Lincoln site. The page does not name car batteries specifically; call (916) 543-3960 to confirm.",
+   "sources": [
+    "ca_wpwma_keepout",
+    "ca_wpwma_hhw",
+    "ca_wpwma_contact"
+   ]
+  },
+  "motor_oil": {
+   "route": "facility",
+   "facility": "ca_wpwma_lincoln",
+   "why": "WPWMA accepts used motor oil and used oil filters free from residents. Keep it out of the trash.",
+   "sources": [
+    "ca_wpwma_hhw",
+    "ca_wpwma_keepout"
+   ]
+  },
+  "household_chemicals": {
+   "route": "facility",
+   "facility": "ca_wpwma_lincoln",
+   "why": "WPWMA accepts cleaners, solvents, pesticides, pool and drain cleaners as household hazardous waste, free for residents, up to 15 gallons or 125 pounds a visit.",
+   "sources": [
+    "ca_wpwma_keepout",
+    "ca_wpwma_limits"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "WPWMA lists aerosol cans as household hazardous waste but its pages do not say whether empty cans may go in the bin. Call (916) 543-3960 or ask your hauler.",
+   "sources": [
+    "ca_wpwma_hhw",
+    "ca_wpwma_youtoss"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "facility",
+   "facility": "ca_wpwma_lincoln",
+   "why": "WPWMA lists aerosol cans as household hazardous waste. Take spray paint cans that still have contents to the Lincoln site.",
+   "sources": [
+    "ca_wpwma_hhw",
+    "ca_wpwma_keepout"
+   ]
+  },
+  "aerosol_other": {
+   "route": "facility",
+   "facility": "ca_wpwma_lincoln",
+   "why": "WPWMA lists aerosol cans as household hazardous waste. Take cans that still have contents to the Lincoln site.",
+   "sources": [
+    "ca_wpwma_hhw",
+    "ca_wpwma_keepout"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "home",
+   "facility": null,
+   "why": "WPWMA says cardboard and paper go in your regular garbage bin (Placer's One Big Bin, sorted at the MRF). Clean cardboard and mixed paper can also go to the free buy-back area.",
+   "sources": [
+    "ca_wpwma_youtoss",
+    "ca_wpwma_facilities"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "Eastern Placer (Tahoe/Truckee)",
+   "detail": "Placer County's own pages (placer.ca.gov) refused our requests (403), so no eastern site is listed. The Town of Truckee page lists the Eastern Regional Landfill at 900 Cabin Creek Road, Truckee, (530) 583-7800, open Mon-Sat 8 a.m. to 4 p.m., but says nothing about hazardous waste. Eastern residents should call before using Lincoln, which is far.",
+   "source": "ca_wpwma_pr"
+  },
+  {
+   "topic": "Curbside HHW",
+   "detail": "Some haulers offer free curbside pickup of limited HHW and electronics by appointment; ask your hauler.",
+   "source": "ca_wpwma_facilities"
+  },
+  {
+   "topic": "Undated pages",
+   "detail": "WPWMA pages carry no posted dates; holiday hours cover Dec 2026 to Jan 2027, so they appear current.",
+   "source": "ca_wpwma_facilities"
+  },
+  {
+   "topic": "Blocked sites",
+   "detail": "placer.ca.gov and wpwma.ca.gov pages refused plain automated requests (403); wpwma pages were read through a web reader. DTSC was not checked.",
+   "source": "ca_wpwma_pr"
+  },
+  {
+   "topic": "Christmas trees",
+   "detail": "WPWMA offers free Christmas tree recycling; see its 2026-27 page for dates.",
+   "source": "ca_wpwma_pr"
+  }
+ ],
+ "contact": {
+  "name": "Western Placer Waste Management Authority",
+  "phone": "(916) 543-3960",
+  "url": "https://wpwma.ca.gov/"
+ },
+ "directory": {
+  "title": "Placer Recycles (what goes where)",
+  "url": "https://wpwma.ca.gov/placer-recycles",
+  "agency": "Western Placer Waste Management Authority"
+ },
+ "unverified": "Eastern Placer (Truckee/Tahoe) hazardous waste days and site; whether empty aerosols or dried latex paint may go in the trash; whether car (lead-acid) batteries are accepted by name; DTSC pages not checked. PaintCare retail locator not used as a facility.",
+ "layer_only": true
+}

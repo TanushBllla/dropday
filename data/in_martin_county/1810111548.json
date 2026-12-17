@@ -1,0 +1,411 @@
+{
+  "region": "Center township, Martin County, IN",
+  "town": {
+    "name": "Center township",
+    "county": "Martin County, IN",
+    "geoid": "1810111548",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.in.gov/idem/recycle/, call IDEM Recycle Indiana / Office of Program Support (E-Cycle) at (800) 988-7901.",
+  "sources": {
+    "in_martin_recycle": {
+      "title": "Martin County, Indiana: Recycle Centers",
+      "url": "https://www.in.gov/counties/martin/resources/recycle-centers",
+      "last_checked": "2026-12-15"
+    },
+    "in_idem_ecycle_collectors": {
+      "title": "IDEM: Indiana Registered E-Cycle Collectors by County",
+      "url": "https://www.in.gov/dA/1de523f66c/ewaste_collectors_list.pdf?language_id=1",
+      "last_checked": "2026-12-15"
+    },
+    "in_idem_ewaste": {
+      "title": "IDEM Recycle Indiana: Electronic Waste",
+      "url": "https://www.in.gov/idem/recycle/electronic-waste",
+      "last_checked": "2026-12-15"
+    },
+    "in_idem_ecycle": {
+      "title": "IDEM Recycle Indiana: Indiana E-Cycle",
+      "url": "https://www.in.gov/idem/recycle/indiana-e-cycle",
+      "last_checked": "2026-12-15"
+    },
+    "in_idem_hhw": {
+      "title": "IDEM: Household Hazardous Wastes",
+      "url": "https://www.in.gov/idem/health/household-hazardous-wastes",
+      "last_checked": "2026-12-15"
+    },
+    "in_idem_swmd": {
+      "title": "IDEM Recycle Indiana: Solid Waste Management Districts",
+      "url": "https://www.in.gov/idem/recycle/solid-waste-management-districts",
+      "last_checked": "2026-12-15"
+    },
+    "in_idem_where": {
+      "title": "IDEM Recycle Indiana: Where to Recycle",
+      "url": "https://www.in.gov/idem/recycle/where-to-recycle/index",
+      "last_checked": "2026-12-15"
+    },
+    "in_martin_holidays": {
+      "title": "Martin County: Courthouse Holidays 2026",
+      "url": "https://www.in.gov/counties/martin/information-and-news/courthouse-holidays",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "District not named",
+      "detail": "IDEM says every county has a solid waste management district, but its page and the AISWMD finder did not show Martin County's entry in the text we could read. The IDEM e-waste list names the Martin County Solid Waste Management District at 500 Industrial Park Drive, Loogootee, which is the same address as the county recycling center.",
+      "source": "in_idem_ecycle_collectors"
+    },
+    {
+      "topic": "Accepted items not listed",
+      "detail": "The county recycling center page gives hours and phone only, not which items are taken. Most items are set to verify.",
+      "source": "in_martin_recycle"
+    },
+    {
+      "topic": "No household hazardous waste site or Tox-Away event found",
+      "detail": "No Martin County HHW site or 2027 event dates were found on official pages.",
+      "source": "in_idem_hhw"
+    },
+    {
+      "topic": "Phone mismatch",
+      "detail": "IDEM's e-waste list shows a different phone number and an email (mcfinance2015@outlook.com) for the district; the county page lists (812) 295-4142, which is used here.",
+      "source": "in_idem_ecycle_collectors"
+    },
+    {
+      "topic": "Holiday closures",
+      "detail": "The county's holiday list is for courthouse employees and does not say the recycling centers close, so no closure dates are recorded.",
+      "source": "in_martin_holidays"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Martin County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "in_martin_recycle"
+    }
+  ],
+  "facilities": {},
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "Indiana law bans households from throwing out TVs, computer monitors, computers, laptops, tablets, printers and similar devices. IDEM's list (dated June 2026) names the Martin County Solid Waste Management District, 500 Industrial Park Drive, Loogootee, as a registered e-waste collector. The county page does not say what is taken, any fee, or who may use it, so call (812) 295-4142 before you go. Call IDEM Recycle Indiana / Office of Program Support (E-Cycle) at (800) 988-7901.",
+        "sources": [
+          "in_idem_ewaste",
+          "in_idem_ecycle_collectors",
+          "in_martin_recycle"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "Indiana law bans households from throwing out TVs, computer monitors, computers, laptops, tablets, printers and similar devices. IDEM's list (dated June 2026) names the Martin County Solid Waste Management District, 500 Industrial Park Drive, Loogootee, as a registered e-waste collector. The county page does not say what is taken, any fee, or who may use it, so call (812) 295-4142 before you go. Call IDEM Recycle Indiana / Office of Program Support (E-Cycle) at (800) 988-7901.",
+        "sources": [
+          "in_idem_ewaste",
+          "in_idem_ecycle_collectors",
+          "in_martin_recycle"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "Martin County's recycling center page lists hours but does not list which items it takes. Call (812) 295-4142 before you go. No official page found on plastic bags. Call IDEM Recycle Indiana / Office of Program Support (E-Cycle) at (800) 988-7901.",
+        "sources": [
+          "in_martin_recycle"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "IDEM says to ask your local solid waste district for oil-based paint disposal and never to pour paint down the drain. Martin County's page does not list paint, so call (812) 295-4142. Call IDEM Recycle Indiana / Office of Program Support (E-Cycle) at (800) 988-7901.",
+          "sources": [
+            "in_idem_hhw",
+            "in_martin_recycle"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "home",
+          "why": "No trip needed: IDEM says paint should not go in the trash unless it is completely dry. If your district has no paint program, let it dry out (adding cat litter speeds it) and put it in the regular garbage. Martin County lists no paint program on its page.",
+          "sources": [
+            "in_idem_hhw",
+            "in_martin_recycle"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. IDEM says to ask your local solid waste district for oil-based paint disposal and never to pour paint down the drain. Martin County's page does not list paint, so call (812) 295-4142. No trip needed: IDEM says paint should not go in the trash unless it is completely dry. If your district has no paint program, let it dry out (adding cat litter speeds it) and put it in the regular garbage. Martin County lists no paint program on its page. Call IDEM Recycle Indiana / Office of Program Support (E-Cycle) at (800) 988-7901.",
+          "sources": [
+            "in_idem_hhw",
+            "in_martin_recycle"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "IDEM's page does not say if alkaline batteries may go in household trash. Martin County's recycling center page lists hours but does not list which items it takes. Call (812) 295-4142 before you go. Call IDEM Recycle Indiana / Office of Program Support (E-Cycle) at (800) 988-7901.",
+          "sources": [
+            "in_idem_hhw",
+            "in_martin_recycle"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "IDEM does not give a rule for lithium, button or rechargeable batteries. Retail drop-off programs are not picked by OneTrip. Martin County's recycling center page lists hours but does not list which items it takes. Call (812) 295-4142 before you go. Call IDEM Recycle Indiana / Office of Program Support (E-Cycle) at (800) 988-7901.",
+          "sources": [
+            "in_idem_hhw",
+            "in_martin_recycle"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "IDEM says car batteries may not go in landfills and that sellers must take your old battery when you buy a new one. Return it to a battery seller, or call the county at (812) 295-4142 to ask about a drop-off. Call IDEM Recycle Indiana / Office of Program Support (E-Cycle) at (800) 988-7901.",
+          "sources": [
+            "in_idem_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. IDEM's page does not say if alkaline batteries may go in household trash. Martin County's recycling center page lists hours but does not list which items it takes. Call (812) 295-4142 before you go. IDEM does not give a rule for lithium, button or rechargeable batteries. Retail drop-off programs are not picked by OneTrip. Martin County's recycling center page lists hours but does not list which items it takes. Call (812) 295-4142 before you go. IDEM says car batteries may not go in landfills and that sellers must take your old battery when you buy a new one. Return it to a battery seller, or call the county at (812) 295-4142 to ask about a drop-off. Call IDEM Recycle Indiana / Office of Program Support (E-Cycle) at (800) 988-7901.",
+          "sources": [
+            "in_idem_hhw",
+            "in_martin_recycle"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "IDEM says many oil change and auto service shops accept used motor oil, and district programs may too. Martin County's page does not list oil, so call (812) 295-4142. Call IDEM Recycle Indiana / Office of Program Support (E-Cycle) at (800) 988-7901.",
+        "sources": [
+          "in_idem_hhw",
+          "in_martin_recycle"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "IDEM says household hazardous waste goes to your solid waste district's collection (daily sites or events). No Martin County HHW site or event was found on official pages. Call (812) 295-4142 and do not pour it down a drain or put it in the trash. Call IDEM Recycle Indiana / Office of Program Support (E-Cycle) at (800) 988-7901.",
+        "sources": [
+          "in_idem_hhw",
+          "in_martin_recycle"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "Martin County's recycling center page lists hours but does not list which items it takes. Call (812) 295-4142 before you go. No official page found on textiles. Call IDEM Recycle Indiana / Office of Program Support (E-Cycle) at (800) 988-7901.",
+        "sources": [
+          "in_martin_recycle"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "No Martin County or state page found on yard waste drop-off. Indiana law makes open burning and open dumping of solid waste illegal, so ask the county before you burn or dump. Call (812) 295-4142. Call IDEM Recycle Indiana / Office of Program Support (E-Cycle) at (800) 988-7901.",
+        "sources": [
+          "in_idem_hhw",
+          "in_martin_recycle"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "in_martin_recycle"
+        ],
+        "why": "OneTrip couldn't confirm Center township's curbside pickup for paper and cardboard. Call IDEM Recycle Indiana / Office of Program Support (E-Cycle) at (800) 988-7901."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "No state or county page found on empty aerosol cans. Martin County's recycling center page lists hours but does not list which items it takes. Call (812) 295-4142 before you go. Call IDEM Recycle Indiana / Office of Program Support (E-Cycle) at (800) 988-7901.",
+          "sources": [
+            "in_martin_recycle"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "Spray paint with product left is household hazardous waste. IDEM sends residents to their district's collection; no Martin County HHW site was found. Call (812) 295-4142. Call IDEM Recycle Indiana / Office of Program Support (E-Cycle) at (800) 988-7901.",
+          "sources": [
+            "in_idem_hhw",
+            "in_martin_recycle"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "Cans with product left may be household hazardous waste. IDEM sends residents to their district's collection; no Martin County HHW site was found. Call (812) 295-4142. Call IDEM Recycle Indiana / Office of Program Support (E-Cycle) at (800) 988-7901.",
+          "sources": [
+            "in_idem_hhw",
+            "in_martin_recycle"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. Spray paint with product left is household hazardous waste. IDEM sends residents to their district's collection; no Martin County HHW site was found. Call (812) 295-4142. Cans with product left may be household hazardous waste. IDEM sends residents to their district's collection; no Martin County HHW site was found. Call (812) 295-4142. Call IDEM Recycle Indiana / Office of Program Support (E-Cycle) at (800) 988-7901.",
+          "sources": [
+            "in_idem_hhw",
+            "in_martin_recycle"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Center township's policy for bottles and cans, so it won't guess. Call IDEM Recycle Indiana / Office of Program Support (E-Cycle) at (800) 988-7901.",
+        "sources": [
+          "in_idem_swmd"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Center township's policy for fluorescent tubes, so it won't guess. Call IDEM Recycle Indiana / Office of Program Support (E-Cycle) at (800) 988-7901.",
+          "sources": [
+            "in_idem_swmd"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Center township's policy for CFLs, so it won't guess. Call IDEM Recycle Indiana / Office of Program Support (E-Cycle) at (800) 988-7901.",
+          "sources": [
+            "in_idem_swmd"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Center township's policy for LED and older-style bulbs, so it won't guess. Call IDEM Recycle Indiana / Office of Program Support (E-Cycle) at (800) 988-7901.",
+          "sources": [
+            "in_idem_swmd"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call IDEM Recycle Indiana / Office of Program Support (E-Cycle) at (800) 988-7901.",
+          "sources": [
+            "in_idem_swmd"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Center township's policy for car tires, so it won't guess. Call IDEM Recycle Indiana / Office of Program Support (E-Cycle) at (800) 988-7901.",
+        "sources": [
+          "in_idem_swmd"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Center township's policy for fridges, freezers and other cooling appliances, so it won't guess. Call IDEM Recycle Indiana / Office of Program Support (E-Cycle) at (800) 988-7901.",
+          "sources": [
+            "in_idem_swmd"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Center township's policy for large appliances, so it won't guess. Call IDEM Recycle Indiana / Office of Program Support (E-Cycle) at (800) 988-7901.",
+          "sources": [
+            "in_idem_swmd"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Center township's policy for scrap metal, so it won't guess. Call IDEM Recycle Indiana / Office of Program Support (E-Cycle) at (800) 988-7901.",
+          "sources": [
+            "in_idem_swmd"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call IDEM Recycle Indiana / Office of Program Support (E-Cycle) at (800) 988-7901.",
+          "sources": [
+            "in_idem_swmd"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Center township's policy for propane tanks, so it won't guess. Call IDEM Recycle Indiana / Office of Program Support (E-Cycle) at (800) 988-7901.",
+          "sources": [
+            "in_idem_swmd"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Center township sends these, so it won't guess. Never put one in the trash or recycling. Call IDEM Recycle Indiana / Office of Program Support (E-Cycle) at (800) 988-7901.",
+          "sources": [
+            "in_martin_recycle"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call IDEM Recycle Indiana / Office of Program Support (E-Cycle) at (800) 988-7901.",
+          "sources": [
+            "in_idem_swmd"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "in_martin_recycle"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

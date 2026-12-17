@@ -1,0 +1,510 @@
+{
+  "region": "Pike township, Marion County, IN",
+  "town": {
+    "name": "Pike township",
+    "county": "Marion County, IN",
+    "geoid": "1809759742",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.indy.gov/activity/hazardous-waste-dropoff-sites, call Indianapolis Department of Public Works at 317-327-4000.",
+  "sources": {
+    "in_idem_hhw": {
+      "title": "IDEM: Household Hazardous Wastes (says Marion County residents use Indy.gov drop-off sites; no Marion solid waste district)",
+      "url": "https://www.in.gov/idem/health/household-hazardous-wastes/",
+      "last_checked": "2026-12-15"
+    },
+    "in_idem_ewaste": {
+      "title": "IDEM: Electronic Waste (Indiana E-Cycle disposal ban list)",
+      "url": "https://www.in.gov/idem/recycle/electronic-waste",
+      "last_checked": "2026-12-15"
+    },
+    "in_idem_where": {
+      "title": "IDEM: Where to Recycle",
+      "url": "https://www.in.gov/idem/recycle/where-to-recycle",
+      "last_checked": "2026-12-15"
+    },
+    "in_idem_oil": {
+      "title": "IDEM: Motor Oil, Oil Filters and Antifreeze",
+      "url": "https://www.in.gov/idem/recycle/resources/motor-oil-oil-filters-and-antifreeze",
+      "last_checked": "2026-12-15"
+    },
+    "in_indy_toxdrop": {
+      "title": "Indy.gov: Household Hazardous Waste (ToxDrop) Drop-off Sites",
+      "url": "https://www.indy.gov/activity/hazardous-waste-dropoff-sites",
+      "last_checked": "2026-12-15"
+    },
+    "in_indy_recycling101": {
+      "title": "Indy.gov: Recycling 101",
+      "url": "https://www.indy.gov/activity/recycling-101",
+      "last_checked": "2026-12-15"
+    },
+    "in_indy_trash101": {
+      "title": "Indy.gov: Trash 101",
+      "url": "https://www.indy.gov/activity/trash-101",
+      "last_checked": "2026-12-15"
+    },
+    "in_indy_transfer": {
+      "title": "Indy.gov: Citizens' Transfer Station",
+      "url": "https://www.indy.gov/activity/citizens-transfer-station",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No solid waste district",
+      "detail": "IDEM says Marion County has no solid waste management district. The City of Indianapolis Department of Public Works runs ToxDrop and recycling for the county.",
+      "source": "in_idem_hhw"
+    },
+    {
+      "topic": "ToxDrop dates are a monthly rule",
+      "detail": "The city lists first Saturday (Traders Point) and second and fourth Saturdays (Perry Township). No dated 2027 calendar is posted. Dates in OneTrip are computed from the rule through June 2027. Closed on all major holidays.",
+      "source": "in_indy_toxdrop"
+    },
+    {
+      "topic": "Only two ToxDrop sites, limited days",
+      "detail": "Closed the third and fifth Saturdays. Perry Township is closed December 26, 2026.",
+      "source": "in_indy_toxdrop"
+    },
+    {
+      "topic": "ZIP codes missing",
+      "detail": "The official pages list street addresses without ZIP codes, so none are filled in.",
+      "source": "in_indy_toxdrop"
+    },
+    {
+      "topic": "Recycling drop-off sites not listed as facilities",
+      "detail": "Community recycling drop-off sites are shown on a map on Indy.gov with no hours, so they are not used as facilities.",
+      "source": "in_indy_recycling101"
+    },
+    {
+      "topic": "Other Marion County towns",
+      "detail": "The city page says ToxDrop is for Marion County residents; the pages do not separately mention Beech Grove, Lawrence, Southport or Speedway.",
+      "source": "in_indy_toxdrop"
+    },
+    {
+      "topic": "Indiana E-Waste law",
+      "detail": "Households, schools and small businesses may not throw away TVs, monitors, computers, tablets, e-readers, printers and similar devices. The city cites this as IC 13-20.5.",
+      "source": "in_indy_recycling101"
+    },
+    {
+      "topic": "Mercury and fluorescent bulbs",
+      "detail": "ToxDrop lists CFL bulbs, fluorescent tubes, LED bulbs, thermostats, thermometers and elemental mercury.",
+      "source": "in_indy_toxdrop"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Marion County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "in_idem_hhw"
+    }
+  ],
+  "facilities": {
+    "in_traders_point": {
+      "name": "ToxDrop at Traders Point Collection Facility",
+      "address": "7550 N. Lafayette Rd., Indianapolis, IN (ZIP not on source page)",
+      "where": "First Saturday of each month only.",
+      "regular_hours": {},
+      "phone": "317-327-4000",
+      "sources": [
+        "in_indy_toxdrop",
+        "in_indy_recycling101"
+      ],
+      "schedule_notes": [
+        "Traders Point is open the first Saturday of each month, 9 a.m. to 2 p.m. Perry Township is open the second and fourth Saturdays, 9 a.m. to 2 p.m.",
+        "Closed on the third and fifth Saturdays and on all major holidays.",
+        "The dates listed here come from that monthly rule, listed through June 2027. The city has not posted a dated list.",
+        "The city page gives street addresses but no ZIP codes.",
+        "The city page does not say whether the sites open on Saturday January 2, 2027, next to New Year's Day. Call 317-327-4000 to confirm."
+      ],
+      "closures": [],
+      "closures_checked": false,
+      "eligibility_known": true,
+      "eligibility": [
+        "Marion County residents only; no commercial waste."
+      ],
+      "prep": [
+        "Marion County residents only. No commercial waste.",
+        "Limit per visit: 20 gallons of liquid waste or 75 pounds of solid waste.",
+        "Up to five computer systems per visit.",
+        "Bring items in plastic crates, cardboard boxes, storage bins or other see-through containers that are easy to reach. Trash bags may not be accepted.",
+        "Do not leave anything at the site when it is closed. That is illegal dumping, with fines up to $2,500."
+      ],
+      "event_dates": {
+        "2027-01-02": [
+          [
+            "09:00",
+            "14:00"
+          ]
+        ],
+        "2027-02-06": [
+          [
+            "09:00",
+            "14:00"
+          ]
+        ],
+        "2027-03-06": [
+          [
+            "09:00",
+            "14:00"
+          ]
+        ],
+        "2027-04-03": [
+          [
+            "09:00",
+            "14:00"
+          ]
+        ],
+        "2027-05-01": [
+          [
+            "09:00",
+            "14:00"
+          ]
+        ],
+        "2027-06-05": [
+          [
+            "09:00",
+            "14:00"
+          ]
+        ]
+      }
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "facility",
+        "facility": "in_traders_point",
+        "why": "Indiana law bans households from throwing away TVs, computers, laptops and other e-waste. The city's ToxDrop takes computers, laptops and TVs 27 inches or less, up to five computer systems per visit. RecycleForce also takes electronics at its own site; some items carry a donation fee. Same service at the Perry Township site (in_perry_township), second and fourth Saturdays.",
+        "sources": [
+          "in_indy_toxdrop",
+          "in_idem_ewaste",
+          "in_indy_recycling101"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "facility",
+        "facility": "in_traders_point",
+        "why": "Indiana law bans households from throwing away TVs, computers, laptops and other e-waste. The city's ToxDrop takes computers, laptops and TVs 27 inches or less, up to five computer systems per visit. RecycleForce also takes electronics at its own site; some items carry a donation fee. Same service at the Perry Township site (in_perry_township), second and fourth Saturdays.",
+        "sources": [
+          "in_indy_toxdrop",
+          "in_idem_ewaste",
+          "in_indy_recycling101"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The city says plastic bags and film do not go in curbside or drop-off recycling. It says many grocery stores, including Kroger and Target, take them. OneTrip cannot pick a store for you, so check your local store. Call Indianapolis Department of Public Works at 317-327-4000.",
+        "sources": [
+          "in_indy_recycling101"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "facility",
+          "facility": "in_traders_point",
+          "why": "The city's ToxDrop list includes paint, paint stripper and paint thinner. Oil-based paint is household hazardous waste and must not go in the trash. Same service at the Perry Township site (in_perry_township), second and fourth Saturdays.",
+          "sources": [
+            "in_indy_toxdrop",
+            "in_idem_hhw"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "facility",
+          "facility": "in_traders_point",
+          "why": "ToxDrop takes paint. IDEM says paint may go in the trash only when completely dry, and suggests cat litter or another bulking agent to dry it. Liquid paint should go to ToxDrop. Same service at the Perry Township site (in_perry_township), second and fourth Saturdays.",
+          "sources": [
+            "in_indy_toxdrop",
+            "in_idem_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "facility",
+          "facility": "in_traders_point",
+          "why": "The city's ToxDrop list includes paint, paint stripper and paint thinner. Oil-based paint is household hazardous waste and must not go in the trash. Same service at the Perry Township site (in_perry_township), second and fourth Saturdays.",
+          "sources": [
+            "in_indy_toxdrop",
+            "in_idem_hhw"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "facility",
+          "facility": "in_traders_point",
+          "why": "The city says batteries should never go in your trash cart or recycling. ToxDrop takes alkaline and carbon zinc batteries (AA, AAA, C, D, 9V). Same service at the Perry Township site (in_perry_township), second and fourth Saturdays.",
+          "sources": [
+            "in_indy_toxdrop",
+            "in_indy_recycling101"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "facility",
+          "facility": "in_traders_point",
+          "why": "The city says batteries should never go in your trash cart or recycling. ToxDrop takes lithium (including button cell, phone, laptop), Ni-Cad and metal hydride batteries. Same service at the Perry Township site (in_perry_township), second and fourth Saturdays.",
+          "sources": [
+            "in_indy_toxdrop",
+            "in_indy_recycling101"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "facility",
+          "facility": "in_traders_point",
+          "why": "ToxDrop takes lead acid batteries. IDEM says they may not go in landfills and that sellers must take old ones back when you buy a new one. Same service at the Perry Township site (in_perry_township), second and fourth Saturdays.",
+          "sources": [
+            "in_indy_toxdrop",
+            "in_idem_hhw",
+            "in_indy_recycling101"
+          ]
+        },
+        "Not sure": {
+          "type": "facility",
+          "facility": "in_traders_point",
+          "why": "The city says batteries should never go in your trash cart or recycling. ToxDrop takes alkaline and carbon zinc batteries (AA, AAA, C, D, 9V). Same service at the Perry Township site (in_perry_township), second and fourth Saturdays.",
+          "sources": [
+            "in_indy_toxdrop",
+            "in_indy_recycling101"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "facility",
+        "facility": "in_traders_point",
+        "why": "ToxDrop takes used motor oil. IDEM says community household hazardous waste programs and many retailers also accept it. Same service at the Perry Township site (in_perry_township), second and fourth Saturdays.",
+        "sources": [
+          "in_indy_toxdrop",
+          "in_idem_oil"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "facility",
+        "facility": "in_traders_point",
+        "why": "ToxDrop takes cleaners, ammonia, bleach, pesticides, herbicides, fertilizer, pool chemicals, gasoline and more. Never pour them down a drain or put them in the trash. Same service at the Perry Township site (in_perry_township), second and fourth Saturdays.",
+        "sources": [
+          "in_indy_toxdrop",
+          "in_idem_hhw"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The city page lists no drop-off site for clothing. It suggests donating usable items and names paid mail-back options such as Retold and Trashie, and Madewell for jeans. Check with a donation center before you go. Call Indianapolis Department of Public Works at 317-327-4000.",
+        "sources": [
+          "in_indy_recycling101"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "home",
+        "why": "No trip needed: the city says bags of leaves can go inside your trash cart (never loose), and up to 40 bags of leaves a week are collected in leaf season. Bundled limbs 3 feet across and 3 feet long count as one heavy trash item. For more, the Citizens' Transfer Station takes bags of leaves on Saturdays for a fee.",
+        "sources": [
+          "in_indy_trash101",
+          "in_indy_transfer"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "in_indy_recycling101"
+        ],
+        "why": "OneTrip couldn't confirm Pike township's curbside pickup for paper and cardboard. Call Indianapolis Department of Public Works at 317-327-4000."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The city's recycling list names beverage and food cans but does not say whether empty spray cans go in curbside recycling. ToxDrop lists aerosol cans. Call the city at 317-327-4000 before you recycle one. Call Indianapolis Department of Public Works at 317-327-4000.",
+          "sources": [
+            "in_indy_recycling101",
+            "in_indy_toxdrop"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "facility",
+          "facility": "in_traders_point",
+          "why": "ToxDrop lists aerosol cans and paint. Do not put cans with product left in the trash. Same service at the Perry Township site (in_perry_township), second and fourth Saturdays.",
+          "sources": [
+            "in_indy_toxdrop"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "facility",
+          "facility": "in_traders_point",
+          "why": "ToxDrop lists aerosol cans, air fresheners and oven cleaner. Do not put cans with product left in the trash. Same service at the Perry Township site (in_perry_township), second and fourth Saturdays.",
+          "sources": [
+            "in_indy_toxdrop"
+          ]
+        },
+        "Not sure": {
+          "type": "facility",
+          "facility": "in_traders_point",
+          "why": "ToxDrop lists aerosol cans and paint. Do not put cans with product left in the trash. Same service at the Perry Township site (in_perry_township), second and fourth Saturdays.",
+          "sources": [
+            "in_indy_toxdrop"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Pike township's policy for bottles and cans, so it won't guess. Call Indianapolis Department of Public Works at 317-327-4000.",
+        "sources": [
+          "in_idem_where"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Pike township's policy for fluorescent tubes, so it won't guess. Call Indianapolis Department of Public Works at 317-327-4000.",
+          "sources": [
+            "in_idem_where"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Pike township's policy for CFLs, so it won't guess. Call Indianapolis Department of Public Works at 317-327-4000.",
+          "sources": [
+            "in_idem_where"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Pike township's policy for LED and older-style bulbs, so it won't guess. Call Indianapolis Department of Public Works at 317-327-4000.",
+          "sources": [
+            "in_idem_where"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Indianapolis Department of Public Works at 317-327-4000.",
+          "sources": [
+            "in_idem_where"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Pike township's policy for car tires, so it won't guess. Call Indianapolis Department of Public Works at 317-327-4000.",
+        "sources": [
+          "in_idem_where"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Pike township's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Indianapolis Department of Public Works at 317-327-4000.",
+          "sources": [
+            "in_idem_where"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Pike township's policy for large appliances, so it won't guess. Call Indianapolis Department of Public Works at 317-327-4000.",
+          "sources": [
+            "in_idem_where"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Pike township's policy for scrap metal, so it won't guess. Call Indianapolis Department of Public Works at 317-327-4000.",
+          "sources": [
+            "in_idem_where"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Indianapolis Department of Public Works at 317-327-4000.",
+          "sources": [
+            "in_idem_where"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Pike township's policy for propane tanks, so it won't guess. Call Indianapolis Department of Public Works at 317-327-4000.",
+          "sources": [
+            "in_idem_where"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Pike township sends these, so it won't guess. Never put one in the trash or recycling. Call Indianapolis Department of Public Works at 317-327-4000.",
+          "sources": [
+            "in_idem_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Indianapolis Department of Public Works at 317-327-4000.",
+          "sources": [
+            "in_idem_where"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "in_idem_hhw"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

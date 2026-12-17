@@ -1,0 +1,536 @@
+{
+  "region": "Sugar Loaf township, Alexander County, NC",
+  "town": {
+    "name": "Sugar Loaf township",
+    "county": "Alexander County, NC",
+    "geoid": "3700393168",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.alexandercountync.gov/departments/solid-waste, call Alexander County Solid Waste/Recycling Office at (828) 632-1101.",
+  "sources": {
+    "nc_alex_sw": {
+      "title": "Alexander County Solid Waste/Recycling (hours, sites, phones)",
+      "url": "https://www.alexandercountync.gov/departments/solid-waste",
+      "last_checked": "2026-12-15"
+    },
+    "nc_alex_fees": {
+      "title": "Alexander County Landfill Definitions, Disposal Areas, and Fees (fees effective 7/1/26)",
+      "url": "https://www.alexandercountync.gov/pdf/Alexander_Solid_Waste.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "nc_alex_whatrecycle": {
+      "title": "Alexander County: What To Recycle at Convenience Centers and the Landfill",
+      "url": "https://www.alexandercountync.gov/pdf/What-Can-I-Recycle.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "nc_alex_brochure": {
+      "title": "Alexander County recycling brochure (Let's Talk Trash / Alexander County Recycles)",
+      "url": "https://www.alexandercountync.gov/pdf/recycling-brochure.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "nc_alex_electronics": {
+      "title": "Alexander County Electronics Recycling",
+      "url": "https://www.alexandercountync.gov/pdf/electronics-recycling.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "nc_deq_bans": {
+      "title": "NC DEQ: North Carolina Landfill Disposal Bans (G.S. 130A-309.10)",
+      "url": "https://www.deq.nc.gov/north-carolina-landfill-disposal-bans",
+      "last_checked": "2026-12-15"
+    },
+    "nc_deq_electronics": {
+      "title": "NC DEQ Waste Management: Electronics Management (G.S. 130A-309.130 to .142)",
+      "url": "https://www.deq.nc.gov/about/divisions/waste-management/solid-waste-section/special-wastes-and-alternative-handling/electronics-management",
+      "last_checked": "2026-12-15"
+    },
+    "nc_deq_lithium": {
+      "title": "NC DEQ: Lithium-Ion Batteries",
+      "url": "https://www.deq.nc.gov/batteries",
+      "last_checked": "2026-12-15"
+    },
+    "nc_deq_hhw": {
+      "title": "NC DEQ Solid Waste Section: Household Hazardous Waste",
+      "url": "https://www.deq.nc.gov/about/divisions/waste-management/solid-waste-section/special-wastes-and-alternative-handling/household-hazardous-waste",
+      "last_checked": "2026-12-15"
+    },
+    "nc_deq_hhw_perm": {
+      "title": "NC DEQ: Permanent Household Hazardous Waste Collection Facilities",
+      "url": "https://www.deq.nc.gov/about/divisions/waste-management/solid-waste-section/special-wastes-and-alternative-handling/household-hazardous-waste/permanent-household-hazardous-waste-collection-facilities",
+      "last_checked": "2026-12-15"
+    },
+    "nc_deq_hhw_temp": {
+      "title": "NC DEQ: Temporary Household Hazardous Waste Collection Events",
+      "url": "https://edocs.deq.nc.gov/WasteManagement/0/edoc/1261223/Temp_HHW_Collection_Events.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "nc_deq_lgc": {
+      "title": "NC DEQ: Local Solid Waste Programs (find your community)",
+      "url": "https://www.deq.nc.gov/recycling/lgcontacts",
+      "last_checked": "2026-12-15"
+    },
+    "nc_alex_news": {
+      "title": "Alexander County news: commissioners approve 2027 county holiday schedule",
+      "url": "https://www.alexandercountync.gov/news",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "Holiday closures",
+      "detail": "The county does not list landfill or convenience center closure dates. The commissioners approved a 2027 county holiday schedule (Jan 1, Jan 18, Mar 26, May 31, Jul 5, Sep 6, Nov 11, Nov 25-26, Dec 23, 24 and 27), but no page says the landfill or convenience centers close on those days. Call before going near a holiday.",
+      "source": "nc_alex_news"
+    },
+    {
+      "topic": "Hazardous waste",
+      "detail": "Alexander County is not on NC DEQ's list of permanent household hazardous waste facilities, and the temporary event list dated 2026-11-16 has no Alexander County event. Paint, chemicals and aerosols have no county drop-off.",
+      "source": "nc_deq_hhw_perm"
+    },
+    {
+      "topic": "Town recycling",
+      "detail": "The Town of Taylorsville has its own recycling schedule. OneTrip plans from the county layer only.",
+      "source": "nc_alex_sw"
+    },
+    {
+      "topic": "Brochure date",
+      "detail": "The recycling guides are undated. The fee sheet is effective 7/1/26. The brochure says oil filters go to convenience centers; the 'What To Recycle' sheet says landfill only. The brochure also lists car batteries at convenience centers; that sheet says landfill only.",
+      "source": "nc_alex_brochure"
+    },
+    {
+      "topic": "Residency",
+      "detail": "The county does not say if proof of residence is checked.",
+      "source": "nc_alex_electronics"
+    },
+    {
+      "topic": "Lithium-ion batteries",
+      "detail": "NC's landfill ban on lithium-ion batteries took effect December 1, 2026. Take them to a drop-off, never the trash or recycling bin.",
+      "source": "nc_deq_bans"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Alexander County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "nc_alex_sw"
+    }
+  ],
+  "facilities": {
+    "alex_landfill": {
+      "name": "Alexander County Landfill (Solid Waste/Recycling)",
+      "address": "621 Liledoun Road, Taylorsville, NC 28681 (county department address; the county page prints no separate landfill street address)",
+      "where": "Check in with the weighmaster, who directs you to the right area.",
+      "regular_hours": {
+        "Mon": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "Tue": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "Wed": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "Thu": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "Fri": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "Sat": [
+          [
+            "08:00",
+            "12:00"
+          ]
+        ]
+      },
+      "phone": "(828) 632-9467",
+      "sources": [
+        "nc_alex_sw",
+        "nc_alex_fees",
+        "nc_alex_whatrecycle",
+        "nc_alex_brochure",
+        "nc_alex_electronics"
+      ],
+      "schedule_notes": [
+        "Mon-Fri 8am-4pm, Sat 8am-noon.",
+        "Taking brush costs $25/ton (minimum $10). Leaves and grass are free. Electronics, motor oil, car batteries, antifreeze, scrap metal and white goods are free."
+      ],
+      "closures": [],
+      "closures_checked": false,
+      "eligibility_known": true,
+      "eligibility": [
+        "County materials describe the free recycling programs as for Alexander County residents."
+      ],
+      "prep": [
+        "Separate loads at home. Mixed loads can be charged double or refused.",
+        "No liquids except oil and antifreeze in the recycling areas, no hazardous materials, no asbestos.",
+        "Remove yard waste from trash bags. Drain oil filters."
+      ]
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "facility",
+        "facility": "alex_landfill",
+        "why": "Alexander County takes computers, laptops, monitors, TVs, printers and anything that plugs in, free. The landfill takes everything, including large floor-model TVs. Smaller TVs (no bigger than a computer monitor) and other electronics also go to the six convenience centers (Taylorsville Hwy 16 S, Bethlehem, Ellendale, Hiddenite-Stony Point, Sugarloaf, Vashti). NC law bans TVs, computers and monitors from landfills.",
+        "sources": [
+          "nc_alex_electronics",
+          "nc_alex_brochure",
+          "nc_alex_whatrecycle",
+          "nc_deq_electronics",
+          "nc_deq_bans"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "facility",
+        "facility": "alex_landfill",
+        "why": "Alexander County takes computers, laptops, monitors, TVs, printers and anything that plugs in, free. The landfill takes everything, including large floor-model TVs. Smaller TVs (no bigger than a computer monitor) and other electronics also go to the six convenience centers (Taylorsville Hwy 16 S, Bethlehem, Ellendale, Hiddenite-Stony Point, Sugarloaf, Vashti). NC law bans TVs, computers and monitors from landfills.",
+        "sources": [
+          "nc_alex_electronics",
+          "nc_alex_brochure",
+          "nc_alex_whatrecycle",
+          "nc_deq_electronics",
+          "nc_deq_bans"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The county's two guides disagree: the brochure says plastic shopping bags and film are not accepted at convenience centers, and the 'What To Recycle' sheet says bagged plastic bags go in with plastics. Call the county at (828) 632-1101 before you go. Call Alexander County Solid Waste/Recycling Office at (828) 632-1101.",
+        "sources": [
+          "nc_alex_brochure",
+          "nc_alex_whatrecycle"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "The county does not list oil-based paint, and convenience centers do not take paint. Alexander County is not on the state's list of permanent household hazardous waste sites. Call (828) 632-1101 to ask about a collection event. Call Alexander County Solid Waste/Recycling Office at (828) 632-1101.",
+          "sources": [
+            "nc_alex_whatrecycle",
+            "nc_deq_hhw_perm",
+            "nc_deq_hhw_temp"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "home",
+          "why": "No trip needed: the state's household hazardous waste page lists latex paint as 'allow to air dry, mix with litter.' It does not name the bin, so dry it out first and do not bring liquid paint to county sites. The county landfill takes only emptied, dried paint cans in its metal pile.",
+          "sources": [
+            "nc_deq_hhw",
+            "nc_alex_fees"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. The county does not list oil-based paint, and convenience centers do not take paint. Alexander County is not on the state's list of permanent household hazardous waste sites. Call (828) 632-1101 to ask about a collection event. No trip needed: the state's household hazardous waste page lists latex paint as 'allow to air dry, mix with litter.' It does not name the bin, so dry it out first and do not bring liquid paint to county sites. The county landfill takes only emptied, dried paint cans in its metal pile. Call Alexander County Solid Waste/Recycling Office at (828) 632-1101.",
+          "sources": [
+            "nc_alex_whatrecycle",
+            "nc_deq_hhw_perm",
+            "nc_deq_hhw_temp",
+            "nc_deq_hhw",
+            "nc_alex_fees"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "facility",
+          "facility": "alex_landfill",
+          "why": "The county brochure lists household batteries with electronics, free, at the landfill and the convenience centers. Other sites that take them: the six convenience centers (Taylorsville Hwy 16 S, Bethlehem, Ellendale, Hiddenite-Stony Point, Sugarloaf, Vashti).",
+          "sources": [
+            "nc_alex_brochure"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "facility",
+          "facility": "alex_landfill",
+          "why": "The county takes rechargeable batteries free with electronics at the landfill and the convenience centers. NC bans lithium-ion batteries from landfill disposal (effective December 1, 2026) and says never to put them in trash or recycling bins. Other sites that take them: the six convenience centers (Taylorsville Hwy 16 S, Bethlehem, Ellendale, Hiddenite-Stony Point, Sugarloaf, Vashti).",
+          "sources": [
+            "nc_alex_electronics",
+            "nc_alex_brochure",
+            "nc_deq_lithium",
+            "nc_deq_bans"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "facility",
+          "facility": "alex_landfill",
+          "why": "Car batteries are recycled free at the landfill. The county's 'What To Recycle' sheet says landfill only, though the brochure also lists car batteries with electronics at the convenience centers, so use the landfill. NC bans lead-acid batteries from landfills.",
+          "sources": [
+            "nc_alex_whatrecycle",
+            "nc_alex_brochure",
+            "nc_deq_bans"
+          ]
+        },
+        "Not sure": {
+          "type": "facility",
+          "facility": "alex_landfill",
+          "why": "The county brochure lists household batteries with electronics, free, at the landfill and the convenience centers. Other sites that take them: the six convenience centers (Taylorsville Hwy 16 S, Bethlehem, Ellendale, Hiddenite-Stony Point, Sugarloaf, Vashti).",
+          "sources": [
+            "nc_alex_brochure"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "facility",
+        "facility": "alex_landfill",
+        "why": "Motor oil, hydraulic oil and transmission fluid are free, up to 5 gallons per visit, in a clean plastic or metal container. Drained oil filters are also taken. Other sites that take it: the six convenience centers (Taylorsville Hwy 16 S, Bethlehem, Ellendale, Hiddenite-Stony Point, Sugarloaf, Vashti). NC bans used oil from landfills.",
+        "sources": [
+          "nc_alex_fees",
+          "nc_alex_whatrecycle",
+          "nc_alex_brochure",
+          "nc_deq_bans"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "The county says it does not accept hazardous materials, solvents, gasoline or chemicals at the landfill or convenience centers. Alexander County is not on the state's permanent household hazardous waste list and no event is posted. Call (828) 632-1101. Call Alexander County Solid Waste/Recycling Office at (828) 632-1101.",
+        "sources": [
+          "nc_alex_fees",
+          "nc_alex_whatrecycle",
+          "nc_deq_hhw_perm",
+          "nc_deq_hhw_temp"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The county lists old clothes as household trash and does not list a textile recycling site. Call the county at (828) 632-1101 to ask about donation or reuse options. Call Alexander County Solid Waste/Recycling Office at (828) 632-1101.",
+        "sources": [
+          "nc_alex_fees"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "facility",
+        "facility": "alex_landfill",
+        "why": "The landfill yard waste site takes leaves and grass free, and brush at $25/ton (minimum $10). Take it out of trash bags. NC law bans yard trash from landfills.",
+        "sources": [
+          "nc_alex_fees",
+          "nc_alex_whatrecycle",
+          "nc_deq_bans"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "nc_alex_brochure",
+          "nc_alex_whatrecycle",
+          "nc_alex_fees",
+          "nc_alex_sw"
+        ],
+        "why": "OneTrip couldn't confirm Sugar Loaf township's curbside pickup for paper and cardboard. Call Alexander County Solid Waste/Recycling Office at (828) 632-1101."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The county's recycling lists do not mention aerosol cans. Call (828) 632-1101 to ask whether empty cans can go with metal cans. Call Alexander County Solid Waste/Recycling Office at (828) 632-1101.",
+          "sources": [
+            "nc_alex_whatrecycle"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "The county does not accept paint or hazardous materials at its sites, and does not list spray paint. Call (828) 632-1101 about a hazardous waste event. Call Alexander County Solid Waste/Recycling Office at (828) 632-1101.",
+          "sources": [
+            "nc_alex_whatrecycle",
+            "nc_deq_hhw_temp"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "The county does not list aerosol products, and it does not accept hazardous materials or chemicals. Call (828) 632-1101. Call Alexander County Solid Waste/Recycling Office at (828) 632-1101.",
+          "sources": [
+            "nc_alex_whatrecycle",
+            "nc_alex_fees"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. The county does not accept paint or hazardous materials at its sites, and does not list spray paint. Call (828) 632-1101 about a hazardous waste event. The county does not list aerosol products, and it does not accept hazardous materials or chemicals. Call (828) 632-1101. Call Alexander County Solid Waste/Recycling Office at (828) 632-1101.",
+          "sources": [
+            "nc_alex_whatrecycle",
+            "nc_deq_hhw_temp",
+            "nc_alex_fees"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Sugar Loaf township's policy for bottles and cans, so it won't guess. Call Alexander County Solid Waste/Recycling Office at (828) 632-1101.",
+        "sources": [
+          "nc_deq_lgc"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Sugar Loaf township's policy for fluorescent tubes, so it won't guess. Call Alexander County Solid Waste/Recycling Office at (828) 632-1101.",
+          "sources": [
+            "nc_deq_lgc"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Sugar Loaf township's policy for CFLs, so it won't guess. Call Alexander County Solid Waste/Recycling Office at (828) 632-1101.",
+          "sources": [
+            "nc_deq_lgc"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Sugar Loaf township's policy for LED and older-style bulbs, so it won't guess. Call Alexander County Solid Waste/Recycling Office at (828) 632-1101.",
+          "sources": [
+            "nc_deq_lgc"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Alexander County Solid Waste/Recycling Office at (828) 632-1101.",
+          "sources": [
+            "nc_deq_lgc"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Sugar Loaf township's policy for car tires, so it won't guess. Call Alexander County Solid Waste/Recycling Office at (828) 632-1101.",
+        "sources": [
+          "nc_deq_lgc"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Sugar Loaf township's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Alexander County Solid Waste/Recycling Office at (828) 632-1101.",
+          "sources": [
+            "nc_deq_lgc"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Sugar Loaf township's policy for large appliances, so it won't guess. Call Alexander County Solid Waste/Recycling Office at (828) 632-1101.",
+          "sources": [
+            "nc_deq_lgc"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Sugar Loaf township's policy for scrap metal, so it won't guess. Call Alexander County Solid Waste/Recycling Office at (828) 632-1101.",
+          "sources": [
+            "nc_deq_lgc"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Alexander County Solid Waste/Recycling Office at (828) 632-1101.",
+          "sources": [
+            "nc_deq_lgc"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Sugar Loaf township's policy for propane tanks, so it won't guess. Call Alexander County Solid Waste/Recycling Office at (828) 632-1101.",
+          "sources": [
+            "nc_deq_lgc"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Sugar Loaf township sends these, so it won't guess. Never put one in the trash or recycling. Call Alexander County Solid Waste/Recycling Office at (828) 632-1101.",
+          "sources": [
+            "nc_alex_sw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Alexander County Solid Waste/Recycling Office at (828) 632-1101.",
+          "sources": [
+            "nc_deq_lgc"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "nc_alex_sw"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

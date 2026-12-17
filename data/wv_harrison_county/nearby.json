@@ -1,0 +1,31 @@
+{
+ "_about": "Which county sites to plan for each area, so residents aren't all sent to one site when a closer one takes the same item. Proposed by an auditor from the county's own text (data/<folder>/county.json) and challenged by a second reader on 2026-12-16. by_site keys are 'site|item'; '*' means every area; by_area puts that area's closest site first. Applied by scripts/build_county_rules.py.",
+ "by_site": {
+  "wv_harrison_anmoore_trailer|cardboard_paper": {
+   "*": [
+    "wv_harrison_anmoore_trailer",
+    "wv_harrison_west_milford_trailer"
+   ]
+  }
+ },
+ "by_area": {
+  "Eastern district": {
+   "wv_harrison_anmoore_trailer|cardboard_paper": "wv_harrison_anmoore_trailer"
+  },
+  "Northern district": {
+   "wv_harrison_anmoore_trailer|cardboard_paper": "wv_harrison_anmoore_trailer"
+  },
+  "North Urban district": {
+   "wv_harrison_anmoore_trailer|cardboard_paper": "wv_harrison_anmoore_trailer"
+  },
+  "South Urban district": {
+   "wv_harrison_anmoore_trailer|cardboard_paper": "wv_harrison_anmoore_trailer"
+  },
+  "Southern district": {
+   "wv_harrison_anmoore_trailer|cardboard_paper": "wv_harrison_west_milford_trailer"
+  },
+  "Southwest district": {
+   "wv_harrison_anmoore_trailer|cardboard_paper": "wv_harrison_west_milford_trailer"
+  }
+ }
+}

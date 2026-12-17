@@ -1,0 +1,411 @@
+{
+  "region": "Bedford area, Trimble County, KY",
+  "town": {
+    "name": "Bedford area",
+    "county": "Trimble County, KY",
+    "geoid": "2122390208",
+    "area": true
+  },
+  "fallback_contact": "Check https://trimblecountyky.gov/solid-waste-management/, call Trimble County Solid Waste Coordinator (Michaela Birnbaum) at (502) 255-4280.",
+  "sources": {
+    "ky_trimble_swm": {
+      "title": "Trimble County Fiscal Court - Solid Waste Management",
+      "url": "https://trimblecountyky.gov/solid-waste-management/",
+      "last_checked": "2026-12-15"
+    },
+    "ky_trimble_landfill": {
+      "title": "Trimble County Fiscal Court - Valley View Landfill",
+      "url": "https://trimblecountyky.gov/landfill/",
+      "last_checked": "2026-12-15"
+    },
+    "ky_trimble_haulers": {
+      "title": "Trimble County Fiscal Court - Waste Hauler Information",
+      "url": "https://trimblecountyky.gov/waste-hauler-information/",
+      "last_checked": "2026-12-15"
+    },
+    "ky_eec_swc": {
+      "title": "KY Energy and Environment Cabinet - Solid Waste Coordinators list (PDF)",
+      "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/Documents/Solid%20Waste%20Coordinators.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "ky_eec_escrap": {
+      "title": "KY EEC - Electronics Recycling",
+      "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Pages/electronics-recycling.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "ky_eec_escrap_laws": {
+      "title": "KY EEC - E-scrap Laws",
+      "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Pages/e-scrap-laws.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "ky_eec_rla": {
+      "title": "KY EEC - Recycling and Local Assistance Branch",
+      "url": "https://eec.ky.gov/Environmental-Protection/Waste/Recycling-and-Local-Assistance/Pages/default.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "ky_eec_recycling": {
+      "title": "KY EEC - Recycling, Composting, and Household Hazardous Waste",
+      "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Pages/default.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "ky_trimble_landfill_sign": {
+      "title": "Valley View Landfill information sign (PDF on county site)",
+      "url": "https://trimblecountyky.gov/wp-content/uploads/Valley-View-Landfill-Info.pdf",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No convenience centers listed",
+      "detail": "Trimble County's pages list no convenience center, transfer station, recycling center or household hazardous waste event. Trash is by private haulers or the landfill.",
+      "source": "ky_trimble_swm"
+    },
+    {
+      "topic": "Coordinator name and phone",
+      "detail": "State list gives coordinator Michaela Birnbaum, 502-663-1806, PO Box 251, Bedford, KY 40006. County page gives (502) 255-4280. Use the county number.",
+      "source": "ky_eec_swc"
+    },
+    {
+      "topic": "Kentucky electronics",
+      "detail": "Household electronics are not banned from landfill disposal in Kentucky, but the state encourages recycling. The state page is undated (footer 2022).",
+      "source": "ky_eec_escrap_laws"
+    },
+    {
+      "topic": "Statewide programs not checked",
+      "detail": "The state recycling page lists no statewide paint, battery or mercury drop-off program. It lists household hazardous waste grants to counties and a used oil and antifreeze fact sheet; Trimble County is not named as an HHW site.",
+      "source": "ky_eec_recycling"
+    },
+    {
+      "topic": "Landfill items",
+      "detail": "The county pages list only household waste, dry paint and tires as accepted at Valley View Landfill. The landfill sign says no hazardous wastes are permitted.",
+      "source": "ky_trimble_landfill_sign"
+    },
+    {
+      "topic": "Landfill phone",
+      "detail": "County page lists (502) 667-4856; the landfill sign lists (502) 743-5426 (also the Republic Services number).",
+      "source": "ky_trimble_landfill_sign"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Trimble County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "ky_trimble_swm"
+    }
+  ],
+  "facilities": {},
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "Kentucky does not ban household electronics from the trash, but the state encourages recycling and sends residents to their county Solid Waste Coordinator. Trimble County's pages list no electronics drop-off, so call (502) 255-4280. Call Trimble County Solid Waste Coordinator (Michaela Birnbaum) at (502) 255-4280.",
+        "sources": [
+          "ky_eec_escrap_laws",
+          "ky_eec_escrap",
+          "ky_trimble_swm"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "Kentucky does not ban household electronics from the trash, but the state encourages recycling and sends residents to their county Solid Waste Coordinator. Trimble County's pages list no electronics drop-off, so call (502) 255-4280. Call Trimble County Solid Waste Coordinator (Michaela Birnbaum) at (502) 255-4280.",
+        "sources": [
+          "ky_eec_escrap_laws",
+          "ky_eec_escrap",
+          "ky_trimble_swm"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "Trimble County's pages do not say whether this item is accepted. Call the county Solid Waste Coordinator at (502) 255-4280 before you go. Call Trimble County Solid Waste Coordinator (Michaela Birnbaum) at (502) 255-4280.",
+        "sources": [
+          "ky_trimble_swm"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "Trimble County's pages do not mention oil-based paint. Call the Solid Waste Coordinator at (502) 255-4280. Do not put it in the trash without asking. Call Trimble County Solid Waste Coordinator (Michaela Birnbaum) at (502) 255-4280.",
+          "sources": [
+            "ky_trimble_swm"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "home",
+          "why": "No trip needed: the county says wet paint can be mixed with kitty litter until dry, then put in the garbage for your hauler. Dry paint is also accepted at Valley View Landfill.",
+          "sources": [
+            "ky_trimble_swm"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. Trimble County's pages do not mention oil-based paint. Call the Solid Waste Coordinator at (502) 255-4280. Do not put it in the trash without asking. No trip needed: the county says wet paint can be mixed with kitty litter until dry, then put in the garbage for your hauler. Dry paint is also accepted at Valley View Landfill. Call Trimble County Solid Waste Coordinator (Michaela Birnbaum) at (502) 255-4280.",
+          "sources": [
+            "ky_trimble_swm"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "Trimble County's pages do not say whether this item is accepted. Call the county Solid Waste Coordinator at (502) 255-4280 before you go. Call Trimble County Solid Waste Coordinator (Michaela Birnbaum) at (502) 255-4280.",
+          "sources": [
+            "ky_trimble_swm"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "Trimble County's pages do not say whether this item is accepted. Call the county Solid Waste Coordinator at (502) 255-4280 before you go. Call Trimble County Solid Waste Coordinator (Michaela Birnbaum) at (502) 255-4280.",
+          "sources": [
+            "ky_trimble_swm"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "The county page only points to a private store, AutoZone at 402 S. 1st Street, LaGrange, KY, which gives a $10 gift card for old car batteries. That is a retailer, not a county service. Call (502) 255-4280 to ask about county options. Call Trimble County Solid Waste Coordinator (Michaela Birnbaum) at (502) 255-4280.",
+          "sources": [
+            "ky_trimble_swm"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. Trimble County's pages do not say whether this item is accepted. Call the county Solid Waste Coordinator at (502) 255-4280 before you go. The county page only points to a private store, AutoZone at 402 S. 1st Street, LaGrange, KY, which gives a $10 gift card for old car batteries. That is a retailer, not a county service. Call (502) 255-4280 to ask about county options. Call Trimble County Solid Waste Coordinator (Michaela Birnbaum) at (502) 255-4280.",
+          "sources": [
+            "ky_trimble_swm"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "Trimble County's pages do not say whether this item is accepted. Call the county Solid Waste Coordinator at (502) 255-4280 before you go. The state has a used oil and antifreeze fact sheet through its recycling page. Call Trimble County Solid Waste Coordinator (Michaela Birnbaum) at (502) 255-4280.",
+        "sources": [
+          "ky_trimble_swm",
+          "ky_eec_recycling"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "Neither the county nor the state pages list a household hazardous waste site or event for Trimble County. For farm chemicals, the Kentucky Department of Agriculture runs a free line at 1-800-205-6543. Otherwise call (502) 255-4280. Call Trimble County Solid Waste Coordinator (Michaela Birnbaum) at (502) 255-4280.",
+        "sources": [
+          "ky_trimble_swm",
+          "ky_eec_recycling"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "Trimble County's pages do not say whether this item is accepted. Call the county Solid Waste Coordinator at (502) 255-4280 before you go. Call Trimble County Solid Waste Coordinator (Michaela Birnbaum) at (502) 255-4280.",
+        "sources": [
+          "ky_trimble_swm"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "Trimble County's pages do not say whether this item is accepted. Call the county Solid Waste Coordinator at (502) 255-4280 before you go. Call Trimble County Solid Waste Coordinator (Michaela Birnbaum) at (502) 255-4280.",
+        "sources": [
+          "ky_trimble_swm"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "ky_trimble_swm"
+        ],
+        "why": "OneTrip couldn't confirm Bedford area's curbside pickup for paper and cardboard. Call Trimble County Solid Waste Coordinator (Michaela Birnbaum) at (502) 255-4280."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "Trimble County's pages do not say whether this item is accepted. Call the county Solid Waste Coordinator at (502) 255-4280 before you go. Call Trimble County Solid Waste Coordinator (Michaela Birnbaum) at (502) 255-4280.",
+          "sources": [
+            "ky_trimble_swm"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "Trimble County's pages do not say whether this item is accepted. Call the county Solid Waste Coordinator at (502) 255-4280 before you go. Call Trimble County Solid Waste Coordinator (Michaela Birnbaum) at (502) 255-4280.",
+          "sources": [
+            "ky_trimble_swm"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "Trimble County's pages do not say whether this item is accepted. Call the county Solid Waste Coordinator at (502) 255-4280 before you go. Call Trimble County Solid Waste Coordinator (Michaela Birnbaum) at (502) 255-4280.",
+          "sources": [
+            "ky_trimble_swm"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. Trimble County's pages do not say whether this item is accepted. Call the county Solid Waste Coordinator at (502) 255-4280 before you go. Call Trimble County Solid Waste Coordinator (Michaela Birnbaum) at (502) 255-4280.",
+          "sources": [
+            "ky_trimble_swm"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Bedford area's policy for bottles and cans, so it won't guess. Call Trimble County Solid Waste Coordinator (Michaela Birnbaum) at (502) 255-4280.",
+        "sources": [
+          "ky_eec_swc"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Bedford area's policy for fluorescent tubes, so it won't guess. Call Trimble County Solid Waste Coordinator (Michaela Birnbaum) at (502) 255-4280.",
+          "sources": [
+            "ky_eec_swc"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Bedford area's policy for CFLs, so it won't guess. Call Trimble County Solid Waste Coordinator (Michaela Birnbaum) at (502) 255-4280.",
+          "sources": [
+            "ky_eec_swc"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Bedford area's policy for LED and older-style bulbs, so it won't guess. Call Trimble County Solid Waste Coordinator (Michaela Birnbaum) at (502) 255-4280.",
+          "sources": [
+            "ky_eec_swc"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Trimble County Solid Waste Coordinator (Michaela Birnbaum) at (502) 255-4280.",
+          "sources": [
+            "ky_eec_swc"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Bedford area's policy for car tires, so it won't guess. Call Trimble County Solid Waste Coordinator (Michaela Birnbaum) at (502) 255-4280.",
+        "sources": [
+          "ky_eec_swc"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Bedford area's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Trimble County Solid Waste Coordinator (Michaela Birnbaum) at (502) 255-4280.",
+          "sources": [
+            "ky_eec_swc"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Bedford area's policy for large appliances, so it won't guess. Call Trimble County Solid Waste Coordinator (Michaela Birnbaum) at (502) 255-4280.",
+          "sources": [
+            "ky_eec_swc"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Bedford area's policy for scrap metal, so it won't guess. Call Trimble County Solid Waste Coordinator (Michaela Birnbaum) at (502) 255-4280.",
+          "sources": [
+            "ky_eec_swc"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Trimble County Solid Waste Coordinator (Michaela Birnbaum) at (502) 255-4280.",
+          "sources": [
+            "ky_eec_swc"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Bedford area's policy for propane tanks, so it won't guess. Call Trimble County Solid Waste Coordinator (Michaela Birnbaum) at (502) 255-4280.",
+          "sources": [
+            "ky_eec_swc"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Bedford area sends these, so it won't guess. Never put one in the trash or recycling. Call Trimble County Solid Waste Coordinator (Michaela Birnbaum) at (502) 255-4280.",
+          "sources": [
+            "ky_trimble_swm"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Trimble County Solid Waste Coordinator (Michaela Birnbaum) at (502) 255-4280.",
+          "sources": [
+            "ky_eec_swc"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "ky_trimble_swm"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

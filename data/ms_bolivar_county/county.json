@@ -1,0 +1,252 @@
+{
+ "_about": "Bolivar County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Bolivar County",
+ "state": "MS",
+ "sources": {
+  "ms_mdeq_facility_list": {
+   "title": "MDEQ Active Solid Waste Facility Listing (November 2026)",
+   "url": "https://www.mdeq.ms.gov/wp-content/uploads/2026/11/Active-Solid-Waste-Facility-Listing-Nov-2026.pdf",
+   "date": "November 2026"
+  },
+  "ms_mdeq_hhw_guide": {
+   "title": "MDEQ Consumer's Guide to Household Hazardous Waste",
+   "url": "https://www.mdeq.ms.gov/wp-content/uploads/2017/06/HHWGuide.pdf",
+   "date": "undated PDF"
+  },
+  "ms_mdeq_ewaste": {
+   "title": "MDEQ Electronic Waste",
+   "url": "https://www.mdeq.ms.gov/land/waste-division/solid-waste-management-programs/electronic-waste/",
+   "date": "undated web page"
+  },
+  "ms_mdeq_retailer_takeback": {
+   "title": "MDEQ Electronics Retailer Take-Back Programs",
+   "url": "https://www.mdeq.ms.gov/land/waste-division/solid-waste-management-programs/electronic-waste/retailer-take-back-programs/",
+   "date": "undated web page"
+  },
+  "ms_mdeq_recycling_dir_bolivar": {
+   "title": "MDEQ Recycling Directory: Bolivar County",
+   "url": "https://mdeq.ms.gov/land/waste-division/solid-waste-management-programs/recycling/recycling-directory/bolivar-county",
+   "date": "undated web page"
+  },
+  "ms_mdeq_waste_day": {
+   "title": "MDEQ Waste Day Events",
+   "url": "https://www.mdeq.ms.gov/land/waste-division/announcements/",
+   "date": "undated web page (no events listed on 2026-12-16)"
+  },
+  "ms_mdeq_recycling_dir": {
+   "title": "MDEQ Recycling Directory",
+   "url": "https://www.mdeq.ms.gov/land/waste-division/solid-waste-management-programs/recycling/recycling-directory/",
+   "date": "undated web page"
+  },
+  "ms_cleveland_recycling": {
+   "title": "City of Cleveland Recycling Program",
+   "url": "https://www.cityofclevelandms.com/198/Recycling-Program",
+   "date": "undated web page"
+  },
+  "ms_mdeq_recycling": {
+   "title": "MDEQ Recycling and Waste Reduction Programs",
+   "url": "https://www.mdeq.ms.gov/land/waste-division/solid-waste-management-programs/recycling/",
+   "date": "undated web page (copyright 2026)"
+  },
+  "ms_mdeq_ewaste_local": {
+   "title": "MDEQ E-Waste: Local Government Collection Programs",
+   "url": "https://www.mdeq.ms.gov/land/waste-division/solid-waste-management-programs/electronic-waste/local-government-collection-programs/",
+   "date": "undated web page"
+  },
+  "ms_cleveland_garbage": {
+   "title": "City of Cleveland Garbage Collection",
+   "url": "https://www.cityofclevelandms.com/196/Garbage-Collection",
+   "date": "undated web page"
+  }
+ },
+ "facilities": {
+  "bolivar_rubbish_site": {
+   "name": "Bolivar County Rubbish Site",
+   "address": "East Peavine Rd, Boyle, MS 38730",
+   "where": "Operated by the Bolivar County Board of Supervisors (MDEQ permit R1-002).",
+   "phone": "662-846-5877",
+   "sources": [
+    "ms_mdeq_facility_list"
+   ],
+   "regular_hours": {},
+   "schedule_notes": [
+    "The MDEQ listing gives no hours or accepted items. Call the county before going."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": false,
+   "eligibility": [],
+   "prep": []
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "verify",
+   "facility": null,
+   "why": "Mississippi's e-waste page is informational. MDEQ's list of local government e-waste programs does not include Bolivar County. It lists store take-back programs (Best Buy, Office Depot, Staples), which have fees and limits. Call Bolivar County at 662-846-5877 to ask about a county option.",
+   "sources": [
+    "ms_mdeq_ewaste",
+    "ms_mdeq_ewaste_local",
+    "ms_mdeq_retailer_takeback"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "The state pages we read do not cover plastic bags. The City of Cleveland's drop-off takes plastic bags, but it is a city program and its page does not say county residents may use it. Call Cleveland Public Works at 662-843-5365.",
+   "sources": [
+    "ms_cleveland_recycling"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "No official Bolivar County or state page we found covers textiles.",
+   "sources": []
+  },
+  "yard_waste": {
+   "route": "verify",
+   "facility": "bolivar_rubbish_site",
+   "why": "No official Bolivar County page we found covers yard waste. The county rubbish site is a rubbish (not household garbage) site, but no page says what it accepts or its hours. Call 662-846-5877. The City of Cleveland picks up tree trimmings at the curb, but that is for city households only.",
+   "sources": [
+    "ms_mdeq_facility_list",
+    "ms_cleveland_garbage"
+   ]
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "The state guide says oil-based paint should be mixed with kitty litter or another absorbent, dried completely, and thrown away with normal garbage. It also says a hazardous waste collection event may take it if one is held in your area. No Bolivar County event is listed. Ask the county first.",
+   "sources": [
+    "ms_mdeq_hhw_guide",
+    "ms_mdeq_waste_day"
+   ]
+  },
+  "paint_latex": {
+   "route": "home",
+   "facility": null,
+   "why": "The state guide says latex paint can be dried out (leave the lid off in a covered dry area, or mix with kitty litter) and the can put in your regular trash.",
+   "sources": [
+    "ms_mdeq_hhw_guide"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "home",
+   "facility": null,
+   "why": "The state guide says normal alkaline batteries are almost impossible to recycle and should go in with household trash.",
+   "sources": [
+    "ms_mdeq_hhw_guide"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "verify",
+   "facility": null,
+   "why": "The state guide says rechargeable batteries (phone, laptop, power tool, button cells) can be recycled in many areas. It points to 1-800-8-BATTERY for the nearest drop-off. No Bolivar County site is listed.",
+   "sources": [
+    "ms_mdeq_hhw_guide"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "verify",
+   "facility": null,
+   "why": "Mississippi law bans car batteries from landfills. The state guide says a retailer must take your old battery back when you buy a new one, and repair shops or recyclers may take extras. No county site is listed.",
+   "sources": [
+    "ms_mdeq_hhw_guide"
+   ]
+  },
+  "motor_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "The state guide says never dump used oil, and many oil-change places take it. It names Advance Auto Parts, AutoZone and Wal-Mart Tire and Lube as taking up to 3 gallons, but that guide is undated, so call the store first. No county site is listed.",
+   "sources": [
+    "ms_mdeq_hhw_guide"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "The state guide says to store chemicals in original containers until a household hazardous waste event is held in your area. No Bolivar County event or site is listed. Call the county at 662-846-5877 or MDEQ at 601-961-5739.",
+   "sources": [
+    "ms_mdeq_hhw_guide",
+    "ms_mdeq_waste_day"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "home",
+   "facility": null,
+   "why": "The state guide says an empty aerosol can may be recycled with steel cans where offered, taken to a scrap yard, or put in household trash.",
+   "sources": [
+    "ms_mdeq_hhw_guide"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "The state guide says to use up the product or give it away. Otherwise take it to a hazardous waste event if one is held in your area, or spray the rest into a box outdoors and let it dry. No Bolivar County event is listed.",
+   "sources": [
+    "ms_mdeq_hhw_guide"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "The state guide says to use up the product or give it away. Otherwise take it to a hazardous waste event if one is held in your area. No Bolivar County event is listed.",
+   "sources": [
+    "ms_mdeq_hhw_guide"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "verify",
+   "facility": null,
+   "why": "The state pages we read do not describe curbside paper or cardboard pickup for the county. The City of Cleveland has a drop-off for paper and cardboard, but its page does not say county residents may use it.",
+   "sources": [
+    "ms_mdeq_recycling_dir_bolivar",
+    "ms_cleveland_recycling"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "No county page found",
+   "detail": "We could not reach an official Bolivar County website, so no county hours, accepted items or hazardous waste dates were confirmed. The only county facility is from MDEQ's November 2026 listing.",
+   "source": "ms_mdeq_facility_list"
+  },
+  {
+   "topic": "No hazardous waste events posted",
+   "detail": "MDEQ's Waste Day Events page lists no events as of 2026-12-16, and none for 2027.",
+   "source": "ms_mdeq_waste_day"
+  },
+  {
+   "topic": "City of Cleveland recycling is a city program",
+   "detail": "Cleveland's drop-off (1098 Old Hwy 61 N, Mon-Fri 7-4; 219 N Bayou Rd 24 hours) takes bags, paper, cardboard, #1/#2 plastic, cans. Its page does not say who may use it, so it is not listed as a county facility.",
+   "source": "ms_cleveland_recycling"
+  },
+  {
+   "topic": "State battery law",
+   "detail": "Car batteries are banned from landfills by state law; retailers must take old ones back on purchase of a new one.",
+   "source": "ms_mdeq_hhw_guide"
+  },
+  {
+   "topic": "Undated state guide",
+   "detail": "The household hazardous waste guide is an undated PDF; store names in it may be out of date.",
+   "source": "ms_mdeq_hhw_guide"
+  },
+  {
+   "topic": "Hotline number changed",
+   "detail": "The old state guide gives 601-961-5171 for MDEQ recycling. MDEQ's current recycling page lists the State Recycling Coordinator at 601-961-5739, so that number is used.",
+   "source": "ms_mdeq_recycling"
+  }
+ ],
+ "contact": {
+  "name": "MDEQ Recycling and Waste Reduction (State Recycling Coordinator)",
+  "phone": "601-961-5739",
+  "url": "https://www.mdeq.ms.gov/land/waste-division/solid-waste-management-programs/recycling/"
+ },
+ "directory": {
+  "title": "MDEQ Recycling Directory (look up your county)",
+  "url": "https://www.mdeq.ms.gov/land/waste-division/solid-waste-management-programs/recycling/recycling-directory/",
+  "agency": "Mississippi Department of Environmental Quality"
+ },
+ "unverified": "No official Bolivar County site reachable (bolivarcounty.com returned an empty page). Rubbish site hours, accepted items and resident eligibility, county hazardous waste and electronics programs, yard waste, textiles, and statewide paint/thermostat stewardship were not found. Facility phone is the county administrator line from the MDEQ listing. Checked again 2026-12-16: bolivarcounty.com only redirects to a landing page; no official county page was found.",
+ "layer_only": true
+}

@@ -1,0 +1,382 @@
+{
+  "region": "District 12 area, Hamblen County, TN",
+  "town": {
+    "name": "District 12 area",
+    "county": "Hamblen County, TN",
+    "geoid": "4706392154",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.hamblencountytn.gov/highway-garbage-departments/, call Hamblen County Garbage Department at (423) 586-3273.",
+  "sources": {
+    "tn_hamblen_policy": {
+      "title": "Hamblen County Highway Department: Household Refuse/Trash, Recycle and Bulk Waste Disposal Information",
+      "url": "https://www.hamblencountytn.gov/wp-content/uploads/delightful-downloads/2025/12/HC-Garbage-Policy.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "tn_hamblen_garbage": {
+      "title": "Hamblen County Highway & Garbage Departments",
+      "url": "https://www.hamblencountytn.gov/highway-garbage-departments/",
+      "last_checked": "2026-12-15"
+    },
+    "tn_hamblen_notice": {
+      "title": "Hamblen County notice: revised trash, recycling, brush and bulk waste guidance",
+      "url": "https://www.hamblencountytn.gov/?p=9907",
+      "last_checked": "2026-12-15"
+    },
+    "tn_hamblen_tire2019": {
+      "title": "Hamblen County: Tire Collection, April 6, 2019 (Hamblen County Landfill)",
+      "url": "https://hamblencountytn.gov/tire-collection-april-6-2019/",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "State pages blocked",
+      "detail": "tn.gov (TDEC) pages and PDFs returned 403, so state policies on electronics, paint, batteries and household hazardous waste mobile collections could not be checked. Recorded as blocked.",
+      "source": "tn_hamblen_policy"
+    },
+    {
+      "topic": "No posted 2027 hazardous waste event",
+      "detail": "The only Hamblen County collection event we could confirm on an official page was a 2019 tire collection. No hazardous waste event dated after 2026-12-15 was found.",
+      "source": "tn_hamblen_tire2019"
+    },
+    {
+      "topic": "Landfill hours unverified",
+      "detail": "The county pages do not give public landfill hours or who may use it. Older directory listings are not official sources and were not used.",
+      "source": "tn_hamblen_policy"
+    },
+    {
+      "topic": "Used tires",
+      "detail": "The county garbage department does not collect tires. They must be taken to the landfill.",
+      "source": "tn_hamblen_policy"
+    },
+    {
+      "topic": "Curbside cart rules",
+      "detail": "Garbage is weekly in county carts out by 6:00 a.m. Pet litter, paint, oil, trimmings, dirt and building materials are not allowed in the carts.",
+      "source": "tn_hamblen_garbage"
+    },
+    {
+      "topic": "Complaint hotline",
+      "detail": "The county policy lists (423) 585-2751 as the Garbage Collection Hotline for public complaints about bulk waste violations. For questions, call the Garbage Department at (423) 586-3273 (Mon-Thu 7:00-4:30, Fri 7:00-11:00).",
+      "source": "tn_hamblen_policy"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Hamblen County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "tn_hamblen_policy"
+    }
+  ],
+  "facilities": {},
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "The Hamblen County pages we could read do not say where to take computers, laptops or TVs. Tennessee state pages were blocked to us, so we could not check them. Call (423) 586-3273. Call Hamblen County Garbage Department at (423) 586-3273.",
+        "sources": [
+          "tn_hamblen_policy"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "The Hamblen County pages we could read do not say where to take computers, laptops or TVs. Tennessee state pages were blocked to us, so we could not check them. Call (423) 586-3273. Call Hamblen County Garbage Department at (423) 586-3273.",
+        "sources": [
+          "tn_hamblen_policy"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The county pages we could read do not say whether plastic bags can go in the blue recycling. Call (423) 586-3273 to ask. Call Hamblen County Garbage Department at (423) 586-3273.",
+        "sources": [
+          "tn_hamblen_policy"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "The county says paint, light bulbs, oils and solvents must go to a hazardous waste collection area, not the curb. No Hamblen County collection date or open site is posted on the pages we could read, so call the county garbage office at (423) 586-3273 or the state hazardous waste line before you go. Call Hamblen County Garbage Department at (423) 586-3273.",
+          "sources": [
+            "tn_hamblen_policy"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "The county says paint, light bulbs, oils and solvents must go to a hazardous waste collection area, not the curb. No Hamblen County collection date or open site is posted on the pages we could read, so call the county garbage office at (423) 586-3273 or the state hazardous waste line before you go. Call Hamblen County Garbage Department at (423) 586-3273.",
+          "sources": [
+            "tn_hamblen_policy"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. The county says paint, light bulbs, oils and solvents must go to a hazardous waste collection area, not the curb. No Hamblen County collection date or open site is posted on the pages we could read, so call the county garbage office at (423) 586-3273 or the state hazardous waste line before you go. Call Hamblen County Garbage Department at (423) 586-3273.",
+          "sources": [
+            "tn_hamblen_policy"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "The county pages we could read do not say how to dispose of alkaline batteries. Call (423) 586-3273. Call Hamblen County Garbage Department at (423) 586-3273.",
+          "sources": [
+            "tn_hamblen_policy"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "The county pages we could read do not list a battery drop-off. Do not put them in the garbage cart until you check; call (423) 586-3273. Call Hamblen County Garbage Department at (423) 586-3273.",
+          "sources": [
+            "tn_hamblen_policy"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "The county pages we could read do not list a car battery drop-off. Call (423) 586-3273 or ask a retailer. Call Hamblen County Garbage Department at (423) 586-3273.",
+          "sources": [
+            "tn_hamblen_policy"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. The county pages we could read do not say how to dispose of alkaline batteries. Call (423) 586-3273. The county pages we could read do not list a battery drop-off. Do not put them in the garbage cart until you check; call (423) 586-3273. The county pages we could read do not list a car battery drop-off. Call (423) 586-3273 or ask a retailer. Call Hamblen County Garbage Department at (423) 586-3273.",
+          "sources": [
+            "tn_hamblen_policy"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "The county says paint, light bulbs, oils and solvents must go to a hazardous waste collection area, not the curb. No Hamblen County collection date or open site is posted on the pages we could read, so call the county garbage office at (423) 586-3273 or the state hazardous waste line before you go. Call Hamblen County Garbage Department at (423) 586-3273.",
+        "sources": [
+          "tn_hamblen_policy"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "The county says paint, light bulbs, oils and solvents must go to a hazardous waste collection area, not the curb. No Hamblen County collection date or open site is posted on the pages we could read, so call the county garbage office at (423) 586-3273 or the state hazardous waste line before you go. Call Hamblen County Garbage Department at (423) 586-3273.",
+        "sources": [
+          "tn_hamblen_policy"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "home",
+        "why": "No trip needed: the county's policy says clothing is not bulk waste and must go in the county waste container (your garbage cart) or to the landfill. It does not list a textile donation or recycling program.",
+        "sources": [
+          "tn_hamblen_policy"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "home",
+        "why": "No trip needed: the county picks up brush and downed vegetation from the curb on a continuous schedule. Piles must be within 5 feet of the street, no bigger than 6x6x6 feet, with no stumps or branches over 12 inches. Tree-service contractors must haul away their own trimmings.",
+        "sources": [
+          "tn_hamblen_policy",
+          "tn_hamblen_garbage"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "tn_hamblen_policy",
+          "tn_hamblen_garbage"
+        ],
+        "why": "OneTrip couldn't confirm District 12 area's curbside pickup for paper and cardboard. Call Hamblen County Garbage Department at (423) 586-3273."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The county pages we could read do not say about empty aerosol cans. Call (423) 586-3273. Call Hamblen County Garbage Department at (423) 586-3273.",
+          "sources": [
+            "tn_hamblen_policy"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "The county says paint, light bulbs, oils and solvents must go to a hazardous waste collection area, not the curb. No Hamblen County collection date or open site is posted on the pages we could read, so call the county garbage office at (423) 586-3273 or the state hazardous waste line before you go. Call Hamblen County Garbage Department at (423) 586-3273.",
+          "sources": [
+            "tn_hamblen_policy"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "The county says paint, light bulbs, oils and solvents must go to a hazardous waste collection area, not the curb. No Hamblen County collection date or open site is posted on the pages we could read, so call the county garbage office at (423) 586-3273 or the state hazardous waste line before you go. Call Hamblen County Garbage Department at (423) 586-3273.",
+          "sources": [
+            "tn_hamblen_policy"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. The county says paint, light bulbs, oils and solvents must go to a hazardous waste collection area, not the curb. No Hamblen County collection date or open site is posted on the pages we could read, so call the county garbage office at (423) 586-3273 or the state hazardous waste line before you go. Call Hamblen County Garbage Department at (423) 586-3273.",
+          "sources": [
+            "tn_hamblen_policy"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find District 12 area's policy for bottles and cans, so it won't guess. Call Hamblen County Garbage Department at (423) 586-3273.",
+        "sources": [
+          "tn_hamblen_garbage"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 12 area's policy for fluorescent tubes, so it won't guess. Call Hamblen County Garbage Department at (423) 586-3273.",
+          "sources": [
+            "tn_hamblen_garbage"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 12 area's policy for CFLs, so it won't guess. Call Hamblen County Garbage Department at (423) 586-3273.",
+          "sources": [
+            "tn_hamblen_garbage"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 12 area's policy for LED and older-style bulbs, so it won't guess. Call Hamblen County Garbage Department at (423) 586-3273.",
+          "sources": [
+            "tn_hamblen_garbage"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Hamblen County Garbage Department at (423) 586-3273.",
+          "sources": [
+            "tn_hamblen_garbage"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find District 12 area's policy for car tires, so it won't guess. Call Hamblen County Garbage Department at (423) 586-3273.",
+        "sources": [
+          "tn_hamblen_garbage"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 12 area's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Hamblen County Garbage Department at (423) 586-3273.",
+          "sources": [
+            "tn_hamblen_garbage"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 12 area's policy for large appliances, so it won't guess. Call Hamblen County Garbage Department at (423) 586-3273.",
+          "sources": [
+            "tn_hamblen_garbage"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 12 area's policy for scrap metal, so it won't guess. Call Hamblen County Garbage Department at (423) 586-3273.",
+          "sources": [
+            "tn_hamblen_garbage"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Hamblen County Garbage Department at (423) 586-3273.",
+          "sources": [
+            "tn_hamblen_garbage"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 12 area's policy for propane tanks, so it won't guess. Call Hamblen County Garbage Department at (423) 586-3273.",
+          "sources": [
+            "tn_hamblen_garbage"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where District 12 area sends these, so it won't guess. Never put one in the trash or recycling. Call Hamblen County Garbage Department at (423) 586-3273.",
+          "sources": [
+            "tn_hamblen_policy"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Hamblen County Garbage Department at (423) 586-3273.",
+          "sources": [
+            "tn_hamblen_garbage"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "tn_hamblen_policy"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

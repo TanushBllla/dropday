@@ -1,13 +1,44 @@
 # OneTrip
 
-OneTrip turns a messy list of household items into one verified drop-off trip in New Jersey.
+OneTrip turns a messy list of household items into one drop-off trip, planned from official local policies.
 You enter a town or ZIP code (a street address is optional and stays in your browser) and type items in your own words
 ("a dead Chromebook"). A small machine-learning model suggests what each one is, and you confirm
-or correct it. Then OneTrip uses official township and county rules to group your items by facility.
+or correct it. Then OneTrip uses official town, county and state policies to group your items by facility.
 For each stop it shows the visit time, what to bring, eligibility, the address with a directions
 link, and its sources.
 
-**Coverage, three levels (as of 2026-12-15):**
+**Coverage (as of 2026-12-16): all 50 states, two levels.**
+
+| Level | Where | What you get |
+|---|---|---|
+| **Local plan** | 12,143 of 35,537 towns and county areas in 29 states | Real drop-off sites from the town's or county's own official pages: addresses, hours, closures, what each site takes, and a visit-day check |
+| **Statewide guidance** | Every other place in all 50 states | The state's official programs (hazardous waste, electronics, paint, batteries, used oil) and where to look up the nearest site. Nothing becomes a trip stop: a site open to every resident of the state is named, but the item stays in "Needs checking" because it may be far away |
+
+Local plans by state (share of the state's towns or county areas with a local plan):
+
+| Coverage | States |
+|---|---|
+| 100% | Delaware, Rhode Island, South Carolina |
+| 90–99% | Hawaii 98%, Ohio 96%, Indiana 96%, Vermont 96%, New Jersey 95% |
+| 80–89% | Pennsylvania 89%, Massachusetts 89%, Connecticut 89%, Nevada 89%, Tennessee 88%, Florida 85%, Maryland 84%, New Hampshire 81%, Virginia 81%, North Carolina 80% |
+| 60–79% | Washington 75%, California 74%, Maine 71%, Kentucky 71%, West Virginia 63% |
+| Under 60% | Arizona 57%, Arkansas 50%, Mississippi 41%, New York 41%, Louisiana 38%, Alabama 20% |
+
+The other 21 states (Alaska, Colorado, Georgia, Idaho, Illinois, Iowa, Kansas, Michigan, Minnesota, Missouri,
+Montana, Nebraska, New Mexico, North Dakota, Oklahoma, Oregon, South Dakota, Texas, Utah, Wisconsin, Wyoming)
+have statewide guidance only. A place falls back to statewide guidance when its own official pages blocked
+automated reading or had no waste page; OneTrip never fills that gap with a guess. Outside New Jersey and New
+England, places are Census county subdivisions planned from their county's official pages, not the town's own
+curbside rules.
+
+**How the facts were gathered.** One agent read each town's, county's or state's official pages and wrote down
+only what they said, with links and dates. A second agent re-opened every source and corrected or removed
+anything it couldn't confirm. In New Jersey, New England, Hawaii, Maryland, Delaware, South Carolina and West
+Virginia, a third pass re-read every planned stop. Indiana, Kentucky, Tennessee, Maine, Virginia and the states
+added on Dec 16 haven't had that third pass yet. Culpeper County, Virginia was left out because one of its checks
+was flagged; it gets statewide guidance.
+
+**New Jersey in detail (as of 2026-12-15):**
 
 | Level | Where | What you get |
 |---|---|---|
@@ -552,6 +583,7 @@ How each county was done:
 3. A second reader re-opened the sources for every county and town record and corrected or removed what didn't hold
    up (for example a Saturday the county's 2026 rules say is closed, or hours that only one old flyer gives).
 4. `scripts/import_county_research.py` turns the checked research into `data/<county>/county.json` and `towns.json`;
+   with `--light` it marks a whole-state layer whose sites are named but never planned as stops.
    `scripts/build_county_rules.py <county>` builds one rules file per town, adds the item answers from
    `data/new_items.json`, and applies `data/<county>/fixes.json`.
 5. A final sanity audit read every planned town stop against the research quotes, and a second reader tried to refute

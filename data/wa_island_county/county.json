@@ -1,0 +1,568 @@
+{
+ "_about": "Island County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Island County",
+ "state": "WA",
+ "sources": {
+  "wa_ic_coupeville": {
+   "title": "Island County Public Works: Coupeville Transfer Station",
+   "url": "https://www.islandcountywa.gov/593/Coupeville-Transfer-Station",
+   "date": "undated web page"
+  },
+  "wa_ic_camano": {
+   "title": "Island County Public Works: Camano Transfer Station",
+   "url": "https://www.islandcountywa.gov/602/Camano-Transfer-Station",
+   "date": "undated web page"
+  },
+  "wa_ic_bayview": {
+   "title": "Island County Public Works: Bayview Solid Waste & Recycle Center",
+   "url": "https://www.islandcountywa.gov/594/Bayview-Solid-Waste-Recycle-Center",
+   "date": "undated web page"
+  },
+  "wa_ic_nwhidbey": {
+   "title": "Island County Public Works: North Whidbey Solid Waste & Recycle Center",
+   "url": "https://www.islandcountywa.gov/595/North-Whidbey-Solid-Waste-Recycle-Center",
+   "date": "undated web page"
+  },
+  "wa_ic_hhw": {
+   "title": "Island County Public Works: Hazardous Waste (Moderate-Risk Waste Facility)",
+   "url": "https://www.islandcountywa.gov/643/Hazardous-Waste",
+   "date": "undated web page"
+  },
+  "wa_ic_recycling": {
+   "title": "Island County Public Works: Recycling (self-haul, curbside, E-Cycle, other items)",
+   "url": "https://www.islandcountywa.gov/669/Recycling",
+   "date": "undated web page"
+  },
+  "wa_ic_yard": {
+   "title": "Island County Public Works: Yard & Garden Waste",
+   "url": "https://www.islandcountywa.gov/665/Yard-Garden-Waste",
+   "date": "undated web page"
+  },
+  "wa_ic_hhw_brochure": {
+   "title": "Island County Household Hazardous Waste & Business Chemical Disposal brochure",
+   "url": "https://www.islandcountywa.gov/DocumentCenter/View/2776",
+   "date": "Rev 3/2023"
+  },
+  "wa_ic_recycle_whidbey": {
+   "title": "Island County Recycle Whidbey brochure",
+   "url": "https://www.islandcountywa.gov/DocumentCenter/View/2777",
+   "date": "undated brochure (read; says plastic bags and film are not accepted)"
+  },
+  "wa_ic_holidays_2026": {
+   "title": "Island County Solid Waste 2026 Holiday Hours & Closures",
+   "url": "https://www.islandcountywa.gov/DocumentCenter/View/11874",
+   "date": "2026"
+  },
+  "wa_ic_holidays_2027": {
+   "title": "Island County Solid Waste 2027 Holiday Hours & Closures",
+   "url": "https://www.islandcountywa.gov/DocumentCenter/View/16356",
+   "date": "2027"
+  },
+  "wa_ic_otherres": {
+   "title": "Island County Public Works: Other Disposal & Recycling Resources",
+   "url": "https://www.islandcountywa.gov/605/Other-Disposal-Recycling-Resources",
+   "date": "undated web page"
+  },
+  "wa_ecy_ecycle": {
+   "title": "Washington Ecology: E-Cycle Washington",
+   "url": "https://ecology.wa.gov/waste-toxics/reducing-recycling-waste/our-recycling-programs/electronics-e-cycle",
+   "date": "undated web page"
+  },
+  "wa_ecy_paint": {
+   "title": "Washington Ecology: Paint stewardship (PaintCare)",
+   "url": "https://ecology.wa.gov/waste-toxics/reducing-recycling-waste/our-recycling-programs/paint-stewardship",
+   "date": "undated web page"
+  },
+  "wa_ecy_battery": {
+   "title": "Washington Ecology: Battery stewardship",
+   "url": "https://ecology.wa.gov/waste-toxics/reducing-recycling-waste/our-recycling-programs/battery-stewardship",
+   "date": "2026-12-14 (latest update printed)"
+  },
+  "wa_ecy_lights": {
+   "title": "Washington Ecology: Mercury lights (LightRecycle)",
+   "url": "https://ecology.wa.gov/waste-toxics/reducing-recycling-waste/our-recycling-programs/mercury-lights",
+   "date": "undated web page"
+  },
+  "wa_ecy_bags": {
+   "title": "Washington Ecology: Plastic bag ban",
+   "url": "https://ecology.wa.gov/waste-toxics/reducing-recycling-waste/plastics/plastic-bag-ban",
+   "date": "undated web page (mentions January 2026 changes)"
+  },
+  "wa_ecy_howto": {
+   "title": "Washington Ecology: How to recycle (1-800-RECYCLE)",
+   "url": "https://ecology.wa.gov/waste-toxics/reducing-recycling-waste/how-to-recycle",
+   "date": "undated web page"
+  }
+ },
+ "facilities": {
+  "wa_coupeville_ts": {
+   "name": "Coupeville Transfer Station (with Moderate-Risk Waste facility)",
+   "address": "20018 SR 20, Coupeville, WA 98239",
+   "where": "Whidbey Island. Stop at the scale house first and tell the attendant what you are bringing.",
+   "phone": "360-240-5548 (scale house); 360-678-8215 (hazardous waste)",
+   "sources": [
+    "wa_ic_coupeville",
+    "wa_ic_hhw",
+    "wa_ic_recycling",
+    "wa_ic_holidays_2026",
+    "wa_ic_holidays_2027"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "09:30",
+      "17:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "09:30",
+      "17:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "09:30",
+      "17:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "09:30",
+      "17:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "09:30",
+      "17:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "09:30",
+      "17:00"
+     ]
+    ],
+    "Sun": [
+     [
+      "09:30",
+      "17:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Open 9:30 AM to 5:00 PM daily.",
+    "Hazardous waste: self-service collection sheds 9:30 AM to 5 PM daily; assisted drive-through 10 AM to 2 PM Monday, Wednesday and Friday.",
+    "Loads of 10 gallons or more of household hazardous waste need an appointment: call 360-678-8215, 9:30 AM to 4 PM Monday to Friday.",
+    "Closes at 3:00 PM on Dec 24 and Dec 31, 2026, and on Dec 24 and Dec 31, 2027. Closed Dec 25."
+   ],
+   "closures": [
+    "2026-12-25",
+    "2027-01-01",
+    "2027-01-18",
+    "2027-02-15",
+    "2027-11-11",
+    "2027-11-25",
+    "2027-12-25"
+   ],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "Island County residents only. Out-of-county waste is not accepted.",
+    "Acceptance depends on available space."
+   ],
+   "prep": [
+    "Keep products in labeled containers and never mix products.",
+    "Use leak-proof tubs, secure lids, and keep products away from the passenger cabin.",
+    "Latex paint must be in the original container with label and lid, not leaking or empty.",
+    "Disposal fees apply to garbage, yard waste, appliances and tires. Household hazardous waste, recycling, E-Cycle and clothing are free."
+   ]
+  },
+  "wa_camano_ts": {
+   "name": "Camano Transfer Station",
+   "address": "75 E Camano Hill Rd, Camano Island, WA 98282",
+   "where": "Camano Island. See the attendant before unloading hazardous waste.",
+   "phone": "360-387-9696",
+   "sources": [
+    "wa_ic_camano",
+    "wa_ic_hhw",
+    "wa_ic_recycling",
+    "wa_ic_holidays_2026",
+    "wa_ic_holidays_2027"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "09:30",
+      "17:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "09:30",
+      "17:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "09:30",
+      "17:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "09:30",
+      "17:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "09:30",
+      "17:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "09:30",
+      "17:00"
+     ]
+    ],
+    "Sun": [
+     [
+      "09:30",
+      "17:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Open 9:30 AM to 5:00 PM daily.",
+    "Loads of 10 gallons or more of household hazardous waste need an appointment (call 360-678-8215).",
+    "Closes at 3:00 PM on Dec 24 and Dec 31, 2026, and on Dec 24 and Dec 31, 2027. Closed Dec 25."
+   ],
+   "closures": [
+    "2026-12-25",
+    "2027-01-01",
+    "2027-01-18",
+    "2027-02-15",
+    "2027-11-11",
+    "2027-11-25",
+    "2027-12-25"
+   ],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "Island County residents only. Out-of-county waste is not accepted.",
+    "Acceptance depends on available space.",
+    "Stanwood residents use Snohomish County transfer stations."
+   ],
+   "prep": [
+    "Does not accept yard waste.",
+    "Keep hazardous products in labeled, leak-proof containers."
+   ]
+  },
+  "wa_bayview": {
+   "name": "Bayview Solid Waste & Recycle Center",
+   "address": "5790 S Kramer Rd, Langley, WA 98260",
+   "where": "South Whidbey. Open only four days a week. See the attendant for hazardous waste.",
+   "phone": "360-321-4505",
+   "sources": [
+    "wa_ic_bayview",
+    "wa_ic_hhw",
+    "wa_ic_recycling",
+    "wa_ic_holidays_2026",
+    "wa_ic_holidays_2027"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "09:30",
+      "17:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "09:30",
+      "17:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "09:30",
+      "17:00"
+     ]
+    ],
+    "Sun": [
+     [
+      "09:30",
+      "17:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Open 9:30 AM to 5:00 PM Saturday, Sunday, Monday and Wednesday only.",
+    "Large amounts of household hazardous waste may be sent to the Coupeville site."
+   ],
+   "closures": [
+    "2027-01-18",
+    "2027-02-15",
+    "2027-12-25"
+   ],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "Island County residents only. Out-of-county waste is not accepted.",
+    "Acceptance depends on available space."
+   ],
+   "prep": [
+    "Items longer than 4 feet are not accepted.",
+    "The county lists E-Cycle electronics at Coupeville, Camano and North Whidbey only; Bayview is not on that list."
+   ]
+  },
+  "wa_north_whidbey": {
+   "name": "North Whidbey Solid Waste & Recycle Center",
+   "address": "3151 Oak Harbor Rd, Oak Harbor, WA 98277",
+   "where": "North Whidbey. Open only three days a week. See the attendant for hazardous waste.",
+   "phone": "360-675-6161",
+   "sources": [
+    "wa_ic_nwhidbey",
+    "wa_ic_hhw",
+    "wa_ic_recycling",
+    "wa_ic_holidays_2026",
+    "wa_ic_holidays_2027"
+   ],
+   "regular_hours": {
+    "Tue": [
+     [
+      "09:30",
+      "17:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "09:30",
+      "17:00"
+     ]
+    ],
+    "Sun": [
+     [
+      "09:30",
+      "17:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Open 9:30 AM to 5:00 PM Saturday, Sunday and Tuesday only.",
+    "Large amounts of household hazardous waste may be sent to the Coupeville site."
+   ],
+   "closures": [
+    "2027-12-25"
+   ],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "Island County residents only. Out-of-county waste is not accepted.",
+    "Acceptance depends on available space."
+   ],
+   "prep": [
+    "Items longer than 4 feet are not accepted."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "facility",
+   "facility": "wa_coupeville_ts",
+   "why": "Island County takes TVs, monitors, computer towers, laptops, tablets, e-readers and portable DVD players for free through E-Cycle Washington. Coupeville is open daily. Camano and North Whidbey also take them; keyboards, mice and printers are not covered, so ask Best Buy or Staples.",
+   "sources": [
+    "wa_ic_recycling",
+    "wa_ecy_ecycle",
+    "wa_ic_coupeville"
+   ]
+  },
+  "plastic_bags": {
+   "route": "home",
+   "facility": null,
+   "why": "The county does not accept plastic bags or film in its recycling, so put them in the trash. Washington bans single-use plastic carryout bags at stores; reuse bags or bring your own.",
+   "sources": [
+    "wa_ic_recycle_whidbey",
+    "wa_ecy_bags"
+   ]
+  },
+  "textiles": {
+   "route": "facility",
+   "facility": "wa_coupeville_ts",
+   "why": "Island County takes clothing donations at its solid waste sites. Put them in the blue Northwest Center container. Coupeville is open daily; Camano, Bayview and North Whidbey have one too.",
+   "sources": [
+    "wa_ic_coupeville",
+    "wa_ic_camano",
+    "wa_ic_bayview",
+    "wa_ic_nwhidbey"
+   ]
+  },
+  "yard_waste": {
+   "route": "facility",
+   "facility": "wa_coupeville_ts",
+   "why": "The Coupeville Transfer Station takes yard waste (grass, brush, leaves, branches) for a fee. Camano's station does not take it; try Lenz Enterprises in Stanwood or curbside compost from Waste Management. Oak Harbor has curbside yard waste.",
+   "sources": [
+    "wa_ic_yard",
+    "wa_ic_camano"
+   ]
+  },
+  "paint_oil": {
+   "route": "facility",
+   "facility": "wa_coupeville_ts",
+   "why": "Oil-based paints, stains, thinners and solvents are free household hazardous waste. The county page says household hazardous waste is free at all Island County solid waste facilities. Coupeville is open every day. Camano, Bayview and North Whidbey also take it (see the attendant); Bayview and North Whidbey are open only some days. Loads of 10 gallons or more need an appointment (360-678-8215).",
+   "sources": [
+    "wa_ic_hhw",
+    "wa_ic_hhw_brochure"
+   ]
+  },
+  "paint_latex": {
+   "route": "facility",
+   "facility": "wa_coupeville_ts",
+   "why": "Only the Coupeville Transfer Station takes latex and acrylic paint, through Washington PaintCare. Tell the scale attendant. It must be in the original container with label and lid, not leaking and not empty. Other PaintCare sites are listed at https://www.paintcare.org/drop-off-sites/ (a store locator, not a single site).",
+   "sources": [
+    "wa_ic_hhw",
+    "wa_ic_recycling",
+    "wa_ecy_paint"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "home",
+   "facility": null,
+   "why": "The county says alkaline batteries are non-hazardous and can go straight into the trash. Washington's battery recycling program for single-use batteries does not start until July 1, 2027.",
+   "sources": [
+    "wa_ic_hhw_brochure",
+    "wa_ecy_battery"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "facility",
+   "facility": "wa_coupeville_ts",
+   "why": "The county takes rechargeable, lithium and button-cell batteries at all its solid waste facilities (see the attendant). Coupeville is open daily. Free.",
+   "sources": [
+    "wa_ic_hhw_brochure",
+    "wa_ic_recycling",
+    "wa_ic_hhw"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county lists \"automotive chemicals and batteries\" as household hazardous waste but does not say car batteries by name or give a size limit. Call 360-678-8215 before you go.",
+   "sources": [
+    "wa_ic_hhw"
+   ]
+  },
+  "motor_oil": {
+   "route": "facility",
+   "facility": "wa_coupeville_ts",
+   "why": "Used motor oil, oil filters and antifreeze are collected free from households. The county page says household hazardous waste is free at all Island County solid waste facilities. Coupeville is open every day. Camano, Bayview and North Whidbey also take it (see the attendant); Bayview and North Whidbey are open only some days. Loads of 10 gallons or more need an appointment (360-678-8215).",
+   "sources": [
+    "wa_ic_recycling",
+    "wa_ic_hhw"
+   ]
+  },
+  "household_chemicals": {
+   "route": "facility",
+   "facility": "wa_coupeville_ts",
+   "why": "Cleaners, solvents, lawn and garden products, pool and spa chemicals and hobby chemicals are free household hazardous waste. The county page says household hazardous waste is free at all Island County solid waste facilities. Coupeville is open every day. Camano, Bayview and North Whidbey also take it (see the attendant); Bayview and North Whidbey are open only some days. Loads of 10 gallons or more need an appointment (360-678-8215).",
+   "sources": [
+    "wa_ic_hhw",
+    "wa_ic_hhw_brochure"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "home",
+   "facility": null,
+   "why": "The county says empty containers go in the trash and its recycling list excludes aerosol cans. Only cans that still contain product are hazardous waste.",
+   "sources": [
+    "wa_ic_hhw_brochure",
+    "wa_ic_recycle_whidbey"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "facility",
+   "facility": "wa_coupeville_ts",
+   "why": "Aerosol cans that still have product, including spray paint, are accepted as free household hazardous waste. The county page says household hazardous waste is free at all Island County solid waste facilities. Coupeville is open every day. Camano, Bayview and North Whidbey also take it (see the attendant); Bayview and North Whidbey are open only some days. Loads of 10 gallons or more need an appointment (360-678-8215).",
+   "sources": [
+    "wa_ic_hhw",
+    "wa_ic_hhw_brochure"
+   ]
+  },
+  "aerosol_other": {
+   "route": "facility",
+   "facility": "wa_coupeville_ts",
+   "why": "Aerosol cans that still contain product are accepted as free household hazardous waste. The county page says household hazardous waste is free at all Island County solid waste facilities. Coupeville is open every day. Camano, Bayview and North Whidbey also take it (see the attendant); Bayview and North Whidbey are open only some days. Loads of 10 gallons or more need an appointment (360-678-8215).",
+   "sources": [
+    "wa_ic_hhw",
+    "wa_ic_hhw_brochure"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "facility",
+   "facility": "wa_coupeville_ts",
+   "why": "Clean, dry cardboard and mixed paper are free at all four county recycling sites. Curbside recycling exists only on Camano Island, in Oak Harbor and in the Town of Coupeville. Elsewhere on Whidbey Island there is no curbside recycling.",
+   "sources": [
+    "wa_ic_recycling",
+    "wa_ic_recycle_whidbey",
+    "wa_ic_otherres"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "No event dates",
+   "detail": "No one-day collection events with dates after 2026-12-15 were found on the county pages.",
+   "source": "wa_ic_hhw"
+  },
+  {
+   "topic": "Short holiday hours",
+   "detail": "Coupeville and Camano close at 3:00 PM on Dec 24 and Dec 31, 2026 and 2027. Dec 25 is closed. Bayview and North Whidbey are not open on those weekdays.",
+   "source": "wa_ic_holidays_2026"
+  },
+  {
+   "topic": "Limited days",
+   "detail": "Bayview is open Mon, Wed, Sat, Sun. North Whidbey is open Tue, Sat, Sun. Coupeville and Camano are open daily.",
+   "source": "wa_ic_bayview"
+  },
+  {
+   "topic": "Residents only",
+   "detail": "County sites are for Island County residents only. Stanwood residents use Snohomish County sites.",
+   "source": "wa_ic_camano"
+  },
+  {
+   "topic": "Cooking oil",
+   "detail": "The county no longer takes used cooking oil. Mix it with cat litter or sawdust and put it in the trash.",
+   "source": "wa_ic_recycling"
+  },
+  {
+   "topic": "Battery program",
+   "detail": "A statewide battery recycling program starts collecting portable batteries July 1, 2027. Its plan was only conditionally approved on 2026-12-14.",
+   "source": "wa_ecy_battery"
+  },
+  {
+   "topic": "Older brochures",
+   "detail": "The county hazardous waste brochure is dated 3/2023 and its table of which site takes what is hard to read. Plan from the county web pages and call 360-678-8215 if unsure.",
+   "source": "wa_ic_hhw_brochure"
+  },
+  {
+   "topic": "Appointments",
+   "detail": "Household hazardous waste loads of 10 gallons or more need an appointment at Coupeville or Camano: 360-678-8215.",
+   "source": "wa_ic_hhw"
+  }
+ ],
+ "contact": {
+  "name": "Washington Recycles (1-800-RECYCLE)",
+  "phone": "1-800-732-9253",
+  "url": "https://ecology.wa.gov/waste-toxics/reducing-recycling-waste/how-to-recycle"
+ },
+ "directory": {
+  "title": "Washington Ecology: How to recycle (1-800-RECYCLE database)",
+  "url": "https://ecology.wa.gov/waste-toxics/reducing-recycling-waste/how-to-recycle",
+  "agency": "Washington Department of Ecology"
+ },
+ "unverified": "Only Island County's own pages and Ecology pages were read. Whether lead-acid car batteries are taken was not stated. City curbside rules for Oak Harbor, Coupeville and Langley were not read. MCS Recycle (Freeland) is private and was not used. The state pages did not say whether dried latex paint may go in the trash.",
+ "layer_only": true
+}

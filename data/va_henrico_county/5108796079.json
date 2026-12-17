@@ -1,0 +1,386 @@
+{
+  "region": "Three Chopt district, Henrico County, VA",
+  "town": {
+    "name": "Three Chopt district",
+    "county": "Henrico County, VA",
+    "geoid": "5108796079",
+    "area": true
+  },
+  "fallback_contact": "Check https://cvwma.com/cvwma-locations/henrico-2/, call Central Virginia Waste Management Authority (recycling hotline) at 804-340-0900.",
+  "sources": {
+    "va_cvwma_henrico": {
+      "title": "CVWMA: Henrico County program page (curbside, drop-off, food scrap, electronics, household hazardous waste)",
+      "url": "https://cvwma.com/cvwma-locations/henrico-2/",
+      "last_checked": "2026-12-15"
+    },
+    "va_cvwma_dropoff": {
+      "title": "CVWMA: Drop-off Recycling Site Map and List",
+      "url": "https://cvwma.com/programs/drop-off-recycling/",
+      "last_checked": "2026-12-15"
+    },
+    "va_cvwma_home": {
+      "title": "CVWMA home page: what to recycle and what not to recycle",
+      "url": "https://cvwma.com/",
+      "last_checked": "2026-12-15"
+    },
+    "va_cvwma_brochure": {
+      "title": "Henrico curbside recycling brochure (CVWMA)",
+      "url": "https://henrico.gov/assets/Curbside_Broch.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "va_henrico_blocked": {
+      "title": "Henrico County public use area and hours pages (henrico.gov) - blocked (HTTP 403), not read",
+      "url": "https://henrico.gov/services/drop-off-recycling-centers/",
+      "last_checked": "2026-12-15"
+    },
+    "va_deq_blocked": {
+      "title": "Virginia DEQ recycling guidance by material - blocked (HTTP 403), not read",
+      "url": "https://www.deq.virginia.gov/land-waste/waste-management/recycling/statewide-recycling-programs/recycling-guidance-by-material",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "hours not confirmed",
+      "detail": "henrico.gov and the Virginia DEQ site both returned HTTP 403, so county public use area hours, the state e-waste rule and any state paint or battery policies were not read.",
+      "source": "va_henrico_blocked"
+    },
+    {
+      "topic": "curbside eligibility",
+      "detail": "Not every Henrico address gets curbside recycling. Call 804-340-0900 or use the CVWMA lookup.",
+      "source": "va_cvwma_brochure"
+    },
+    {
+      "topic": "holiday delay",
+      "detail": "CVWMA collections on Dec 25 and Jan 1 are delayed one day.",
+      "source": "va_cvwma_home"
+    },
+    {
+      "topic": "2027 event dates",
+      "detail": "No Henrico-specific 2027 event dates were posted on the CVWMA calendar we read.",
+      "source": "va_cvwma_henrico"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Henrico County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "va_cvwma_henrico"
+    }
+  ],
+  "facilities": {},
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "CVWMA says electronics must go through reputable vendors or special events, never curbside or drop-off bins. A contractor event is held the first Saturday of each month at 8419 Glazebrook Ave.; fees apply and hours were not confirmed. Check the CVWMA events calendar. Call Central Virginia Waste Management Authority (recycling hotline) at 804-340-0900.",
+        "sources": [
+          "va_cvwma_henrico"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "CVWMA says electronics must go through reputable vendors or special events, never curbside or drop-off bins. A contractor event is held the first Saturday of each month at 8419 Glazebrook Ave.; fees apply and hours were not confirmed. Check the CVWMA events calendar. Call Central Virginia Waste Management Authority (recycling hotline) at 804-340-0900.",
+        "sources": [
+          "va_cvwma_henrico"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "CVWMA says do not put plastic bags in curbside or drop-off recycling; return plastic bags and wraps to retailers. OneTrip cannot pick a store for you. Call Central Virginia Waste Management Authority (recycling hotline) at 804-340-0900.",
+        "sources": [
+          "va_cvwma_home",
+          "va_cvwma_henrico"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "CVWMA lists oil-based paints and solvents as accepted at both county public use areas for Henrico residents, free. Hours were not confirmed: the county page that lists them (henrico.gov) refused our request, so call before going. Call Central Virginia Waste Management Authority (recycling hotline) at 804-340-0900.",
+          "sources": [
+            "va_cvwma_henrico"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "CVWMA's Henrico page lists only oil-based paints, not latex paint. The state rule could not be read, so ask CVWMA at 804-340-0900. Call Central Virginia Waste Management Authority (recycling hotline) at 804-340-0900.",
+          "sources": [
+            "va_cvwma_henrico"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. CVWMA lists oil-based paints and solvents as accepted at both county public use areas for Henrico residents, free. Hours were not confirmed: the county page that lists them (henrico.gov) refused our request, so call before going. CVWMA's Henrico page lists only oil-based paints, not latex paint. The state rule could not be read, so ask CVWMA at 804-340-0900. Call Central Virginia Waste Management Authority (recycling hotline) at 804-340-0900.",
+          "sources": [
+            "va_cvwma_henrico"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "CVWMA says batteries do not go in curbside or drop-off recycling. Its Henrico page lists 'batteries' at the public use areas without naming types, so confirm by phone. Call Central Virginia Waste Management Authority (recycling hotline) at 804-340-0900.",
+          "sources": [
+            "va_cvwma_home",
+            "va_cvwma_henrico"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "CVWMA says no batteries (including lithium) in curbside or drop-off recycling. Its Henrico page lists 'batteries' at the public use areas without naming types, so confirm by phone. Call Central Virginia Waste Management Authority (recycling hotline) at 804-340-0900.",
+          "sources": [
+            "va_cvwma_home",
+            "va_cvwma_henrico"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "CVWMA says Henrico residents may drop off car batteries at both county public use areas. Hours were not confirmed: the county page that lists them (henrico.gov) refused our request, so call before going. Call Central Virginia Waste Management Authority (recycling hotline) at 804-340-0900.",
+          "sources": [
+            "va_cvwma_henrico"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. CVWMA says batteries do not go in curbside or drop-off recycling. Its Henrico page lists 'batteries' at the public use areas without naming types, so confirm by phone. CVWMA says no batteries (including lithium) in curbside or drop-off recycling. Its Henrico page lists 'batteries' at the public use areas without naming types, so confirm by phone. CVWMA says Henrico residents may drop off car batteries at both county public use areas. Hours were not confirmed: the county page that lists them (henrico.gov) refused our request, so call before going. Call Central Virginia Waste Management Authority (recycling hotline) at 804-340-0900.",
+          "sources": [
+            "va_cvwma_home",
+            "va_cvwma_henrico"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "CVWMA lists used motor oil as accepted at both county public use areas for Henrico residents, free. Hours were not confirmed: the county page that lists them (henrico.gov) refused our request, so call before going. Call Central Virginia Waste Management Authority (recycling hotline) at 804-340-0900.",
+        "sources": [
+          "va_cvwma_henrico"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "CVWMA lists only used motor oil, old gasoline, antifreeze, oil-based paints and solvents, and batteries for Henrico. Other chemicals are not listed, so ask CVWMA at 804-340-0900. Call Central Virginia Waste Management Authority (recycling hotline) at 804-340-0900.",
+        "sources": [
+          "va_cvwma_henrico"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "CVWMA lists clothing and textiles as not accepted in recycling. The Henrico page did not name a textile drop-off, so ask CVWMA at 804-340-0900. Call Central Virginia Waste Management Authority (recycling hotline) at 804-340-0900.",
+        "sources": [
+          "va_cvwma_home"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "CVWMA says the county Solid Waste Division runs bagged leaf collection, but we could not read the details. Call CVWMA or the county. Call Central Virginia Waste Management Authority (recycling hotline) at 804-340-0900.",
+        "sources": [
+          "va_cvwma_henrico"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "va_cvwma_home",
+          "va_cvwma_henrico",
+          "va_cvwma_brochure"
+        ],
+        "why": "OneTrip couldn't confirm Three Chopt district's curbside pickup for paper and cardboard. Call Central Virginia Waste Management Authority (recycling hotline) at 804-340-0900."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "CVWMA's pages we read do not mention aerosol cans. Ask CVWMA at 804-340-0900. Call Central Virginia Waste Management Authority (recycling hotline) at 804-340-0900.",
+          "sources": [
+            "va_cvwma_henrico"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "CVWMA's pages do not list spray paint. Ask CVWMA at 804-340-0900. Call Central Virginia Waste Management Authority (recycling hotline) at 804-340-0900.",
+          "sources": [
+            "va_cvwma_henrico"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "CVWMA's pages do not list aerosol products. Ask CVWMA at 804-340-0900. Call Central Virginia Waste Management Authority (recycling hotline) at 804-340-0900.",
+          "sources": [
+            "va_cvwma_henrico"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. CVWMA's pages do not list spray paint. Ask CVWMA at 804-340-0900. CVWMA's pages do not list aerosol products. Ask CVWMA at 804-340-0900. Call Central Virginia Waste Management Authority (recycling hotline) at 804-340-0900.",
+          "sources": [
+            "va_cvwma_henrico"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Three Chopt district's policy for bottles and cans, so it won't guess. Call Central Virginia Waste Management Authority (recycling hotline) at 804-340-0900.",
+        "sources": [
+          "va_cvwma_dropoff"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Three Chopt district's policy for fluorescent tubes, so it won't guess. Call Central Virginia Waste Management Authority (recycling hotline) at 804-340-0900.",
+          "sources": [
+            "va_cvwma_dropoff"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Three Chopt district's policy for CFLs, so it won't guess. Call Central Virginia Waste Management Authority (recycling hotline) at 804-340-0900.",
+          "sources": [
+            "va_cvwma_dropoff"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Three Chopt district's policy for LED and older-style bulbs, so it won't guess. Call Central Virginia Waste Management Authority (recycling hotline) at 804-340-0900.",
+          "sources": [
+            "va_cvwma_dropoff"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Central Virginia Waste Management Authority (recycling hotline) at 804-340-0900.",
+          "sources": [
+            "va_cvwma_dropoff"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Three Chopt district's policy for car tires, so it won't guess. Call Central Virginia Waste Management Authority (recycling hotline) at 804-340-0900.",
+        "sources": [
+          "va_cvwma_dropoff"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Three Chopt district's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Central Virginia Waste Management Authority (recycling hotline) at 804-340-0900.",
+          "sources": [
+            "va_cvwma_dropoff"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Three Chopt district's policy for large appliances, so it won't guess. Call Central Virginia Waste Management Authority (recycling hotline) at 804-340-0900.",
+          "sources": [
+            "va_cvwma_dropoff"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Three Chopt district's policy for scrap metal, so it won't guess. Call Central Virginia Waste Management Authority (recycling hotline) at 804-340-0900.",
+          "sources": [
+            "va_cvwma_dropoff"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Central Virginia Waste Management Authority (recycling hotline) at 804-340-0900.",
+          "sources": [
+            "va_cvwma_dropoff"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Three Chopt district's policy for propane tanks, so it won't guess. Call Central Virginia Waste Management Authority (recycling hotline) at 804-340-0900.",
+          "sources": [
+            "va_cvwma_dropoff"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Three Chopt district sends these, so it won't guess. Never put one in the trash or recycling. Call Central Virginia Waste Management Authority (recycling hotline) at 804-340-0900.",
+          "sources": [
+            "va_cvwma_henrico"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Central Virginia Waste Management Authority (recycling hotline) at 804-340-0900.",
+          "sources": [
+            "va_cvwma_dropoff"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "va_cvwma_henrico"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

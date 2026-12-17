@@ -1,0 +1,726 @@
+{
+ "_about": "Craven County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Craven County",
+ "state": "NC",
+ "sources": {
+  "nc_craven_centers": {
+   "title": "Craven County Convenience Centers (hours and locations)",
+   "url": "https://www.cravencountync.gov/236/Convenience-Centers",
+   "date": "undated web page, viewed 2026-12-16"
+  },
+  "nc_craven_rules": {
+   "title": "Craven County Convenience Centers Rules and Regulations (PDF, current)",
+   "url": "https://www.cravencountync.gov/DocumentCenter/View/2150",
+   "date": "PDF created 2026-11-10"
+  },
+  "nc_craven_brochure": {
+   "title": "Craven County Curbside Collection Program--Recycling (brochure, PDF)",
+   "url": "https://www.cravencountync.gov/DocumentCenter/View/3328/Curbside-Collection-Program--Recycling",
+   "date": "PDF created 2020-03 (older brochure)"
+  },
+  "nc_craven_faq": {
+   "title": "Craven County Curbside Recycling FAQ (PDF)",
+   "url": "https://www.cravencountync.gov/DocumentCenter/View/9551/Craven-Recycle-Frequently-Asked-Questions",
+   "date": "PDF created 2019-11 (older FAQ)"
+  },
+  "nc_craven_cartguide": {
+   "title": "What Can I Put in My New Cart (PDF)",
+   "url": "https://www.cravencountync.gov/DocumentCenter/View/9555/What-Can-I-Put-in-My-New-Cart",
+   "date": "PDF created 2019-08 (older cart guide)"
+  },
+  "nc_craven_recycling": {
+   "title": "Craven County Recycling (2026-2027 recycling calendar page)",
+   "url": "https://www.cravencountync.gov/2035/Recycling",
+   "date": "2026-2027 GFL calendar linked; page undated, viewed 2026-12-16"
+  },
+  "nc_craven_landfill": {
+   "title": "Craven County Regional Landfill",
+   "url": "https://www.cravencountync.gov/262/Regional-Landfill",
+   "date": "undated web page, viewed 2026-12-16"
+  },
+  "nc_cep_hhw": {
+   "title": "Coastal Environmental Partnership: Hazardous Waste",
+   "url": "https://cepnc.org/hazardous-waste",
+   "date": "2026 fall schedule posted; page viewed 2026-12-16"
+  },
+  "nc_cep_holiday": {
+   "title": "Coastal Environmental Partnership: Holiday Hours",
+   "url": "https://cepnc.org/alert/holiday-hours-click-here",
+   "date": "undated alert, viewed 2026-12-16"
+  },
+  "nc_cep_faq": {
+   "title": "Coastal Environmental Partnership: FAQs",
+   "url": "https://cepnc.org/faqs",
+   "date": "undated web page"
+  },
+  "nc_cep_locations": {
+   "title": "Coastal Environmental Partnership: Locations & Hours",
+   "url": "https://cepnc.org/locations-hours",
+   "date": "undated web page"
+  },
+  "nc_cep_home": {
+   "title": "Coastal Environmental Partnership home page (lithium-ion ban notice, 2026-12-01)",
+   "url": "https://cepnc.org/",
+   "date": "viewed 2026-12-16"
+  },
+  "nc_deq_batteries": {
+   "title": "NC DEQ: Lithium-Ion Batteries",
+   "url": "https://www.deq.nc.gov/batteries",
+   "date": "viewed 2026-12-16"
+  },
+  "nc_deq_batsafe": {
+   "title": "NC DEQ: Battery Safety in the Home",
+   "url": "https://www.deq.nc.gov/about/divisions/environmental-assistance-and-customer-service/recycling-and-materials-management/recycle-right/special-recyclables/lithium-ion-batteries/battery-safety-home",
+   "date": "undated web page"
+  },
+  "nc_deq_elec_hh": {
+   "title": "NC DEQ: Electronics Recycling Opportunities for Households",
+   "url": "https://www.deq.nc.gov/conservation/recycling/electronics/house-holds",
+   "date": "undated web page"
+  },
+  "nc_dwm_elec": {
+   "title": "NC DEQ Division of Waste Management: Electronics Management Program",
+   "url": "https://www.deq.nc.gov/about/divisions/waste-management/solid-waste-section/special-wastes-and-alternative-handling/electronics-management",
+   "date": "undated web page"
+  },
+  "nc_deq_fluor": {
+   "title": "NC DEQ: Fluorescent Lights and Mercury Thermostats",
+   "url": "https://www.deq.nc.gov/about/divisions/environmental-assistance-and-customer-service/recycling-and-materials-management/recycle-right/special-recyclables/fluorescent-lights-and-mercury-thermostats",
+   "date": "undated web page"
+  },
+  "nc_deq_hhw": {
+   "title": "NC DEQ: Household Hazardous Waste (HHW program map)",
+   "url": "https://www.deq.nc.gov/about/divisions/environmental-assistance-and-customer-service/recycling-and-materials-management/recycle-right/special-recyclables/household-hazardous-waste",
+   "date": "FY2024-25 map data"
+  },
+  "nc_deq_rmm": {
+   "title": "NC DEQ: Recycling and Materials Management",
+   "url": "https://www.deq.nc.gov/about/divisions/environmental-assistance-and-customer-service/recycling-and-materials-management",
+   "date": "viewed 2026-12-16"
+  }
+ },
+ "facilities": {
+  "craven_monettes": {
+   "name": "Monette's Convenience Center",
+   "address": "4001 Old Cherry Point Road, New Bern, NC 28562",
+   "where": "Next to Monette's Grocery, off Old Cherry Point Road.",
+   "phone": "252-636-6659",
+   "sources": [
+    "nc_craven_centers",
+    "nc_craven_rules"
+   ],
+   "regular_hours": {
+    "Tue": [
+     [
+      "07:00",
+      "18:30"
+     ]
+    ],
+    "Thu": [
+     [
+      "07:00",
+      "18:30"
+     ]
+    ],
+    "Sat": [
+     [
+      "07:00",
+      "18:30"
+     ]
+    ],
+    "Sun": [
+     [
+      "13:00",
+      "18:30"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Be unloaded and off the property by 6:20 p.m. so attendants can close.",
+    "Hours are Tuesday, Thursday, Saturday 7:00 a.m. to 6:30 p.m. and Sunday 1:00 p.m. to 6:30 p.m. Closed Monday, Wednesday and Friday.",
+    "The county says holiday closures follow the regional landfill authority's schedule. It lists Thanksgiving, Christmas Eve, Christmas Day, New Year's Day and Easter as traditionally observed. Christmas Eve (Thursday 2026-12-24) is listed as traditionally observed, and the regional authority closes its own sites at noon that day, so call 252-636-6659 before going."
+   ],
+   "closures": [
+    "2026-12-24",
+    "2026-12-25",
+    "2027-01-01",
+    "2027-03-28",
+    "2027-11-25"
+   ],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Craven County households only. No contractors or commercial waste.",
+    "No trailers over 10 feet, no tandem-axle trailers, no box trucks, and no trucks larger than a regular pickup.",
+    "Household garbage needs trash stickers. Recycling, cardboard and the items listed here do not."
+   ],
+   "prep": [
+    "Year-round electronics drop-off: follow the signs to the electronics area at the rear of the site (county rules sheet, 2026).",
+    "No hazardous waste, tires, pallets or lithium-ion batteries."
+   ]
+  },
+  "craven_bridgeton": {
+   "name": "Bridgeton Convenience Center",
+   "address": "605 NC Highway 55 East, New Bern, NC 28560",
+   "where": "On Highway 55 East toward Pamlico County, about a quarter mile past the Food Lion shopping center.",
+   "phone": "252-636-6659",
+   "sources": [
+    "nc_craven_centers",
+    "nc_craven_rules"
+   ],
+   "regular_hours": {
+    "Tue": [
+     [
+      "07:00",
+      "18:30"
+     ]
+    ],
+    "Thu": [
+     [
+      "07:00",
+      "18:30"
+     ]
+    ],
+    "Sat": [
+     [
+      "07:00",
+      "18:30"
+     ]
+    ],
+    "Sun": [
+     [
+      "13:00",
+      "18:30"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Be unloaded and off the property by 6:20 p.m. so attendants can close.",
+    "Hours are Tuesday, Thursday, Saturday 7:00 a.m. to 6:30 p.m. and Sunday 1:00 p.m. to 6:30 p.m. Closed Monday, Wednesday and Friday.",
+    "The county says holiday closures follow the regional landfill authority's schedule. It lists Thanksgiving, Christmas Eve, Christmas Day, New Year's Day and Easter as traditionally observed. Christmas Eve (Thursday 2026-12-24) is listed as traditionally observed, and the regional authority closes its own sites at noon that day, so call 252-636-6659 before going."
+   ],
+   "closures": [
+    "2026-12-24",
+    "2026-12-25",
+    "2027-01-01",
+    "2027-03-28",
+    "2027-11-25"
+   ],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Craven County households only. No contractors or commercial waste.",
+    "No trailers over 10 feet, no tandem-axle trailers, no box trucks, and no trucks larger than a regular pickup.",
+    "Household garbage needs trash stickers. Recycling, cardboard and the items listed here do not."
+   ],
+   "prep": [
+    "No hazardous waste, tires, pallets or lithium-ion batteries.",
+    "Brush and limbs no longer than 6 feet and no wider than 6 inches."
+   ]
+  },
+  "craven_101": {
+   "name": "Highway 101 Convenience Center",
+   "address": "3555 NC Highway 101, Havelock, NC 28532",
+   "where": "About 8 miles up Highway 101 from Havelock, on the left.",
+   "phone": "252-636-6659",
+   "sources": [
+    "nc_craven_centers",
+    "nc_craven_rules"
+   ],
+   "regular_hours": {
+    "Tue": [
+     [
+      "07:00",
+      "18:30"
+     ]
+    ],
+    "Thu": [
+     [
+      "07:00",
+      "18:30"
+     ]
+    ],
+    "Sat": [
+     [
+      "07:00",
+      "18:30"
+     ]
+    ],
+    "Sun": [
+     [
+      "13:00",
+      "18:30"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "The county's brochures show the address as 3405 Hwy 101; its convenience center page says 3555. Check before you go.",
+    "Be unloaded and off the property by 6:20 p.m.",
+    "Closed Monday, Wednesday and Friday. Call 252-636-6659 to confirm holiday hours."
+   ],
+   "closures": [
+    "2026-12-24",
+    "2026-12-25",
+    "2027-01-01",
+    "2027-03-28",
+    "2027-11-25"
+   ],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Craven County households only. No contractors or commercial waste.",
+    "No trailers over 10 feet, no tandem-axle trailers, no box trucks, and no trucks larger than a regular pickup.",
+    "Household garbage needs trash stickers. Recycling, cardboard and the items listed here do not."
+   ],
+   "prep": [
+    "No hazardous waste, tires, pallets or lithium-ion batteries.",
+    "Brush and limbs no longer than 6 feet and no wider than 6 inches."
+   ]
+  },
+  "craven_fort_barnwell": {
+   "name": "Fort Barnwell Convenience Center",
+   "address": "205 Belltown Road, Dover, NC 28526",
+   "where": "Off Highway 55 East at Fort Barnwell, turn right onto Belltown Road.",
+   "phone": "252-636-6659",
+   "sources": [
+    "nc_craven_centers",
+    "nc_craven_rules"
+   ],
+   "regular_hours": {
+    "Tue": [
+     [
+      "07:00",
+      "18:30"
+     ]
+    ],
+    "Thu": [
+     [
+      "07:00",
+      "18:30"
+     ]
+    ],
+    "Sat": [
+     [
+      "07:00",
+      "18:30"
+     ]
+    ],
+    "Sun": [
+     [
+      "13:00",
+      "18:30"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Be unloaded and off the property by 6:20 p.m. so attendants can close.",
+    "Hours are Tuesday, Thursday, Saturday 7:00 a.m. to 6:30 p.m. and Sunday 1:00 p.m. to 6:30 p.m. Closed Monday, Wednesday and Friday.",
+    "The county says holiday closures follow the regional landfill authority's schedule. It lists Thanksgiving, Christmas Eve, Christmas Day, New Year's Day and Easter as traditionally observed. Christmas Eve (Thursday 2026-12-24) is listed as traditionally observed, and the regional authority closes its own sites at noon that day, so call 252-636-6659 before going."
+   ],
+   "closures": [
+    "2026-12-24",
+    "2026-12-25",
+    "2027-01-01",
+    "2027-03-28",
+    "2027-11-25"
+   ],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Craven County households only. No contractors or commercial waste.",
+    "No trailers over 10 feet, no tandem-axle trailers, no box trucks, and no trucks larger than a regular pickup.",
+    "Household garbage needs trash stickers. Recycling, cardboard and the items listed here do not."
+   ],
+   "prep": [
+    "No hazardous waste, tires, pallets or lithium-ion batteries.",
+    "Brush and limbs no longer than 6 feet and no wider than 6 inches."
+   ]
+  },
+  "craven_croatan": {
+   "name": "Croatan Convenience Center",
+   "address": "7240 Highway 70 East, New Bern, NC 28562",
+   "where": "On the Highway 70 East service road, about half a mile past Carolina Pines.",
+   "phone": "252-636-6659",
+   "sources": [
+    "nc_craven_centers",
+    "nc_craven_rules"
+   ],
+   "regular_hours": {
+    "Tue": [
+     [
+      "07:00",
+      "18:30"
+     ]
+    ],
+    "Thu": [
+     [
+      "07:00",
+      "18:30"
+     ]
+    ],
+    "Sat": [
+     [
+      "07:00",
+      "18:30"
+     ]
+    ],
+    "Sun": [
+     [
+      "13:00",
+      "18:30"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Be unloaded and off the property by 6:20 p.m. so attendants can close.",
+    "Hours are Tuesday, Thursday, Saturday 7:00 a.m. to 6:30 p.m. and Sunday 1:00 p.m. to 6:30 p.m. Closed Monday, Wednesday and Friday.",
+    "The county says holiday closures follow the regional landfill authority's schedule. It lists Thanksgiving, Christmas Eve, Christmas Day, New Year's Day and Easter as traditionally observed. Christmas Eve (Thursday 2026-12-24) is listed as traditionally observed, and the regional authority closes its own sites at noon that day, so call 252-636-6659 before going."
+   ],
+   "closures": [
+    "2026-12-24",
+    "2026-12-25",
+    "2027-01-01",
+    "2027-03-28",
+    "2027-11-25"
+   ],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Craven County households only. No contractors or commercial waste.",
+    "No trailers over 10 feet, no tandem-axle trailers, no box trucks, and no trucks larger than a regular pickup.",
+    "Household garbage needs trash stickers. Recycling, cardboard and the items listed here do not."
+   ],
+   "prep": [
+    "No hazardous waste, tires, pallets or lithium-ion batteries.",
+    "Brush and limbs no longer than 6 feet and no wider than 6 inches."
+   ]
+  },
+  "craven_sanders": {
+   "name": "Sanders Lane Convenience Center",
+   "address": "121 Sanders Lane, New Bern, NC 28560",
+   "where": "Off Old Highway 70 near the Clarks exit, about a quarter mile on the right.",
+   "phone": "252-636-6659",
+   "sources": [
+    "nc_craven_centers",
+    "nc_craven_rules"
+   ],
+   "regular_hours": {
+    "Tue": [
+     [
+      "07:00",
+      "18:30"
+     ]
+    ],
+    "Thu": [
+     [
+      "07:00",
+      "18:30"
+     ]
+    ],
+    "Sat": [
+     [
+      "07:00",
+      "18:30"
+     ]
+    ],
+    "Sun": [
+     [
+      "13:00",
+      "18:30"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Be unloaded and off the property by 6:20 p.m. so attendants can close.",
+    "Hours are Tuesday, Thursday, Saturday 7:00 a.m. to 6:30 p.m. and Sunday 1:00 p.m. to 6:30 p.m. Closed Monday, Wednesday and Friday.",
+    "The county says holiday closures follow the regional landfill authority's schedule. It lists Thanksgiving, Christmas Eve, Christmas Day, New Year's Day and Easter as traditionally observed. Christmas Eve (Thursday 2026-12-24) is listed as traditionally observed, and the regional authority closes its own sites at noon that day, so call 252-636-6659 before going."
+   ],
+   "closures": [
+    "2026-12-24",
+    "2026-12-25",
+    "2027-01-01",
+    "2027-03-28",
+    "2027-11-25"
+   ],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Craven County households only. No contractors or commercial waste.",
+    "No trailers over 10 feet, no tandem-axle trailers, no box trucks, and no trucks larger than a regular pickup.",
+    "Household garbage needs trash stickers. Recycling, cardboard and the items listed here do not."
+   ],
+   "prep": [
+    "No hazardous waste, tires, pallets or lithium-ion batteries.",
+    "Brush and limbs no longer than 6 feet and no wider than 6 inches."
+   ]
+  },
+  "craven_vanceboro": {
+   "name": "Vanceboro Convenience Center",
+   "address": "246 Bailey Lane, Vanceboro, NC 28586",
+   "where": "Off Highway 43, next to the water tower.",
+   "phone": "252-636-6659",
+   "sources": [
+    "nc_craven_centers",
+    "nc_craven_rules"
+   ],
+   "regular_hours": {
+    "Tue": [
+     [
+      "07:00",
+      "18:30"
+     ]
+    ],
+    "Thu": [
+     [
+      "07:00",
+      "18:30"
+     ]
+    ],
+    "Sat": [
+     [
+      "07:00",
+      "18:30"
+     ]
+    ],
+    "Sun": [
+     [
+      "13:00",
+      "18:30"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Be unloaded and off the property by 6:20 p.m. so attendants can close.",
+    "Hours are Tuesday, Thursday, Saturday 7:00 a.m. to 6:30 p.m. and Sunday 1:00 p.m. to 6:30 p.m. Closed Monday, Wednesday and Friday.",
+    "The county says holiday closures follow the regional landfill authority's schedule. It lists Thanksgiving, Christmas Eve, Christmas Day, New Year's Day and Easter as traditionally observed. Christmas Eve (Thursday 2026-12-24) is listed as traditionally observed, and the regional authority closes its own sites at noon that day, so call 252-636-6659 before going."
+   ],
+   "closures": [
+    "2026-12-24",
+    "2026-12-25",
+    "2027-01-01",
+    "2027-03-28",
+    "2027-11-25"
+   ],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Craven County households only. No contractors or commercial waste.",
+    "No trailers over 10 feet, no tandem-axle trailers, no box trucks, and no trucks larger than a regular pickup.",
+    "Household garbage needs trash stickers. Recycling, cardboard and the items listed here do not."
+   ],
+   "prep": [
+    "No hazardous waste, tires, pallets or lithium-ion batteries.",
+    "Brush and limbs no longer than 6 feet and no wider than 6 inches."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "facility",
+   "facility": "craven_monettes",
+   "why": "North Carolina bans TVs, computers, monitors, printers and scanners from landfills. Monette's Convenience Center takes computers, TVs, printers and similar items year-round, at the back of the site. The county's rules sheet also says a mobile electronics trailer visits each of the other centers twice a year (Vanceboro Jan/Jul, Highway 101 Feb/Aug, Sanders Lane Mar/Sep, Croatan Apr/Oct, Fort Barnwell May/Nov, Bridgeton Jun/Dec).",
+   "sources": [
+    "nc_craven_rules",
+    "nc_dwm_elec",
+    "nc_deq_elec_hh"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "Craven County says plastic bags and film do not go in the recycling cart. The county's cart guide says to take clean, dry bags back to the grocery store. The county does not list a convenience center that takes them.",
+   "sources": [
+    "nc_craven_cartguide",
+    "nc_craven_faq"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "Craven County says clothing and textiles do not go in the recycling cart. The county does not list a drop-off site for them. Call 252-636-6659 to ask.",
+   "sources": [
+    "nc_craven_cartguide",
+    "nc_craven_faq"
+   ]
+  },
+  "yard_waste": {
+   "route": "facility",
+   "facility": "craven_monettes",
+   "why": "Craven County convenience centers take yard waste. Limbs must be no longer than 6 feet and no more than 6 inches across. Other Craven County convenience centers also take it: Bridgeton, Highway 101, Fort Barnwell, Croatan, Sanders Lane and Vanceboro. The Tuscarora Landfill also lists yard waste.",
+   "sources": [
+    "nc_craven_rules",
+    "nc_craven_centers",
+    "nc_cep_faq"
+   ]
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "Craven County's convenience centers take latex paint only, not lead-based paint, and the county says hazardous waste is not accepted. Oil-based paint, thinners and similar items are taken at the spring and fall household hazardous waste events run by the Coastal Environmental Partnership. No 2027 date is posted yet. Call 252-633-1564.",
+   "sources": [
+    "nc_craven_rules",
+    "nc_cep_hhw"
+   ]
+  },
+  "paint_latex": {
+   "route": "home",
+   "facility": null,
+   "why": "The Coastal Environmental Partnership says dried latex paint in the can can go in your regular trash, and so can empty cans. To dry it, leave the lid off or stir in kitty litter. The county's 2026 rules sheet says unwanted latex paint (no lead-based paint) can be dropped at any convenience center for its paint exchange, but it may be limited in cold weather, so call 252-636-6659 first. An older county brochure says the exchange runs from Easter to the weekend after Thanksgiving.",
+   "sources": [
+    "nc_cep_hhw",
+    "nc_craven_rules",
+    "nc_craven_brochure"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county's 2026 rules sheet says convenience centers accept batteries other than lithium-ion, but it does not name alkaline, and an older brochure only names lead-acid. North Carolina's DEQ says no battery should go in household trash or recycling. Call 252-636-6659 to ask if the center takes alkaline batteries.",
+   "sources": [
+    "nc_deq_batsafe",
+    "nc_craven_rules",
+    "nc_craven_brochure"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "verify",
+   "facility": null,
+   "why": "North Carolina has banned lithium-ion batteries from landfills since 2026-12-01. Craven County's convenience centers do not take them. Use a store drop-off from the Battery Network locator (https://batterynetwork.org/locator/), or the county's spring and fall household hazardous waste event, which lists lithium-ion batteries. No 2027 date is posted yet. Call 252-633-1564.",
+   "sources": [
+    "nc_deq_batteries",
+    "nc_craven_rules",
+    "nc_cep_home"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "facility",
+   "facility": "craven_bridgeton",
+   "why": "Craven County convenience centers take car and other lead-acid batteries for free. Craven residents can use any of the seven. The Coastal Environmental Partnership also says used batteries are collected at all Craven County convenience sites.",
+   "sources": [
+    "nc_craven_brochure",
+    "nc_cep_hhw"
+   ]
+  },
+  "motor_oil": {
+   "route": "facility",
+   "facility": "craven_bridgeton",
+   "why": "Craven County convenience centers take used motor oil from residents for free. Used oil filters and antifreeze in a disposable container are also listed. Every Craven County convenience center takes it: Bridgeton, Highway 101, Fort Barnwell, Croatan, Monette's, Sanders Lane and Vanceboro.",
+   "sources": [
+    "nc_craven_rules",
+    "nc_craven_brochure",
+    "nc_cep_hhw"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "Craven County does not take hazardous waste at its convenience centers. Chemicals, pesticides, fertilizers and cleaners go to the spring and fall household hazardous waste events run by the Coastal Environmental Partnership. The last event posted was 2026-09-26 and no 2027 date is posted yet. Call 252-633-1564.",
+   "sources": [
+    "nc_craven_rules",
+    "nc_cep_hhw"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "Craven County's older cart guide says aerosol cans stay out of the curbside recycling cart. The county does not say where empty cans go. Call 252-636-6659.",
+   "sources": [
+    "nc_craven_cartguide"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "Craven County does not take hazardous waste at convenience centers, and aerosol cans stay out of the recycling cart. Ask the Coastal Environmental Partnership (252-633-1564) whether its spring or fall household hazardous waste event takes spray paint.",
+   "sources": [
+    "nc_craven_rules",
+    "nc_craven_cartguide",
+    "nc_cep_hhw"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "Craven County does not take hazardous waste at convenience centers, and aerosol cans stay out of the recycling cart. Ask the Coastal Environmental Partnership (252-633-1564) whether its spring or fall household hazardous waste event takes them.",
+   "sources": [
+    "nc_craven_rules",
+    "nc_craven_cartguide",
+    "nc_cep_hhw"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "home",
+   "facility": null,
+   "why": "Craven County's curbside recycling cart takes flattened cardboard and paper, collected every four weeks. Extra boxes and mixed paper can go to any convenience center. The older cart guide says no shredded paper.",
+   "sources": [
+    "nc_craven_faq",
+    "nc_craven_cartguide",
+    "nc_craven_recycling"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "No 2027 event dates posted",
+   "detail": "The Coastal Environmental Partnership lists only the 2026 fall household hazardous waste events (Craven: 2026-09-26 at Craven Community College). Spring and fall events are typical, but no 2027 dates are posted.",
+   "source": "nc_cep_hhw"
+  },
+  {
+   "topic": "Lithium-ion battery landfill ban",
+   "detail": "Lithium-ion batteries became banned from NC landfills on 2026-12-01. Craven convenience centers do not accept them.",
+   "source": "nc_deq_batteries"
+  },
+  {
+   "topic": "Annual fee and residents only",
+   "detail": "The county charges $60 a year on the property tax bill for solid waste and recycling. The convenience centers are for Craven County residences only, with no contractors.",
+   "source": "nc_craven_brochure"
+  },
+  {
+   "topic": "Holiday hours",
+   "detail": "The Coastal Environmental Partnership says its own sites close at noon on Christmas Eve and are closed on Christmas Day and New Year's Day. The county rules sheet says convenience centers traditionally observe Thanksgiving, Christmas Eve, Christmas Day, New Year's Day and Easter and follow that authority's schedule. Exact center hours on those days are not posted, so call 252-636-6659.",
+   "source": "nc_cep_holiday"
+  },
+  {
+   "topic": "Paint exchange is seasonal",
+   "detail": "The 2026 rules sheet says paint exchange availability may be limited in cold weather and to call ahead. An older (2020) brochure says it runs Easter to the weekend after Thanksgiving. Call before bringing paint in winter.",
+   "source": "nc_craven_brochure"
+  },
+  {
+   "topic": "Address differs between county documents",
+   "detail": "The Highway 101 center is 3555 NC Hwy 101 on the county page and 3405 in the older brochure. The 2019 FAQ lists other addresses for Sanders Lane and Vanceboro and a Hickman Hill site; the current convenience center page was used.",
+   "source": "nc_craven_centers"
+  },
+  {
+   "topic": "Landfill",
+   "detail": "Tuscarora Landfill (7400 Old US 70, New Bern) is open Mon to Sat 7:30 a.m. to 4:30 p.m. (last scale-in 4:20 p.m.) and takes household waste and yard waste. Fees may apply; the CEP posts a 2026-2027 rate sheet. It is not listed as a recycling drop-off, so it is not planned as a facility.",
+   "source": "nc_craven_landfill"
+  },
+  {
+   "topic": "No statewide paint program",
+   "detail": "No state paint stewardship drop-off program was found on the NC DEQ pages checked.",
+   "source": "nc_deq_rmm"
+  },
+  {
+   "topic": "Mercury bulbs",
+   "detail": "NC DEQ strongly encourages households to recycle fluorescent bulbs; the law checked bans them only from unlined landfills. The county does not list where to take them.",
+   "source": "nc_deq_fluor"
+  },
+  {
+   "topic": "Older county brochures",
+   "detail": "The county's curbside brochure (2020), FAQ (2019), cart guide (2019) and mobile electronics brochure (2015-era text) are old. Hours, items and the electronics trailer schedule here come from the 2026 rules sheet and county convenience center page.",
+   "source": "nc_craven_rules"
+  }
+ ],
+ "contact": {
+  "name": "Craven County Solid Waste Department",
+  "phone": "252-636-6659",
+  "url": "https://www.cravencountync.gov/234/Solid-Waste-Recycling"
+ },
+ "directory": {
+  "title": "NC DEQ Recycling Directories and Maps",
+  "url": "https://www.deq.nc.gov/about/divisions/environmental-assistance-and-customer-service/recycling-and-materials-management/recycling-directories-and-maps",
+  "agency": "NC DEQ Division of Environmental Assistance and Customer Service"
+ },
+ "unverified": "The county's older web pages and brochures conflict on some addresses. No municipal pages and no county Easter or Thanksgiving closure list were checked; convenience center hours come from the county page and the 2026 rules sheet. Exact Christmas Eve hours are unconfirmed. Alkaline battery, aerosol, textile and plastic bag drop-off in Craven County were not found on any official page.",
+ "layer_only": true
+}

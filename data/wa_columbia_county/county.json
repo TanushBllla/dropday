@@ -1,0 +1,277 @@
+{
+ "_about": "Columbia County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Columbia County",
+ "state": "WA",
+ "sources": {
+  "wa_col_sw": {
+   "title": "Columbia County WA - Solid Waste & Recycling",
+   "url": "https://www.columbiaco.com/232/Solid-Waste-Recycling",
+   "date": "undated web page (current in Dec 2026)"
+  },
+  "wa_col_pw": {
+   "title": "Columbia County WA - Public Works",
+   "url": "https://www.columbiaco.com/17/Public-Works",
+   "date": "undated web page"
+  },
+  "wa_col_fee": {
+   "title": "Columbia County 2025 Solid Waste Fee Schedule",
+   "url": "https://www.columbiaco.com/DocumentCenter/View/8318/2025-Fee-Schedule",
+   "date": "effective March 1, 2025"
+  },
+  "wa_ecy_hhw": {
+   "title": "Ecology: Find a household hazardous waste site",
+   "url": "https://ecology.wa.gov/waste-toxics/community-waste-toxics/household-hazardous-waste-mrw/find-a-household-hazardous-waste-site",
+   "date": "undated web page"
+  },
+  "wa_ecy_guide": {
+   "title": "Ecology: Hazardous recycling and disposal guide",
+   "url": "https://ecology.wa.gov/waste-toxics/community-waste-toxics/at-home/recycling-and-disposal-guide",
+   "date": "undated web page"
+  },
+  "wa_ecy_ecycle": {
+   "title": "Ecology: Electronics: E-Cycle Washington",
+   "url": "https://ecology.wa.gov/waste-toxics/reducing-recycling-waste/our-recycling-programs/electronics-e-cycle",
+   "date": "undated web page (Nov 2026 counter)"
+  },
+  "wa_ecy_paint": {
+   "title": "Ecology: Paint stewardship, PaintCare Washington",
+   "url": "https://ecology.wa.gov/waste-toxics/reducing-recycling-waste/our-recycling-programs/paint-stewardship",
+   "date": "undated web page (2025 or later)"
+  },
+  "wa_ecy_battery": {
+   "title": "Ecology: Battery stewardship",
+   "url": "https://ecology.wa.gov/waste-toxics/reducing-recycling-waste/our-recycling-programs/battery-stewardship",
+   "date": "undated web page"
+  }
+ },
+ "facilities": {
+  "wa_col_transfer": {
+   "name": "Columbia County Transfer Station",
+   "address": "500 S. Cottonwood St., Dayton, WA 99328",
+   "where": "Dayton, Columbia County",
+   "phone": "(509) 382-2534 (Public Works); Ecology also lists 509-382-3995",
+   "sources": [
+    "wa_col_sw",
+    "wa_col_fee",
+    "wa_ecy_hhw"
+   ],
+   "regular_hours": {
+    "Tue": [
+     [
+      "11:00",
+      "16:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "11:00",
+      "16:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Winter (first week of November through March 31): Tuesday and Saturday, 11 am to 4 pm.",
+    "Summer (first week of April through October 31): Tuesday, Thursday and Saturday, 11 am to 4 pm. The regular_hours here list only the days open all year.",
+    "Closed on holidays. The county does not list the holiday dates.",
+    "The county says the station sometimes reaches capacity for a recyclable and stops taking it. Call Public Works first.",
+    "Glass and cardboard drop-off is listed as available 24/7 on the fee schedule."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": false,
+   "eligibility": [
+    "The county pages do not say who may use the station. Ecology lists it for household hazardous waste and says it does not take business waste."
+   ],
+   "prep": [
+    "Fees apply to garbage, tires, appliances and green waste. See the 2025 fee schedule.",
+    "Green waste should be no larger around than a soda can and in manageable lengths."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "facility",
+   "facility": "wa_col_transfer",
+   "why": "The county says to recycle TVs, monitors and computers for free with E-Cycle Washington at the transfer station, working or not. Ecology says E-Cycle covers TVs, computers, laptops, monitors, tablets and e-readers. Call 1-800-RECYCLE for other sites.",
+   "sources": [
+    "wa_col_sw",
+    "wa_col_fee",
+    "wa_ecy_ecycle"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "Neither the county nor Ecology says where to take plastic bags. Call Public Works at (509) 382-2534 or 1-800-RECYCLE.",
+   "sources": [
+    "wa_col_sw",
+    "wa_ecy_guide"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "Neither the county nor Ecology lists textiles. Call Public Works at (509) 382-2534 or 1-800-RECYCLE.",
+   "sources": [
+    "wa_col_sw",
+    "wa_ecy_guide"
+   ]
+  },
+  "yard_waste": {
+   "route": "facility",
+   "facility": "wa_col_transfer",
+   "why": "The fee schedule lists green waste and branches 3 inches or less across. The county says green waste should be no larger around than a soda can. A fee applies.",
+   "sources": [
+    "wa_col_sw",
+    "wa_col_fee"
+   ]
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county lists paint but does not say which kinds. Ecology sends paint to PaintCare drop-off sites (locator: https://www.paintcare.org/drop-off-sites/). Call (509) 382-2534 to ask if oil-based paint is taken.",
+   "sources": [
+    "wa_col_sw",
+    "wa_col_fee",
+    "wa_ecy_paint"
+   ]
+  },
+  "paint_latex": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county lists paint but does not say which kinds. Ecology sends paint to PaintCare drop-off sites (locator: https://www.paintcare.org/drop-off-sites/). Call (509) 382-2534 first. Ecology says never put hazardous materials in the trash and gives no dried-paint rule.",
+   "sources": [
+    "wa_col_sw",
+    "wa_ecy_paint",
+    "wa_ecy_guide"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "facility",
+   "facility": "wa_col_transfer",
+   "why": "The county fee schedule lists household batteries as accepted at the station, but marks them 'not recyclable'. Ecology says take batteries to a Battery Network site or a household hazardous waste site, and never put hazardous materials in the trash. Call (509) 382-2534 to confirm.",
+   "sources": [
+    "wa_col_fee",
+    "wa_ecy_guide",
+    "wa_ecy_hhw"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county fee schedule lists household batteries as not recyclable there. Ecology says to find a Battery Network drop-off site at https://batterynetwork.org/locator/ or call 1-800-RECYCLE. Call (509) 382-2534 to ask about lithium and button batteries.",
+   "sources": [
+    "wa_col_fee",
+    "wa_ecy_battery",
+    "wa_ecy_guide"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "facility",
+   "facility": "wa_col_transfer",
+   "why": "The county fee schedule says the station accepts car batteries, and they are recycled.",
+   "sources": [
+    "wa_col_fee"
+   ]
+  },
+  "motor_oil": {
+   "route": "facility",
+   "facility": "wa_col_transfer",
+   "why": "The county says the station accepts oil and antifreeze. The fee schedule says household quantities, about one oil change. Large barrels are not accepted.",
+   "sources": [
+    "wa_col_sw",
+    "wa_col_fee"
+   ]
+  },
+  "household_chemicals": {
+   "route": "facility",
+   "facility": "wa_col_transfer",
+   "why": "Ecology lists the Columbia County Transfer Station for household hazardous waste, not business waste. The fee schedule says household quantities of chemicals are accepted.",
+   "sources": [
+    "wa_ecy_hhw",
+    "wa_col_fee"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "Neither the county nor Ecology says how to handle empty aerosol cans. Call Public Works at (509) 382-2534.",
+   "sources": [
+    "wa_col_sw",
+    "wa_ecy_guide"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county page does not list spray paint. PaintCare does not take aerosol cans. Call (509) 382-2534 to ask if the station takes it as household hazardous waste.",
+   "sources": [
+    "wa_col_sw",
+    "wa_ecy_paint"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county page does not list aerosol products. Call (509) 382-2534 to ask if the station takes them as household hazardous waste. Ecology says never put hazardous materials in the trash.",
+   "sources": [
+    "wa_col_sw",
+    "wa_ecy_hhw",
+    "wa_ecy_guide"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "facility",
+   "facility": "wa_col_transfer",
+   "why": "The county says the station accepts cardboard, and the fee schedule says cardboard drop-off is available 24/7. Mixed paper is no longer accepted. The pages do not mention curbside service.",
+   "sources": [
+    "wa_col_sw",
+    "wa_col_fee"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "Hours differ by season",
+   "detail": "Winter hours (to March 31) are Tuesday and Saturday only, 11 am to 4 pm. Thursday is added April through October. Closed on holidays.",
+   "source": "wa_col_sw"
+  },
+  {
+   "topic": "Fee schedule is a spreadsheet",
+   "detail": "The 2025 fee schedule's 'We Accept' list is not clearly tied to a heading. It mixes items accepted and recycling drop-offs. Dollar amounts were not read. Confirm by phone.",
+   "source": "wa_col_fee"
+  },
+  {
+   "topic": "Capacity limits",
+   "detail": "The station may stop taking a recyclable for an undetermined time. Call (509) 382-2534 first.",
+   "source": "wa_col_sw"
+  },
+  {
+   "topic": "Battery law",
+   "detail": "Washington's statewide battery program starts collection July 1, 2027. Until then use Battery Network or household hazardous waste sites.",
+   "source": "wa_ecy_battery"
+  },
+  {
+   "topic": "No event dates",
+   "detail": "No one-day collection events were found for Columbia County.",
+   "source": "wa_col_sw"
+  },
+  {
+   "topic": "Electronics trash ban",
+   "detail": "Ecology's E-Cycle page says electronics should be kept out of the landfill but does not state a legal trash ban, so none is claimed here.",
+   "source": "wa_ecy_ecycle"
+  }
+ ],
+ "contact": {
+  "name": "Columbia County Public Works (Ecology recycling line: 1-800-RECYCLE)",
+  "phone": "(509) 382-2534",
+  "url": "https://www.columbiaco.com/232/Solid-Waste-Recycling"
+ },
+ "directory": {
+  "title": "1-800-RECYCLE recycling services lookup",
+  "url": "https://1800recycle.wa.gov/",
+  "agency": "Washington Department of Ecology"
+ },
+ "unverified": "Eligibility (any county resident) not stated by the county. Holiday closure dates, fees, and exactly which paints, batteries and chemicals the station takes are unconfirmed. Fee schedule .xlsx read only as text strings. Lead-acid and household batteries come only from that list. No WA statewide mercury thermostat page was read. Aerosols, textiles, plastic bags not covered by any source read.",
+ "layer_only": true
+}

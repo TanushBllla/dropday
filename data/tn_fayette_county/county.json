@@ -1,0 +1,302 @@
+{
+ "_about": "Fayette County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Fayette County",
+ "state": "TN",
+ "sources": {
+  "tn_fayette_landfill_rates": {
+   "title": "Fayette County Solid Waste: Landfill Rates and Hours (effective 7/1/2026)",
+   "url": "https://fayettetn.us/wp-content/uploads/2026/08/Landfill-Rates-Hours-1Jul2026.pdf",
+   "date": "Effective 2026-07-01"
+  },
+  "tn_fayette_oakland": {
+   "title": "Oakland, TN Recycling Center hours",
+   "url": "https://fayettetn.us/wp-content/uploads/2026/08/OAKLAND-TN-RECYCLING-HOURS.pdf",
+   "date": "undated PDF (posted 2026-08 per file path)"
+  },
+  "tn_fayette_locations": {
+   "title": "Fayette County Solid Waste Department: Collection Locations",
+   "url": "https://fayettetn.us/departments/solid-waste-department/collection-locations/",
+   "date": "undated web page (links 2026 PDFs)"
+  },
+  "tn_fayette_swdept": {
+   "title": "Fayette County Solid Waste Department",
+   "url": "https://fayettetn.us/?p=3231",
+   "date": "undated web page"
+  },
+  "tn_tdec_hhw": {
+   "title": "TDEC Household Hazardous Waste Program (HHW)",
+   "url": "https://www.tn.gov/environment/program-areas/solid-waste/materials-management/hhw-program.html",
+   "date": "Page last updated 2026-12-15"
+  }
+ },
+ "facilities": {
+  "somerville": {
+   "name": "Fayette County Solid Waste: Landfill and Recycling (Somerville)",
+   "address": "11675 Hwy 76 South, Somerville, TN 38068",
+   "where": "County landfill with a recycling drop-off",
+   "phone": "901-465-5230",
+   "sources": [
+    "tn_fayette_landfill_rates",
+    "tn_fayette_locations",
+    "tn_fayette_swdept"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "07:00",
+      "16:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "07:00",
+      "16:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "07:00",
+      "16:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "07:00",
+      "16:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "07:00",
+      "16:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:00",
+      "15:30"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Open Mon-Fri 7:00 AM-4:00 PM and Sat 8:00 AM-3:30 PM; closed Sunday.",
+    "Free: cardboard, batteries. Charged: oil, electronics. Not accepted: liquids and hazardous waste (the sheet adds: we do accept paint).",
+    "Household garbage $1 per bag; over 8 bags is weighed. Cards accepted, 3.5% added. The rate sheet does not list electronics or oil prices."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": false,
+   "eligibility": [
+    "The county pages do not say who may use the site. Call 901-465-5230 if unsure."
+   ],
+   "prep": [
+    "Break down cardboard.",
+    "Call ahead for the charge for electronics or oil."
+   ]
+  },
+  "oakland": {
+   "name": "Oakland Recycling Center",
+   "address": "200 Industrial Park Drive, Oakland, TN 38060",
+   "where": "Recycling drop-off only",
+   "phone": "901-465-5230",
+   "sources": [
+    "tn_fayette_oakland",
+    "tn_fayette_locations"
+   ],
+   "regular_hours": {
+    "Tue": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Open Tue, Thu, Sat 8:00 AM-5:00 PM.",
+    "Takes only broken-down cardboard."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": false,
+   "eligibility": [
+    "The county pages do not say who may use the site."
+   ],
+   "prep": [
+    "Break down cardboard."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "facility",
+   "facility": "somerville",
+   "why": "The county landfill site in Somerville takes electronics for a charge. The rate sheet does not say the price or which items, so call 901-465-5230 first.",
+   "sources": [
+    "tn_fayette_landfill_rates"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages do not mention plastic bags. Call Fayette County Solid Waste at 901-465-5230.",
+   "sources": [
+    "tn_fayette_landfill_rates"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages do not mention clothing or textiles. Call Fayette County Solid Waste at 901-465-5230.",
+   "sources": [
+    "tn_fayette_landfill_rates"
+   ]
+  },
+  "yard_waste": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages do not mention yard waste. Call Fayette County Solid Waste at 901-465-5230.",
+   "sources": [
+    "tn_fayette_landfill_rates"
+   ]
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county rate sheet says it does accept paint but also says it does not take liquids or hazardous waste, and it does not say if oil-based paint counts. Call 901-465-5230 before you go.",
+   "sources": [
+    "tn_fayette_landfill_rates"
+   ]
+  },
+  "paint_latex": {
+   "route": "facility",
+   "facility": "somerville",
+   "why": "The county rate sheet says it does accept paint at the Somerville landfill site. It does not say which kinds. Call 901-465-5230 to confirm. TDEC says its mobile collections do not take paint.",
+   "sources": [
+    "tn_fayette_landfill_rates",
+    "tn_tdec_hhw"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "facility",
+   "facility": "somerville",
+   "why": "The county rate sheet says batteries are accepted at no charge at the Somerville site. It does not name battery types. The state page on alkaline batteries could not be read.",
+   "sources": [
+    "tn_fayette_landfill_rates"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county accepts batteries free at Somerville but does not say if rechargeable, lithium or button batteries count. Call 901-465-5230. Do not put lithium batteries in the trash.",
+   "sources": [
+    "tn_fayette_landfill_rates"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county accepts batteries free at Somerville but does not say if car (lead-acid) batteries count. Call 901-465-5230.",
+   "sources": [
+    "tn_fayette_landfill_rates"
+   ]
+  },
+  "motor_oil": {
+   "route": "facility",
+   "facility": "somerville",
+   "why": "The county landfill site in Somerville takes oil for a charge. The sheet does not give the price. Call 901-465-5230.",
+   "sources": [
+    "tn_fayette_landfill_rates"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county site does not take liquids or hazardous waste. TDEC runs free spring and fall mobile household hazardous waste collections, but its page does not list Fayette County and no date is confirmed. Call TDEC at 615-532-0079 or the county at 901-465-5230.",
+   "sources": [
+    "tn_fayette_landfill_rates",
+    "tn_tdec_hhw"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages do not mention aerosol cans. Call Fayette County Solid Waste at 901-465-5230.",
+   "sources": [
+    "tn_fayette_landfill_rates"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county site does not take hazardous waste, and no county page mentions aerosols. TDEC mobile collections take aerosols, but no Fayette date is confirmed. Call 901-465-5230.",
+   "sources": [
+    "tn_fayette_landfill_rates",
+    "tn_tdec_hhw"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county site does not take hazardous waste, and no county page mentions aerosols. TDEC mobile collections take aerosols, but no Fayette date is confirmed. Call 901-465-5230.",
+   "sources": [
+    "tn_fayette_landfill_rates",
+    "tn_tdec_hhw"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "facility",
+   "facility": "somerville",
+   "why": "Cardboard (broken down) is accepted free at the Somerville site Mon-Sat. The Oakland Recycling Center also takes it on Tue, Thu and Sat. The pages do not mention paper or curbside pickup.",
+   "sources": [
+    "tn_fayette_landfill_rates",
+    "tn_fayette_oakland"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "No 2027 event dates",
+   "detail": "TDEC's page does not list Fayette County for its 2026 mobile household hazardous waste collections; spring 2027 schedule is posted by February. Contact TDEC HHW at 615-532-0079.",
+   "source": "tn_tdec_hhw"
+  },
+  {
+   "topic": "Fees",
+   "detail": "Electronics and oil carry a charge at Somerville; amounts are not posted. Rates are dated 7/1/2026.",
+   "source": "tn_fayette_landfill_rates"
+  },
+  {
+   "topic": "Only 2 sites",
+   "detail": "Fayette County lists one landfill/recycling site and one recycling center. No convenience centers were found on the county pages.",
+   "source": "tn_fayette_locations"
+  },
+  {
+   "topic": "Aluminum cans and metal",
+   "detail": "The 2026 rate sheet no longer lists aluminum cans or metal, and the Oakland sheet takes cardboard only.",
+   "source": "tn_fayette_landfill_rates"
+  }
+ ],
+ "contact": {
+  "name": "Fayette County Solid Waste Department",
+  "phone": "901-465-5230",
+  "url": "https://fayettetn.us/departments/solid-waste-department/"
+ },
+ "directory": {
+  "title": "TDEC Materials Management: household batteries, oil, paint and electronics, and household hazardous waste",
+  "url": "https://www.tn.gov/environment/program-areas/solid-waste/materials-management.html",
+  "agency": "Tennessee Dept. of Environment and Conservation"
+ },
+ "unverified": "State law on electronics, batteries, paint and mercury was not read (only the TDEC HHW page). Eligibility, holiday closures, and accepted battery/paint types at the county site are not stated.",
+ "layer_only": true
+}

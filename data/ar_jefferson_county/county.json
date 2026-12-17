@@ -1,0 +1,240 @@
+{
+ "_about": "Jefferson County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Jefferson County",
+ "state": "AR",
+ "sources": {
+  "ar_deq_hhw": {
+   "title": "Household Hazardous Waste Collection Centers (Arkansas DEQ)",
+   "url": "https://www.adeq.state.ar.us/poa/recycling/hazwaste.aspx",
+   "date": "undated web page (fetched 2026-12-16)"
+  },
+  "ar_deq_ewaste_info": {
+   "title": "Electronics Recycling (Arkansas DEQ)",
+   "url": "https://www.adeq.state.ar.us/poa/recycling/electronics.aspx",
+   "date": "undated web page (fetched 2026-12-16)"
+  },
+  "ar_deq_ewaste": {
+   "title": "E-waste Collection Centers (Arkansas DEQ) (lists Jefferson only as a county search option; no site details in page text)",
+   "url": "https://www.adeq.state.ar.us/poa/recycling/ewaste.aspx",
+   "date": "undated web page (fetched 2026-12-16)"
+  },
+  "ar_deq_rswmd": {
+   "title": "Regional Solid Waste Management Districts (Arkansas DEQ)",
+   "url": "https://www.adeq.state.ar.us/sw/programs/rswmd.aspx?D_District=Southeast%20Arkansas%20RSWMD",
+   "date": "undated web page (fetched 2026-12-16)"
+  },
+  "ar_sea_recycling": {
+   "title": "Recycling (Southeast Arkansas Regional Solid Waste Management District)",
+   "url": "https://www.southeastarkansas.org/recycling",
+   "date": "undated web page (fetched 2026-12-16)"
+  },
+  "ar_sea_tires": {
+   "title": "Waste Tire Recycling (Southeast Arkansas RSWMD)",
+   "url": "https://www.southeastarkansas.org/waste-tire-recycling",
+   "date": "undated web page (fetched 2026-12-16)"
+  }
+ },
+ "facilities": {
+  "ar_jefferson_recycling_center": {
+   "name": "Jefferson County Recycling Center (Pine Bluff Drive Thru Recycling Facility)",
+   "address": "1800 E. Harding Ave, Pine Bluff, AR (ZIP not printed on the official pages)",
+   "where": "Drive-thru recycling and household hazardous waste center, Pine Bluff.",
+   "phone": "870-850-0235",
+   "sources": [
+    "ar_deq_hhw",
+    "ar_sea_recycling"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "08:00",
+      "15:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "08:00",
+      "15:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "08:00",
+      "15:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "08:00",
+      "15:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "08:00",
+      "15:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "The district lists Mon-Fri 8am-4pm. DEQ lists Mon-Fri 7:30am-3pm, and 9am-2pm on the first Saturday of the month (not every week, so not used). The pages disagree, so only the hours both agree on (Mon-Fri 8am-3pm) are used. Call to confirm.",
+    "DEQ prints the street as 1800 B East Harding; the district prints 1800 E. Harding Ave. No ZIP code is printed on either page.",
+    "Neither page says whether there is a lunch break."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": false,
+   "eligibility": [
+    "Neither official page says who may use this site. It is run for Jefferson County; call to confirm before you go."
+   ],
+   "prep": [
+    "Household hazardous waste: DEQ says to bring items in original, clearly labeled containers.",
+    "Neither page lists what household hazardous waste this site takes. Call first."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "facility",
+   "facility": "ar_jefferson_recycling_center",
+   "why": "The district says the Pine Bluff drive-thru recycling facility takes e-waste. Arkansas has not put its landfill ban on e-waste in place yet, but the state encourages recycling. The page does not say who may use the site, so call 870-850-0235 first.",
+   "sources": [
+    "ar_sea_recycling",
+    "ar_deq_ewaste_info"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "No official page says whether bags are taken. The district lists plastic at the Pine Bluff facility but does not name bags. Call the Jefferson County Recycling Center at 870-850-0235 to ask what they take.",
+   "sources": [
+    "ar_sea_recycling"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "No official Arkansas or Jefferson County page found on textiles. Call the Jefferson County Recycling Center at 870-850-0235 to ask what they take.",
+   "sources": []
+  },
+  "yard_waste": {
+   "route": "verify",
+   "facility": null,
+   "why": "No official county page found on yard waste. Check with your city or the Jefferson County Road Department at 870-534-7020.",
+   "sources": []
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "DEQ says household hazardous waste centers accept paint and solvents, and Jefferson County Recycling Center is listed. Items are not listed for this site. Call the Jefferson County Recycling Center at 870-850-0235 to ask what they take.",
+   "sources": [
+    "ar_deq_hhw"
+   ]
+  },
+  "paint_latex": {
+   "route": "verify",
+   "facility": null,
+   "why": "DEQ says household hazardous waste centers take paint, and Jefferson County Recycling Center is listed. The state page does not say whether dried latex paint can go in the trash. Call the Jefferson County Recycling Center at 870-850-0235 to ask what they take.",
+   "sources": [
+    "ar_deq_hhw"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "verify",
+   "facility": null,
+   "why": "DEQ says household hazardous waste centers take household batteries, but the Jefferson County site's accepted list is not posted. Call the Jefferson County Recycling Center at 870-850-0235 to ask what they take.",
+   "sources": [
+    "ar_deq_hhw"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "verify",
+   "facility": null,
+   "why": "DEQ says centers take household batteries, but the Jefferson County site's accepted list is not posted. Call the Jefferson County Recycling Center at 870-850-0235 to ask what they take.",
+   "sources": [
+    "ar_deq_hhw"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "verify",
+   "facility": null,
+   "why": "DEQ says centers take auto batteries, but the Jefferson County site's accepted list is not posted. Call the Jefferson County Recycling Center at 870-850-0235 to ask what they take.",
+   "sources": [
+    "ar_deq_hhw"
+   ]
+  },
+  "motor_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "DEQ says household hazardous waste centers take used oil, but the Jefferson County site's accepted list is not posted. Call the Jefferson County Recycling Center at 870-850-0235 to ask what they take.",
+   "sources": [
+    "ar_deq_hhw"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "DEQ lists Jefferson County Recycling Center as a household hazardous waste collection center for cleaners, herbicides and pesticides. DEQ says to check with the center for what it takes. Call the Jefferson County Recycling Center at 870-850-0235 to ask what they take.",
+   "sources": [
+    "ar_deq_hhw"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "No official page found on empty aerosol cans. Call the Jefferson County Recycling Center at 870-850-0235 to ask what they take.",
+   "sources": []
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "DEQ says centers take paint and solvents, but no page names spray paint cans at this site. Call the Jefferson County Recycling Center at 870-850-0235 to ask what they take.",
+   "sources": [
+    "ar_deq_hhw"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "No official page found on other aerosol cans. Call the Jefferson County Recycling Center at 870-850-0235 to ask what they take.",
+   "sources": []
+  },
+  "cardboard_paper": {
+   "route": "facility",
+   "facility": "ar_jefferson_recycling_center",
+   "why": "The district says the Pine Bluff drive-thru recycling facility collects paper and cardboard. No state page was found on curbside paper rules. The page does not say who may use the site, so call 870-850-0235 first.",
+   "sources": [
+    "ar_sea_recycling"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "Hours conflict",
+   "detail": "DEQ and the district list different hours for the Jefferson County Recycling Center. Call 870-850-0235 first.",
+   "source": "ar_deq_hhw"
+  },
+  {
+   "topic": "Not checked",
+   "detail": "The Jefferson County government site refused access (403) and no holiday closure dates were found. Statewide paint, battery and thermostat programs were not checked.",
+   "source": "ar_sea_recycling"
+  },
+  {
+   "topic": "Waste tires",
+   "detail": "Tires are not in OneTrip's item list. The district lists the Jefferson County Tire Facility (6700 Gravel Pit Road, White Hall, 870-541-5363, M-F 7:00-3:30) and the County Road Department (3304 West 7th, Pine Bluff, 870-534-7020).",
+   "source": "ar_sea_tires"
+  }
+ ],
+ "contact": {
+  "name": "Southeast Arkansas Regional Solid Waste Management District",
+  "phone": "870-536-1971",
+  "url": "https://www.southeastarkansas.org/solid-waste-management"
+ },
+ "directory": {
+  "title": "Regional Solid Waste Management Districts",
+  "url": "https://www.adeq.state.ar.us/sw/programs/rswmd.aspx",
+  "agency": "Arkansas Division of Environmental Quality"
+ },
+ "unverified": "Jefferson County is in the Southeast Arkansas RSWMD per DEQ. The county's own site (403) and statewide paint/battery/thermostat programs were not checked. Item-by-item acceptance at the Pine Bluff center is unconfirmed except electronics, paper and cardboard. Web search was unavailable. Checker 2026-12-16: re-fetched all six sources; values matched. No newer official page found. ZIP removed because no source prints it.",
+ "layer_only": true
+}

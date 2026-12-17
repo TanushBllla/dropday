@@ -1,0 +1,548 @@
+{
+  "region": "Fork district, Warren County, VA",
+  "town": {
+    "name": "Fork district",
+    "county": "Warren County, VA",
+    "geoid": "5118793599",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.warrencountyva.gov/447/Solid-Waste, call Warren County Solid Waste (Jamie Lentz, Solid Waste Manager) at 540-636-0794.",
+  "sources": {
+    "warren_solid_waste": {
+      "title": "Warren County VA - Solid Waste",
+      "url": "https://www.warrencountyva.gov/447/Solid-Waste",
+      "last_checked": "2026-12-15"
+    },
+    "warren_bentonville": {
+      "title": "Warren County Transfer Station - Bentonville Convenience Site",
+      "url": "https://www.warrencountyva.gov/460/Warren-County-Transfer-Station-Bentonvil",
+      "last_checked": "2026-12-15"
+    },
+    "warren_convenience": {
+      "title": "Warren County VA - Citizen Convenience Sites",
+      "url": "https://www.warrencountyva.gov/450/Citizen-Convenience-Sites",
+      "last_checked": "2026-12-15"
+    },
+    "warren_cleanup": {
+      "title": "Warren County VA - Annual Clean-Up Events",
+      "url": "https://www.warrencountyva.gov/449/Annual-Clean-Up-Events",
+      "last_checked": "2026-12-15"
+    },
+    "warren_alert": {
+      "title": "Warren County Alert: Transfer Station Closing Early 12/16/2026",
+      "url": "https://www.warrencountyva.gov/AlertCenter.aspx?AID=Transfer-Station-Closing-Early-12162026--48",
+      "last_checked": "2026-12-15"
+    },
+    "fork_district_items_1": {
+      "title": "Fork district: Recycling information",
+      "url": "https://www.deq.virginia.gov/",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No 2027 event dates",
+      "detail": "The annual household hazardous waste day is held each fall, and no date is posted.",
+      "source": "warren_cleanup"
+    },
+    {
+      "topic": "Decal required",
+      "detail": "Every site needs a valid county, Front Royal or waste decal. Others need a permission letter.",
+      "source": "warren_convenience"
+    },
+    {
+      "topic": "State pages blocked",
+      "detail": "Virginia DEQ pages returned 403 Access Denied, so state law, PaintCare-style programs and state e-waste policies were not checked.",
+      "source": "warren_solid_waste"
+    },
+    {
+      "topic": "Item chart not read",
+      "detail": "The county's per-site accepted items chart is an image and was not read; items come from the page text.",
+      "source": "warren_solid_waste"
+    },
+    {
+      "topic": "Phone numbers differ",
+      "detail": "Pages list 540-636-1543, 540-635-1543, 540-244-2312 and scale house 540-635-7722; 540-636-1543 is the admin office.",
+      "source": "warren_convenience"
+    },
+    {
+      "topic": "HHW flyer old",
+      "detail": "The linked household hazardous waste flyer on the county page is dated 2024 (an older 2023 poster is also linked); no 2026 event is posted.",
+      "source": "warren_cleanup"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Warren County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "warren_solid_waste"
+    }
+  ],
+  "facilities": {
+    "warren_bentonville": {
+      "name": "Bentonville Convenience Site / Warren County Transfer Station",
+      "address": "232 Shangri-La Road, Bentonville, VA 22610",
+      "where": "9.2 miles south of South Street on Route 613, then Route 730.",
+      "regular_hours": {
+        "Mon": [
+          [
+            "07:00",
+            "19:00"
+          ]
+        ],
+        "Tue": [
+          [
+            "07:00",
+            "19:00"
+          ]
+        ],
+        "Thu": [
+          [
+            "07:00",
+            "19:00"
+          ]
+        ],
+        "Fri": [
+          [
+            "07:00",
+            "19:00"
+          ]
+        ],
+        "Sat": [
+          [
+            "07:00",
+            "19:00"
+          ]
+        ],
+        "Sun": [
+          [
+            "12:00",
+            "19:00"
+          ]
+        ]
+      },
+      "phone": "540-635-1543",
+      "sources": [
+        "warren_bentonville",
+        "warren_solid_waste"
+      ],
+      "schedule_notes": [
+        "Household trash hours: Mon, Tue, Thu-Sat 7 am-7 pm, Sun noon-7 pm, closed Wed.",
+        "Construction debris and large loads only Mon, Tue, Thu-Sat 7 am-3 pm (arrive by 2:30 pm), not Sunday.",
+        "Closing at 11 am on 2026-12-16 for an employee event; loads must be in and out by 11 am.",
+        "The Bentonville page does not list holiday closures; the convenience sites page says only Thanksgiving and Christmas close the county sites. Call 540-635-1543 to confirm."
+      ],
+      "closures": [
+        "2026-12-25",
+        "2027-11-25",
+        "2027-12-25"
+      ],
+      "closures_checked": false,
+      "eligibility_known": true,
+      "eligibility": [
+        "Needs a valid Warren County, Town of Front Royal, or county waste decal displayed on the vehicle. Front Royal residents may show a vehicle registration.",
+        "Out-of-area decals need a permission letter from the Solid Waste Department (540-636-1543).",
+        "Household waste only; no businesses, contractors or non-residents."
+      ],
+      "prep": [
+        "Tell the attendant when you drop off batteries, paint, waste oil, antifreeze or computer equipment.",
+        "Paint, oil or antifreeze: up to 6 gallons per day, containers of 1 gallon or less; more may be taken for a fee."
+      ]
+    },
+    "warren_cooley": {
+      "name": "Route 522/340 (Cooley) Convenience Site",
+      "address": "10037 Winchester Road, Front Royal, VA 22630",
+      "where": "0.3 mile south of I-66 and Route 522/340, at the VDOT Park and Ride.",
+      "regular_hours": {
+        "Mon": [
+          [
+            "07:00",
+            "19:00"
+          ]
+        ],
+        "Tue": [
+          [
+            "07:00",
+            "19:00"
+          ]
+        ],
+        "Thu": [
+          [
+            "07:00",
+            "19:00"
+          ]
+        ],
+        "Fri": [
+          [
+            "07:00",
+            "19:00"
+          ]
+        ],
+        "Sat": [
+          [
+            "07:00",
+            "19:00"
+          ]
+        ],
+        "Sun": [
+          [
+            "12:00",
+            "19:00"
+          ]
+        ]
+      },
+      "phone": "540-636-1543",
+      "sources": [
+        "warren_convenience"
+      ],
+      "schedule_notes": [
+        "Recycling containers on site: metal and aluminum cans, glass, cardboard, plastics #1-#7 (no foam), paper, batteries, small waste oil, CFL bulbs, scrap metal.",
+        "Closed Wednesdays. Only Thanksgiving Day and Christmas Day closures are listed."
+      ],
+      "closures": [
+        "2026-12-25",
+        "2027-11-25",
+        "2027-12-25"
+      ],
+      "closures_checked": true,
+      "eligibility_known": true,
+      "eligibility": [
+        "Needs a valid Warren County, Town of Front Royal, or county waste decal displayed on the vehicle. Front Royal residents may show a vehicle registration.",
+        "Out-of-area decals need a permission letter from the Solid Waste Department (540-636-1543).",
+        "Household waste only; no businesses, contractors or non-residents."
+      ],
+      "prep": [
+        "Cover and secure your load."
+      ]
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "facility",
+        "facility": "warren_bentonville",
+        "why": "Bentonville lists computer equipment as accepted at no charge; tell the attendant. The county says convenience sites do not take computers. TVs are not named on the county page, so call 540-636-1543 first for TVs. The state DEQ page could not be read, so state electronics law is not confirmed here.",
+        "sources": [
+          "warren_bentonville",
+          "warren_convenience"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "facility",
+        "facility": "warren_bentonville",
+        "why": "Bentonville lists computer equipment as accepted at no charge; tell the attendant. The county says convenience sites do not take computers. TVs are not named on the county page, so call 540-636-1543 first for TVs. The state DEQ page could not be read, so state electronics law is not confirmed here.",
+        "sources": [
+          "warren_bentonville",
+          "warren_convenience"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The county page does not mention plastic bags. Plastics #1-#7 are accepted at recycling sites, but bags are not named. Ask the Solid Waste office at 540-636-1543. Call Warren County Solid Waste (Jamie Lentz, Solid Waste Manager) at 540-636-0794.",
+        "sources": [
+          "warren_convenience"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "facility",
+          "facility": "warren_bentonville",
+          "why": "Bentonville takes paint at no charge, up to 6 gallons a day, in containers of 1 gallon or less. Tell the attendant.",
+          "sources": [
+            "warren_bentonville",
+            "warren_solid_waste"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "facility",
+          "facility": "warren_bentonville",
+          "why": "Dried-out latex paint cans may go in regular household trash. Liquid paint goes to Bentonville, up to 6 gallons a day in 1-gallon or smaller containers.",
+          "sources": [
+            "warren_solid_waste",
+            "warren_bentonville"
+          ]
+        },
+        "Not sure": {
+          "type": "facility",
+          "facility": "warren_bentonville",
+          "why": "Bentonville takes paint at no charge, up to 6 gallons a day, in containers of 1 gallon or less. Tell the attendant.",
+          "sources": [
+            "warren_bentonville",
+            "warren_solid_waste"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "facility",
+          "facility": "warren_cooley",
+          "why": "Batteries are listed for recycling at Cooley, Rockledge, Linden and Bentonville. The county page does not say which battery types. Check with the attendant.",
+          "sources": [
+            "warren_convenience",
+            "warren_bentonville"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "facility",
+          "facility": "warren_cooley",
+          "why": "Batteries are listed for recycling at Cooley, Rockledge, Linden and Bentonville. The county page does not say which types, so ask the attendant about lithium and button cells.",
+          "sources": [
+            "warren_convenience",
+            "warren_bentonville"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "facility",
+          "facility": "warren_bentonville",
+          "why": "Bentonville lists batteries as accepted at no charge; tell the attendant. Car batteries are not named separately.",
+          "sources": [
+            "warren_bentonville"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. Batteries are listed for recycling at Cooley, Rockledge, Linden and Bentonville. The county page does not say which battery types. Check with the attendant. Batteries are listed for recycling at Cooley, Rockledge, Linden and Bentonville. The county page does not say which types, so ask the attendant about lithium and button cells. Bentonville lists batteries as accepted at no charge; tell the attendant. Car batteries are not named separately. Call Warren County Solid Waste (Jamie Lentz, Solid Waste Manager) at 540-636-0794.",
+          "sources": [
+            "warren_convenience",
+            "warren_bentonville"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "facility",
+        "facility": "warren_cooley",
+        "why": "The county takes waste oil in gallon containers or less at Cooley, Rockledge, Linden and Bentonville. Limit is 6 gallons a day of paint, oil or antifreeze.",
+        "sources": [
+          "warren_convenience",
+          "warren_solid_waste"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "Warren County holds one household hazardous waste day each fall for cleaners, pesticides, herbicides and acids. No date is posted yet. Call 540-636-1543. Hazardous waste and pesticides are not accepted at the regular sites. Call Warren County Solid Waste (Jamie Lentz, Solid Waste Manager) at 540-636-0794.",
+        "sources": [
+          "warren_cleanup",
+          "warren_solid_waste",
+          "warren_bentonville"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The county page does not list clothing or textiles. Ask the Solid Waste office at 540-636-1543. Call Warren County Solid Waste (Jamie Lentz, Solid Waste Manager) at 540-636-0794.",
+        "sources": [
+          "warren_solid_waste"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "facility",
+        "facility": "warren_bentonville",
+        "why": "Bentonville takes residential grass, leaves and brush free. Stumps and logs over 10 inches cost $79 per ton.",
+        "sources": [
+          "warren_bentonville"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "warren_convenience"
+        ],
+        "why": "OneTrip couldn't confirm Fork district's curbside pickup for paper and cardboard. Call Warren County Solid Waste (Jamie Lentz, Solid Waste Manager) at 540-636-0794."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The county page does not say how to dispose of empty aerosol cans. Metal cans are recycled at the convenience sites, so ask the attendant. Call Warren County Solid Waste (Jamie Lentz, Solid Waste Manager) at 540-636-0794.",
+          "sources": [
+            "warren_convenience"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "Not-empty spray paint is not listed. Hazardous materials are not accepted at regular sites; use the annual household hazardous waste day or call 540-636-1543. Call Warren County Solid Waste (Jamie Lentz, Solid Waste Manager) at 540-636-0794.",
+          "sources": [
+            "warren_cleanup"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "Not-empty aerosol cans are not listed. Use the annual household hazardous waste day or call 540-636-1543. Call Warren County Solid Waste (Jamie Lentz, Solid Waste Manager) at 540-636-0794.",
+          "sources": [
+            "warren_cleanup"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. Not-empty spray paint is not listed. Hazardous materials are not accepted at regular sites; use the annual household hazardous waste day or call 540-636-1543. Not-empty aerosol cans are not listed. Use the annual household hazardous waste day or call 540-636-1543. Call Warren County Solid Waste (Jamie Lentz, Solid Waste Manager) at 540-636-0794.",
+          "sources": [
+            "warren_cleanup"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Fork district's policy for bottles and cans, so it won't guess. Call Warren County Solid Waste (Jamie Lentz, Solid Waste Manager) at 540-636-0794.",
+        "sources": [
+          "fork_district_items_1"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Fork district's policy for fluorescent tubes, so it won't guess. Call Warren County Solid Waste (Jamie Lentz, Solid Waste Manager) at 540-636-0794.",
+          "sources": [
+            "fork_district_items_1"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Fork district's policy for CFLs, so it won't guess. Call Warren County Solid Waste (Jamie Lentz, Solid Waste Manager) at 540-636-0794.",
+          "sources": [
+            "fork_district_items_1"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Fork district's policy for LED and older-style bulbs, so it won't guess. Call Warren County Solid Waste (Jamie Lentz, Solid Waste Manager) at 540-636-0794.",
+          "sources": [
+            "fork_district_items_1"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Warren County Solid Waste (Jamie Lentz, Solid Waste Manager) at 540-636-0794.",
+          "sources": [
+            "fork_district_items_1"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Fork district's policy for car tires, so it won't guess. Call Warren County Solid Waste (Jamie Lentz, Solid Waste Manager) at 540-636-0794.",
+        "sources": [
+          "fork_district_items_1"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Fork district's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Warren County Solid Waste (Jamie Lentz, Solid Waste Manager) at 540-636-0794.",
+          "sources": [
+            "fork_district_items_1"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Fork district's policy for large appliances, so it won't guess. Call Warren County Solid Waste (Jamie Lentz, Solid Waste Manager) at 540-636-0794.",
+          "sources": [
+            "fork_district_items_1"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Fork district's policy for scrap metal, so it won't guess. Call Warren County Solid Waste (Jamie Lentz, Solid Waste Manager) at 540-636-0794.",
+          "sources": [
+            "fork_district_items_1"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Warren County Solid Waste (Jamie Lentz, Solid Waste Manager) at 540-636-0794.",
+          "sources": [
+            "fork_district_items_1"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Fork district's policy for propane tanks, so it won't guess. Call Warren County Solid Waste (Jamie Lentz, Solid Waste Manager) at 540-636-0794.",
+          "sources": [
+            "fork_district_items_1"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Fork district sends these, so it won't guess. Never put one in the trash or recycling. Call Warren County Solid Waste (Jamie Lentz, Solid Waste Manager) at 540-636-0794.",
+          "sources": [
+            "warren_solid_waste"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Warren County Solid Waste (Jamie Lentz, Solid Waste Manager) at 540-636-0794.",
+          "sources": [
+            "fork_district_items_1"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "warren_solid_waste"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

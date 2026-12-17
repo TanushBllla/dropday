@@ -1,0 +1,415 @@
+{
+  "region": "Coalville area, Summit County, UT",
+  "town": {
+    "name": "Coalville area",
+    "county": "Summit County, UT",
+    "geoid": "4904390430",
+    "area": true
+  },
+  "fallback_contact": "Check https://deq.utah.gov/dwmrc/getting-rid-of-hhhw, call Utah DEQ Division of Waste Management and Radiation Control at (801) 536-0248.",
+  "sources": {
+    "ut_deq_hhw": {
+      "title": "Household Hazardous Waste - Utah DEQ",
+      "url": "https://deq.utah.gov/public-interest/household-hazardous-waste",
+      "last_checked": "2026-12-15"
+    },
+    "ut_deq_getting_rid": {
+      "title": "Getting Rid of Household Hazardous Waste - Utah DEQ",
+      "url": "https://deq.utah.gov/dwmrc/getting-rid-of-hhhw",
+      "last_checked": "2026-12-15"
+    },
+    "ut_deq_recycle_right": {
+      "title": "Curb Your Enthusiasm: How to Recycle Right in Utah - Utah DEQ",
+      "url": "https://deq.utah.gov/dwmrc/recycle-right",
+      "last_checked": "2026-12-15"
+    },
+    "ut_deq_used_oil": {
+      "title": "Used Oil Recycling Program - Utah DEQ",
+      "url": "https://deq.utah.gov/dwmrc/used-oil",
+      "last_checked": "2026-12-15"
+    },
+    "ut_deq_recycling_resources": {
+      "title": "Recycling resources, Utah DEQ",
+      "url": "https://deq.utah.gov/dwmrc/recycling-resources",
+      "last_checked": "2026-12-15"
+    },
+    "ut_deq_ewaste_takeback": {
+      "title": "E-waste take-back programs - Utah DEQ",
+      "url": "https://deq.utah.gov/dwmrc/electronic-waste-take-back-programs",
+      "last_checked": "2026-12-15"
+    },
+    "ut_deq_recycling_program": {
+      "title": "Recycling, Waste Reduction and Reuse Program - Utah DEQ",
+      "url": "https://deq.utah.gov/waste-management-and-radiation-control/recycling-waste-reduction-reuse-program",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No statewide facility",
+      "detail": "Utah has no household hazardous waste site open to every resident. DEQ's HHW page gives Salt Lake County (385) 315-6195 and Weber and Morgan Counties (801) 399-8169. Other counties: local health department.",
+      "source": "ut_deq_hhw"
+    },
+    {
+      "topic": "Salt Lake County center",
+      "detail": "A Salt Lake County HHW center in Sandy is for Salt Lake County residents only. Hours were not confirmed from an official page we read, so it is not listed.",
+      "source": "ut_deq_hhw"
+    },
+    {
+      "topic": "Old page",
+      "detail": "The DEQ recycling page is dated 2018-07-09.",
+      "source": "ut_deq_recycle_right"
+    },
+    {
+      "topic": "No PaintCare",
+      "detail": "The DEQ pages we read do not mention PaintCare or a statewide paint program.",
+      "source": "ut_deq_hhw"
+    },
+    {
+      "topic": "No event dates",
+      "detail": "DEQ's recycling resources page says 'No known events' for community collection events.",
+      "source": "ut_deq_recycling_resources"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Utah's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "ut_deq_hhw"
+    }
+  ],
+  "facilities": {},
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "Utah DEQ says electronics do not go in curbside recycling. Take them to a hazardous waste facility, county recycling center or community collection, or a retail drop-off. DEQ lists manufacturer take-back programs at deq.utah.gov/dwmrc/electronic-waste-take-back-programs and a facility map at recycle.utah.gov. The pages we read do not say whether electronics are banned from the trash. Call first. Call Utah DEQ Division of Waste Management and Radiation Control at (801) 536-0248.",
+        "sources": [
+          "ut_deq_recycle_right",
+          "ut_deq_recycling_resources",
+          "ut_deq_ewaste_takeback"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "Utah DEQ says electronics do not go in curbside recycling. Take them to a hazardous waste facility, county recycling center or community collection, or a retail drop-off. DEQ lists manufacturer take-back programs at deq.utah.gov/dwmrc/electronic-waste-take-back-programs and a facility map at recycle.utah.gov. The pages we read do not say whether electronics are banned from the trash. Call first. Call Utah DEQ Division of Waste Management and Radiation Control at (801) 536-0248.",
+        "sources": [
+          "ut_deq_recycle_right",
+          "ut_deq_recycling_resources",
+          "ut_deq_ewaste_takeback"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "Utah DEQ says keep plastic bags out of curbside bins. Return them to grocery store collection containers. Call Utah DEQ Division of Waste Management and Radiation Control at (801) 536-0248.",
+        "sources": [
+          "ut_deq_recycle_right"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "DEQ lists paint as household hazardous waste and says programs are run by counties. Utah has no single statewide household hazardous waste site. DEQ lists county programs for Cache, Weber, Davis, Salt Lake, Utah, Summit and Tooele. Its HHW page gives Salt Lake County (385) 315-6195 and Weber and Morgan Counties (801) 399-8169. In other counties, call your local health department. You can also filter the DEQ map (recycle.utah.gov) for HHW collection centers. Call first. Call Utah DEQ Division of Waste Management and Radiation Control at (801) 536-0248.",
+          "sources": [
+            "ut_deq_getting_rid",
+            "ut_deq_hhw",
+            "ut_deq_recycling_resources"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "DEQ gives no paint disposal steps. It lists paint as household hazardous waste, handled by counties. The DEQ pages we read do not mention PaintCare or say latex paint may go in the trash. Utah has no single statewide household hazardous waste site. DEQ lists county programs for Cache, Weber, Davis, Salt Lake, Utah, Summit and Tooele. Its HHW page gives Salt Lake County (385) 315-6195 and Weber and Morgan Counties (801) 399-8169. In other counties, call your local health department. You can also filter the DEQ map (recycle.utah.gov) for HHW collection centers. Call first. Call Utah DEQ Division of Waste Management and Radiation Control at (801) 536-0248.",
+          "sources": [
+            "ut_deq_getting_rid",
+            "ut_deq_hhw",
+            "ut_deq_recycling_resources"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. DEQ lists paint as household hazardous waste and says programs are run by counties. Utah has no single statewide household hazardous waste site. DEQ lists county programs for Cache, Weber, Davis, Salt Lake, Utah, Summit and Tooele. Its HHW page gives Salt Lake County (385) 315-6195 and Weber and Morgan Counties (801) 399-8169. In other counties, call your local health department. You can also filter the DEQ map (recycle.utah.gov) for HHW collection centers. Call first. DEQ gives no paint disposal steps. It lists paint as household hazardous waste, handled by counties. The DEQ pages we read do not mention PaintCare or say latex paint may go in the trash. Utah has no single statewide household hazardous waste site. DEQ lists county programs for Cache, Weber, Davis, Salt Lake, Utah, Summit and Tooele. Its HHW page gives Salt Lake County (385) 315-6195 and Weber and Morgan Counties (801) 399-8169. In other counties, call your local health department. You can also filter the DEQ map (recycle.utah.gov) for HHW collection centers. Call first. Call Utah DEQ Division of Waste Management and Radiation Control at (801) 536-0248.",
+          "sources": [
+            "ut_deq_getting_rid",
+            "ut_deq_hhw",
+            "ut_deq_recycling_resources"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "The Utah DEQ pages we read do not say whether alkaline batteries may go in the trash. DEQ says batteries do not go in curbside recycling and lists batteries as household hazardous waste. Check with your county or local trash provider. Call Utah DEQ Division of Waste Management and Radiation Control at (801) 536-0248.",
+          "sources": [
+            "ut_deq_recycle_right",
+            "ut_deq_recycling_program"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "DEQ says batteries do not go in curbside recycling. Take them to a hazardous waste facility, county recycling center, community collection or retail drop-off. DEQ's lithium battery locator is locator.batterynetwork.org. Call first. Call Utah DEQ Division of Waste Management and Radiation Control at (801) 536-0248.",
+          "sources": [
+            "ut_deq_recycle_right",
+            "ut_deq_recycling_resources"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "DEQ's HHW page says to return car batteries to the dealer. Call the shop first. Call Utah DEQ Division of Waste Management and Radiation Control at (801) 536-0248.",
+          "sources": [
+            "ut_deq_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. The Utah DEQ pages we read do not say whether alkaline batteries may go in the trash. DEQ says batteries do not go in curbside recycling and lists batteries as household hazardous waste. Check with your county or local trash provider. DEQ says batteries do not go in curbside recycling. Take them to a hazardous waste facility, county recycling center, community collection or retail drop-off. DEQ's lithium battery locator is locator.batterynetwork.org. Call first. DEQ's HHW page says to return car batteries to the dealer. Call the shop first. Call Utah DEQ Division of Waste Management and Radiation Control at (801) 536-0248.",
+          "sources": [
+            "ut_deq_recycle_right",
+            "ut_deq_recycling_program",
+            "ut_deq_recycling_resources",
+            "ut_deq_hhw"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "Utah's used oil program lets do-it-yourself oil changers drop off up to 5 gallons per visit for free. The DEQ page sends DIYers to collection center types A, B and C. Find them on the map at usedoil.utah.gov. Call first. Used oil program: (385) 499-0172. Call Utah DEQ Division of Waste Management and Radiation Control at (801) 536-0248.",
+        "sources": [
+          "ut_deq_used_oil",
+          "ut_deq_recycling_resources"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "Utah has no single statewide household hazardous waste site. DEQ lists county programs for Cache, Weber, Davis, Salt Lake, Utah, Summit and Tooele. Its HHW page gives Salt Lake County (385) 315-6195 and Weber and Morgan Counties (801) 399-8169. In other counties, call your local health department. You can also filter the DEQ map (recycle.utah.gov) for HHW collection centers. Call first. DEQ HHW questions: (801) 536-0248. Call Utah DEQ Division of Waste Management and Radiation Control at (801) 536-0248.",
+        "sources": [
+          "ut_deq_getting_rid",
+          "ut_deq_hhw",
+          "ut_deq_recycling_resources"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The Utah DEQ pages we read do not give a drop-off rule for textiles. DEQ suggests donating or selling good clothing. Ask your city or county recycling office. Call Utah DEQ Division of Waste Management and Radiation Control at (801) 536-0248.",
+        "sources": [
+          "ut_deq_recycling_program"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "The Utah DEQ pages we read do not cover yard waste. Ask your city or county solid waste office. Call Utah DEQ Division of Waste Management and Radiation Control at (801) 536-0248.",
+        "sources": [
+          "ut_deq_hhw"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "ut_deq_recycle_right",
+          "ut_deq_recycling_resources"
+        ],
+        "why": "OneTrip couldn't confirm Coalville area's curbside pickup for paper and cardboard. Call Utah DEQ Division of Waste Management and Radiation Control at (801) 536-0248."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The Utah DEQ pages we read do not say whether empty aerosol cans are accepted. Ask your local curbside recycling provider. Call Utah DEQ Division of Waste Management and Radiation Control at (801) 536-0248.",
+          "sources": [
+            "ut_deq_hhw"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "The DEQ pages we read do not mention aerosols. Cans with contents left are generally treated as household hazardous waste, so ask your county. Utah has no single statewide household hazardous waste site. DEQ lists county programs for Cache, Weber, Davis, Salt Lake, Utah, Summit and Tooele. Its HHW page gives Salt Lake County (385) 315-6195 and Weber and Morgan Counties (801) 399-8169. In other counties, call your local health department. You can also filter the DEQ map (recycle.utah.gov) for HHW collection centers. Call first. Call Utah DEQ Division of Waste Management and Radiation Control at (801) 536-0248.",
+          "sources": [
+            "ut_deq_getting_rid",
+            "ut_deq_hhw",
+            "ut_deq_recycling_resources"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "The DEQ pages we read do not mention aerosols. Cans with contents left are generally treated as household hazardous waste, so ask your county. Utah has no single statewide household hazardous waste site. DEQ lists county programs for Cache, Weber, Davis, Salt Lake, Utah, Summit and Tooele. Its HHW page gives Salt Lake County (385) 315-6195 and Weber and Morgan Counties (801) 399-8169. In other counties, call your local health department. You can also filter the DEQ map (recycle.utah.gov) for HHW collection centers. Call first. Call Utah DEQ Division of Waste Management and Radiation Control at (801) 536-0248.",
+          "sources": [
+            "ut_deq_getting_rid",
+            "ut_deq_hhw",
+            "ut_deq_recycling_resources"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. The DEQ pages we read do not mention aerosols. Cans with contents left are generally treated as household hazardous waste, so ask your county. Utah has no single statewide household hazardous waste site. DEQ lists county programs for Cache, Weber, Davis, Salt Lake, Utah, Summit and Tooele. Its HHW page gives Salt Lake County (385) 315-6195 and Weber and Morgan Counties (801) 399-8169. In other counties, call your local health department. You can also filter the DEQ map (recycle.utah.gov) for HHW collection centers. Call first. Call Utah DEQ Division of Waste Management and Radiation Control at (801) 536-0248.",
+          "sources": [
+            "ut_deq_getting_rid",
+            "ut_deq_hhw",
+            "ut_deq_recycling_resources"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Coalville area's policy for bottles and cans, so it won't guess. Call Utah DEQ Division of Waste Management and Radiation Control at (801) 536-0248.",
+        "sources": [
+          "ut_deq_recycling_resources"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Coalville area's policy for fluorescent tubes, so it won't guess. Call Utah DEQ Division of Waste Management and Radiation Control at (801) 536-0248.",
+          "sources": [
+            "ut_deq_recycling_resources"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Coalville area's policy for CFLs, so it won't guess. Call Utah DEQ Division of Waste Management and Radiation Control at (801) 536-0248.",
+          "sources": [
+            "ut_deq_recycling_resources"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Coalville area's policy for LED and older-style bulbs, so it won't guess. Call Utah DEQ Division of Waste Management and Radiation Control at (801) 536-0248.",
+          "sources": [
+            "ut_deq_recycling_resources"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Utah DEQ Division of Waste Management and Radiation Control at (801) 536-0248.",
+          "sources": [
+            "ut_deq_recycling_resources"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Coalville area's policy for car tires, so it won't guess. Call Utah DEQ Division of Waste Management and Radiation Control at (801) 536-0248.",
+        "sources": [
+          "ut_deq_recycling_resources"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Coalville area's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Utah DEQ Division of Waste Management and Radiation Control at (801) 536-0248.",
+          "sources": [
+            "ut_deq_recycling_resources"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Coalville area's policy for large appliances, so it won't guess. Call Utah DEQ Division of Waste Management and Radiation Control at (801) 536-0248.",
+          "sources": [
+            "ut_deq_recycling_resources"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Coalville area's policy for scrap metal, so it won't guess. Call Utah DEQ Division of Waste Management and Radiation Control at (801) 536-0248.",
+          "sources": [
+            "ut_deq_recycling_resources"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Utah DEQ Division of Waste Management and Radiation Control at (801) 536-0248.",
+          "sources": [
+            "ut_deq_recycling_resources"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Coalville area's policy for propane tanks, so it won't guess. Call Utah DEQ Division of Waste Management and Radiation Control at (801) 536-0248.",
+          "sources": [
+            "ut_deq_recycling_resources"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Coalville area sends these, so it won't guess. Never put one in the trash or recycling. Call Utah DEQ Division of Waste Management and Radiation Control at (801) 536-0248.",
+          "sources": [
+            "ut_deq_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Utah DEQ Division of Waste Management and Radiation Control at (801) 536-0248.",
+          "sources": [
+            "ut_deq_recycling_resources"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "ut_deq_hhw"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

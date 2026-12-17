@@ -1,0 +1,450 @@
+{
+  "region": "Windham Springs area, Tuscaloosa County, AL",
+  "town": {
+    "name": "Windham Springs area",
+    "county": "Tuscaloosa County, AL",
+    "geoid": "0112593483",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.tuscaloosa.com/recycle, call City of Tuscaloosa Environmental Services at 205-248-4900.",
+  "sources": {
+    "al_tusc_recycle": {
+      "title": "Recycling (City of Tuscaloosa Environmental Services: curbside, drop-off trailers, electronics)",
+      "url": "https://www.tuscaloosa.com/recycle",
+      "last_checked": "2026-12-15"
+    },
+    "al_tusc_garbage": {
+      "title": "Garbage, Trash & Recycling (City of Tuscaloosa)",
+      "url": "https://www.tuscaloosa.com/garbage-trash",
+      "last_checked": "2026-12-15"
+    },
+    "al_tusc_holidays": {
+      "title": "Holiday Schedule (City of Tuscaloosa)",
+      "url": "https://www.tuscaloosa.com/holidayschedule",
+      "last_checked": "2026-12-15"
+    },
+    "al_adem_recycling": {
+      "title": "Recycling Program (ADEM)",
+      "url": "https://adem.alabama.gov/waste/recycling-program",
+      "last_checked": "2026-12-15"
+    },
+    "al_tusc_county_sw": {
+      "title": "Solid Waste Department (Tuscaloosa County Commission)",
+      "url": "https://www.tuscco.com/public-works/solid-waste-department/",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "County pages checked",
+      "detail": "The Tuscaloosa County Commission Solid Waste page lists curbside garbage through Waste Management (205-464-8216), bulk and brush pickup, and clean-ups. It lists no convenience center, hazardous waste or electronics drop-off.",
+      "source": "al_tusc_county_sw"
+    },
+    {
+      "topic": "City program open to the county",
+      "detail": "The City of Tuscaloosa runs free recycling drop-off trailers at 14 spots across Tuscaloosa County (some take glass) and electronics drop-off for all West Alabama residents. Curbside recycling and trash pickup are for city residents only. The trailers have no posted hours.",
+      "source": "al_tusc_recycle"
+    },
+    {
+      "topic": "No household hazardous waste program found",
+      "detail": "No county or state hazardous waste drop-off or event dates were found for Tuscaloosa County. Web search was unavailable, so this may be a gap.",
+      "source": "al_adem_recycling"
+    },
+    {
+      "topic": "Holiday closures",
+      "detail": "The City lists no garbage, trash or recycling pickup and City offices closed Dec 24 and 25, 2026. The Curry electronics drop-off is not named on that list, so call 205-248-4900 before going on those days. 2027 dates are not checked.",
+      "source": "al_tusc_holidays"
+    },
+    {
+      "topic": "Conflicting hours",
+      "detail": "Electronics drop-off is 8 a.m. to 4 p.m. on one City page and the office is open 8 a.m. to 5 p.m. on another.",
+      "source": "al_tusc_recycle"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Tuscaloosa County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "al_tusc_recycle"
+    }
+  ],
+  "facilities": {
+    "al_tusc_curry": {
+      "name": "Richard A. Curry Environmental Complex (City of Tuscaloosa Environmental Services)",
+      "address": "3440 Reese Phifer Ave., Tuscaloosa, AL 35401",
+      "where": "Park in the designated parking space. A crew member meets you and takes the electronics from your vehicle.",
+      "regular_hours": {
+        "Mon": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "Tue": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "Wed": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "Thu": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "Fri": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ]
+      },
+      "phone": "205-248-4900",
+      "sources": [
+        "al_tusc_recycle",
+        "al_tusc_garbage"
+      ],
+      "schedule_notes": [
+        "The recycling page says electronics drop-off is weekdays 8 a.m. to 4 p.m. The garbage page lists office hours Monday to Friday 8 a.m. to 5 p.m. Hours here use the shorter window.",
+        "The recycling page also prints the address as 3311 Reese Phifer Ave. for the drop-off trailer. The electronics and office address is 3440 Reese Phifer Ave.",
+        "For large amounts of electronics, call 205-248-4900 to schedule a drop-off appointment."
+      ],
+      "closures": [
+        "2026-12-24",
+        "2026-12-25"
+      ],
+      "closures_checked": false,
+      "eligibility_known": true,
+      "eligibility": [
+        "The City says it encourages all West Alabama residents and organizations to recycle electronics here. No charge."
+      ],
+      "prep": [
+        "Accepted: desktops, laptops, LCD and CRT monitors, flat-screen TVs, printers, scanners, cell phones, tablets, cables, power strips, rechargeable batteries, microwaves.",
+        "Not accepted: projector-style TVs, non-rechargeable batteries, light bulbs, smoke detectors, hazardous chemicals, VHS and cassette tapes.",
+        "The City is not responsible for data left on devices."
+      ]
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "facility",
+        "facility": "al_tusc_curry",
+        "why": "The City of Tuscaloosa takes computers, laptops, monitors and flat-screen TVs for free at the Curry Environmental Complex on weekdays, and invites all West Alabama residents. It does not take projector-style TVs. For large loads, call 205-248-4900 to make an appointment. I found no Alabama state page on electronics in the trash.",
+        "sources": [
+          "al_tusc_recycle",
+          "al_tusc_garbage"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "facility",
+        "facility": "al_tusc_curry",
+        "why": "The City of Tuscaloosa takes computers, laptops, monitors and flat-screen TVs for free at the Curry Environmental Complex on weekdays, and invites all West Alabama residents. It does not take projector-style TVs. For large loads, call 205-248-4900 to make an appointment. I found no Alabama state page on electronics in the trash.",
+        "sources": [
+          "al_tusc_recycle",
+          "al_tusc_garbage"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The City's recycling lists say plastic film such as grocery and bread bags is not accepted at curbside or drop-off recycling. I found no official page saying where to take them. Put them in the trash or ask a store. Call City of Tuscaloosa Environmental Services at 205-248-4900.",
+        "sources": [
+          "al_tusc_recycle"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "I found no official Tuscaloosa County or Alabama page that says where to take oil-based paint. The City says paint is hazardous waste and not allowed in city trash pickup. Call 205-248-4900 before you go. Call City of Tuscaloosa Environmental Services at 205-248-4900.",
+          "sources": [
+            "al_tusc_garbage"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "I found no official page on latex paint. The City says paint is hazardous waste and not allowed in city trash pickup. Call 205-248-4900 to ask what to do. Call City of Tuscaloosa Environmental Services at 205-248-4900.",
+          "sources": [
+            "al_tusc_garbage"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. I found no official Tuscaloosa County or Alabama page that says where to take oil-based paint. The City says paint is hazardous waste and not allowed in city trash pickup. Call 205-248-4900 before you go. I found no official page on latex paint. The City says paint is hazardous waste and not allowed in city trash pickup. Call 205-248-4900 to ask what to do. Call City of Tuscaloosa Environmental Services at 205-248-4900.",
+          "sources": [
+            "al_tusc_garbage"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "The Curry Environmental Complex does not take non-rechargeable batteries. The City lists batteries as hazardous waste not allowed in city trash pickup. I found no official page that says where alkaline batteries go. Call 205-248-4900. Call City of Tuscaloosa Environmental Services at 205-248-4900.",
+          "sources": [
+            "al_tusc_recycle",
+            "al_tusc_garbage"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "facility",
+          "facility": "al_tusc_curry",
+          "why": "The Curry Environmental Complex lists rechargeable batteries among the electronics it takes for free on weekdays. It does not take non-rechargeable batteries. Call 205-248-4900 for lithium or button cells, which the page does not name.",
+          "sources": [
+            "al_tusc_recycle"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "I found no official page for car batteries in Tuscaloosa County. The City lists batteries as hazardous waste not allowed in city trash pickup. Call 205-248-4900. Call City of Tuscaloosa Environmental Services at 205-248-4900.",
+          "sources": [
+            "al_tusc_garbage"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. The Curry Environmental Complex does not take non-rechargeable batteries. The City lists batteries as hazardous waste not allowed in city trash pickup. I found no official page that says where alkaline batteries go. Call 205-248-4900. The Curry Environmental Complex lists rechargeable batteries among the electronics it takes for free on weekdays. It does not take non-rechargeable batteries. Call 205-248-4900 for lithium or button cells, which the page does not name. I found no official page for car batteries in Tuscaloosa County. The City lists batteries as hazardous waste not allowed in city trash pickup. Call 205-248-4900. Call City of Tuscaloosa Environmental Services at 205-248-4900.",
+          "sources": [
+            "al_tusc_recycle",
+            "al_tusc_garbage"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "I found no official Tuscaloosa County or Alabama page on where to take used motor oil. Call Environmental Services at 205-248-4900. Call City of Tuscaloosa Environmental Services at 205-248-4900.",
+        "sources": [
+          "al_tusc_garbage"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "I found no household hazardous waste program or event posted for Tuscaloosa County. The City says hazardous waste such as chemicals is not allowed in city trash pickup. Call 205-248-4900 before you dispose of any. Call City of Tuscaloosa Environmental Services at 205-248-4900.",
+        "sources": [
+          "al_tusc_garbage"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "I found no official Tuscaloosa County or Alabama page on clothes and textiles. Call Tuscaloosa 311 at 205-248-5311 or Environmental Services at 205-248-4900. Call City of Tuscaloosa Environmental Services at 205-248-4900.",
+        "sources": [
+          "al_tusc_garbage"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "Inside Tuscaloosa city limits, city garbage customers can put limbs, brush and bagged leaves at the curb on collection day. In the county, Waste Management customers can call 205-464-8216 to schedule bulk and brush pickup. I found no drop-off site for yard waste. Call City of Tuscaloosa Environmental Services at 205-248-4900.",
+        "sources": [
+          "al_tusc_garbage",
+          "al_tusc_county_sw"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "al_tusc_recycle"
+        ],
+        "why": "OneTrip couldn't confirm Windham Springs area's curbside pickup for paper and cardboard. Call City of Tuscaloosa Environmental Services at 205-248-4900."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "I found no official page on empty aerosol cans. The City's recycling list does not name them. Call 205-248-4900 to ask. Call City of Tuscaloosa Environmental Services at 205-248-4900.",
+          "sources": [
+            "al_tusc_recycle"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "I found no official page on spray paint cans that are not empty. The City says paint is hazardous waste and not allowed in city trash pickup. Call 205-248-4900. Call City of Tuscaloosa Environmental Services at 205-248-4900.",
+          "sources": [
+            "al_tusc_garbage"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "I found no official page on aerosol cans that are not empty. The City says hazardous waste is not allowed in city trash pickup. Call 205-248-4900. Call City of Tuscaloosa Environmental Services at 205-248-4900.",
+          "sources": [
+            "al_tusc_garbage"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. I found no official page on spray paint cans that are not empty. The City says paint is hazardous waste and not allowed in city trash pickup. Call 205-248-4900. I found no official page on aerosol cans that are not empty. The City says hazardous waste is not allowed in city trash pickup. Call 205-248-4900. Call City of Tuscaloosa Environmental Services at 205-248-4900.",
+          "sources": [
+            "al_tusc_garbage"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Windham Springs area's policy for bottles and cans, so it won't guess. Call City of Tuscaloosa Environmental Services at 205-248-4900.",
+        "sources": [
+          "al_adem_recycling"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Windham Springs area's policy for fluorescent tubes, so it won't guess. Call City of Tuscaloosa Environmental Services at 205-248-4900.",
+          "sources": [
+            "al_adem_recycling"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Windham Springs area's policy for CFLs, so it won't guess. Call City of Tuscaloosa Environmental Services at 205-248-4900.",
+          "sources": [
+            "al_adem_recycling"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Windham Springs area's policy for LED and older-style bulbs, so it won't guess. Call City of Tuscaloosa Environmental Services at 205-248-4900.",
+          "sources": [
+            "al_adem_recycling"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call City of Tuscaloosa Environmental Services at 205-248-4900.",
+          "sources": [
+            "al_adem_recycling"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Windham Springs area's policy for car tires, so it won't guess. Call City of Tuscaloosa Environmental Services at 205-248-4900.",
+        "sources": [
+          "al_adem_recycling"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Windham Springs area's policy for fridges, freezers and other cooling appliances, so it won't guess. Call City of Tuscaloosa Environmental Services at 205-248-4900.",
+          "sources": [
+            "al_adem_recycling"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Windham Springs area's policy for large appliances, so it won't guess. Call City of Tuscaloosa Environmental Services at 205-248-4900.",
+          "sources": [
+            "al_adem_recycling"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Windham Springs area's policy for scrap metal, so it won't guess. Call City of Tuscaloosa Environmental Services at 205-248-4900.",
+          "sources": [
+            "al_adem_recycling"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call City of Tuscaloosa Environmental Services at 205-248-4900.",
+          "sources": [
+            "al_adem_recycling"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Windham Springs area's policy for propane tanks, so it won't guess. Call City of Tuscaloosa Environmental Services at 205-248-4900.",
+          "sources": [
+            "al_adem_recycling"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Windham Springs area sends these, so it won't guess. Never put one in the trash or recycling. Call City of Tuscaloosa Environmental Services at 205-248-4900.",
+          "sources": [
+            "al_tusc_recycle"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call City of Tuscaloosa Environmental Services at 205-248-4900.",
+          "sources": [
+            "al_adem_recycling"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "al_tusc_recycle"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

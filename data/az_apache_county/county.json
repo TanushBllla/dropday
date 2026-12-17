@@ -1,0 +1,166 @@
+{
+ "_about": "Apache County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Apache County",
+ "state": "AZ",
+ "sources": {
+  "az_adeq_hhw": {
+   "title": "ADEQ Household Hazardous Waste (HHW)",
+   "url": "https://azdeq.gov/household-hazardous-waste-hhw",
+   "date": "undated web page (azdeq.gov blocked direct fetch with 403 on 2026-12-16; wording only seen in a search excerpt)"
+  },
+  "az_adeq_toolkit": {
+   "title": "ADEQ Recycling Toolkit",
+   "url": "https://azdeq.gov/recycling-toolkit-community-resources",
+   "date": "undated web page (blocked 403; not re-confirmed on 2026-12-16)"
+  },
+  "az_adeq_battery": {
+   "title": "ADEQ consumer battery guide",
+   "url": "https://static.azdeq.gov/wpd/hazwaste/battery_consumer.pdf",
+   "date": "undated PDF (blocked 403; not re-confirmed on 2026-12-16)"
+  }
+ },
+ "facilities": {},
+ "items": {
+  "electronics": {
+   "route": "verify",
+   "facility": null,
+   "why": "We could not read an official page on electronics drop-off for Apache County. Check with your town or county solid waste office for a site and date.",
+   "sources": []
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "The state pages we could read do not say. Ask your local trash and recycling provider.",
+   "sources": []
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "The state pages we could read do not say. Ask your local solid waste office.",
+   "sources": []
+  },
+  "yard_waste": {
+   "route": "verify",
+   "facility": null,
+   "why": "The state pages we could read do not say. Ask your town or county.",
+   "sources": []
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "Arizona has no statewide household hazardous waste drop-off site. ADEQ says your own town, city, or county runs collection, as periodic drop-off days or permanent sites. Call your local solid waste office. We have no Apache County drop-off site to list.",
+   "sources": [
+    "az_adeq_hhw"
+   ]
+  },
+  "paint_latex": {
+   "route": "verify",
+   "facility": null,
+   "why": "We found no current state rule on drying latex paint for the trash. Ask your local solid waste office. We have no Apache County drop-off site to list.",
+   "sources": []
+  },
+  "battery_alkaline": {
+   "route": "verify",
+   "facility": null,
+   "why": "We could not confirm the state rule for alkaline batteries from a readable official page. ADEQ says to take batteries to a household hazardous waste site or event, and it does not run those sites. Ask your local solid waste office. We have no Apache County drop-off site to list.",
+   "sources": [
+    "az_adeq_hhw"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "verify",
+   "facility": null,
+   "why": "ADEQ says to bring batteries to a household hazardous waste collection site or event. ADEQ does not run those. Contact your town, city, or county for times and places. We have no Apache County drop-off site to list.",
+   "sources": [
+    "az_adeq_hhw"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "verify",
+   "facility": null,
+   "why": "ADEQ has a lead-acid battery page, but we could not read it. We found no single statewide site. Ask where you bought the battery, or your local solid waste office.",
+   "sources": []
+  },
+  "motor_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "We could not confirm a statewide used-oil drop-off list from a readable official page. Ask your local solid waste office or an auto parts store before you drive.",
+   "sources": []
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "Arizona has no statewide household hazardous waste drop-off site. ADEQ says collection is run by your own town, city, or county. Call your local solid waste office or check the ADEQ page for contacts. We could not read Apache County's own pages, so we have no county drop-off site to list.",
+   "sources": [
+    "az_adeq_hhw"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "The state pages we could read do not say. Ask your local recycling provider.",
+   "sources": []
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "Not-empty spray paint is household hazardous waste. Arizona has no statewide household hazardous waste drop-off site. ADEQ says collection is run by your own town, city, or county. Call your local solid waste office or check the ADEQ page for contacts. We could not read Apache County's own pages, so we have no county drop-off site to list.",
+   "sources": [
+    "az_adeq_hhw"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "Not-empty aerosols can be household hazardous waste. Arizona has no statewide household hazardous waste drop-off site. ADEQ says collection is run by your own town, city, or county. Call your local solid waste office or check the ADEQ page for contacts. We could not read Apache County's own pages, so we have no county drop-off site to list.",
+   "sources": [
+    "az_adeq_hhw"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "verify",
+   "facility": null,
+   "why": "The state pages we could read do not say what curbside takes. Ask your trash and recycling provider.",
+   "sources": []
+  }
+ },
+ "flags": [
+  {
+   "topic": "No statewide HHW site",
+   "detail": "ADEQ does not run HHW collection. Local towns, cities, and counties do.",
+   "source": "az_adeq_hhw"
+  },
+  {
+   "topic": "Official pages blocked",
+   "detail": "azdeq.gov, call2recycle.org returned 403 to direct fetch, so ADEQ facts come from search excerpts of the official pages and should be rechecked.",
+   "source": "az_adeq_hhw"
+  },
+  {
+   "topic": "Apache County pages blocked",
+   "detail": "apachecountyaz.gov returned 403 (blocked) to curl and WebFetch on 2026-12-16, so no county transfer station, landfill, or HHW facility could be verified. The web search budget ran out before other official sources could be checked.",
+   "source": "az_adeq_hhw"
+  },
+  {
+   "topic": "No facilities listed",
+   "detail": "No facility is listed for Apache County because none could be confirmed with hours from an official page.",
+   "source": "az_adeq_hhw"
+  },
+  {
+   "topic": "Checker could not re-verify",
+   "detail": "On 2026-12-16 azdeq.gov and apachecountyaz.gov returned 403 to direct fetch, so claims rest on a search excerpt of the ADEQ HHW page. Claims that could not be confirmed were set to verify.",
+   "source": "az_adeq_hhw"
+  }
+ ],
+ "contact": {
+  "name": "ADEQ Household Hazardous Waste page",
+  "phone": null,
+  "url": "https://azdeq.gov/household-hazardous-waste-hhw"
+ },
+ "directory": {
+  "title": "ADEQ Household Hazardous Waste (HHW)",
+  "url": "https://azdeq.gov/household-hazardous-waste-hhw",
+  "agency": "Arizona Department of Environmental Quality"
+ },
+ "unverified": "Apache County's own site was blocked (403). Not verified: county transfer stations, Apache County Regional Landfill (Blue Hills) public drop-off, town sites (St. Johns, Springerville, Eagar, Chinle area), any HHW or e-waste events, and Navajo Nation solid waste programs. ADEQ pages were also 403 and state facts come from earlier search excerpts. Arizona has no PaintCare program found.",
+ "layer_only": true
+}

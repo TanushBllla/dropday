@@ -1,0 +1,516 @@
+{
+  "region": "Epsom, Merrimack County, NH",
+  "town": {
+    "name": "Epsom",
+    "county": "Merrimack County, NH",
+    "geoid": "3301324900"
+  },
+  "fallback_contact": "Check https://www.des.nh.gov/waste/household-hazardous-waste, call NH Department of Environmental Services (NHDES), Household Hazardous Waste program at 603-271-2047.",
+  "sources": {
+    "nh_rsa_149m": {
+      "title": "NH RSA Chapter 149-M, Solid Waste Management (NH General Court, official statute text)",
+      "url": "https://www.gencourt.state.nh.us/rsa/html/X/149-M/149-M-mrg.htm",
+      "last_checked": "2026-12-15"
+    },
+    "nh_rsa_149m_27": {
+      "title": "NH RSA 149-M:27 Disposal Prohibited",
+      "url": "https://www.gencourt.state.nh.us/rsa/html/X/149-M/149-M-27.htm",
+      "last_checked": "2026-12-15"
+    },
+    "paintcare_states": {
+      "title": "PaintCare States (PaintCare, official program site)",
+      "url": "https://www.paintcare.org/paintcare-states/",
+      "last_checked": "2026-12-15"
+    },
+    "nh_des_hhw": {
+      "title": "NH DES Household Hazardous Waste (blocked: HTTP 403, not read; URL as linked from the City of Manchester and City of Portsmouth official pages)",
+      "url": "https://www.des.nh.gov/waste/household-hazardous-waste",
+      "last_checked": "2026-12-15"
+    },
+    "portsmouth_hhw": {
+      "title": "City of Portsmouth Household Hazardous Waste Day (official city page; gives the NH DES HHW phone)",
+      "url": "https://www.portsmouthnh.gov/publicworks/solid-waste-recycling/household-hazardous-waste-day",
+      "last_checked": "2026-12-15"
+    },
+    "manchester_hhw": {
+      "title": "City of Manchester Hazardous Waste (official city page; links to the NH DES HHW page)",
+      "url": "https://www.manchesternh.gov/Departments/Trash-and-Recycling/Hazardous-Waste",
+      "last_checked": "2026-12-15"
+    },
+    "epsom_town": {
+      "title": "Epsom: recycling and public works",
+      "url": "https://www.pittsfieldnh.gov/1214/BCEP-Solid-Waste-District",
+      "last_checked": "2026-12-15"
+    },
+    "epsom_source_1": {
+      "title": "BCEP Solid Waste District pages (Pittsfield, NH official site): overview, Fee Schedule, Vehicle Permit Stickers, Holiday Schedule, and B.C.E.P. Solid Waste 2025 brochure",
+      "url": "https://www.pittsfieldnh.gov/1214/BCEP-Solid-Waste-District",
+      "last_checked": "2026-12-15"
+    },
+    "epsom_items_1": {
+      "title": "Epsom: Brochure",
+      "url": "https://www.pittsfieldnh.gov/1277/Brochure",
+      "last_checked": "2026-12-15"
+    },
+    "epsom_items_2": {
+      "title": "Epsom: Fee Schedule",
+      "url": "https://www.pittsfieldnh.gov/1274/Fee-Schedule",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No statewide facility",
+      "detail": "OneTrip found no drop-off facility open to every New Hampshire resident. Towns mostly run their own transfer stations and household hazardous waste days.",
+      "source": "nh_rsa_149m"
+    },
+    {
+      "topic": "Electronics and batteries banned from the trash",
+      "detail": "State law bans electronic devices, wet-cell (car) batteries and, since July 1, 2025, lithium-ion batteries from landfills and incinerators.",
+      "source": "nh_rsa_149m_27"
+    },
+    {
+      "topic": "Mercury items banned from the trash",
+      "detail": "State law says no one may knowingly throw mercury-added products in landfills, transfer stations or incinerators; they must be kept separate for recycling or hazardous waste disposal.",
+      "source": "nh_rsa_149m"
+    },
+    {
+      "topic": "Yard waste banned from landfills",
+      "detail": "State law bans leaves and yard waste from landfills and incinerators.",
+      "source": "nh_rsa_149m_27"
+    },
+    {
+      "topic": "No PaintCare program",
+      "detail": "New Hampshire is not listed on PaintCare's list of states, so there is no PaintCare paint drop-off network here.",
+      "source": "paintcare_states"
+    },
+    {
+      "topic": "State agency site blocked",
+      "detail": "The NH DES website returned HTTP 403 to OneTrip, so its household hazardous waste collection list and recycling advice were not read.",
+      "source": "nh_des_hhw"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "The web Fee Schedule (effective January 1, 2021) and the 2025 brochure disagree on some fees (tires $5 vs $4/$8; mattresses $10 vs $5); the newer 2025 brochure figures are used for tires.",
+      "source": "epsom_town"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "Extended Thursday hours are seasonal (2025 dates April 3 to October 16), so they are a schedule note, not regular hours.",
+      "source": "epsom_town"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "Washers, dryers and stoves are not named; 'all metal items except refrigerant units' is not taken to mean large appliances, so appliance is ask.",
+      "source": "epsom_town"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "The BCEP pages are hosted on the Town of Pittsfield's official site and linked from Epsom's official site menu.",
+      "source": "epsom_town"
+    }
+  ],
+  "facilities": {
+    "epsom_dropoff": {
+      "name": "BCEP Solid Waste District facility",
+      "address": "115 Laconia Rd. (Rt. 107) Pittsfield, NH 03263",
+      "where": "Route 107 in Pittsfield. The district facility for Barnstead, Chichester, Epsom and Pittsfield (linked from Epsom's site as 'Waste & Recycling BCEP').",
+      "regular_hours": {
+        "Tue": [
+          [
+            "07:30",
+            "16:00"
+          ]
+        ],
+        "Wed": [
+          [
+            "07:30",
+            "16:00"
+          ]
+        ],
+        "Thu": [
+          [
+            "07:30",
+            "16:00"
+          ]
+        ],
+        "Fri": [
+          [
+            "07:30",
+            "16:00"
+          ]
+        ],
+        "Sat": [
+          [
+            "07:00",
+            "14:00"
+          ]
+        ]
+      },
+      "phone": "603-435-6237",
+      "sources": [
+        "epsom_source_1"
+      ],
+      "schedule_notes": [
+        "Hours as published: Hours Tuesday through Friday: 7:30 A.M. to 4:00 P.M. Scales Close at 3:45 P.M. Saturday 7:00 A.M. to 2:00 P.M. Scales Close at 1:45 P.M. Closed Sundays and Mondays | Brochure: Seasonal Hours - Extended Thursday Hours Only APRIL 3 - OCTOBER 16 7:30 A.M. to 6:00 P.M. Scales close at 5:45 P.M.",
+        "Scales close 15 minutes before closing.",
+        "Extended Thursday hours in season (2025 brochure: April 3 to October 16, 7:30 am to 6:00 pm).",
+        "During inclement weather and/or power outages, we may close early. Please call ahead to be sure we are open.",
+        "If a holiday is on a Monday the facility is closed that Tuesday."
+      ],
+      "closures": [
+        "2026-12-24",
+        "2026-12-25",
+        "2027-01-01",
+        "2027-06-01",
+        "2027-07-06",
+        "2027-09-07",
+        "2027-11-25",
+        "2027-11-26",
+        "2027-12-24",
+        "2027-12-25"
+      ],
+      "closures_checked": true,
+      "eligibility_known": true,
+      "eligibility": [
+        "Every vehicle used to bring materials to the District Facility is required to display a Permit Sticker, or make arrangements with District Staff.",
+        "There is no charge for Permit Stickers. You may receive one for each vehicle you own.",
+        "If your vehicle is registered in one of the four towns, you may get your Permit Sticker at BCEP Facility. If you have just moved to the area you will need to show proof of residency or property ownership.",
+        "Separation of materials for recycling has been mandatory since 1990. If all recyclable products are NOT removed from your garbage you must pay for disposal fee of $0.12 per pound.",
+        "Payment by cash, check, debit/credit."
+      ],
+      "prep": []
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "facility",
+        "facility": "epsom_dropoff",
+        "why": "BCEP Solid Waste District facility takes computers or laptops. TVs, monitors, laptops and tablets are $20 each at BCEP (lower floor bin).",
+        "sources": [
+          "epsom_source_1",
+          "epsom_town"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "facility",
+        "facility": "epsom_dropoff",
+        "why": "BCEP Solid Waste District facility takes TVs or other electronics.",
+        "sources": [
+          "epsom_source_1"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip could not find a statewide rule for plastic bags. Check with your town transfer station. Ask Epsom, or call NH Department of Environmental Services (NHDES), Household Hazardous Waste program at 603-271-2047.",
+        "sources": [
+          "nh_rsa_149m"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "New Hampshire is not on PaintCare's list of states, so there is no PaintCare paint drop-off network here. Ask your town about its household hazardous waste collection day. Ask Epsom, or call NH Department of Environmental Services (NHDES), Household Hazardous Waste program at 603-271-2047.",
+          "sources": [
+            "paintcare_states"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "facility",
+          "facility": "epsom_dropoff",
+          "why": "BCEP Solid Waste District facility takes latex paint.",
+          "sources": [
+            "epsom_source_1"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. New Hampshire is not on PaintCare's list of states, so there is no PaintCare paint drop-off network here. Ask your town about its household hazardous waste collection day. New Hampshire is not on PaintCare's list of states with a paint drop-off program, and OneTrip could not read the state's own advice on latex paint. Ask your town transfer station. Ask Epsom, or call NH Department of Environmental Services (NHDES), Household Hazardous Waste program at 603-271-2047.",
+          "sources": [
+            "paintcare_states"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "State law limits mercury in alkaline batteries sold in New Hampshire, but OneTrip could not read state advice on throwing them away. Ask your town transfer station. Ask Epsom, or call NH Department of Environmental Services (NHDES), Household Hazardous Waste program at 603-271-2047.",
+          "sources": [
+            "nh_rsa_149m"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "facility",
+          "facility": "epsom_dropoff",
+          "why": "BCEP Solid Waste District facility takes rechargeable batteries.",
+          "sources": [
+            "epsom_source_1"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "facility",
+          "facility": "epsom_dropoff",
+          "why": "BCEP Solid Waste District facility takes car batteries.",
+          "sources": [
+            "epsom_source_1"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. State law limits mercury in alkaline batteries sold in New Hampshire, but OneTrip could not read state advice on throwing them away. Ask your town transfer station. Since July 1, 2025, New Hampshire law (RSA 149-M:27) bans lithium-ion batteries from landfills and incinerators. Ask your town transfer station or household hazardous waste day how to recycle them; OneTrip found no statewide drop-off site. New Hampshire law (RSA 149-M:27) bans wet-cell batteries, such as car batteries, from landfills and incinerators. Ask your town transfer station how it takes them. Ask Epsom, or call NH Department of Environmental Services (NHDES), Household Hazardous Waste program at 603-271-2047.",
+          "sources": [
+            "nh_rsa_149m",
+            "nh_rsa_149m_27"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "facility",
+        "facility": "epsom_dropoff",
+        "why": "BCEP Solid Waste District facility takes used motor oil.",
+        "sources": [
+          "epsom_source_1"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "In New Hampshire, towns and regions hold their own household hazardous waste collection days. OneTrip could not read the state's list (the NH DES site blocked us), so check your town for dates or call NH DES at 603-271-2047. Ask Epsom, or call NH Department of Environmental Services (NHDES), Household Hazardous Waste program at 603-271-2047.",
+        "sources": [
+          "nh_des_hhw",
+          "portsmouth_hhw"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip could not find a statewide rule for clothing and textiles. Check with your town transfer station. Ask Epsom, or call NH Department of Environmental Services (NHDES), Household Hazardous Waste program at 603-271-2047.",
+        "sources": [
+          "nh_rsa_149m"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "New Hampshire law (RSA 149-M:27) bans leaves and yard waste from landfills and incinerators. Ask your town transfer station where to bring yard waste. Ask Epsom, or call NH Department of Environmental Services (NHDES), Household Hazardous Waste program at 603-271-2047. The BCEP brochure does not list brush or yard waste; it suggests the Site One facility in Pembroke.",
+        "sources": [
+          "nh_rsa_149m_27",
+          "epsom_town"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "facility",
+        "facility": "epsom_dropoff",
+        "why": "Epsom doesn't list cardboard in its curbside pickup, but BCEP Solid Waste District facility takes it.",
+        "sources": [
+          "epsom_source_1"
+        ]
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "OneTrip could not find a statewide rule for empty aerosol cans. Ask your town transfer station. Ask Epsom, or call NH Department of Environmental Services (NHDES), Household Hazardous Waste program at 603-271-2047.",
+          "sources": [
+            "nh_rsa_149m"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "OneTrip could not find statewide advice for spray paint cans that are not empty. Ask your town about its household hazardous waste collection day. Ask Epsom, or call NH Department of Environmental Services (NHDES), Household Hazardous Waste program at 603-271-2047.",
+          "sources": [
+            "nh_rsa_149m"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "OneTrip could not find statewide advice for aerosol cans that are not empty. Ask your town about its household hazardous waste collection day. Ask Epsom, or call NH Department of Environmental Services (NHDES), Household Hazardous Waste program at 603-271-2047.",
+          "sources": [
+            "nh_rsa_149m"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. OneTrip could not find statewide advice for spray paint cans that are not empty. Ask your town about its household hazardous waste collection day. OneTrip could not find statewide advice for aerosol cans that are not empty. Ask your town about its household hazardous waste collection day. Ask Epsom, or call NH Department of Environmental Services (NHDES), Household Hazardous Waste program at 603-271-2047.",
+          "sources": [
+            "nh_rsa_149m"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "facility",
+        "facility": "epsom_dropoff",
+        "why": "BCEP Solid Waste District facility takes bottles and cans. Glass bottles and jars (no covers or lids), clean aluminum beverage cans, and clean tin and vegetable cans go on the upper recycling floor.",
+        "sources": [
+          "epsom_items_1"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "facility",
+          "facility": "epsom_dropoff",
+          "why": "BCEP Solid Waste District facility takes fluorescent tubes. Put fluorescent bulbs in the boxes on the lower transfer floor. Do not put them in glass or trash.",
+          "sources": [
+            "epsom_items_1"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "facility",
+          "facility": "epsom_dropoff",
+          "why": "BCEP Solid Waste District facility takes CFLs. Put fluorescent bulbs in the boxes on the lower transfer floor. Do not put them in glass or trash.",
+          "sources": [
+            "epsom_items_1"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Epsom's policy for LED and older-style bulbs, so it won't guess. Ask Epsom, or call NH Department of Environmental Services (NHDES), Household Hazardous Waste program at 603-271-2047.",
+          "sources": [
+            "epsom_town"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Ask Epsom, or call NH Department of Environmental Services (NHDES), Household Hazardous Waste program at 603-271-2047.",
+          "sources": [
+            "epsom_items_1",
+            "epsom_town"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "facility",
+        "facility": "epsom_dropoff",
+        "why": "BCEP Solid Waste District facility takes car tires. Tires go in the tire bin out back. The 2025 brochure lists $4.00 each up to 19.5 inch rim and $8.00 for 20 to 24.5 inch.",
+        "sources": [
+          "epsom_items_1"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "facility",
+          "facility": "epsom_dropoff",
+          "why": "BCEP Solid Waste District facility takes fridges, freezers and other cooling appliances. Refrigerators, freezers, air conditioners and dehumidifiers are $10 each; put them in the hut in the lower alleyway.",
+          "sources": [
+            "epsom_items_2"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Epsom's policy for large appliances, so it won't guess. Ask Epsom, or call NH Department of Environmental Services (NHDES), Household Hazardous Waste program at 603-271-2047.",
+          "sources": [
+            "epsom_town"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "facility",
+          "facility": "epsom_dropoff",
+          "why": "BCEP Solid Waste District facility takes scrap metal. All metal items except refrigerant units go out back under the roof area.",
+          "sources": [
+            "epsom_items_1"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Ask Epsom, or call NH Department of Environmental Services (NHDES), Household Hazardous Waste program at 603-271-2047.",
+          "sources": [
+            "epsom_items_2",
+            "epsom_town",
+            "epsom_items_1"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "facility",
+          "facility": "epsom_dropoff",
+          "why": "BCEP Solid Waste District facility takes propane tanks. Propane tanks up to 20 lbs are $5.00 each; put them in the cages near the scrap metal box. 100 lb tanks are not accepted.",
+          "sources": [
+            "epsom_items_2"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Epsom sends these, so it won't guess. Never put one in the trash or recycling. Ask Epsom, or call NH Department of Environmental Services (NHDES), Household Hazardous Waste program at 603-271-2047.",
+          "sources": [
+            "nh_rsa_149m"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Ask Epsom, or call NH Department of Environmental Services (NHDES), Household Hazardous Waste program at 603-271-2047.",
+          "sources": [
+            "epsom_items_2"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "nh_rsa_149m"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

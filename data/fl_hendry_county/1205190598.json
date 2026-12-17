@@ -1,0 +1,407 @@
+{
+  "region": "Clewiston area, Hendry County, FL",
+  "town": {
+    "name": "Clewiston area",
+    "county": "Hendry County, FL",
+    "geoid": "1205190598",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.hendryfla.net/government/county_departments/special_districts/household_hazardous_waste.php, call Hendry County Special Districts (Waste Management) at (863) 675-5252.",
+  "sources": {
+    "fl_hendry_hhw": {
+      "title": "Hendry County Special Districts: Household Hazardous Waste",
+      "url": "https://www.hendryfla.net/government/county_departments/special_districts/household_hazardous_waste.php",
+      "last_checked": "2026-12-15"
+    },
+    "fl_hendry_recycling": {
+      "title": "Hendry County Special Districts: Recycling",
+      "url": "https://www.hendryfla.net/government/county_departments/special_districts/recycling.php",
+      "last_checked": "2026-12-15"
+    },
+    "fl_hendry_collection": {
+      "title": "Hendry County Special Districts: Waste Collection",
+      "url": "https://www.hendryfla.net/government/county_departments/special_districts/waste_collection.php",
+      "last_checked": "2026-12-15"
+    },
+    "fl_hendry_flyer": {
+      "title": "Hendry County Waste Management flyer",
+      "url": "https://www.hendryfla.net/Waste%20Management%20Flyer%202022-0411.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "fl_dep_batteries": {
+      "title": "Florida Homeowner's Guide to Battery Recycling and Disposal (FL DEP)",
+      "url": "https://floridadep.gov/sites/default/files/Battery-Fact-Sheet_02May22_0.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "fl_dep_electronics": {
+      "title": "Electronics Waste (FL DEP)",
+      "url": "https://floridadep.gov/waste/permitting-compliance-assistance/content/electronics-waste",
+      "last_checked": "2026-12-15"
+    },
+    "fl_dep_mercury": {
+      "title": "Consumers/Residential Mercury (FL DEP)",
+      "url": "https://floridadep.gov/waste/permitting-compliance-assistance/content/consumersresidential-mercury",
+      "last_checked": "2026-12-15"
+    },
+    "fl_dep_waste": {
+      "title": "Waste Reduction (FL DEP)",
+      "url": "https://floridadep.gov/waste/waste-reduction",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "Appointment only",
+      "detail": "Both county hazardous waste centers take drop-offs by appointment only (863-675-5252).",
+      "source": "fl_hendry_hhw"
+    },
+    {
+      "topic": "Toxic round-up",
+      "detail": "The county holds an annual toxic round-up. No 2027 dates were posted. A 2026 amnesty week and round-up in April were reported only by news outlets, which are not used as sources.",
+      "source": "fl_hendry_hhw"
+    },
+    {
+      "topic": "Transfer stations",
+      "detail": "Lee/Hendry transfer stations are at 1280 Forestry Division Rd, LaBelle and 1350 Olympia Ave, Clewiston and hold public recycling containers. Hours were not confirmed because the Lee County site blocked access (403), so they are not listed as facilities.",
+      "source": "fl_hendry_flyer"
+    },
+    {
+      "topic": "Old flyer",
+      "detail": "The county's accepted-items list for hazardous waste comes from a web page and a flyer dated 04/11/22. Items may have changed.",
+      "source": "fl_hendry_flyer"
+    },
+    {
+      "topic": "Cities",
+      "detail": "Curbside policies on the county pages cover unincorporated areas. Clewiston and LaBelle run or contract their own pickup.",
+      "source": "fl_hendry_recycling"
+    },
+    {
+      "topic": "Fluorescent bulbs and thermometers",
+      "detail": "The county hazardous waste page lists mercury fluorescent tubes and mercury thermometers, by appointment only.",
+      "source": "fl_hendry_hhw"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Hendry County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "fl_hendry_hhw"
+    }
+  ],
+  "facilities": {},
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "Florida has no specific state law for discarded electronics. DEP urges recycling TVs and computers. The county's hazardous waste page does not list electronics, so call 863-675-5252 to ask where to take them. Call Hendry County Special Districts (Waste Management) at (863) 675-5252.",
+        "sources": [
+          "fl_dep_electronics",
+          "fl_hendry_hhw"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "Florida has no specific state law for discarded electronics. DEP urges recycling TVs and computers. The county's hazardous waste page does not list electronics, so call 863-675-5252 to ask where to take them. Call Hendry County Special Districts (Waste Management) at (863) 675-5252.",
+        "sources": [
+          "fl_dep_electronics",
+          "fl_hendry_hhw"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The county says plastic bags are not accepted in curbside recycling. It says most grocery stores have a bag return bin. Call Hendry County Special Districts (Waste Management) at (863) 675-5252.",
+        "sources": [
+          "fl_hendry_recycling"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "Hendry County takes this at its household hazardous waste centers in LaBelle and Clewiston, but only by appointment. Call 863-675-5252 to book. Liquid paint and thinners are listed. Call Hendry County Special Districts (Waste Management) at (863) 675-5252.",
+          "sources": [
+            "fl_hendry_hhw"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "Hendry County takes this at its household hazardous waste centers in LaBelle and Clewiston, but only by appointment. Call 863-675-5252 to book. The county pages do not say whether dried latex paint can go in the trash. Call Hendry County Special Districts (Waste Management) at (863) 675-5252.",
+          "sources": [
+            "fl_hendry_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. Hendry County takes this at its household hazardous waste centers in LaBelle and Clewiston, but only by appointment. Call 863-675-5252 to book. Liquid paint and thinners are listed. Hendry County takes this at its household hazardous waste centers in LaBelle and Clewiston, but only by appointment. Call 863-675-5252 to book. The county pages do not say whether dried latex paint can go in the trash. Call Hendry County Special Districts (Waste Management) at (863) 675-5252.",
+          "sources": [
+            "fl_hendry_hhw"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "home",
+          "why": "No trip needed: florida DEP says alkaline batteries can go in the household trash.",
+          "sources": [
+            "fl_dep_batteries"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "Florida DEP says rechargeable, lithium-ion and button batteries should be recycled. The county page lists batteries of all types at its hazardous waste centers, by appointment only. Call 863-675-5252 to book. Call Hendry County Special Districts (Waste Management) at (863) 675-5252.",
+          "sources": [
+            "fl_dep_batteries",
+            "fl_hendry_hhw"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "The county page lists batteries of all types at its hazardous waste centers, by appointment only. Call 863-675-5252 to book. Florida DEP says retailers must take back car batteries when you buy a new one. Call Hendry County Special Districts (Waste Management) at (863) 675-5252.",
+          "sources": [
+            "fl_hendry_hhw",
+            "fl_dep_batteries"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. No trip needed: florida DEP says alkaline batteries can go in the household trash. Florida DEP says rechargeable, lithium-ion and button batteries should be recycled. The county page lists batteries of all types at its hazardous waste centers, by appointment only. Call 863-675-5252 to book. The county page lists batteries of all types at its hazardous waste centers, by appointment only. Call 863-675-5252 to book. Florida DEP says retailers must take back car batteries when you buy a new one. Call Hendry County Special Districts (Waste Management) at (863) 675-5252.",
+          "sources": [
+            "fl_dep_batteries",
+            "fl_hendry_hhw"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "Hendry County takes motor oil at its household hazardous waste centers in LaBelle and Clewiston, but only by appointment. Call 863-675-5252 to book. An older 2022 flyer limited this to 5 gallons, so ask. Call Hendry County Special Districts (Waste Management) at (863) 675-5252.",
+        "sources": [
+          "fl_hendry_hhw",
+          "fl_hendry_flyer"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "Hendry County takes this at its household hazardous waste centers in LaBelle and Clewiston, but only by appointment. Call 863-675-5252 to book. Cleaners, pool chemicals, pesticides and solvents are listed. Call Hendry County Special Districts (Waste Management) at (863) 675-5252.",
+        "sources": [
+          "fl_hendry_hhw"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The county pages do not say how to recycle clothes or textiles. The 2022 county flyer lists clothes and shoes as not accepted in curbside recycling. Call Hendry County Special Districts (Waste Management) at (863) 675-5252.",
+        "sources": [
+          "fl_hendry_flyer"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "In unincorporated Hendry County, yard waste is picked up on Wednesdays in 35-gallon cans, bags or tied bundles. Cities such as Clewiston and LaBelle may differ, so check with your city. Call Hendry County Special Districts (Waste Management) at (863) 675-5252.",
+        "sources": [
+          "fl_hendry_flyer",
+          "fl_hendry_collection"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "fl_hendry_recycling"
+        ],
+        "why": "OneTrip couldn't confirm Clewiston area's curbside pickup for paper and cardboard. Call Hendry County Special Districts (Waste Management) at (863) 675-5252."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "home",
+          "why": "No trip needed: in unincorporated Hendry County, empty aerosol cans go in curbside recycling with metal cans. Cities may differ.",
+          "sources": [
+            "fl_hendry_recycling"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "The county does not list spray paint cans that still have contents. Liquid paint is accepted by appointment at the hazardous waste centers. Call 863-675-5252 to ask. Call Hendry County Special Districts (Waste Management) at (863) 675-5252.",
+          "sources": [
+            "fl_hendry_hhw"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "The county does not list aerosol cans that still have contents. Call 863-675-5252 to ask. Call Hendry County Special Districts (Waste Management) at (863) 675-5252.",
+          "sources": [
+            "fl_hendry_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. The county does not list spray paint cans that still have contents. Liquid paint is accepted by appointment at the hazardous waste centers. Call 863-675-5252 to ask. The county does not list aerosol cans that still have contents. Call 863-675-5252 to ask. Call Hendry County Special Districts (Waste Management) at (863) 675-5252.",
+          "sources": [
+            "fl_hendry_hhw"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Clewiston area's policy for bottles and cans, so it won't guess. Call Hendry County Special Districts (Waste Management) at (863) 675-5252.",
+        "sources": [
+          "fl_dep_waste"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Clewiston area's policy for fluorescent tubes, so it won't guess. Call Hendry County Special Districts (Waste Management) at (863) 675-5252.",
+          "sources": [
+            "fl_dep_waste"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Clewiston area's policy for CFLs, so it won't guess. Call Hendry County Special Districts (Waste Management) at (863) 675-5252.",
+          "sources": [
+            "fl_dep_waste"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Clewiston area's policy for LED and older-style bulbs, so it won't guess. Call Hendry County Special Districts (Waste Management) at (863) 675-5252.",
+          "sources": [
+            "fl_dep_waste"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Hendry County Special Districts (Waste Management) at (863) 675-5252.",
+          "sources": [
+            "fl_dep_waste"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Clewiston area's policy for car tires, so it won't guess. Call Hendry County Special Districts (Waste Management) at (863) 675-5252.",
+        "sources": [
+          "fl_dep_waste"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Clewiston area's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Hendry County Special Districts (Waste Management) at (863) 675-5252.",
+          "sources": [
+            "fl_dep_waste"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Clewiston area's policy for large appliances, so it won't guess. Call Hendry County Special Districts (Waste Management) at (863) 675-5252.",
+          "sources": [
+            "fl_dep_waste"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Clewiston area's policy for scrap metal, so it won't guess. Call Hendry County Special Districts (Waste Management) at (863) 675-5252.",
+          "sources": [
+            "fl_dep_waste"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Hendry County Special Districts (Waste Management) at (863) 675-5252.",
+          "sources": [
+            "fl_dep_waste"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Clewiston area's policy for propane tanks, so it won't guess. Call Hendry County Special Districts (Waste Management) at (863) 675-5252.",
+          "sources": [
+            "fl_dep_waste"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Clewiston area sends these, so it won't guess. Never put one in the trash or recycling. Call Hendry County Special Districts (Waste Management) at (863) 675-5252.",
+          "sources": [
+            "fl_hendry_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Hendry County Special Districts (Waste Management) at (863) 675-5252.",
+          "sources": [
+            "fl_dep_waste"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "fl_hendry_hhw"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

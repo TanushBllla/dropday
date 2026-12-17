@@ -1,0 +1,22 @@
+{
+ "_about": "Which county sites to plan for each area, so residents aren't all sent to one site when a closer one takes the same item. Proposed by an auditor from the county's own text (data/<folder>/county.json) and challenged by a second reader on 2026-12-15. by_site keys are 'site|item'; '*' means every area; by_area puts that area's closest site first. Applied by scripts/build_county_rules.py. A value of \"check\" means the only plannable site is far from that area (Lanai: the Kahului site is on another island), so the item becomes check-first there.",
+ "by_site": {
+  "home_depot_kahului|battery_rechargeable": {
+   "*": [
+    "home_depot_kahului",
+    "naiwa_molokai"
+   ]
+  }
+ },
+ "by_area": {
+  "East Molokai area": {
+   "home_depot_kahului|battery_rechargeable": "naiwa_molokai"
+  },
+  "West Molokai area": {
+   "home_depot_kahului|battery_rechargeable": "naiwa_molokai"
+  },
+  "Lanai area": {
+   "home_depot_kahului|battery_rechargeable": "check"
+  }
+ }
+}

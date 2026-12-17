@@ -1,0 +1,19 @@
+{
+  "_about": "Corrections from the 2026-12-15 sanity audit: an auditor read every planned county stop against the town's own words, and a second reader tried to refute each fix. Only fixes that survived are here. scripts/build_county_rules.py applies them.",
+  "checked": "2026-12-15",
+  "fixes": [
+    {
+      "geoid": "*",
+      "town": "(every area)",
+      "action": "drop_site_hours",
+      "facility": "alpha_ridge_hhw",
+      "items": [
+        "paint_oil",
+        "battery_rechargeable",
+        "household_chemicals"
+      ],
+      "why": "The county lists winter hazardous waste Saturdays on Jan 2, Feb 6 and Mar 6, but it does not post hours for those days. The 8 AM to 4 PM it gives is for the April to November season. Check the county's hazardous waste page or call Alpha Ridge Landfill (410-313-6444) for the hours before you go.",
+      "evidence": "Fetched howardcountymd.gov household-hazardous-waste page: hours are 'Saturdays ONLY (April through November) from 8am to 4pm'. The special collections on January 2, February 6 and March 6 are listed with no hours. The layer's own schedule_notes say 'The page prints no separate hours for them; the times shown are the page's Saturday HHW hours.' Those times are a guess."
+    }
+  ]
+}

@@ -1,0 +1,311 @@
+{
+ "_about": "Elko County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Elko County",
+ "state": "NV",
+ "sources": {
+  "nv_elko_landfill": {
+   "title": "City of Elko Municipal Landfill page (hours, contact, holiday closures)",
+   "url": "https://www.elkocity.com/departments/municipal_landfill/",
+   "date": "undated web page"
+  },
+  "nv_elko_hhw": {
+   "title": "City of Elko Landfill Household Hazardous Waste drop-off sheet",
+   "url": "https://elkocitynv.gov/Household%20Hazardous%20Waste%20Program%20Information.pdf",
+   "date": "undated PDF"
+  },
+  "nv_ndep_where": {
+   "title": "NDEP Nevada Recycles: Where Can I Recycle & Take My Waste (Elko County entry)",
+   "url": "https://ndep.nv.gov/nevada-recycles/recycle/where-can-i-recycle",
+   "date": "undated web page"
+  },
+  "nv_ndep_what": {
+   "title": "NDEP Nevada Recycles: What Can I Recycle",
+   "url": "https://ndep.nv.gov/nevada-recycles/recycle/what-can-i-recycle",
+   "date": "undated web page"
+  },
+  "nv_ndep_special": {
+   "title": "NDEP Nevada Recycles: Special Waste (e-waste, HHW)",
+   "url": "https://www.ndep.nv.gov/nevada-recycles/recycle/special-waste",
+   "date": "undated web page"
+  },
+  "nv_elko_swmp": {
+   "title": "Elko County Solid Waste Management Plan",
+   "url": "https://cms2.revize.com/revize/elkocounty/departments/public_works/2024/2016%20Elko%20County%20Solid%20Waste%20Management%20Plan.pdf",
+   "date": "2016 plan"
+  },
+  "nv_elko_guide": {
+   "title": "NDEP 2019-2020 Elko Waste Guide",
+   "url": "https://ndep.nv.gov/uploads/recycles-docs/2019__2020_Elko_Waste_Guide_Form.pdf",
+   "date": "2019-2020"
+  }
+ },
+ "facilities": {
+  "elko_landfill": {
+   "name": "City of Elko Municipal Landfill (Elko Regional Landfill)",
+   "address": "2200 Pinion Road, Elko, NV 89801",
+   "where": "City-run landfill that serves the City of Elko and surrounding areas, including household hazardous waste by appointment.",
+   "phone": "775-777-7394",
+   "sources": [
+    "nv_elko_landfill",
+    "nv_elko_hhw",
+    "nv_ndep_where"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "07:00",
+      "16:30"
+     ]
+    ],
+    "Tue": [
+     [
+      "07:00",
+      "16:30"
+     ]
+    ],
+    "Wed": [
+     [
+      "07:00",
+      "16:30"
+     ]
+    ],
+    "Thu": [
+     [
+      "07:00",
+      "16:30"
+     ]
+    ],
+    "Fri": [
+     [
+      "07:00",
+      "16:30"
+     ]
+    ],
+    "Sat": [
+     [
+      "07:00",
+      "16:30"
+     ]
+    ],
+    "Sun": [
+     [
+      "07:00",
+      "16:30"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Open Monday to Sunday 7:00 a.m. to 4:30 p.m.",
+    "Closed on New Year's Day, MLK Day, Presidents Day, Memorial Day, Juneteenth, July 4, Labor Day, Nevada Day (last Friday in October), Veterans Day, Thanksgiving, Christmas, and any other day the City Council sets. Dates listed here are the city's holiday rules worked out for 2026-2027; they do not move for weekends.",
+    "Household hazardous waste is by appointment only: 775-777-7396."
+   ],
+   "closures": [
+    "2026-12-25",
+    "2027-01-01",
+    "2027-01-18",
+    "2027-02-15",
+    "2027-05-31",
+    "2027-06-19",
+    "2027-07-04",
+    "2027-09-06",
+    "2027-10-29",
+    "2027-11-11",
+    "2027-11-25",
+    "2027-12-25"
+   ],
+   "closures_checked": true,
+   "eligibility_known": false,
+   "eligibility": [
+    "The city page says it serves the City of Elko and surrounding areas. It does not say outside residents are barred.",
+    "Household hazardous waste is for households only, not businesses."
+   ],
+   "prep": [
+    "Keep pesticides in their original containers.",
+    "Fees may apply for trash; see the city fee schedule.",
+    "Household hazardous waste is accepted from households only (not businesses), by appointment."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "verify",
+   "facility": null,
+   "why": "The state says to contact local stores for electronics and batteries. It lists no county drop-off for computers or TVs. The state's e-waste page says to use an R2 or e-Stewards certified recycler. The Elko recycling guide (2019-2020) lists a store for cartridges, batteries and some electronics, so call before you go. Nevada does not post a state landfill ban for electronics on these pages.",
+   "sources": [
+    "nv_ndep_what",
+    "nv_ndep_special",
+    "nv_elko_guide"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "The state says to take plastic bags and wrap to your local grocery store. It names no county site.",
+   "sources": [
+    "nv_ndep_what"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "The state says clothing can be donated or thrown away. The 2019-2020 Elko guide lists F.I.S.H. (821 Water St, Elko) for clothing donations. Call first to check what they take now.",
+   "sources": [
+    "nv_ndep_what",
+    "nv_elko_guide"
+   ]
+  },
+  "yard_waste": {
+   "route": "home",
+   "facility": null,
+   "why": "The state says yard waste can be composted or thrown away. No county yard-waste drop-off is listed.",
+   "sources": [
+    "nv_ndep_what"
+   ]
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "The City of Elko Landfill takes oil-based paints and stains from households, but only by appointment. Call the landfill to make an HHW appointment: 775-777-7396.",
+   "sources": [
+    "nv_elko_hhw",
+    "nv_ndep_where"
+   ]
+  },
+  "paint_latex": {
+   "route": "home",
+   "facility": null,
+   "why": "The Elko landfill does not take liquid latex paint. Mix kitty litter or floor dry into a partly full can and put it in the household trash.",
+   "sources": [
+    "nv_elko_hhw"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "verify",
+   "facility": null,
+   "why": "The state says to contact local stores for batteries. It does not say alkaline batteries may go in the trash. The 2019-2020 Elko guide lists a retail store taking household batteries.",
+   "sources": [
+    "nv_ndep_what",
+    "nv_elko_guide"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "verify",
+   "facility": null,
+   "why": "The City of Elko Landfill lists rechargeable batteries on its household hazardous waste sheet, but takes them only by appointment. Call the landfill to make an HHW appointment: 775-777-7396. The state also says to contact local stores.",
+   "sources": [
+    "nv_elko_hhw",
+    "nv_ndep_what"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county's 2016 solid waste plan says the Elko landfill accepts car batteries from the public, and a 2019-2020 state guide lists car-battery recycling, but the city's current landfill page does not list them. Call the scale house at 775-777-7394 before you go.",
+   "sources": [
+    "nv_elko_swmp",
+    "nv_elko_guide"
+   ]
+  },
+  "motor_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "The Elko landfill's household hazardous waste sheet says waste oil is collected at the landfill, and the state says used automotive oil is taken by appointment. Call 775-777-7396 to book. The 2016 county plan says county bin sites (Midas, Montello, Pilot Valley, Wells) also took motor oil; that is old, so call first.",
+   "sources": [
+    "nv_elko_hhw",
+    "nv_ndep_where",
+    "nv_elko_swmp"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "The City of Elko Landfill takes household chemicals (cleaners, solvents, pesticides in original containers, pool chemicals, fluorescent bulbs) from households only, by appointment. Call the landfill to make an HHW appointment: 775-777-7396.",
+   "sources": [
+    "nv_elko_hhw",
+    "nv_ndep_where"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "Elko Sanitation's curbside recycling takes empty aerosol cans, but the state lists that service for Elko city residents. Outside the city, ask your hauler or the landfill.",
+   "sources": [
+    "nv_ndep_where"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "The Elko landfill's HHW sheet lists aerosol paints, but only by appointment. Call the landfill to make an HHW appointment: 775-777-7396.",
+   "sources": [
+    "nv_elko_hhw"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "The Elko landfill's HHW sheet names aerosol paints and pesticides. It does not list other aerosols. Call the landfill to make an HHW appointment: 775-777-7396.",
+   "sources": [
+    "nv_elko_hhw"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "verify",
+   "facility": null,
+   "why": "The state says cardboard and paper go in the regular recycling container. Elko Sanitation runs curbside recycling for Elko city residents. Outside the city, ask your hauler or the county.",
+   "sources": [
+    "nv_ndep_what",
+    "nv_ndep_where"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "Appointment",
+   "detail": "Household hazardous waste at the Elko landfill needs an appointment: 775-777-7396.",
+   "source": "nv_elko_hhw"
+  },
+  {
+   "topic": "No event dates",
+   "detail": "No one-day collection events are posted for 2027.",
+   "source": "nv_elko_landfill"
+  },
+  {
+   "topic": "Old sources",
+   "detail": "The county solid waste plan is from 2016 and the state Elko guide is 2019-2020. Call before a trip.",
+   "source": "nv_elko_swmp"
+  },
+  {
+   "topic": "County sites",
+   "detail": "The county plan lists small county bin sites and a Jackpot transfer station. No current hours were found, so they are not listed as facilities.",
+   "source": "nv_elko_swmp"
+  },
+  {
+   "topic": "Blocked or missing pages",
+   "detail": "The Elko County public works pages searched could not be found at the guessed addresses. The City of Elko fee schedule PDF could not be fetched.",
+   "source": "nv_elko_landfill"
+  },
+  {
+   "topic": "Conflicting older guide",
+   "detail": "The 2019-2020 state Elko guide says free household hazardous waste is taken Thursdays 1:30-4:00 p.m. by appointment, and that oil, antifreeze and car batteries need no appointment. The city's current sheet says to call for an appointment and gives landfill hours. Follow the current sheet and call first.",
+   "source": "nv_elko_guide"
+  },
+  {
+   "topic": "Who may use the landfill",
+   "detail": "The city page says the landfill serves the City of Elko and surrounding areas. It does not say county residents outside the city may use it, so call before a trip.",
+   "source": "nv_elko_landfill"
+  }
+ ],
+ "contact": {
+  "name": "Nevada Division of Environmental Protection, Nevada Recycles",
+  "phone": "1-800-597-5865",
+  "url": "https://ndep.nv.gov/nevada-recycles"
+ },
+ "directory": {
+  "title": "Where Can I Recycle & Take My Waste? (by county)",
+  "url": "https://ndep.nv.gov/nevada-recycles/recycle/where-can-i-recycle",
+  "agency": "Nevada Division of Environmental Protection"
+ },
+ "unverified": "Elko County's own solid waste pages were not found, so county bin-site and Jackpot transfer station hours are unverified. State electronics, paint, mercury and battery stewardship rules were not checked. The landfill ZIP (89801) is taken from the city's Elko address. Lead-acid battery and motor oil acceptance come from the 2016 plan and an undated sheet. Whether residents outside Elko city may use the landfill is not stated. The city landfill fee schedule and recycling flyer could not be fetched (404).",
+ "layer_only": true
+}

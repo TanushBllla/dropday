@@ -1,0 +1,228 @@
+{
+ "_about": "Butte County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Butte County",
+ "state": "CA",
+ "sources": {
+  "ca_chico_hhw": {
+   "title": "City of Chico: Household Hazardous Waste (Butte Regional HHW Facility)",
+   "url": "https://chicoca.gov/City-Services/Trash--Recycling/Household-Hazardous-Waste/",
+   "date": "undated web page (fee schedule linked there is labeled updated 07-06-2026)"
+  },
+  "ca_calrecycle_ewaste": {
+   "title": "CalRecycle: Electronics",
+   "url": "https://calrecycle.ca.gov/electronics/",
+   "date": "undated web page"
+  },
+  "ca_calrecycle_hhw": {
+   "title": "CalRecycle: Household Hazardous Waste",
+   "url": "https://calrecycle.ca.gov/homehazwaste/",
+   "date": "undated web page"
+  },
+  "ca_calrecycle_usedoil": {
+   "title": "CalRecycle: Used Oil Recycling",
+   "url": "https://calrecycle.ca.gov/usedoil/",
+   "date": "undated web page"
+  },
+  "ca_paintcare": {
+   "title": "PaintCare: California",
+   "url": "https://www.paintcare.org/states/california/",
+   "date": "undated web page"
+  }
+ },
+ "facilities": {
+  "butte_regional_hhw": {
+   "name": "Butte Regional Household Hazardous Waste Facility",
+   "address": "1101 Marauder Street, Chico, CA 95973",
+   "where": "Chico Airport Industrial Park, behind A/C Industrial Services offices",
+   "phone": "1-866-429-2288",
+   "sources": [
+    "ca_chico_hhw"
+   ],
+   "regular_hours": {
+    "Fri": [
+     [
+      "09:00",
+      "13:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "09:00",
+      "16:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Friday and Saturday only. No appointment needed for residents.",
+    "The city page lists no holiday closure dates, so call before going on a holiday weekend.",
+    "The city page is undated and says residents of the whole county \"can now\" use the site. Call 1-866-429-2288 to confirm hours before a first visit."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Open to all Butte County residents under an agreement between the City of Chico and Butte County.",
+    "Show proof of residency, such as a garbage or utility bill.",
+    "Small businesses go by appointment only (530-343-5488) and pay a fee."
+   ],
+   "prep": [
+    "Bring proof of residency.",
+    "Keep products in original or labeled containers.",
+    "Do not carry more than 5 gallons or 50 pounds at one time. Stay in your vehicle at the site.",
+    "Not accepted: smoke detectors, ammunition, explosives, tires, radioactive or infectious waste, household trash."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "verify",
+   "facility": null,
+   "why": "The Butte Regional hazardous waste site takes TVs and monitors with picture tubes (CRTs). Its page does not say it takes laptops, computers or flat-screen TVs, so call 1-866-429-2288 first. CalRecycle says to use its eRecycle directory to find an e-waste collector. California treats broken CRTs and mercury bulbs from devices as hazardous waste.",
+   "sources": [
+    "ca_chico_hhw",
+    "ca_calrecycle_ewaste"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "No official page I could read says where to take plastic bags in Butte County. The Butte County website was blocked to me, so I could not check this item.",
+   "sources": []
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "No official page I could read covers used clothing or textiles in Butte County. The Butte County website was blocked to me, so I could not check this item.",
+   "sources": []
+  },
+  "yard_waste": {
+   "route": "verify",
+   "facility": null,
+   "why": "No official page I could read covers yard waste drop-off or curbside rules for the whole county. Rules differ by town, so check your town or hauler. The Butte County website was blocked to me, so I could not check this item.",
+   "sources": []
+  },
+  "paint_oil": {
+   "route": "facility",
+   "facility": "butte_regional_hhw",
+   "why": "The Butte Regional site takes oil-based paint, stains, varnish and paint thinner from county residents for free. Bring proof of residency, like a utility bill. Do not put it in the trash.",
+   "sources": [
+    "ca_chico_hhw"
+   ]
+  },
+  "paint_latex": {
+   "route": "facility",
+   "facility": "butte_regional_hhw",
+   "why": "The Butte Regional site takes latex paint from county residents. PaintCare also runs free paint drop-off sites in California; find one at https://www.paintcare.org/drop-off-sites/. The sources I read do not say whether dried latex paint can go in the trash.",
+   "sources": [
+    "ca_chico_hhw",
+    "ca_paintcare"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "facility",
+   "facility": "butte_regional_hhw",
+   "why": "The Butte Regional site lists household batteries as accepted from county residents. Bring proof of residency. The page does not say whether alkaline batteries may go in the trash.",
+   "sources": [
+    "ca_chico_hhw"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "facility",
+   "facility": "butte_regional_hhw",
+   "why": "The Butte Regional site lists household batteries as accepted. Its page does not name lithium or button batteries, so call 1-866-429-2288 if unsure. Bring proof of residency.",
+   "sources": [
+    "ca_chico_hhw"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "facility",
+   "facility": "butte_regional_hhw",
+   "why": "The Butte Regional site lists car batteries as accepted from county residents. Bring proof of residency.",
+   "sources": [
+    "ca_chico_hhw"
+   ]
+  },
+  "motor_oil": {
+   "route": "facility",
+   "facility": "butte_regional_hhw",
+   "why": "The Butte Regional site takes used motor oil and filters from county residents. CalRecycle also lists certified oil collection centers at https://www2.calrecycle.ca.gov/UsedOil/CertifiedCenters/. Keep oil in a clean container with nothing mixed in.",
+   "sources": [
+    "ca_chico_hhw",
+    "ca_calrecycle_usedoil"
+   ]
+  },
+  "household_chemicals": {
+   "route": "facility",
+   "facility": "butte_regional_hhw",
+   "why": "The Butte Regional site takes cleaners, drain and oven cleaner, pesticides, pool chemicals and similar products from county residents. California says hazardous waste must not go in the garbage or down drains.",
+   "sources": [
+    "ca_chico_hhw",
+    "ca_calrecycle_hhw"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "The sources I read do not say how to handle empty aerosol cans. Call 1-866-429-2288 or your hauler.",
+   "sources": [
+    "ca_chico_hhw"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "facility",
+   "facility": "butte_regional_hhw",
+   "why": "The Butte Regional site lists aerosol cans as accepted from county residents. Bring proof of residency.",
+   "sources": [
+    "ca_chico_hhw"
+   ]
+  },
+  "aerosol_other": {
+   "route": "facility",
+   "facility": "butte_regional_hhw",
+   "why": "The Butte Regional site lists aerosol cans as accepted from county residents. Bring proof of residency.",
+   "sources": [
+    "ca_chico_hhw"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "verify",
+   "facility": null,
+   "why": "No official page I could read says what curbside paper and cardboard rules apply across the county. Check with your town or hauler. The Butte County website was blocked to me, so I could not check this item.",
+   "sources": []
+  }
+ },
+ "flags": [
+  {
+   "topic": "Butte County site blocked",
+   "detail": "buttecounty.net returned 403 Forbidden, so Neal Road Recycling and Waste Facility (1023 Neal Road, Paradise) hours and accepted items could not be verified from an official page and it is not listed as a facility.",
+   "source": "blocked"
+  },
+  {
+   "topic": "ZIP code",
+   "detail": "The city page gives no ZIP for the HHW site. 95973 comes from a Recology page (a hauler, not an official source).",
+   "source": "ca_chico_hhw"
+  },
+  {
+   "topic": "Hours source",
+   "detail": "Hours are from the City of Chico page, which has no date. Call 1-866-429-2288 to confirm.",
+   "source": "ca_chico_hhw"
+  },
+  {
+   "topic": "No 2027 event dates",
+   "detail": "No one-day collection events were found.",
+   "source": "none"
+  }
+ ],
+ "contact": {
+  "name": "Butte Regional HHW Facility (24-hour information line)",
+  "phone": "1-866-429-2288",
+  "url": "https://chicoca.gov/City-Services/Trash--Recycling/Household-Hazardous-Waste/"
+ },
+ "directory": {
+  "title": "CalRecycle: Household Hazardous Waste",
+  "url": "https://calrecycle.ca.gov/homehazwaste/",
+  "agency": "CalRecycle"
+ },
+ "unverified": "buttecounty.net was blocked (403), so county Public Works pages, Neal Road hours, county e-waste and yard waste rules were not read. Plastic bags, textiles, yard waste, empty aerosol and curbside paper are unverified. DTSC site also returned 403.",
+ "layer_only": true
+}

@@ -1,0 +1,219 @@
+{
+ "_about": "Montgomery County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Montgomery County",
+ "state": "OH",
+ "sources": {
+  "oh_epa_battery_fs": {
+   "title": "Ohio EPA: Safe Recycling and Disposal of Household Batteries",
+   "url": "https://dam.assets.ohio.gov/image/upload/epa.ohio.gov/Portals/31/document/general/Battery-Disposal-FS.pdf",
+   "date": "undated PDF"
+  },
+  "oh_epa_battery_chart": {
+   "title": "Ohio EPA: Household battery chart",
+   "url": "https://dam.assets.ohio.gov/image/upload/epa.ohio.gov/Portals/31/document/general/Battery-Chart.pdf",
+   "date": "undated PDF"
+  },
+  "oh_epa_hhw_guide": {
+   "title": "Ohio EPA: Handling Household Hazardous Waste",
+   "url": "https://dam.assets.ohio.gov/image/upload/epa.ohio.gov/Portals/41/p2/HouseholdHW.pdf",
+   "date": "April 2015"
+  },
+  "oh_epa_hhw_events": {
+   "title": "Ohio EPA: Special Collection Events by solid waste management district (Montgomery: HHW Tuesdays and Saturdays at the transfer station; electronics year-round)",
+   "url": "https://dam.assets.ohio.gov/image/upload/epa.ohio.gov/Portals/34/document/general/HHW%20collection%20events.pdf",
+   "date": "December 2021"
+  },
+  "oh_kettering_hhw": {
+   "title": "City of Kettering: How do I dispose of household hazardous waste?",
+   "url": "https://www.ketteringoh.org/question/dispose-household-hazardous-waste",
+   "date": "undated web page"
+  },
+  "oh_greene_solid_waste": {
+   "title": "Greene County Environmental Services: Residential Solid Waste (lists the Montgomery County Transfer Station address)",
+   "url": "https://recycle.greenecountyohio.gov/residential-solid-waste",
+   "date": "page last updated October 1, 2026"
+  }
+ },
+ "facilities": {
+  "mc_moraine_transfer": {
+   "name": "Montgomery County Transfer and Recycling Facility (Solid Waste District)",
+   "address": "1001 Encrete Lane, Moraine, OH 45439",
+   "where": "County solid waste district household hazardous waste and recycling drop-off in Moraine",
+   "phone": "937-225-4999",
+   "sources": [
+    "oh_kettering_hhw",
+    "oh_epa_hhw_events",
+    "oh_greene_solid_waste"
+   ],
+   "regular_hours": {},
+   "schedule_notes": [
+    "County pages (mcohio.org, the district's site) block automated access (403), so current hours could not be confirmed.",
+    "Ohio EPA's December 2021 list says household hazardous waste is collected Tuesdays and Saturdays at the transfer station. That list is old, so call before you go.",
+    "Kettering's city page says to call 937-225-4999 or see the district website for hours and fees."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": false,
+   "eligibility": [
+    "Ohio EPA says district programs are usually for district residents only and may charge fees. Kettering's city page says household hazardous waste can be taken to this facility but does not say who may use it. Call to confirm."
+   ],
+   "prep": [
+    "Tape the ends of batteries or bag each one (Ohio EPA).",
+    "Ohio EPA says these programs take household items only, not business waste."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "verify",
+   "facility": null,
+   "why": "Ohio EPA's 2021 list says the Montgomery County transfer station takes electronics year-round, and Kettering says not to put electronics in the trash or recycling. The county page could not be read, so hours and fees are not confirmed. Call 937-225-4999.",
+   "sources": [
+    "oh_epa_hhw_events",
+    "oh_kettering_hhw"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "The official sources we could read do not say. Ohio EPA says not to put batteries or other non-recyclables in curbside or drop-off recycling. Ask the district or your city about plastic bags.",
+   "sources": [
+    "oh_epa_battery_fs"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "The official sources we could read do not say anything about clothing or textiles. Ask the district or your city.",
+   "sources": []
+  },
+  "yard_waste": {
+   "route": "verify",
+   "facility": null,
+   "why": "The official sources we could read do not cover yard waste. Rules are set by each city, so check your city's page.",
+   "sources": []
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": "mc_moraine_transfer",
+   "why": "Ohio EPA says some collection events no longer take paint, so check first. Kettering says paint can go to the district's Moraine facility, but hours could not be confirmed. Call 937-225-4999.",
+   "sources": [
+    "oh_epa_hhw_guide",
+    "oh_kettering_hhw"
+   ]
+  },
+  "paint_latex": {
+   "route": "home",
+   "facility": null,
+   "why": "Ohio EPA says paint can go to a landfill only after it is solidified, because landfills cannot take liquid. Let it dry with the lid off, and use kitty litter or sawdust to speed it up. Liquid paint is not for the trash.",
+   "sources": [
+    "oh_epa_hhw_guide"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "home",
+   "facility": null,
+   "why": "Ohio EPA says single-use alkaline and zinc-carbon batteries can be thrown in household trash. Never put them in curbside recycling.",
+   "sources": [
+    "oh_epa_battery_fs",
+    "oh_epa_battery_chart"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "verify",
+   "facility": null,
+   "why": "Ohio EPA says rechargeable, lithium and button batteries must not go in the trash or any recycling bin. Tape the ends or bag each one. Take them to a participating store or a hazardous waste collection. Kettering says batteries can go to the district's Moraine facility, but hours could not be confirmed. Call 937-225-4999.",
+   "sources": [
+    "oh_epa_battery_fs",
+    "oh_epa_battery_chart",
+    "oh_kettering_hhw"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "verify",
+   "facility": null,
+   "why": "Ohio law bars car, motorcycle and boat lead-acid batteries from landfills, so they must be recycled. Ohio EPA says retailers must take your old battery when you buy a new one. Ask the district whether the transfer station also takes them.",
+   "sources": [
+    "oh_epa_hhw_guide",
+    "oh_epa_battery_fs"
+   ]
+  },
+  "motor_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "Ohio EPA says take used oil in a sealed container to a collection center. Many service stations and auto parts stores take it, so call ahead. The district's page could not be read, so we cannot say whether the transfer station takes it.",
+   "sources": [
+    "oh_epa_hhw_guide"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": "mc_moraine_transfer",
+   "why": "Ohio EPA says household hazardous waste such as pesticides must not go in the trash or down the drain. Kettering says household hazardous waste, including pool chemicals, can go to the district's Moraine facility, but hours and who may use it could not be confirmed. Call 937-225-4999.",
+   "sources": [
+    "oh_epa_hhw_guide",
+    "oh_kettering_hhw"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "The official sources we could read do not say how to handle empty aerosol cans. Ask the district or your city.",
+   "sources": []
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "The official sources we could read do not say how to handle spray paint cans that are not empty. Call the Montgomery County Solid Waste District at 937-225-4999 before you go.",
+   "sources": []
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "The official sources we could read do not say how to handle aerosol cans that are not empty. Call the Montgomery County Solid Waste District at 937-225-4999 before you go.",
+   "sources": []
+  },
+  "cardboard_paper": {
+   "route": "verify",
+   "facility": null,
+   "why": "The official sources we could read do not say what paper and cardboard curbside programs take. Your city sets this. Ohio EPA says no batteries in any recycling bin.",
+   "sources": [
+    "oh_epa_battery_fs"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "County site blocked",
+   "detail": "mcohio.org, where the district's site (mcswd.org) redirects, refused access (403) to every page tried, so no county hours, fees, eligibility, events or 2027 dates were read.",
+   "source": "oh_epa_hhw_events"
+  },
+  {
+   "topic": "Old state list",
+   "detail": "Ohio EPA's collection list is dated December 2021 and may be out of date. Its Tuesday and Saturday HHW days were not used as regular hours.",
+   "source": "oh_epa_hhw_events"
+  },
+  {
+   "topic": "Ohio EPA pages moved",
+   "detail": "Several Ohio EPA pages (district list, electronics, HHW) returned 404.",
+   "source": "oh_epa_hhw_guide"
+  },
+  {
+   "topic": "Ohio EPA guide is old",
+   "detail": "Ohio EPA's household hazardous waste guide is dated April 2015. It was used only for general advice and state law.",
+   "source": "oh_epa_hhw_guide"
+  }
+ ],
+ "contact": {
+  "name": "Montgomery County Solid Waste District",
+  "phone": "937-225-4999",
+  "url": "https://www.mcswd.org"
+ },
+ "directory": {
+  "title": "Ohio EPA: recycling facility locator (link printed in Ohio EPA's battery fact sheet; page returned 404 on 2026-12-16)",
+  "url": "https://epa.ohio.gov/recycling-facility-locator",
+  "agency": "Ohio EPA"
+ },
+ "unverified": "No county page was readable (blocked). Search-result summaries mention weekly Tuesday HHW hours and proof of residency, but they were not read on an official page, so they are not used as hours. Hours, residency rules, fees, electronics and aerosol acceptance, yard waste, textiles, plastic bags, curbside paper rules, and any 2027 event dates are unconfirmed. The Ohio EPA directory link returned 404 when checked on 2026-12-16 and may have moved.",
+ "layer_only": true
+}

@@ -1,0 +1,463 @@
+{
+  "region": "Twin township, Preble County, OH",
+  "town": {
+    "name": "Twin township",
+    "county": "Preble County, OH",
+    "geoid": "3913577994",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.prebco.org/172/Solid-Waste-District, call Preble County Solid Waste District at 937-456-6880.",
+  "sources": {
+    "oh_preble_recycling": {
+      "title": "Preble County Recycles (Solid Waste Management District)",
+      "url": "https://www.prebco.org/306/Recycling",
+      "last_checked": "2026-12-15"
+    },
+    "oh_preble_ewaste": {
+      "title": "Preble County Electronics Recycling",
+      "url": "https://www.prebco.org/336/Electronics-Recycling",
+      "last_checked": "2026-12-15"
+    },
+    "oh_preble_yard": {
+      "title": "Preble County Yard Waste Recycling",
+      "url": "https://www.prebco.org/339/Yard-Waste-Recycling",
+      "last_checked": "2026-12-15"
+    },
+    "oh_preble_landfill": {
+      "title": "Preble County Sanitary Landfill (hours and rates)",
+      "url": "https://www.prebco.org/341/Sanitary-Landfill",
+      "last_checked": "2026-12-15"
+    },
+    "oh_preble_hhw": {
+      "title": "Preble County Household Hazardous Waste",
+      "url": "https://www.prebco.org/342/Household-Hazardous-Waste",
+      "last_checked": "2026-12-15"
+    },
+    "oh_preble_swd": {
+      "title": "Preble County Solid Waste District",
+      "url": "https://www.prebco.org/172/Solid-Waste-District",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "Ohio EPA unreachable",
+      "detail": "epa.ohio.gov returned 404 for every page tried, and search was unavailable, so no state-law, statewide-program or district-directory pages were checked.",
+      "source": "oh_preble_recycling"
+    },
+    {
+      "topic": "Winter Saturdays",
+      "detail": "The landfill is closed Saturdays in winter. The pages disagree on when: the first Saturday in December, or the months of December through February. It reopens the first Saturday in March.",
+      "source": "oh_preble_landfill"
+    },
+    {
+      "topic": "No event dates",
+      "detail": "No 2027 collection event dates are posted; the county list of events covers school and fair programs only.",
+      "source": "oh_preble_recycling"
+    },
+    {
+      "topic": "TVs",
+      "detail": "The electronics trailer does not accept any TVs.",
+      "source": "oh_preble_ewaste"
+    },
+    {
+      "topic": "Holiday closures",
+      "detail": "The landfill is closed on holidays but no dates are listed.",
+      "source": "oh_preble_landfill"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Preble County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "oh_preble_recycling"
+    }
+  ],
+  "facilities": {
+    "oh_preble_landfill": {
+      "name": "Preble County Landfill (recycling, electronics trailer, household hazardous waste trailer)",
+      "address": "4239 US Route 127 S, Eaton, OH 45320",
+      "where": "Preble County Landfill; electronics trailer and household hazardous waste trailer are on site; used oil and antifreeze go behind the weigh station (ask the attendant).",
+      "regular_hours": {
+        "Mon": [
+          [
+            "08:30",
+            "16:00"
+          ]
+        ],
+        "Tue": [
+          [
+            "08:30",
+            "16:00"
+          ]
+        ],
+        "Wed": [
+          [
+            "08:30",
+            "16:00"
+          ]
+        ],
+        "Thu": [
+          [
+            "08:30",
+            "16:00"
+          ]
+        ],
+        "Fri": [
+          [
+            "08:30",
+            "16:00"
+          ]
+        ]
+      },
+      "phone": "937-456-2621",
+      "sources": [
+        "oh_preble_landfill",
+        "oh_preble_hhw",
+        "oh_preble_ewaste",
+        "oh_preble_yard",
+        "oh_preble_recycling"
+      ],
+      "schedule_notes": [
+        "Monday to Friday 8:30 AM to 4:00 PM all year.",
+        "Closed Sunday and holidays; the county does not list its holiday dates."
+      ],
+      "closures": [],
+      "closures_checked": false,
+      "eligibility_known": true,
+      "eligibility": [
+        "The household hazardous waste trailer is for residents only and is free for Preble County residents."
+      ],
+      "prep": [
+        "Take yard waste out of plastic bags.",
+        "Dry out latex paint at home instead; the trailer does not take it.",
+        "Ask the attendant about used oil and antifreeze."
+      ]
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "facility",
+        "facility": "oh_preble_landfill",
+        "why": "Preble County takes computers, laptops, monitors, printers and other electronics free at the landfill electronics trailer during landfill hours (Monday to Friday). It does NOT take any TVs (CRT, LCD, LED or plasma), so TVs need another plan.",
+        "sources": [
+          "oh_preble_ewaste"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "facility",
+        "facility": "oh_preble_landfill",
+        "why": "Preble County takes computers, laptops, monitors, printers and other electronics free at the landfill electronics trailer during landfill hours (Monday to Friday). It does NOT take any TVs (CRT, LCD, LED or plasma), so TVs need another plan.",
+        "sources": [
+          "oh_preble_ewaste"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The county recycling list covers #1 and #2 bottles and jugs but does not mention plastic bags or film. Ask the district at 937-456-2621 before you bring them. Call Preble County Solid Waste District at 937-456-6880.",
+        "sources": [
+          "oh_preble_recycling"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "facility",
+          "facility": "oh_preble_landfill",
+          "why": "Oil-based paint goes in the free household hazardous waste trailer at the landfill (residents only).",
+          "sources": [
+            "oh_preble_hhw"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "home",
+          "why": "No trip needed: the county does not take latex paint at the trailer. It says to take the lid off and let the paint dry (kitty litter speeds this up). Once dry, set the open can out with your trash, or the landfill will accept it.",
+          "sources": [
+            "oh_preble_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. Oil-based paint goes in the free household hazardous waste trailer at the landfill (residents only). No trip needed: the county does not take latex paint at the trailer. It says to take the lid off and let the paint dry (kitty litter speeds this up). Once dry, set the open can out with your trash, or the landfill will accept it. Call Preble County Solid Waste District at 937-456-6880.",
+          "sources": [
+            "oh_preble_hhw"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "facility",
+          "facility": "oh_preble_landfill",
+          "why": "The county electronics page says the landfill electronics trailer takes batteries of all kinds. The county pages do not say whether alkaline batteries may go in the trash.",
+          "sources": [
+            "oh_preble_ewaste",
+            "oh_preble_hhw"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "facility",
+          "facility": "oh_preble_landfill",
+          "why": "The household hazardous waste trailer takes nickel-cadmium, lithium, mercury and silver oxide batteries free for residents; the electronics page says batteries of all kinds.",
+          "sources": [
+            "oh_preble_hhw",
+            "oh_preble_ewaste"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "facility",
+          "facility": "oh_preble_landfill",
+          "why": "The household hazardous waste trailer at the landfill lists lead-acid batteries. It is free for residents.",
+          "sources": [
+            "oh_preble_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "facility",
+          "facility": "oh_preble_landfill",
+          "why": "The county electronics page says the landfill electronics trailer takes batteries of all kinds. The county pages do not say whether alkaline batteries may go in the trash.",
+          "sources": [
+            "oh_preble_ewaste",
+            "oh_preble_hhw"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "facility",
+        "facility": "oh_preble_landfill",
+        "why": "Used oil is taken at the landfill. It is placed behind the weigh station, so ask the office attendant. Antifreeze and lubricants go there too.",
+        "sources": [
+          "oh_preble_hhw"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "facility",
+        "facility": "oh_preble_landfill",
+        "why": "The free household hazardous waste trailer takes cleaners, drain cleaner, bleach, ammonia, acids, pool chemicals, pesticides, herbicides and adhesives. Residents only.",
+        "sources": [
+          "oh_preble_hhw"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The county pages do not say where to take used clothing or textiles. Call the solid waste district at 937-456-6880. Call Preble County Solid Waste District at 937-456-6880.",
+        "sources": [
+          "oh_preble_swd"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "facility",
+        "facility": "oh_preble_landfill",
+        "why": "The landfill takes grass clippings, tree limbs, brush, shrubs and leaves. Take them out of plastic bags. The landfill rate list shows yard waste at $10.00 per ton with a $15.00 minimum.",
+        "sources": [
+          "oh_preble_yard",
+          "oh_preble_landfill"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "oh_preble_recycling"
+        ],
+        "why": "OneTrip couldn't confirm Twin township's curbside pickup for paper and cardboard. Call Preble County Solid Waste District at 937-456-6880."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The county pages do not say how to handle empty aerosol cans. The recycling page says steel and aluminum cans are accepted but does not name aerosols. Call 937-456-2621. Call Preble County Solid Waste District at 937-456-6880.",
+          "sources": [
+            "oh_preble_recycling"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "facility",
+          "facility": "oh_preble_landfill",
+          "why": "The household hazardous waste trailer lists aerosols, with the nozzle broken off. Ask the attendant how to prepare spray paint cans.",
+          "sources": [
+            "oh_preble_hhw"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "facility",
+          "facility": "oh_preble_landfill",
+          "why": "The household hazardous waste trailer lists aerosols, with the nozzle broken off. Ask the attendant before you bring them.",
+          "sources": [
+            "oh_preble_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "facility",
+          "facility": "oh_preble_landfill",
+          "why": "The household hazardous waste trailer lists aerosols, with the nozzle broken off. Ask the attendant how to prepare spray paint cans.",
+          "sources": [
+            "oh_preble_hhw"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Twin township's policy for bottles and cans, so it won't guess. Call Preble County Solid Waste District at 937-456-6880.",
+        "sources": [
+          "oh_preble_recycling"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Twin township's policy for fluorescent tubes, so it won't guess. Call Preble County Solid Waste District at 937-456-6880.",
+          "sources": [
+            "oh_preble_recycling"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Twin township's policy for CFLs, so it won't guess. Call Preble County Solid Waste District at 937-456-6880.",
+          "sources": [
+            "oh_preble_recycling"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Twin township's policy for LED and older-style bulbs, so it won't guess. Call Preble County Solid Waste District at 937-456-6880.",
+          "sources": [
+            "oh_preble_recycling"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Preble County Solid Waste District at 937-456-6880.",
+          "sources": [
+            "oh_preble_recycling"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Twin township's policy for car tires, so it won't guess. Call Preble County Solid Waste District at 937-456-6880.",
+        "sources": [
+          "oh_preble_recycling"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Twin township's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Preble County Solid Waste District at 937-456-6880.",
+          "sources": [
+            "oh_preble_recycling"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Twin township's policy for large appliances, so it won't guess. Call Preble County Solid Waste District at 937-456-6880.",
+          "sources": [
+            "oh_preble_recycling"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Twin township's policy for scrap metal, so it won't guess. Call Preble County Solid Waste District at 937-456-6880.",
+          "sources": [
+            "oh_preble_recycling"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Preble County Solid Waste District at 937-456-6880.",
+          "sources": [
+            "oh_preble_recycling"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Twin township's policy for propane tanks, so it won't guess. Call Preble County Solid Waste District at 937-456-6880.",
+          "sources": [
+            "oh_preble_recycling"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Twin township sends these, so it won't guess. Never put one in the trash or recycling. Call Preble County Solid Waste District at 937-456-6880.",
+          "sources": [
+            "oh_preble_recycling"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Preble County Solid Waste District at 937-456-6880.",
+          "sources": [
+            "oh_preble_recycling"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "oh_preble_recycling"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

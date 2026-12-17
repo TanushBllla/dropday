@@ -1,0 +1,537 @@
+{
+  "region": "Sauratown township, Stokes County, NC",
+  "town": {
+    "name": "Sauratown township",
+    "county": "Stokes County, NC",
+    "geoid": "3716992852",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.co.stokes.nc.us/departments/public_works__solid_waste.php, call Stokes County Public Works/Solid Waste at 336-593-2415.",
+  "sources": {
+    "stokes_swpage": {
+      "title": "Stokes County Public Works/Solid Waste",
+      "url": "https://www.co.stokes.nc.us/departments/public_works__solid_waste.php",
+      "last_checked": "2026-12-15"
+    },
+    "stokes_green": {
+      "title": "Stokes County Green Box Sites",
+      "url": "https://www.co.stokes.nc.us/departments/stokes_county_green_box_sites.php",
+      "last_checked": "2026-12-15"
+    },
+    "stokes_transfer": {
+      "title": "Waste Transfer & Recycling Station (hours, holiday schedule, accepted items, fees)",
+      "url": "https://www.co.stokes.nc.us/departments/waste_transfer___recycling_station.php",
+      "last_checked": "2026-12-15"
+    },
+    "stokes_oilnews": {
+      "title": "Transfer station accepting used oil/filters",
+      "url": "https://www.co.stokes.nc.us/news_detail_T1_R175.php",
+      "last_checked": "2026-12-15"
+    },
+    "stokes_battnews": {
+      "title": "North Carolina Battery Disposal (county public notice on lithium-ion battery law)",
+      "url": "https://www.co.stokes.nc.us/news_detail_T1_R167.php",
+      "last_checked": "2026-12-15"
+    },
+    "nc_elec": {
+      "title": "NC DEQ: Recycling opportunities for North Carolina households (electronics)",
+      "url": "https://deq.nc.gov/conservation/recycling/electronics/house-holds",
+      "last_checked": "2026-12-15"
+    },
+    "nc_batt": {
+      "title": "NC DEQ: Batteries (lead-acid battery law)",
+      "url": "https://deq.nc.gov/about/divisions/waste-management/waste-management-permit-guidance/solid-waste-section/batteries",
+      "last_checked": "2026-12-15"
+    },
+    "nc_hhw": {
+      "title": "NC DEQ: Household Hazardous Waste",
+      "url": "https://deq.nc.gov/about/divisions/waste-management/waste-management-permit-guidance/solid-waste-section/household-hazardous-waste",
+      "last_checked": "2026-12-15"
+    },
+    "nc_hhw_perm": {
+      "title": "NC DEQ: Permanent household hazardous waste collection facilities",
+      "url": "https://deq.nc.gov/about/divisions/waste-management/hhw/permanent-collection-facilities",
+      "last_checked": "2026-12-15"
+    },
+    "nc_hhw_temp": {
+      "title": "NC DEQ: Temporary HHW collection events",
+      "url": "https://edocs.deq.nc.gov/WasteManagement/0/edoc/1261223/Temp_HHW_Collection_Events.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "nc_oilfilter": {
+      "title": "NC DEQ: Oil filters",
+      "url": "https://deq.nc.gov/conservation/recycling/oil-filters",
+      "last_checked": "2026-12-15"
+    },
+    "nc_fluor": {
+      "title": "NC DEQ: Fluorescent lights and mercury thermostats",
+      "url": "https://deq.nc.gov/conservation/recycling/fluorescent-lights",
+      "last_checked": "2026-12-15"
+    },
+    "nc_lgc": {
+      "title": "NC DEQ: Local government recycling contacts",
+      "url": "https://deq.nc.gov/recycling/lgcontacts",
+      "last_checked": "2026-12-15"
+    },
+    "nc_yard": {
+      "title": "NC DEQ: Yard waste notification sites",
+      "url": "https://deq.nc.gov/about/divisions/waste-management/solid-waste-section/special-wastes-and-alternative-handling/yard-waste",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "Sticker needed at green box sites",
+      "detail": "The county says residents should show a Stokes County Solid Waste sticker at the green box sites. We did not find how stickers are issued.",
+      "source": "stokes_green"
+    },
+    {
+      "topic": "Closed Dec 24-28, 2026 and Jan 1, 2027",
+      "detail": "All sites close Dec 24 through Dec 28 and reopen Dec 29. Closed Jan 1; green boxes reopen Sat Jan 2, transfer station Mon Jan 4.",
+      "source": "stokes_transfer"
+    },
+    {
+      "topic": "Used oil conflict",
+      "detail": "The green box page lists motor oil and antifreeze at six sites, but a Dec 16, 2026 county notice says oil and filters go to the Sizemore Road transfer station only. Call before driving to a green box site.",
+      "source": "stokes_oilnews"
+    },
+    {
+      "topic": "No household hazardous waste center",
+      "detail": "Stokes County is not on DEQ's permanent HHW facility list and no Stokes event is on DEQ's Nov 16, 2026 event list.",
+      "source": "nc_hhw_perm"
+    },
+    {
+      "topic": "Lithium-ion batteries",
+      "detail": "County notice: from Dec 1, 2026 lithium-ion batteries cannot go in trash or recycling. No Stokes drop-off was named.",
+      "source": "stokes_battnews"
+    },
+    {
+      "topic": "Mercury bulbs and thermostats",
+      "detail": "State law bars fluorescent lights and mercury thermostats from unlined landfills; households are encouraged to recycle them. No Stokes drop-off found.",
+      "source": "nc_fluor"
+    },
+    {
+      "topic": "Glass",
+      "detail": "The county says glass is no longer taken at green box sites, but one line says it can be recycled at the transfer station and the Walnut Cove site. Glass is taken at the transfer station.",
+      "source": "stokes_green"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Stokes County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "stokes_swpage"
+    }
+  ],
+  "facilities": {
+    "nc_stokes_transfer": {
+      "name": "Stokes County Waste Transfer & Recycling Station",
+      "address": "2015 Sizemore Road, Germanton, NC 27019",
+      "where": "County transfer station and recycling center",
+      "regular_hours": {
+        "Mon": [
+          [
+            "08:30",
+            "16:30"
+          ]
+        ],
+        "Tue": [
+          [
+            "08:30",
+            "16:30"
+          ]
+        ],
+        "Wed": [
+          [
+            "08:30",
+            "16:30"
+          ]
+        ],
+        "Thu": [
+          [
+            "08:30",
+            "16:30"
+          ]
+        ],
+        "Fri": [
+          [
+            "08:30",
+            "16:30"
+          ]
+        ],
+        "Sat": [
+          [
+            "08:30",
+            "12:00"
+          ]
+        ]
+      },
+      "phone": "336-994-2357",
+      "sources": [
+        "stokes_transfer",
+        "stokes_oilnews",
+        "stokes_swpage"
+      ],
+      "schedule_notes": [
+        "Closed Sundays, major holidays and bad-weather days.",
+        "After the Christmas closure the station reopens Mon Jan 4, 2027 (the green box sites reopen Sat Jan 2)."
+      ],
+      "closures": [
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2027-01-01",
+        "2027-01-02"
+      ],
+      "closures_checked": true,
+      "eligibility_known": true,
+      "eligibility": [
+        "No out-of-county waste is accepted. Bagged household trash is free to residential customers up to 200 pounds per trip."
+      ],
+      "prep": [
+        "Put electronics, appliances and scrap metal in the designated areas.",
+        "Appliances with Freon (refrigerators, air conditioners) go in the staging area.",
+        "Wet paint, liquid stain, pesticides and gas tanks are not accepted. Dry latex paint out with dirt, sand or cat litter first.",
+        "Used oil and filters: this site only."
+      ]
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "facility",
+        "facility": "nc_stokes_transfer",
+        "why": "The county transfer station takes computers and televisions, and any electronics with a cord, at no charge in the designated area. North Carolina has banned computers and TVs from disposal in the trash since July 1, 2011.",
+        "sources": [
+          "stokes_transfer",
+          "nc_elec"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "facility",
+        "facility": "nc_stokes_transfer",
+        "why": "The county transfer station takes computers and televisions, and any electronics with a cord, at no charge in the designated area. North Carolina has banned computers and TVs from disposal in the trash since July 1, 2011.",
+        "sources": [
+          "stokes_transfer",
+          "nc_elec"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The county's recycling lists name plastic bottles and jugs only, and the transfer station says no bags or trays. The county does not say where to take plastic bags, so call 336-593-2415. Call Stokes County Public Works/Solid Waste at 336-593-2415.",
+        "sources": [
+          "stokes_transfer",
+          "stokes_green"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "The county transfer station does not accept wet paint or liquid stain, and Stokes County has no household hazardous waste center on the state's permanent list. Call 336-593-2415 about oil-based paint. Call Stokes County Public Works/Solid Waste at 336-593-2415.",
+          "sources": [
+            "stokes_transfer",
+            "nc_hhw_perm"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "home",
+          "why": "No trip needed: the state says to let paint air dry and mix it with litter. The county transfer station will not take wet paint, but says you can bring it once it is dried with dirt, sand or cat litter. Call 336-994-2357 if unsure.",
+          "sources": [
+            "nc_hhw",
+            "stokes_transfer"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. The county transfer station does not accept wet paint or liquid stain, and Stokes County has no household hazardous waste center on the state's permanent list. Call 336-593-2415 about oil-based paint. No trip needed: the state says to let paint air dry and mix it with litter. The county transfer station will not take wet paint, but says you can bring it once it is dried with dirt, sand or cat litter. Call 336-994-2357 if unsure. Call Stokes County Public Works/Solid Waste at 336-593-2415.",
+          "sources": [
+            "stokes_transfer",
+            "nc_hhw_perm",
+            "nc_hhw"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "No Stokes County or state page we found says how to dispose of alkaline batteries. Call 336-593-2415. Call Stokes County Public Works/Solid Waste at 336-593-2415.",
+          "sources": [
+            "stokes_swpage"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "The county says a North Carolina law (G.S. 130A-309.10, effective Dec 1, 2026) bars lithium-ion batteries, including ones inside devices, from trash and curbside recycling. The county did not name a drop-off site, so call 336-593-2415 or use a store take-back program. Call Stokes County Public Works/Solid Waste at 336-593-2415.",
+          "sources": [
+            "stokes_battnews"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "facility",
+          "facility": "nc_stokes_transfer",
+          "why": "The transfer station takes large batteries such as vehicle and lawn mower batteries. State law bars lead-acid batteries from landfills, and retailers must take them back when you buy a new one.",
+          "sources": [
+            "stokes_transfer",
+            "nc_batt"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. No Stokes County or state page we found says how to dispose of alkaline batteries. Call 336-593-2415. The county says a North Carolina law (G.S. 130A-309.10, effective Dec 1, 2026) bars lithium-ion batteries, including ones inside devices, from trash and curbside recycling. The county did not name a drop-off site, so call 336-593-2415 or use a store take-back program. The transfer station takes large batteries such as vehicle and lawn mower batteries. State law bars lead-acid batteries from landfills, and retailers must take them back when you buy a new one. Call Stokes County Public Works/Solid Waste at 336-593-2415.",
+          "sources": [
+            "stokes_swpage",
+            "stokes_battnews",
+            "stokes_transfer",
+            "nc_batt"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "facility",
+        "facility": "nc_stokes_transfer",
+        "why": "The county accepts used oil and filters at the Sizemore Road transfer station only. The county's main green box page also lists motor oil and antifreeze at six green box sites, but the county's Dec 16, 2026 notice says used oil and filters are taken at the transfer station only. Oil filters are banned from landfills in North Carolina.",
+        "sources": [
+          "stokes_oilnews",
+          "stokes_transfer",
+          "nc_oilfilter"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "The state says household hazardous waste should go to an HHW collection site. Stokes County is not on the state's permanent HHW list and no Stokes event is posted. The transfer station does not take pesticides. Call 336-593-2415. Call Stokes County Public Works/Solid Waste at 336-593-2415.",
+        "sources": [
+          "nc_hhw",
+          "nc_hhw_perm",
+          "nc_hhw_temp",
+          "stokes_transfer"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "No Stokes County page or state page we found lists clothing or textiles. Call the county solid waste office at 336-593-2415. Call Stokes County Public Works/Solid Waste at 336-593-2415.",
+        "sources": [
+          "stokes_swpage"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "The county's drop-off pages do not list yard waste, brush or leaves at any site. Call 336-593-2415 to ask where to take it. Call Stokes County Public Works/Solid Waste at 336-593-2415.",
+        "sources": [
+          "stokes_green",
+          "stokes_transfer"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "stokes_transfer",
+          "stokes_green"
+        ],
+        "why": "OneTrip couldn't confirm Sauratown township's curbside pickup for paper and cardboard. Call Stokes County Public Works/Solid Waste at 336-593-2415."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "No Stokes County or state page we found covers empty aerosol cans. Call 336-593-2415. Call Stokes County Public Works/Solid Waste at 336-593-2415.",
+          "sources": [
+            "stokes_swpage"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "Wet paint is not accepted at the transfer station and Stokes County has no permanent household hazardous waste center. Call 336-593-2415. Call Stokes County Public Works/Solid Waste at 336-593-2415.",
+          "sources": [
+            "stokes_transfer",
+            "nc_hhw_perm"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "The state says household hazardous waste goes to an HHW collection site, but Stokes County has none on the state's permanent list and no event is posted. Call 336-593-2415. Call Stokes County Public Works/Solid Waste at 336-593-2415.",
+          "sources": [
+            "nc_hhw",
+            "nc_hhw_perm",
+            "nc_hhw_temp"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. Wet paint is not accepted at the transfer station and Stokes County has no permanent household hazardous waste center. Call 336-593-2415. The state says household hazardous waste goes to an HHW collection site, but Stokes County has none on the state's permanent list and no event is posted. Call 336-593-2415. Call Stokes County Public Works/Solid Waste at 336-593-2415.",
+          "sources": [
+            "stokes_transfer",
+            "nc_hhw_perm",
+            "nc_hhw",
+            "nc_hhw_temp"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Sauratown township's policy for bottles and cans, so it won't guess. Call Stokes County Public Works/Solid Waste at 336-593-2415.",
+        "sources": [
+          "nc_lgc"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Sauratown township's policy for fluorescent tubes, so it won't guess. Call Stokes County Public Works/Solid Waste at 336-593-2415.",
+          "sources": [
+            "nc_lgc"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Sauratown township's policy for CFLs, so it won't guess. Call Stokes County Public Works/Solid Waste at 336-593-2415.",
+          "sources": [
+            "nc_lgc"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Sauratown township's policy for LED and older-style bulbs, so it won't guess. Call Stokes County Public Works/Solid Waste at 336-593-2415.",
+          "sources": [
+            "nc_lgc"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Stokes County Public Works/Solid Waste at 336-593-2415.",
+          "sources": [
+            "nc_lgc"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Sauratown township's policy for car tires, so it won't guess. Call Stokes County Public Works/Solid Waste at 336-593-2415.",
+        "sources": [
+          "nc_lgc"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Sauratown township's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Stokes County Public Works/Solid Waste at 336-593-2415.",
+          "sources": [
+            "nc_lgc"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Sauratown township's policy for large appliances, so it won't guess. Call Stokes County Public Works/Solid Waste at 336-593-2415.",
+          "sources": [
+            "nc_lgc"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Sauratown township's policy for scrap metal, so it won't guess. Call Stokes County Public Works/Solid Waste at 336-593-2415.",
+          "sources": [
+            "nc_lgc"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Stokes County Public Works/Solid Waste at 336-593-2415.",
+          "sources": [
+            "nc_lgc"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Sauratown township's policy for propane tanks, so it won't guess. Call Stokes County Public Works/Solid Waste at 336-593-2415.",
+          "sources": [
+            "nc_lgc"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Sauratown township sends these, so it won't guess. Never put one in the trash or recycling. Call Stokes County Public Works/Solid Waste at 336-593-2415.",
+          "sources": [
+            "stokes_swpage"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Stokes County Public Works/Solid Waste at 336-593-2415.",
+          "sources": [
+            "nc_lgc"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "stokes_swpage"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

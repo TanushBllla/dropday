@@ -1,0 +1,182 @@
+{
+ "_about": "Colorado's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Colorado",
+ "state": "CO",
+ "sources": {
+  "co_cdphe_ewaste": {
+   "title": "CDPHE: Information on residential electronics and computer waste (403 to direct fetch; content confirmed only through a search result summary, not a saved copy)",
+   "url": "https://cdphe.colorado.gov/hm/information-residential-electronics-and-computer-waste",
+   "date": "undated web page"
+  },
+  "co_cdphe_prohibited": {
+   "title": "CDPHE: Materials prohibited from landfill disposal (not fetched, 403)",
+   "url": "https://cdphe.colorado.gov/hm/prohibited-landfill-disposal",
+   "date": "undated web page"
+  },
+  "co_cdphe_hhw": {
+   "title": "CDPHE: Residential waste management (household hazardous waste) (not fetched, 403)",
+   "url": "https://cdphe.colorado.gov/hm/hhw",
+   "date": "undated web page"
+  },
+  "co_paintcare_co": {
+   "title": "PaintCare: Colorado paint recycling and drop-off locations",
+   "url": "https://www.paintcare.org/states/colorado/",
+   "date": "undated web page, fetched 2026-12-16"
+  },
+  "co_paintcare_products": {
+   "title": "PaintCare: Products We Accept (generic national page; original containers of 5 gallons or less, label, secure lid; thinners, solvents and aerosol coatings not accepted)",
+   "url": "https://www.paintcare.org/products/",
+   "date": "undated web page, fetched 2026-12-16"
+  }
+ },
+ "facilities": {},
+ "items": {
+  "electronics": {
+   "route": "verify",
+   "facility": null,
+   "why": "Colorado bars computers and electronic devices from landfills, so do not put them in the trash. CDPHE points residents to a list and map of electronics recyclers on its electronics page; some recyclers charge a fee, and local governments may run events.",
+   "sources": [
+    "co_cdphe_ewaste",
+    "co_cdphe_prohibited"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "The state page for bags was not readable. Ask your town or county about plastic bag drop-off before you go.",
+   "sources": []
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "The state did not answer this. Ask your town or county about textile recycling or donation.",
+   "sources": []
+  },
+  "yard_waste": {
+   "route": "verify",
+   "facility": null,
+   "why": "The state did not answer this. Rules differ by town, so check your town or county.",
+   "sources": []
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "PaintCare runs 229 year-round drop-off sites across Colorado, open to households and others, in original containers of 5 gallons or less with the label and a secure lid. Use the locator at https://www.paintcare.org/states/colorado/ to find one near you. The PaintCare products page lists oil-based house paint as accepted. Paint thinners and solvents are not accepted there, so ask your county household hazardous waste program about those.",
+   "sources": [
+    "co_paintcare_co",
+    "co_paintcare_products"
+   ]
+  },
+  "paint_latex": {
+   "route": "verify",
+   "facility": null,
+   "why": "PaintCare runs 229 year-round drop-off sites across Colorado, open to households and others, in original containers of 5 gallons or less with the label and a secure lid. Use the locator at https://www.paintcare.org/states/colorado/ to find one near you.",
+   "sources": [
+    "co_paintcare_co",
+    "co_paintcare_products"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "verify",
+   "facility": null,
+   "why": "The state pages we could read do not say alkaline batteries may go in the trash. Ask your county or city before you throw them out.",
+   "sources": []
+  },
+  "battery_rechargeable": {
+   "route": "verify",
+   "facility": null,
+   "why": "The state pages we could read do not list a statewide battery program. Retail sites that take rechargeable batteries exist, but OneTrip cannot pick a store for you. Ask your county household hazardous waste program or check a Call2Recycle locator.",
+   "sources": [
+    "co_cdphe_hhw"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "verify",
+   "facility": null,
+   "why": "The state did not answer this in the pages we could read. Ask your county household hazardous waste program or the store where you buy car batteries.",
+   "sources": [
+    "co_cdphe_hhw"
+   ]
+  },
+  "motor_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "The state did not answer this in the pages we could read. Ask your county household hazardous waste program or an oil-change shop about used oil drop-off.",
+   "sources": [
+    "co_cdphe_hhw"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "Colorado has a statewide household hazardous waste page at CDPHE (cdphe.colorado.gov/hm/hhw). OneTrip could not read it, so check it and your county or city for a collection site and its hours.",
+   "sources": [
+    "co_cdphe_hhw"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "The state did not answer this. Ask your town or county whether empty cans go in curbside recycling.",
+   "sources": []
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "PaintCare does not accept aerosol coatings. Colorado has a statewide household hazardous waste page at CDPHE (cdphe.colorado.gov/hm/hhw). OneTrip could not read it, so check it and your county or city for a collection site and its hours.",
+   "sources": [
+    "co_paintcare_products",
+    "co_cdphe_hhw"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "Colorado has a statewide household hazardous waste page at CDPHE (cdphe.colorado.gov/hm/hhw). OneTrip could not read it, so check it and your county or city for a collection site and its hours.",
+   "sources": [
+    "co_cdphe_hhw"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "verify",
+   "facility": null,
+   "why": "The state did not answer this. Curbside rules differ by town, so check your hauler or town.",
+   "sources": []
+  }
+ },
+ "flags": [
+  {
+   "topic": "State pages blocked",
+   "detail": "cdphe.colorado.gov returned 403 for every direct request, so CDPHE content came only from search result summaries. Re-check by hand.",
+   "source": "co_cdphe_hhw"
+  },
+  {
+   "topic": "Electronics ban",
+   "detail": "Colorado bans electronic devices and computers from landfills; local governments may opt out after a good faith effort.",
+   "source": "co_cdphe_ewaste"
+  },
+  {
+   "topic": "No statewide facility",
+   "detail": "No site open to every resident was found; household hazardous waste is run locally.",
+   "source": "co_cdphe_hhw"
+  },
+  {
+   "topic": "Possible future battery program",
+   "detail": "A search result summary of a CDPHE battery stewardship page says a statewide battery drop-off program starts collecting in 2028. Not confirmed from the page itself and not available now.",
+   "source": "co_cdphe_hhw"
+  }
+ ],
+ "contact": {
+  "name": "CDPHE Hazardous Materials and Waste Management Division",
+  "phone": null,
+  "url": "https://cdphe.colorado.gov/hm/hhw"
+ },
+ "directory": {
+  "title": "CDPHE: Residential waste management",
+  "url": "https://cdphe.colorado.gov/hm/hhw",
+  "agency": "Colorado Department of Public Health and Environment"
+ },
+ "unverified": "CDPHE pages were blocked (403). Call2Recycle also blocked. No phone numbers, hours, trash-disposal rules for alkaline batteries or dried paint, used oil, or bag programs were verified. Recycle Colorado (nonprofit) was not used as a source. Checker: CDPHE pages and Call2Recycle still return 403; the electronics landfill ban rests on a search summary of CDPHE pages. PaintCare site count (229) and accepted list were re-read from saved pages.",
+ "layer_only": true,
+ "light": true
+}

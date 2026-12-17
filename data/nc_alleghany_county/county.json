@@ -1,0 +1,318 @@
+{
+ "_about": "Alleghany County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Alleghany County",
+ "state": "NC",
+ "sources": {
+  "nc_alleghany_ts": {
+   "title": "Alleghany County Transfer Station (county Public Works)",
+   "url": "https://alleghanycounty-nc.gov/transfer-station/",
+   "date": "undated web page (press release dated April 1, 2026)"
+  },
+  "nc_alleghany_fees": {
+   "title": "Alleghany County Solid Waste Disposal Fee Schedule 2026/2027",
+   "url": "https://alleghanycounty-nc.gov/wp-content/uploads/2026/07/SW-Fees-26-27.pdf",
+   "date": "2026-27"
+  },
+  "nc_deq_bans": {
+   "title": "North Carolina Landfill Disposal Bans (NC DEQ)",
+   "url": "https://www.deq.nc.gov/north-carolina-landfill-disposal-bans",
+   "date": "undated web page"
+  },
+  "nc_deq_elec": {
+   "title": "Electronics: Households (NC DEQ)",
+   "url": "https://www.deq.nc.gov/about/divisions/environmental-assistance-and-customer-service/recycling-and-materials-management/recycle-right/special-recyclables/electronics/households",
+   "date": "undated web page"
+  },
+  "nc_deq_batt": {
+   "title": "Lithium-Ion Batteries (NC DEQ)",
+   "url": "https://www.deq.nc.gov/batteries",
+   "date": "undated web page, current Dec 2026"
+  },
+  "nc_deq_lead": {
+   "title": "Lead Acid Batteries (NC DEQ Solid Waste Section)",
+   "url": "https://www.deq.nc.gov/about/divisions/waste-management/solid-waste-section/special-wastes-and-alternative-handling/batteries",
+   "date": "undated web page"
+  },
+  "nc_deq_hhw": {
+   "title": "Household Hazardous Waste (NC DEQ Solid Waste Section)",
+   "url": "https://www.deq.nc.gov/about/divisions/waste-management/solid-waste-section/special-wastes-and-alternative-handling/household-hazardous-waste",
+   "date": "undated web page"
+  },
+  "nc_deq_hhw_perm": {
+   "title": "Permanent HHW Collection Facilities (NC DEQ)",
+   "url": "https://www.deq.nc.gov/about/divisions/waste-management/solid-waste-section/special-wastes-and-alternative-handling/household-hazardous-waste/permanent-household-hazardous-waste-collection-facilities",
+   "date": "undated web page"
+  },
+  "nc_deq_hhw_temp": {
+   "title": "Temporary HHW Collection Events list (NC DEQ)",
+   "url": "https://edocs.deq.nc.gov/WasteManagement/0/edoc/1261223/Temp_HHW_Collection_Events.pdf",
+   "date": "2026-11-16"
+  },
+  "nc_deq_fluor": {
+   "title": "Fluorescent Lights and Mercury Thermostats (NC DEQ)",
+   "url": "https://www.deq.nc.gov/about/divisions/environmental-assistance-and-customer-service/recycling-and-materials-management/recycle-right/special-recyclables/fluorescent-lights-and-mercury-thermostats",
+   "date": "undated web page"
+  },
+  "nc_deq_rmms": {
+   "title": "Recycling and Materials Management (NC DEQ)",
+   "url": "https://www.deq.nc.gov/about/divisions/environmental-assistance-and-customer-service/recycling-and-materials-management",
+   "date": "undated web page"
+  },
+  "nc_alleghany_holidays": {
+   "title": "Alleghany County Holidays (county page; marks Transfer Facility closures)",
+   "url": "https://alleghanycounty-nc.gov/county-holidays/",
+   "date": "2026 table, undated web page"
+  }
+ },
+ "facilities": {
+  "alleghany_transfer_station": {
+   "name": "Alleghany County Transfer Station (Solid Waste / Recycling Drop-Off)",
+   "address": "431 Osborne Road, Sparta, NC 28675",
+   "where": "County transfer station and recycling center drop-off, Sparta.",
+   "phone": "336-372-8053",
+   "sources": [
+    "nc_alleghany_ts",
+    "nc_alleghany_fees",
+    "nc_alleghany_holidays"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "07:00",
+      "17:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "07:00",
+      "17:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "07:00",
+      "17:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "10:00",
+      "19:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "07:00",
+      "17:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Saturday 8 a.m. to 12 p.m. is residential trash only, so it is left out of the hours above for recycling and electronics.",
+    "Hours are as printed on the county page (press release dated April 1, 2026).",
+    "The county holiday page marks the Transfer Facility closed on Friday, Dec 25, 2026. It does not mark Dec 24 or Dec 28 as closed. It lists no 2027 dates yet.",
+    "The county posted a 'Transfer Station Construction' notice on 2026-02-27 with no text; call before a big trip."
+   ],
+   "closures": [
+    "2026-12-25"
+   ],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "Alleghany County Solid Waste sticker must be displayed on every vehicle dropping off household waste. Stickers come with the yearly county tax bill ($108 yearly residential fee in 2026-27).",
+    "A lost or extra sticker is available at the Alleghany County Tax Office, 348 S Main St, Sparta ($10 replacement)."
+   ],
+   "prep": [
+    "Rinse bottles, cans and glass first.",
+    "Sort: co-mingled paper and plastic, separate bins for aluminum, steel and glass.",
+    "Five scrap tires per vehicle per year are free."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "facility",
+   "facility": "alleghany_transfer_station",
+   "why": "The county page says electronics are collected separately for recycling and reuse at the Transfer Station. North Carolina bans computer equipment and TVs from landfills (since July 1, 2011). Display your county solid waste sticker on the vehicle.",
+   "sources": [
+    "nc_alleghany_ts",
+    "nc_deq_bans",
+    "nc_deq_elec",
+    "nc_alleghany_fees"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county page lists plastic bottles and containers with a recycling symbol but does not mention plastic bags or film. Ask the Transfer Station at 336-372-8053 or use a store drop-off.",
+   "sources": [
+    "nc_alleghany_ts"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "Neither the county page nor the state pages say where to take clothing or textiles. Ask the Transfer Station at 336-372-8053.",
+   "sources": [
+    "nc_alleghany_ts"
+   ]
+  },
+  "yard_waste": {
+   "route": "verify",
+   "facility": null,
+   "why": "North Carolina bans yard trash from landfills. The county fee schedule lists brush and evergreen disposal at $60 per ton with a $20 minimum, but the Transfer Station page does not say yard waste is accepted from households. Call 336-372-8053 before you go.",
+   "sources": [
+    "nc_alleghany_fees",
+    "nc_deq_bans",
+    "nc_alleghany_ts"
+   ]
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "The state's household hazardous waste chart gives one paint entry (air dry and mix with litter) and does not separate oil-based paint. Alleghany County is not on the state's permanent HHW list and the county page does not list paint. Call 336-372-8053 before you go.",
+   "sources": [
+    "nc_deq_hhw",
+    "nc_deq_hhw_perm",
+    "nc_alleghany_ts"
+   ]
+  },
+  "paint_latex": {
+   "route": "home",
+   "facility": null,
+   "why": "The state's household hazardous waste chart says for paint: allow to air dry, mix with litter, and for latex buy only what you need. It does not say the county trash takes it, so ask 336-372-8053 if unsure. Do not pour it out wet.",
+   "sources": [
+    "nc_deq_hhw"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "verify",
+   "facility": null,
+   "why": "The state pages we read do not say how to dispose of alkaline batteries. Ask the Transfer Station at 336-372-8053.",
+   "sources": [
+    "nc_alleghany_ts",
+    "nc_deq_hhw"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "verify",
+   "facility": null,
+   "why": "Lithium-ion and rechargeable batteries are banned from North Carolina landfills (effective December 1, 2026) and must not go in trash or recycling. The state says to use a store drop-off (locator: https://batterynetwork.org/locator/) or ask your county for a drop-off site. The county page does not list batteries, so OneTrip cannot pick a store for you.",
+   "sources": [
+    "nc_deq_batt",
+    "nc_deq_bans",
+    "nc_alleghany_ts"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "verify",
+   "facility": null,
+   "why": "North Carolina law bans lead-acid batteries from landfills. Retailers must take them back when you buy a new one. The county page does not list them, so ask a battery retailer or call 336-372-8053.",
+   "sources": [
+    "nc_deq_lead",
+    "nc_deq_bans",
+    "nc_alleghany_ts"
+   ]
+  },
+  "motor_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "North Carolina bans used oil and oil filters from landfills. The state says to take them to a household hazardous waste site, and many auto parts stores also accept used oil. Alleghany has no listed HHW site, so call a local auto parts store or 336-372-8053.",
+   "sources": [
+    "nc_deq_bans",
+    "nc_deq_hhw",
+    "nc_deq_hhw_perm"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "The state says to use up chemicals or bring them to a household hazardous waste site. Alleghany County is not on the permanent HHW list and the Nov 16, 2026 temporary event list has no Alleghany event. Call 336-372-8053 or the state HHW contact at 919-280-4814.",
+   "sources": [
+    "nc_deq_hhw",
+    "nc_deq_hhw_perm",
+    "nc_deq_hhw_temp"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "The sources we read do not say how to handle empty aerosol cans. Ask the Transfer Station at 336-372-8053; steel containers and cans are collected there per the county page.",
+   "sources": [
+    "nc_alleghany_ts"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "The state pages we read do not list aerosol cans. The county page does not either. Call the Transfer Station at 336-372-8053 before you go.",
+   "sources": [
+    "nc_deq_hhw",
+    "nc_deq_hhw_perm",
+    "nc_alleghany_ts"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "The state pages we read do not list aerosol cans. The county page does not either. Call the Transfer Station at 336-372-8053 before you go.",
+   "sources": [
+    "nc_deq_hhw",
+    "nc_deq_hhw_perm",
+    "nc_alleghany_ts"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "facility",
+   "facility": "alleghany_transfer_station",
+   "why": "The county page says paper and paper containers with a recycling symbol go in the co-mingle compactor at the Transfer Station. It does not mention curbside pickup. The page says commercial cardboard is collected separately, so ask about household boxes.",
+   "sources": [
+    "nc_alleghany_ts"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "Sticker required",
+   "detail": "Vehicles need the Alleghany County Solid Waste sticker, included in the yearly county tax bill.",
+   "source": "nc_alleghany_ts"
+  },
+  {
+   "topic": "No household hazardous waste site",
+   "detail": "Alleghany County is not on NC DEQ's permanent HHW facility list, and the 11/16/2026 temporary event list shows no Alleghany event. Neighboring Ashe and Watauga counties are listed, but we did not check whether they accept Alleghany residents.",
+   "source": "nc_deq_hhw_perm"
+  },
+  {
+   "topic": "Construction",
+   "detail": "The county posted a Transfer Station Construction notice on 2026-02-27 with no text. Hours may change.",
+   "source": "nc_alleghany_ts"
+  },
+  {
+   "topic": "Saturday",
+   "detail": "Saturday 8-12 is residential trash only.",
+   "source": "nc_alleghany_ts"
+  },
+  {
+   "topic": "Lithium-ion ban",
+   "detail": "Lithium-ion batteries are banned from NC landfills effective December 1, 2026.",
+   "source": "nc_deq_bans"
+  },
+  {
+   "topic": "Holiday closures",
+   "detail": "The county holiday page lists the Transfer Facility closed Dec 25, 2026. No 2027 holiday dates are posted yet.",
+   "source": "nc_alleghany_holidays"
+  }
+ ],
+ "contact": {
+  "name": "NC DEQ Recycling and Materials Management (Matt James); county Transfer Station 336-372-8053",
+  "phone": "919-707-8142",
+  "url": "https://www.deq.nc.gov/about/divisions/environmental-assistance-and-customer-service/recycling/deacs-recycling-staff"
+ },
+ "directory": {
+  "title": "NC DEQ Recycling and Materials Management (local government recycling programs and special recyclables)",
+  "url": "https://www.deq.nc.gov/about/divisions/environmental-assistance-and-customer-service/recycling-and-materials-management",
+  "agency": "NC Department of Environmental Quality"
+ },
+ "unverified": "No county page mentions household hazardous waste, paint, oil, aerosols, textiles, plastic bags or alkaline batteries. Whether the Transfer Station takes yard waste from households, and household cardboard, is not stated. The county Transfer Station Construction post has no text. No statewide stewardship sites (paint, thermostats) were checked. 2027 holiday closures are not posted.",
+ "layer_only": true
+}

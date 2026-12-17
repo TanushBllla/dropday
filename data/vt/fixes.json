@@ -1,0 +1,446 @@
+{
+  "_about": "Corrections from the 2026-12-15 sanity audit: an auditor read every planned town stop against the town's own words, and a second reader tried to refute each fix. Only fixes that survived are here. scripts/build_county_rules.py applies them.",
+  "checked": "2026-12-16",
+  "fixes": [
+    {
+      "geoid": "5000100325",
+      "town": "Addison",
+      "action": "verify_item",
+      "facility": "addison_dropoff",
+      "items": [
+        "yard_waste"
+      ],
+      "why": "The Addison town drop-off takes leaves and yard debris only from April 1 to December 15, so it is not taking them now. The district transfer station in Middlebury lists leaves and brush for a fee. Check with the Addison County Solid Waste District before bringing brush or leaves.",
+      "evidence": "Research accepts_quote (ACSWMD drop-off page): 'leaf and yard debris collection offered seasonally between April 1 and December 15'; schedule_notes and the why text repeat the April 1 to December 15 season, but the item is planned on the year-round Saturday hours."
+    },
+    {
+      "geoid": "5001105425",
+      "town": "Berkshire",
+      "action": "verify_item",
+      "facility": "berkshire_dropoff_3",
+      "items": [
+        "propane_tank|Grill tank (about 20 pounds)"
+      ],
+      "why": "The Georgia Recycling Center takes propane tanks only by appointment, as household hazardous waste. Book an appointment with the Northwest Solid Waste District before you go.",
+      "evidence": "Research accepts_quote (NWSWD Hours and Locations): 'Household hazardous waste including waste oil and propane cylinders (by appointment)'; the planned why text itself says 'by appointment only'."
+    },
+    {
+      "geoid": "5001903550",
+      "town": "Barton",
+      "action": "verify_item",
+      "facility": "barton_dropoff",
+      "items": [
+        "electronics"
+      ],
+      "why": "Barton's recycling center lists computers only, and the town's guide sends other electronics to the Derby Town Garage. Call the Barton Town Office before bringing a TV or other electronics.",
+      "evidence": "Research accepts_quote: 'Computers and Batteries - computer electronics and nicad batteries'; dropday_decisions: 'electronics is kept true for computers only and the Derby option is given as a note', yet the TVs/other electronics item is planned at Barton."
+    },
+    {
+      "geoid": "5000108575",
+      "town": "Bridport",
+      "action": "verify_item",
+      "facility": "bridport_dropoff",
+      "items": [
+        "yard_waste"
+      ],
+      "why": "The Bridport drop-off takes leaves and yard debris only from April 1 to December 15, so it won't take them between mid-December and April. Check with the Addison County Solid Waste District or the hauler before you bring brush or leaves.",
+      "evidence": "accepts_quote (ACSWMD drop-off page): 'leaf and yard debris collection offered seasonally between April 1 and December 15'; the planned why itself says 'leaf and yard debris is taken only from April 1 to December 15', but the stop is planned every Saturday all year."
+    },
+    {
+      "geoid": "5000109025",
+      "town": "Bristol",
+      "action": "verify_item",
+      "facility": "bristol_dropoff",
+      "items": [
+        "yard_waste"
+      ],
+      "why": "The Bristol drop-off takes leaves and yard debris only from April 1 to December 15, so it won't take them between mid-December and April. Check with the Addison County Solid Waste District or R&L Rubbish before you bring brush or leaves.",
+      "evidence": "accepts_quote (ACSWMD drop-off page): 'leaf and yard debris collection offered seasonally between April 1 and December 15'; schedule note and why: 'takes leaf and yard debris only from April 1 to December 15', yet the stop is planned every Saturday all year."
+    },
+    {
+      "geoid": "5000906325",
+      "town": "Bloomfield",
+      "action": "verify_item",
+      "facility": "bloomfield_dropoff",
+      "items": [
+        "yard_waste"
+      ],
+      "why": "The Lyndonville stump dump, where yard debris goes, is open only from May to October. Call the Northeast Kingdom Waste Management District at 802-626-3532 before you bring brush or leaves.",
+      "evidence": "Bloomfield research accepts_quote (NEKWMD Lyndon guide 7/2026): 'STUMP DUMP - Seasonal Drop-off, May—Oct.'; the planned why says 'Lyndonville's stump dump is seasonal, May to October', but yard_waste is planned on the Wed/Sat hours all year."
+    },
+    {
+      "geoid": "5000908725",
+      "town": "Brighton",
+      "action": "verify_item",
+      "facility": "brighton_dropoff_3",
+      "items": [
+        "yard_waste"
+      ],
+      "why": "Yard debris drop-off is seasonal here. The Lyndonville stump dump is open only from May to October. The Brighton stump dump at 999 Head of the Pond Road is open Saturdays 10am to 2pm, April through November. Call the Northeast Kingdom Waste Management District at 802-626-3532 before you bring brush or leaves.",
+      "evidence": "Planned why: 'The stump dump takes brush under 4 inches ... Saturdays 10am-2pm from April through November.' Research site 1 hours_quote: 'Saturdays 10:00am-2:00pm. April through November'. The decisions also say 'Stump dump hours put in schedule notes only, because the district says it is open April through November.' Even so, the item is planned at Lyndonville on Wed/Sat all year."
+    },
+    {
+      "geoid": "5002507900",
+      "town": "Brattleboro",
+      "action": "verify_item",
+      "facility": "brattleboro_dropoff_hours_1",
+      "items": [
+        "motor_oil"
+      ],
+      "why": "The Windham Solid Waste Management District says its clean used motor oil program ends January 1, 2027, and oil is taken on Tuesdays only. Call the district before you bring oil to make sure they still take it.",
+      "evidence": "Schedule note on the motor oil hours: 'Used motor oil is collected on Tuesdays only. The clean oil program ends January 1, 2027.' Today is 2026-12-16, so there are only two Tuesdays left, and the weekly Tuesday hours have no end date."
+    },
+    {
+      "geoid": "5002509475",
+      "town": "Brookline",
+      "action": "verify_item",
+      "facility": "brookline_dropoff_2_hours_1",
+      "items": [
+        "motor_oil"
+      ],
+      "why": "The Windham Solid Waste Management District says its clean used motor oil program ends January 1, 2027, and oil is taken on Tuesdays only. Call the district before you bring oil to make sure they still take it.",
+      "evidence": "This is the same WSWMD Transfer Station at 327 Old Ferry Road. The Brattleboro research for this site (data/vt/towns.json) says: 'Used motor oil is collected on Tuesdays only. The clean oil program ends January 1, 2027.' Brookline plans motor oil every Tuesday with no end date."
+    },
+    {
+      "geoid": "5000116000",
+      "town": "Cornwall",
+      "action": "verify_item",
+      "facility": "cornwall_dropoff",
+      "items": [
+        "yard_waste"
+      ],
+      "why": "The Cornwall drop-off takes leaves and yard debris only from April 1 to December 15. Check with the Addison County Solid Waste District before bringing yard waste between mid-December and April.",
+      "evidence": "Research accepts_quote (ACSWMD town drop-off page): \"leaf and yard debris collection offered seasonally between April 1 and December 15\"; the why text itself says this. Today is after December 15."
+    },
+    {
+      "geoid": "5001715700",
+      "town": "Corinth",
+      "action": "verify_item",
+      "facility": "corinth_dropoff",
+      "items": [
+        "metal_appliances|Pipes, pots, tools, or other metal"
+      ],
+      "why": "Corinth takes scrap metal at the transfer station only in spring, summer and fall. Call the town office at (802) 439-5850 before bringing metal in winter.",
+      "evidence": "schedule_notes: \"Metal recycling: spring, summer and fall only.\" The why text itself says \"Spring, summer and fall only.\""
+    },
+    {
+      "geoid": "5001916150",
+      "town": "Coventry",
+      "action": "drop_site_hours",
+      "facility": "coventry_dropoff",
+      "items": [],
+      "why": "The town lists hours for the Waste USA landfill but not for the Casella drop-off at the same address. Call Casella or the town to confirm the drop-off's hours before you go.",
+      "evidence": "hours_quote is printed under the town's 'Waste USA Landfill' section (coventryvt.org/?p=1992): \"Monday through Friday 7:00 a.m. to 3:30 p.m. Saturday 8:00 a.m. to 11:30 a.m.\" Research decision: \"the town does not print separate drop-off hours.\" I fetched the page and found no hours labeled for the drop-off or for Casella."
+    },
+    {
+      "geoid": "5000126300",
+      "town": "Ferrisburgh",
+      "action": "verify_item",
+      "facility": "ferrisburgh_dropoff",
+      "items": [
+        "yard_waste"
+      ],
+      "why": "The Vergennes drop-off takes leaves and yard debris only from April 1 to December 15, so it is not taking them now. The district's Middlebury Transfer Station (1223 Route 7 South) lists leaf and yard waste and brush for a fee. Call the Addison County Solid Waste District at (802) 388-2333 before you go.",
+      "evidence": "Vergennes Drop-Off accepts_quote (ACSWMD): \"leaf and yard debris collection offered seasonally between April 1 and December 15\"; schedule_notes and the item's own why text repeat the April 1 to December 15 season. Weekly hours plan it year-round."
+    },
+    {
+      "geoid": "5001124050",
+      "town": "Enosburgh",
+      "action": "verify_item",
+      "facility": "enosburgh_dropoff_2",
+      "items": [
+        "propane_tank|Grill tank (about 20 pounds)"
+      ],
+      "why": "The Georgia Recycling Center takes propane tanks only by appointment, as household hazardous waste. Call the Northwest Vermont Solid Waste District at (802) 524-5986 to book a time before you go. You can also return or exchange the tank where propane is sold.",
+      "evidence": "Georgia accepts_quote: \"Household hazardous waste including waste oil and propane cylinders (by appointment)\"; schedule_notes: \"Paint, stain, waste oil and propane cylinders are taken by appointment only\"; decision: \"Propane at Georgia is by appointment only, so no weekly hours are given for it\" (but the route still uses the site's walk-in hours)."
+    },
+    {
+      "geoid": "5001125225",
+      "town": "Fairfield",
+      "action": "verify_item",
+      "facility": "fairfield_dropoff",
+      "items": [
+        "propane_tank|Grill tank (about 20 pounds)"
+      ],
+      "why": "The Georgia Recycling Center takes propane tanks only by appointment, as household hazardous waste. Call the Northwest Vermont Solid Waste District at (802) 524-5986 to book a time before you go. You can also return or exchange the tank where propane is sold.",
+      "evidence": "Georgia accepts_quote: \"Household hazardous waste including waste oil and propane cylinders (by appointment)\"; the item's why: \"only by appointment (or at a district hazardous waste event)\"; Checker decision says propane gets empty weekly hours, but the route uses fairfield_dropoff walk-in hours."
+    },
+    {
+      "geoid": "5001126500",
+      "town": "Fletcher",
+      "action": "verify_item",
+      "facility": "fletcher_dropoff",
+      "items": [
+        "propane_tank|Grill tank (about 20 pounds)"
+      ],
+      "why": "The Georgia Recycling Center takes propane tanks only by appointment, as household hazardous waste. Call the Northwest Vermont Solid Waste District at (802) 524-5986 to book a time before you go. You can also return or exchange the tank where propane is sold.",
+      "evidence": "Georgia accepts_quote: \"Household hazardous waste including waste oil and propane cylinders (by appointment)\"; the item's why: \"only by appointment (or at a district hazardous waste event)\"; the route still uses fletcher_dropoff walk-in hours."
+    },
+    {
+      "geoid": "5001127100",
+      "town": "Franklin",
+      "action": "verify_item",
+      "facility": "franklin_dropoff",
+      "items": [
+        "propane_tank|Grill tank (about 20 pounds)"
+      ],
+      "why": "The Georgia Recycling Center takes propane tanks only by appointment, as household hazardous waste. Call the Northwest Vermont Solid Waste District at (802) 524-5986 to book a time before you go. You can also return or exchange the tank where propane is sold.",
+      "evidence": "Georgia accepts_quote: \"Household hazardous waste including waste oil and propane cylinders (by appointment)\"; the item's why: \"only by appointment (or at a district hazardous waste event)\"; the route still uses franklin_dropoff walk-in hours."
+    },
+    {
+      "geoid": "5001127700",
+      "town": "Georgia",
+      "action": "verify_item",
+      "facility": "georgia_dropoff",
+      "items": [
+        "propane_tank|Grill tank (about 20 pounds)"
+      ],
+      "why": "The Georgia Recycling Center takes propane tanks only by appointment, as household hazardous waste. Call the Northwest Vermont Solid Waste District at (802) 524-5986 to book a time before you go. You can also return or exchange the tank where propane is sold.",
+      "evidence": "Georgia accepts_quote: \"Household hazardous waste including waste oil and propane cylinders (by appointment)\"; the item's why: \"only by appointment (or at a district hazardous waste event)\"; the route still uses georgia_dropoff walk-in hours."
+    },
+    {
+      "geoid": "5001725675",
+      "town": "Fairlee",
+      "action": "verify_item",
+      "facility": "fairlee_dropoff",
+      "items": [
+        "metal_appliances|Fridge, freezer, AC, or dehumidifier"
+      ],
+      "why": "The Fairlee Transfer Station takes refrigerators and freezers as bulky items on Saturdays, for a per-item charge. It does not take air conditioners, and it does not mention dehumidifiers. Ask the town before you bring one. In winter, trash is taken only until 11 a.m., so go early.",
+      "evidence": "Fairlee accepts_quote: \"METAL: NO equipment with gas or oil. NO air conditioners. BULKY ITEMS ... appliances (including refrigerators)\"; the item's own why says \"Air conditioners are NOT accepted\"; decision: \"air conditioners are explicitly refused\"."
+    },
+    {
+      "geoid": "5002125375",
+      "town": "Fair Haven",
+      "action": "verify_item",
+      "facility": "fair_haven_dropoff",
+      "items": [
+        "propane_tank|Grill tank (about 20 pounds)"
+      ],
+      "why": "Fair Haven takes propane cylinders only as scrap metal, and only after all the gas is out. A used grill tank usually still has some gas in it. Ask the transfer station attendant before you bring one, or return or exchange it where propane is sold.",
+      "evidence": "Decision: \"Propane is marked dropoff only because the scrap-metal rules on the SWAC Fair Haven page say 'Expel all gas from propane cylinders'; there is no separate propane line.\" The item's why ends \"Check with the attendant.\""
+    },
+    {
+      "geoid": "5001133025",
+      "town": "Highgate",
+      "action": "verify_item",
+      "facility": "highgate_dropoff",
+      "items": [
+        "propane_tank|Grill tank (about 20 pounds)"
+      ],
+      "why": "The Georgia Recycling Center takes propane tanks only by appointment, as household hazardous waste. Book a time with the Northwest Vermont Solid Waste District (nwswd.org or 802-524-5986) before you go.",
+      "evidence": "Research accepts_quote for NWSWD Georgia Recycling Center: 'Household hazardous waste including waste oil and propane cylinders (by appointment)'. The schedule note says propane cylinders 'are taken by appointment only', and the planned why text itself says 'Taken as household hazardous waste, by appointment.'"
+    },
+    {
+      "geoid": "5002536175",
+      "town": "Jamaica",
+      "action": "verify_item",
+      "facility": "jamaica_dropoff_2",
+      "items": [
+        "motor_oil"
+      ],
+      "why": "The Windham district transfer station in Brattleboro takes motor oil only on Tuesdays, at the scale house. It also says its clean oil program ends January 1, 2027. Call WSWMD at 802-257-0272 before you bring oil.",
+      "evidence": "WSWMD transfer-station-fees page (windhamsolidwaste.org/transfer-station/transfer-station-fees/, fetched 2026-12-16): 'Motor Oil- (Clean or dirty)—ONLY collected on Tuesdays'; 'After October, motor oil will be collected on Tuesdays only at the scale house'; 'The clean oil program will be ending January 1, 2027'. Halifax's research for the same site has the same rule and puts motor oil on Tuesday-only item hours. Jamaica plans motor oil at this site Mon-Sat."
+    },
+    {
+      "geoid": "5000342850",
+      "town": "Manchester",
+      "action": "verify_item",
+      "facility": "manchester_dropoff",
+      "items": [
+        "light_bulbs|Fluorescent tube"
+      ],
+      "why": "Northshire Transfer Station's price list only mentions small spiral (CFL) bulbs, not long fluorescent tubes. Call the Northshire Transfer Station before you bring tubes.",
+      "evidence": "The planned why text says 'Compact CFL bulbs are $1.00 each (2025 price sheet). Tubes are not listed.' The BCSWA price sheet in accepts_quote names only 'Compact CFL Bulb $1.00 Each'."
+    },
+    {
+      "geoid": "5000541725",
+      "town": "Lyndon",
+      "action": "verify_item",
+      "facility": "lyndon_dropoff",
+      "items": [
+        "yard_waste"
+      ],
+      "why": "Lyndonville's stump dump only takes brush and yard debris from May to October (clean debris under 3 inches across). From November to April, call the Lyndonville Recycling Center before you bring brush.",
+      "evidence": "The why text says 'Stump dump is seasonal (May-October)'. The 7/2026 Lyndon guide (accepts_quote) says 'STUMP DUMP - Seasonal Drop-off, May-Oct.' Kirby's checker note moved the same site's yard waste to no weekly hours for this reason."
+    },
+    {
+      "geoid": "5000942475",
+      "town": "Maidstone",
+      "action": "verify_item",
+      "facility": "maidstone_dropoff",
+      "items": [
+        "yard_waste"
+      ],
+      "why": "Lyndonville's stump dump only takes brush and leaves from May to October (clean debris under 3 inches across). From November to April, call the Lyndonville Recycling Center before you go.",
+      "evidence": "The why text says 'Yard debris goes to Lyndonville's stump dump, which is seasonal (May to October).' The NEKWMD Lyndon guide says 'STUMP DUMP - Seasonal Drop-off, May-Oct.'"
+    },
+    {
+      "geoid": "5002343600",
+      "town": "Marshfield",
+      "action": "verify_item",
+      "facility": "marshfield_dropoff_2",
+      "items": [
+        "yard_waste"
+      ],
+      "why": "The Cabot site doesn't list yard waste, and Lyndonville's stump dump only takes brush and leaves from May to October. Call the Northeast Kingdom Waste Management District before you bring yard waste.",
+      "evidence": "The why text says 'Lyndonville's stump dump is seasonal, May to October.' The NEKWMD Lyndon guide says 'STUMP DUMP - Seasonal Drop-off, May-Oct.'"
+    },
+    {
+      "geoid": "5001145850",
+      "town": "Montgomery",
+      "action": "verify_item",
+      "facility": "montgomery_dropoff_2",
+      "items": [
+        "paint|Latex or water-based",
+        "motor_oil",
+        "propane_tank|Grill tank (about 20 pounds)"
+      ],
+      "why": "The Georgia Recycling Center in Fairfax takes paint, used motor oil and propane tanks only by appointment, because they count as hazardous waste. Call the Northwest Vermont Solid Waste District to book a time before you go.",
+      "evidence": "NWSWD Georgia accepts_quote: 'Household paint and stain (by appointment); Household hazardous waste including waste oil and propane cylinders (by appointment)'; schedule_notes: 'Paint, stain, waste oil and propane cylinders are taken by appointment only (hazardous waste).' The propane why text itself says 'taken by appointment at the Georgia facility'."
+    },
+    {
+      "geoid": "5002548400",
+      "town": "Newfane",
+      "action": "verify_item",
+      "facility": "newfane_dropoff",
+      "items": [
+        "motor_oil"
+      ],
+      "why": "The Windham district transfer station takes used motor oil on Tuesdays only, not every day it is open. Call the district at (802) 257-0272 before bringing oil.",
+      "evidence": "Official WSWMD page windhamsolidwaste.org/a-z-disposal-guide/2026/09/motor-oil-used/: 'Oil can only be dropped off on Tuesdays; we will not accept motor oil any other day of the week.' The site's weekly hours are Mon-Sat, so oil would be planned on days it is refused."
+    },
+    {
+      "geoid": "5000148700",
+      "town": "New Haven",
+      "action": "verify_item",
+      "facility": "new_haven_dropoff_2",
+      "items": [
+        "yard_waste"
+      ],
+      "why": "The district's New Haven drop-off takes leaves and yard debris only from April 1 to December 15, so the season is over for this year. Check with the Addison County Solid Waste District before bringing yard waste.",
+      "evidence": "Schedule note and why text: 'Leaf and yard debris collection at drop-offs is offered seasonally between April 1 and December 15.' Monkton's research checker already changed the same New Haven drop-off's yard_waste to unknown because 'the season has just ended'."
+    },
+    {
+      "geoid": "5001159125",
+      "town": "Richford",
+      "action": "verify_item",
+      "facility": "richford_dropoff_2",
+      "items": [
+        "propane_tank|Grill tank (about 20 pounds)"
+      ],
+      "why": "The Georgia Recycling Center takes propane tanks only by appointment, along with household hazardous waste. Book a time with the Northwest Solid Waste District before you go.",
+      "evidence": "The Georgia accepts_quote says: 'Household hazardous waste including waste oil and propane cylinders (by appointment)'. The site's schedule_notes add that propane cylinders are taken by appointment only. The digest's own why text says 'taken with household hazardous waste by appointment.'"
+    },
+    {
+      "geoid": "5000153950",
+      "town": "Panton",
+      "action": "verify_item",
+      "facility": "panton_dropoff",
+      "items": [
+        "yard_waste"
+      ],
+      "why": "The Vergennes drop-off takes leaves and yard debris only from April 1 to December 15, if at all. Call the drop-off operator, R&L Rubbish, before bringing yard waste.",
+      "evidence": "The Vergennes accepts_quote says leaf and yard debris collection is 'offered seasonally between April 1 and December 15'. The schedule_notes and why text repeat this. The site's weekly hours run all year with no season limit."
+    },
+    {
+      "geoid": "5000159650",
+      "town": "Ripton",
+      "action": "verify_item",
+      "facility": "ripton_dropoff_2",
+      "items": [
+        "yard_waste"
+      ],
+      "why": "The New Haven drop-off takes leaves and yard debris only from April 1 to December 15. Check with the Addison County Solid Waste District before bringing yard waste outside that season.",
+      "evidence": "The why text says: 'Town drop-off: leaf and yard debris only April 1 to December 15.' The district's accepts_quote says leaf and yard debris collection is 'offered seasonally between April 1 and December 15'. The New Haven site's hours (Fridays 8 a.m. to noon) run all year."
+    },
+    {
+      "geoid": "5000162575",
+      "town": "Salisbury",
+      "action": "verify_item",
+      "facility": "salisbury_dropoff",
+      "items": [
+        "yard_waste"
+      ],
+      "why": "The Salisbury drop-off takes leaves and yard debris only from April 1 to December 15, so it won't take them again until April 1, 2027. Call the Addison County Solid Waste Management District before you bring brush or leaves. Its transfer station in Middlebury also lists a charge for leaf and yard loads.",
+      "evidence": "accepts_quote (ACSWMD): 'leaf and yard debris collection offered seasonally between April 1 and December 15'; schedule_notes: 'not taken again until April 1, 2027'. Weekly hours are year-round Saturdays and today is 2026-12-16."
+    },
+    {
+      "geoid": "5001164600",
+      "town": "Sheldon",
+      "action": "verify_item",
+      "facility": "sheldon_dropoff",
+      "items": [
+        "propane_tank|Grill tank (about 20 pounds)"
+      ],
+      "why": "The Georgia Recycling Center takes propane cylinders only by appointment, along with other household hazardous waste. Call the Northwest Solid Waste District to book a time before you bring a grill tank.",
+      "evidence": "accepts_quote: 'Household hazardous waste including waste oil and propane cylinders (by appointment)'; why text: 'Propane cylinders are household hazardous waste, by appointment'."
+    },
+    {
+      "geoid": "5001367000",
+      "town": "South Hero",
+      "action": "verify_item",
+      "facility": "south_hero_dropoff_2",
+      "items": [
+        "propane_tank|Grill tank (about 20 pounds)"
+      ],
+      "why": "The Georgia Recycling Center takes propane cylinders only by appointment, along with other household hazardous waste. Call the Northwest Solid Waste District to book a time before you bring a grill tank.",
+      "evidence": "Georgia accepts_quote: 'Household hazardous waste including waste oil and propane cylinders (by appointment)'; why text: 'Propane cylinders are household hazardous waste, by appointment at the Georgia site'."
+    },
+    {
+      "geoid": "5000362875",
+      "town": "Sandgate",
+      "action": "verify_item",
+      "facility": "sandgate_dropoff",
+      "items": [
+        "light_bulbs|Fluorescent tube"
+      ],
+      "why": "The Bennington County Solid Waste Alliance price list for the Northshire Transfer Station includes spiral CFL bulbs but not long fluorescent tubes. Ask the Alliance or the station whether they take tubes before you bring them, and keep them out of the trash.",
+      "evidence": "Northshire accepts_quote price sheet: 'Compact CFL Bulb $1.00 Each' with no tubes listed; the why text itself says 'Tubes are not listed.'"
+    },
+    {
+      "geoid": "5001171725",
+      "town": "Swanton",
+      "action": "verify_item",
+      "facility": "swanton_dropoff",
+      "items": [
+        "propane_tank|Grill tank (about 20 pounds)"
+      ],
+      "why": "The Georgia Recycling Center takes grill propane tanks only with household hazardous waste, by appointment. Book a time with the Northwest Vermont Solid Waste District (nwswd.org) before you go.",
+      "evidence": "Planned why text: '10, 15 and 20 pound propane cylinders are $3.00, taken with household hazardous waste by appointment only at the Georgia facility'. Research accepts_quote: 'Household hazardous waste including waste oil and propane cylinders (by appointment)'; dropday_decisions: 'Propane is appointment-only at Georgia, so it is given no weekly hours.'"
+    },
+    {
+      "geoid": "5000569925",
+      "town": "Stannard",
+      "action": "verify_item",
+      "facility": "stannard_dropoff_hours_1",
+      "items": [
+        "yard_waste"
+      ],
+      "why": "The Lyndonville Recycling Center may take brush and leaves only from May to October; an older district guide calls its yard debris area seasonal. Call the Northeast Kingdom Waste Management District before bringing yard waste.",
+      "evidence": "Planned why text: 'Only branches under 3 inches diameter. Stump dump is seasonal (May-Oct).' Stannard guide quote: 'STUMP DUMP - Seasonal Drop-off, May—Oct. Clean, unpainted, untreated wood and yard debris only.' For the same Lyndonville center, the Sutton, Topsham and Troy records say 'Yard waste at Lyndonville is marked seasonal (stump dump May to October), so it has no weekly hours.' The NEKWMD recycling page (checked 2026-12-16) did not confirm a year-round yard area."
+    },
+    {
+      "geoid": "5000174650",
+      "town": "Vergennes",
+      "action": "verify_item",
+      "facility": "vergennes_dropoff_2",
+      "items": [
+        "yard_waste"
+      ],
+      "why": "The New Haven district drop-off takes leaves and brush only from April 1 to December 15, so it will not take them again until April 2027. Call the Addison County Solid Waste Management District (802-388-2333) to ask whether the District Transfer Station in Middlebury will take your yard waste this winter.",
+      "evidence": "Facility schedule_notes (data/vt/5000174650.json): 'Leaf and yard debris collection is offered seasonally between April 1 and December 15, so it is not taken again until April 1, 2027.' The why text itself says 'Leaf and yard debris at the New Haven district drop-off only April 1 to December 15.' ACSWMD accepts_quote: 'leaf and yard debris collection offered seasonally between April 1 and December 15'. Today is 2026-12-16, so the planned stop is out of season."
+    },
+    {
+      "geoid": "5000176075",
+      "town": "Waltham",
+      "action": "verify_item",
+      "facility": "waltham_dropoff_2",
+      "items": [
+        "yard_waste"
+      ],
+      "why": "The New Haven district drop-off takes leaves and brush only from April 1 to December 15, so it will not take them again until April 2027. Call the Addison County Solid Waste Management District (802-388-2333) to ask whether the District Transfer Station in Middlebury will take your yard waste this winter.",
+      "evidence": "Facility schedule_notes (data/vt/5000176075.json): 'Leaf and yard debris collection is offered seasonally between April 1 and December 15, so it is not taken again until April 1, 2027.' The why text says 'Leaf and yard debris at the New Haven district drop-off only April 1 to December 15.' Today is 2026-12-16."
+    }
+  ]
+}

@@ -1,0 +1,525 @@
+{
+  "region": "Jewett, Greene County, NY",
+  "town": {
+    "name": "Jewett",
+    "county": "Greene County, NY",
+    "geoid": "3603938638",
+    "area": true
+  },
+  "fallback_contact": "Check https://greenecountyny.gov/departments/waste-transfer-stations/, call Greene County Solid Waste Management at 518-943-4600.",
+  "sources": {
+    "ny_greene_ts": {
+      "title": "Greene County: Waste Transfer Stations (hours, holiday closures)",
+      "url": "https://greenecountyny.gov/departments/waste-transfer-stations/",
+      "last_checked": "2026-12-15"
+    },
+    "ny_greene_accepted": {
+      "title": "Greene County: Accepted Waste (rates, electronics, lithium batteries, not accepted)",
+      "url": "https://greenecountyny.gov/departments/waste-transfer-stations/accepted-waste/",
+      "last_checked": "2026-12-15"
+    },
+    "ny_greene_lithium": {
+      "title": "Greene County: Disposing of Lithium Batteries",
+      "url": "https://greenecountyny.gov/departments/waste-transfer-stations/disposing-of-lithium-batteries/",
+      "last_checked": "2026-12-15"
+    },
+    "ny_greene_hhw": {
+      "title": "Greene County: Household Hazardous Waste",
+      "url": "https://greenecountyny.gov/departments/waste-transfer-stations/household-hazardous-waste/",
+      "last_checked": "2026-12-15"
+    },
+    "ny_greene_windham_flyer": {
+      "title": "Greene County: Windham Transfer Station construction notice (also gives Hunter address and hours)",
+      "url": "https://greenecountyny.gov/wp-content/uploads/2026/09/Windham-Transfer-Station-Flyer-10.8.26.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "ny_dec_localcoord": {
+      "title": "NYS DEC: Local recycling coordinators (Greene County office)",
+      "url": "https://dec.ny.gov/environmental-protection/recycling-composting/recycling-resources/local-recycling-coordinator-dec-contacts",
+      "last_checked": "2026-12-15"
+    },
+    "ny_dec_registry": {
+      "title": "NYS DEC transfer station registry (Coxsackie address 88 Plank Road)",
+      "url": "https://extapps.dec.ny.gov/docs/materials_minerals_pdf/listregts.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "ny_dec_ewaste": {
+      "title": "NYS DEC: Recycling Consumer Electronic Waste",
+      "url": "https://dec.ny.gov/environmental-protection/recycling-composting/electronic-waste-recycling/recycling-consumer-electronic-waste",
+      "last_checked": "2026-12-15"
+    },
+    "ny_dec_rechargeable": {
+      "title": "NYS DEC: Rechargeable Battery Recycling",
+      "url": "https://dec.ny.gov/environmental-protection/recycling-composting/rechargeable-battery-recycling",
+      "last_checked": "2026-12-15"
+    },
+    "ny_dec_paint": {
+      "title": "NYS DEC: PostConsumer Paint Collection Program (PaintCare)",
+      "url": "https://dec.ny.gov/environmental-protection/recycling-composting/postconsumer-paint-collection",
+      "last_checked": "2026-12-15"
+    },
+    "ny_paintcare": {
+      "title": "PaintCare New York program page and drop-off locator",
+      "url": "https://www.paintcare.org/states/new-york/",
+      "last_checked": "2026-12-15"
+    },
+    "ny_dec_leadacid": {
+      "title": "NYS DEC: Lead-Acid Batteries",
+      "url": "https://dec.ny.gov/environmental-protection/recycling-composting/lead-acid-batteries",
+      "last_checked": "2026-12-15"
+    },
+    "ny_dec_thermostat": {
+      "title": "NYS DEC: Managing Mercury Thermostats",
+      "url": "https://dec.ny.gov/environmental-protection/mercury/managing-mercury-thermostats",
+      "last_checked": "2026-12-15"
+    },
+    "ny_dec_bags": {
+      "title": "NYS DEC: Plastic Bag Waste Reduction",
+      "url": "https://dec.ny.gov/environmental-protection/recycling-composting/nys-plastics-reduction-laws/plastic-bag-waste-reduction",
+      "last_checked": "2026-12-15"
+    },
+    "ny_dec_resources": {
+      "title": "NYS DEC: Recycling Resources",
+      "url": "https://dec.ny.gov/environmental-protection/recycling-composting/recycling-resources",
+      "last_checked": "2026-12-15"
+    },
+    "ny_greene_catskill_release": {
+      "title": "Greene County news release: Help Greene Grow Green (gives Catskill Transfer Station address, 183 NY-385)",
+      "url": "https://greenecountyny.gov/departments/solid-waste-management/",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No 2027 holiday dates",
+      "detail": "The county posts 2026 holiday closures only (closed 2026-12-25; close at 11:30 a.m. on 2026-12-24 and 2026-12-31). No 2027 dates are posted yet.",
+      "source": "ny_greene_ts"
+    },
+    {
+      "topic": "Windham station under construction",
+      "detail": "Since 2026-10-08 the Windham transfer station takes only bagged trash and recycling and its scale is down. It is left out as a facility. Hunter is open Thursdays too.",
+      "source": "ny_greene_windham_flyer"
+    },
+    {
+      "topic": "Household hazardous waste event",
+      "detail": "The county's yearly household hazardous waste event date is to be determined. Proof of residency is required and the event is for households only.",
+      "source": "ny_greene_hhw"
+    },
+    {
+      "topic": "Hunter Sunday hours",
+      "detail": "The schedule table says Hunter opens at 8:00 a.m. Sunday. The Windham flyer says 7:30 a.m.",
+      "source": "ny_greene_ts"
+    },
+    {
+      "topic": "State electronics and battery bans",
+      "detail": "New York bans electronics and rechargeable batteries from the trash.",
+      "source": "ny_dec_ewaste"
+    },
+    {
+      "topic": "Fees",
+      "detail": "Trash costs $3 per bag up to 30 gallons and $5 over that. Electronics recycling is free.",
+      "source": "ny_greene_accepted"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Greene County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "ny_greene_ts"
+    }
+  ],
+  "facilities": {
+    "ny_greene_catskill_ts": {
+      "name": "Catskill Transfer Station",
+      "address": "183 NY-385 (Route 385), Catskill, NY 12414",
+      "where": "Greene County transfer station",
+      "regular_hours": {
+        "Mon": [
+          [
+            "07:30",
+            "15:30"
+          ]
+        ],
+        "Tue": [
+          [
+            "07:30",
+            "15:30"
+          ]
+        ],
+        "Thu": [
+          [
+            "07:30",
+            "15:30"
+          ]
+        ],
+        "Fri": [
+          [
+            "07:30",
+            "15:30"
+          ]
+        ],
+        "Sat": [
+          [
+            "07:30",
+            "15:30"
+          ]
+        ]
+      },
+      "phone": "518-943-4600",
+      "sources": [
+        "ny_greene_ts",
+        "ny_greene_accepted",
+        "ny_greene_lithium",
+        "ny_greene_catskill_release"
+      ],
+      "schedule_notes": [
+        "Closes at 11:30 a.m. on Thursday 2026-12-24 and Thursday 2026-12-31.",
+        "The county lists holiday closures for 2026 only. No 2027 dates are posted yet.",
+        "Closed Wednesday and Sunday.",
+        "Address is from a county news release (2022). Call 518-943-4600 to confirm."
+      ],
+      "closures": [
+        "2026-12-25"
+      ],
+      "closures_checked": true,
+      "eligibility_known": true,
+      "eligibility": [
+        "The county page says the transfer stations serve the county's residents and businesses. It does not state a residency check for drop-off."
+      ],
+      "prep": [
+        "Bring electronics and rechargeable batteries to the transfer station. Ask at the manager's office for batteries.",
+        "Put lithium and rechargeable batteries in a plastic bag first."
+      ]
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "facility",
+        "facility": "ny_greene_catskill_ts",
+        "why": "Greene County transfer stations take computers, laptops and TVs for recycling at no cost. New York State bans putting these electronics in the trash or at curbside. Coxsackie and Hunter also take them. Windham takes only bagged trash and recycling while it is under construction.",
+        "sources": [
+          "ny_greene_accepted",
+          "ny_greene_windham_flyer",
+          "ny_dec_ewaste"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "facility",
+        "facility": "ny_greene_catskill_ts",
+        "why": "Greene County transfer stations take computers, laptops and TVs for recycling at no cost. New York State bans putting these electronics in the trash or at curbside. Coxsackie and Hunter also take them. Windham takes only bagged trash and recycling while it is under construction.",
+        "sources": [
+          "ny_greene_accepted",
+          "ny_greene_windham_flyer",
+          "ny_dec_ewaste"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "New York State requires larger stores to collect plastic bags and other film plastic for recycling. The state does not list store locations, and the county pages say nothing about film plastic. Ask the store, or call the county at 518-943-4600. Call Greene County Solid Waste Management at 518-943-4600.",
+        "sources": [
+          "ny_dec_bags"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "The county does not accept paint at its transfer stations. New York's PaintCare program takes oil-based paint at drop-off sites. Use the PaintCare locator at https://www.paintcare.org/states/new-york/ to pick one. OneTrip cannot pick a site for you. Call Greene County Solid Waste Management at 518-943-4600.",
+          "sources": [
+            "ny_greene_accepted",
+            "ny_dec_paint",
+            "ny_paintcare"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "The county does not accept paint at its transfer stations. New York's PaintCare program takes latex paint at drop-off sites. Use the PaintCare locator at https://www.paintcare.org/states/new-york/. The state pages do not say whether dried latex paint may go in the trash. Call Greene County Solid Waste Management at 518-943-4600.",
+          "sources": [
+            "ny_greene_accepted",
+            "ny_dec_paint",
+            "ny_paintcare"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. The county does not accept paint at its transfer stations. New York's PaintCare program takes oil-based paint at drop-off sites. Use the PaintCare locator at https://www.paintcare.org/states/new-york/ to pick one. OneTrip cannot pick a site for you. The county does not accept paint at its transfer stations. New York's PaintCare program takes latex paint at drop-off sites. Use the PaintCare locator at https://www.paintcare.org/states/new-york/. The state pages do not say whether dried latex paint may go in the trash. Call Greene County Solid Waste Management at 518-943-4600.",
+          "sources": [
+            "ny_greene_accepted",
+            "ny_dec_paint",
+            "ny_paintcare"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "The state says common single-use alkaline batteries are not covered by its rechargeable battery law. Neither the state nor the county pages say how to dispose of them. Call 518-943-4600. Call Greene County Solid Waste Management at 518-943-4600.",
+          "sources": [
+            "ny_dec_rechargeable"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "facility",
+          "facility": "ny_greene_catskill_ts",
+          "why": "Greene County transfer stations are official drop-off points for lithium and rechargeable batteries. Put them in a plastic bag and hand them in at the manager's office. New York law bans throwing rechargeable batteries in the trash. Coxsackie and Hunter also take them. Lowe's, Home Depot and Staples also take them.",
+          "sources": [
+            "ny_greene_lithium",
+            "ny_greene_accepted",
+            "ny_dec_rechargeable"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "New York law bans throwing car batteries in the trash. Stores that sell them must take a used one back, and most scrap metal recyclers take them. The county pages do not list car batteries. Call 518-943-4600. Call Greene County Solid Waste Management at 518-943-4600.",
+          "sources": [
+            "ny_dec_leadacid",
+            "ny_greene_accepted"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. The state says common single-use alkaline batteries are not covered by its rechargeable battery law. Neither the state nor the county pages say how to dispose of them. Call 518-943-4600. Greene County transfer stations are official drop-off points for lithium and rechargeable batteries. Put them in a plastic bag and hand them in at the manager's office. New York law bans throwing rechargeable batteries in the trash. Coxsackie and Hunter also take them. Lowe's, Home Depot and Staples also take them. New York law bans throwing car batteries in the trash. Stores that sell them must take a used one back, and most scrap metal recyclers take them. The county pages do not list car batteries. Call 518-943-4600. Call Greene County Solid Waste Management at 518-943-4600.",
+          "sources": [
+            "ny_dec_rechargeable",
+            "ny_greene_lithium",
+            "ny_greene_accepted",
+            "ny_dec_leadacid"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "The county and state pages we read do not say where residents can take motor oil. Call the county Solid Waste office at 518-943-4600. Call Greene County Solid Waste Management at 518-943-4600.",
+        "sources": [
+          "ny_greene_accepted"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "Greene County does not take household hazardous waste at the transfer stations. It holds one collection event a year, and the next date is still to be determined. Residents need proof of residency. For urgent needs the county points to Safety-Kleen Systems, Cohoes, NY. Call Greene County Solid Waste Management at 518-943-4600.",
+        "sources": [
+          "ny_greene_hhw"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The county says Salvation Army donation receptacles are at each transfer station, but it does not list textiles or say what they take. Call 518-943-4600 first. Call Greene County Solid Waste Management at 518-943-4600.",
+        "sources": [
+          "ny_greene_accepted"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "Greene County transfer stations do not accept yard waste (grass, leaves, stumps, limbs). The county pages do not name another place for it. Call 518-943-4600. Call Greene County Solid Waste Management at 518-943-4600.",
+        "sources": [
+          "ny_greene_accepted"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "ny_greene_accepted",
+          "ny_dec_resources"
+        ],
+        "why": "OneTrip couldn't confirm Jewett's curbside pickup for paper and cardboard. Call Greene County Solid Waste Management at 518-943-4600."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The county and state pages we read do not say how to dispose of empty aerosol cans. Call 518-943-4600. Call Greene County Solid Waste Management at 518-943-4600.",
+          "sources": [
+            "ny_greene_accepted"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "Paint is not accepted at the transfer stations, and spray cans with contents are hazardous waste. Wait for the county's yearly household hazardous waste event (date to be determined) or call 518-943-4600. Call Greene County Solid Waste Management at 518-943-4600.",
+          "sources": [
+            "ny_greene_accepted",
+            "ny_greene_hhw"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "Aerosol cans with contents are hazardous waste. The county takes household hazardous waste only at its yearly event, and the date is to be determined. Call 518-943-4600. Call Greene County Solid Waste Management at 518-943-4600.",
+          "sources": [
+            "ny_greene_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. Paint is not accepted at the transfer stations, and spray cans with contents are hazardous waste. Wait for the county's yearly household hazardous waste event (date to be determined) or call 518-943-4600. Aerosol cans with contents are hazardous waste. The county takes household hazardous waste only at its yearly event, and the date is to be determined. Call 518-943-4600. Call Greene County Solid Waste Management at 518-943-4600.",
+          "sources": [
+            "ny_greene_accepted",
+            "ny_greene_hhw"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Jewett's policy for bottles and cans, so it won't guess. Call Greene County Solid Waste Management at 518-943-4600.",
+        "sources": [
+          "ny_dec_resources"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Jewett's policy for fluorescent tubes, so it won't guess. Call Greene County Solid Waste Management at 518-943-4600.",
+          "sources": [
+            "ny_dec_resources"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Jewett's policy for CFLs, so it won't guess. Call Greene County Solid Waste Management at 518-943-4600.",
+          "sources": [
+            "ny_dec_resources"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Jewett's policy for LED and older-style bulbs, so it won't guess. Call Greene County Solid Waste Management at 518-943-4600.",
+          "sources": [
+            "ny_dec_resources"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Greene County Solid Waste Management at 518-943-4600.",
+          "sources": [
+            "ny_dec_resources"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Jewett's policy for car tires, so it won't guess. Call Greene County Solid Waste Management at 518-943-4600.",
+        "sources": [
+          "ny_dec_resources"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Jewett's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Greene County Solid Waste Management at 518-943-4600.",
+          "sources": [
+            "ny_dec_resources"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Jewett's policy for large appliances, so it won't guess. Call Greene County Solid Waste Management at 518-943-4600.",
+          "sources": [
+            "ny_dec_resources"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Jewett's policy for scrap metal, so it won't guess. Call Greene County Solid Waste Management at 518-943-4600.",
+          "sources": [
+            "ny_dec_resources"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Greene County Solid Waste Management at 518-943-4600.",
+          "sources": [
+            "ny_dec_resources"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Jewett's policy for propane tanks, so it won't guess. Call Greene County Solid Waste Management at 518-943-4600.",
+          "sources": [
+            "ny_dec_resources"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Jewett sends these, so it won't guess. Never put one in the trash or recycling. Call Greene County Solid Waste Management at 518-943-4600.",
+          "sources": [
+            "ny_greene_ts"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Greene County Solid Waste Management at 518-943-4600.",
+          "sources": [
+            "ny_dec_resources"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "ny_greene_ts"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

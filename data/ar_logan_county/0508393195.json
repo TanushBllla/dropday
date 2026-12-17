@@ -1,0 +1,416 @@
+{
+  "region": "River township, Logan County, AR",
+  "town": {
+    "name": "River township",
+    "county": "Logan County, AR",
+    "geoid": "0508393195",
+    "area": true
+  },
+  "fallback_contact": "Check https://westrivervalleysolidwaste.org/, call West River Valley RSWMD (Green Source Recycling) at (479) 754-7475.",
+  "sources": {
+    "ar_deq_rswmd": {
+      "title": "DEQ Regional Solid Waste Management Districts (West River Valley RSWMD lists Logan County)",
+      "url": "https://adeq.state.ar.us/sw/programs/rswmd.aspx?D_District=West%20River%20Valley%20RSWMD",
+      "last_checked": "2026-12-15"
+    },
+    "ar_wrv_site": {
+      "title": "West River Valley RSWMD / Green Source Recycling (lists Logan County among its 9 counties; services include e-waste and household hazardous waste; no drop-off hours)",
+      "url": "https://westrivervalleysolidwaste.org/",
+      "last_checked": "2026-12-15"
+    },
+    "ar_deq_hhw": {
+      "title": "DEQ Household Hazardous Waste Collection Centers",
+      "url": "https://adeq.state.ar.us/poa/recycling/hazwaste.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "ar_deq_electronics": {
+      "title": "DEQ Electronics Reuse and Recycling",
+      "url": "https://adeq.state.ar.us/poa/recycling/electronics.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "ar_deq_ewaste_db": {
+      "title": "DEQ E-waste Collection Center search (no records for Logan County or the district)",
+      "url": "https://adeq.state.ar.us/poa/recycling/ewaste.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "ar_deq_recycling": {
+      "title": "DEQ Recycling Information",
+      "url": "https://adeq.state.ar.us/poa/recycling/",
+      "last_checked": "2026-12-15"
+    },
+    "ar_deq_openburn": {
+      "title": "DEQ Open Burning (yard waste) guidance",
+      "url": "https://adeq.state.ar.us/air/compliance/yardwaste.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "ar_deq_universal": {
+      "title": "DEQ Universal Hazardous Wastes FAQ",
+      "url": "https://adeq.state.ar.us/hazwaste/enforcement/universal.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "ar_deq_usedoil": {
+      "title": "DEQ Used Oil Management",
+      "url": "https://adeq.state.ar.us/hazwaste/enforcement/used-oil.aspx",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No Logan County drop-off listed",
+      "detail": "DEQ's household hazardous waste list and e-waste search show no site in Logan County. The county's own solid waste pages could not be found.",
+      "source": "ar_deq_hhw"
+    },
+    {
+      "topic": "No hours posted",
+      "detail": "The only district drop-off found, Green Source Recycling in Clarksville, has no posted drop-off hours or Logan County eligibility.",
+      "source": "ar_wrv_site"
+    },
+    {
+      "topic": "E-waste ban not in effect",
+      "detail": "DEQ says the state landfill e-waste ban has not been put into place.",
+      "source": "ar_deq_electronics"
+    },
+    {
+      "topic": "No statewide paint or battery stewardship site found",
+      "detail": "No official Arkansas paint, thermostat or battery stewardship locator was found in the pages checked.",
+      "source": "ar_deq_recycling"
+    },
+    {
+      "topic": "Blocked or empty pages",
+      "detail": "arkansas.gov/deq pages returned 403 (blocked). The district's greensourcerecycling.org address only redirects to a parked page. westrivervalleysolidwaste.org is a single page with no item list.",
+      "source": "ar_wrv_site"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Logan County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "ar_deq_rswmd"
+    }
+  ],
+  "facilities": {},
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "Arkansas law lets DEQ ban e-waste from landfills, but DEQ says the ban has not been put into place, so e-waste may go in household trash unless a local landfill restricts it. DEQ's e-waste site search shows no Logan County site. Call the district at (479) 754-7475 to ask about e-waste recycling. Call West River Valley RSWMD (Green Source Recycling) at (479) 754-7475.",
+        "sources": [
+          "ar_deq_electronics",
+          "ar_deq_ewaste_db",
+          "ar_wrv_site"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "Arkansas law lets DEQ ban e-waste from landfills, but DEQ says the ban has not been put into place, so e-waste may go in household trash unless a local landfill restricts it. DEQ's e-waste site search shows no Logan County site. Call the district at (479) 754-7475 to ask about e-waste recycling. Call West River Valley RSWMD (Green Source Recycling) at (479) 754-7475.",
+        "sources": [
+          "ar_deq_electronics",
+          "ar_deq_ewaste_db",
+          "ar_wrv_site"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "No official Arkansas page found for Logan County answers this. Ask the district at (479) 754-7475. Call West River Valley RSWMD (Green Source Recycling) at (479) 754-7475.",
+        "sources": [
+          "ar_deq_recycling"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "Arkansas DEQ lists household hazardous waste centers, and none is listed in Logan County. The nearest one on the DEQ list that serves this district is Green Source Recycling in Clarksville, but no drop-off hours are posted. Call (479) 754-7475 to ask if Logan County residents can bring this and when. Call West River Valley RSWMD (Green Source Recycling) at (479) 754-7475.",
+          "sources": [
+            "ar_deq_hhw",
+            "ar_wrv_site"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "DEQ says household hazardous waste centers take paint, but none is listed in Logan County. No state page says latex paint may go in the trash. Call (479) 754-7475 to ask. Call West River Valley RSWMD (Green Source Recycling) at (479) 754-7475.",
+          "sources": [
+            "ar_deq_hhw",
+            "ar_wrv_site"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. Arkansas DEQ lists household hazardous waste centers, and none is listed in Logan County. The nearest one on the DEQ list that serves this district is Green Source Recycling in Clarksville, but no drop-off hours are posted. Call (479) 754-7475 to ask if Logan County residents can bring this and when. DEQ says household hazardous waste centers take paint, but none is listed in Logan County. No state page says latex paint may go in the trash. Call (479) 754-7475 to ask. Call West River Valley RSWMD (Green Source Recycling) at (479) 754-7475.",
+          "sources": [
+            "ar_deq_hhw",
+            "ar_wrv_site"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "No official page found that says alkaline batteries may go in the trash. DEQ says household hazardous waste centers take household batteries. Call (479) 754-7475 to ask. Call West River Valley RSWMD (Green Source Recycling) at (479) 754-7475.",
+          "sources": [
+            "ar_deq_hhw"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "DEQ says household hazardous waste centers take household batteries, but none is listed in Logan County. Call (479) 754-7475 to ask. Call West River Valley RSWMD (Green Source Recycling) at (479) 754-7475.",
+          "sources": [
+            "ar_deq_hhw",
+            "ar_wrv_site"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "DEQ's pages do not give a Logan County drop-off for car batteries. Ask the district at (479) 754-7475. Call West River Valley RSWMD (Green Source Recycling) at (479) 754-7475.",
+          "sources": [
+            "ar_deq_universal",
+            "ar_wrv_site"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. No official page found that says alkaline batteries may go in the trash. DEQ says household hazardous waste centers take household batteries. Call (479) 754-7475 to ask. DEQ says household hazardous waste centers take household batteries, but none is listed in Logan County. Call (479) 754-7475 to ask. DEQ's pages do not give a Logan County drop-off for car batteries. Ask the district at (479) 754-7475. Call West River Valley RSWMD (Green Source Recycling) at (479) 754-7475.",
+          "sources": [
+            "ar_deq_hhw",
+            "ar_wrv_site",
+            "ar_deq_universal"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "DEQ says used oil should never be dumped on the ground or poured down a drain. DEQ's household hazardous waste page lists used oil as an item those centers take, but none is listed in Logan County. Call (479) 754-7475 to ask. Call West River Valley RSWMD (Green Source Recycling) at (479) 754-7475.",
+        "sources": [
+          "ar_deq_usedoil",
+          "ar_deq_hhw"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "Arkansas DEQ lists household hazardous waste centers, and none is listed in Logan County. The nearest one on the DEQ list that serves this district is Green Source Recycling in Clarksville, but no drop-off hours are posted. Call (479) 754-7475 to ask if Logan County residents can bring this and when. Call West River Valley RSWMD (Green Source Recycling) at (479) 754-7475.",
+        "sources": [
+          "ar_deq_hhw",
+          "ar_wrv_site"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "No official Arkansas page found for Logan County answers this. Ask the district at (479) 754-7475. Call West River Valley RSWMD (Green Source Recycling) at (479) 754-7475.",
+        "sources": [
+          "ar_deq_recycling"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "home",
+        "why": "No trip needed: DEQ says Arkansans may generally burn yard waste from the property it grew on, but it calls residential burning strongly discouraged and says local policies may limit it or require a permit. DEQ also suggests mulching, chipping or composting. Check for a burn ban first.",
+        "sources": [
+          "ar_deq_openburn"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "ar_deq_recycling"
+        ],
+        "why": "OneTrip couldn't confirm River township's curbside pickup for paper and cardboard. Call West River Valley RSWMD (Green Source Recycling) at (479) 754-7475."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "No official Arkansas page found that answers this for Logan County. Ask the district at (479) 754-7475. Call West River Valley RSWMD (Green Source Recycling) at (479) 754-7475.",
+          "sources": [
+            "ar_deq_recycling"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "Arkansas DEQ lists household hazardous waste centers, and none is listed in Logan County. The nearest one on the DEQ list that serves this district is Green Source Recycling in Clarksville, but no drop-off hours are posted. Call (479) 754-7475 to ask if Logan County residents can bring this and when. Call West River Valley RSWMD (Green Source Recycling) at (479) 754-7475.",
+          "sources": [
+            "ar_deq_hhw",
+            "ar_wrv_site"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "Arkansas DEQ lists household hazardous waste centers, and none is listed in Logan County. The nearest one on the DEQ list that serves this district is Green Source Recycling in Clarksville, but no drop-off hours are posted. Call (479) 754-7475 to ask if Logan County residents can bring this and when. Call West River Valley RSWMD (Green Source Recycling) at (479) 754-7475.",
+          "sources": [
+            "ar_deq_hhw",
+            "ar_wrv_site"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. Arkansas DEQ lists household hazardous waste centers, and none is listed in Logan County. The nearest one on the DEQ list that serves this district is Green Source Recycling in Clarksville, but no drop-off hours are posted. Call (479) 754-7475 to ask if Logan County residents can bring this and when. Call West River Valley RSWMD (Green Source Recycling) at (479) 754-7475.",
+          "sources": [
+            "ar_deq_hhw",
+            "ar_wrv_site"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find River township's policy for bottles and cans, so it won't guess. Call West River Valley RSWMD (Green Source Recycling) at (479) 754-7475.",
+        "sources": [
+          "ar_deq_recycling"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find River township's policy for fluorescent tubes, so it won't guess. Call West River Valley RSWMD (Green Source Recycling) at (479) 754-7475.",
+          "sources": [
+            "ar_deq_recycling"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find River township's policy for CFLs, so it won't guess. Call West River Valley RSWMD (Green Source Recycling) at (479) 754-7475.",
+          "sources": [
+            "ar_deq_recycling"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find River township's policy for LED and older-style bulbs, so it won't guess. Call West River Valley RSWMD (Green Source Recycling) at (479) 754-7475.",
+          "sources": [
+            "ar_deq_recycling"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call West River Valley RSWMD (Green Source Recycling) at (479) 754-7475.",
+          "sources": [
+            "ar_deq_recycling"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find River township's policy for car tires, so it won't guess. Call West River Valley RSWMD (Green Source Recycling) at (479) 754-7475.",
+        "sources": [
+          "ar_deq_recycling"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find River township's policy for fridges, freezers and other cooling appliances, so it won't guess. Call West River Valley RSWMD (Green Source Recycling) at (479) 754-7475.",
+          "sources": [
+            "ar_deq_recycling"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find River township's policy for large appliances, so it won't guess. Call West River Valley RSWMD (Green Source Recycling) at (479) 754-7475.",
+          "sources": [
+            "ar_deq_recycling"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find River township's policy for scrap metal, so it won't guess. Call West River Valley RSWMD (Green Source Recycling) at (479) 754-7475.",
+          "sources": [
+            "ar_deq_recycling"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call West River Valley RSWMD (Green Source Recycling) at (479) 754-7475.",
+          "sources": [
+            "ar_deq_recycling"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find River township's policy for propane tanks, so it won't guess. Call West River Valley RSWMD (Green Source Recycling) at (479) 754-7475.",
+          "sources": [
+            "ar_deq_recycling"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where River township sends these, so it won't guess. Never put one in the trash or recycling. Call West River Valley RSWMD (Green Source Recycling) at (479) 754-7475.",
+          "sources": [
+            "ar_deq_rswmd"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call West River Valley RSWMD (Green Source Recycling) at (479) 754-7475.",
+          "sources": [
+            "ar_deq_recycling"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "ar_deq_rswmd"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

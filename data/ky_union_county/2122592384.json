@@ -1,0 +1,443 @@
+{
+  "region": "Morganfield area, Union County, KY",
+  "town": {
+    "name": "Morganfield area",
+    "county": "Union County, KY",
+    "geoid": "2122592384",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.unioncountyky.org/recycle-program, call Union County Solid Waste Coordinator (Kara Rutter) at 270-389-1646.",
+  "sources": {
+    "ky_recycling_dir": {
+      "title": "Kentucky Recycling Facilities By County (EEC Recycling and Local Assistance), Union County pages",
+      "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Documents/RecyclingFacilities.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "ky_swc_list": {
+      "title": "Solid Waste Coordinators (EEC), Union County entry",
+      "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/Documents/Solid%20Waste%20Coordinators.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "ky_eec_recycling": {
+      "title": "Recycling, Composting, and Household Hazardous Waste Management (EEC)",
+      "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Pages/default.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "ky_eec_escrap": {
+      "title": "Electronics Recycling (EEC)",
+      "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Pages/electronics-recycling.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "ky_used_oil": {
+      "title": "Fact sheet: Disposal of antifreeze and used oil (KY DEP)",
+      "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Documents/Disposal%20of%20antifreeze%20and%20used%20oil.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "union_recycle": {
+      "title": "Union County recycle program page (listed by the state directory; site refused automated access, 403)",
+      "url": "https://www.unioncountyky.org/recycle-program",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "County site blocked",
+      "detail": "unioncountyky.org returned 403, so hours, closures and accepted items come only from the July 2025 state directory. Confirm by phone.",
+      "source": "ky_recycling_dir"
+    },
+    {
+      "topic": "First Saturday",
+      "detail": "The road department is open 8 AM to 12 PM on the first Saturday of each month per the directory. No dated 2027 events were found.",
+      "source": "ky_recycling_dir"
+    },
+    {
+      "topic": "Contact",
+      "detail": "Union County solid waste coordinator: Kara Rutter, 212 Airline Road, Morganfield, 270-389-1646, kara.rutter@unioncountyky.gov. The directory lists Michael Schmied at the same number for the drop-off sites.",
+      "source": "ky_swc_list"
+    },
+    {
+      "topic": "Not searched",
+      "detail": "State paint, battery and mercury programs and Kentucky e-scrap or trash-ban law were not confirmed from any source we could read. The EEC electronics page was re-opened and gave no Union County site.",
+      "source": "ky_eec_escrap"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Union County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "ky_recycling_dir"
+    }
+  ],
+  "facilities": {
+    "union_road_dept": {
+      "name": "Union County Road Department recycling drop-off",
+      "address": "212 Airline Rd, Morganfield, KY 42437",
+      "where": "County road department yard; same address as the Union County solid waste coordinator office.",
+      "regular_hours": {
+        "Mon": [
+          [
+            "07:00",
+            "15:30"
+          ]
+        ],
+        "Tue": [
+          [
+            "07:00",
+            "15:30"
+          ]
+        ],
+        "Wed": [
+          [
+            "07:00",
+            "15:30"
+          ]
+        ],
+        "Thu": [
+          [
+            "07:00",
+            "15:30"
+          ]
+        ],
+        "Fri": [
+          [
+            "07:00",
+            "15:30"
+          ]
+        ]
+      },
+      "phone": "270-389-1646",
+      "sources": [
+        "ky_recycling_dir",
+        "ky_swc_list"
+      ],
+      "schedule_notes": [
+        "State directory lists: 7:00 AM to 3:30 PM Monday through Friday, and 8:00 AM to 12:00 PM on the first Saturday of each month.",
+        "Hours come from a July 2025 state listing. The county page could not be read."
+      ],
+      "closures": [],
+      "closures_checked": false,
+      "eligibility_known": true,
+      "eligibility": [
+        "The state directory says this site serves the county (Serves: COUNTY)."
+      ],
+      "prep": [
+        "Directory notes accepts all metal appliances. No plastic appliances, no wire, no fencing.",
+        "Directory lists glass, aluminum, #1 and #2 plastic, cardboard, newspaper, magazines, office paper, steel cans, used oil, e-scrap, white goods, rubber."
+      ]
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "facility",
+        "facility": "union_road_dept",
+        "why": "The state directory lists e-scrap at the Union County Road Department, 212 Airline Rd. The Sturgis Fire Department is also listed for e-scrap but has no posted hours. Call first to confirm they take TVs.",
+        "sources": [
+          "ky_recycling_dir"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "facility",
+        "facility": "union_road_dept",
+        "why": "The state directory lists e-scrap at the Union County Road Department, 212 Airline Rd. The Sturgis Fire Department is also listed for e-scrap but has no posted hours. Call first to confirm they take TVs.",
+        "sources": [
+          "ky_recycling_dir"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "No official page we could read says where Union County takes this. Call the Union County solid waste coordinator at 270-389-1646. Call Union County Solid Waste Coordinator (Kara Rutter) at 270-389-1646.",
+        "sources": [
+          "ky_swc_list"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "The state pages we read do not say where to take oil-based paint. Call the Union County solid waste coordinator at 270-389-1646. Call Union County Solid Waste Coordinator (Kara Rutter) at 270-389-1646.",
+          "sources": [
+            "ky_swc_list"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "The state pages we read do not say whether latex paint can go in the trash or where to take it. Call 270-389-1646. Call Union County Solid Waste Coordinator (Kara Rutter) at 270-389-1646.",
+          "sources": [
+            "ky_swc_list"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. The state pages we read do not say where to take oil-based paint. Call the Union County solid waste coordinator at 270-389-1646. The state pages we read do not say whether latex paint can go in the trash or where to take it. Call 270-389-1646. Call Union County Solid Waste Coordinator (Kara Rutter) at 270-389-1646.",
+          "sources": [
+            "ky_swc_list"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "No official page we could read says where Union County takes this. Call the Union County solid waste coordinator at 270-389-1646. Call Union County Solid Waste Coordinator (Kara Rutter) at 270-389-1646.",
+          "sources": [
+            "ky_swc_list"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "No official page we could read says where Union County takes this. Call the Union County solid waste coordinator at 270-389-1646. Call Union County Solid Waste Coordinator (Kara Rutter) at 270-389-1646.",
+          "sources": [
+            "ky_swc_list"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "The state directory lists car batteries only at Thorton's Auto Crushing, 1197 St Rt 109, Morganfield, a private business with no posted hours. Call them at 270-389-0206. Call Union County Solid Waste Coordinator (Kara Rutter) at 270-389-1646.",
+          "sources": [
+            "ky_recycling_dir"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. No official page we could read says where Union County takes this. Call the Union County solid waste coordinator at 270-389-1646. The state directory lists car batteries only at Thorton's Auto Crushing, 1197 St Rt 109, Morganfield, a private business with no posted hours. Call them at 270-389-0206. Call Union County Solid Waste Coordinator (Kara Rutter) at 270-389-1646.",
+          "sources": [
+            "ky_swc_list",
+            "ky_recycling_dir"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "facility",
+        "facility": "union_road_dept",
+        "why": "The state directory lists used oil at the Union County Road Department, 212 Airline Rd. Sturgis Fire Department and Thorton's Auto Crushing are also listed. Kentucky says it is illegal to dump used oil.",
+        "sources": [
+          "ky_recycling_dir",
+          "ky_used_oil"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "The state says it gives grants to counties for household hazardous waste, but we found no Union County collection site or event. Call 270-389-1646. Call Union County Solid Waste Coordinator (Kara Rutter) at 270-389-1646.",
+        "sources": [
+          "ky_eec_recycling",
+          "ky_swc_list"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "No official page we could read says where Union County takes this. Call the Union County solid waste coordinator at 270-389-1646. Call Union County Solid Waste Coordinator (Kara Rutter) at 270-389-1646.",
+        "sources": [
+          "ky_swc_list"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "No official page we could read says where Union County takes this. Call the Union County solid waste coordinator at 270-389-1646. Call Union County Solid Waste Coordinator (Kara Rutter) at 270-389-1646.",
+        "sources": [
+          "ky_swc_list"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "ky_recycling_dir"
+        ],
+        "why": "OneTrip couldn't confirm Morganfield area's curbside pickup for paper and cardboard. Call Union County Solid Waste Coordinator (Kara Rutter) at 270-389-1646."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "No official page we could read says where Union County takes this. Call the Union County solid waste coordinator at 270-389-1646. Call Union County Solid Waste Coordinator (Kara Rutter) at 270-389-1646.",
+          "sources": [
+            "ky_swc_list"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "No official page we could read says where Union County takes this. Call the Union County solid waste coordinator at 270-389-1646. Call Union County Solid Waste Coordinator (Kara Rutter) at 270-389-1646.",
+          "sources": [
+            "ky_swc_list"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "No official page we could read says where Union County takes this. Call the Union County solid waste coordinator at 270-389-1646. Call Union County Solid Waste Coordinator (Kara Rutter) at 270-389-1646.",
+          "sources": [
+            "ky_swc_list"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. No official page we could read says where Union County takes this. Call the Union County solid waste coordinator at 270-389-1646. Call Union County Solid Waste Coordinator (Kara Rutter) at 270-389-1646.",
+          "sources": [
+            "ky_swc_list"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Morganfield area's policy for bottles and cans, so it won't guess. Call Union County Solid Waste Coordinator (Kara Rutter) at 270-389-1646.",
+        "sources": [
+          "ky_eec_recycling"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Morganfield area's policy for fluorescent tubes, so it won't guess. Call Union County Solid Waste Coordinator (Kara Rutter) at 270-389-1646.",
+          "sources": [
+            "ky_eec_recycling"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Morganfield area's policy for CFLs, so it won't guess. Call Union County Solid Waste Coordinator (Kara Rutter) at 270-389-1646.",
+          "sources": [
+            "ky_eec_recycling"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Morganfield area's policy for LED and older-style bulbs, so it won't guess. Call Union County Solid Waste Coordinator (Kara Rutter) at 270-389-1646.",
+          "sources": [
+            "ky_eec_recycling"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Union County Solid Waste Coordinator (Kara Rutter) at 270-389-1646.",
+          "sources": [
+            "ky_eec_recycling"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Morganfield area's policy for car tires, so it won't guess. Call Union County Solid Waste Coordinator (Kara Rutter) at 270-389-1646.",
+        "sources": [
+          "ky_eec_recycling"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Morganfield area's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Union County Solid Waste Coordinator (Kara Rutter) at 270-389-1646.",
+          "sources": [
+            "ky_eec_recycling"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Morganfield area's policy for large appliances, so it won't guess. Call Union County Solid Waste Coordinator (Kara Rutter) at 270-389-1646.",
+          "sources": [
+            "ky_eec_recycling"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Morganfield area's policy for scrap metal, so it won't guess. Call Union County Solid Waste Coordinator (Kara Rutter) at 270-389-1646.",
+          "sources": [
+            "ky_eec_recycling"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Union County Solid Waste Coordinator (Kara Rutter) at 270-389-1646.",
+          "sources": [
+            "ky_eec_recycling"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Morganfield area's policy for propane tanks, so it won't guess. Call Union County Solid Waste Coordinator (Kara Rutter) at 270-389-1646.",
+          "sources": [
+            "ky_eec_recycling"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Morganfield area sends these, so it won't guess. Never put one in the trash or recycling. Call Union County Solid Waste Coordinator (Kara Rutter) at 270-389-1646.",
+          "sources": [
+            "ky_recycling_dir"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Union County Solid Waste Coordinator (Kara Rutter) at 270-389-1646.",
+          "sources": [
+            "ky_eec_recycling"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "ky_recycling_dir"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

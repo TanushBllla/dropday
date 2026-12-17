@@ -1,0 +1,559 @@
+{
+  "region": "Occoquan district, Prince William County, VA",
+  "town": {
+    "name": "Occoquan district",
+    "county": "Prince William County, VA",
+    "geoid": "5115394943",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.pwcva.gov/department/solid-waste-management/contact-us, call Prince William County Solid Waste Division at (703) 792-5750.",
+  "sources": {
+    "va_pwc_hours": {
+      "title": "PWC Solid Waste Management: Hours of Operation",
+      "url": "https://www.pwcva.gov/department/solid-waste-management/hours-of-operation",
+      "last_checked": "2026-12-15"
+    },
+    "va_pwc_landfill": {
+      "title": "PWC Landfill Complex page",
+      "url": "https://www.pwcva.gov/department/solid-waste-management/landfill",
+      "last_checked": "2026-12-15"
+    },
+    "va_pwc_compost": {
+      "title": "PWC Compost Facility & Convenience Center page",
+      "url": "https://www.pwcva.gov/department/solid-waste-management/compost-mulch-or-topsoil",
+      "last_checked": "2026-12-15"
+    },
+    "va_pwc_hhw": {
+      "title": "PWC Household Hazardous Waste page",
+      "url": "https://www.pwcva.gov/department/solid-waste-management/household-hazardous-waste",
+      "last_checked": "2026-12-15"
+    },
+    "va_pwc_ewaste": {
+      "title": "PWC Electronics Recycling program page",
+      "url": "https://www.pwcva.gov/department/solid-waste-management/electronics-recycling",
+      "last_checked": "2026-12-15"
+    },
+    "va_pwc_batteries": {
+      "title": "PWC Battery Recycling and Proper Disposal",
+      "url": "https://www.pwcva.gov/department/solid-waste-management/battery-recycling-and-proper-disposal",
+      "last_checked": "2026-12-15"
+    },
+    "va_pwc_other": {
+      "title": "PWC Glass, Batteries, Construction Debris and Other Items",
+      "url": "https://www.pwcva.gov/department/solid-waste-management/other-items",
+      "last_checked": "2026-12-15"
+    },
+    "va_pwc_yard": {
+      "title": "PWC Yard Waste",
+      "url": "https://www.pwcva.gov/department/solid-waste-management/yard-waste",
+      "last_checked": "2026-12-15"
+    },
+    "va_pwc_trailers": {
+      "title": "PWC Single Stream Recycling and Glass Drop-off Containers",
+      "url": "https://www.pwcva.gov/department/solid-waste-management/recycling-drop-trailers",
+      "last_checked": "2026-12-15"
+    },
+    "va_pwc_recycling": {
+      "title": "PWC Recycling at Home",
+      "url": "https://www.pwcva.gov/department/solid-waste-management/at-home",
+      "last_checked": "2026-12-15"
+    },
+    "va_pwc_residency": {
+      "title": "PWC Proof of Residency for Solid Waste Facility Residential Users",
+      "url": "https://www.pwcva.gov/department/solid-waste-management/proof-of-prince-william-county-residency-for-solid-waste-facility-residential-users",
+      "last_checked": "2026-12-15"
+    },
+    "va_pwc_fees": {
+      "title": "PWC Facility Users and Fees",
+      "url": "https://www.pwcva.gov/department/solid-waste-management/facility-users-and-fees",
+      "last_checked": "2026-12-15"
+    },
+    "va_pwc_collection": {
+      "title": "PWC Refuse and Recycling Collection",
+      "url": "https://www.pwcva.gov/department/solid-waste-management/refuse-and-recycling-collection",
+      "last_checked": "2026-12-15"
+    },
+    "va_pwc_dumpster": {
+      "title": "PWC Dumpster Days (2026 fall events; they do not take hazardous waste or electronics)",
+      "url": "https://www.pwcva.gov/department/solid-waste-management/dumpster-days",
+      "last_checked": "2026-12-15"
+    },
+    "va_deq_blocked": {
+      "title": "Virginia DEQ recycling and universal waste pages - blocked, HTTP 403",
+      "url": "https://www.deq.virginia.gov/",
+      "last_checked": "2026-12-15"
+    },
+    "occoquan_district_items_1": {
+      "title": "Occoquan district: Z disposal guide",
+      "url": "https://www.pwcva.gov/department/solid-waste-management/z-disposal-guide",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "HHW and electronics days",
+      "detail": "Only Wednesdays and Saturdays, 8 a.m. to 4 p.m., at the landfill. Ticket required. Hours shown elsewhere on the county site (9-5, 10-5) are older or inconsistent; call (703) 792-5750 to confirm.",
+      "source": "va_pwc_hhw"
+    },
+    {
+      "topic": "Residents only",
+      "detail": "Bring a physical Virginia DMV ID (no mobile ID). Manassas and Manassas Park residents are not accepted for HHW or electronics. The four towns (Dumfries, Occoquan, Haymarket, Quantico) pay fees for general disposal; the county does not say if they may use HHW and electronics.",
+      "source": "va_pwc_residency"
+    },
+    {
+      "topic": "No county curbside",
+      "detail": "The county does not provide curbside trash or recycling. Residents hire a private hauler or use the landfill, compost facility, Saturday collection sites or recycling trailers.",
+      "source": "va_pwc_collection"
+    },
+    {
+      "topic": "Holiday hours",
+      "detail": "Closed Thanksgiving, Christmas, New Year's Day and July 4. Closes 2 p.m. on Christmas Eve. Dumpster Days events do not take HHW or electronics.",
+      "source": "va_pwc_hours"
+    },
+    {
+      "topic": "State pages not read",
+      "detail": "Virginia DEQ blocked access (403), so state law on electronics, mercury and trash bans was not checked.",
+      "source": "va_deq_blocked"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Prince William County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "va_pwc_hours"
+    }
+  ],
+  "facilities": {
+    "pwc_landfill": {
+      "name": "Prince William County Landfill (HHW and Electronics Recycling program, convenience center)",
+      "address": "14811 Dumfries Road, Manassas, VA 20112",
+      "where": "County landfill complex. Stop at the traffic control booth. For HHW and electronics, get a ticket from the attendant and stay in your vehicle.",
+      "regular_hours": {
+        "Mon": [
+          [
+            "07:00",
+            "16:00"
+          ]
+        ],
+        "Tue": [
+          [
+            "07:00",
+            "16:00"
+          ]
+        ],
+        "Wed": [
+          [
+            "07:00",
+            "16:00"
+          ]
+        ],
+        "Fri": [
+          [
+            "07:00",
+            "16:00"
+          ]
+        ],
+        "Sat": [
+          [
+            "07:00",
+            "16:00"
+          ]
+        ],
+        "Sun": [
+          [
+            "07:00",
+            "16:00"
+          ]
+        ],
+        "Thu": [
+          [
+            "07:00",
+            "18:00"
+          ]
+        ]
+      },
+      "phone": "(703) 792-5750",
+      "sources": [
+        "va_pwc_landfill",
+        "va_pwc_hours",
+        "va_pwc_hhw",
+        "va_pwc_ewaste",
+        "va_pwc_residency"
+      ],
+      "schedule_notes": [
+        "Open every day. Mon to Wed and Fri to Sun 7 a.m. to 4 p.m.; Thursday 7 a.m. to 6 p.m. (schedule began 2026-01-03).",
+        "Closed New Year's Day, July 4, Thanksgiving Day and Christmas Day. Open 7 a.m. to 2 p.m. on Christmas Eve, Memorial Day and Labor Day.",
+        "Open on other holidays unless the county says otherwise through PWC Alerts.",
+        "Household hazardous waste and electronics are taken ONLY on Wednesdays and Saturdays, 8 a.m. to 4 p.m. Cars still in line after 4 p.m. are turned away.",
+        "Limits per visit: 15 gallons liquid or 40 pounds solid hazardous waste, and 3 electronic items. No charge.",
+        "Page conflict: the landfill page also shows 'Wed & Sat 9AM - 5PM' and the compost facility page shows 10 a.m. to 5 p.m. for HHW. The hours, HHW, electronics and fees pages all say 8 a.m. to 4 p.m., so that is used here. Call (703) 792-5750 to confirm."
+      ],
+      "closures": [
+        "2026-12-25",
+        "2027-01-01",
+        "2027-07-04",
+        "2027-11-25",
+        "2027-12-25"
+      ],
+      "closures_checked": true,
+      "eligibility_known": true,
+      "eligibility": [
+        "Residents only. Show a valid physical Virginia DMV driver's license or ID with a county address (Virginia Mobile ID is not accepted). Out-of-state or military ID needs a current county tax bill or lease.",
+        "Residents of the towns of Dumfries, Occoquan, Haymarket and Quantico, and the cities of Manassas and Manassas Park, pay disposal fees for general trash and recycling.",
+        "Household hazardous waste and electronics: not accepted from businesses, or from residents of the cities of Manassas and Manassas Park. The county page does not say whether the four towns may use the HHW and electronics program."
+      ],
+      "prep": [
+        "Bring a physical Virginia driver's license or ID.",
+        "Keep hazardous waste in original labeled, sealed containers.",
+        "Tape battery terminals or put each battery in its own bag. No electric-car (EV) batteries.",
+        "Yard waste must be in paper yard waste bags or loose, not plastic bags."
+      ]
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "facility",
+        "facility": "pwc_landfill",
+        "why": "The county takes computers, laptops, monitors and TVs at the landfill on Wednesdays and Saturdays, 8 a.m. to 4 p.m. Get a ticket at the gate. Limit 3 items per visit, free for county residents, not for Manassas or Manassas Park residents. We could not read Virginia DEQ, so state law on electronics is not checked.",
+        "sources": [
+          "va_pwc_ewaste",
+          "va_pwc_hhw",
+          "va_deq_blocked"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "facility",
+        "facility": "pwc_landfill",
+        "why": "The county takes computers, laptops, monitors and TVs at the landfill on Wednesdays and Saturdays, 8 a.m. to 4 p.m. Get a ticket at the gate. Limit 3 items per visit, free for county residents, not for Manassas or Manassas Park residents. We could not read Virginia DEQ, so state law on electronics is not checked.",
+        "sources": [
+          "va_pwc_ewaste",
+          "va_pwc_hhw",
+          "va_deq_blocked"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The county does not take plastic bags or film at the landfill, compost facility or recycling trailers, and says no in recycling bins. It points to grocery store and retailer drop-offs; use the county page's locator to find one near you. Call Prince William County Solid Waste Division at (703) 792-5750.",
+        "sources": [
+          "va_pwc_other",
+          "va_pwc_recycling"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "facility",
+          "facility": "pwc_landfill",
+          "why": "Oil and latex paint go to the landfill's household hazardous waste program on Wednesdays and Saturdays, 8 a.m. to 4 p.m. Get a ticket at the gate. Limit 15 gallons or 40 pounds per visit.",
+          "sources": [
+            "va_pwc_hhw"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "facility",
+          "facility": "pwc_landfill",
+          "why": "Latex paint goes to the landfill's household hazardous waste program on Wednesdays and Saturdays, 8 a.m. to 4 p.m. Get a ticket at the gate. Limit 15 gallons or 40 pounds per visit. The county page does not say whether dried latex paint may go in the trash.",
+          "sources": [
+            "va_pwc_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "facility",
+          "facility": "pwc_landfill",
+          "why": "Oil and latex paint go to the landfill's household hazardous waste program on Wednesdays and Saturdays, 8 a.m. to 4 p.m. Get a ticket at the gate. Limit 15 gallons or 40 pounds per visit.",
+          "sources": [
+            "va_pwc_hhw"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "facility",
+          "facility": "pwc_landfill",
+          "why": "The landfill takes household single-use and rechargeable batteries every day during regular hours, at no charge. The compost facility takes them too. Tape the ends or bag each battery.",
+          "sources": [
+            "va_pwc_batteries",
+            "va_pwc_fees",
+            "va_pwc_hhw"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "facility",
+          "facility": "pwc_landfill",
+          "why": "Rechargeable batteries (Ni-Cd, Ni-MH, lithium-ion, small sealed lead) go in the bins at the landfill every day during regular hours. Tape the ends or bag each one. Electric-car batteries are not accepted. Stores such as Home Depot, Lowe's, Staples and Best Buy also take them (call2recycle.org lists sites).",
+          "sources": [
+            "va_pwc_batteries",
+            "va_pwc_other"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "facility",
+          "facility": "pwc_landfill",
+          "why": "The landfill takes car (lead-acid) batteries every day during regular hours, at no charge. The compost facility also takes them. Hybrid and electric-car batteries are not accepted.",
+          "sources": [
+            "va_pwc_batteries",
+            "va_pwc_fees",
+            "va_pwc_recycling"
+          ]
+        },
+        "Not sure": {
+          "type": "facility",
+          "facility": "pwc_landfill",
+          "why": "The landfill takes household single-use and rechargeable batteries every day during regular hours, at no charge. The compost facility takes them too. Tape the ends or bag each battery.",
+          "sources": [
+            "va_pwc_batteries",
+            "va_pwc_fees",
+            "va_pwc_hhw"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "facility",
+        "facility": "pwc_landfill",
+        "why": "The landfill takes used motor oil, oil filters and antifreeze every day during regular hours. Use containers of 5 gallons or less, up to 15 gallons in total. The compost facility also takes them.",
+        "sources": [
+          "va_pwc_hhw",
+          "va_pwc_fees",
+          "va_pwc_other"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "facility",
+        "facility": "pwc_landfill",
+        "why": "Cleaners, pesticides, pool chemicals, solvents, fluorescent bulbs and similar items go to the landfill's household hazardous waste program on Wednesdays and Saturdays, 8 a.m. to 4 p.m. Keep them in original labeled, sealed containers. Limit 15 gallons or 40 pounds. Not for businesses.",
+        "sources": [
+          "va_pwc_hhw"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "facility",
+        "facility": "pwc_landfill",
+        "why": "The county landfill accepts textiles for recycling or donation during regular hours, every day. The compost facility also takes them.",
+        "sources": [
+          "va_pwc_landfill",
+          "va_pwc_compost"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "facility",
+        "facility": "pwc_landfill",
+        "why": "The landfill takes yard waste during regular hours, free for county residents. The Compost Facility takes it too. Use paper yard waste bags or bring it loose; plastic bags are not accepted. Pieces over 24 inches across or 4 feet long are not accepted.",
+        "sources": [
+          "va_pwc_yard",
+          "va_pwc_landfill",
+          "va_pwc_fees"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "va_pwc_recycling",
+          "va_pwc_trailers",
+          "va_pwc_collection"
+        ],
+        "why": "OneTrip couldn't confirm Occoquan district's curbside pickup for paper and cardboard. Call Prince William County Solid Waste Division at (703) 792-5750."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "facility",
+          "facility": "pwc_landfill",
+          "why": "Empty, rinsed aerosol cans are accepted as recycling. Take them to the landfill any day, or to a county recycling trailer. The county does not run curbside pickup, so a private hauler's policies apply if you have one.",
+          "sources": [
+            "va_pwc_trailers",
+            "va_pwc_recycling",
+            "va_pwc_collection"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "facility",
+          "facility": "pwc_landfill",
+          "why": "Spray paint cans that are not empty go to the landfill's household hazardous waste program on Wednesdays and Saturdays, 8 a.m. to 4 p.m. Get a ticket at the gate.",
+          "sources": [
+            "va_pwc_hhw"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "facility",
+          "facility": "pwc_landfill",
+          "why": "Aerosol cans that are not empty go to the landfill's household hazardous waste program on Wednesdays and Saturdays, 8 a.m. to 4 p.m. Get a ticket at the gate.",
+          "sources": [
+            "va_pwc_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "facility",
+          "facility": "pwc_landfill",
+          "why": "Spray paint cans that are not empty go to the landfill's household hazardous waste program on Wednesdays and Saturdays, 8 a.m. to 4 p.m. Get a ticket at the gate.",
+          "sources": [
+            "va_pwc_hhw"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Occoquan district's policy for bottles and cans, so it won't guess. Call Prince William County Solid Waste Division at (703) 792-5750.",
+        "sources": [
+          "occoquan_district_items_1"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Occoquan district's policy for fluorescent tubes, so it won't guess. Call Prince William County Solid Waste Division at (703) 792-5750.",
+          "sources": [
+            "occoquan_district_items_1"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Occoquan district's policy for CFLs, so it won't guess. Call Prince William County Solid Waste Division at (703) 792-5750.",
+          "sources": [
+            "occoquan_district_items_1"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Occoquan district's policy for LED and older-style bulbs, so it won't guess. Call Prince William County Solid Waste Division at (703) 792-5750.",
+          "sources": [
+            "occoquan_district_items_1"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Prince William County Solid Waste Division at (703) 792-5750.",
+          "sources": [
+            "occoquan_district_items_1"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Occoquan district's policy for car tires, so it won't guess. Call Prince William County Solid Waste Division at (703) 792-5750.",
+        "sources": [
+          "occoquan_district_items_1"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Occoquan district's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Prince William County Solid Waste Division at (703) 792-5750.",
+          "sources": [
+            "occoquan_district_items_1"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Occoquan district's policy for large appliances, so it won't guess. Call Prince William County Solid Waste Division at (703) 792-5750.",
+          "sources": [
+            "occoquan_district_items_1"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Occoquan district's policy for scrap metal, so it won't guess. Call Prince William County Solid Waste Division at (703) 792-5750.",
+          "sources": [
+            "occoquan_district_items_1"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Prince William County Solid Waste Division at (703) 792-5750.",
+          "sources": [
+            "occoquan_district_items_1"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Occoquan district's policy for propane tanks, so it won't guess. Call Prince William County Solid Waste Division at (703) 792-5750.",
+          "sources": [
+            "occoquan_district_items_1"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Occoquan district sends these, so it won't guess. Never put one in the trash or recycling. Call Prince William County Solid Waste Division at (703) 792-5750.",
+          "sources": [
+            "va_pwc_hours"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Prince William County Solid Waste Division at (703) 792-5750.",
+          "sources": [
+            "occoquan_district_items_1"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "va_pwc_hours"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

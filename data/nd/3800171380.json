@@ -1,0 +1,401 @@
+{
+  "region": "Scott township, Adams County, ND",
+  "town": {
+    "name": "Scott township",
+    "county": "Adams County, ND",
+    "geoid": "3800171380",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.deq.nd.gov/WM/, call ND Department of Environmental Quality, Division of Waste Management at 701-328-5150.",
+  "sources": {
+    "nd_deq_hhw": {
+      "title": "ND DEQ - Household Hazardous Waste",
+      "url": "https://www.deq.nd.gov/WM/HazardousWasteProgram/HouseholdHazardousWaste.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "nd_deq_recycling": {
+      "title": "ND DEQ - Recycling (Division of Waste Management)",
+      "url": "https://www.deq.nd.gov/WM/Recycling/",
+      "last_checked": "2026-12-15"
+    },
+    "nd_deq_communities": {
+      "title": "ND DEQ - Recycling: Communities (city recycling links)",
+      "url": "https://www.deq.nd.gov/WM/Recycling/Communities.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "nd_deq_electronics": {
+      "title": "ND DEQ - Recycling: Electronics",
+      "url": "https://www.deq.nd.gov/WM/Recycling/Electronics.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "nd_deq_batteries": {
+      "title": "ND DEQ - Recycling: Batteries",
+      "url": "https://www.deq.nd.gov/WM/Recycling/Batteries.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "nd_deq_vegetation": {
+      "title": "ND DEQ - Recycling: Vegetation",
+      "url": "https://www.deq.nd.gov/WM/Recycling/Vegetation.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "paintcare_states": {
+      "title": "PaintCare - program states",
+      "url": "https://www.paintcare.org/paintcare-states/",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No statewide drop-off sites",
+      "detail": "North Dakota DEQ does not run statewide household hazardous waste sites. Collections are run by cities and counties. DEQ names Bismarck, Fargo, Grand Forks, Minot and West Fargo.",
+      "source": "nd_deq_hhw"
+    },
+    {
+      "topic": "No statewide paint program",
+      "detail": "PaintCare's state program list does not include North Dakota.",
+      "source": "paintcare_states"
+    },
+    {
+      "topic": "Landfill bans",
+      "detail": "Used lead-acid batteries and used oil are banned from North Dakota landfills.",
+      "source": "nd_deq_hhw"
+    },
+    {
+      "topic": "Blocked",
+      "detail": "Call2Recycle's locator was not used as a source. The ND DEQ battery page does not mention it.",
+      "source": "nd_deq_batteries"
+    },
+    {
+      "topic": "Old state pages",
+      "detail": "The DEQ HHW and recycling pages are undated and some content looks old (for example an ELVS program 'until 2021'). Confirm with DEQ.",
+      "source": "nd_deq_recycling"
+    },
+    {
+      "topic": "Old e-waste list",
+      "detail": "DEQ's Electronic Recycling Facilities PDF is dated 12/2020, so it was not used to name any site.",
+      "source": "nd_deq_electronics"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from North Dakota's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "nd_deq_hhw"
+    }
+  ],
+  "facilities": {},
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "North Dakota DEQ says electronics collection sites are at many retail sellers and some community locations, so check locally. The state page does not name a statewide site or a trash ban. Ask your city or county solid waste office, or call ND DEQ Waste Management at 701-328-5150. Call ND Department of Environmental Quality, Division of Waste Management at 701-328-5150.",
+        "sources": [
+          "nd_deq_electronics"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "North Dakota DEQ says electronics collection sites are at many retail sellers and some community locations, so check locally. The state page does not name a statewide site or a trash ban. Ask your city or county solid waste office, or call ND DEQ Waste Management at 701-328-5150. Call ND Department of Environmental Quality, Division of Waste Management at 701-328-5150.",
+        "sources": [
+          "nd_deq_electronics"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The state pages checked do not say anything about plastic bags. Check your city or county recycling guide. Call ND Department of Environmental Quality, Division of Waste Management at 701-328-5150.",
+        "sources": [
+          "nd_deq_communities"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "North Dakota has no statewide drop-off program. Its DEQ says to check with your local city or county for a household hazardous waste collection day or permanent site. PaintCare lists no North Dakota program, so there is no statewide paint drop-off. Ask your city or county solid waste office, or call ND DEQ Waste Management at 701-328-5150. Call ND Department of Environmental Quality, Division of Waste Management at 701-328-5150.",
+          "sources": [
+            "nd_deq_hhw",
+            "paintcare_states"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "North Dakota has no statewide paint program, and the state pages do not say whether dried latex paint can go in the trash. The state HHW page says some household hazardous waste may go with household trash if you follow the label, and that you should use a local collection program if there is one. Ask your city or county solid waste office, or call ND DEQ Waste Management at 701-328-5150. Call ND Department of Environmental Quality, Division of Waste Management at 701-328-5150.",
+          "sources": [
+            "nd_deq_hhw",
+            "paintcare_states"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. North Dakota has no statewide drop-off program. Its DEQ says to check with your local city or county for a household hazardous waste collection day or permanent site. PaintCare lists no North Dakota program, so there is no statewide paint drop-off. Ask your city or county solid waste office, or call ND DEQ Waste Management at 701-328-5150. North Dakota has no statewide paint program, and the state pages do not say whether dried latex paint can go in the trash. The state HHW page says some household hazardous waste may go with household trash if you follow the label, and that you should use a local collection program if there is one. Ask your city or county solid waste office, or call ND DEQ Waste Management at 701-328-5150. Call ND Department of Environmental Quality, Division of Waste Management at 701-328-5150.",
+          "sources": [
+            "nd_deq_hhw",
+            "paintcare_states"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "The state pages checked do not say if alkaline batteries may go in the trash. ND DEQ says to take household hazardous waste to a local collection program if one exists. Ask your city or county solid waste office, or call ND DEQ Waste Management at 701-328-5150. Call ND Department of Environmental Quality, Division of Waste Management at 701-328-5150.",
+          "sources": [
+            "nd_deq_hhw",
+            "nd_deq_batteries"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "ND DEQ says most rechargeable batteries can be recycled at battery sellers and community waste collection programs. It points to the Battery Council International locator and the Big Green Box, and says Interstate Batteries takes batteries at its Bismarck and Fargo warehouses. Not all recyclers are listed, so check locally. Call ND Department of Environmental Quality, Division of Waste Management at 701-328-5150.",
+          "sources": [
+            "nd_deq_batteries"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "It is illegal to put used lead-acid batteries in a North Dakota landfill. Sellers of new batteries must accept used ones as trade-ins, so bring it to a battery seller or scrap metal dealer. Call ND Department of Environmental Quality, Division of Waste Management at 701-328-5150.",
+          "sources": [
+            "nd_deq_hhw",
+            "nd_deq_batteries"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. The state pages checked do not say if alkaline batteries may go in the trash. ND DEQ says to take household hazardous waste to a local collection program if one exists. Ask your city or county solid waste office, or call ND DEQ Waste Management at 701-328-5150. ND DEQ says most rechargeable batteries can be recycled at battery sellers and community waste collection programs. It points to the Battery Council International locator and the Big Green Box, and says Interstate Batteries takes batteries at its Bismarck and Fargo warehouses. Not all recyclers are listed, so check locally. It is illegal to put used lead-acid batteries in a North Dakota landfill. Sellers of new batteries must accept used ones as trade-ins, so bring it to a battery seller or scrap metal dealer. Call ND Department of Environmental Quality, Division of Waste Management at 701-328-5150.",
+          "sources": [
+            "nd_deq_hhw",
+            "nd_deq_batteries"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "North Dakota bans used oil from landfills and it may not be poured on the ground or down a drain. Many service stations collect it, so check with them or your local solid waste office. Call ND Department of Environmental Quality, Division of Waste Management at 701-328-5150.",
+        "sources": [
+          "nd_deq_hhw"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "North Dakota has no statewide drop-off program. Its DEQ says to check with your local city or county for a household hazardous waste collection day or permanent site. Cities with collections listed by DEQ include Bismarck, Fargo, Grand Forks, Minot and West Fargo. Ask your city or county solid waste office, or call ND DEQ Waste Management at 701-328-5150. Call ND Department of Environmental Quality, Division of Waste Management at 701-328-5150.",
+        "sources": [
+          "nd_deq_hhw"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The state pages checked do not say anything about textiles. Check your city or county solid waste office. Call ND Department of Environmental Quality, Division of Waste Management at 701-328-5150.",
+        "sources": [
+          "nd_deq_communities"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "ND DEQ encourages composting and recycling of wood and yard waste and lists composting facilities on its site. Policies vary by town, so check locally. Call ND Department of Environmental Quality, Division of Waste Management at 701-328-5150.",
+        "sources": [
+          "nd_deq_vegetation"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "nd_deq_communities"
+        ],
+        "why": "OneTrip couldn't confirm Scott township's curbside pickup for paper and cardboard. Call ND Department of Environmental Quality, Division of Waste Management at 701-328-5150."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The state pages checked do not say how to dispose of empty aerosol cans. Check your city or county recycling guide. Call ND Department of Environmental Quality, Division of Waste Management at 701-328-5150.",
+          "sources": [
+            "nd_deq_communities"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "North Dakota has no statewide drop-off program. Its DEQ says to check with your local city or county for a household hazardous waste collection day or permanent site. Ask your city or county solid waste office, or call ND DEQ Waste Management at 701-328-5150. Call ND Department of Environmental Quality, Division of Waste Management at 701-328-5150.",
+          "sources": [
+            "nd_deq_hhw"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "North Dakota has no statewide drop-off program. Its DEQ says to check with your local city or county for a household hazardous waste collection day or permanent site. Ask your city or county solid waste office, or call ND DEQ Waste Management at 701-328-5150. Call ND Department of Environmental Quality, Division of Waste Management at 701-328-5150.",
+          "sources": [
+            "nd_deq_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. North Dakota has no statewide drop-off program. Its DEQ says to check with your local city or county for a household hazardous waste collection day or permanent site. Ask your city or county solid waste office, or call ND DEQ Waste Management at 701-328-5150. Call ND Department of Environmental Quality, Division of Waste Management at 701-328-5150.",
+          "sources": [
+            "nd_deq_hhw"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Scott township's policy for bottles and cans, so it won't guess. Call ND Department of Environmental Quality, Division of Waste Management at 701-328-5150.",
+        "sources": [
+          "nd_deq_communities"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Scott township's policy for fluorescent tubes, so it won't guess. Call ND Department of Environmental Quality, Division of Waste Management at 701-328-5150.",
+          "sources": [
+            "nd_deq_communities"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Scott township's policy for CFLs, so it won't guess. Call ND Department of Environmental Quality, Division of Waste Management at 701-328-5150.",
+          "sources": [
+            "nd_deq_communities"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Scott township's policy for LED and older-style bulbs, so it won't guess. Call ND Department of Environmental Quality, Division of Waste Management at 701-328-5150.",
+          "sources": [
+            "nd_deq_communities"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call ND Department of Environmental Quality, Division of Waste Management at 701-328-5150.",
+          "sources": [
+            "nd_deq_communities"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Scott township's policy for car tires, so it won't guess. Call ND Department of Environmental Quality, Division of Waste Management at 701-328-5150.",
+        "sources": [
+          "nd_deq_communities"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Scott township's policy for fridges, freezers and other cooling appliances, so it won't guess. Call ND Department of Environmental Quality, Division of Waste Management at 701-328-5150.",
+          "sources": [
+            "nd_deq_communities"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Scott township's policy for large appliances, so it won't guess. Call ND Department of Environmental Quality, Division of Waste Management at 701-328-5150.",
+          "sources": [
+            "nd_deq_communities"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Scott township's policy for scrap metal, so it won't guess. Call ND Department of Environmental Quality, Division of Waste Management at 701-328-5150.",
+          "sources": [
+            "nd_deq_communities"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call ND Department of Environmental Quality, Division of Waste Management at 701-328-5150.",
+          "sources": [
+            "nd_deq_communities"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Scott township's policy for propane tanks, so it won't guess. Call ND Department of Environmental Quality, Division of Waste Management at 701-328-5150.",
+          "sources": [
+            "nd_deq_communities"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Scott township sends these, so it won't guess. Never put one in the trash or recycling. Call ND Department of Environmental Quality, Division of Waste Management at 701-328-5150.",
+          "sources": [
+            "nd_deq_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call ND Department of Environmental Quality, Division of Waste Management at 701-328-5150.",
+          "sources": [
+            "nd_deq_communities"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "nd_deq_hhw"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

@@ -1,0 +1,377 @@
+{
+  "region": "Freeburg borough, Snyder County, PA",
+  "town": {
+    "name": "Freeburg borough",
+    "county": "Snyder County, PA",
+    "geoid": "4210927696",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.snydercounty.org/?p=9943, call Snyder County Recycling Coordinator at 570-541-0801.",
+  "sources": {
+    "pa_snyder_recycling": {
+      "title": "Snyder County Recycling Information",
+      "url": "https://www.snydercounty.org/?p=9943",
+      "last_checked": "2026-12-15"
+    },
+    "pa_dep_electronics": {
+      "title": "PA DEP Electronics Collection Programs",
+      "url": "https://www.pa.gov/agencies/dep/programs-and-services/waste-programs/recycling-in-pennsylvania/electronics-recycling/electronics-collection-programs",
+      "last_checked": "2026-12-15"
+    },
+    "pa_dep_hhw": {
+      "title": "PA DEP Household Hazardous Waste Collection Programs",
+      "url": "https://www.pa.gov/agencies/dep/programs-and-services/waste-programs/solid-waste-programs/hazardous-waste-program/household/hhw-collection-programs",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No county-wide drop-off",
+      "detail": "The county page lists drop-off sites in Monroe, Penn, Franklin and Spring townships, Selinsgrove and Freeburg. Most are limited to that township or borough's residents, Freeburg is listed as closed, and Franklin and Spring don't say who may use them. None is confirmed open to every county resident, so none is planned as a facility.",
+      "source": "pa_snyder_recycling"
+    },
+    {
+      "topic": "No event dates",
+      "detail": "The only county event document found is from 2021. No 2027 electronics or household chemical event dates are posted. PA DEP's electronics and hazardous waste lists have no Snyder County entry.",
+      "source": "pa_dep_hhw"
+    },
+    {
+      "topic": "Conflicting phone",
+      "detail": "The county page lists coordinator Shannon Rudy at 570-541-0801, while it also says to call 570-374-6889 x115 for oil-based paint.",
+      "source": "pa_snyder_recycling"
+    },
+    {
+      "topic": "Appliances and mercury",
+      "detail": "Refrigerators and A/C units: HandUp Foundation, Milton, 570-742-3000 (small fee). Mercury and thermostats: PA DEP, 570-327-3636.",
+      "source": "pa_snyder_recycling"
+    },
+    {
+      "topic": "Access blocked",
+      "detail": "curl to snydercounty.org returned 406; the page was read through WebFetch instead.",
+      "source": "pa_snyder_recycling"
+    },
+    {
+      "topic": "County page may be out of date",
+      "detail": "The county recycling page's footer shows a 2021 copyright and its event material is from 2021, so hours, sites and phone numbers on it may have changed. No newer official Snyder County page was found.",
+      "source": "pa_snyder_recycling"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Snyder County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "pa_snyder_recycling"
+    }
+  ],
+  "facilities": {},
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "Pennsylvania law (Covered Device Recycling Act, Act 108 of 2010) bars TVs, computer monitors and computer peripherals from the trash. The county page lists Best Buy in Selinsgrove (no TVs or monitors, limit 3 items), Salvation Army in Sunbury (no TVs), HandUp Foundation in Milton (fees) and Lycoming County Resource Management Services in Montgomery (free, 800-736-7559). The county has held one-day electronics events, but none are posted for 2027 yet. Call 570-541-0801 to confirm. Call Snyder County Recycling Coordinator at 570-541-0801.",
+        "sources": [
+          "pa_snyder_recycling",
+          "pa_dep_electronics"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "Pennsylvania law (Covered Device Recycling Act, Act 108 of 2010) bars TVs, computer monitors and computer peripherals from the trash. The county page lists Best Buy in Selinsgrove (no TVs or monitors, limit 3 items), Salvation Army in Sunbury (no TVs), HandUp Foundation in Milton (fees) and Lycoming County Resource Management Services in Montgomery (free, 800-736-7559). The county has held one-day electronics events, but none are posted for 2027 yet. Call 570-541-0801 to confirm. Call Snyder County Recycling Coordinator at 570-541-0801.",
+        "sources": [
+          "pa_snyder_recycling",
+          "pa_dep_electronics"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The county page says to return plastic bags and film to Weis, Giant, Wal-Mart or Target. OneTrip can't pick a store for you. Call Snyder County Recycling Coordinator at 570-541-0801.",
+        "sources": [
+          "pa_snyder_recycling"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "The county page says to call 570-374-6889 x115 for oil-based paint. It names no drop-off site. Call Snyder County Recycling Coordinator at 570-541-0801.",
+          "sources": [
+            "pa_snyder_recycling"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "home",
+          "why": "No trip needed: the county page says latex paint can be dried out and put in the regular trash.",
+          "sources": [
+            "pa_snyder_recycling"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. The county page says to call 570-374-6889 x115 for oil-based paint. It names no drop-off site. No trip needed: the county page says latex paint can be dried out and put in the regular trash. Call Snyder County Recycling Coordinator at 570-541-0801.",
+          "sources": [
+            "pa_snyder_recycling"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "The county page lists Mondragon Bookstore in Lewisburg for alkaline batteries. It does not say whether they may go in the trash. Call 570-541-0801. Call Snyder County Recycling Coordinator at 570-541-0801.",
+          "sources": [
+            "pa_snyder_recycling"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "The county page says rechargeable batteries go to Lowe's, Target, Coles or Best Buy. OneTrip can't pick a store for you. Call Snyder County Recycling Coordinator at 570-541-0801.",
+          "sources": [
+            "pa_snyder_recycling"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "The county page does not list car or lead-acid batteries. Call 570-541-0801. Call Snyder County Recycling Coordinator at 570-541-0801.",
+          "sources": [
+            "pa_snyder_recycling"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. The county page lists Mondragon Bookstore in Lewisburg for alkaline batteries. It does not say whether they may go in the trash. Call 570-541-0801. The county page says rechargeable batteries go to Lowe's, Target, Coles or Best Buy. OneTrip can't pick a store for you. The county page does not list car or lead-acid batteries. Call 570-541-0801. Call Snyder County Recycling Coordinator at 570-541-0801.",
+          "sources": [
+            "pa_snyder_recycling"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "The county page says many area garages take used motor oil. Keep it sealed in its own container and do not mix it. OneTrip can't pick a garage for you. Call Snyder County Recycling Coordinator at 570-541-0801.",
+        "sources": [
+          "pa_snyder_recycling"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "The county says it holds events for household chemicals, but no 2027 date is posted and the state's collection list has no Snyder County entry. Call 570-541-0801 before you go. Call Snyder County Recycling Coordinator at 570-541-0801.",
+        "sources": [
+          "pa_snyder_recycling"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The county page does not list textiles. Call the county recycling coordinator at 570-541-0801. Call Snyder County Recycling Coordinator at 570-541-0801.",
+        "sources": [
+          "pa_snyder_recycling"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "The county page lists private or township yard waste sites (for example the Penn Township site at the end of Gaugler Lane, and Shaffer Landscapes in Middleburg). Some are for one township only. Call 570-541-0801 to find the one for your town. Call Snyder County Recycling Coordinator at 570-541-0801.",
+        "sources": [
+          "pa_snyder_recycling"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "pa_snyder_recycling"
+        ],
+        "why": "OneTrip couldn't confirm Freeburg borough's curbside pickup for paper and cardboard. Call Snyder County Recycling Coordinator at 570-541-0801."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The county page does not mention aerosol cans. Call 570-541-0801. Call Snyder County Recycling Coordinator at 570-541-0801.",
+          "sources": [
+            "pa_snyder_recycling"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "The county page does not mention aerosol paint. Call 570-541-0801 about hazardous waste events. Call Snyder County Recycling Coordinator at 570-541-0801.",
+          "sources": [
+            "pa_snyder_recycling"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "The county page does not mention aerosol cans. Call 570-541-0801. Call Snyder County Recycling Coordinator at 570-541-0801.",
+          "sources": [
+            "pa_snyder_recycling"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. The county page does not mention aerosol paint. Call 570-541-0801 about hazardous waste events. The county page does not mention aerosol cans. Call 570-541-0801. Call Snyder County Recycling Coordinator at 570-541-0801.",
+          "sources": [
+            "pa_snyder_recycling"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Freeburg borough's policy for bottles and cans, so it won't guess. Call Snyder County Recycling Coordinator at 570-541-0801.",
+        "sources": [
+          "pa_dep_hhw"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Freeburg borough's policy for fluorescent tubes, so it won't guess. Call Snyder County Recycling Coordinator at 570-541-0801.",
+          "sources": [
+            "pa_dep_hhw"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Freeburg borough's policy for CFLs, so it won't guess. Call Snyder County Recycling Coordinator at 570-541-0801.",
+          "sources": [
+            "pa_dep_hhw"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Freeburg borough's policy for LED and older-style bulbs, so it won't guess. Call Snyder County Recycling Coordinator at 570-541-0801.",
+          "sources": [
+            "pa_dep_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Snyder County Recycling Coordinator at 570-541-0801.",
+          "sources": [
+            "pa_dep_hhw"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Freeburg borough's policy for car tires, so it won't guess. Call Snyder County Recycling Coordinator at 570-541-0801.",
+        "sources": [
+          "pa_dep_hhw"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Freeburg borough's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Snyder County Recycling Coordinator at 570-541-0801.",
+          "sources": [
+            "pa_dep_hhw"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Freeburg borough's policy for large appliances, so it won't guess. Call Snyder County Recycling Coordinator at 570-541-0801.",
+          "sources": [
+            "pa_dep_hhw"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Freeburg borough's policy for scrap metal, so it won't guess. Call Snyder County Recycling Coordinator at 570-541-0801.",
+          "sources": [
+            "pa_dep_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Snyder County Recycling Coordinator at 570-541-0801.",
+          "sources": [
+            "pa_dep_hhw"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Freeburg borough's policy for propane tanks, so it won't guess. Call Snyder County Recycling Coordinator at 570-541-0801.",
+          "sources": [
+            "pa_dep_hhw"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Freeburg borough sends these, so it won't guess. Never put one in the trash or recycling. Call Snyder County Recycling Coordinator at 570-541-0801.",
+          "sources": [
+            "pa_snyder_recycling"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Snyder County Recycling Coordinator at 570-541-0801.",
+          "sources": [
+            "pa_dep_hhw"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "pa_snyder_recycling"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

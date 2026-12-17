@@ -1,0 +1,315 @@
+{
+ "_about": "Alexandria city's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Alexandria city",
+ "state": "VA",
+ "sources": {
+  "va_alx_hhw": {
+   "title": "City of Alexandria: Household Hazardous Waste and Electronics Collection",
+   "url": "https://www.alexandriava.gov/waste/household-hazardous-waste-and-electronics-collection",
+   "date": "2026-01-07"
+  },
+  "va_alx_batt": {
+   "title": "City of Alexandria: Safely Dispose of Batteries",
+   "url": "https://www.alexandriava.gov/waste/safely-dispose-of-batteries",
+   "date": "2024-08-27"
+  },
+  "va_alx_dropoff": {
+   "title": "City of Alexandria: Recycling Drop-Off Centers",
+   "url": "https://www.alexandriava.gov/waste/recycling-drop-off-centers",
+   "date": "2025-01-27"
+  },
+  "va_alx_curb": {
+   "title": "City of Alexandria: Recycling at Home (Curbside Residential)",
+   "url": "https://www.alexandriava.gov/RecyclingAtHome",
+   "date": "2026-07-14"
+  },
+  "va_alx_yard": {
+   "title": "City of Alexandria: Yard Waste Curbside Collections",
+   "url": "https://www.alexandriava.gov/YardWaste",
+   "date": "2024-01-27"
+  },
+  "va_alx_holiday": {
+   "title": "City of Alexandria: Resource Recovery Holiday Collection Calendar 2026",
+   "url": "https://www.alexandriava.gov/waste/resource-recovery-holiday-collection-calendar",
+   "date": "2026-10-02"
+  },
+  "va_alx_resource": {
+   "title": "City of Alexandria: Resource Recovery (Recycling)",
+   "url": "https://www.alexandriava.gov/Recycling",
+   "date": "2026-09-28"
+  }
+ },
+ "facilities": {
+  "alx_hhw": {
+   "name": "Alexandria Household Hazardous Waste and Electronics Collection Center",
+   "address": "3224 Colvin Street, Alexandria, VA 22314",
+   "where": "Off Duke Street: take S. Quaker Lane, then the first left onto Colvin Street.",
+   "phone": "703-746-4410",
+   "sources": [
+    "va_alx_hhw",
+    "va_alx_batt",
+    "va_alx_holiday"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "07:30",
+      "15:30"
+     ]
+    ],
+    "Sat": [
+     [
+      "07:30",
+      "15:30"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Open Monday and Saturday only, 7:30 a.m. to 3:30 p.m. No appointment needed.",
+    "Closed Mondays that are City holidays."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "City of Alexandria residents only (ZIP codes 22301, 22302, 22304, 22305, 22311, 22312, 22314).",
+    "Show a government ID or a utility bill as proof of residency.",
+    "Businesses may not use it."
+   ],
+   "prep": [
+    "Keep chemicals in their original labeled containers, sealed, and do not mix them.",
+    "Stay in your car in the queue; staff bring a cart.",
+    "Delete data from computer hard drives first.",
+    "Propane tanks over 20 lbs are not accepted."
+   ]
+  },
+  "alx_dropoff": {
+   "name": "Alexandria Recycling Drop-Off Center (S. Whiting St.)",
+   "address": "S. Whiting Street (at Tower Ct.), Alexandria, VA 22304",
+   "where": "At the end of S. Whiting St. The City also has drop-off centers at 3224 Colvin St., 4251 Eisenhower Ave. and Jones Point Park.",
+   "phone": "703-746-4410",
+   "sources": [
+    "va_alx_dropoff"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "00:00",
+      "23:59"
+     ]
+    ],
+    "Tue": [
+     [
+      "00:00",
+      "23:59"
+     ]
+    ],
+    "Wed": [
+     [
+      "00:00",
+      "23:59"
+     ]
+    ],
+    "Thu": [
+     [
+      "00:00",
+      "23:59"
+     ]
+    ],
+    "Fri": [
+     [
+      "00:00",
+      "23:59"
+     ]
+    ],
+    "Sat": [
+     [
+      "00:00",
+      "23:59"
+     ]
+    ],
+    "Sun": [
+     [
+      "00:00",
+      "23:59"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Open 24 hours a day, 7 days a week."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "For residents and small businesses."
+   ],
+   "prep": [
+    "Sort into the right container: mixed containers, mixed paper, flattened empty cardboard, or purple glass bin.",
+    "No plastic bags or film, textiles, or hazardous waste."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "facility",
+   "facility": "alx_hhw",
+   "why": "The Colvin Street center takes computers, laptops, monitors and TVs (including CRT, LCD and plasma) from Alexandria residents with proof of residency. Delete your hard drive first.",
+   "sources": [
+    "va_alx_hhw"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "The City says plastic bags and film do not go in curbside or drop-off recycling. It suggests returning them to local grocery stores and links to plasticfilmrecycling.org to find one. OneTrip cannot pick a store for you.",
+   "sources": [
+    "va_alx_curb",
+    "va_alx_dropoff",
+    "va_alx_resource"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "The City says clothes, linens and other textiles do not go in recycling and should be donated. The City's Reuse, Repair and Donate Directory is at https://www.alexandriava.gov/waste/reduce-reuse-other-recycling-opportunities.",
+   "sources": [
+    "va_alx_curb",
+    "va_alx_dropoff"
+   ]
+  },
+  "yard_waste": {
+   "route": "home",
+   "facility": null,
+   "why": "The City collects yard waste at the curb on your trash day if you get City trash service (single-family homes, duplexes and some townhouses with four or fewer units). Use paper yard-waste bags or hard containers under 45 lbs, not plastic bags. Condos and other buildings may not be served, so ask your property manager.",
+   "sources": [
+    "va_alx_yard"
+   ]
+  },
+  "paint_oil": {
+   "route": "facility",
+   "facility": "alx_hhw",
+   "why": "The Colvin Street center takes oil-based paints, lacquers, varnishes and thinners from Alexandria residents. Keep them in original containers.",
+   "sources": [
+    "va_alx_hhw"
+   ]
+  },
+  "paint_latex": {
+   "route": "home",
+   "facility": null,
+   "why": "The City says latex (water-based) paint is not hazardous. Dried-out cans can go in the regular trash.",
+   "sources": [
+    "va_alx_hhw"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "home",
+   "facility": null,
+   "why": "The City says household alkaline batteries (AA, AAA) can go in the regular trash.",
+   "sources": [
+    "va_alx_hhw",
+    "va_alx_batt"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "facility",
+   "facility": "alx_hhw",
+   "why": "Do not put rechargeable or button batteries in the trash or recycling. The Colvin Street center takes NiCd, NiMH, lithium-ion and button batteries. Retail drop-offs are listed at Call2Recycle.",
+   "sources": [
+    "va_alx_batt",
+    "va_alx_hhw"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "facility",
+   "facility": "alx_hhw",
+   "why": "The Colvin Street center takes car batteries from Alexandria residents.",
+   "sources": [
+    "va_alx_hhw"
+   ]
+  },
+  "motor_oil": {
+   "route": "facility",
+   "facility": "alx_hhw",
+   "why": "The Colvin Street center takes motor oil from Alexandria residents.",
+   "sources": [
+    "va_alx_hhw"
+   ]
+  },
+  "household_chemicals": {
+   "route": "facility",
+   "facility": "alx_hhw",
+   "why": "The Colvin Street center takes household cleaners, drain cleaner, pesticides, herbicides, antifreeze and similar products from Alexandria residents. Do not mix them.",
+   "sources": [
+    "va_alx_hhw"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "The City pages do not say whether empty aerosol cans go in curbside recycling. Call Resource Recovery at 703-746-4410.",
+   "sources": [
+    "va_alx_curb"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "facility",
+   "facility": "alx_hhw",
+   "why": "The Colvin Street center lists spray can paint as accepted.",
+   "sources": [
+    "va_alx_hhw"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "The Colvin Street center lists insect spray cans, but the page does not cover other aerosols. Call 703-746-4410 to ask.",
+   "sources": [
+    "va_alx_hhw"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "home",
+   "facility": null,
+   "why": "With City service, put clean flattened cardboard and mixed paper in your blue recycling cart. Apartments and condos should ask their property manager. The 24-hour drop-off centers also take them, including S. Whiting St.",
+   "sources": [
+    "va_alx_curb",
+    "va_alx_dropoff"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "Virginia state pages blocked",
+   "detail": "The Virginia DEQ website refused automated access (403), so state law on electronics, mercury and other bans was not checked. The items above rely on City of Alexandria pages only.",
+   "source": "https://www.deq.virginia.gov"
+  },
+  {
+   "topic": "Holiday closures",
+   "detail": "The City's 2026 calendar lists no closure for the HHW center after Dec 15, 2026 (Dec 25 is a Friday). No 2027 calendar was posted when checked. The center closes on Monday City holidays.",
+   "source": "va_alx_holiday"
+  },
+  {
+   "topic": "Residents only",
+   "detail": "The HHW center is for City residents only and needs ID or a utility bill.",
+   "source": "va_alx_hhw"
+  },
+  {
+   "topic": "Independent city",
+   "detail": "Alexandria is an independent city and is its own layer, not part of a county.",
+   "source": "va_alx_resource"
+  }
+ ],
+ "contact": {
+  "name": "City of Alexandria Resource Recovery Division",
+  "phone": "703-746-4410",
+  "url": "https://www.alexandriava.gov/Recycling"
+ },
+ "directory": {
+  "title": "City of Alexandria Recycling",
+  "url": "https://www.alexandriava.gov/Recycling",
+  "agency": "City of Alexandria, Resource Recovery Division"
+ },
+ "unverified": "Virginia DEQ pages returned 403, so state law and statewide programs were not checked. Textile donation directory and aerosol handling were not read. Facility event dates: none posted. 2027 holiday closures not posted. Yard waste page was last updated in January 2024; its collection rules were not cross-checked against a newer page.",
+ "layer_only": true
+}

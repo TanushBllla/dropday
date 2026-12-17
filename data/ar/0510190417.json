@@ -1,0 +1,389 @@
+{
+  "region": "Boston township, Newton County, AR",
+  "town": {
+    "name": "Boston township",
+    "county": "Newton County, AR",
+    "geoid": "0510190417",
+    "area": true
+  },
+  "fallback_contact": "Check https://adeq.state.ar.us/poa/recycling/, call Arkansas DEQ Enterprise Services (recycling) at 501-682-0788.",
+  "sources": {
+    "ar_deq_hhw": {
+      "title": "Household Hazardous Waste (Arkansas DEQ)",
+      "url": "https://adeq.state.ar.us/poa/recycling/hazwaste.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "ar_deq_ewaste": {
+      "title": "E-waste Collection (Arkansas DEQ)",
+      "url": "https://adeq.state.ar.us/poa/recycling/ewaste.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "ar_deq_electronics": {
+      "title": "Electronics Reuse and Recycling (Arkansas DEQ)",
+      "url": "https://adeq.state.ar.us/poa/recycling/electronics.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "ar_deq_universal": {
+      "title": "Universal Hazardous Wastes (Arkansas DEQ)",
+      "url": "https://adeq.state.ar.us/hazwaste/enforcement/universal.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "ar_deq_rswmd": {
+      "title": "Regional Solid Waste Management Districts (Arkansas DEQ)",
+      "url": "https://adeq.state.ar.us/sw/programs/rswmd.aspx",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No statewide drop-off site",
+      "detail": "Arkansas lists county and solid waste district hazardous waste and e-waste sites, not one site for everyone. Some are for their own district's residents. No hours were taken from them.",
+      "source": "ar_deq_hhw"
+    },
+    {
+      "topic": "No statewide programs found",
+      "detail": "The state recycling pages we read do not mention PaintCare or an e-cycle law. They link to Call2Recycle only for NiCd batteries. Nothing else was assumed.",
+      "source": "ar_deq_ewaste"
+    },
+    {
+      "topic": "State agency page",
+      "detail": "The DEQ pages are undated. The state web pages say sites change, so call first.",
+      "source": "ar_deq_hhw"
+    },
+    {
+      "topic": "Mercury lamps",
+      "detail": "Arkansas treats intact spent fluorescent lamps as universal waste. This rule is written for businesses; the page does not state a household rule.",
+      "source": "ar_deq_universal"
+    },
+    {
+      "topic": "E-waste landfill ban not in effect",
+      "detail": "The state was given authority to ban electronics from landfills from January 2010 but says the ban has not been put in place. Local landfills may still restrict it.",
+      "source": "ar_deq_electronics"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Arkansas's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "ar_deq_hhw"
+    }
+  ],
+  "facilities": {},
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "The state says many electronics contain lead, mercury and cadmium. A state landfill ban on e-waste has not been put in place, so it may go in household trash unless your local landfill restricts it. Better to recycle: use the state e-waste search (adeq.state.ar.us/poa/recycling/ewaste.aspx) or Earth911 by ZIP code, and call first. Call Arkansas DEQ Enterprise Services (recycling) at 501-682-0788.",
+        "sources": [
+          "ar_deq_ewaste",
+          "ar_deq_electronics"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "The state says many electronics contain lead, mercury and cadmium. A state landfill ban on e-waste has not been put in place, so it may go in household trash unless your local landfill restricts it. Better to recycle: use the state e-waste search (adeq.state.ar.us/poa/recycling/ewaste.aspx) or Earth911 by ZIP code, and call first. Call Arkansas DEQ Enterprise Services (recycling) at 501-682-0788.",
+        "sources": [
+          "ar_deq_ewaste",
+          "ar_deq_electronics"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The state pages we checked do not say where to take plastic bags. Ask your town or regional solid waste district (the state lists each county's district at adeq.state.ar.us/sw/programs/rswmd.aspx). Call Arkansas DEQ Enterprise Services (recycling) at 501-682-0788.",
+        "sources": [
+          "ar_deq_ewaste",
+          "ar_deq_rswmd"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "The state says household hazardous waste centers take paint and solvents, but each center sets its own policies. Arkansas has no single statewide drop-off site. The state lists household hazardous waste collection centers run by counties and solid waste districts, and each center sets its own policies. Check the state list at adeq.state.ar.us/poa/recycling/hazwaste.aspx and call the center first. Call Arkansas DEQ Enterprise Services (recycling) at 501-682-0788.",
+          "sources": [
+            "ar_deq_hhw"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "The state does not say latex paint may go in the trash. Some household hazardous waste centers take paint. Arkansas has no single statewide drop-off site. The state lists household hazardous waste collection centers run by counties and solid waste districts, and each center sets its own policies. Check the state list at adeq.state.ar.us/poa/recycling/hazwaste.aspx and call the center first. Call Arkansas DEQ Enterprise Services (recycling) at 501-682-0788.",
+          "sources": [
+            "ar_deq_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. The state says household hazardous waste centers take paint and solvents, but each center sets its own policies. Arkansas has no single statewide drop-off site. The state lists household hazardous waste collection centers run by counties and solid waste districts, and each center sets its own policies. Check the state list at adeq.state.ar.us/poa/recycling/hazwaste.aspx and call the center first. The state does not say latex paint may go in the trash. Some household hazardous waste centers take paint. Arkansas has no single statewide drop-off site. The state lists household hazardous waste collection centers run by counties and solid waste districts, and each center sets its own policies. Check the state list at adeq.state.ar.us/poa/recycling/hazwaste.aspx and call the center first. Call Arkansas DEQ Enterprise Services (recycling) at 501-682-0788.",
+          "sources": [
+            "ar_deq_hhw"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "The state pages we checked do not say alkaline batteries may go in the trash. Household hazardous waste centers take household batteries. Arkansas has no single statewide drop-off site. The state lists household hazardous waste collection centers run by counties and solid waste districts, and each center sets its own policies. Check the state list at adeq.state.ar.us/poa/recycling/hazwaste.aspx and call the center first. Call Arkansas DEQ Enterprise Services (recycling) at 501-682-0788.",
+          "sources": [
+            "ar_deq_hhw"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "The state says household hazardous waste centers take household batteries, and it notes rechargeable NiCd batteries contain cadmium. Arkansas has no single statewide drop-off site. The state lists household hazardous waste collection centers run by counties and solid waste districts, and each center sets its own policies. Check the state list at adeq.state.ar.us/poa/recycling/hazwaste.aspx and call the center first. Retail drop-off for NiCd batteries can be found with Call2Recycle's locator (call2recycle.org/locator). Call Arkansas DEQ Enterprise Services (recycling) at 501-682-0788.",
+          "sources": [
+            "ar_deq_hhw",
+            "ar_deq_electronics"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "The state says household hazardous waste centers take auto batteries. Arkansas has no single statewide drop-off site. The state lists household hazardous waste collection centers run by counties and solid waste districts, and each center sets its own policies. Check the state list at adeq.state.ar.us/poa/recycling/hazwaste.aspx and call the center first. Call Arkansas DEQ Enterprise Services (recycling) at 501-682-0788.",
+          "sources": [
+            "ar_deq_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. The state pages we checked do not say alkaline batteries may go in the trash. Household hazardous waste centers take household batteries. Arkansas has no single statewide drop-off site. The state lists household hazardous waste collection centers run by counties and solid waste districts, and each center sets its own policies. Check the state list at adeq.state.ar.us/poa/recycling/hazwaste.aspx and call the center first. The state says household hazardous waste centers take household batteries, and it notes rechargeable NiCd batteries contain cadmium. Arkansas has no single statewide drop-off site. The state lists household hazardous waste collection centers run by counties and solid waste districts, and each center sets its own policies. Check the state list at adeq.state.ar.us/poa/recycling/hazwaste.aspx and call the center first. Retail drop-off for NiCd batteries can be found with Call2Recycle's locator (call2recycle.org/locator). The state says household hazardous waste centers take auto batteries. Arkansas has no single statewide drop-off site. The state lists household hazardous waste collection centers run by counties and solid waste districts, and each center sets its own policies. Check the state list at adeq.state.ar.us/poa/recycling/hazwaste.aspx and call the center first. Call Arkansas DEQ Enterprise Services (recycling) at 501-682-0788.",
+          "sources": [
+            "ar_deq_hhw",
+            "ar_deq_electronics"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "The state says household hazardous waste centers take used oil. Arkansas has no single statewide drop-off site. The state lists household hazardous waste collection centers run by counties and solid waste districts, and each center sets its own policies. Check the state list at adeq.state.ar.us/poa/recycling/hazwaste.aspx and call the center first. Call Arkansas DEQ Enterprise Services (recycling) at 501-682-0788.",
+        "sources": [
+          "ar_deq_hhw"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "The state says household hazardous waste centers take cleaners, herbicides, pesticides and solvents. Bring them in original labeled containers. Arkansas has no single statewide drop-off site. The state lists household hazardous waste collection centers run by counties and solid waste districts, and each center sets its own policies. Check the state list at adeq.state.ar.us/poa/recycling/hazwaste.aspx and call the center first. Call Arkansas DEQ Enterprise Services (recycling) at 501-682-0788.",
+        "sources": [
+          "ar_deq_hhw"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The state pages we checked do not cover clothing or textiles. Ask your town or regional solid waste district (the state lists each county's district at adeq.state.ar.us/sw/programs/rswmd.aspx). Call Arkansas DEQ Enterprise Services (recycling) at 501-682-0788.",
+        "sources": [
+          "ar_deq_ewaste",
+          "ar_deq_rswmd"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "The state pages we checked do not cover yard waste. Ask your town or regional solid waste district (the state lists each county's district at adeq.state.ar.us/sw/programs/rswmd.aspx). Call Arkansas DEQ Enterprise Services (recycling) at 501-682-0788.",
+        "sources": [
+          "ar_deq_ewaste",
+          "ar_deq_rswmd"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "ar_deq_ewaste",
+          "ar_deq_rswmd"
+        ],
+        "why": "OneTrip couldn't confirm Boston township's curbside pickup for paper and cardboard. Call Arkansas DEQ Enterprise Services (recycling) at 501-682-0788."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The state pages we checked do not say what to do with empty aerosol cans. Ask your town or regional solid waste district (the state lists each county's district at adeq.state.ar.us/sw/programs/rswmd.aspx). Call Arkansas DEQ Enterprise Services (recycling) at 501-682-0788.",
+          "sources": [
+            "ar_deq_hhw",
+            "ar_deq_rswmd"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "The state says household hazardous waste centers take paint and solvents. Arkansas has no single statewide drop-off site. The state lists household hazardous waste collection centers run by counties and solid waste districts, and each center sets its own policies. Check the state list at adeq.state.ar.us/poa/recycling/hazwaste.aspx and call the center first. Call Arkansas DEQ Enterprise Services (recycling) at 501-682-0788.",
+          "sources": [
+            "ar_deq_hhw"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "The state does not list aerosol cans that still have contents. Household hazardous waste centers take household chemicals, so ask the center. Arkansas has no single statewide drop-off site. The state lists household hazardous waste collection centers run by counties and solid waste districts, and each center sets its own policies. Check the state list at adeq.state.ar.us/poa/recycling/hazwaste.aspx and call the center first. Call Arkansas DEQ Enterprise Services (recycling) at 501-682-0788.",
+          "sources": [
+            "ar_deq_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. The state says household hazardous waste centers take paint and solvents. Arkansas has no single statewide drop-off site. The state lists household hazardous waste collection centers run by counties and solid waste districts, and each center sets its own policies. Check the state list at adeq.state.ar.us/poa/recycling/hazwaste.aspx and call the center first. The state does not list aerosol cans that still have contents. Household hazardous waste centers take household chemicals, so ask the center. Arkansas has no single statewide drop-off site. The state lists household hazardous waste collection centers run by counties and solid waste districts, and each center sets its own policies. Check the state list at adeq.state.ar.us/poa/recycling/hazwaste.aspx and call the center first. Call Arkansas DEQ Enterprise Services (recycling) at 501-682-0788.",
+          "sources": [
+            "ar_deq_hhw"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Boston township's policy for bottles and cans, so it won't guess. Call Arkansas DEQ Enterprise Services (recycling) at 501-682-0788.",
+        "sources": [
+          "ar_deq_rswmd"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Boston township's policy for fluorescent tubes, so it won't guess. Call Arkansas DEQ Enterprise Services (recycling) at 501-682-0788.",
+          "sources": [
+            "ar_deq_rswmd"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Boston township's policy for CFLs, so it won't guess. Call Arkansas DEQ Enterprise Services (recycling) at 501-682-0788.",
+          "sources": [
+            "ar_deq_rswmd"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Boston township's policy for LED and older-style bulbs, so it won't guess. Call Arkansas DEQ Enterprise Services (recycling) at 501-682-0788.",
+          "sources": [
+            "ar_deq_rswmd"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Arkansas DEQ Enterprise Services (recycling) at 501-682-0788.",
+          "sources": [
+            "ar_deq_rswmd"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Boston township's policy for car tires, so it won't guess. Call Arkansas DEQ Enterprise Services (recycling) at 501-682-0788.",
+        "sources": [
+          "ar_deq_rswmd"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Boston township's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Arkansas DEQ Enterprise Services (recycling) at 501-682-0788.",
+          "sources": [
+            "ar_deq_rswmd"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Boston township's policy for large appliances, so it won't guess. Call Arkansas DEQ Enterprise Services (recycling) at 501-682-0788.",
+          "sources": [
+            "ar_deq_rswmd"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Boston township's policy for scrap metal, so it won't guess. Call Arkansas DEQ Enterprise Services (recycling) at 501-682-0788.",
+          "sources": [
+            "ar_deq_rswmd"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Arkansas DEQ Enterprise Services (recycling) at 501-682-0788.",
+          "sources": [
+            "ar_deq_rswmd"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Boston township's policy for propane tanks, so it won't guess. Call Arkansas DEQ Enterprise Services (recycling) at 501-682-0788.",
+          "sources": [
+            "ar_deq_rswmd"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Boston township sends these, so it won't guess. Never put one in the trash or recycling. Call Arkansas DEQ Enterprise Services (recycling) at 501-682-0788.",
+          "sources": [
+            "ar_deq_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Arkansas DEQ Enterprise Services (recycling) at 501-682-0788.",
+          "sources": [
+            "ar_deq_rswmd"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "ar_deq_hhw"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}
