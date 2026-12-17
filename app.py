@@ -81,7 +81,7 @@ def states_phrase(states):
     return names[0] if len(names) == 1 else ", ".join(names[:-1]) + " and " + names[-1]
 
 
-WHERE = states_phrase(LOOKUP_STATES)       # where the town box finds towns
+WHERE = "the US" if len(LOOKUP_STATES) >= 50 else states_phrase(LOOKUP_STATES)   # where the town box finds towns
 MAX_ITEMS = 8
 ITEM_CHOICES = [(info["label"], item_id) for item_id, info in RULES["items"].items()]
 EXAMPLE = "a dead Chromebook\nthe plastic bags my groceries came in\nhalf a can of paint"
@@ -2979,9 +2979,10 @@ with gr.Blocks(title="OneTrip", analytics_enabled=False) as demo:
 
     with gr.Column(elem_classes="step"):
         plain(value=step_heading(1, "Where are you?"))
-        town_dd = gr.Dropdown(town_choices(), value=CHESTERFIELD, label=f"Town or ZIP code ({WHERE})",
+        town_dd = gr.Dropdown(town_choices(), value=CHESTERFIELD, label="Town or ZIP code" if len(LOOKUP_STATES) >= 50 else f"Town or ZIP code ({WHERE})",
                               allow_custom_value=True, filterable=True, elem_id="town",
-                              info="Start typing a town, or type a 5-digit ZIP code and press Enter.")
+                              info=("Any US town or ZIP code. Start typing a town, or type a 5-digit ZIP code and press Enter."
+                                    if len(LOOKUP_STATES) >= 50 else "Start typing a town, or type a 5-digit ZIP code and press Enter."))
         with gr.Row(elem_id="address-row"):
             plain(value=ADDRESS_BOX)
             address_btn = gr.Button("Use this address", size="sm", min_width=150, elem_id="address-btn")

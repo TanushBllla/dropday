@@ -114,8 +114,9 @@ class PageTests(unittest.TestCase):
         self.assertIn("Rhode Island", app.hook_sign())
 
     def test_uncovered_page_says_where_to_look(self):
-        self.assertIn("New Jersey", app.WHERE)
-        self.assertIn("Delaware", app.WHERE)
+        # With every state in the lookup the box says "the US" instead of listing 50 names.
+        self.assertEqual(app.WHERE, "the US")
+        self.assertLess(len(app.WHERE), 40)
 
 
 if __name__ == "__main__":
