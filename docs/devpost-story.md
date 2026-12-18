@@ -62,7 +62,7 @@ Anything it can't confirm stays out of the trip, with a number to call. The summ
 
 ## Results (stated honestly)
 
-- **Wording I didn't write:** 239 item names from Brisbane's public waste list, scored once and never trained on. The shipped model (v8) picked the right item for 95%. The earlier model (v3) got 58%. Wrong pre-filled answers dropped from 22 to 3.
+- **Wording I didn't write:** 239 item names from Brisbane's public waste list, scored once and never trained on. The v8 model picked the right item for 95%. The earlier model (v3) got 58%. Wrong pre-filled answers dropped from 22 to 3.
 - **v9, with five more item types (2026-12-15):** same settings as v8, retrained with new phrases. On 62 new test phrases locked before training it got 54 right with 1 wrong pre-fill, and it matched v8 on my older phrase sets. On Brisbane's unchanged items it does worse than v8 (88% right, 9 wrong pre-fills instead of 3), mostly glass bottles and oven dishes it now calls bottles and cans or metal. Brisbane had already been seen by then, so it's not a fresh test.
 - **Shipped despite two missed checks:** v8 missed two of my pre-set promotion checks narrowly. It got 46 of 49 covered Brisbane items right where the check needed 47, and on my own older phrase sets it asks more often. I shipped it anyway because it's far better on outside wording, and the user still confirms every item before any policy is applied.
 - **Earlier versions held back:** three models (v4–v6) were held back by promotion rules written before testing.
