@@ -1,51 +1,44 @@
-# OneTrip demo script (2–3 minutes)
+# OneTrip demo script (about 2:55, under 3 minutes)
 
-> **Same pile of stuff. Two NJ towns. Two different plans.**
+> **Same pile of stuff. Different towns. Different plans.**
 
-The video opens with that. One pile, one Saturday (**Sat, Dec 19, 2026**), two verified towns in
-two different counties: **Chesterfield** (Burlington County) and **Toms River** (Ocean County). The
-items stay the same, so every difference on screen comes from official local policies.
+One pile, one Saturday (**Sat, Dec 19, 2026**), four places: **Chesterfield, NJ**, **Toms River, NJ**,
+**Honolulu, HI** and **Austin, TX**. The items and answers never change, so every difference on screen
+comes from official local policies.
 
-**Talk over the whole video.** Record your screen and your voice together, and say what you're doing
-and why it matters as you click. Don't read the screen word for word. You don't need to show your face.
+**Talk over the whole video.** Record your screen and your voice together. Say what you're doing and why
+it matters as you click; don't read the screen word for word. You don't need to show your face.
 
-**When to record:** any day from **Tue, Dec 15 to Sat, Dec 19, 2026**, with **Sat, Dec 19** as the
-visit day. If you record on **Sun, Dec 20**, Dec 19 is no longer offered. Leave the visit day on
-**Any day (show regular hours)** instead: the stop and item counts below stay the same, but the plan
-shows weekly hours instead of a checked date. With Any day, Chesterfield's stops swap order (the
-county hazardous waste facility is Stop 2) and the sign lists weekly times: say "Both are open
-Saturday 8 to noon" and open **Official sources** on Stop 2 instead. Don't pick Dec 26 or Jan 2: Chesterfield's township
-drop-off is closed both days, so its trip drops to 1 of 4.
+**When to record:** **Thu, Dec 17 to Sat, Dec 19, 2026**, with **Sat, Dec 19** as the visit day. On
+**Sun, Dec 20** that date is no longer offered: leave **When do you want to go?** on **Any day** (regular hours)
+and do one dry run first, because the plans then show weekly hours and the stop order can change. Don't
+pick Dec 26 or Jan 2: Chesterfield's township drop-off is closed both days.
 
 ## The result judges should see
 
-Planned with the app's own planner on **2026-12-15** (simulated), for the same four lines and answers:
+Planned with the app's own planner on **2026-12-17**, same four lines and answers, visit day Sat, Dec 19:
 
-| Sat, Dec 19 | Stops | Items sorted | Go | Not placed |
+| Place (type this) | Badge | Stops | Items sorted | What happens |
 |---|---|---|---|---|
-| **Chesterfield (08515)** | **2** | **4 of 4** | 8:00 AM–12:00 PM, when both are open | none |
-| **Toms River (08753)** | **2** | **2 of 4** | 7:30 AM–3:00 PM, when both are open | **Both bag lines → "Needs checking"** |
+| **Chesterfield, NJ (08515)** | Ready to plan | **2** | **4 of 4** | Paint → Burlington County Household Hazardous Waste Facility. Chromebook and both bag lines → Chesterfield Township Recycling Drop-off Site. Go 8:00 AM–12:00 PM, when both are open |
+| **Toms River, NJ (08753)** | Ready to plan | **2** | **2 of 4** | Chromebook → the township's Recycling Convenience Center. Paint → Ocean County Northern Recycling Center. Both bag lines → **Needs checking** (the county's centers don't list plastic bags; it names a store the county points to, Stop & Shop, and the township's phone number). Go 7:30 AM–3:00 PM |
+| **Honolulu, HI (96813)** | Ready to plan | **1** | **4 of 4** | Chromebook → Keʻehi Transfer Station, 7:00 AM–6:00 PM. Bags and paint → **No trip needed**: the city says plastic bags go in the gray trash cart, and oil-based paint can be dried out and thrown in the trash |
+| **Austin, TX (78701)** | **Statewide guidance** (amber) | **0** | **0 of 4** | No local stop. Each item says which official Texas program takes it (for example TexasRecyclesComputers.org for the Chromebook) and gives the state's phone number |
 
-- **Chesterfield:** the paint goes to the Burlington County Household Hazardous Waste Facility. The
-  Chromebook and both bag lines go to the Chesterfield Township Recycling Drop-off Site.
-- **Toms River:** the Chromebook goes to the Toms River Township Recycling Convenience Center. The
-  paint goes to the Ocean County Northern Recycling Center in Lakewood. The bags go to "Needs
-  checking": Ocean County says plastic bags aren't accepted in curbside recycling, and its centers
-  don't list them. OneTrip names the stores the county points to (Stop & Shop) and the township's
-  phone number instead of making up a drop-off.
-
-The "items sorted" line sits right under the stop count. So Toms River's "2 stops" reads together
-with "2 of 4 items sorted". It places fewer items because OneTrip **won't guess**, not because the
-trip is easier.
+Toms River places fewer items because OneTrip **won't guess**, not because the trip is easier. Austin
+gets no stop because OneTrip hasn't read Travis County's own pages yet, and it says so.
 
 ## Script
 
-**0:00–0:15 Hook.**
-"Same pile of stuff. Two New Jersey towns. Two different plans."
+Spoken lines are in quotes. Timing assumes about 150 words a minute plus a couple of seconds per click.
 
-**0:15–0:40 The pile (Chesterfield).**
-1. In step 1, click *Town or ZIP code*, type **08515** and press Enter. The note shows a **Ready to plan**
-   chip. "Just a ZIP. A street address is optional."
+**0:00–0:12 Hook.**
+"Same pile of stuff. Different towns. Different plans. Paint, a dead laptop and plastic bags each take a
+different trip, and the policies are spread across a dozen official pages."
+
+**0:12–0:35 The pile (Chesterfield, NJ).**
+1. In step 1, click **Town or ZIP code**, type **08515** and press Enter. A green **Ready to plan** badge
+   appears. "Just a ZIP code. No home address."
 2. In step 2, type the pile, one per line:
    ```text
    a dead Chromebook
@@ -53,56 +46,51 @@ trip is easier.
    half a can of paint
    bags
    ```
-3. Press **Suggest items**. The page moves to step 3. "The model reads everyday wording. It knows a
-   dead Chromebook is a laptop."
+3. Press **Suggest items**. "A small machine learning model reads everyday wording. It knows a dead
+   Chromebook is a laptop."
 
-**0:40–1:00 One clarification.**
-- On **"bags"**: "This could be plastic or paper, and they go to different places, so OneTrip asks
-  instead of guessing." Tap **Plastic bags**.
+**0:35–0:52 One clarification.**
+- On **"bags"**: "Plastic or paper? They go to different places, so OneTrip asks instead of guessing."
+  Tap **Plastic bags**.
 - On the paint, pick **Oil-based**.
-  Answer these *after* suggesting, because pressing Suggest items again starts the list over.
+  Answer these *after* suggesting: pressing Suggest items again starts the list over.
 
-**1:00–1:30 The Chesterfield trip, and one official source.**
-In step 4, set **Visit day** to **Sat, Dec 19** and press **Make my trip plan**.
+**0:52–1:15 The Chesterfield trip, and one official source.**
+In step 4, set **When do you want to go?** to **Sat, Dec 19** and press **Make my trip plan**.
 - Read the sign: "**2 stops. 4 of 4 items sorted.** Go between 8 and noon, when both are open."
 - On Stop 1 (Burlington County Household Hazardous Waste Facility), open **Official sources**: "Every
-  stop links to the official page it came from, with the date it was checked."
+  stop links to the official page it came from."
 
-**1:30–2:00 Same pile, different town.**
-Scroll back to step 1 (or click **Change town** under the sign). Type **08753** (Toms River) and press
-Enter. Change nothing else: the items, your answers and the visit day carry over, and the plan
-updates by itself.
-- "**Toms River: also 2 stops, but only 2 of 4 items sorted.** The Chromebook goes to the township's
-  own center, and the paint goes to the county's center in Lakewood."
-- Scroll to **Needs checking**: "Ocean County's centers don't list plastic bags, so OneTrip won't
-  make up a drop-off. It tells you where the county says to take them, stores like Stop & Shop, and
-  gives you the township's number."
-- Don't use the **Compare towns** button for this: it compares with Old Bridge, whose paint days
-  ended Dec 12, so that side-by-side is weaker now.
+**1:15–1:40 Same pile, next county (Toms River, NJ).**
+Click **Change town** under the sign, type **08753** and press Enter. Change nothing else: the items,
+answers and day carry over and the plan updates by itself.
+- "**Also 2 stops, but only 2 of 4 items sorted.** The Chromebook goes to the township's center, the
+  paint to the county's."
+- Scroll to **Needs checking**: "Ocean County's centers don't list plastic bags, so OneTrip won't make up
+  a drop-off. It names the store the county points to, Stop & Shop, and who to call."
 
-**2:00–2:15 How far it reaches.**
-"OneTrip plans full trips in 534 of New Jersey's 565 towns, in all 21 counties." Then type **08619** (Hamilton,
-Mercer County): "Towns I couldn't verify never get guessed town stops or hours. Hamilton's website blocked my
-research, so it gets **Directory only**: the official
-links, plus the county's hazardous waste program. When the county hasn't posted 2027 dates, it says
-so." Optionally type **Beverly** (Burlington County): "In some counties it can still plan the
-county's hazardous waste site from the county's own page. The paint gets a stop. The county's
-page doesn't say whether it takes the Chromebook, and the bags depend on town policies OneTrip doesn't cover
-yet, so they stay under Needs checking."
+**1:40–2:00 Same pile, 5,000 miles away (Honolulu).**
+Change town to **96813**.
+- "**1 stop.** Honolulu says the bags go in the trash cart and dried-out oil paint can go in the trash,
+  so OneTrip says **No trip needed** for them."
 
-**2:15–2:40 Under the hood (say it plainly).**
-- "The model only names the item, and you confirm it. Where it goes comes from a rules file per town,
-  with sources and check dates."
-- "I tested it on 239 item names from Brisbane's public waste list that it never trained on. It was
-  right 95% of the time, mostly because it now spots things OneTrip doesn't cover. My earlier model
-  got 58%. On the items OneTrip does cover, it went from 86% to 94%."
-- "It failed two of the checks I set for myself before shipping it: one by a single item, and one
-  because it fills in answers less often than the old model. I explain both in the README. It still
-  hasn't been tested on real people's wording. That's the next test."
+**2:00–2:20 How far it reaches (Austin, TX).**
+Change town to **78701**.
+- "OneTrip has local plans for **12,143 towns and county areas in 29 states**. Everywhere else, like
+  Austin, it shows **Statewide guidance**: the official Texas programs, but **no stop**, because it
+  hasn't read the county's pages yet and won't invent one."
 
-**2:40–3:00 Impact and what's next.**
-"Success means more people pick the right place, at a time it's open, faster than with the official
-pages." If the volunteer test has been run, show the table below. **If not, say it's planned and show nothing.**
+**2:20–2:45 Under the hood (say it plainly).**
+- "The model only names the item, and you confirm it. Where it goes comes from each town's policy file,
+  never from the model."
+- "On 62 new test phrases locked before training, it got 54 right. It's weaker on one outside word list,
+  and it hasn't been tested with real people yet. The README explains every check, including the ones
+  it failed."
+
+**2:45–2:55 Close.**
+"OneTrip: one list, one trip, from official local policies. The right place, at a time it's open,
+without reading a dozen pages first."
+If the volunteer test has been run, show the table below. **If not, show nothing and don't mention results.**
 
 ## Volunteer results (Part B)
 
@@ -116,13 +104,15 @@ Fill this **only** from `python scripts/summarize_part_b.py` after real sessions
 
 ## Before recording: checklist
 
-- [ ] Date is **Dec 15–19, 2026** (visit day Sat, Dec 19). On Dec 20, use **Any day** instead.
+- [ ] Date is **Dec 17–19, 2026** (visit day Sat, Dec 19). On Dec 20, use **Any day** instead and do a dry run.
 - [ ] `python app.py`, open http://127.0.0.1:7860. Use a clean browser window at about 1100 px wide and zoom 110–125%.
-- [ ] Do one dry run of both towns. Confirm **2 stops · 4 of 4** (Chesterfield) and **2 stops · 2 of 4** (Toms River).
+- [ ] Wait until the page finishes loading (about 30 seconds after `python app.py` starts), then reload it.
+- [ ] Do one dry run of all four places. Confirm **2 stops · 4 of 4** (Chesterfield), **2 stops · 2 of 4** (Toms River),
+      **1 stop · 4 of 4** (Honolulu) and **Statewide guidance, 0 stops** (Austin).
 - [ ] Close other tabs and notifications. Hide bookmarks. Nothing personal on screen.
 - [ ] Record the screen and your voice: press **Cmd+Shift+5**, pick **Record Selected Portion**, and under
       **Options** choose your microphone. Keep it under 3:00.
-- [ ] Watch it once before uploading. Check that the stop counts, the source link and "Directory only" are readable.
+- [ ] Watch it once before uploading. Check that the stop counts, the source link and the amber "Statewide guidance" badge are readable.
 - [ ] Upload to YouTube or Vimeo as **Unlisted** until you're ready to submit.
 
 ## Older material
@@ -132,6 +122,14 @@ show the earlier pair (Chesterfield and Old Bridge on Sat, Dec 12). That date ha
 them as the demo; the live app works for the Dec 19 plan above.
 
 ## Backup beats (for questions)
+
+**Directory only (New Jersey), about 10 seconds.** Type **08619** (Hamilton, Mercer County). Hamilton's website
+blocked automated reading, so it gets **Directory only**: the official links plus the county's hazardous waste
+program, never guessed stops or hours. "OneTrip plans full trips in 534 of New Jersey's 565 towns."
+
+**Model history, if asked.** The earlier v8 model got 95% of 239 Brisbane item names right; the shipped v9 adds
+five item types and is weaker on Brisbane's unchanged rows (9 wrong pre-fills vs 3). Brisbane isn't a fresh test
+any more. Details: README and results/v9_report.md.
 
 **A third county (Sussex), about 15 seconds.** Switch the town to **Newton** with the same pile and
 Sat, Dec 19. Newton's own Recycling Center takes the Chromebook and both bag lines (1 stop, 3 of 4).
