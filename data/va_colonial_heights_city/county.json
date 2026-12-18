@@ -1,0 +1,258 @@
+{
+ "_about": "Colonial Heights city's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Colonial Heights city",
+ "state": "VA",
+ "sources": {
+  "va_ch_rc": {
+   "title": "Colonial Heights Recycling Center (city Public Works)",
+   "url": "https://www.colonialheightsva.gov/322/Recycling-Center",
+   "date": "undated web page, viewed 2026-12-16"
+  },
+  "va_cvwma_ch": {
+   "title": "CVWMA: City of Colonial Heights",
+   "url": "https://cvwma.com/cvwma-locations/colonial-heights/",
+   "date": "undated web page, viewed 2026-12-16"
+  },
+  "va_cvwma_elec": {
+   "title": "CVWMA: Electronics Recycling",
+   "url": "https://cvwma.com/programs/electronics-recycling/",
+   "date": "undated web page, viewed 2026-12-16"
+  },
+  "va_cvwma_what": {
+   "title": "CVWMA: What to Recycle",
+   "url": "https://cvwma.com/programs/residential-recycling/what-to-recycle/",
+   "date": "undated web page, viewed 2026-12-16"
+  },
+  "va_ch_leaf": {
+   "title": "Colonial Heights Neighborhood Leaf Removal Service",
+   "url": "https://www.colonialheightsva.gov/935/Neighborhood-Leaf-Removal-Service",
+   "date": "Fall 2026/Winter 2027"
+  },
+  "va_code_ewaste": {
+   "title": "Code of Virginia Title 10.1 Ch.14 Art.3.6 Computer Recovery and Recycling Act",
+   "url": "https://law.lis.virginia.gov/vacodefull/title10.1/chapter14/article3.6/",
+   "date": "undated web page, viewed 2026-12-16"
+  }
+ },
+ "facilities": {
+  "va_ch_recycling_center": {
+   "name": "Colonial Heights Recycling Center",
+   "address": "2701 Conduit Road, Colonial Heights, VA 23834",
+   "where": "City-run center on Conduit Road",
+   "phone": "804-479-7056",
+   "sources": [
+    "va_ch_rc",
+    "va_cvwma_ch"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "08:00",
+      "12:00"
+     ],
+     [
+      "13:00",
+      "17:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "08:00",
+      "12:00"
+     ],
+     [
+      "13:00",
+      "17:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:00",
+      "12:00"
+     ],
+     [
+      "13:00",
+      "17:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Open Friday, Saturday and Monday 8:00 am to 5:00 pm, closed for lunch 12:00 to 1:00 pm.",
+    "Holiday closure dates are not listed on the city page."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Colonial Heights city residents only. Valid proof of city residency is required.",
+    "Closed to commercial haulers and contractors. Small businesses and apartments without curbside service need City Manager approval first."
+   ],
+   "prep": [
+    "Limits per day: paint 2 gallons, motor oil 4 gallons, antifreeze 4 gallons, other household hazardous waste 1 gallon.",
+    "Stumps, trees and limbs must be under 6 inches across.",
+    "Appliances need Freon removed first: $10 fee paid in advance at 201 James Avenue, bring the receipt.",
+    "Do not bring electronics, insecticides, poisons, acids or other caustic chemicals."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "verify",
+   "facility": null,
+   "why": "The city Recycling Center does not take TVs, computers, monitors or phones. CVWMA says to use reputable recyclers or special events, never curbside. Its contractor Securis holds an event on the first Saturday of each month at 8419 Glazebrook Ave., Henrico, open to all Central Virginia residents, with fees. Check the CVWMA calendar for the time. Virginia law makes computer makers offer take-back; it does not ban them from the trash in the pages we read.",
+   "sources": [
+    "va_ch_rc",
+    "va_cvwma_ch",
+    "va_cvwma_elec",
+    "va_code_ewaste"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "Plastic bags and wrap are not accepted in curbside or CVWMA drop-off recycling. CVWMA says many grocery and big-box stores take bags back; use the store locator link on its What to Recycle page.",
+   "sources": [
+    "va_cvwma_what",
+    "va_cvwma_ch"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "The official city and CVWMA pages do not list a textile drop-off. Ask Public Works at 804-520-9372.",
+   "sources": [
+    "va_cvwma_ch"
+   ]
+  },
+  "yard_waste": {
+   "route": "facility",
+   "facility": "va_ch_recycling_center",
+   "why": "The Recycling Center takes brush, tree limbs, leaves and grass (limbs under 6 inches across). The city also collects bagged leaves year-round at the curb, up to 30 bags of 50 pounds each, and runs a seasonal neighborhood leaf service.",
+   "sources": [
+    "va_ch_rc",
+    "va_cvwma_ch",
+    "va_ch_leaf"
+   ]
+  },
+  "paint_oil": {
+   "route": "facility",
+   "facility": "va_ch_recycling_center",
+   "why": "The Recycling Center takes oil-based paints, stains, varnish and lacquer thinners, up to 2 gallons of paint per day. City residents only, with proof of residency.",
+   "sources": [
+    "va_ch_rc"
+   ]
+  },
+  "paint_latex": {
+   "route": "facility",
+   "facility": "va_ch_recycling_center",
+   "why": "The Recycling Center takes latex paint, up to 2 gallons per day. City residents only, with proof of residency.",
+   "sources": [
+    "va_ch_rc"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "verify",
+   "facility": null,
+   "why": "The Recycling Center lists 'Batteries' without naming types, so we cannot confirm it takes alkaline ones. Call 804-479-7056 before you go. CVWMA says no batteries of any kind go in curbside or drop-off recycling.",
+   "sources": [
+    "va_ch_rc"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "verify",
+   "facility": null,
+   "why": "The Recycling Center lists 'Batteries' without naming types, and does not mention lithium or button cells. Call 804-479-7056 to ask before you go. CVWMA says no batteries of any kind, lithium included, go in curbside or drop-off recycling.",
+   "sources": [
+    "va_ch_rc"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "verify",
+   "facility": null,
+   "why": "The Recycling Center lists 'Batteries' without naming types, so we cannot confirm it takes car batteries. Call 804-479-7056 before you go. Center hours are Monday, Friday and Saturday, city residents only.",
+   "sources": [
+    "va_ch_rc"
+   ]
+  },
+  "motor_oil": {
+   "route": "facility",
+   "facility": "va_ch_recycling_center",
+   "why": "The Recycling Center takes motor oil, oil filters and oil additives, up to 4 gallons per day. City residents only.",
+   "sources": [
+    "va_ch_rc"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "The Recycling Center takes only the listed Category 1 items (paints, solvents, fuels, oils, antifreeze). It does not take insecticides, poisons, acids or other caustic chemicals. For those, the city says to call CVWMA at 800-732-3493 or Safety-Kleen at 804-748-3767.",
+   "sources": [
+    "va_ch_rc"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "The official pages do not say if empty aerosol cans go in the green curbside cart. Ask CVWMA or Public Works at 804-520-9372.",
+   "sources": [
+    "va_cvwma_what",
+    "va_cvwma_ch"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "The Recycling Center lists paints and flammable solvents but not aerosol cans. Call 804-479-7056 before you go.",
+   "sources": [
+    "va_ch_rc"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "The Recycling Center does not list aerosol cans, and it refuses poisons and caustic chemicals. Call CVWMA at 800-732-3493.",
+   "sources": [
+    "va_ch_rc"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "home",
+   "facility": null,
+   "why": "Clean cardboard and paper go in the green curbside cart, collected every other Friday on Blue Weeks. Flatten boxes. Shredded paper, gift wrap and receipts are not accepted. The Recycling Center also takes cardboard.",
+   "sources": [
+    "va_cvwma_ch",
+    "va_cvwma_what",
+    "va_ch_rc"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "Virginia DEQ blocked",
+   "detail": "The state environmental agency site refused our requests (403), so no state-agency page was read.",
+   "source": "va_code_ewaste"
+  },
+  {
+   "topic": "Resident-only center",
+   "detail": "The Recycling Center needs proof of Colonial Heights residence and is open only Monday, Friday and Saturday.",
+   "source": "va_ch_rc"
+  },
+  {
+   "topic": "No household hazardous waste day found",
+   "detail": "No one-day hazardous waste event for Colonial Heights was found. Chesterfield County events on the CVWMA calendar are for that county.",
+   "source": "va_cvwma_ch"
+  }
+ ],
+ "contact": {
+  "name": "Central Virginia Waste Management Authority (CVWMA)",
+  "phone": "800-732-3493",
+  "url": "https://cvwma.com/"
+ },
+ "directory": {
+  "title": "CVWMA Recycling Wizard",
+  "url": "http://cvwma.com/recycling-wizard/",
+  "agency": "Central Virginia Waste Management Authority"
+ },
+ "unverified": "Virginia DEQ pages were blocked (403). Not checked: statewide paint, mercury thermostat and battery programs, holiday closures of the Recycling Center, and which battery types the center takes. The recycling wizard was not fetched.",
+ "layer_only": true
+}

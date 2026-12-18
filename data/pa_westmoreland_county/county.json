@@ -1,0 +1,561 @@
+{
+ "_about": "Westmoreland County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Westmoreland County",
+ "state": "PA",
+ "sources": {
+  "pa_wcr_center": {
+   "title": "Westmoreland Cleanways Recycling Center (hours, accepted items)",
+   "url": "https://www.westmorelandcleanways.org/westmoreland-cleanways-recycling-center/",
+   "date": "undated web page (current; mentions 2026 changes)"
+  },
+  "pa_wcr_hhw": {
+   "title": "Westmoreland Cleanways: HHW Drop-Off (schedule, accepted items, cost)",
+   "url": "https://www.westmorelandcleanways.org/hhw-drop-off-at-our-center/",
+   "date": "undated web page (current)"
+  },
+  "pa_wcr_hhw_info": {
+   "title": "Westmoreland Cleanways: Household Hazardous Waste (paint, batteries, bulbs)",
+   "url": "https://www.westmorelandcleanways.org/household-hazardous-waste/",
+   "date": "undated web page (current)"
+  },
+  "pa_wcr_hhw_new": {
+   "title": "Westmoreland Cleanways: A new look for HHW (1st and 3rd Wednesday, 8 to 1)",
+   "url": "https://www.westmorelandcleanways.org/a-new-look-for-hhw/",
+   "date": "2026-11-16"
+  },
+  "pa_wcr_other_hhw": {
+   "title": "Westmoreland Cleanways: Other HHW Options (hauler curbside HHW)",
+   "url": "https://www.westmorelandcleanways.org/other-hhw-options/",
+   "date": "undated web page"
+  },
+  "pa_wcr_electronics": {
+   "title": "Westmoreland Cleanways: Electronics",
+   "url": "https://www.westmorelandcleanways.org/electronics/",
+   "date": "undated web page (current)"
+  },
+  "pa_wcr_bags": {
+   "title": "Westmoreland Cleanways: Plastic Bags and Wrap Recycling flyer",
+   "url": "https://www.westmorelandcleanways.org/wp-content/uploads/2023/06/WCR-plastic-bag-flier.pdf",
+   "date": "2023-06"
+  },
+  "pa_wcr_curbside": {
+   "title": "Westmoreland Cleanways: Curbside Recycling",
+   "url": "https://www.westmorelandcleanways.org/curbside-recycling/",
+   "date": "undated web page"
+  },
+  "pa_wcr_about": {
+   "title": "Westmoreland Cleanways: About Us (county recycling coordinator by agreement with the county since 1997; county funded)",
+   "url": "https://www.westmorelandcleanways.org/about-us/",
+   "date": "undated web page"
+  },
+  "pa_wcr_contact": {
+   "title": "Westmoreland Cleanways: Contact",
+   "url": "https://www.westmorelandcleanways.org/contact/",
+   "date": "undated web page"
+  },
+  "pa_dep_electronics": {
+   "title": "DEP Electronics (residents)",
+   "url": "https://www.pa.gov/agencies/dep/residents/recycling-and-disposal/electronics",
+   "date": "undated web page"
+  },
+  "pa_dep_cdra_faq": {
+   "title": "DEP Covered Device Recycling Act FAQs (PDF)",
+   "url": "https://files.dep.state.pa.us/Waste/Recycling/RecyclingPortalFiles/Documents/CDRA_FAQs.pdf",
+   "date": "2011-09-30"
+  },
+  "pa_dep_ecollect_2026": {
+   "title": "DEP 2026 CDRA Collection Sites (PDF)",
+   "url": "https://files.dep.state.pa.us/Waste/Recycling/RecyclingPortalFiles/Electronics/2026_Collection_Sites.pdf",
+   "date": "2026"
+  },
+  "pa_dep_hhw": {
+   "title": "DEP Household Hazardous Waste (residents)",
+   "url": "https://www.pa.gov/agencies/dep/residents/recycling-and-disposal/household-hazardous-waste",
+   "date": "undated web page"
+  },
+  "pa_dep_hhw_events": {
+   "title": "DEP HHW Collection Programs",
+   "url": "https://www.pa.gov/agencies/dep/programs-and-services/waste-programs/solid-waste-programs/hazardous-waste-program/household/hhw-collection-programs",
+   "date": "undated web page (lists 2026 events; no Westmoreland entry)"
+  },
+  "pa_dep_battery": {
+   "title": "DEP Household Battery Recycling",
+   "url": "https://www.pa.gov/agencies/dep/programs-and-services/waste-programs/recycling-in-pennsylvania/public-recycling-resources/household-battery-recycling",
+   "date": "undated web page"
+  },
+  "pa_dep_motoroil": {
+   "title": "DEP Motor Oil",
+   "url": "https://www.pa.gov/agencies/dep/residents/recycling-and-disposal/motor-oil",
+   "date": "undated web page"
+  },
+  "pa_dep_curbside": {
+   "title": "DEP Special Waste Materials Curbside Collection Programs",
+   "url": "https://www.pa.gov/agencies/dep/residents/recycling-and-disposal/special-waste-materials-curbside-collection-programs",
+   "date": "undated web page"
+  },
+  "pa_dep_coord": {
+   "title": "DEP County Recycling Coordinators (statewide list; coordinator role for Westmoreland Cleanways comes from its own About Us page)",
+   "url": "https://www.pa.gov/agencies/dep/programs-and-services/waste-programs/recycling-in-pennsylvania/public-recycling-resources/county-recycling-coordinators",
+   "date": "undated (coordinator list PDF)"
+  },
+  "pa_county_site": {
+   "title": "Westmoreland County website (co.westmoreland.pa.us)",
+   "url": "https://www.co.westmoreland.pa.us/",
+   "date": "blocked (403 Cloudflare), not read"
+  },
+  "pa_wcr_flyer_2026": {
+   "title": "Westmoreland Cleanways Recycling Center flyer (hours, accepted items, HHW schedule)",
+   "url": "https://www.westmorelandcleanways.org/wp-content/uploads/2026/11/RC-flier-w_QR-1pg.pdf",
+   "date": "10/2026"
+  },
+  "pa_wcr_bag_rules": {
+   "title": "Westmoreland Cleanways: Updates to Plastic Bag and Film Drop Off (250 lb limit)",
+   "url": "https://www.westmorelandcleanways.org/plastic-bag-and-film-drop-off/",
+   "date": "undated web page (current)"
+  }
+ },
+ "facilities": {
+  "wcr_center": {
+   "name": "Westmoreland Cleanways Recycling Center",
+   "address": "355 Pleasant Unity Mutual Road, Greensburg, PA 15601",
+   "where": "Back of the property; follow the recycling entrance sign. Staff unload most items inside the warehouse.",
+   "phone": "724-879-4020",
+   "sources": [
+    "pa_wcr_center",
+    "pa_wcr_electronics",
+    "pa_wcr_bags",
+    "pa_wcr_contact",
+    "pa_wcr_flyer_2026",
+    "pa_wcr_bag_rules"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "12:00",
+      "17:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "08:00",
+      "13:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "08:00",
+      "13:00"
+     ]
+    ]
+   },
+   "event_dates": {
+    "2027-01-09": [
+     [
+      "08:30",
+      "12:00"
+     ]
+    ],
+    "2027-02-13": [
+     [
+      "08:30",
+      "12:00"
+     ]
+    ],
+    "2027-03-13": [
+     [
+      "08:30",
+      "12:00"
+     ]
+    ],
+    "2027-04-10": [
+     [
+      "08:30",
+      "12:00"
+     ]
+    ],
+    "2027-05-08": [
+     [
+      "08:30",
+      "12:00"
+     ]
+    ],
+    "2027-06-12": [
+     [
+      "08:30",
+      "12:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Also open the 2nd Saturday of each month, 8:30 am to noon (listed under event_dates for Jan to Jun 2027).",
+    "Large loads and commercial or municipal customers: call the office to schedule a drop-off (appointment only). The 2023 bag flyer lists Tue and Thu for businesses.",
+    "Plastic bags and film: no more than 250 pounds per load; call ahead for a large load.",
+    "Do not leave items when closed; that is illegal dumping.",
+    "The pages and the 10/2026 flyer do not list holiday closures."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": false,
+   "eligibility": [
+    "The page lists no residency rule. It is the county recycling center run by the county's recycling coordinator."
+   ],
+   "prep": [
+    "Sort items before you arrive: plastics #1-7 (containers only), glass by color, scrap metal, cans, paper types, foam, bags.",
+    "Items are free unless a fee is listed. Fees: freon appliances $20, disassembled or smashed TVs and monitors $25, bulbs $1 to $7, tires $4 and up. Cash, check or card.",
+    "Plastic bags and film must be clean and dry."
+   ]
+  },
+  "wcr_hhw": {
+   "name": "Westmoreland Cleanways household hazardous waste collection (run by Noble Environmental)",
+   "address": "355 Pleasant Unity Mutual Road, Greensburg, PA 15601",
+   "where": "Follow the recycling entrance sign to the back of the property and the HHW drop-off area. Stay in your vehicle; Noble staff unload.",
+   "phone": "412-567-6566",
+   "sources": [
+    "pa_wcr_hhw",
+    "pa_wcr_hhw_new",
+    "pa_wcr_hhw_info",
+    "pa_wcr_flyer_2026"
+   ],
+   "regular_hours": {},
+   "event_dates": {
+    "2026-12-16": [
+     [
+      "08:00",
+      "13:00"
+     ]
+    ],
+    "2027-01-06": [
+     [
+      "08:00",
+      "13:00"
+     ]
+    ],
+    "2027-01-20": [
+     [
+      "08:00",
+      "13:00"
+     ]
+    ],
+    "2027-02-03": [
+     [
+      "08:00",
+      "13:00"
+     ]
+    ],
+    "2027-02-17": [
+     [
+      "08:00",
+      "13:00"
+     ]
+    ],
+    "2027-03-03": [
+     [
+      "08:00",
+      "13:00"
+     ]
+    ],
+    "2027-03-17": [
+     [
+      "08:00",
+      "13:00"
+     ]
+    ],
+    "2027-04-07": [
+     [
+      "08:00",
+      "13:00"
+     ]
+    ],
+    "2027-04-21": [
+     [
+      "08:00",
+      "13:00"
+     ]
+    ],
+    "2027-05-05": [
+     [
+      "08:00",
+      "13:00"
+     ]
+    ],
+    "2027-05-19": [
+     [
+      "08:00",
+      "13:00"
+     ]
+    ],
+    "2027-06-02": [
+     [
+      "08:00",
+      "13:00"
+     ]
+    ],
+    "2027-06-16": [
+     [
+      "08:00",
+      "13:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Held the 1st and 3rd Wednesday of each month, 8 am to 1 pm, only when Noble Environmental staff are on site.",
+    "Dates here are worked out from that posted rule for Dec 2026 to Jun 2027; the site posts no per-date calendar or holiday closures.",
+    "Phone is Noble Environmental (the page's contact for what is accepted); Cleanways staff cannot handle HHW."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": false,
+   "eligibility": [
+    "The page lists no residency rule."
+   ],
+   "prep": [
+    "Cost is $0.80 per pound, weighed on site. Debit or credit card only, no cash.",
+    "Containers must be 5 gallons or smaller. Noble keeps the containers.",
+    "Pack in sturdy boxes, lids secure, away from the driver.",
+    "Not accepted: pool chemicals, explosives, ammunition, radioactive materials, pharmaceuticals, syringes, medical waste, smoke detectors, mercury devices."
+   ]
+  },
+  "biggs_disposal": {
+   "name": "Biggs Disposal",
+   "address": "4859 PA 51, North Belle Vernon, PA 15012",
+   "where": "",
+   "phone": "724-379-4331",
+   "sources": [
+    "pa_dep_ecollect_2026"
+   ],
+   "regular_hours": {},
+   "schedule_notes": [
+    "Hours not found on an official page. DEP's 2026 list says to call first to confirm which electronics are taken."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": false,
+   "eligibility": [],
+   "prep": [
+    "Call before you go."
+   ]
+  },
+  "county_collection_ruffs_dale": {
+   "name": "Westmoreland County Collection Center (DEP listing)",
+   "address": "116 Carr Ln, Ruffs Dale, PA 15679",
+   "where": "",
+   "phone": "814-422-4481",
+   "sources": [
+    "pa_dep_ecollect_2026"
+   ],
+   "regular_hours": {},
+   "schedule_notes": [
+    "Listed by DEP's 2026 electronics list only. Hours and public access not found; call first. The phone number has an 814 area code, so confirm it is the right site."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": false,
+   "eligibility": [],
+   "prep": [
+    "Call before you go."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "facility",
+   "facility": "wcr_center",
+   "why": "Pennsylvania's Covered Device Recycling Act bans putting TVs, computers, monitors and peripherals in the trash. Westmoreland Cleanways Recycling Center takes TVs of all types, monitors, computers, laptops and printers free (whole, intact TVs and monitors are free; a $25 fee applies to disassembled or smashed ones). Other DEP-listed sites: Biggs Disposal (N. Belle Vernon), Goodwill stores, Staples, and the Ruffs Dale center; call first.",
+   "sources": [
+    "pa_wcr_center",
+    "pa_wcr_electronics",
+    "pa_dep_cdra_faq",
+    "pa_dep_ecollect_2026",
+    "pa_wcr_flyer_2026"
+   ]
+  },
+  "plastic_bags": {
+   "route": "facility",
+   "facility": "wcr_center",
+   "why": "Westmoreland Cleanways takes clean, dry plastic bags and wrap at the recycling center, up to 250 pounds per load (call ahead for a big load). Do not put bags in the curbside bin.",
+   "sources": [
+    "pa_wcr_bag_rules",
+    "pa_wcr_flyer_2026",
+    "pa_wcr_bags",
+    "pa_wcr_center",
+    "pa_wcr_curbside"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county and state pages we read do not list a textile drop-off. Call Westmoreland Cleanways at 724-879-4020 or a thrift store before you go.",
+   "sources": [
+    "pa_wcr_center"
+   ]
+  },
+  "yard_waste": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county and state pages we read do not say where yard waste goes. Ask your town or hauler, or call Westmoreland Cleanways at 724-879-4020. The recycling center does not list it.",
+   "sources": [
+    "pa_wcr_center"
+   ]
+  },
+  "paint_oil": {
+   "route": "facility",
+   "facility": "wcr_hhw",
+   "why": "Oil-based paint, stains and varnish are taken at the household hazardous waste collection on the 1st and 3rd Wednesday, 8 am to 1 pm. It costs $0.80 per pound, card only, in containers of 5 gallons or less.",
+   "sources": [
+    "pa_wcr_hhw",
+    "pa_wcr_hhw_new"
+   ]
+  },
+  "paint_latex": {
+   "route": "home",
+   "facility": null,
+   "why": "Westmoreland Cleanways says to let latex paint dry out (mix with cat litter or a paint hardener), then put it in the regular trash. Liquid paint should not go in the trash; the HHW collection also takes it for $0.80 per pound.",
+   "sources": [
+    "pa_wcr_hhw_info",
+    "pa_wcr_hhw"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "home",
+   "facility": null,
+   "why": "DEP says alkaline and zinc-carbon batteries are no longer hazardous and may go in your normal household trash. The recycling center does not take them; the HHW collection does for a fee.",
+   "sources": [
+    "pa_dep_battery",
+    "pa_wcr_center"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "facility",
+   "facility": "wcr_hhw",
+   "why": "Never put rechargeable or lithium batteries in the trash or recycling bin. The HHW collection (1st and 3rd Wednesday, 8 am to 1 pm) takes them for $0.80 per pound. Tape the terminals or bag each one. Retailers and the Call2Recycle locator (https://www.call2recycle.org/locator/) also take them; OneTrip cannot pick a store for you.",
+   "sources": [
+    "pa_wcr_hhw",
+    "pa_wcr_hhw_info",
+    "pa_dep_hhw"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "facility",
+   "facility": "wcr_center",
+   "why": "Westmoreland Cleanways Recycling Center lists lead acid batteries as accepted (free unless a fee is posted). Open Mon noon to 5, Wed and Fri 8 to 1, and 2nd Saturdays.",
+   "sources": [
+    "pa_wcr_center",
+    "pa_wcr_flyer_2026"
+   ]
+  },
+  "motor_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "DEP says to search RecycleSearch (https://recyclesearch.com/profile/padep-facility-directory) for motor oil sites or call 1-800-346-4242. Westmoreland Cleanways lists oil among household hazardous waste but its accepted list names only \"automotive fluids\"; call Noble Environmental at 412-567-6566 to confirm before you go.",
+   "sources": [
+    "pa_dep_motoroil",
+    "pa_wcr_hhw",
+    "pa_wcr_flyer_2026"
+   ]
+  },
+  "household_chemicals": {
+   "route": "facility",
+   "facility": "wcr_hhw",
+   "why": "Cleaners, drain cleaners, flammable liquids, antifreeze and lawn and garden chemicals are taken at the HHW collection on the 1st and 3rd Wednesday, 8 am to 1 pm, for $0.80 per pound (card only). Pool chemicals are not accepted. Some haulers also offer curbside HHW pickup.",
+   "sources": [
+    "pa_wcr_hhw",
+    "pa_wcr_other_hhw",
+    "pa_dep_curbside"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "The pages we read do not say how to handle empty aerosol cans. Ask your hauler or call Westmoreland Cleanways at 724-879-4020.",
+   "sources": [
+    "pa_wcr_curbside"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "Aerosols are listed as household hazardous waste, but the accepted list for the HHW collection does not name them. Call Noble Environmental at 412-567-6566 before you go.",
+   "sources": [
+    "pa_wcr_hhw",
+    "pa_wcr_hhw_info"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "Aerosols are listed as household hazardous waste (cleaners), but the accepted list for the HHW collection does not name them. Call Noble Environmental at 412-567-6566 before you go.",
+   "sources": [
+    "pa_wcr_hhw",
+    "pa_wcr_hhw_info"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "facility",
+   "facility": "wcr_center",
+   "why": "Many towns have curbside recycling that takes cardboard, office paper, newspaper and magazines; state law makes larger towns offer it, so check your hauler first. If you have none, the county recycling center takes cardboard, paper and books during open hours.",
+   "sources": [
+    "pa_wcr_curbside",
+    "pa_wcr_center"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "County website blocked",
+   "detail": "co.westmoreland.pa.us returned a 403 (Cloudflare), so it was not read. Information comes from Westmoreland Cleanways & Recycling, which DEP lists as the county recycling coordinator and which says the county funds it.",
+   "source": "pa_county_site"
+  },
+  {
+   "topic": "HHW needs Noble on site",
+   "detail": "HHW is only accepted on the 1st and 3rd Wednesday, 8 am to 1 pm, when Noble Environmental staff are there. $0.80 per pound, card only. Dates for 2027 are derived from the posted rule, not a posted calendar.",
+   "source": "pa_wcr_hhw"
+  },
+  {
+   "topic": "Electronics banned from trash",
+   "detail": "PA's Covered Device Recycling Act bans disposing of TVs, computers, monitors and peripherals with municipal waste.",
+   "source": "pa_dep_cdra_faq"
+  },
+  {
+   "topic": "Alkaline batteries",
+   "detail": "DEP says alkaline batteries may go in normal household trash.",
+   "source": "pa_dep_battery"
+  },
+  {
+   "topic": "DEP trash rule for HHW",
+   "detail": "If no collection is available, DEP says small amounts of household hazardous waste may legally go in regular trash if the label is followed, liquids are dried or absorbed, and it is packaged against leaks.",
+   "source": "pa_dep_hhw"
+  },
+  {
+   "topic": "Curbside HHW and electronics",
+   "detail": "Some haulers (County Hauling, Waste Management, Republic, Bankosh, Pro Waste) offer curbside HHW or electronics pickup in certain towns, by appointment and sometimes for a fee.",
+   "source": "pa_wcr_other_hhw"
+  },
+  {
+   "topic": "No holiday closure list",
+   "detail": "Cleanways does not post holiday closure dates (checked pages and the 10/2026 flyer); call 724-879-4020 around holidays.",
+   "source": "pa_wcr_center"
+  },
+  {
+   "topic": "Appointment-only",
+   "detail": "Large loads and commercial or municipal customers must call 724-879-4020 to schedule a drop-off at the recycling center.",
+   "source": "pa_wcr_center"
+  },
+  {
+   "topic": "No 2027 HHW calendar",
+   "detail": "Cleanways posts only the rule (1st and 3rd Wednesday, 8 am to 1 pm); 2027 dates here are computed from it.",
+   "source": "pa_wcr_hhw"
+  }
+ ],
+ "contact": {
+  "name": "Westmoreland Cleanways & Recycling (county recycling coordinator); DEP Recycling Hotline 1-800-346-4242",
+  "phone": "724-879-4020",
+  "url": "https://www.westmorelandcleanways.org/contact/"
+ },
+ "directory": {
+  "title": "DEP County Recycling Coordinators",
+  "url": "https://www.pa.gov/agencies/dep/programs-and-services/waste-programs/recycling-in-pennsylvania/public-recycling-resources/county-recycling-coordinators",
+  "agency": "PA Department of Environmental Protection"
+ },
+ "unverified": "County website blocked (403). Not found on any page read: textile drop-off, yard waste, empty or full aerosol handling, motor oil acceptance, holiday closures, residency rules, hours for Biggs Disposal and Ruffs Dale. PA has no paint or thermostat stewardship page read; not checked. Goodwill, Staples and other retail e-waste sites listed by DEP were not added as facilities (no hours). Westmoreland Cleanways' Recycling Guide page was under construction (no content). DEP's coordinator list is a dynamic page, so the coordinator role is confirmed from the Cleanways About Us page.",
+ "layer_only": true
+}

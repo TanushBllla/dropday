@@ -1,0 +1,312 @@
+{
+ "_about": "Yadkin County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Yadkin County",
+ "state": "NC",
+ "sources": {
+  "yadkin_sw": {
+   "title": "Yadkin County Solid Waste / Recycling",
+   "url": "https://www.yadkincountync.gov/170/Solid-Waste-Recycling",
+   "date": "undated web page"
+  },
+  "yadkin_landfill": {
+   "title": "Yadkin County Landfill / Transfer Station Information",
+   "url": "https://www.yadkincountync.gov/172/Landfill-Information",
+   "date": "undated web page"
+  },
+  "yadkin_recyclables": {
+   "title": "Yadkin County Recyclable Items",
+   "url": "https://www.yadkincountync.gov/214/Recyclable-Items",
+   "date": "undated web page"
+  },
+  "yadkin_sites": {
+   "title": "Yadkin County Sites & Schedules",
+   "url": "https://www.yadkincountync.gov/171/Sites-Schedules",
+   "date": "undated web page"
+  },
+  "yadkin_holiday": {
+   "title": "2025 and 2026 Solid Waste Holiday Schedule (PDF)",
+   "url": "https://www.yadkincountync.gov/DocumentCenter/View/5268",
+   "date": "2026 schedule, printed"
+  },
+  "nc_deq_bans": {
+   "title": "North Carolina Landfill Disposal Bans (G.S. 130A-309.10)",
+   "url": "https://www.deq.nc.gov/north-carolina-landfill-disposal-bans",
+   "date": "undated web page, mentions Dec 1, 2026 effective dates"
+  },
+  "nc_deq_lithium": {
+   "title": "NC DEQ Lithium-Ion Batteries",
+   "url": "https://www.deq.nc.gov/batteries",
+   "date": "undated web page; related press release 2026-12-01"
+  },
+  "nc_deq_leadacid": {
+   "title": "NC DEQ Lead Acid Batteries",
+   "url": "https://www.deq.nc.gov/about/divisions/waste-management/solid-waste-section/special-wastes-and-alternative-handling/lead-acid-batteries",
+   "date": "undated web page"
+  },
+  "nc_deq_hhw": {
+   "title": "NC DEQ Household Hazardous Waste",
+   "url": "https://www.deq.nc.gov/about/divisions/environmental-assistance-and-customer-service/recycling-and-materials-management/recycle-right/special-recyclables/household-hazardous-waste",
+   "date": "undated web page (map is FY 2024-25)"
+  },
+  "nc_deq_lgcontacts": {
+   "title": "NC DEQ Local Solid Waste Program Contacts",
+   "url": "https://www.deq.nc.gov/recycling/lgcontacts",
+   "date": "undated web page"
+  },
+  "nc_deq_dirs": {
+   "title": "NC DEQ Recycling Directories and Maps",
+   "url": "https://www.deq.nc.gov/about/divisions/environmental-assistance-and-customer-service/recycling/recycling-directories-and-maps",
+   "date": "undated web page"
+  }
+ },
+ "facilities": {
+  "yadkin_solid_waste_facility": {
+   "name": "Yadkin County Solid Waste Facility (Transfer Station)",
+   "address": "1149 Landfill Road, Yadkinville, NC 27055",
+   "where": "Off Sugartown Road, Yadkinville. County staffed disposal site.",
+   "phone": "336-849-7912",
+   "sources": [
+    "yadkin_sw",
+    "yadkin_landfill",
+    "yadkin_recyclables",
+    "yadkin_holiday"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "07:00",
+      "16:30"
+     ]
+    ],
+    "Tue": [
+     [
+      "07:00",
+      "16:30"
+     ]
+    ],
+    "Wed": [
+     [
+      "07:00",
+      "16:30"
+     ]
+    ],
+    "Thu": [
+     [
+      "07:00",
+      "16:30"
+     ]
+    ],
+    "Fri": [
+     [
+      "07:00",
+      "16:30"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:00",
+      "14:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Hours are from the county web pages. An older county PDF lists 8:00 am start on weekdays, so call to confirm.",
+    "Dec 24, 2026: open 7 am to 1 pm.",
+    "Dec 26, 2026: open normal schedule.",
+    "The county has not posted 2027 holiday dates yet."
+   ],
+   "closures": [
+    "2026-12-25"
+   ],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "Accepts Yadkin County waste only. Waste from outside the county is not accepted.",
+    "Loads are charged by type and weight; minimum charge is $10. Electronics have a per-item fee on the county fee schedule.",
+    "Hazardous waste and wooden pallets are not accepted."
+   ],
+   "prep": [
+    "Cover and secure your load.",
+    "Rinse recyclables and break down cardboard. Do not bag recyclables."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "facility",
+   "facility": "yadkin_solid_waste_facility",
+   "why": "The county Solid Waste Facility accepts electronics for recycling, and a fee per item applies. North Carolina bans computer equipment and TVs from landfills.",
+   "sources": [
+    "yadkin_sw",
+    "nc_deq_bans"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county recycling list says plastic bags are not accepted in its recycling. The county pages do not say where to take them, so call 336-849-7912.",
+   "sources": [
+    "yadkin_recyclables"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages do not list clothes or textiles. Call the Solid Waste office at 336-849-7912.",
+   "sources": [
+    "yadkin_sw"
+   ]
+  },
+  "yard_waste": {
+   "route": "facility",
+   "facility": "yadkin_solid_waste_facility",
+   "why": "The county Solid Waste Facility accepts yard waste, and fees apply by weight. North Carolina bans yard trash from landfills. Convenience sites take only bagged trash and recyclables.",
+   "sources": [
+    "yadkin_sw",
+    "nc_deq_bans"
+   ]
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county says hazardous waste is not accepted at its facility, and its pages do not list oil-based paint. Call 336-849-7912 to ask about options.",
+   "sources": [
+    "yadkin_sw",
+    "nc_deq_hhw"
+   ]
+  },
+  "paint_latex": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages do not say how to handle latex paint, and it is not on the list of accepted items. Call 336-849-7912 before you go.",
+   "sources": [
+    "yadkin_sw",
+    "yadkin_recyclables"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county and state pages checked do not say how to handle alkaline batteries. Call 336-849-7912.",
+   "sources": [
+    "yadkin_sw"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "verify",
+   "facility": null,
+   "why": "North Carolina bans lithium-ion batteries from landfills starting Dec 1, 2026, and they must never go in recycling bins. The county does not list them. State page points to the Battery Network locator at https://batterynetwork.org/locator/ and to your local government.",
+   "sources": [
+    "nc_deq_lithium",
+    "nc_deq_bans"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "verify",
+   "facility": null,
+   "why": "North Carolina bans lead-acid batteries from landfills. Stores that sell them must take your old one back when you buy a new one. The county does not list them at its facility.",
+   "sources": [
+    "nc_deq_leadacid",
+    "nc_deq_bans"
+   ]
+  },
+  "motor_oil": {
+   "route": "facility",
+   "facility": "yadkin_solid_waste_facility",
+   "why": "The county Solid Waste Facility accepts used motor oil. State law bans used oil from landfills.",
+   "sources": [
+    "yadkin_sw",
+    "nc_deq_bans"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county says hazardous waste is not accepted at its facility. The state lists household hazardous waste programs run by local governments, but Yadkin's page does not name one. Call 336-849-7912.",
+   "sources": [
+    "yadkin_sw",
+    "nc_deq_hhw"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "facility",
+   "facility": "yadkin_solid_waste_facility",
+   "why": "The county recycling list accepts empty aerosol cans with metal. Recycling is taken at the Solid Waste Facility.",
+   "sources": [
+    "yadkin_recyclables",
+    "yadkin_sw"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county does not accept cans with material inside in recycling, and hazardous waste is not accepted at its facility. Call 336-849-7912.",
+   "sources": [
+    "yadkin_recyclables",
+    "yadkin_sw"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county does not accept cans with material inside in recycling, and hazardous waste is not accepted at its facility. Call 336-849-7912.",
+   "sources": [
+    "yadkin_recyclables",
+    "yadkin_sw"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "facility",
+   "facility": "yadkin_solid_waste_facility",
+   "why": "The county takes paper and cardboard as single-stream recycling at its Solid Waste Facility. Break boxes down, keep paper loose (not bagged or tied), and leave out waxy boxes. Convenience sites with recycling also take it, but need a county decal.",
+   "sources": [
+    "yadkin_recyclables",
+    "yadkin_sw"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "Convenience sites need a decal",
+   "detail": "The county Solid Waste page says it runs 8 convenience sites; its Sites & Schedules page lists 7. They take only bagged household trash and single-stream recycling (5 of them recycle). A county Solid Waste Decal is required; call the Tax Office at 336-849-7903. They are not listed as facilities here. Site hours are in the county Sites & Schedules page.",
+   "source": "yadkin_sites"
+  },
+  {
+   "topic": "Facility fees",
+   "detail": "Loads at the Solid Waste Facility are charged by type and weight, minimum $10. The fee schedule was not read.",
+   "source": "yadkin_sw"
+  },
+  {
+   "topic": "No 2027 holiday dates posted",
+   "detail": "The county holiday schedule covers 2025 and 2026 only.",
+   "source": "yadkin_holiday"
+  },
+  {
+   "topic": "No household hazardous waste program found",
+   "detail": "The county says hazardous waste is not accepted. No Yadkin HHW program or event was found.",
+   "source": "yadkin_sw"
+  },
+  {
+   "topic": "Lithium-ion battery ban",
+   "detail": "Lithium-ion batteries are banned from NC landfills effective Dec 1, 2026.",
+   "source": "nc_deq_bans"
+  },
+  {
+   "topic": "Hours conflict",
+   "detail": "County web pages say weekdays open 7:00 am; an older county PDF said 8:00 am.",
+   "source": "yadkin_landfill"
+  }
+ ],
+ "contact": {
+  "name": "NC DEQ Recycling and Materials Management (DEACS)",
+  "phone": null,
+  "url": "https://www.deq.nc.gov/about/divisions/environmental-assistance-and-customer-service/recycling/deacs-recycling-staff"
+ },
+ "directory": {
+  "title": "Local Solid Waste Program Contacts",
+  "url": "https://www.deq.nc.gov/recycling/lgcontacts",
+  "agency": "NC DEQ"
+ },
+ "unverified": "County fee schedule, state paint/latex rules, alkaline battery guidance, and any Yadkin HHW program were not found. NC e-waste and HHW pages were only partly readable. Web search was unavailable.",
+ "layer_only": true
+}

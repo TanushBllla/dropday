@@ -1,0 +1,290 @@
+{
+ "_about": "Patrick County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Patrick County",
+ "state": "VA",
+ "sources": {
+  "va_patrick_transfer": {
+   "title": "Patrick County Transfer Station",
+   "url": "https://www.co.patrick.va.us/220/Transfer-Station",
+   "date": "undated web page (lists 2026 and 2027 holiday calendars)"
+  },
+  "va_patrick_recycle_sheet": {
+   "title": "Schedule for Recycle Bins (Patrick County Mobile Recycling Program)",
+   "url": "https://www.co.patrick.va.us/DocumentCenter/View/1605/Recycle-Sheet-for-Maintenance-2026",
+   "date": "2026"
+  },
+  "va_patrick_holidays_2027": {
+   "title": "County of Patrick Transfer Station 2027 Holiday Calendar",
+   "url": "https://www.co.patrick.va.us/DocumentCenter/View/1707/2027-Transfer-Station-Holiday-Hours",
+   "date": "2027 calendar"
+  },
+  "va_patrick_holidays_2026": {
+   "title": "County of Patrick Transfer Station 2026 Holiday Calendar",
+   "url": "https://www.co.patrick.va.us/DocumentCenter/View/1453/2026-Transfer-Station-Holiday-Calender",
+   "date": "2026 calendar"
+  },
+  "va_code_1425_26": {
+   "title": "Code of Virginia 10.1-1425.26 Cathode ray tube and mercury thermostat special waste recycling program",
+   "url": "https://law.lis.virginia.gov/vacode/title10.1/chapter14/section10.1-1425.26/",
+   "date": "page viewed 2026-12-16"
+  }
+ },
+ "facilities": {
+  "patrick_transfer_station": {
+   "name": "Patrick County Transfer Station",
+   "address": "171 Transfer Station Lane, Stuart, VA 24171",
+   "where": "Patrick County, near Stuart",
+   "phone": "276-694-6749",
+   "sources": [
+    "va_patrick_transfer",
+    "va_patrick_holidays_2026",
+    "va_patrick_holidays_2027"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "08:00",
+      "19:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:00",
+      "13:00"
+     ]
+    ]
+   },
+   "event_dates": {},
+   "schedule_notes": [
+    "Weigh-ins end 30 minutes before closing (4:30 pm Mon, Tue, Thu, Fri; 4:30 pm Wed; 12:30 pm Sat).",
+    "Closed Sunday.",
+    "Closed on state holidays; the county adds Easter Monday. Holiday calendars may change by Board of Supervisors vote."
+   ],
+   "closures": [
+    "2026-12-24",
+    "2026-12-25",
+    "2027-01-01",
+    "2027-01-18",
+    "2027-03-27",
+    "2027-03-28",
+    "2027-03-29",
+    "2027-05-29",
+    "2027-05-30",
+    "2027-05-31",
+    "2027-07-05",
+    "2027-09-04",
+    "2027-09-05",
+    "2027-09-06",
+    "2027-11-25",
+    "2027-11-26",
+    "2027-12-24",
+    "2027-12-25",
+    "2028-01-01"
+   ],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "The page says the station serves Patrick County citizens, businesses and haulers. It does not say residents must show proof."
+   ],
+   "prep": [
+    "Paint must be dried out.",
+    "The county's Acceptable Recyclables list: cardboard, #1 and #2 plastics, newspaper, magazines, office paper, used motor oil, antifreeze, metal and aluminum cans, scrap metal. The page does not say which spot at the station takes each; ask the staff when you arrive.",
+    "Not accepted: yard debris, liquid paint, hazardous materials, burn debris, asbestos, non-empty large drums."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "verify",
+   "facility": null,
+   "why": "The Patrick County Transfer Station page does not list computers, laptops or TVs. Call the Transfer Station at 276-694-6749 before you go. Virginia law (Code 10.1-1425.26) lets a county ban TVs and monitors with picture tubes from its trash, so ask if Patrick County does.",
+   "sources": [
+    "va_patrick_transfer",
+    "va_code_1425_26"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county's mobile recycling bins say no plastic shopping bags or garbage bags. The Transfer Station page does not list them either. Call 276-694-6749 to ask where to take them.",
+   "sources": [
+    "va_patrick_transfer",
+    "va_patrick_recycle_sheet"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages do not list clothing or textiles. Call the Transfer Station at 276-694-6749.",
+   "sources": [
+    "va_patrick_transfer"
+   ]
+  },
+  "yard_waste": {
+   "route": "verify",
+   "facility": null,
+   "why": "The Transfer Station lists yard debris and tree trimmings as unacceptable waste. The county page does not say where else to take them. Call 276-694-6749.",
+   "sources": [
+    "va_patrick_transfer"
+   ]
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "The Transfer Station lists liquid paint as unacceptable. The county page does not say where to take oil-based paint. Call 276-694-6749.",
+   "sources": [
+    "va_patrick_transfer"
+   ]
+  },
+  "paint_latex": {
+   "route": "facility",
+   "facility": "patrick_transfer_station",
+   "why": "The Transfer Station page lists latex and acrylic paint as acceptable waste only if it is dried out. Liquid paint is not accepted. The page puts it under chargeable goods but does not say what residents pay.",
+   "sources": [
+    "va_patrick_transfer"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages do not say how to dispose of alkaline batteries. Call the Transfer Station at 276-694-6749.",
+   "sources": [
+    "va_patrick_transfer"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages do not list rechargeable, lithium or button batteries. Call 276-694-6749 before you go. Do not put them in the recycling bins.",
+   "sources": [
+    "va_patrick_transfer"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages do not list car batteries. The Transfer Station does list scrap metal, but does not say if that includes batteries. Call 276-694-6749.",
+   "sources": [
+    "va_patrick_transfer"
+   ]
+  },
+  "motor_oil": {
+   "route": "facility",
+   "facility": "patrick_transfer_station",
+   "why": "The Transfer Station page lists used motor oil (and antifreeze) as an acceptable recyclable. It does not say where on the site to leave it, so ask the staff when you arrive. Do not put it in the mobile recycling bins.",
+   "sources": [
+    "va_patrick_transfer"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "The Transfer Station lists hazardous materials as unacceptable. No county household hazardous waste day was found on the county pages. Call 276-694-6749 or the county office at 276-694-6094.",
+   "sources": [
+    "va_patrick_transfer"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages do not say how to dispose of empty aerosol cans. The mobile recycling bins take metal cans only, and the page does not mention aerosols. Call 276-694-6749.",
+   "sources": [
+    "va_patrick_transfer",
+    "va_patrick_recycle_sheet"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "The Transfer Station lists hazardous materials and liquid paint as unacceptable. The county pages do not say where to take a spray paint can that is not empty. Call 276-694-6749.",
+   "sources": [
+    "va_patrick_transfer"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "The Transfer Station lists hazardous materials as unacceptable. The county pages do not say where to take aerosol cans that are not empty. Call 276-694-6749.",
+   "sources": [
+    "va_patrick_transfer"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "facility",
+   "facility": "patrick_transfer_station",
+   "why": "Cardboard, newspaper, magazines and office paper are accepted recyclables at the Transfer Station, and the county's recycling sheet says cardboard goes there, not in the mobile bins. The mobile bins take newspaper and magazines on a weekend schedule at schools, fire departments and Mountain Top Park. The county pages do not mention curbside recycling.",
+   "sources": [
+    "va_patrick_transfer",
+    "va_patrick_recycle_sheet"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "Virginia DEQ blocked",
+   "detail": "The Virginia DEQ website refused access (403), so statewide hazardous waste, e-waste and battery pages could not be read.",
+   "source": "va_code_1425_26"
+  },
+  {
+   "topic": "Mobile recycling bins",
+   "detail": "Recycling bins rotate among schools, fire departments and Mountain Top Park by weekend of the month (none on 5th weekends). No hours are posted, so they are not planned as a facility.",
+   "source": "va_patrick_recycle_sheet"
+  },
+  {
+   "topic": "No household hazardous waste program found",
+   "detail": "The county pages list no household hazardous waste day or site. Hazardous materials are not accepted at the Transfer Station.",
+   "source": "va_patrick_transfer"
+  },
+  {
+   "topic": "Fees",
+   "detail": "The page lists tipping fees ($69.95 per ton commercial) but does not say what households pay.",
+   "source": "va_patrick_transfer"
+  },
+  {
+   "topic": "No curbside service from the county",
+   "detail": "The county lists private haulers for pickup. Patrick County itself does not run curbside collection on its pages.",
+   "source": "va_patrick_transfer"
+  },
+  {
+   "topic": "Virginia state pages not checked",
+   "detail": "Re-checked 2026-12-16: the Virginia DEQ site still returns 403 Access Denied, so the directory link below is the DEQ home page and was not read.",
+   "source": "va_code_1425_26"
+  }
+ ],
+ "contact": {
+  "name": "Patrick County Transfer Station",
+  "phone": "276-694-6749",
+  "url": "https://www.co.patrick.va.us/220/Transfer-Station"
+ },
+ "directory": {
+  "title": "Virginia DEQ recycling and waste pages (could not be read; blocked)",
+  "url": "https://www.deq.virginia.gov/",
+  "agency": "Virginia Department of Environmental Quality"
+ },
+ "unverified": "Virginia DEQ and Call2Recycle refused access, so statewide HHW, electronics, battery and paint programs were not checked. Web search was unavailable. County pages do not mention electronics, textiles, batteries, aerosols or HHW. Directory URL is the DEQ home page, not a verified recycling page.",
+ "layer_only": true
+}

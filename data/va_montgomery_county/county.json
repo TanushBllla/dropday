@@ -1,0 +1,286 @@
+{
+ "_about": "Montgomery County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Montgomery County",
+ "state": "VA",
+ "sources": {
+  "va_mrswa_home": {
+   "title": "Montgomery Regional Solid Waste Authority (home page)",
+   "url": "https://mrswa.com/",
+   "date": "undated web page (shows Dec 25 closure notice, 2026)"
+  },
+  "va_mrswa_guide": {
+   "title": "MRSWA Disposal Guide",
+   "url": "https://mrswa.com/index.php/disposal-guide",
+   "date": "undated web page"
+  },
+  "va_mrswa_solidwaste": {
+   "title": "MRSWA Solid Waste (2026-2027 rates, effective July 1, 2026)",
+   "url": "https://mrswa.com/index.php/solid-waste",
+   "date": "2026-2027 rates, effective 2026-07-01"
+  },
+  "va_mrswa_singlestream": {
+   "title": "MRSWA Single Stream Recycling",
+   "url": "https://mrswa.com/index.php/recycling/single-stream-recycling",
+   "date": "undated web page"
+  },
+  "va_mc_recycling": {
+   "title": "Montgomery County VA: Recycling & Trash (consolidated sites)",
+   "url": "https://www.montgomerycountyva.gov/463/Recycling-Trash",
+   "date": "undated web page"
+  },
+  "va_9vac20_81_40": {
+   "title": "9VAC20-81-40 Prohibitions (Virginia Solid Waste Management Regulations)",
+   "url": "https://law.lis.virginia.gov/admincode/title9/agency20/chapter81/section40/",
+   "date": "undated web page"
+  },
+  "va_deq_recycling": {
+   "title": "Virginia DEQ recycling page (blocked, 403, not read)",
+   "url": "https://www.deq.virginia.gov/permits-regulations/permits/waste/solid-waste/recycling",
+   "date": "not read"
+  }
+ },
+ "facilities": {
+  "mrswa_transfer_station": {
+   "name": "MRSWA Transfer Station and Scale House",
+   "address": "555 Authority Drive, Christiansburg, VA 24073",
+   "where": "Montgomery Regional Solid Waste Authority. Go across the scale house.",
+   "phone": "(540) 381-2820",
+   "sources": [
+    "va_mrswa_solidwaste",
+    "va_mrswa_guide",
+    "va_mrswa_home"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:00",
+      "12:30"
+     ]
+    ]
+   },
+   "event_dates": {},
+   "schedule_notes": [
+    "Transfer station: Mon-Fri 8 a.m. to 4 p.m., Sat 8 a.m. to 12:30 p.m.",
+    "Tires: Wednesdays only, 8 a.m. to noon.",
+    "Metal buyback is Mon-Fri 8 a.m. to 4 p.m. (foil, aluminum trays, cat food cans)."
+   ],
+   "closures": [
+    "2026-12-25"
+   ],
+   "closures_checked": false,
+   "eligibility_known": false,
+   "eligibility": [
+    "The pages do not say who may use the transfer station, but its household rate is for the authority's member localities and the county page points Montgomery County, Blacksburg and Christiansburg residents to it. The household hazardous waste event is for Montgomery County residents only."
+   ],
+   "prep": [
+    "Fees apply: household trash $76 per ton ($3.80 minimum); clean brush and wood $67 per ton; leaves $76 per ton.",
+    "Bring used oil in a closed container.",
+    "Tarp or secure your load or pay a $10 fee."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "verify",
+   "facility": null,
+   "why": "MRSWA's guide says electronics are taken only at its twice-yearly household hazardous waste event for county residents. No event date is posted now, so call (540) 381-2820. Virginia law lets a locality ban CRTs from disposal only if it runs a CRT recycling program, and we found no state trash ban on other electronics.",
+   "sources": [
+    "va_mrswa_guide",
+    "va_9vac20_81_40"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "MRSWA says no plastic bags in recycling and to return them to the retailer. OneTrip cannot pick a store for you.",
+   "sources": [
+    "va_mrswa_singlestream"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "MRSWA says no clothing in recycling and to use donation programs. Neither MRSWA nor the county lists a textile drop-off.",
+   "sources": [
+    "va_mrswa_singlestream",
+    "va_mc_recycling"
+   ]
+  },
+  "yard_waste": {
+   "route": "facility",
+   "facility": "mrswa_transfer_station",
+   "why": "MRSWA takes clean brush and wood (no nails) at $67 per ton and leaves at $76 per ton at the scale house. The county's drop-off sites do not take yard waste.",
+   "sources": [
+    "va_mrswa_solidwaste",
+    "va_mrswa_guide",
+    "va_mc_recycling"
+   ]
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "MRSWA takes household chemicals, paint, bulbs, electronics and batteries only at its household hazardous waste events, twice a year, for Montgomery County residents. No 2027 dates are posted yet, so call (540) 381-2820.",
+   "sources": [
+    "va_mrswa_guide"
+   ]
+  },
+  "paint_latex": {
+   "route": "home",
+   "facility": null,
+   "why": "MRSWA says the preferred way is to dry latex paint with cat litter, mulch or sand, then put it in your regular garbage. Empty paint cans may be recycled.",
+   "sources": [
+    "va_mrswa_guide"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "verify",
+   "facility": null,
+   "why": "MRSWA's guide only lists batteries for its household hazardous waste events and gives no trash rule for alkaline batteries. No 2027 event date is posted, so call (540) 381-2820.",
+   "sources": [
+    "va_mrswa_guide"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "verify",
+   "facility": null,
+   "why": "MRSWA takes household chemicals, paint, bulbs, electronics and batteries only at its household hazardous waste events, twice a year, for Montgomery County residents. No 2027 dates are posted yet, so call (540) 381-2820.",
+   "sources": [
+    "va_mrswa_guide"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "verify",
+   "facility": null,
+   "why": "Virginia rules say a used lead-acid battery may not go in household trash. Take it to a battery retailer or wholesaler or another authorized collection site. MRSWA's guide does not list car batteries.",
+   "sources": [
+    "va_9vac20_81_40",
+    "va_mrswa_guide"
+   ]
+  },
+  "motor_oil": {
+   "route": "facility",
+   "facility": "mrswa_transfer_station",
+   "why": "MRSWA says to bring used motor oil, kerosene, hydraulic oil, lamp oil, diesel fuel and transmission fluid in a closed container to its facility. The page gives no fee for oil.",
+   "sources": [
+    "va_mrswa_guide"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "MRSWA takes household chemicals, paint, bulbs, electronics and batteries only at its household hazardous waste events, twice a year, for Montgomery County residents. No 2027 dates are posted yet, so call (540) 381-2820.",
+   "sources": [
+    "va_mrswa_guide"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "Neither MRSWA nor the county page says whether empty aerosol cans go in recycling. Call (540) 381-2820.",
+   "sources": [
+    "va_mrswa_singlestream",
+    "va_mc_recycling"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "MRSWA takes household chemicals, paint, bulbs, electronics and batteries only at its household hazardous waste events, twice a year, for Montgomery County residents. No 2027 dates are posted yet, so call (540) 381-2820.",
+   "sources": [
+    "va_mrswa_guide"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "MRSWA takes household chemicals, paint, bulbs, electronics and batteries only at its household hazardous waste events, twice a year, for Montgomery County residents. No 2027 dates are posted yet, so call (540) 381-2820.",
+   "sources": [
+    "va_mrswa_guide"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "verify",
+   "facility": null,
+   "why": "MRSWA and the county take flattened cardboard and paper with single-stream recycling at ten county drop-off sites, but the county page gives no hours for them. Blacksburg and Christiansburg residents may have their own curbside service. No bags.",
+   "sources": [
+    "va_mc_recycling",
+    "va_mrswa_singlestream",
+    "va_mrswa_guide"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "No 2027 household hazardous waste dates",
+   "detail": "MRSWA holds a household hazardous waste event twice a year for Montgomery County residents. No dates are posted now.",
+   "source": "va_mrswa_guide"
+  },
+  {
+   "topic": "County drop-off sites",
+   "detail": "Ten consolidated sites take household trash and single-stream recycling (Coal Bank Hollow, Ellett Valley, Elliston Lafayette, McCoy, Merrimac, Plum Creek, Prices Fork, Riner, Rogers, Wayside). The county page gives no hours, so OneTrip does not route to them. County office: 540-382-5793.",
+   "source": "va_mc_recycling"
+  },
+  {
+   "topic": "Holiday closure",
+   "detail": "MRSWA is closed Friday, Dec 25, 2026. The agency does not list other closure dates.",
+   "source": "va_mrswa_home"
+  },
+  {
+   "topic": "Virginia DEQ blocked",
+   "detail": "DEQ pages returned 403, so only state regulations (law.lis.virginia.gov) were read. No statewide paint or e-waste drop-off list was read.",
+   "source": "va_deq_recycling"
+  },
+  {
+   "topic": "Fees",
+   "detail": "The transfer station charges by weight for trash, brush and leaves.",
+   "source": "va_mrswa_solidwaste"
+  },
+  {
+   "topic": "County drop-off site hours unclear",
+   "detail": "The county recycling page lists 'Regular Hours' (Mon-Fri 7 am to 7 pm in summer, 7 am to 6 pm in winter; Sat 8 am to 6 pm; Sun noon to 6 pm) in its contact box, but does not say they are the drop-off sites' hours, so OneTrip does not use them. Call 540-382-5793 to confirm.",
+   "source": "va_mc_recycling"
+  }
+ ],
+ "contact": {
+  "name": "Montgomery Regional Solid Waste Authority",
+  "phone": "(540) 381-2820",
+  "url": "https://mrswa.com/"
+ },
+ "directory": {
+  "title": "Virginia DEQ recycling and solid waste",
+  "url": "https://www.deq.virginia.gov/permits-regulations/permits/waste/solid-waste/recycling",
+  "agency": "Virginia Department of Environmental Quality"
+ },
+ "unverified": "Virginia DEQ pages were blocked (403). Hours of the ten county consolidated sites, MRSWA's next household hazardous waste event dates, who may use the transfer station, and any statewide paint, e-waste or thermostat programs were not confirmed. The New River Resource Authority site did not load.",
+ "layer_only": true
+}

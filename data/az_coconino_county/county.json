@@ -1,0 +1,250 @@
+{
+ "_about": "Coconino County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Coconino County",
+ "state": "AZ",
+ "sources": {
+  "az_coconino_county": {
+   "title": "Coconino County website (solid waste pages)",
+   "url": "https://www.coconino.az.gov/",
+   "date": "blocked: HTTP 403 to automated requests, not read"
+  },
+  "az_flg_hpc": {
+   "title": "City of Flagstaff: Hazardous Products Center",
+   "url": "https://www.flagstaff.az.gov/255/Hazardous-Products-Center",
+   "date": "undated web page (holiday notices for Dec 2026 and Jan 2027 are current; read 2026-12-16)"
+  },
+  "az_flg_where": {
+   "title": "City of Flagstaff: Where to Take Waste (chart)",
+   "url": "https://www.flagstaff.az.gov/1058/Where-to-Take-Waste",
+   "date": "undated web page (read 2026-12-16)"
+  }
+ },
+ "facilities": {
+  "flagstaff_hpc": {
+   "name": "Flagstaff Hazardous Products Center (HPC)",
+   "address": "6770 E. Landfill Rd, Flagstaff, AZ 86004",
+   "where": "At the Cinder Lake Landfill site east of Flagstaff. Free for City of Flagstaff and Coconino County residents.",
+   "phone": "(928) 213-2159",
+   "sources": [
+    "az_flg_hpc",
+    "az_flg_where"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "08:00",
+      "15:30"
+     ]
+    ],
+    "Wed": [
+     [
+      "08:00",
+      "15:30"
+     ]
+    ],
+    "Fri": [
+     [
+      "08:00",
+      "15:30"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Residential drop-off is Monday, Wednesday and Friday. The City page says 8:00 am to 4:00 pm; a county flyer (found in a search, not readable) says 8:00 am to 3:30 pm. OneTrip uses the earlier closing time. Call to confirm.",
+    "Closed Saturdays, Sundays and all City-recognized holidays.",
+    "Closes at 11:00 am on 24 Dec 2026 and reopens Monday 28 Dec 2026. Closed 1 Jan 2027, reopens Monday 4 Jan 2027.",
+    "The City page lists no lunch break and no seasonal change."
+   ],
+   "closures": [
+    "2026-12-25",
+    "2027-01-01"
+   ],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Free for City of Flagstaff and Coconino County residents only.",
+    "Bring an Arizona driver's license or state ID showing your current address. City residents also bring a current City water bill (or two pieces of mail with the city address).",
+    "Limits per household: containers up to 5 gallons, 20 gallons of liquid per day, 200 pounds per month. Bigger amounts need an appointment.",
+    "No drums, totes or tanks."
+   ],
+   "prep": [
+    "Keep products in original containers and do not mix products.",
+    "Label any container that is not the original. Do not use food containers.",
+    "Keep containers upright and secured. Put leaking containers in a bag or larger container.",
+    "Large lithium batteries (EV, e-bike, scooter, hoverboard) are not accepted."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "facility",
+   "facility": "flagstaff_hpc",
+   "why": "The City of Flagstaff chart says computers, TVs, monitors (including CRTs), printers and other electronics are accepted at the Hazardous Products Center. Free for Coconino County residents with Arizona ID.",
+   "sources": [
+    "az_flg_hpc",
+    "az_flg_where"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "The City of Flagstaff says plastic bags and film are not accepted in its curbside bin and should go back to a grocery store. That is a City rule, not a county one. The sources we could read do not say. The Coconino County site refused automated access. Call Flagstaff Solid Waste at (928) 213-2110 or Coconino County Public Works at (928) 679-8300 before you go.",
+   "sources": [
+    "az_coconino_county"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "The sources we could read do not say. The Coconino County site refused automated access. Call Flagstaff Solid Waste at (928) 213-2110 or Coconino County Public Works at (928) 679-8300 before you go.",
+   "sources": [
+    "az_coconino_county"
+   ]
+  },
+  "yard_waste": {
+   "route": "verify",
+   "facility": null,
+   "why": "The City of Flagstaff takes bagged yard debris on bulk pickup and big branches at Cinder Lake Landfill, but this was not confirmed from a readable page and applies to City service only. The sources we could read do not say. The Coconino County site refused automated access. Call Flagstaff Solid Waste at (928) 213-2110 or Coconino County Public Works at (928) 679-8300 before you go.",
+   "sources": [
+    "az_coconino_county"
+   ]
+  },
+  "paint_oil": {
+   "route": "facility",
+   "facility": "flagstaff_hpc",
+   "why": "The City chart says oil-based paint, stains, varnishes, thinners and solvents are accepted at the Hazardous Products Center. Limit 20 gallons per household per day.",
+   "sources": [
+    "az_flg_hpc",
+    "az_flg_where"
+   ]
+  },
+  "paint_latex": {
+   "route": "facility",
+   "facility": "flagstaff_hpc",
+   "why": "The City chart says latex and acrylic paint are accepted at the Hazardous Products Center. Clean latex and acrylic paint cans can be recycled. Limit 20 gallons per day.",
+   "sources": [
+    "az_flg_hpc",
+    "az_flg_where"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "facility",
+   "facility": "flagstaff_hpc",
+   "why": "The City chart says alkaline and all other household batteries are accepted at the Hazardous Products Center.",
+   "sources": [
+    "az_flg_hpc",
+    "az_flg_where"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "facility",
+   "facility": "flagstaff_hpc",
+   "why": "The City chart says rechargeable, lithium, lithium-ion and button batteries are accepted at the Hazardous Products Center. Large lithium batteries (EV, e-bike, scooter, hoverboard) are not.",
+   "sources": [
+    "az_flg_hpc",
+    "az_flg_where"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "facility",
+   "facility": "flagstaff_hpc",
+   "why": "The City chart says car and other lead-acid batteries are accepted at the Hazardous Products Center. Non-EV only.",
+   "sources": [
+    "az_flg_hpc",
+    "az_flg_where"
+   ]
+  },
+  "motor_oil": {
+   "route": "facility",
+   "facility": "flagstaff_hpc",
+   "why": "The City chart says used motor oil, filters, antifreeze and other automotive fluids are accepted at the Hazardous Products Center. Containers up to 5 gallons, 20 gallons of liquid per day. Keep oil in its own closed container.",
+   "sources": [
+    "az_flg_hpc",
+    "az_flg_where"
+   ]
+  },
+  "household_chemicals": {
+   "route": "facility",
+   "facility": "flagstaff_hpc",
+   "why": "The City chart says household cleaners, pesticides, fertilizers, and other household products are accepted at the Hazardous Products Center. Do not mix products.",
+   "sources": [
+    "az_flg_hpc",
+    "az_flg_where"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "facility",
+   "facility": "flagstaff_hpc",
+   "why": "The City chart says full, empty and partly empty aerosol cans, including spray paint, bug spray and cleaners, are accepted at the Hazardous Products Center.",
+   "sources": [
+    "az_flg_hpc",
+    "az_flg_where"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "facility",
+   "facility": "flagstaff_hpc",
+   "why": "The City chart says full, empty and partly empty aerosol cans, including spray paint, bug spray and cleaners, are accepted at the Hazardous Products Center.",
+   "sources": [
+    "az_flg_hpc",
+    "az_flg_where"
+   ]
+  },
+  "aerosol_other": {
+   "route": "facility",
+   "facility": "flagstaff_hpc",
+   "why": "The City chart says full, empty and partly empty aerosol cans, including spray paint, bug spray and cleaners, are accepted at the Hazardous Products Center.",
+   "sources": [
+    "az_flg_hpc",
+    "az_flg_where"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "verify",
+   "facility": null,
+   "why": "The sources we could read do not say. The Coconino County site refused automated access. Call Flagstaff Solid Waste at (928) 213-2110 or Coconino County Public Works at (928) 679-8300 before you go.",
+   "sources": [
+    "az_coconino_county"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "County site blocked",
+   "detail": "coconino.az.gov and azdeq.gov returned 403 to automated requests, so county transfer stations (Williams, Page, Fredonia, Willard Springs) and Arizona state-law rules were not read or confirmed.",
+   "source": "az_coconino_county"
+  },
+  {
+   "topic": "Hours conflict",
+   "detail": "City page says HPC residential hours are 8:00 am to 4:00 pm Mon/Wed/Fri. A county flyer found in search says 3:30 pm. OneTrip uses 3:30 pm.",
+   "source": "az_flg_hpc"
+  },
+  {
+   "topic": "ID required",
+   "detail": "Bring an Arizona driver's license or state ID with your current address. Over-limit amounts need an appointment.",
+   "source": "az_flg_hpc"
+  },
+  {
+   "topic": "Holidays",
+   "detail": "Closes at 11:00 am on 24 Dec 2026, closed through 27 Dec, reopens 28 Dec. Closed 1 Jan 2027. The agency does not list all holiday dates.",
+   "source": "az_flg_hpc"
+  },
+  {
+   "topic": "Medications and sharps",
+   "detail": "The HPC does not take medications or sharps.",
+   "source": "az_flg_where"
+  }
+ ],
+ "contact": {
+  "name": "Flagstaff Hazardous Products Center",
+  "phone": "(928) 213-2159",
+  "url": "https://www.flagstaff.az.gov/255/Hazardous-Products-Center"
+ },
+ "directory": {
+  "title": "Coconino County website (blocked to automated reads; not confirmed)",
+  "url": "https://www.coconino.az.gov/",
+  "agency": "Coconino County"
+ },
+ "unverified": "Coconino County and ADEQ pages (403): county transfer stations and their hours, Arizona state law on electronics, batteries and bulbs, textiles, plastic bags, yard waste, curbside paper rules outside the City of Flagstaff, and the HPC's exact closing time (3:30 vs 4:00 pm). Statewide paint and battery programs not checked.",
+ "layer_only": true
+}

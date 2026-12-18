@@ -1,0 +1,259 @@
+{
+ "_about": "Obion County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Obion County",
+ "state": "TN",
+ "sources": {
+  "tn_obion_recycling": {
+   "title": "Obion County Recycling & Solid Waste (Recycling Center)",
+   "url": "https://www.obioncountytn.gov/recycling_solidwaste.html",
+   "date": "undated web page"
+  },
+  "tn_tdec_hhw": {
+   "title": "TDEC Household Hazardous Waste (HHW) Program",
+   "url": "https://www.tn.gov/environment/program-areas/solid-waste/materials-management/hhw-program.html",
+   "date": "undated web page (lists the 2026 schedule only)"
+  },
+  "tn_tdec_hhw_2026": {
+   "title": "TDEC 2026 Household Hazardous Waste Schedule (PDF)",
+   "url": "https://www.tn.gov/content/dam/tn/environment/solid-waste/documents/materials-management/remediated/mm-hhw-collections/2026-hhw-events.pdf",
+   "date": "2026"
+  },
+  "tn_tdec_solid_waste": {
+   "title": "TDEC Solid Waste (Waste Management Branch)",
+   "url": "https://www.tn.gov/environment/program-areas/solid-waste.html",
+   "date": "undated web page"
+  },
+  "tn_obion_glass_guide": {
+   "title": "Obion County Recycling: What Can I Recycle? (glass brochure PDF)",
+   "url": "https://www.obioncountytn.gov/pdfs/recycle_glass_brochure.pdf",
+   "date": "undated PDF"
+  }
+ },
+ "facilities": {
+  "obion_recycling_center": {
+   "name": "Obion County Recycling Center and convenience center",
+   "address": "1003B Mt. Zion Rd, Union City, TN 38261",
+   "where": "Behind Tennessee Tractor, across the road from the Obion County Health Department.",
+   "phone": "(731) 885-8109",
+   "sources": [
+    "tn_obion_recycling",
+    "tn_obion_glass_guide"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "07:00",
+      "17:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "07:00",
+      "17:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "07:00",
+      "17:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "07:00",
+      "17:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Monday through Thursday, 7:00 a.m. to 5:00 p.m. (county page and brochure agree). Closed Fridays. The page does not mention Saturday or Sunday.",
+    "The county page lists only this one site and says nothing about other convenience centers.",
+    "The page shows a second phone, (731) 507-0999.",
+    "No holiday closure dates are posted. Call before a holiday week."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": false,
+   "eligibility": [
+    "The page does not say who may use the center or whether proof of residency is needed."
+   ],
+   "prep": [
+    "Rinse cans, bottles and jars.",
+    "Motor oil: up to 5 gallons per day per person. Keep it apart from brake fluid, antifreeze and water, and keep the container closed.",
+    "Free: cardboard, paper, newspaper, magazines, aluminum cans, steel cans, glass bottles and jars, #1 and #2 plastics, used oil filters, used electronics. The page says clear glass. The brochure says all colors of food and beverage glass.",
+    "Fees (amounts not posted): TVs and computer monitors, fluorescent bulbs, waste tires. Paper shredding is free up to 25 lbs.",
+    "Not accepted: paint, appliances, wood, Styrofoam, plastic wrap, wax paper, garbage."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "facility",
+   "facility": "obion_recycling_center",
+   "why": "The county page says used electronics (e-scrap) are taken free. TVs and computer monitors carry a fee, and the amount is not posted. The page lists no residency rule.",
+   "sources": [
+    "tn_obion_recycling"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county page takes only #1 and #2 plastics and says no plastic wrap. It does not list bags. Call (731) 885-8109 before you go.",
+   "sources": [
+    "tn_obion_recycling"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "The Obion County recycling page does not list this item, so we can't say where to take it. Call the Solid Waste office at (731) 885-8109 before you go.",
+   "sources": [
+    "tn_obion_recycling"
+   ]
+  },
+  "yard_waste": {
+   "route": "verify",
+   "facility": null,
+   "why": "The Obion County recycling page does not list this item, so we can't say where to take it. Call the Solid Waste office at (731) 885-8109 before you go.",
+   "sources": [
+    "tn_obion_recycling"
+   ]
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county page says paint is not accepted. TDEC says paint is not taken at its household hazardous waste events. Call (731) 885-8109 to ask what to do.",
+   "sources": [
+    "tn_obion_recycling",
+    "tn_tdec_hhw"
+   ]
+  },
+  "paint_latex": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county page says paint is not accepted. TDEC says paint is not taken at its household hazardous waste events. We could not read the state paint guidance, so call (731) 885-8109 before you throw it away.",
+   "sources": [
+    "tn_obion_recycling",
+    "tn_tdec_hhw"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "home",
+   "facility": null,
+   "why": "TDEC says alkaline batteries may go in the regular trash. They are not taken at household hazardous waste events.",
+   "sources": [
+    "tn_tdec_hhw"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "verify",
+   "facility": null,
+   "why": "The Obion County recycling page does not list this item, so we can't say where to take it. Call the Solid Waste office at (731) 885-8109 before you go.",
+   "sources": [
+    "tn_obion_recycling"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "verify",
+   "facility": null,
+   "why": "The Obion County recycling page does not list this item, so we can't say where to take it. Call the Solid Waste office at (731) 885-8109 before you go.",
+   "sources": [
+    "tn_obion_recycling"
+   ]
+  },
+  "motor_oil": {
+   "route": "facility",
+   "facility": "obion_recycling_center",
+   "why": "The county page says clean motor oil is taken free, up to 5 gallons per day per person. Keep it apart from brake fluid, antifreeze and water, and keep the container closed. Used oil filters are also free.",
+   "sources": [
+    "tn_obion_recycling"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county page lists no household chemical drop-off. TDEC runs spring and fall mobile collections for households. The 2026 schedule has no Obion County event. The 2027 schedule is not posted yet. Call (731) 885-8109 or TDEC at (888) 891-8332.",
+   "sources": [
+    "tn_obion_recycling",
+    "tn_tdec_hhw",
+    "tn_tdec_hhw_2026"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "Neither the county page nor TDEC says what to do with empty aerosol cans (TDEC does not take empty containers at its events). Call (731) 885-8109 before you go.",
+   "sources": [
+    "tn_obion_recycling",
+    "tn_tdec_hhw"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "TDEC mobile collections take aerosols, but the 2026 schedule has no Obion County event and 2027 dates are not posted. The county page says paint is not accepted. Call (731) 885-8109.",
+   "sources": [
+    "tn_obion_recycling",
+    "tn_tdec_hhw",
+    "tn_tdec_hhw_2026"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "TDEC mobile collections take aerosols, but the 2026 schedule has no Obion County event and 2027 dates are not posted. The county page does not list them. Call (731) 885-8109.",
+   "sources": [
+    "tn_obion_recycling",
+    "tn_tdec_hhw",
+    "tn_tdec_hhw_2026"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "facility",
+   "facility": "obion_recycling_center",
+   "why": "The county page says cardboard, paper, mail, newspaper and magazines are taken free at the Recycling Center. It does not describe curbside pickup. The page does not say who may use the center.",
+   "sources": [
+    "tn_obion_recycling"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "No 2027 event dates",
+   "detail": "TDEC's 2026 household hazardous waste schedule has no Obion County event. The page says the 2027 schedule is posted in January or February. A county must request an event by December 1 of the year before.",
+   "source": "tn_tdec_hhw"
+  },
+  {
+   "topic": "Only one site found",
+   "detail": "The county page lists one center. Obion County may have others that this page does not list.",
+   "source": "tn_obion_recycling"
+  },
+  {
+   "topic": "Fees",
+   "detail": "Fees for TVs, monitors, fluorescent bulbs and tires are not posted. Call before you go.",
+   "source": "tn_obion_recycling"
+  },
+  {
+   "topic": "Residency rule not posted",
+   "detail": "The county page does not say whether proof of Obion County residency is needed.",
+   "source": "tn_obion_recycling"
+  },
+  {
+   "topic": "State pages partly blocked",
+   "detail": "TDEC's BOPAE page, temporary HHW containers page and paint guidance PDF returned 403, so state paint, rechargeable battery and e-waste rules were not read.",
+   "source": "tn_tdec_hhw"
+  }
+ ],
+ "contact": {
+  "name": "Obion County Recycling & Solid Waste",
+  "phone": "(731) 885-8109",
+  "url": "https://www.obioncountytn.gov/recycling_solidwaste.html"
+ },
+ "directory": {
+  "title": "TDEC Solid Waste (Waste Management Branch)",
+  "url": "https://www.tn.gov/environment/program-areas/solid-waste.html",
+  "agency": "Tennessee Department of Environment and Conservation"
+ },
+ "unverified": "Only the county's one recycling page and glass brochure were read, and neither is dated. TDEC BOPAE, temporary HHW container and paint guidance pages returned 403. The county page's convenience-center list, eligibility, holiday closures and fee amounts are unknown. The 2027 HHW schedule is not posted.",
+ "layer_only": true
+}

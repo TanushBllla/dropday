@@ -1,0 +1,440 @@
+{
+  "region": "District 2 area, Overton County, TN",
+  "town": {
+    "name": "District 2 area",
+    "county": "Overton County, TN",
+    "geoid": "4713390324",
+    "area": true
+  },
+  "fallback_contact": "Check https://overtoncountytn.gov/departments/recycling-waste-department/, call Overton County Recycling & Waste Department (Director Gary Smith) at (931) 823-8665.",
+  "sources": {
+    "tn_overton_recycling_waste": {
+      "title": "Recycling & Waste Department - Overton County, Tennessee",
+      "url": "https://overtoncountytn.gov/departments/recycling-waste-department/",
+      "last_checked": "2026-12-15"
+    },
+    "tn_tdec_sw": {
+      "title": "TDEC Solid Waste Management (URL returned 404 on 2026-12-16, 403 earlier; not read, not relied on)",
+      "url": "https://www.tn.gov/environment/program-areas/sw-solid-waste.html",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "State site blocked",
+      "detail": "tn.gov (TDEC) returned 403 to every request, so state law, household hazardous waste events and the statewide e-waste and battery policies were not read. Items with no county answer are marked verify.",
+      "source": "tn_tdec_sw"
+    },
+    {
+      "topic": "County page undated",
+      "detail": "The county page carries no date and says the website is under construction. Its metadata shows a 2024 edit. Hours may have changed.",
+      "source": "tn_overton_recycling_waste"
+    },
+    {
+      "topic": "Hanging Limb hours conflict",
+      "detail": "The page lists Tuesday, Thursday, Friday and Saturday hours but also says closed Thursday and Friday. Call (931) 446-3495.",
+      "source": "tn_overton_recycling_waste"
+    },
+    {
+      "topic": "No hazardous waste event found",
+      "detail": "No household hazardous waste event for Overton County in 2027 was found in the sources read.",
+      "source": "tn_overton_recycling_waste"
+    },
+    {
+      "topic": "Holidays",
+      "detail": "The county does not list holiday closures.",
+      "source": "tn_overton_recycling_waste"
+    },
+    {
+      "topic": "Directory link",
+      "detail": "The TDEC solid waste link could not be confirmed (404), so the county page is the directory.",
+      "source": "tn_overton_recycling_waste"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Overton County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "tn_overton_recycling_waste"
+    }
+  ],
+  "facilities": {
+    "livingston": {
+      "name": "Livingston Recycling and Convenience Center",
+      "address": "245 Industrial Park Dr., Livingston, TN 38570",
+      "where": "245 Industrial Park Dr., Livingston, TN 38570",
+      "regular_hours": {
+        "Mon": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "Tue": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "Wed": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "Thu": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "Fri": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "Sat": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ]
+      },
+      "phone": "(931) 823-8665",
+      "sources": [
+        "tn_overton_recycling_waste"
+      ],
+      "schedule_notes": [
+        "Scales close at 3:30 p.m. Monday to Friday and at 1:00 p.m. Saturday.",
+        "Holiday closures are not listed on the county page. Call before you go on or near a holiday.",
+        "Largest center. Takes household trash, cardboard, scrap metal, aluminum, newspaper, plastic 1 and 2, brown and clear glass bottles, car batteries, electronics, paints and used motor oil.",
+        "Tires cost $1.00 (car) or $2.00 (truck). Construction and demolition debris is $100.00 per ton."
+      ],
+      "closures": [],
+      "closures_checked": false,
+      "eligibility_known": false,
+      "eligibility": [
+        "The county page does not say who may use the center or if there are limits."
+      ],
+      "prep": [
+        "The county page says only 'paints'. It does not say which kinds, so call before bringing paint."
+      ]
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "facility",
+        "facility": "livingston",
+        "why": "The county page says the Livingston center receives electronics. It does not say which kinds or if there is a fee, so call (931) 823-8665 about TVs.",
+        "sources": [
+          "tn_overton_recycling_waste"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "facility",
+        "facility": "livingston",
+        "why": "The county page says the Livingston center receives electronics. It does not say which kinds or if there is a fee, so call (931) 823-8665 about TVs.",
+        "sources": [
+          "tn_overton_recycling_waste"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The county page lists only plastic 1 and 2 at its centers. It does not mention plastic bags. Call (931) 823-8665. Call Overton County Recycling & Waste Department (Director Gary Smith) at (931) 823-8665.",
+        "sources": [
+          "tn_overton_recycling_waste"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "facility",
+          "facility": "livingston",
+          "why": "The county page says the Livingston center receives 'paints' but does not say which kinds. Call (931) 823-8665 to confirm oil-based paint is taken.",
+          "sources": [
+            "tn_overton_recycling_waste"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "facility",
+          "facility": "livingston",
+          "why": "The county page says the Livingston center receives 'paints' but does not say which kinds. Call (931) 823-8665 to confirm latex paint is taken.",
+          "sources": [
+            "tn_overton_recycling_waste"
+          ]
+        },
+        "Not sure": {
+          "type": "facility",
+          "facility": "livingston",
+          "why": "The county page says the Livingston center receives 'paints' but does not say which kinds. Call (931) 823-8665 to confirm oil-based paint is taken.",
+          "sources": [
+            "tn_overton_recycling_waste"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "The Overton County page does not list this item at its centers. Call the Livingston center at (931) 823-8665 before you go. Call Overton County Recycling & Waste Department (Director Gary Smith) at (931) 823-8665.",
+          "sources": [
+            "tn_overton_recycling_waste"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "The Overton County page does not list this item at its centers. Call the Livingston center at (931) 823-8665 before you go. Call Overton County Recycling & Waste Department (Director Gary Smith) at (931) 823-8665.",
+          "sources": [
+            "tn_overton_recycling_waste"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "facility",
+          "facility": "livingston",
+          "why": "The county page says the Livingston center receives car batteries.",
+          "sources": [
+            "tn_overton_recycling_waste"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. The Overton County page does not list this item at its centers. Call the Livingston center at (931) 823-8665 before you go. The county page says the Livingston center receives car batteries. Call Overton County Recycling & Waste Department (Director Gary Smith) at (931) 823-8665.",
+          "sources": [
+            "tn_overton_recycling_waste"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "facility",
+        "facility": "livingston",
+        "why": "The county page says Livingston takes used motor oil Monday to Saturday. Other centers that take used oil on set days: Allons, Anderson, Hanging Limb, Hardy's Chapel, Hilham, Independence and Rickman.",
+        "sources": [
+          "tn_overton_recycling_waste"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "The county page does not list household chemicals. The state household hazardous waste page could not be read (blocked). Call the county at (931) 823-8665. Call Overton County Recycling & Waste Department (Director Gary Smith) at (931) 823-8665.",
+        "sources": [
+          "tn_overton_recycling_waste"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The Overton County page does not list this item at its centers. Call the Livingston center at (931) 823-8665 before you go. Call Overton County Recycling & Waste Department (Director Gary Smith) at (931) 823-8665.",
+        "sources": [
+          "tn_overton_recycling_waste"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "The county page does not list yard waste. Call (931) 823-8665 to ask. Call Overton County Recycling & Waste Department (Director Gary Smith) at (931) 823-8665.",
+        "sources": [
+          "tn_overton_recycling_waste"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "tn_overton_recycling_waste"
+        ],
+        "why": "OneTrip couldn't confirm District 2 area's curbside pickup for paper and cardboard. Call Overton County Recycling & Waste Department (Director Gary Smith) at (931) 823-8665."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The Overton County page does not list this item at its centers. Call the Livingston center at (931) 823-8665 before you go. Call Overton County Recycling & Waste Department (Director Gary Smith) at (931) 823-8665.",
+          "sources": [
+            "tn_overton_recycling_waste"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "The Overton County page does not list this item at its centers. Call the Livingston center at (931) 823-8665 before you go. Call Overton County Recycling & Waste Department (Director Gary Smith) at (931) 823-8665.",
+          "sources": [
+            "tn_overton_recycling_waste"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "The Overton County page does not list this item at its centers. Call the Livingston center at (931) 823-8665 before you go. Call Overton County Recycling & Waste Department (Director Gary Smith) at (931) 823-8665.",
+          "sources": [
+            "tn_overton_recycling_waste"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. The Overton County page does not list this item at its centers. Call the Livingston center at (931) 823-8665 before you go. Call Overton County Recycling & Waste Department (Director Gary Smith) at (931) 823-8665.",
+          "sources": [
+            "tn_overton_recycling_waste"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find District 2 area's policy for bottles and cans, so it won't guess. Call Overton County Recycling & Waste Department (Director Gary Smith) at (931) 823-8665.",
+        "sources": [
+          "tn_overton_recycling_waste"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 2 area's policy for fluorescent tubes, so it won't guess. Call Overton County Recycling & Waste Department (Director Gary Smith) at (931) 823-8665.",
+          "sources": [
+            "tn_overton_recycling_waste"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 2 area's policy for CFLs, so it won't guess. Call Overton County Recycling & Waste Department (Director Gary Smith) at (931) 823-8665.",
+          "sources": [
+            "tn_overton_recycling_waste"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 2 area's policy for LED and older-style bulbs, so it won't guess. Call Overton County Recycling & Waste Department (Director Gary Smith) at (931) 823-8665.",
+          "sources": [
+            "tn_overton_recycling_waste"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Overton County Recycling & Waste Department (Director Gary Smith) at (931) 823-8665.",
+          "sources": [
+            "tn_overton_recycling_waste"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find District 2 area's policy for car tires, so it won't guess. Call Overton County Recycling & Waste Department (Director Gary Smith) at (931) 823-8665.",
+        "sources": [
+          "tn_overton_recycling_waste"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 2 area's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Overton County Recycling & Waste Department (Director Gary Smith) at (931) 823-8665.",
+          "sources": [
+            "tn_overton_recycling_waste"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 2 area's policy for large appliances, so it won't guess. Call Overton County Recycling & Waste Department (Director Gary Smith) at (931) 823-8665.",
+          "sources": [
+            "tn_overton_recycling_waste"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 2 area's policy for scrap metal, so it won't guess. Call Overton County Recycling & Waste Department (Director Gary Smith) at (931) 823-8665.",
+          "sources": [
+            "tn_overton_recycling_waste"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Overton County Recycling & Waste Department (Director Gary Smith) at (931) 823-8665.",
+          "sources": [
+            "tn_overton_recycling_waste"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 2 area's policy for propane tanks, so it won't guess. Call Overton County Recycling & Waste Department (Director Gary Smith) at (931) 823-8665.",
+          "sources": [
+            "tn_overton_recycling_waste"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where District 2 area sends these, so it won't guess. Never put one in the trash or recycling. Call Overton County Recycling & Waste Department (Director Gary Smith) at (931) 823-8665.",
+          "sources": [
+            "tn_overton_recycling_waste"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Overton County Recycling & Waste Department (Director Gary Smith) at (931) 823-8665.",
+          "sources": [
+            "tn_overton_recycling_waste"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "tn_overton_recycling_waste"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

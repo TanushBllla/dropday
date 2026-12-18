@@ -1,0 +1,280 @@
+{
+ "_about": "Madison County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Madison County",
+ "state": "KY",
+ "sources": {
+  "ky_madison_roads": {
+   "title": "Madison County Fiscal Court: Roads and Solid Waste",
+   "url": "https://madisoncountyky.gov/roads/",
+   "date": "2026-09-17"
+  },
+  "ky_madison_roads_contact": {
+   "title": "Madison County Road / Solid Waste contact information (hours 8:00-4:30)",
+   "url": "https://madisoncountyky.gov/roads/road-contact-information/",
+   "date": "2026-09-16"
+  },
+  "ky_madison_toxaway": {
+   "title": "Madison County Tox Away Day 2025",
+   "url": "https://madisoncountyky.gov/tox-away-day-2025/",
+   "date": "2025 (event page, undated; says see you next October for 2026)"
+  },
+  "ky_eec_escrap_laws": {
+   "title": "Kentucky EEC: E-scrap laws",
+   "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Pages/e-scrap-laws.aspx",
+   "date": "undated web page"
+  },
+  "ky_eec_electronics": {
+   "title": "Kentucky EEC: Electronics recycling",
+   "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Pages/electronics-recycling.aspx",
+   "date": "undated web page"
+  },
+  "ky_eec_recycling": {
+   "title": "Kentucky EEC: Recycling and Local Assistance Branch, recycling page",
+   "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Pages/default.aspx",
+   "date": "undated web page (lists 2026-2027 grants)"
+  },
+  "ky_eec_coordinators": {
+   "title": "Kentucky EEC: Solid Waste Coordinators list (PDF)",
+   "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Documents/Solid%20Waste%20Coordinators.pdf",
+   "date": "Updated 12-11-26 (as printed)"
+  },
+  "ky_eec_oil": {
+   "title": "Kentucky DEP fact sheet: Disposal of antifreeze and used oil (PDF)",
+   "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Documents/Disposal%20of%20antifreeze%20and%20used%20oil.pdf",
+   "date": "January 2017"
+  }
+ },
+ "facilities": {
+  "ky_madison_road_dept": {
+   "name": "Madison County Road Department / Solid Waste (large item, e-waste and scrap metal drop-off)",
+   "address": "325 N Madison Ave, Richmond, KY 40475",
+   "where": "Madison County Road Department yard. Check in with the Road Department before you unload.",
+   "phone": "(859) 624-4739",
+   "sources": [
+    "ky_madison_roads",
+    "ky_madison_roads_contact"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "E-waste and scrap metal drop-off is Monday to Friday, 8:00 AM to 4:00 PM. The office is open until 4:30 PM.",
+    "The page does not list holiday closures."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Only for Madison County residents who live outside the city limits of Richmond and Berea. Residents inside Richmond or Berea must contact their city.",
+    "Check your address on the county GIS portal: https://madisoncountyky.gov/information-technology/technology-gis/",
+    "Not available to commercial businesses or landlords."
+   ],
+   "prep": [
+    "Check in with the Road Department before unloading.",
+    "Does not accept paint, oil, batteries, chemicals, pesticides, household hazardous waste, household trash or landscaping debris."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "facility",
+   "facility": "ky_madison_road_dept",
+   "why": "The county takes electronics and e-waste Monday to Friday, 8 AM to 4 PM. Check in at the Road Department office first. It is only for residents outside Richmond and Berea city limits, and not for businesses or landlords. Kentucky does not ban household electronics from the trash, so recycling is a choice. If you live in Richmond or Berea, call your city.",
+   "sources": [
+    "ky_madison_roads",
+    "ky_eec_escrap_laws"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county and state pages we read do not say where to take plastic bags. Call the county road department at (859) 624-4739.",
+   "sources": [
+    "ky_madison_roads"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county and state pages we read do not list a textile drop-off. Call the county road department at (859) 624-4739.",
+   "sources": [
+    "ky_madison_roads"
+   ]
+  },
+  "yard_waste": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county says tree limbs, brush and landscaping debris are not picked up or accepted at its large item drop-off. The pages we read give no other yard waste option, so call (859) 624-4739.",
+   "sources": [
+    "ky_madison_roads"
+   ]
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county drop-off does not accept paint. The county holds a free household hazardous waste event, Tox Away Day, on the first Saturday of October, but no 2027 details are posted. Call (859) 624-4739.",
+   "sources": [
+    "ky_madison_roads",
+    "ky_madison_toxaway"
+   ]
+  },
+  "paint_latex": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county drop-off does not accept paint. The pages we read do not say how to dispose of latex paint. Tox Away Day, a free event on the first Saturday of October, takes paints, but no 2027 details are posted. Call (859) 624-4739.",
+   "sources": [
+    "ky_madison_roads",
+    "ky_madison_toxaway"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county drop-off does not accept batteries. The pages we read do not say whether alkaline batteries may go in the trash. Tox Away Day takes batteries once a year, but no 2027 details are posted.",
+   "sources": [
+    "ky_madison_roads",
+    "ky_madison_toxaway"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county drop-off does not accept batteries. Tox Away Day takes batteries once a year, but no 2027 details are posted. Call (859) 624-4739.",
+   "sources": [
+    "ky_madison_roads",
+    "ky_madison_toxaway"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county drop-off does not accept batteries, and the pages we read do not mention car batteries. Call (859) 624-4739.",
+   "sources": [
+    "ky_madison_roads"
+   ]
+  },
+  "motor_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county drop-off does not accept oil. Kentucky says it is illegal to dump used oil and not to put it in the garbage. It says to take it to a collection center, such as a service station that takes used oil. Call (859) 624-4739 to ask about local options.",
+   "sources": [
+    "ky_madison_roads",
+    "ky_eec_oil"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county runs a free household hazardous waste event, Tox Away Day, on the first Saturday of October. It takes batteries, paints, chemicals and similar items. No 2027 date is posted, and the page does not say whether Richmond and Berea residents may attend. The road department yard does not take chemicals.",
+   "sources": [
+    "ky_madison_toxaway",
+    "ky_madison_roads"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "The pages we read do not say how to dispose of empty aerosol cans. Call (859) 624-4739.",
+   "sources": [
+    "ky_madison_roads"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "The pages we read do not cover spray paint cans. Tox Away Day takes paints and chemicals once a year, but no 2027 details are posted.",
+   "sources": [
+    "ky_madison_toxaway"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "The pages we read do not cover aerosol cans that are not empty. Tox Away Day takes chemicals once a year, but no 2027 details are posted.",
+   "sources": [
+    "ky_madison_toxaway"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "verify",
+   "facility": null,
+   "why": "The pages we read do not say anything about paper or cardboard recycling. Residents choose their own garbage hauler, so ask your hauler or call (859) 624-4739.",
+   "sources": [
+    "ky_madison_roads"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "Eligibility",
+   "detail": "County services are only for residents outside Richmond and Berea city limits. Those residents must contact their city.",
+   "source": "ky_madison_roads"
+  },
+  {
+   "topic": "Household hazardous waste",
+   "detail": "Tox Away Day is a free event held on the first Saturday of October each year. The county page gives no exact time or location, and no 2027 date is posted yet.",
+   "source": "ky_madison_toxaway"
+  },
+  {
+   "topic": "Garbage service",
+   "detail": "There is no county pickup. Residents choose any approved private hauler (examples listed on the county page: Republic Services, Rumpke, Danny Hunt).",
+   "source": "ky_madison_roads"
+  },
+  {
+   "topic": "Large items",
+   "detail": "Large item drop-off and curbside pickup exist for mattresses, couches and appliances, for residents outside Richmond and Berea.",
+   "source": "ky_madison_roads"
+  },
+  {
+   "topic": "Not researched",
+   "detail": "Madison County convenience centers, a landfill drop-off, the Richmond and Berea city programs, and Kentucky stewardship programs for paint and batteries were not found in this pass.",
+   "source": "ky_madison_roads"
+  },
+  {
+   "topic": "Not for businesses",
+   "detail": "E-waste, large item and dumpster services are not available to commercial businesses or landlords.",
+   "source": "ky_madison_roads"
+  }
+ ],
+ "contact": {
+  "name": "Madison County Road Department / Solid Waste (county solid waste coordinator: Scott Shepherd)",
+  "phone": "(859) 624-4739",
+  "url": "https://madisoncountyky.gov/roads/"
+ },
+ "directory": {
+  "title": "Kentucky EEC Recycling and Local Assistance: recycling page and county solid waste coordinator list",
+  "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Pages/default.aspx",
+  "agency": "Kentucky Energy and Environment Cabinet"
+ },
+ "unverified": "Web search was unavailable. Not found or not read: convenience centers or transfer stations, any Madison County recycling center, Tox Away Day time, place, who may attend and 2027 date, statewide paint, battery and thermostat programs, and Richmond and Berea city programs. Holiday closures for the Road Department are not posted.",
+ "layer_only": true
+}

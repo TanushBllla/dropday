@@ -1,0 +1,448 @@
+{
+  "region": "Otto township, McKean County, PA",
+  "town": {
+    "name": "Otto township",
+    "county": "McKean County, PA",
+    "geoid": "4208357312",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.pa.gov/agencies/dep/residents/recycling-and-disposal, call PA DEP Recycling Hotline at 1-800-346-4242.",
+  "sources": {
+    "pa_mckean_cd_recycling": {
+      "title": "McKean County Conservation District: Recycling Programs",
+      "url": "https://www.mckeanconservation.com/recycling-programs.html",
+      "last_checked": "2026-12-15"
+    },
+    "pa_mckean_cd_signs": {
+      "title": "Smethport Recycling Center Rules (accepted and not accepted items)",
+      "url": "https://www.mckeanconservation.com/uploads/6/7/8/8/67888663/smethport_recycling_signs.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "pa_mckean_event_booking": {
+      "title": "Drive-Thru Recycling Event with McKean County (Noble Environmental booking page)",
+      "url": "https://app.acuityscheduling.com/schedule/37b28fb9/appointment/32595194/calendar/6754476?calendarIds=6754476",
+      "last_checked": "2026-12-15"
+    },
+    "pa_mckean_planning": {
+      "title": "McKean County Planning Commission",
+      "url": "https://www.mckeancountypa.gov/departments/planning_commission/index.php",
+      "last_checked": "2026-12-15"
+    },
+    "pa_mckean_plan2015": {
+      "title": "McKean County Municipal Waste Management Plan Update 2015 (on DEP site)",
+      "url": "https://files.dep.state.pa.us/Waste/Recycling/RecyclingPortalFiles/County_Plans/McKean_2015.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "pa_dep_cdra_sites": {
+      "title": "2026 CDRA Collection Sites (PA DEP)",
+      "url": "https://files.dep.state.pa.us/Waste/Recycling/RecyclingPortalFiles/Electronics/2026_Collection_Sites.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "pa_dep_electronics": {
+      "title": "PA DEP: Electronics recycling",
+      "url": "https://www.pa.gov/agencies/dep/residents/recycling-and-disposal/electronics",
+      "last_checked": "2026-12-15"
+    },
+    "pa_dep_hhw": {
+      "title": "PA DEP: Household hazardous waste",
+      "url": "https://www.pa.gov/agencies/dep/residents/recycling-and-disposal/household-hazardous-waste",
+      "last_checked": "2026-12-15"
+    },
+    "pa_dep_hhw_events": {
+      "title": "PA DEP: HHW collection programs (McKean County not listed)",
+      "url": "https://www.pa.gov/agencies/dep/programs-and-services/waste-programs/solid-waste-programs/hazardous-waste-program/household/hhw-collection-programs",
+      "last_checked": "2026-12-15"
+    },
+    "pa_dep_motor_oil": {
+      "title": "PA DEP: Motor oil",
+      "url": "https://www.pa.gov/agencies/dep/residents/recycling-and-disposal/motor-oil",
+      "last_checked": "2026-12-15"
+    },
+    "pa_dep_battery": {
+      "title": "PA DEP: Household battery recycling",
+      "url": "https://www.pa.gov/agencies/dep/programs-and-services/waste-programs/recycling-in-pennsylvania/public-recycling-resources/household-battery-recycling",
+      "last_checked": "2026-12-15"
+    },
+    "pa_dep_composting": {
+      "title": "PA DEP: Composting",
+      "url": "https://www.pa.gov/agencies/dep/residents/recycling-and-disposal/composting",
+      "last_checked": "2026-12-15"
+    },
+    "pa_dep_coordinators": {
+      "title": "PA DEP: County recycling coordinators",
+      "url": "https://www.pa.gov/agencies/dep/programs-and-services/waste-programs/recycling-in-pennsylvania/public-recycling-resources/county-recycling-coordinators",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "Collection events",
+      "detail": "The county's 2026 drive-thru electronics and hazardous waste events are run by Noble Environmental (booking page lists 212 Airport Road, Lewis Run, PA 16738). Booking is online, fees are by weight, credit card only, and you stay in your vehicle. No 2027 dates are posted; check the Conservation District page again.",
+      "source": "pa_mckean_event_booking"
+    },
+    {
+      "topic": "Event items not accepted",
+      "detail": "Events do not take smoke detectors, fire extinguishers, ammunition, explosives, compressed gas cylinders, tires, large appliances, medical waste, or mercury items.",
+      "source": "pa_mckean_event_booking"
+    },
+    {
+      "topic": "DEP HHW list",
+      "detail": "DEP's HHW collection page does not list McKean County.",
+      "source": "pa_dep_hhw_events"
+    },
+    {
+      "topic": "Dated plan",
+      "detail": "The county waste plan on the DEP site is from 2015. It mentions a private landfill drop-off in Kane and other sites, but those are not official county programs and no hours were confirmed, so they are left out.",
+      "source": "pa_mckean_plan2015"
+    },
+    {
+      "topic": "Closure dates",
+      "detail": "The recycling center is closed on holidays but the page does not list the dates.",
+      "source": "pa_mckean_cd_recycling"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from McKean County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "pa_mckean_cd_recycling"
+    }
+  ],
+  "facilities": {},
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "The county recycling center does not take electronics. The county holds drive-thru electronics and hazardous waste events run by Noble Environmental, with fees by weight (TVs and monitors $0.70 per pound), but no 2027 dates are posted. PA DEP lists Goodwill stores at 10 Foster Brook Blvd, Bradford (814-362-0316) and 86 Fraley St, Kane (814-837-8620) as collection sites. DEP says to call first to ask what they take. Call PA DEP Recycling Hotline at 1-800-346-4242.",
+        "sources": [
+          "pa_mckean_cd_signs",
+          "pa_mckean_event_booking",
+          "pa_dep_cdra_sites",
+          "pa_dep_electronics"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "The county recycling center does not take electronics. The county holds drive-thru electronics and hazardous waste events run by Noble Environmental, with fees by weight (TVs and monitors $0.70 per pound), but no 2027 dates are posted. PA DEP lists Goodwill stores at 10 Foster Brook Blvd, Bradford (814-362-0316) and 86 Fraley St, Kane (814-837-8620) as collection sites. DEP says to call first to ask what they take. Call PA DEP Recycling Hotline at 1-800-346-4242.",
+        "sources": [
+          "pa_mckean_cd_signs",
+          "pa_mckean_event_booking",
+          "pa_dep_cdra_sites",
+          "pa_dep_electronics"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The county recycling center says no plastic bags in its bin. The state pages we read do not say where to take bags. Ask the Planning Commission at 814-887-2754 or your hauler. Call PA DEP Recycling Hotline at 1-800-346-4242.",
+        "sources": [
+          "pa_mckean_cd_recycling",
+          "pa_mckean_cd_signs"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "The county center does not take paint or oils. The county event takes paints, stains and thinners for a fee ($0.85 per pound), but no 2027 dates are posted. DEP lists paint as household hazardous waste and gives a hotline at 800-346-4242. Call PA DEP Recycling Hotline at 1-800-346-4242.",
+          "sources": [
+            "pa_mckean_cd_signs",
+            "pa_mckean_event_booking",
+            "pa_dep_hhw"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "The state page we read says paint is household hazardous waste but gives no steps for dried latex paint. The county center does not take paint. The county event takes waste paint for a fee. Call DEP at 800-346-4242 or the Planning Commission at 814-887-2754. Call PA DEP Recycling Hotline at 1-800-346-4242.",
+          "sources": [
+            "pa_mckean_cd_signs",
+            "pa_mckean_event_booking",
+            "pa_dep_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. The county center does not take paint or oils. The county event takes paints, stains and thinners for a fee ($0.85 per pound), but no 2027 dates are posted. DEP lists paint as household hazardous waste and gives a hotline at 800-346-4242. The state page we read says paint is household hazardous waste but gives no steps for dried latex paint. The county center does not take paint. The county event takes waste paint for a fee. Call DEP at 800-346-4242 or the Planning Commission at 814-887-2754. Call PA DEP Recycling Hotline at 1-800-346-4242.",
+          "sources": [
+            "pa_mckean_cd_signs",
+            "pa_mckean_event_booking",
+            "pa_dep_hhw"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "home",
+          "why": "No trip needed: PA DEP says alkaline batteries are no longer considered hazardous and may go in your normal household trash.",
+          "sources": [
+            "pa_dep_battery"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "The county center does not take batteries. DEP says rechargeable and lithium batteries may go to a household hazardous waste event or retail drop-offs (Batteries Plus, Home Depot, Lowe's, Staples) and to tape the terminals first. A store locator is not a single site, so check with the store. The county event takes batteries for a fee, with no 2027 dates posted. Call PA DEP Recycling Hotline at 1-800-346-4242.",
+          "sources": [
+            "pa_dep_battery",
+            "pa_mckean_cd_signs",
+            "pa_mckean_event_booking"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "The state battery page we read does not mention car batteries. The county center does not take batteries. Call the DEP recycling hotline at 800-346-4242 or the Planning Commission at 814-887-2754. Call PA DEP Recycling Hotline at 1-800-346-4242.",
+          "sources": [
+            "pa_dep_battery",
+            "pa_mckean_cd_signs"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. No trip needed: PA DEP says alkaline batteries are no longer considered hazardous and may go in your normal household trash. The county center does not take batteries. DEP says rechargeable and lithium batteries may go to a household hazardous waste event or retail drop-offs (Batteries Plus, Home Depot, Lowe's, Staples) and to tape the terminals first. A store locator is not a single site, so check with the store. The county event takes batteries for a fee, with no 2027 dates posted. The state battery page we read does not mention car batteries. The county center does not take batteries. Call the DEP recycling hotline at 800-346-4242 or the Planning Commission at 814-887-2754. Call PA DEP Recycling Hotline at 1-800-346-4242.",
+          "sources": [
+            "pa_dep_battery",
+            "pa_mckean_cd_signs",
+            "pa_mckean_event_booking"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "DEP says used motor oil should be recycled, and points to RecycleSearch (recyclesearch.com) and your county recycling coordinator. The county center does not take oil. The county event takes oils and antifreeze for a fee, with no 2027 dates posted. Call ahead to any site. Call PA DEP Recycling Hotline at 1-800-346-4242.",
+        "sources": [
+          "pa_dep_motor_oil",
+          "pa_mckean_cd_signs",
+          "pa_mckean_event_booking"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "The county center does not take hazardous materials. The county drive-thru event takes cleaning products and pesticides for $1.20 per pound, but no 2027 dates are posted. DEP's hotline is 800-346-4242. Call PA DEP Recycling Hotline at 1-800-346-4242.",
+        "sources": [
+          "pa_mckean_cd_signs",
+          "pa_mckean_event_booking",
+          "pa_dep_hhw"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The county and state pages we read do not say where to take textiles. DEP lists Goodwill stores in Bradford and Kane as electronics sites, but no page we read says they take clothing, so call first. Call PA DEP Recycling Hotline at 1-800-346-4242.",
+        "sources": [
+          "pa_dep_cdra_sites"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "The county center does not list yard waste. DEP recommends composting at home. The 2015 county plan names municipal compost sites in Smethport, Bradford and Kane for their own residents, so ask your borough or township. Call PA DEP Recycling Hotline at 1-800-346-4242.",
+        "sources": [
+          "pa_dep_composting",
+          "pa_mckean_plan2015"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "pa_mckean_cd_recycling",
+          "pa_mckean_cd_signs"
+        ],
+        "why": "OneTrip couldn't confirm Otto township's curbside pickup for paper and cardboard. Call PA DEP Recycling Hotline at 1-800-346-4242."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "No county or state page we read says how to handle empty aerosol cans. The county center's accepted list does not include them. Ask the Planning Commission at 814-887-2754. Call PA DEP Recycling Hotline at 1-800-346-4242.",
+          "sources": [
+            "pa_mckean_cd_signs"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "The county center takes no paint or hazardous materials. The county event takes paints and household hazardous waste for a fee, but its posted list does not name spray cans, so confirm before you go. No 2027 dates are posted. Call PA DEP Recycling Hotline at 1-800-346-4242.",
+          "sources": [
+            "pa_mckean_cd_signs",
+            "pa_mckean_event_booking"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "No county or state page we read covers aerosol cans that are not empty. The county center takes no hazardous materials. Call DEP at 800-346-4242 before you go. Call PA DEP Recycling Hotline at 1-800-346-4242.",
+          "sources": [
+            "pa_mckean_cd_signs",
+            "pa_dep_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. The county center takes no paint or hazardous materials. The county event takes paints and household hazardous waste for a fee, but its posted list does not name spray cans, so confirm before you go. No 2027 dates are posted. No county or state page we read covers aerosol cans that are not empty. The county center takes no hazardous materials. Call DEP at 800-346-4242 before you go. Call PA DEP Recycling Hotline at 1-800-346-4242.",
+          "sources": [
+            "pa_mckean_cd_signs",
+            "pa_mckean_event_booking",
+            "pa_dep_hhw"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Otto township's policy for bottles and cans, so it won't guess. Call PA DEP Recycling Hotline at 1-800-346-4242.",
+        "sources": [
+          "pa_dep_coordinators"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Otto township's policy for fluorescent tubes, so it won't guess. Call PA DEP Recycling Hotline at 1-800-346-4242.",
+          "sources": [
+            "pa_dep_coordinators"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Otto township's policy for CFLs, so it won't guess. Call PA DEP Recycling Hotline at 1-800-346-4242.",
+          "sources": [
+            "pa_dep_coordinators"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Otto township's policy for LED and older-style bulbs, so it won't guess. Call PA DEP Recycling Hotline at 1-800-346-4242.",
+          "sources": [
+            "pa_dep_coordinators"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call PA DEP Recycling Hotline at 1-800-346-4242.",
+          "sources": [
+            "pa_dep_coordinators"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Otto township's policy for car tires, so it won't guess. Call PA DEP Recycling Hotline at 1-800-346-4242.",
+        "sources": [
+          "pa_dep_coordinators"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Otto township's policy for fridges, freezers and other cooling appliances, so it won't guess. Call PA DEP Recycling Hotline at 1-800-346-4242.",
+          "sources": [
+            "pa_dep_coordinators"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Otto township's policy for large appliances, so it won't guess. Call PA DEP Recycling Hotline at 1-800-346-4242.",
+          "sources": [
+            "pa_dep_coordinators"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Otto township's policy for scrap metal, so it won't guess. Call PA DEP Recycling Hotline at 1-800-346-4242.",
+          "sources": [
+            "pa_dep_coordinators"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call PA DEP Recycling Hotline at 1-800-346-4242.",
+          "sources": [
+            "pa_dep_coordinators"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Otto township's policy for propane tanks, so it won't guess. Call PA DEP Recycling Hotline at 1-800-346-4242.",
+          "sources": [
+            "pa_dep_coordinators"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Otto township sends these, so it won't guess. Never put one in the trash or recycling. Call PA DEP Recycling Hotline at 1-800-346-4242.",
+          "sources": [
+            "pa_mckean_cd_recycling"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call PA DEP Recycling Hotline at 1-800-346-4242.",
+          "sources": [
+            "pa_dep_coordinators"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "pa_mckean_cd_recycling"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

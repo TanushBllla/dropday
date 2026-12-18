@@ -1,0 +1,98 @@
+{
+ "_about": "Which county sites to plan for each area, so residents aren't all sent to one site when a closer one takes the same item. Proposed by an auditor from the county's own text (data/<folder>/county.json) and challenged by a second reader on 2026-12-16. by_site keys are 'site|item'; '*' means every area; by_area puts that area's closest site first. Applied by scripts/build_county_rules.py.",
+ "by_site": {
+  "sc_fc_site07_lake_city|electronics": {
+   "*": [
+    "sc_fc_site07_lake_city",
+    "sc_fc_site09_effingham",
+    "sc_fc_site12_ebenezer",
+    "sc_fc_site14_johnsonville"
+   ]
+  },
+  "sc_fc_site01_greenwood|motor_oil": {
+   "*": [
+    "sc_fc_site01_greenwood",
+    "sc_fc_site02_airport",
+    "sc_fc_site03_quinby",
+    "sc_fc_site04_timmonsville",
+    "sc_fc_site05_pamplico",
+    "sc_fc_site06_coward",
+    "sc_fc_site07_lake_city",
+    "sc_fc_site08_landfill",
+    "sc_fc_site09_effingham",
+    "sc_fc_site10_hannah",
+    "sc_fc_site11_paul_jones",
+    "sc_fc_site12_ebenezer",
+    "sc_fc_site13_olanta",
+    "sc_fc_site14_johnsonville",
+    "sc_fc_site15_cussac"
+   ]
+  },
+  "sc_fc_site01_greenwood|cardboard_paper": {
+   "*": [
+    "sc_fc_site01_greenwood",
+    "sc_fc_site02_airport",
+    "sc_fc_site03_quinby",
+    "sc_fc_site04_timmonsville",
+    "sc_fc_site05_pamplico",
+    "sc_fc_site06_coward",
+    "sc_fc_site07_lake_city",
+    "sc_fc_site08_landfill",
+    "sc_fc_site09_effingham",
+    "sc_fc_site10_hannah",
+    "sc_fc_site11_paul_jones",
+    "sc_fc_site12_ebenezer",
+    "sc_fc_site13_olanta",
+    "sc_fc_site14_johnsonville",
+    "sc_fc_site15_cussac"
+   ]
+  }
+ },
+ "by_area": {
+  "Coward area": {
+   "sc_fc_site07_lake_city|electronics": "sc_fc_site07_lake_city",
+   "sc_fc_site01_greenwood|motor_oil": "sc_fc_site06_coward",
+   "sc_fc_site01_greenwood|cardboard_paper": "sc_fc_site06_coward"
+  },
+  "Danwood area": {
+   "sc_fc_site07_lake_city|electronics": "sc_fc_site09_effingham",
+   "sc_fc_site01_greenwood|motor_oil": "sc_fc_site09_effingham",
+   "sc_fc_site01_greenwood|cardboard_paper": "sc_fc_site09_effingham"
+  },
+  "Florence area": {
+   "sc_fc_site07_lake_city|electronics": "sc_fc_site12_ebenezer",
+   "sc_fc_site01_greenwood|motor_oil": "sc_fc_site01_greenwood",
+   "sc_fc_site01_greenwood|cardboard_paper": "sc_fc_site01_greenwood"
+  },
+  "Johnsonville area": {
+   "sc_fc_site07_lake_city|electronics": "sc_fc_site14_johnsonville",
+   "sc_fc_site01_greenwood|motor_oil": "sc_fc_site14_johnsonville",
+   "sc_fc_site01_greenwood|cardboard_paper": "sc_fc_site14_johnsonville"
+  },
+  "Lake City-Scranton area": {
+   "sc_fc_site07_lake_city|electronics": "sc_fc_site07_lake_city",
+   "sc_fc_site01_greenwood|motor_oil": "sc_fc_site07_lake_city",
+   "sc_fc_site01_greenwood|cardboard_paper": "sc_fc_site07_lake_city"
+  },
+  "Olanta area": {
+   "sc_fc_site07_lake_city|electronics": "sc_fc_site07_lake_city",
+   "sc_fc_site01_greenwood|motor_oil": "sc_fc_site13_olanta",
+   "sc_fc_site01_greenwood|cardboard_paper": "sc_fc_site13_olanta"
+  },
+  "Pamplico area": {
+   "sc_fc_site07_lake_city|electronics": "sc_fc_site09_effingham",
+   "sc_fc_site01_greenwood|motor_oil": "sc_fc_site05_pamplico",
+   "sc_fc_site01_greenwood|cardboard_paper": "sc_fc_site05_pamplico"
+  },
+  "Sardis area": {
+   "sc_fc_site07_lake_city|electronics": "sc_fc_site09_effingham",
+   "sc_fc_site01_greenwood|motor_oil": "sc_fc_site15_cussac",
+   "sc_fc_site01_greenwood|cardboard_paper": "sc_fc_site15_cussac"
+  },
+  "Timmonsville area": {
+   "sc_fc_site07_lake_city|electronics": "sc_fc_site12_ebenezer",
+   "sc_fc_site01_greenwood|motor_oil": "sc_fc_site04_timmonsville",
+   "sc_fc_site01_greenwood|cardboard_paper": "sc_fc_site04_timmonsville"
+  }
+ }
+}

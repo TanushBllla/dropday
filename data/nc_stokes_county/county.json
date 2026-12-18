@@ -1,0 +1,820 @@
+{
+ "_about": "Stokes County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Stokes County",
+ "state": "NC",
+ "sources": {
+  "stokes_swpage": {
+   "title": "Stokes County Public Works/Solid Waste",
+   "url": "https://www.co.stokes.nc.us/departments/public_works__solid_waste.php",
+   "date": "undated web page (current in Dec 2026)"
+  },
+  "stokes_green": {
+   "title": "Stokes County Green Box Sites",
+   "url": "https://www.co.stokes.nc.us/departments/stokes_county_green_box_sites.php",
+   "date": "undated web page (current in Dec 2026)"
+  },
+  "stokes_transfer": {
+   "title": "Waste Transfer & Recycling Station (hours, holiday schedule, accepted items, fees)",
+   "url": "https://www.co.stokes.nc.us/departments/waste_transfer___recycling_station.php",
+   "date": "undated web page; holiday schedule lists closures through 2027-01-04"
+  },
+  "stokes_oilnews": {
+   "title": "Transfer station accepting used oil/filters",
+   "url": "https://www.co.stokes.nc.us/news_detail_T1_R175.php",
+   "date": "2026-12-16"
+  },
+  "stokes_battnews": {
+   "title": "North Carolina Battery Disposal (county public notice on lithium-ion battery law)",
+   "url": "https://www.co.stokes.nc.us/news_detail_T1_R167.php",
+   "date": "2026-11-18"
+  },
+  "nc_elec": {
+   "title": "NC DEQ: Recycling opportunities for North Carolina households (electronics)",
+   "url": "https://deq.nc.gov/conservation/recycling/electronics/house-holds",
+   "date": "undated web page"
+  },
+  "nc_batt": {
+   "title": "NC DEQ: Batteries (lead-acid battery law)",
+   "url": "https://deq.nc.gov/about/divisions/waste-management/waste-management-permit-guidance/solid-waste-section/batteries",
+   "date": "undated web page"
+  },
+  "nc_hhw": {
+   "title": "NC DEQ: Household Hazardous Waste",
+   "url": "https://deq.nc.gov/about/divisions/waste-management/waste-management-permit-guidance/solid-waste-section/household-hazardous-waste",
+   "date": "undated web page"
+  },
+  "nc_hhw_perm": {
+   "title": "NC DEQ: Permanent household hazardous waste collection facilities",
+   "url": "https://deq.nc.gov/about/divisions/waste-management/hhw/permanent-collection-facilities",
+   "date": "undated web page"
+  },
+  "nc_hhw_temp": {
+   "title": "NC DEQ: Temporary HHW collection events",
+   "url": "https://edocs.deq.nc.gov/WasteManagement/0/edoc/1261223/Temp_HHW_Collection_Events.pdf",
+   "date": "2026-11-16"
+  },
+  "nc_oilfilter": {
+   "title": "NC DEQ: Oil filters",
+   "url": "https://deq.nc.gov/conservation/recycling/oil-filters",
+   "date": "undated web page"
+  },
+  "nc_fluor": {
+   "title": "NC DEQ: Fluorescent lights and mercury thermostats",
+   "url": "https://deq.nc.gov/conservation/recycling/fluorescent-lights",
+   "date": "undated web page"
+  },
+  "nc_lgc": {
+   "title": "NC DEQ: Local government recycling contacts",
+   "url": "https://deq.nc.gov/recycling/lgcontacts",
+   "date": "undated web page"
+  },
+  "nc_yard": {
+   "title": "NC DEQ: Yard waste notification sites",
+   "url": "https://deq.nc.gov/about/divisions/waste-management/solid-waste-section/special-wastes-and-alternative-handling/yard-waste",
+   "date": "undated web page"
+  }
+ },
+ "facilities": {
+  "nc_stokes_transfer": {
+   "name": "Stokes County Waste Transfer & Recycling Station",
+   "address": "2015 Sizemore Road, Germanton, NC 27019",
+   "where": "County transfer station and recycling center",
+   "phone": "336-994-2357",
+   "sources": [
+    "stokes_transfer",
+    "stokes_oilnews",
+    "stokes_swpage"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "08:30",
+      "16:30"
+     ]
+    ],
+    "Tue": [
+     [
+      "08:30",
+      "16:30"
+     ]
+    ],
+    "Wed": [
+     [
+      "08:30",
+      "16:30"
+     ]
+    ],
+    "Thu": [
+     [
+      "08:30",
+      "16:30"
+     ]
+    ],
+    "Fri": [
+     [
+      "08:30",
+      "16:30"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:30",
+      "12:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Closed Sundays, major holidays and bad-weather days.",
+    "After the Christmas closure the station reopens Mon Jan 4, 2027 (the green box sites reopen Sat Jan 2)."
+   ],
+   "closures": [
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2027-01-01",
+    "2027-01-02"
+   ],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "No out-of-county waste is accepted. Bagged household trash is free to residential customers up to 200 pounds per trip."
+   ],
+   "prep": [
+    "Put electronics, appliances and scrap metal in the designated areas.",
+    "Appliances with Freon (refrigerators, air conditioners) go in the staging area.",
+    "Wet paint, liquid stain, pesticides and gas tanks are not accepted. Dry latex paint out with dirt, sand or cat litter first.",
+    "Used oil and filters: this site only."
+   ]
+  },
+  "nc_stokes_francisco": {
+   "name": "Francisco Green Box Site",
+   "address": "7040 NC Hwy 89 W, Westfield, NC 27053",
+   "where": "Stokes County green box site",
+   "phone": "336-593-2415 (Public Works/Solid Waste office)",
+   "sources": [
+    "stokes_green",
+    "stokes_swpage"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "07:00",
+      "12:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Takes bagged household trash (residential only, no commercial haulers), mixed recycling except glass (paper, cans, corrugated cardboard, plastic bottles and jugs).",
+    "Closed Sundays, major holidays and bad-weather days. No out-of-county waste."
+   ],
+   "closures": [
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2027-01-01"
+   ],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "Stokes County residents only. Show your Stokes County Solid Waste sticker at the gate."
+   ],
+   "prep": [
+    "Show your Stokes County Solid Waste sticker.",
+    "Glass is not accepted at this green box site."
+   ]
+  },
+  "nc_stokes_hwy66": {
+   "name": "Highway 66 Green Box Site",
+   "address": "1690 NC Hwy 66, Westfield, NC 27053",
+   "where": "Stokes County green box site",
+   "phone": "336-593-2415 (Public Works/Solid Waste office)",
+   "sources": [
+    "stokes_green",
+    "stokes_swpage"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "07:00",
+      "12:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "The county lists only bagged household trash for this site (the used-oil line on the main green box page conflicts with the Dec 16, 2026 county notice that oil goes to the transfer station only).",
+    "Closed Sundays, major holidays and bad-weather days. No out-of-county waste."
+   ],
+   "closures": [
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2027-01-01"
+   ],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "Stokes County residents only. Show your Stokes County Solid Waste sticker at the gate."
+   ],
+   "prep": [
+    "Show your Stokes County Solid Waste sticker."
+   ]
+  },
+  "nc_stokes_lawsonville": {
+   "name": "Lawsonville Green Box Site",
+   "address": "1079 Fire and Rescue Lane, Danbury, NC 27016",
+   "where": "Stokes County green box site",
+   "phone": "336-593-2415 (Public Works/Solid Waste office)",
+   "sources": [
+    "stokes_green",
+    "stokes_swpage"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "07:00",
+      "12:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Takes bagged household trash (residential only, no commercial haulers), mixed recycling except glass (paper, cans, corrugated cardboard, plastic bottles and jugs).",
+    "Closed Sundays, major holidays and bad-weather days. No out-of-county waste."
+   ],
+   "closures": [
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2027-01-01"
+   ],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "Stokes County residents only. Show your Stokes County Solid Waste sticker at the gate."
+   ],
+   "prep": [
+    "Show your Stokes County Solid Waste sticker.",
+    "Glass is not accepted at this green box site."
+   ]
+  },
+  "nc_stokes_pinehall": {
+   "name": "Pine Hall Green Box Site",
+   "address": "1055 Pine Hall Road, Pine Hall, NC 27042",
+   "where": "Stokes County green box site",
+   "phone": "336-593-2415 (Public Works/Solid Waste office)",
+   "sources": [
+    "stokes_green",
+    "stokes_swpage"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "07:00",
+      "12:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Takes bagged household trash (residential only, no commercial haulers), mixed recycling except glass (paper, cans, corrugated cardboard, plastic bottles and jugs).",
+    "Closed Sundays, major holidays and bad-weather days. No out-of-county waste."
+   ],
+   "closures": [
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2027-01-01"
+   ],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "Stokes County residents only. Show your Stokes County Solid Waste sticker at the gate."
+   ],
+   "prep": [
+    "Show your Stokes County Solid Waste sticker.",
+    "Glass is not accepted at this green box site."
+   ]
+  },
+  "nc_stokes_pinnacle": {
+   "name": "Pinnacle Green Box Site",
+   "address": "1831 Old Hwy 52, Pinnacle, NC 27043",
+   "where": "Stokes County green box site",
+   "phone": "336-593-2415 (Public Works/Solid Waste office)",
+   "sources": [
+    "stokes_green",
+    "stokes_swpage"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "07:00",
+      "12:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Takes bagged household trash (residential only, no commercial haulers), mixed recycling except glass (paper, cans, corrugated cardboard, plastic bottles and jugs).",
+    "Closed Sundays, major holidays and bad-weather days. No out-of-county waste."
+   ],
+   "closures": [
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2027-01-01"
+   ],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "Stokes County residents only. Show your Stokes County Solid Waste sticker at the gate."
+   ],
+   "prep": [
+    "Show your Stokes County Solid Waste sticker.",
+    "Glass is not accepted at this green box site."
+   ]
+  },
+  "nc_stokes_sandyridge": {
+   "name": "Sandy Ridge Green Box Site",
+   "address": "1370 Doug Stanley Road, Sandy Ridge, NC 27046",
+   "where": "Stokes County green box site",
+   "phone": "336-593-2415 (Public Works/Solid Waste office)",
+   "sources": [
+    "stokes_green",
+    "stokes_swpage"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "07:00",
+      "12:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Takes bagged household trash (residential only, no commercial haulers), mixed recycling except glass (paper, cans, corrugated cardboard, plastic bottles only).",
+    "Closed Sundays, major holidays and bad-weather days. No out-of-county waste."
+   ],
+   "closures": [
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2027-01-01"
+   ],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "Stokes County residents only. Show your Stokes County Solid Waste sticker at the gate."
+   ],
+   "prep": [
+    "Show your Stokes County Solid Waste sticker.",
+    "Glass is not accepted at this green box site."
+   ]
+  },
+  "nc_stokes_walnutcove": {
+   "name": "Walnut Cove Green Box Site",
+   "address": "4399 NC Hwy 89 E, Walnut Cove, NC 27052",
+   "where": "Stokes County green box site",
+   "phone": "336-593-2415 (Public Works/Solid Waste office)",
+   "sources": [
+    "stokes_green",
+    "stokes_swpage"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "07:00",
+      "12:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Takes bagged household trash (residential only, no commercial haulers), mixed recycling except glass (paper, cans, corrugated cardboard, plastic bottles only).",
+    "Closed Sundays, major holidays and bad-weather days. No out-of-county waste."
+   ],
+   "closures": [
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2027-01-01"
+   ],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "Stokes County residents only. Show your Stokes County Solid Waste sticker at the gate."
+   ],
+   "prep": [
+    "Show your Stokes County Solid Waste sticker.",
+    "The county page says glass is not accepted here in this site's own list, but another line says glass can be recycled at Walnut Cove. Call before bringing glass."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "facility",
+   "facility": "nc_stokes_transfer",
+   "why": "The county transfer station takes computers and televisions, and any electronics with a cord, at no charge in the designated area. North Carolina has banned computers and TVs from disposal in the trash since July 1, 2011.",
+   "sources": [
+    "stokes_transfer",
+    "nc_elec"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county's recycling lists name plastic bottles and jugs only, and the transfer station says no bags or trays. The county does not say where to take plastic bags, so call 336-593-2415.",
+   "sources": [
+    "stokes_transfer",
+    "stokes_green"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "No Stokes County page or state page we found lists clothing or textiles. Call the county solid waste office at 336-593-2415.",
+   "sources": [
+    "stokes_swpage"
+   ]
+  },
+  "yard_waste": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county's drop-off pages do not list yard waste, brush or leaves at any site. Call 336-593-2415 to ask where to take it.",
+   "sources": [
+    "stokes_green",
+    "stokes_transfer"
+   ]
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county transfer station does not accept wet paint or liquid stain, and Stokes County has no household hazardous waste center on the state's permanent list. Call 336-593-2415 about oil-based paint.",
+   "sources": [
+    "stokes_transfer",
+    "nc_hhw_perm"
+   ]
+  },
+  "paint_latex": {
+   "route": "home",
+   "facility": null,
+   "why": "The state says to let paint air dry and mix it with litter. The county transfer station will not take wet paint, but says you can bring it once it is dried with dirt, sand or cat litter. Call 336-994-2357 if unsure.",
+   "sources": [
+    "nc_hhw",
+    "stokes_transfer"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "verify",
+   "facility": null,
+   "why": "No Stokes County or state page we found says how to dispose of alkaline batteries. Call 336-593-2415.",
+   "sources": [
+    "stokes_swpage"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county says a North Carolina law (G.S. 130A-309.10, effective Dec 1, 2026) bars lithium-ion batteries, including ones inside devices, from trash and curbside recycling. The county did not name a drop-off site, so call 336-593-2415 or use a store take-back program.",
+   "sources": [
+    "stokes_battnews"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "facility",
+   "facility": "nc_stokes_transfer",
+   "why": "The transfer station takes large batteries such as vehicle and lawn mower batteries. State law bars lead-acid batteries from landfills, and retailers must take them back when you buy a new one.",
+   "sources": [
+    "stokes_transfer",
+    "nc_batt"
+   ]
+  },
+  "motor_oil": {
+   "route": "facility",
+   "facility": "nc_stokes_transfer",
+   "why": "The county accepts used oil and filters at the Sizemore Road transfer station only. The county's main green box page also lists motor oil and antifreeze at six green box sites, but the county's Dec 16, 2026 notice says used oil and filters are taken at the transfer station only. Oil filters are banned from landfills in North Carolina.",
+   "sources": [
+    "stokes_oilnews",
+    "stokes_transfer",
+    "nc_oilfilter"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "The state says household hazardous waste should go to an HHW collection site. Stokes County is not on the state's permanent HHW list and no Stokes event is posted. The transfer station does not take pesticides. Call 336-593-2415.",
+   "sources": [
+    "nc_hhw",
+    "nc_hhw_perm",
+    "nc_hhw_temp",
+    "stokes_transfer"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "No Stokes County or state page we found covers empty aerosol cans. Call 336-593-2415.",
+   "sources": [
+    "stokes_swpage"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "Wet paint is not accepted at the transfer station and Stokes County has no permanent household hazardous waste center. Call 336-593-2415.",
+   "sources": [
+    "stokes_transfer",
+    "nc_hhw_perm"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "The state says household hazardous waste goes to an HHW collection site, but Stokes County has none on the state's permanent list and no event is posted. Call 336-593-2415.",
+   "sources": [
+    "nc_hhw",
+    "nc_hhw_perm",
+    "nc_hhw_temp"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "facility",
+   "facility": "nc_stokes_transfer",
+   "why": "Stokes County has no curbside list on its pages. The transfer station takes corrugated cardboard, newspapers, magazines, phone books and paper bags. The green box sites (Francisco, Lawsonville, Pine Hall, Pinnacle, Sandy Ridge, Walnut Cove) take them too, mixed together, with a Stokes County sticker.",
+   "sources": [
+    "stokes_transfer",
+    "stokes_green"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "Sticker needed at green box sites",
+   "detail": "The county says residents should show a Stokes County Solid Waste sticker at the green box sites. We did not find how stickers are issued.",
+   "source": "stokes_green"
+  },
+  {
+   "topic": "Closed Dec 24-28, 2026 and Jan 1, 2027",
+   "detail": "All sites close Dec 24 through Dec 28 and reopen Dec 29. Closed Jan 1; green boxes reopen Sat Jan 2, transfer station Mon Jan 4.",
+   "source": "stokes_transfer"
+  },
+  {
+   "topic": "Used oil conflict",
+   "detail": "The green box page lists motor oil and antifreeze at six sites, but a Dec 16, 2026 county notice says oil and filters go to the Sizemore Road transfer station only. Call before driving to a green box site.",
+   "source": "stokes_oilnews"
+  },
+  {
+   "topic": "No household hazardous waste center",
+   "detail": "Stokes County is not on DEQ's permanent HHW facility list and no Stokes event is on DEQ's Nov 16, 2026 event list.",
+   "source": "nc_hhw_perm"
+  },
+  {
+   "topic": "Lithium-ion batteries",
+   "detail": "County notice: from Dec 1, 2026 lithium-ion batteries cannot go in trash or recycling. No Stokes drop-off was named.",
+   "source": "stokes_battnews"
+  },
+  {
+   "topic": "Mercury bulbs and thermostats",
+   "detail": "State law bars fluorescent lights and mercury thermostats from unlined landfills; households are encouraged to recycle them. No Stokes drop-off found.",
+   "source": "nc_fluor"
+  },
+  {
+   "topic": "Glass",
+   "detail": "The county says glass is no longer taken at green box sites, but one line says it can be recycled at the transfer station and the Walnut Cove site. Glass is taken at the transfer station.",
+   "source": "stokes_green"
+  }
+ ],
+ "contact": {
+  "name": "Stokes County Public Works/Solid Waste",
+  "phone": "336-593-2415",
+  "url": "https://www.co.stokes.nc.us/departments/public_works__solid_waste.php"
+ },
+ "directory": {
+  "title": "Find your community's recycling and solid waste contacts",
+  "url": "https://deq.nc.gov/recycling/lgcontacts",
+  "agency": "NC DEQ"
+ },
+ "unverified": "No statewide paint, mercury thermostat or battery stewardship drop-off page was checked. Alkaline batteries, textiles, yard waste, aerosols and plastic bags are not answered by the county or state pages read. Web search was unavailable, so other programs may exist. The battery notice was read from an image on the county site.",
+ "layer_only": true
+}

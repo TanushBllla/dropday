@@ -1,0 +1,17 @@
+{
+  "_about": "Corrections from the 2026-12-15 sanity audit: an auditor read every planned town stop against the town's own words, and a second reader tried to refute each fix. Only fixes that survived are here. scripts/build_county_rules.py applies them.",
+  "checked": "2026-12-15",
+  "fixes": [
+    {
+      "geoid": "3401559070",
+      "town": "Pitman Borough",
+      "action": "verify_item",
+      "facility": "pitman_borough_dropoff",
+      "items": [
+        "yard_waste"
+      ],
+      "why": "Pitman's printed brush drop-off hours at the Public Works yard (599 Elwood Ave) are November to February, Monday to Friday 6:30 am to 2 pm. From March to November, brush is picked up at the curb on trash day. Call Public Works at 856-589-1040 before bringing leaves or brush.",
+      "evidence": "The hours_quote says 'Brush Drop Off Locations November - February: 599 Elwood Ave. - Monday - Friday 6:30 am - 2:00 pm.' A dropday_decision says 'the only printed brush hours are for November - February'. Even so, yard_waste is planned at the site's all-year Mon-Fri 6:30-14:30 hours."
+    }
+  ]
+}

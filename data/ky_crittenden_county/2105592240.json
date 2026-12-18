@@ -1,0 +1,415 @@
+{
+  "region": "Marion area, Crittenden County, KY",
+  "town": {
+    "name": "Marion area",
+    "county": "Crittenden County, KY",
+    "geoid": "2105592240",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.crittendencountyky.org/crittenden_county_convenience_center/index.php, call Crittenden County Solid Waste Coordinator (Jason Singleton) at 270-853-7762.",
+  "sources": {
+    "ky_crit_cc": {
+      "title": "Crittenden County: Convenience Center (hours, coordinator)",
+      "url": "https://www.crittendencountyky.org/crittenden_county_convenience_center/index.php",
+      "last_checked": "2026-12-15"
+    },
+    "ky_crit_fees": {
+      "title": "Marion Convenience Center Fee Schedule",
+      "url": "https://www.crittendencountyky.org/departments/crittenden_county_convenience_center/fee_schedule.php",
+      "last_checked": "2026-12-15"
+    },
+    "ky_crit_hol": {
+      "title": "Crittenden County 2026 Holiday Closures",
+      "url": "https://www.crittendencountyky.org/news_detail_T6_R59.php",
+      "last_checked": "2026-12-15"
+    },
+    "ky_eec_recfac": {
+      "title": "Kentucky Recycling Facilities By County (Energy and Environment Cabinet)",
+      "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Documents/RecyclingFacilities.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "ky_eec_swc": {
+      "title": "Solid Waste Coordinators list (Energy and Environment Cabinet) (office 270-965-5251, cell 270-853-7762)",
+      "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Documents/Solid%20Waste%20Coordinators.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "ky_eec_escrap": {
+      "title": "E-Scrap Laws (Energy and Environment Cabinet)",
+      "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Pages/e-scrap-laws.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "ky_eec_batteries": {
+      "title": "Household Batteries fact sheet (Division of Waste Management)",
+      "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/Fact%20Sheets/Fact_sheet_Batteries.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "ky_eec_paint": {
+      "title": "Paint disposal fact sheet (Division of Waste Management)",
+      "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/Fact%20Sheets/Paintdisposalfactsheet.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "ky_dep_swmp_fy26": {
+      "title": "FY2026 Solid Waste Management Plan Annual Report (Dept. for Environmental Protection)",
+      "url": "https://apps.legislature.ky.gov/CommitteeDocuments/262/44418/July%202%202026%20Dept%20for%20Environmental%20Protection%20Solid%20Waste%20Management%20Plan%20Annual%20Report%20Fiscal%20Year%202026.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "ky_eec_recycling": {
+      "title": "Recycling, Composting, Household Hazardous Waste (Energy and Environment Cabinet)",
+      "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Pages/default.aspx",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No 2027 event dates",
+      "detail": "No household hazardous waste or electronics event for Crittenden County was found.",
+      "source": "ky_eec_recycling"
+    },
+    {
+      "topic": "Holiday closures only through January 2027",
+      "detail": "The county posted 2026 closures only, including Dec 24, 25, 31 and Jan 1. The Saturday after a Friday holiday is also closed (Dec 26, Jan 2). 2027 dates were not posted.",
+      "source": "ky_crit_hol"
+    },
+    {
+      "topic": "Accepted items come from the state directory",
+      "detail": "The county pages give hours and fees but no accepted-materials list. The materials come from the state directory dated July 2025.",
+      "source": "ky_eec_recfac"
+    },
+    {
+      "topic": "Fees",
+      "detail": "Household trash is charged by bag or load. Residency policies are not stated.",
+      "source": "ky_crit_fees"
+    },
+    {
+      "topic": "Battery trash ban coming",
+      "detail": "SB 49 bans covered batteries from trash and recycling bins. The stewardship program is expected by March 2027.",
+      "source": "ky_dep_swmp_fy26"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Crittenden County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "ky_crit_cc"
+    }
+  ],
+  "facilities": {},
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "Kentucky does not ban household electronics from the trash, if your garbage hauler and landfill accept them. The state encourages recycling. The state directory does not list electronics for the Marion Convenience Center. Call the Crittenden County solid waste coordinator at 270-853-7762. Call Crittenden County Solid Waste Coordinator (Jason Singleton) at 270-853-7762.",
+        "sources": [
+          "ky_eec_escrap",
+          "ky_eec_recfac"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "Kentucky does not ban household electronics from the trash, if your garbage hauler and landfill accept them. The state encourages recycling. The state directory does not list electronics for the Marion Convenience Center. Call the Crittenden County solid waste coordinator at 270-853-7762. Call Crittenden County Solid Waste Coordinator (Jason Singleton) at 270-853-7762.",
+        "sources": [
+          "ky_eec_escrap",
+          "ky_eec_recfac"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "No county or state page says whether plastic bags are accepted. The state directory does not list plastic for the Marion Convenience Center. Call the Crittenden County solid waste coordinator at 270-853-7762. Call Crittenden County Solid Waste Coordinator (Jason Singleton) at 270-853-7762.",
+        "sources": [
+          "ky_eec_recfac"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "The state says oil-based paint should not be allowed to evaporate and to ask your county solid waste coordinator how to handle it. No county page lists oil-based paint drop-off. Call the Crittenden County solid waste coordinator at 270-853-7762. Call Crittenden County Solid Waste Coordinator (Jason Singleton) at 270-853-7762.",
+          "sources": [
+            "ky_eec_paint"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "home",
+          "why": "No trip needed: the state says to dry small amounts of latex paint with a thickener such as cat litter, then set the open can out with the trash. Use it up or donate good paint first.",
+          "sources": [
+            "ky_eec_paint"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. The state says oil-based paint should not be allowed to evaporate and to ask your county solid waste coordinator how to handle it. No county page lists oil-based paint drop-off. Call the Crittenden County solid waste coordinator at 270-853-7762. No trip needed: the state says to dry small amounts of latex paint with a thickener such as cat litter, then set the open can out with the trash. Use it up or donate good paint first. Call Crittenden County Solid Waste Coordinator (Jason Singleton) at 270-853-7762.",
+          "sources": [
+            "ky_eec_paint"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "home",
+          "why": "No trip needed: the state says households may put single-use batteries (alkaline, zinc-carbon) in the trash. A 2026 state law (SB 49) will ban covered batteries from trash and recycling bins once a stewardship program starts, expected by March 2027.",
+          "sources": [
+            "ky_eec_batteries",
+            "ky_dep_swmp_fy26"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "The state says some stores take button-cell batteries and households may still trash dry-cell batteries. A 2026 state law (SB 49) will ban covered batteries from trash and recycling bins, with a stewardship program expected by March 2027. Lithium batteries are a fire risk, so ask first. Call the Crittenden County solid waste coordinator at 270-853-7762. Call Crittenden County Solid Waste Coordinator (Jason Singleton) at 270-853-7762.",
+          "sources": [
+            "ky_eec_batteries",
+            "ky_dep_swmp_fy26"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "The state says to give car batteries to the store when you buy a new one. The state directory does not list car batteries for the Marion Convenience Center. Call the Crittenden County solid waste coordinator at 270-853-7762. Call Crittenden County Solid Waste Coordinator (Jason Singleton) at 270-853-7762.",
+          "sources": [
+            "ky_eec_batteries",
+            "ky_eec_recfac"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. No trip needed: the state says households may put single-use batteries (alkaline, zinc-carbon) in the trash. A 2026 state law (SB 49) will ban covered batteries from trash and recycling bins once a stewardship program starts, expected by March 2027. The state says some stores take button-cell batteries and households may still trash dry-cell batteries. A 2026 state law (SB 49) will ban covered batteries from trash and recycling bins, with a stewardship program expected by March 2027. Lithium batteries are a fire risk, so ask first. Call the Crittenden County solid waste coordinator at 270-853-7762. The state says to give car batteries to the store when you buy a new one. The state directory does not list car batteries for the Marion Convenience Center. Call the Crittenden County solid waste coordinator at 270-853-7762. Call Crittenden County Solid Waste Coordinator (Jason Singleton) at 270-853-7762.",
+          "sources": [
+            "ky_eec_batteries",
+            "ky_dep_swmp_fy26",
+            "ky_eec_recfac"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "The 2025 state directory lists used oil at the Marion Convenience Center, 1901 US Hwy 60 East. The county pages do not list it, and the directory names a different contact than the county does. Call 270-853-7762 before you go. Call Crittenden County Solid Waste Coordinator (Jason Singleton) at 270-853-7762.",
+        "sources": [
+          "ky_eec_recfac",
+          "ky_crit_cc"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "No Crittenden County household hazardous waste program or event was found. Call the Crittenden County solid waste coordinator at 270-853-7762. Call Crittenden County Solid Waste Coordinator (Jason Singleton) at 270-853-7762.",
+        "sources": [
+          "ky_eec_recycling"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "No official page lists clothing or textile drop-off for Crittenden County. Call the Crittenden County solid waste coordinator at 270-853-7762. Call Crittenden County Solid Waste Coordinator (Jason Singleton) at 270-853-7762.",
+        "sources": [
+          "ky_eec_recfac"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "The state directory does not list yard waste for the Marion Convenience Center. The county fee schedule charges for loads of mixed material. Call the Crittenden County solid waste coordinator at 270-853-7762. Call Crittenden County Solid Waste Coordinator (Jason Singleton) at 270-853-7762.",
+        "sources": [
+          "ky_eec_recfac",
+          "ky_crit_fees"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "ky_eec_recfac"
+        ],
+        "why": "OneTrip couldn't confirm Marion area's curbside pickup for paper and cardboard. Call Crittenden County Solid Waste Coordinator (Jason Singleton) at 270-853-7762."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The county center lists steel and aluminum. No page mentions empty aerosol cans. Call the Crittenden County solid waste coordinator at 270-853-7762. Call Crittenden County Solid Waste Coordinator (Jason Singleton) at 270-853-7762.",
+          "sources": [
+            "ky_eec_recfac"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "No county or state page covers cans that still hold spray paint. Call the Crittenden County solid waste coordinator at 270-853-7762. Call Crittenden County Solid Waste Coordinator (Jason Singleton) at 270-853-7762.",
+          "sources": [
+            "ky_eec_paint"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "No county or state page covers cans that still hold product. Call the Crittenden County solid waste coordinator at 270-853-7762. Call Crittenden County Solid Waste Coordinator (Jason Singleton) at 270-853-7762.",
+          "sources": [
+            "ky_eec_recycling"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. No county or state page covers cans that still hold spray paint. Call the Crittenden County solid waste coordinator at 270-853-7762. No county or state page covers cans that still hold product. Call the Crittenden County solid waste coordinator at 270-853-7762. Call Crittenden County Solid Waste Coordinator (Jason Singleton) at 270-853-7762.",
+          "sources": [
+            "ky_eec_paint",
+            "ky_eec_recycling"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Marion area's policy for bottles and cans, so it won't guess. Call Crittenden County Solid Waste Coordinator (Jason Singleton) at 270-853-7762.",
+        "sources": [
+          "ky_eec_recfac"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Marion area's policy for fluorescent tubes, so it won't guess. Call Crittenden County Solid Waste Coordinator (Jason Singleton) at 270-853-7762.",
+          "sources": [
+            "ky_eec_recfac"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Marion area's policy for CFLs, so it won't guess. Call Crittenden County Solid Waste Coordinator (Jason Singleton) at 270-853-7762.",
+          "sources": [
+            "ky_eec_recfac"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Marion area's policy for LED and older-style bulbs, so it won't guess. Call Crittenden County Solid Waste Coordinator (Jason Singleton) at 270-853-7762.",
+          "sources": [
+            "ky_eec_recfac"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Crittenden County Solid Waste Coordinator (Jason Singleton) at 270-853-7762.",
+          "sources": [
+            "ky_eec_recfac"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Marion area's policy for car tires, so it won't guess. Call Crittenden County Solid Waste Coordinator (Jason Singleton) at 270-853-7762.",
+        "sources": [
+          "ky_eec_recfac"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Marion area's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Crittenden County Solid Waste Coordinator (Jason Singleton) at 270-853-7762.",
+          "sources": [
+            "ky_eec_recfac"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Marion area's policy for large appliances, so it won't guess. Call Crittenden County Solid Waste Coordinator (Jason Singleton) at 270-853-7762.",
+          "sources": [
+            "ky_eec_recfac"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Marion area's policy for scrap metal, so it won't guess. Call Crittenden County Solid Waste Coordinator (Jason Singleton) at 270-853-7762.",
+          "sources": [
+            "ky_eec_recfac"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Crittenden County Solid Waste Coordinator (Jason Singleton) at 270-853-7762.",
+          "sources": [
+            "ky_eec_recfac"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Marion area's policy for propane tanks, so it won't guess. Call Crittenden County Solid Waste Coordinator (Jason Singleton) at 270-853-7762.",
+          "sources": [
+            "ky_eec_recfac"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Marion area sends these, so it won't guess. Never put one in the trash or recycling. Call Crittenden County Solid Waste Coordinator (Jason Singleton) at 270-853-7762.",
+          "sources": [
+            "ky_crit_cc"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Crittenden County Solid Waste Coordinator (Jason Singleton) at 270-853-7762.",
+          "sources": [
+            "ky_eec_recfac"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "ky_crit_cc"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

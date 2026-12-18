@@ -1,0 +1,425 @@
+{
+  "region": "Henrietta area, Clay County, TX",
+  "town": {
+    "name": "Henrietta area",
+    "county": "Clay County, TX",
+    "geoid": "4807791780",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.tceq.texas.gov/p2/hhw/contacts.html, call TCEQ Pollution Prevention and Education (HHW and recycling) at 512-239-0010.",
+  "sources": {
+    "tx_tceq_hhw": {
+      "title": "TCEQ: Household Hazardous Waste: A Guide for Texans",
+      "url": "https://www.tceq.texas.gov/p2/hhw/hhw.html",
+      "last_checked": "2026-12-15"
+    },
+    "tx_tceq_hhw_contacts": {
+      "title": "TCEQ: Contacts for Local Household Hazardous Waste Programs (HHW Collection Programs list by county)",
+      "url": "https://www.tceq.texas.gov/p2/hhw/contacts.html",
+      "last_checked": "2026-12-15"
+    },
+    "tx_tceq_gi288": {
+      "title": "TCEQ GI-288: What Do I Do With It Now? A Quick Guide to Recycling",
+      "url": "https://www.tceq.texas.gov/downloads/p2/publications/gi-288.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "tx_tceq_ewaste": {
+      "title": "TCEQ: Electronics Recycling Programs",
+      "url": "https://www.tceq.texas.gov/p2/recycle/electronics",
+      "last_checked": "2026-12-15"
+    },
+    "tx_tceq_computers": {
+      "title": "TCEQ: Guidance for the Texas Recycles Computers Program",
+      "url": "https://www.tceq.texas.gov/p2/recycle/electronics/computer-recycling.html",
+      "last_checked": "2026-12-15"
+    },
+    "tx_tceq_recycle": {
+      "title": "TCEQ: Recycling (includes links to recycling programs in the most-populated cities)",
+      "url": "https://www.tceq.texas.gov/p2/recycle",
+      "last_checked": "2026-12-15"
+    },
+    "tx_tceq_hhw_list_pdf": {
+      "title": "TCEQ: Contacts for Texas Household Hazardous Waste (HHW) Programs, Listed by County (HHW Collection Programs document)",
+      "url": "https://www.tceq.texas.gov/downloads/p2/household-hazardous-waste/hhw_contacts.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "tx_tceq_tv": {
+      "title": "TCEQ: Texas Recycles TVs Program",
+      "url": "https://www.tceq.texas.gov/p2/recycle/electronics/tv_recycling.html",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No statewide drop-off list",
+      "detail": "TCEQ lists no statewide HHW drop-off site. It keeps a county-by-county HHW Collection Programs list (drop-off sites, home collection, one-time events). Some need a voucher, charge a fee or limit who can use them; check with the listed contact.",
+      "source": "tx_tceq_hhw_list_pdf"
+    },
+    {
+      "topic": "Events",
+      "detail": "One-time HHW events only need to be reported to TCEQ 45 days ahead, so an event may be held later in the year and not yet be listed. No event dates were saved here.",
+      "source": "tx_tceq_hhw_contacts"
+    },
+    {
+      "topic": "Household hazardous waste in the trash",
+      "detail": "TCEQ says household HHW is not regulated as hazardous waste and can often go in regular trash, but used oil and lead-acid batteries cannot, and rechargeable batteries should not.",
+      "source": "tx_tceq_hhw"
+    },
+    {
+      "topic": "Paint",
+      "detail": "We found no statewide paint program on the TCEQ pages we read. Do not assume paint retail drop-off exists; ask your city.",
+      "source": "tx_tceq_hhw"
+    },
+    {
+      "topic": "Batteries, used oil, latex paint, antifreeze only",
+      "detail": "TCEQ does not list collections that take only these items (BOPA). To find one, check with your local city.",
+      "source": "tx_tceq_hhw"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Texas's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "tx_tceq_hhw"
+    }
+  ],
+  "facilities": {},
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "Texas law makes computer and TV makers offer free recycling. Find your computer brand at TexasRecyclesComputers.org and TV options at TexasRecyclesTVs.org. Your city, a retailer like Best Buy or Staples, or your landfill may also take electronics. Call TCEQ Pollution Prevention and Education (HHW and recycling) at 512-239-0010.",
+        "sources": [
+          "tx_tceq_ewaste",
+          "tx_tceq_computers",
+          "tx_tceq_gi288",
+          "tx_tceq_tv"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "Texas law makes computer and TV makers offer free recycling. Find your computer brand at TexasRecyclesComputers.org and TV options at TexasRecyclesTVs.org. Your city, a retailer like Best Buy or Staples, or your landfill may also take electronics. Call TCEQ Pollution Prevention and Education (HHW and recycling) at 512-239-0010.",
+        "sources": [
+          "tx_tceq_ewaste",
+          "tx_tceq_computers",
+          "tx_tceq_gi288",
+          "tx_tceq_tv"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The state pages we read do not say how to handle plastic bags. Ask your city or waste hauler, or see the TCEQ recycling page for your city's program. Call TCEQ Pollution Prevention and Education (HHW and recycling) at 512-239-0010.",
+        "sources": [
+          "tx_tceq_recycle"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "TCEQ lists oil-based paint as household hazardous waste. The TCEQ pages we read list no statewide paint program. Check the TCEQ HHW Collection Programs list for your county, or call your city. If none, TCEQ says most HHW can legally go in regular trash, with a few exceptions. Call TCEQ Pollution Prevention and Education (HHW and recycling) at 512-239-0010.",
+          "sources": [
+            "tx_tceq_hhw",
+            "tx_tceq_hhw_contacts",
+            "tx_tceq_gi288",
+            "tx_tceq_hhw_list_pdf"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "TCEQ says leftover paint can be kept for later use. A can less than 1/4 full can be left open to dry, then thrown out. For fuller cans, ask your city or the TCEQ HHW Collection Programs list. The state page does not say latex paint goes in the trash everywhere. TCEQ does not keep a list of collections that take only paint, oil, batteries or antifreeze, so ask your city. Call TCEQ Pollution Prevention and Education (HHW and recycling) at 512-239-0010.",
+          "sources": [
+            "tx_tceq_hhw",
+            "tx_tceq_hhw_contacts",
+            "tx_tceq_hhw_list_pdf"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. TCEQ lists oil-based paint as household hazardous waste. The TCEQ pages we read list no statewide paint program. Check the TCEQ HHW Collection Programs list for your county, or call your city. If none, TCEQ says most HHW can legally go in regular trash, with a few exceptions. TCEQ says leftover paint can be kept for later use. A can less than 1/4 full can be left open to dry, then thrown out. For fuller cans, ask your city or the TCEQ HHW Collection Programs list. The state page does not say latex paint goes in the trash everywhere. TCEQ does not keep a list of collections that take only paint, oil, batteries or antifreeze, so ask your city. Call TCEQ Pollution Prevention and Education (HHW and recycling) at 512-239-0010.",
+          "sources": [
+            "tx_tceq_hhw",
+            "tx_tceq_hhw_contacts",
+            "tx_tceq_gi288",
+            "tx_tceq_hhw_list_pdf"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "The TCEQ pages we read do not say whether alkaline batteries may go in the trash. Ask your city or waste hauler. Call TCEQ Pollution Prevention and Education (HHW and recycling) at 512-239-0010.",
+          "sources": [
+            "tx_tceq_hhw",
+            "tx_tceq_gi288"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "TCEQ says not to throw rechargeable batteries in the trash. Find the closest drop-off at call2recycle.org. Button cell batteries may be taken by some battery retailers and mail-in programs. Call TCEQ Pollution Prevention and Education (HHW and recycling) at 512-239-0010.",
+          "sources": [
+            "tx_tceq_gi288",
+            "tx_tceq_hhw"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "TCEQ says throwing away a lead-acid battery is illegal in Texas. Businesses that sell them must take your old one when you buy a new one. Ask a local auto parts store or auto shop. Call TCEQ Pollution Prevention and Education (HHW and recycling) at 512-239-0010.",
+          "sources": [
+            "tx_tceq_gi288"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. The TCEQ pages we read do not say whether alkaline batteries may go in the trash. Ask your city or waste hauler. TCEQ says not to throw rechargeable batteries in the trash. Find the closest drop-off at call2recycle.org. Button cell batteries may be taken by some battery retailers and mail-in programs. TCEQ says throwing away a lead-acid battery is illegal in Texas. Businesses that sell them must take your old one when you buy a new one. Ask a local auto parts store or auto shop. Call TCEQ Pollution Prevention and Education (HHW and recycling) at 512-239-0010.",
+          "sources": [
+            "tx_tceq_hhw",
+            "tx_tceq_gi288"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "TCEQ says used oil cannot go in the landfill or on the ground. Take it to a used oil collection center, a local HHW program, or an auto service center (some take under 5 gallons). Check the TCEQ HHW Collection Programs list for your county. Call TCEQ Pollution Prevention and Education (HHW and recycling) at 512-239-0010.",
+        "sources": [
+          "tx_tceq_hhw",
+          "tx_tceq_gi288",
+          "tx_tceq_hhw_contacts",
+          "tx_tceq_hhw_list_pdf"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "Check the TCEQ HHW Collection Programs list for your county, because each community differs. TCEQ says that if there is no program, most HHW can legally go in regular trash, with a few exceptions. Never mix products. Call TCEQ Pollution Prevention and Education (HHW and recycling) at 512-239-0010.",
+        "sources": [
+          "tx_tceq_hhw",
+          "tx_tceq_hhw_contacts",
+          "tx_tceq_gi288",
+          "tx_tceq_hhw_list_pdf"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "TCEQ says to donate gently used clothing and household goods. Check with local charities for a donation center. The state does not list one. Call TCEQ Pollution Prevention and Education (HHW and recycling) at 512-239-0010.",
+        "sources": [
+          "tx_tceq_gi288"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "TCEQ says to contact your local government, waste hauler or landfill about mulching and composting yard trimmings. Call TCEQ Pollution Prevention and Education (HHW and recycling) at 512-239-0010.",
+        "sources": [
+          "tx_tceq_gi288"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "tx_tceq_gi288",
+          "tx_tceq_recycle"
+        ],
+        "why": "OneTrip couldn't confirm Henrietta area's curbside pickup for paper and cardboard. Call TCEQ Pollution Prevention and Education (HHW and recycling) at 512-239-0010."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The state pages we read do not cover empty aerosol cans. Ask your city or waste hauler. Call TCEQ Pollution Prevention and Education (HHW and recycling) at 512-239-0010.",
+          "sources": [
+            "tx_tceq_hhw"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "The state pages we read do not cover spray paint cans that still have contents. Check the TCEQ HHW Collection Programs list for your county or call your city. Call TCEQ Pollution Prevention and Education (HHW and recycling) at 512-239-0010.",
+          "sources": [
+            "tx_tceq_hhw",
+            "tx_tceq_hhw_contacts",
+            "tx_tceq_hhw_list_pdf"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "The state pages we read do not cover aerosol cans that still have contents. Check the TCEQ HHW Collection Programs list for your county or call your city. Call TCEQ Pollution Prevention and Education (HHW and recycling) at 512-239-0010.",
+          "sources": [
+            "tx_tceq_hhw",
+            "tx_tceq_hhw_contacts",
+            "tx_tceq_hhw_list_pdf"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. The state pages we read do not cover spray paint cans that still have contents. Check the TCEQ HHW Collection Programs list for your county or call your city. The state pages we read do not cover aerosol cans that still have contents. Check the TCEQ HHW Collection Programs list for your county or call your city. Call TCEQ Pollution Prevention and Education (HHW and recycling) at 512-239-0010.",
+          "sources": [
+            "tx_tceq_hhw",
+            "tx_tceq_hhw_contacts",
+            "tx_tceq_hhw_list_pdf"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Henrietta area's policy for bottles and cans, so it won't guess. Call TCEQ Pollution Prevention and Education (HHW and recycling) at 512-239-0010.",
+        "sources": [
+          "tx_tceq_hhw_contacts"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Henrietta area's policy for fluorescent tubes, so it won't guess. Call TCEQ Pollution Prevention and Education (HHW and recycling) at 512-239-0010.",
+          "sources": [
+            "tx_tceq_hhw_contacts"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Henrietta area's policy for CFLs, so it won't guess. Call TCEQ Pollution Prevention and Education (HHW and recycling) at 512-239-0010.",
+          "sources": [
+            "tx_tceq_hhw_contacts"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Henrietta area's policy for LED and older-style bulbs, so it won't guess. Call TCEQ Pollution Prevention and Education (HHW and recycling) at 512-239-0010.",
+          "sources": [
+            "tx_tceq_hhw_contacts"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call TCEQ Pollution Prevention and Education (HHW and recycling) at 512-239-0010.",
+          "sources": [
+            "tx_tceq_hhw_contacts"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Henrietta area's policy for car tires, so it won't guess. Call TCEQ Pollution Prevention and Education (HHW and recycling) at 512-239-0010.",
+        "sources": [
+          "tx_tceq_hhw_contacts"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Henrietta area's policy for fridges, freezers and other cooling appliances, so it won't guess. Call TCEQ Pollution Prevention and Education (HHW and recycling) at 512-239-0010.",
+          "sources": [
+            "tx_tceq_hhw_contacts"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Henrietta area's policy for large appliances, so it won't guess. Call TCEQ Pollution Prevention and Education (HHW and recycling) at 512-239-0010.",
+          "sources": [
+            "tx_tceq_hhw_contacts"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Henrietta area's policy for scrap metal, so it won't guess. Call TCEQ Pollution Prevention and Education (HHW and recycling) at 512-239-0010.",
+          "sources": [
+            "tx_tceq_hhw_contacts"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call TCEQ Pollution Prevention and Education (HHW and recycling) at 512-239-0010.",
+          "sources": [
+            "tx_tceq_hhw_contacts"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Henrietta area's policy for propane tanks, so it won't guess. Call TCEQ Pollution Prevention and Education (HHW and recycling) at 512-239-0010.",
+          "sources": [
+            "tx_tceq_hhw_contacts"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Henrietta area sends these, so it won't guess. Never put one in the trash or recycling. Call TCEQ Pollution Prevention and Education (HHW and recycling) at 512-239-0010.",
+          "sources": [
+            "tx_tceq_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call TCEQ Pollution Prevention and Education (HHW and recycling) at 512-239-0010.",
+          "sources": [
+            "tx_tceq_hhw_contacts"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "tx_tceq_hhw"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

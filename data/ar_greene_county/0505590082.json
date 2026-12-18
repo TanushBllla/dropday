@@ -1,0 +1,495 @@
+{
+  "region": "Bagwell Lake township, Greene County, AR",
+  "town": {
+    "name": "Bagwell Lake township",
+    "county": "Greene County, AR",
+    "geoid": "0505590082",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.nealandfill.com/, call Northeast Arkansas Regional Solid Waste Management District at (870) 239-5572.",
+  "sources": {
+    "ar_nea_locations": {
+      "title": "NEA Regional Solid Waste - Locations & Hours (holiday schedule for 2027)",
+      "url": "https://www.nealandfill.com/location-hours",
+      "last_checked": "2026-12-15"
+    },
+    "ar_nea_recycling": {
+      "title": "NEA Regional Solid Waste - Recycling Guidelines",
+      "url": "https://www.nealandfill.com/recycling",
+      "last_checked": "2026-12-15"
+    },
+    "ar_nea_dropoffs": {
+      "title": "NEA Regional Solid Waste - Recycling Drop Off Locations",
+      "url": "https://www.nealandfill.com/location-hours/recycling-drop-off-locations",
+      "last_checked": "2026-12-15"
+    },
+    "ar_nea_dumping": {
+      "title": "NEA Regional Solid Waste - Dumping and disposal rates",
+      "url": "https://www.nealandfill.com/dumping",
+      "last_checked": "2026-12-15"
+    },
+    "ar_deq_districts": {
+      "title": "DEQ - Regional Solid Waste Management Districts",
+      "url": "https://www.adeq.state.ar.us/sw/programs/rswmd.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "ar_deq_hhw": {
+      "title": "DEQ - Household Hazardous Waste Collection Centers",
+      "url": "https://www.adeq.state.ar.us/poa/recycling/hazwaste.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "ar_deq_ewaste": {
+      "title": "DEQ - E-waste Collection Centers",
+      "url": "https://www.adeq.state.ar.us/poa/recycling/ewaste.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "ar_deq_recycling": {
+      "title": "DEQ - Recycling Information",
+      "url": "https://www.adeq.state.ar.us/poa/recycling/",
+      "last_checked": "2026-12-15"
+    },
+    "ar_deq_electronics": {
+      "title": "DEQ - Electronics Reuse and Recycling",
+      "url": "https://adeq.state.ar.us/poa/recycling/electronics.aspx",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "Household hazardous waste",
+      "detail": "DEQ's list of household hazardous waste centers has none in Greene County. Paint, chemicals, aerosols and household batteries have no confirmed Greene County drop-off.",
+      "source": "ar_deq_hhw"
+    },
+    {
+      "topic": "Unposted hours",
+      "detail": "The Paragould (305 Airport Rd) and Marmaduke (149 Industrial Ave) recycling drop-offs are listed by the district with no hours.",
+      "source": "ar_nea_dropoffs"
+    },
+    {
+      "topic": "Holiday closures",
+      "detail": "The district posts only 2027 holidays. Closures for the rest of December 2026 (such as Christmas) are not posted, so call first.",
+      "source": "ar_nea_locations"
+    },
+    {
+      "topic": "Electronics",
+      "detail": "Arkansas gave DEQ authority to ban e-waste from landfills starting January 2010, but the ban has not been put in place.",
+      "source": "ar_deq_electronics"
+    },
+    {
+      "topic": "Page inconsistency",
+      "detail": "The district's Recycling page and Drop Off page list different Lawrence County addresses. Greene County entries match on both.",
+      "source": "ar_nea_recycling"
+    },
+    {
+      "topic": "Other electronics lead",
+      "detail": "DEQ's e-waste database lists Goodwill Industries of AR #526, 2800 Kings Hwy, Paragould, in Greene County. No hours or accepted items were readable, so OneTrip does not route to it. Call first.",
+      "source": "ar_deq_ewaste"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Greene County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "ar_nea_locations"
+    }
+  ],
+  "facilities": {
+    "ar_nea_main": {
+      "name": "NEA Regional Solid Waste recycling drop-off",
+      "address": "1810 Greene Rd 890, Paragould, AR 72450",
+      "where": "Northeast Arkansas Regional Solid Waste Management District, Paragould. The district's Locations & Hours page lists this address as its Recycling Drop-Off.",
+      "regular_hours": {
+        "Mon": [
+          [
+            "07:30",
+            "16:00"
+          ]
+        ],
+        "Tue": [
+          [
+            "07:30",
+            "16:00"
+          ]
+        ],
+        "Wed": [
+          [
+            "07:30",
+            "16:00"
+          ]
+        ],
+        "Thu": [
+          [
+            "07:30",
+            "16:00"
+          ]
+        ],
+        "Fri": [
+          [
+            "07:30",
+            "16:00"
+          ]
+        ]
+      },
+      "phone": "(870) 239-5572",
+      "sources": [
+        "ar_nea_locations",
+        "ar_nea_recycling",
+        "ar_deq_districts"
+      ],
+      "schedule_notes": [
+        "Open Monday to Friday, 7:30 am to 4:00 pm. Closed Saturday and Sunday.",
+        "Hours are posted on the district's Locations & Hours page. No lunch break is posted.",
+        "Holiday closures are posted for 2027 only. Call (870) 239-5572 before going on or near a 2026 holiday."
+      ],
+      "closures": [
+        "2027-01-01",
+        "2027-05-31",
+        "2027-07-05",
+        "2027-09-06",
+        "2027-11-11",
+        "2027-11-25",
+        "2027-11-26",
+        "2027-12-23",
+        "2027-12-24"
+      ],
+      "closures_checked": false,
+      "eligibility_known": true,
+      "eligibility": [
+        "The district serves all of Clay, Greene, Lawrence and Randolph counties, so any Greene County resident may use it."
+      ],
+      "prep": [
+        "Recycling is free if it meets the district's policies.",
+        "Do not bring plastic bags or garbage bags. Boxes work best.",
+        "Clean glass and cans. Bundle cardboard and newspaper. Do not mix water or antifreeze into used oil.",
+        "Take large electronics and appliances to the recycling center. Small electronics may go in the bin."
+      ]
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "facility",
+        "facility": "ar_nea_main",
+        "why": "The district takes monitors, computers, keyboards, laptops, phones and anything with a circuit board or a cord (TVs are not named). Take large items to the Paragould center. The Paragould (305 Airport Rd) and Marmaduke (149 Industrial Ave) bins are also listed, but the district posts no hours for them. Arkansas has not put its landfill ban on e-waste into effect, so e-waste can go in household trash unless a local landfill restricts it.",
+        "sources": [
+          "ar_nea_recycling",
+          "ar_nea_dropoffs",
+          "ar_deq_electronics"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "facility",
+        "facility": "ar_nea_main",
+        "why": "The district takes monitors, computers, keyboards, laptops, phones and anything with a circuit board or a cord (TVs are not named). Take large items to the Paragould center. The Paragould (305 Airport Rd) and Marmaduke (149 Industrial Ave) bins are also listed, but the district posts no hours for them. Arkansas has not put its landfill ban on e-waste into effect, so e-waste can go in household trash unless a local landfill restricts it.",
+        "sources": [
+          "ar_nea_recycling",
+          "ar_nea_dropoffs",
+          "ar_deq_electronics"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The district says it does not recycle plastic bags or garbage bags. It suggests taking clean plastic bags back to store bins such as Lowe's or Walmart. OneTrip can't pick a store for you. Call Northeast Arkansas Regional Solid Waste Management District at (870) 239-5572.",
+        "sources": [
+          "ar_nea_recycling"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "The state's household hazardous waste list (DEQ) has no collection center in Greene County. Call the district at (870) 239-5572 or DEQ at 501-682-0744 before you go. The district says paint cans are not accepted with its metal recycling. Call Northeast Arkansas Regional Solid Waste Management District at (870) 239-5572.",
+          "sources": [
+            "ar_deq_hhw",
+            "ar_nea_recycling"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "The pages we read do not say how Greene County residents should handle latex paint. The district does not take paint cans with metal recycling. Call (870) 239-5572. Call Northeast Arkansas Regional Solid Waste Management District at (870) 239-5572.",
+          "sources": [
+            "ar_deq_hhw",
+            "ar_nea_recycling"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. The state's household hazardous waste list (DEQ) has no collection center in Greene County. Call the district at (870) 239-5572 or DEQ at 501-682-0744 before you go. The district says paint cans are not accepted with its metal recycling. The pages we read do not say how Greene County residents should handle latex paint. The district does not take paint cans with metal recycling. Call (870) 239-5572. Call Northeast Arkansas Regional Solid Waste Management District at (870) 239-5572.",
+          "sources": [
+            "ar_deq_hhw",
+            "ar_nea_recycling"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "Neither the state nor the district pages we read say if alkaline batteries may go in the trash. The state's household hazardous waste list (DEQ) has no collection center in Greene County. Call the district at (870) 239-5572 or DEQ at 501-682-0744 before you go. Call Northeast Arkansas Regional Solid Waste Management District at (870) 239-5572.",
+          "sources": [
+            "ar_deq_hhw",
+            "ar_nea_recycling"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "The state's household hazardous waste list (DEQ) has no collection center in Greene County. DEQ says nickel-cadmium rechargeable batteries can be recycled through many retail outlets (locator: http://www.call2recycle.org/locator/). Call the district at (870) 239-5572 or DEQ at 501-682-0744 before you go. OneTrip can't pick a store for you. Call Northeast Arkansas Regional Solid Waste Management District at (870) 239-5572.",
+          "sources": [
+            "ar_deq_hhw",
+            "ar_deq_electronics"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "facility",
+          "facility": "ar_nea_main",
+          "why": "The district's recycling table lists auto batteries with waste motor oil, to be taken to the recycling center. Take them to the Paragould center at 1810 Greene Rd 890. Call (870) 239-5572 if unsure.",
+          "sources": [
+            "ar_nea_recycling"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. Neither the state nor the district pages we read say if alkaline batteries may go in the trash. The state's household hazardous waste list (DEQ) has no collection center in Greene County. Call the district at (870) 239-5572 or DEQ at 501-682-0744 before you go. The state's household hazardous waste list (DEQ) has no collection center in Greene County. DEQ says nickel-cadmium rechargeable batteries can be recycled through many retail outlets (locator: http://www.call2recycle.org/locator/). Call the district at (870) 239-5572 or DEQ at 501-682-0744 before you go. OneTrip can't pick a store for you. The district's recycling table lists auto batteries with waste motor oil, to be taken to the recycling center. Take them to the Paragould center at 1810 Greene Rd 890. Call (870) 239-5572 if unsure. Call Northeast Arkansas Regional Solid Waste Management District at (870) 239-5572.",
+          "sources": [
+            "ar_deq_hhw",
+            "ar_nea_recycling",
+            "ar_deq_electronics"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "facility",
+        "facility": "ar_nea_main",
+        "why": "The district takes motor oil, hydraulic fluid, diesel fuel and transmission fluid at its recycling center. Do not mix in water, antifreeze, leaves or debris.",
+        "sources": [
+          "ar_nea_recycling"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "The state's household hazardous waste list (DEQ) has no collection center in Greene County. Call the district at (870) 239-5572 or DEQ at 501-682-0744 before you go. Call Northeast Arkansas Regional Solid Waste Management District at (870) 239-5572.",
+        "sources": [
+          "ar_deq_hhw"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "Neither the district nor DEQ pages we read list clothing or textiles. Ask a local charity or the district at (870) 239-5572. Call Northeast Arkansas Regional Solid Waste Management District at (870) 239-5572.",
+        "sources": [
+          "ar_nea_recycling"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "The district's landfill takes wood waste (brush, limbs, clean wood) for a per-yard fee, but its pages do not say whether household loads go to the Paragould office address or a separate gate. Call (870) 239-5572. State law allows burning only your own yard waste. Call Northeast Arkansas Regional Solid Waste Management District at (870) 239-5572.",
+        "sources": [
+          "ar_nea_dumping"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "ar_nea_recycling",
+          "ar_nea_dropoffs"
+        ],
+        "why": "OneTrip couldn't confirm Bagwell Lake township's curbside pickup for paper and cardboard. Call Northeast Arkansas Regional Solid Waste Management District at (870) 239-5572."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The district's metal recycling says no aerosol cans. Ask the district at (870) 239-5572 what to do with empty cans. Call Northeast Arkansas Regional Solid Waste Management District at (870) 239-5572.",
+          "sources": [
+            "ar_nea_recycling"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "The district does not accept aerosol or paint cans with metal recycling. The state's household hazardous waste list (DEQ) has no collection center in Greene County. Call the district at (870) 239-5572 or DEQ at 501-682-0744 before you go. Call Northeast Arkansas Regional Solid Waste Management District at (870) 239-5572.",
+          "sources": [
+            "ar_nea_recycling",
+            "ar_deq_hhw"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "The district does not accept aerosol cans with metal recycling. The state's household hazardous waste list (DEQ) has no collection center in Greene County. Call the district at (870) 239-5572 or DEQ at 501-682-0744 before you go. Call Northeast Arkansas Regional Solid Waste Management District at (870) 239-5572.",
+          "sources": [
+            "ar_nea_recycling",
+            "ar_deq_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. The district does not accept aerosol or paint cans with metal recycling. The state's household hazardous waste list (DEQ) has no collection center in Greene County. Call the district at (870) 239-5572 or DEQ at 501-682-0744 before you go. The district does not accept aerosol cans with metal recycling. The state's household hazardous waste list (DEQ) has no collection center in Greene County. Call the district at (870) 239-5572 or DEQ at 501-682-0744 before you go. Call Northeast Arkansas Regional Solid Waste Management District at (870) 239-5572.",
+          "sources": [
+            "ar_nea_recycling",
+            "ar_deq_hhw"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Bagwell Lake township's policy for bottles and cans, so it won't guess. Call Northeast Arkansas Regional Solid Waste Management District at (870) 239-5572.",
+        "sources": [
+          "ar_deq_districts"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Bagwell Lake township's policy for fluorescent tubes, so it won't guess. Call Northeast Arkansas Regional Solid Waste Management District at (870) 239-5572.",
+          "sources": [
+            "ar_deq_districts"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Bagwell Lake township's policy for CFLs, so it won't guess. Call Northeast Arkansas Regional Solid Waste Management District at (870) 239-5572.",
+          "sources": [
+            "ar_deq_districts"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Bagwell Lake township's policy for LED and older-style bulbs, so it won't guess. Call Northeast Arkansas Regional Solid Waste Management District at (870) 239-5572.",
+          "sources": [
+            "ar_deq_districts"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Northeast Arkansas Regional Solid Waste Management District at (870) 239-5572.",
+          "sources": [
+            "ar_deq_districts"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Bagwell Lake township's policy for car tires, so it won't guess. Call Northeast Arkansas Regional Solid Waste Management District at (870) 239-5572.",
+        "sources": [
+          "ar_deq_districts"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Bagwell Lake township's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Northeast Arkansas Regional Solid Waste Management District at (870) 239-5572.",
+          "sources": [
+            "ar_deq_districts"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Bagwell Lake township's policy for large appliances, so it won't guess. Call Northeast Arkansas Regional Solid Waste Management District at (870) 239-5572.",
+          "sources": [
+            "ar_deq_districts"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Bagwell Lake township's policy for scrap metal, so it won't guess. Call Northeast Arkansas Regional Solid Waste Management District at (870) 239-5572.",
+          "sources": [
+            "ar_deq_districts"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Northeast Arkansas Regional Solid Waste Management District at (870) 239-5572.",
+          "sources": [
+            "ar_deq_districts"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Bagwell Lake township's policy for propane tanks, so it won't guess. Call Northeast Arkansas Regional Solid Waste Management District at (870) 239-5572.",
+          "sources": [
+            "ar_deq_districts"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Bagwell Lake township sends these, so it won't guess. Never put one in the trash or recycling. Call Northeast Arkansas Regional Solid Waste Management District at (870) 239-5572.",
+          "sources": [
+            "ar_nea_locations"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Northeast Arkansas Regional Solid Waste Management District at (870) 239-5572.",
+          "sources": [
+            "ar_deq_districts"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "ar_nea_locations"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

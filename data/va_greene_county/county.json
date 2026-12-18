@@ -1,0 +1,250 @@
+{
+ "_about": "Greene County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Greene County",
+ "state": "VA",
+ "sources": {
+  "va_greene_sw": {
+   "title": "Solid Waste Management | Greene County, VA",
+   "url": "https://www.greenecountyva.gov/196/Solid-Waste-Management",
+   "date": "undated web page (lists closures through January 2027)"
+  },
+  "va_greene_fees": {
+   "title": "2026 Tipping Fee Schedule",
+   "url": "https://www.greenecountyva.gov/DocumentCenter/View/1764/2026-Tipping-Fee-Schedule",
+   "date": "Tipping fees as of July 1, 2026"
+  },
+  "va_deq_guidance": {
+   "title": "Recycling & Disposal Guidance (Virginia DEQ)",
+   "url": "https://www.deq.virginia.gov/land-waste/waste-management/recycling/statewide-recycling-programs/recycling-guidance-by-material",
+   "date": "undated web page (not fetched: blocked)"
+  }
+ },
+ "facilities": {
+  "greene_solid_waste": {
+   "name": "Greene County Solid Waste Facility",
+   "address": "386 Mays Road, Ruckersville, VA 22968",
+   "where": "County landfill and recycling center on Mays Road.",
+   "phone": "434-985-5215",
+   "sources": [
+    "va_greene_sw",
+    "va_greene_fees"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Trash customers using the scales must be on the scales by 3:00 PM and unloaded by 3:30 PM.",
+    "Commercial trash is accepted only 8-10 AM on Saturdays.",
+    "The county page was updated with a one-time maintenance closure on Nov 8, 2025; hours above are the posted Monday-Saturday hours."
+   ],
+   "closures": [
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2027-01-01",
+    "2027-01-02"
+   ],
+   "closures_checked": true,
+   "eligibility_known": false,
+   "eligibility": [
+    "The county page does not say who may use the facility. It does not state a residency rule."
+   ],
+   "prep": [
+    "Payment is cash or check. Household trash, furniture, appliances and tires have fees; see the 2026 fee schedule.",
+    "Recycling listed with no fee: metal cans, aluminum cans and foil, corrugated cardboard, plastic #2 milk jugs only, newspaper, junk mail, phone books, magazines, car oil (no cooking oil), antifreeze."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "verify",
+   "facility": null,
+   "why": "The Greene County solid waste page does not list computers, laptops or TVs. Call 434-985-5215 to ask whether they are taken. Virginia DEQ's page was not readable, so the state rule could not be checked.",
+   "sources": [
+    "va_greene_sw"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county page lists only #2 milk jugs as accepted plastic, not bags. Ask the facility or use a store bag-return bin.",
+   "sources": [
+    "va_greene_sw"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "The Greene County solid waste page does not list this item, and Virginia's state environmental agency (DEQ) pages could not be read. Call the facility at 434-985-5215 before you go.",
+   "sources": [
+    "va_greene_sw"
+   ]
+  },
+  "yard_waste": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county page says it has a brush dump site. It will not take logs over 6 feet long and 20 inches across, or stumps with dirt on the root ball, and no trash or construction debris in the brush area. The 2026 fee schedule lists brush (tree trimmings) at $70 and does not show the unit; confirm fees and household use by phone.",
+   "sources": [
+    "va_greene_sw",
+    "va_greene_fees"
+   ]
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county page says it does not accept oil-based paint, construction paint and solvent wastes, or auto paint. Call 434-985-5215 for where to take it.",
+   "sources": [
+    "va_greene_sw"
+   ]
+  },
+  "paint_latex": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county page says it does not accept latex paint. Call 434-985-5215 to ask where to take it.",
+   "sources": [
+    "va_greene_sw"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "verify",
+   "facility": null,
+   "why": "The Greene County solid waste page does not list this item, and Virginia's state environmental agency (DEQ) pages could not be read. Call the facility at 434-985-5215 before you go.",
+   "sources": [
+    "va_greene_sw"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "verify",
+   "facility": null,
+   "why": "The Greene County solid waste page does not list this item, and Virginia's state environmental agency (DEQ) pages could not be read. Call the facility at 434-985-5215 before you go.",
+   "sources": [
+    "va_greene_sw"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "verify",
+   "facility": null,
+   "why": "The Greene County solid waste page does not list this item, and Virginia's state environmental agency (DEQ) pages could not be read. Call the facility at 434-985-5215 before you go.",
+   "sources": [
+    "va_greene_sw"
+   ]
+  },
+  "motor_oil": {
+   "route": "facility",
+   "facility": "greene_solid_waste",
+   "why": "The county page says car oil (not cooking oil) is recycled at no fee. It also takes antifreeze.",
+   "sources": [
+    "va_greene_sw"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county page says it does NOT accept cleaners (bathroom, drain, tile, pool), gasoline, kerosene, lighter or brake fluid, fertilizer, insecticide or weed killer. Call 434-985-5215 for another place.",
+   "sources": [
+    "va_greene_sw"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "The Greene County solid waste page does not list this item, and Virginia's state environmental agency (DEQ) pages could not be read. Call the facility at 434-985-5215 before you go.",
+   "sources": [
+    "va_greene_sw"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county page does not accept construction paint or solvent wastes. It does not mention spray paint cans; call 434-985-5215.",
+   "sources": [
+    "va_greene_sw"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "The Greene County solid waste page does not list this item, and Virginia's state environmental agency (DEQ) pages could not be read. Call the facility at 434-985-5215 before you go.",
+   "sources": [
+    "va_greene_sw"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "facility",
+   "facility": "greene_solid_waste",
+   "why": "The county page says corrugated cardboard, newspaper, junk mail, phone books and magazines are recycled at no fee at the Mays Road facility. The page does not mention curbside pickup.",
+   "sources": [
+    "va_greene_sw"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "State pages blocked",
+   "detail": "Virginia DEQ (deq.virginia.gov) returned 403 Access Denied, so state rules (e-waste, mercury, batteries, paint) were not read. Items depending on state law are marked verify.",
+   "source": "va_deq_guidance"
+  },
+  {
+   "topic": "No household hazardous waste event",
+   "detail": "No Greene County household hazardous waste day or program was found on the county page. The county says it does not take paint, cleaners, pesticides, fuels or mercury bulbs (it says Lowe's accepts fluorescent bulbs).",
+   "source": "va_greene_sw"
+  },
+  {
+   "topic": "Holiday closures",
+   "detail": "The facility is closed Dec 24-26, 2026 and Jan 1-2, 2027.",
+   "source": "va_greene_sw"
+  },
+  {
+   "topic": "Residency rule not stated",
+   "detail": "The county page does not say whether non-residents may use the facility.",
+   "source": "va_greene_sw"
+  }
+ ],
+ "contact": {
+  "name": "Greene County Solid Waste Management",
+  "phone": "434-985-5215",
+  "url": "https://www.greenecountyva.gov/196/Solid-Waste-Management"
+ },
+ "directory": {
+  "title": "Recycling & Disposal Guidance",
+  "url": "https://www.deq.virginia.gov/land-waste/waste-management/recycling/statewide-recycling-programs/recycling-guidance-by-material",
+  "agency": "Virginia DEQ"
+ },
+ "unverified": "Virginia DEQ pages were blocked (403), so statewide rules, paint, e-waste, battery and HHW programs were not read. Only the Greene County solid waste page, 2026 fee schedule and brochure were fetched. Textiles, batteries, aerosols and electronics are unanswered. DEQ page titles and URLs come from a web search, not from a page fetch.",
+ "layer_only": true
+}

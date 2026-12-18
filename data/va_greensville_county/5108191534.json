@@ -1,0 +1,505 @@
+{
+  "region": "District 3 area, Greensville County, VA",
+  "town": {
+    "name": "District 3 area",
+    "county": "Greensville County, VA",
+    "geoid": "5108191534",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.greensvillecountyva.gov/departments/adminstrative_building/refuse_collection.php, call Greensville County Refuse Collection / Landfill at (434) 348-4205.",
+  "sources": {
+    "va_gc_refuse": {
+      "title": "Greensville County: Refuse Collection (staffed collection sites)",
+      "url": "https://www.greensvillecountyva.gov/departments/adminstrative_building/refuse_collection.php",
+      "last_checked": "2026-12-15"
+    },
+    "va_gc_landfill": {
+      "title": "Greensville County: Landfill (hours, fees, items not accepted)",
+      "url": "https://www.greensvillecountyva.gov/departments/adminstrative_building/landfill.php",
+      "last_checked": "2026-12-15"
+    },
+    "va_gc_holiday": {
+      "title": "Greensville County: Holiday Schedule",
+      "url": "https://www.greensvillecountyva.gov/how_do_i/find/holiday_schedule.php",
+      "last_checked": "2026-12-15"
+    },
+    "va_deq_guidance": {
+      "title": "Virginia DEQ: Recycling and Disposal Guidance by Material",
+      "url": "https://www.deq.virginia.gov/land-waste/waste-management/recycling/statewide-recycling-programs/recycling-guidance-by-material",
+      "last_checked": "2026-12-15"
+    },
+    "va_deq_hw": {
+      "title": "Virginia DEQ: Hazardous Waste",
+      "url": "https://www.deq.virginia.gov/our-programs/land-waste/solid-hazardous-waste/hazardous-waste",
+      "last_checked": "2026-12-15"
+    },
+    "va_gc_sched": {
+      "title": "Greensville County: Schedule of Operations for staffed refuse collection sites (PDF)",
+      "url": "https://www.greensvillecountyva.gov/GC%20Refuge%20Site%20Schedule%20of%20Operations.pdf",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "State pages blocked",
+      "detail": "Virginia DEQ pages returned 403, so state policies (trash bans, paint, electronics, household hazardous waste) were not confirmed.",
+      "source": "va_deq_guidance"
+    },
+    {
+      "topic": "No county household hazardous waste or electronics program found",
+      "detail": "The county pages read list no HHW day, electronics drop-off or 2027 event dates.",
+      "source": "va_gc_refuse"
+    },
+    {
+      "topic": "Other sites",
+      "detail": "Sites #1, #5 and #11 are satellite sites with a recycle bin and compactor only; they are not routed for any item.",
+      "source": "va_gc_refuse"
+    },
+    {
+      "topic": "City of Emporia",
+      "detail": "Emporia is an independent city with its own layer. City residents pay landfill fees, so this layer is for county residents.",
+      "source": "va_gc_landfill"
+    },
+    {
+      "topic": "Holiday closures",
+      "detail": "County posts 2026-12-24, 2026-12-25 and 2027-01-01 closings for collection sites. No other 2027 dates are posted.",
+      "source": "va_gc_refuse"
+    },
+    {
+      "topic": "Site #6 address",
+      "detail": "County web page says 84 Fairground Road; the county schedule PDF says 85 Fairground Rd. Look for Washington Park.",
+      "source": "va_gc_sched"
+    },
+    {
+      "topic": "Landfill access",
+      "detail": "The landfill bills users monthly by mail and takes no cash. It takes waste only from Greensville County and the City of Emporia.",
+      "source": "va_gc_landfill"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Greensville County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "va_gc_refuse"
+    }
+  ],
+  "facilities": {
+    "gc_site_2": {
+      "name": "Greensville County collection site #2",
+      "address": "1340 Low Ground Road, Emporia, VA (ZIP not given by the county)",
+      "where": "Staffed county refuse collection site",
+      "regular_hours": {
+        "Tue": [
+          [
+            "07:00",
+            "19:00"
+          ]
+        ],
+        "Thu": [
+          [
+            "07:00",
+            "19:00"
+          ]
+        ],
+        "Sat": [
+          [
+            "07:00",
+            "19:00"
+          ]
+        ]
+      },
+      "phone": "(434) 348-4205",
+      "sources": [
+        "va_gc_refuse",
+        "va_gc_holiday",
+        "va_gc_sched"
+      ],
+      "schedule_notes": [
+        "Hours: 7:00 a.m. to 7:00 p.m. on the days shown, confirmed by the county's schedule of operations PDF."
+      ],
+      "closures": [
+        "2026-12-24",
+        "2026-12-25",
+        "2027-01-01"
+      ],
+      "closures_checked": true,
+      "eligibility_known": false,
+      "eligibility": [
+        "The county pages do not say who may use the sites. They are county-run sites."
+      ],
+      "prep": [
+        "Accepts newspaper, magazines, corrugated cardboard, batteries, aluminum, used oil, scrap metal, white goods and waste paper products."
+      ]
+    },
+    "gc_landfill": {
+      "name": "Greensville County Landfill",
+      "address": "980 Maclins Creek Road, Emporia, VA 23847",
+      "where": "About 4 miles west of Emporia, north of U.S. Route 58",
+      "regular_hours": {
+        "Mon": [
+          [
+            "08:00",
+            "15:30"
+          ]
+        ],
+        "Tue": [
+          [
+            "08:00",
+            "15:30"
+          ]
+        ],
+        "Wed": [
+          [
+            "08:00",
+            "15:30"
+          ]
+        ],
+        "Thu": [
+          [
+            "08:00",
+            "15:30"
+          ]
+        ],
+        "Fri": [
+          [
+            "08:00",
+            "15:30"
+          ]
+        ]
+      },
+      "phone": "(434) 348-3379",
+      "sources": [
+        "va_gc_landfill",
+        "va_gc_holiday"
+      ],
+      "schedule_notes": [
+        "Closed Saturday, Sunday and holidays.",
+        "The landfill page lists holiday closings as Jan 1, Jul 4, Thanksgiving (Nov 25) and Dec 25. The county holiday page gives Thanksgiving as Nov 26 and also lists Dec 24 and Dec 31 as county holidays, so call (434) 348-3379 before a holiday-week trip."
+      ],
+      "closures": [
+        "2026-12-25",
+        "2027-01-01"
+      ],
+      "closures_checked": false,
+      "eligibility_known": true,
+      "eligibility": [
+        "The landfill accepts waste only from Greensville County and the City of Emporia. Greensville County residents dispose of household waste free; Emporia residents pay fees."
+      ],
+      "prep": [
+        "No hazardous waste, free liquids (including waste oil) or non-empty drums.",
+        "Clean brush, limbs and stumps are free for county residents."
+      ]
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "The Greensville County pages do not list computers or TVs. Call the county at (434) 348-4205 before you go. The state page could not be read. Call Greensville County Refuse Collection / Landfill at (434) 348-4205.",
+        "sources": [
+          "va_gc_refuse"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "The Greensville County pages do not list computers or TVs. Call the county at (434) 348-4205 before you go. The state page could not be read. Call Greensville County Refuse Collection / Landfill at (434) 348-4205.",
+        "sources": [
+          "va_gc_refuse"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The Greensville County pages do not list this item. Call the county at (434) 348-4205 before you go. Call Greensville County Refuse Collection / Landfill at (434) 348-4205.",
+        "sources": [
+          "va_gc_refuse"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "The county pages do not list oil-based paint. The landfill does not accept hazardous waste or free liquids. Call (434) 348-4205 about disposal. Call Greensville County Refuse Collection / Landfill at (434) 348-4205.",
+          "sources": [
+            "va_gc_landfill"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "The Greensville County pages do not list this item. Call the county at (434) 348-4205 before you go. The state guidance page could not be read (blocked). Call Greensville County Refuse Collection / Landfill at (434) 348-4205.",
+          "sources": [
+            "va_gc_refuse"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. The county pages do not list oil-based paint. The landfill does not accept hazardous waste or free liquids. Call (434) 348-4205 about disposal. The Greensville County pages do not list this item. Call the county at (434) 348-4205 before you go. The state guidance page could not be read (blocked). Call Greensville County Refuse Collection / Landfill at (434) 348-4205.",
+          "sources": [
+            "va_gc_landfill",
+            "va_gc_refuse"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "County collection sites list 'batteries' without saying which kinds. Call (434) 348-4205 to ask whether alkaline batteries are taken. Call Greensville County Refuse Collection / Landfill at (434) 348-4205.",
+          "sources": [
+            "va_gc_refuse"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "County collection sites list 'batteries' without saying which kinds. Call (434) 348-4205 to ask whether rechargeable or lithium batteries are taken. Call Greensville County Refuse Collection / Landfill at (434) 348-4205.",
+          "sources": [
+            "va_gc_refuse"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "County collection sites list 'batteries' without saying which kinds. Call (434) 348-4205 to ask whether car batteries are taken. Call Greensville County Refuse Collection / Landfill at (434) 348-4205.",
+          "sources": [
+            "va_gc_refuse"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. County collection sites list 'batteries' without saying which kinds. Call (434) 348-4205 to ask whether alkaline batteries are taken. County collection sites list 'batteries' without saying which kinds. Call (434) 348-4205 to ask whether rechargeable or lithium batteries are taken. County collection sites list 'batteries' without saying which kinds. Call (434) 348-4205 to ask whether car batteries are taken. Call Greensville County Refuse Collection / Landfill at (434) 348-4205.",
+          "sources": [
+            "va_gc_refuse"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "facility",
+        "facility": "gc_site_2",
+        "why": "County collection site #2 accepts used oil (Tue, Thu, Sat, 7 a.m. to 7 p.m.). Sites #3, #4, #6, #7, #8, #9 and #10 take the same items on their own days. The landfill does not take waste oil.",
+        "sources": [
+          "va_gc_refuse"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "The county landfill does not accept hazardous waste, and no household hazardous waste day is posted. Call (434) 348-4205. Call Greensville County Refuse Collection / Landfill at (434) 348-4205.",
+        "sources": [
+          "va_gc_landfill"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The Greensville County pages do not list this item. Call the county at (434) 348-4205 before you go. Call Greensville County Refuse Collection / Landfill at (434) 348-4205.",
+        "sources": [
+          "va_gc_refuse"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "facility",
+        "facility": "gc_landfill",
+        "why": "The landfill takes clean brush, limbs and stumps, free for county residents. Wood with paint, metal or trash mixed in is charged $61 a ton.",
+        "sources": [
+          "va_gc_landfill"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "va_gc_refuse"
+        ],
+        "why": "OneTrip couldn't confirm District 3 area's curbside pickup for paper and cardboard. Call Greensville County Refuse Collection / Landfill at (434) 348-4205."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The Greensville County pages do not list this item. Call the county at (434) 348-4205 before you go. Call Greensville County Refuse Collection / Landfill at (434) 348-4205.",
+          "sources": [
+            "va_gc_refuse"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "Not listed by the county, and the landfill does not accept hazardous waste. Call (434) 348-4205. Call Greensville County Refuse Collection / Landfill at (434) 348-4205.",
+          "sources": [
+            "va_gc_landfill"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "Not listed by the county, and the landfill does not accept hazardous waste. Call (434) 348-4205. Call Greensville County Refuse Collection / Landfill at (434) 348-4205.",
+          "sources": [
+            "va_gc_landfill"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. Not listed by the county, and the landfill does not accept hazardous waste. Call (434) 348-4205. Call Greensville County Refuse Collection / Landfill at (434) 348-4205.",
+          "sources": [
+            "va_gc_landfill"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find District 3 area's policy for bottles and cans, so it won't guess. Call Greensville County Refuse Collection / Landfill at (434) 348-4205.",
+        "sources": [
+          "va_deq_guidance"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 3 area's policy for fluorescent tubes, so it won't guess. Call Greensville County Refuse Collection / Landfill at (434) 348-4205.",
+          "sources": [
+            "va_deq_guidance"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 3 area's policy for CFLs, so it won't guess. Call Greensville County Refuse Collection / Landfill at (434) 348-4205.",
+          "sources": [
+            "va_deq_guidance"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 3 area's policy for LED and older-style bulbs, so it won't guess. Call Greensville County Refuse Collection / Landfill at (434) 348-4205.",
+          "sources": [
+            "va_deq_guidance"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Greensville County Refuse Collection / Landfill at (434) 348-4205.",
+          "sources": [
+            "va_deq_guidance"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find District 3 area's policy for car tires, so it won't guess. Call Greensville County Refuse Collection / Landfill at (434) 348-4205.",
+        "sources": [
+          "va_deq_guidance"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 3 area's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Greensville County Refuse Collection / Landfill at (434) 348-4205.",
+          "sources": [
+            "va_deq_guidance"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 3 area's policy for large appliances, so it won't guess. Call Greensville County Refuse Collection / Landfill at (434) 348-4205.",
+          "sources": [
+            "va_deq_guidance"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 3 area's policy for scrap metal, so it won't guess. Call Greensville County Refuse Collection / Landfill at (434) 348-4205.",
+          "sources": [
+            "va_deq_guidance"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Greensville County Refuse Collection / Landfill at (434) 348-4205.",
+          "sources": [
+            "va_deq_guidance"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 3 area's policy for propane tanks, so it won't guess. Call Greensville County Refuse Collection / Landfill at (434) 348-4205.",
+          "sources": [
+            "va_deq_guidance"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where District 3 area sends these, so it won't guess. Never put one in the trash or recycling. Call Greensville County Refuse Collection / Landfill at (434) 348-4205.",
+          "sources": [
+            "va_gc_refuse"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Greensville County Refuse Collection / Landfill at (434) 348-4205.",
+          "sources": [
+            "va_deq_guidance"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "va_gc_refuse"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

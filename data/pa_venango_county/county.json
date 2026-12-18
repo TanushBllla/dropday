@@ -1,0 +1,292 @@
+{
+ "_about": "Venango County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Venango County",
+ "state": "PA",
+ "sources": {
+  "pa_venango_rec_home": {
+   "title": "Venango County Community Recycling Center (county Recycling page)",
+   "url": "https://www.venangocountypa.gov/departments/planning_commission/recycling/index.php",
+   "date": "undated web page"
+  },
+  "pa_venango_rec_municipalities": {
+   "title": "Venango County Recycling: Municipalities (curbside, drop-off sites, materials)",
+   "url": "https://www.venangocountypa.gov/departments/planning_commission/recycling/municipalities.php",
+   "date": "undated web page"
+  },
+  "pa_venango_rec_prep": {
+   "title": "Venango County Recycling: Preparing Recycling",
+   "url": "https://www.venangocountypa.gov/departments/planning_commission/recycling/preparing_recycling.php",
+   "date": "undated web page"
+  },
+  "pa_venango_rec_events": {
+   "title": "Venango County Recycling: Events (2026 HHW and electronics dates, tire program)",
+   "url": "https://www.venangocountypa.gov/departments/planning_commission/recycling/events.php",
+   "date": "undated web page, shows 2026 dates"
+  },
+  "pa_venango_rec_hhw": {
+   "title": "Venango County Recycling: Hazardous Waste list",
+   "url": "https://www.venangocountypa.gov/departments/planning_commission/recycling/hazardous_waste.php",
+   "date": "undated web page"
+  },
+  "pa_dep_hhw": {
+   "title": "PA DEP: Household Hazardous Waste",
+   "url": "https://www.pa.gov/agencies/dep/residents/recycling-and-disposal/household-hazardous-waste",
+   "date": "undated web page (copyright 2026)"
+  },
+  "pa_dep_hhw_events": {
+   "title": "PA DEP: HHW Collection Programs by county",
+   "url": "https://www.pa.gov/agencies/dep/programs-and-services/waste-programs/solid-waste-programs/hazardous-waste-program/household/hhw-collection-programs",
+   "date": "undated web page, lists 2026 events"
+  },
+  "pa_dep_electronics": {
+   "title": "PA DEP: Electronics (Covered Device Recycling Act)",
+   "url": "https://www.pa.gov/agencies/dep/residents/recycling-and-disposal/electronics",
+   "date": "undated web page (copyright 2026)"
+  },
+  "pa_dep_cdra_sites": {
+   "title": "PA DEP: 2024 CDRA Collection Sites (PDF)",
+   "url": "https://files.dep.state.pa.us/Waste/Recycling/RecyclingPortalFiles/Documents/2024/2024_Collection_Sites.pdf",
+   "date": "2024"
+  },
+  "pa_dep_coordinators": {
+   "title": "PA DEP: County Recycling Coordinators",
+   "url": "https://www.pa.gov/agencies/dep/programs-and-services/waste-programs/recycling-in-pennsylvania/public-recycling-resources/county-recycling-coordinators",
+   "date": "undated web page"
+  },
+  "pa_dep_curbside_special": {
+   "title": "PA DEP: Special Waste Materials Curbside Collection Programs",
+   "url": "https://www.pa.gov/agencies/dep/residents/recycling-and-disposal/special-waste-materials-curbside-collection-programs",
+   "date": "undated web page"
+  }
+ },
+ "facilities": {
+  "venango_recycling_center": {
+   "name": "Venango County Community Recycling Center",
+   "address": "134 Hangar Drive, Franklin, PA 16323",
+   "where": "County recycling center and drop-off site, Franklin",
+   "phone": "814-432-9674",
+   "sources": [
+    "pa_venango_rec_home",
+    "pa_venango_rec_municipalities",
+    "pa_venango_rec_prep",
+    "pa_venango_rec_events"
+   ],
+   "regular_hours": {
+    "Tue": [
+     [
+      "11:00",
+      "19:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "11:00",
+      "19:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "The county page lists Tuesday and Thursday 11:00 AM to 7:00 PM, closed other days, 'except legal holidays'.",
+    "Tires are taken on Tuesdays and Thursdays only with pre-registration (814-432-9674), for a fee. Tires are not part of this plan.",
+    "Household hazardous waste and electronics are collected only on one-day events. Those are separate from the weekly hours, and need registration (www.nobleenviro.com or 412-567-6566).",
+    "The county Events page says tire drop-off runs until 6:00 PM on Tuesdays and Thursdays, while the main page says the center is open until 7:00 PM. Hours in this plan follow the main page; call 814-432-9674 if you are cutting it close."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": false,
+   "eligibility": [
+    "The county page calls this a Venango County drop-off recycling site. It does not state a residency rule."
+   ],
+   "prep": [
+    "Cardboard: corrugated only, clean, no food or oil.",
+    "Paper, magazines and newspaper: bundle or put in paper bags or boxes.",
+    "Cans: rinse and crush. Aerosol cans only if the contents are fully used up.",
+    "Glass bottles: all colors, rinsed. No plate glass, mirrors or windows.",
+    "Plastic: bottles coded 1, 2 and 5. No plastic bags."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "verify",
+   "facility": null,
+   "why": "Venango County has no weekly electronics drop-off. The county's electronics events in 2026 were Feb 28, May 30, Aug 1 and Oct 31 and none are posted for 2027 yet; they need registration (nobleenviro.com or 412-567-6566). PA DEP says manufacturers must provide recycling for TVs, computers and monitors, and its 2024 collection-site list names Goodwill stores in Cranberry, Seneca, Oil City and Franklin and the Franklin Salvation Army as collection sites. That list is from 2024, so call first to confirm the site still takes electronics.",
+   "sources": [
+    "pa_venango_rec_events",
+    "pa_dep_electronics",
+    "pa_dep_cdra_sites"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county recycling page says plastic bags are not accepted at the drop-off sites. The county does not say what to do with them instead, so ask the county recycling office at 814-432-9674.",
+   "sources": [
+    "pa_venango_rec_prep"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county and state pages do not list a textile drop-off. Ask the county recycling office at 814-432-9674 or your municipality.",
+   "sources": [
+    "pa_venango_rec_municipalities"
+   ]
+  },
+  "yard_waste": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages do not list yard waste. Cities and townships run their own services, so call your municipality or the county recycling office at 814-432-9674.",
+   "sources": [
+    "pa_venango_rec_municipalities"
+   ]
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county lists oil-based and enamel paint as hazardous waste for its one-day collection, and none is posted for 2027 yet. Registration is needed (nobleenviro.com or 412-567-6566). PA DEP says that if there is no program or you must discard it sooner, small amounts may go in regular trash only when absorbed with cat litter or sawdust, packaged to prevent leaks, and put out over several pickups.",
+   "sources": [
+    "pa_venango_rec_events",
+    "pa_dep_hhw_events",
+    "pa_venango_rec_hhw",
+    "pa_dep_hhw"
+   ]
+  },
+  "paint_latex": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county and state pages do not name latex paint. PA DEP says water-based liquids may go in regular trash after they evaporate, if you follow the label and package the residue so it cannot leak. Check with the county recycling office at 814-432-9674 before you rely on that.",
+   "sources": [
+    "pa_dep_hhw",
+    "pa_venango_rec_hhw"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "verify",
+   "facility": null,
+   "why": "PA DEP points residents to the Call2Recycle locator (call2recycle.org/locator) for single-use and rechargeable batteries. It is a list of many retail sites, so OneTrip cannot pick one for you.",
+   "sources": [
+    "pa_dep_hhw"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "verify",
+   "facility": null,
+   "why": "PA DEP points residents to the Call2Recycle drop-off locator (call2recycle.org/locator) for rechargeable batteries and cell phones. It is a list of many retail sites, so OneTrip cannot pick one for you.",
+   "sources": [
+    "pa_dep_hhw"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county lists car battery acid as hazardous waste for its one-day events, and none are posted for 2027 yet. Neither the county nor DEP pages name a year-round car battery drop-off. Call the county recycling office at 814-432-9674.",
+   "sources": [
+    "pa_venango_rec_hhw",
+    "pa_venango_rec_events",
+    "pa_dep_hhw"
+   ]
+  },
+  "motor_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "PA DEP says to use RecycleSearch (recyclesearch.com) or your county recycling coordinator to find a used motor oil site. The county lists automotive oils for its one-day collection, and none is posted for 2027 yet. Call 814-432-9684.",
+   "sources": [
+    "pa_dep_hhw",
+    "pa_venango_rec_hhw",
+    "pa_venango_rec_events"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "Venango County takes household chemicals only at one-day events (2026: Feb 28, May 30, Aug 1, Oct 31, 9 AM to 1 PM, at 134 Hangar Drive, Franklin). Registration is required at nobleenviro.com or 412-567-6566. No 2027 dates are posted yet.",
+   "sources": [
+    "pa_venango_rec_events",
+    "pa_dep_hhw_events",
+    "pa_venango_rec_hhw"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "facility",
+   "facility": "venango_recycling_center",
+   "why": "The county says empty aerosol cans go in with the metal cans, but only if the contents have been used up. Take them to the Venango County Community Recycling Center on Tuesdays or Thursdays.",
+   "sources": [
+    "pa_venango_rec_prep",
+    "pa_venango_rec_municipalities"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county and state pages do not say how to handle cans that still have paint in them. Do not put them in the recycling bin, since the county accepts only empty cans. Ask at 814-432-9674.",
+   "sources": [
+    "pa_venango_rec_prep",
+    "pa_venango_rec_hhw"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county and state pages do not say how to handle cans that still have contents. Do not put them in the recycling bin, since the county accepts only empty cans. Ask at 814-432-9674.",
+   "sources": [
+    "pa_venango_rec_prep",
+    "pa_venango_rec_hhw"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "facility",
+   "facility": "venango_recycling_center",
+   "why": "Oil City and Franklin have curbside recycling (Oil City 814-678-3017, Franklin 814-437-7841). Everywhere else, take clean corrugated cardboard, paper, magazines and newspaper to the Venango County Community Recycling Center on Tuesdays or Thursdays. The county also lists a drop-off at the Two Mile Run County Park Nature Lodge, but gives no address or hours.",
+   "sources": [
+    "pa_venango_rec_municipalities",
+    "pa_venango_rec_prep",
+    "pa_venango_rec_home"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "No 2027 hazardous waste or electronics dates",
+   "detail": "The county's 2026 events (Feb 28, May 30, Aug 1, Oct 31) are all over. No 2027 dates are posted yet. Events need registration at www.nobleenviro.com or 412-567-6566.",
+   "source": "pa_venango_rec_events"
+  },
+  {
+   "topic": "Weekly hours are short",
+   "detail": "The recycling center is open only Tuesday and Thursday, 11 AM to 7 PM, except legal holidays. Holiday dates are not listed on the page.",
+   "source": "pa_venango_rec_home"
+  },
+  {
+   "topic": "Second drop-off site has no hours",
+   "detail": "The county lists the Two Mile Run County Park Nature Lodge as a drop-off site for paper, cardboard and cans, with no address or hours, so OneTrip does not route to it.",
+   "source": "pa_venango_rec_municipalities"
+  },
+  {
+   "topic": "Residency rule not stated",
+   "detail": "The county page does not say whether non-residents may use the recycling center.",
+   "source": "pa_venango_rec_home"
+  },
+  {
+   "topic": "Newer county plan not read",
+   "detail": "The county page says a 2024 solid waste plan was approved, but its PDF link points to a 2014 plan, so no plan was used. Only county web pages and DEP pages were read.",
+   "source": "pa_venango_rec_events"
+  },
+  {
+   "topic": "Event dates differ by page",
+   "detail": "The county Events page lists 2026 events on Feb 28, May 30, Aug 1 and Oct 31. DEP's county list shows only May 30, Aug 1 and Oct 31. All are past. Check both pages for 2027 dates.",
+   "source": "pa_dep_hhw_events"
+  }
+ ],
+ "contact": {
+  "name": "Venango County Recycling Coordinator (Erik Johnson); PA DEP recycling hotline 1-800-346-4242",
+  "phone": "814-432-9684",
+  "url": "https://www.venangocountypa.gov/departments/planning_commission/recycling/index.php"
+ },
+ "directory": {
+  "title": "PA DEP: County Recycling Coordinators",
+  "url": "https://www.pa.gov/agencies/dep/programs-and-services/waste-programs/recycling-in-pennsylvania/public-recycling-resources/county-recycling-coordinators",
+  "agency": "Pennsylvania Department of Environmental Protection"
+ },
+ "unverified": "Not confirmed: legal holiday closure dates, residency limits, whether the center takes electronics or batteries outside events, Two Mile Run address and hours, yard waste and textile options, and any 2027 event dates. DEP's page does not state a trash ban for electronics in the text read, so none is claimed. No official statewide paint or mercury thermostat program page was found for PA in this pass.",
+ "layer_only": true
+}

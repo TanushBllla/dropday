@@ -1,0 +1,435 @@
+{
+  "region": "Arcadia East area, DeSoto County, FL",
+  "town": {
+    "name": "Arcadia East area",
+    "county": "DeSoto County, FL",
+    "geoid": "1202790065",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.desotobocc.com/206/Landfill, call DeSoto County Landfill & Environmental Services at 863-993-4826.",
+  "sources": {
+    "fl_desoto_landfill": {
+      "title": "DeSoto County Landfill (Landfill & Environmental Services)",
+      "url": "https://www.desotobocc.com/206/Landfill",
+      "last_checked": "2026-12-15"
+    },
+    "fl_desoto_hhwday": {
+      "title": "DeSoto County Hazardous Waste Collection Day",
+      "url": "https://www.desotobocc.com/207/Hazardous-Waste-Collection-Day",
+      "last_checked": "2026-12-15"
+    },
+    "fl_desoto_tipping": {
+      "title": "DeSoto County Landfill Tipping Fees",
+      "url": "https://www.desotobocc.com/209/Tipping-Fees",
+      "last_checked": "2026-12-15"
+    },
+    "fl_desoto_yard": {
+      "title": "DeSoto County Yard Waste Pick Up",
+      "url": "https://www.desotobocc.com/211/Yard-Waste-Pick-Up",
+      "last_checked": "2026-12-15"
+    },
+    "fl_dep_battery": {
+      "title": "Florida DEP Battery Main Page",
+      "url": "https://floridadep.gov/waste/permitting-compliance-assistance/content/battery-main-page",
+      "last_checked": "2026-12-15"
+    },
+    "fl_dep_battery_sheet": {
+      "title": "Florida DEP Battery Fact Sheet (2024 version)",
+      "url": "https://floridadep.gov/sites/default/files/Battery%20Fact%20Sheet-2024%20ver.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "fl_dep_mercury": {
+      "title": "Florida DEP Mercury Main Page",
+      "url": "https://floridadep.gov/waste/permitting-compliance-assistance/content/mercury-main-page",
+      "last_checked": "2026-12-15"
+    },
+    "fl_dep_hhw": {
+      "title": "Florida DEP Household Hazardous Waste",
+      "url": "https://floridadep.gov/waste/permitting-compliance-assistance/content/household-hazardous-waste",
+      "last_checked": "2026-12-15"
+    },
+    "fl_dep_wastereduction": {
+      "title": "Florida DEP Waste Reduction",
+      "url": "https://floridadep.gov/waste/waste-reduction",
+      "last_checked": "2026-12-15"
+    },
+    "fl_dep_hhw_contacts": {
+      "title": "Florida DEP HHW county contacts page (list names DeSoto: 863-993-4829)",
+      "url": "https://floridadep.gov/waste/permitting-compliance-assistance/documents/florida-county-household-hazardous-waste-contacts",
+      "last_checked": "2026-12-15"
+    },
+    "fl_desoto_recycling": {
+      "title": "DeSoto County Recycling Program - Now Accepting Plastic (flyer image on the county page)",
+      "url": "https://www.desotobocc.com/208/Recycling-Program---Now-Accepting-Plastic",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No 2027 collection date",
+      "detail": "The Hazardous Waste Collection Day is every March, 9 am to 1 pm, but no 2027 date is posted.",
+      "source": "fl_desoto_hhwday"
+    },
+    {
+      "topic": "Fees",
+      "detail": "In-county garbage, yard and construction debris is $42 per ton at the landfill. Cash, local checks, or cards with an extra fee.",
+      "source": "fl_desoto_tipping"
+    },
+    {
+      "topic": "Fluorescent bulbs and mercury",
+      "detail": "Florida DEP says household lamps are exempt from state lamp policies, but mercury devices such as thermostats from homes may not go to landfills. The county pages do not list a drop-off for them.",
+      "source": "fl_dep_mercury"
+    },
+    {
+      "topic": "Hours source",
+      "detail": "Monday to Saturday 7:30 am to 5:30 pm comes from the county recycling flyer and Collection Day page; the landfill page says be on the scale by 5:00 PM.",
+      "source": "fl_desoto_recycling"
+    },
+    {
+      "topic": "Recycling accepted",
+      "detail": "Recycling trailers take paper, cardboard, aluminum and steel cans and plastic bottles/containers #1-6. No glass, no plastic bags, no lids.",
+      "source": "fl_desoto_recycling"
+    },
+    {
+      "topic": "Tire page",
+      "detail": "The Tire Amnesty Day page is an image only and was not read.",
+      "source": "fl_desoto_landfill"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from DeSoto County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "fl_desoto_landfill"
+    }
+  ],
+  "facilities": {},
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "The county pages do not list computers, laptops or TVs. Florida DEP says unwanted electronics should be recycled, but the pages read did not give a statewide trash ban for households. Call the landfill at 863-993-4826 before you go. Call DeSoto County Landfill & Environmental Services at 863-993-4826.",
+        "sources": [
+          "fl_desoto_landfill",
+          "fl_dep_wastereduction"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "The county pages do not list computers, laptops or TVs. Florida DEP says unwanted electronics should be recycled, but the pages read did not give a statewide trash ban for households. Call the landfill at 863-993-4826 before you go. Call DeSoto County Landfill & Environmental Services at 863-993-4826.",
+        "sources": [
+          "fl_desoto_landfill",
+          "fl_dep_wastereduction"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The county recycling flyer (March 2026) says plastic bags of any kind are not accepted at the landfill recycling trailers. No bag drop-off was found. Call 863-993-4826. Call DeSoto County Landfill & Environmental Services at 863-993-4826.",
+        "sources": [
+          "fl_desoto_recycling"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "The DeSoto County Landfill page says paint, motor and hydraulic oil, and batteries go upright in the lean-to behind the scale house. Free for residents only, up to 5 gallons of oil per household per day. Same items are taken at the March Hazardous Waste Collection Day. Call DeSoto County Landfill & Environmental Services at 863-993-4826.",
+          "sources": [
+            "fl_desoto_landfill",
+            "fl_desoto_hhwday"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "The DeSoto County Landfill page says paint, motor and hydraulic oil, and batteries go upright in the lean-to behind the scale house. Free for residents only, up to 5 gallons of oil per household per day. The pages read do not say if dried latex paint may go in the trash. Call DeSoto County Landfill & Environmental Services at 863-993-4826.",
+          "sources": [
+            "fl_desoto_landfill",
+            "fl_desoto_hhwday"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. The DeSoto County Landfill page says paint, motor and hydraulic oil, and batteries go upright in the lean-to behind the scale house. Free for residents only, up to 5 gallons of oil per household per day. Same items are taken at the March Hazardous Waste Collection Day. The DeSoto County Landfill page says paint, motor and hydraulic oil, and batteries go upright in the lean-to behind the scale house. Free for residents only, up to 5 gallons of oil per household per day. The pages read do not say if dried latex paint may go in the trash. Call DeSoto County Landfill & Environmental Services at 863-993-4826.",
+          "sources": [
+            "fl_desoto_landfill",
+            "fl_desoto_hhwday"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "home",
+          "why": "No trip needed: florida DEP says alkaline batteries (AA, AAA, C, D, 9-volt) can go in the trash under state law.",
+          "sources": [
+            "fl_dep_battery_sheet",
+            "fl_dep_battery"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "Florida law bans putting nickel-cadmium and small sealed lead-acid rechargeable batteries in the trash. The landfill lists 'batteries' for its lean-to but does not say which types, so call 863-993-4826 before taking lithium or button cells. Tape the terminals of lithium batteries. Stores may also take them (Call2Recycle locator). Call DeSoto County Landfill & Environmental Services at 863-993-4826.",
+          "sources": [
+            "fl_desoto_landfill",
+            "fl_dep_battery",
+            "fl_dep_battery_sheet"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "The landfill lists 'batteries' for the lean-to behind the scale house but does not say which types. Call 863-993-4826 to confirm car batteries. Florida DEP says retailers must take back car and boat batteries as trade-ins for new ones. Call DeSoto County Landfill & Environmental Services at 863-993-4826.",
+          "sources": [
+            "fl_desoto_landfill",
+            "fl_dep_battery_sheet"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. No trip needed: florida DEP says alkaline batteries (AA, AAA, C, D, 9-volt) can go in the trash under state law. Florida law bans putting nickel-cadmium and small sealed lead-acid rechargeable batteries in the trash. The landfill lists 'batteries' for its lean-to but does not say which types, so call 863-993-4826 before taking lithium or button cells. Tape the terminals of lithium batteries. Stores may also take them (Call2Recycle locator). The landfill lists 'batteries' for the lean-to behind the scale house but does not say which types. Call 863-993-4826 to confirm car batteries. Florida DEP says retailers must take back car and boat batteries as trade-ins for new ones. Call DeSoto County Landfill & Environmental Services at 863-993-4826.",
+          "sources": [
+            "fl_dep_battery_sheet",
+            "fl_dep_battery",
+            "fl_desoto_landfill"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "Used motor oil is accepted during normal hours, Monday to Saturday, free for residents only, up to 5 gallons per day. Keep containers closed and upright in the lean-to. Call DeSoto County Landfill & Environmental Services at 863-993-4826.",
+        "sources": [
+          "fl_desoto_landfill",
+          "fl_desoto_hhwday"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "Pesticides, pool chemicals, solvents, cleaners, antifreeze and similar items are taken at the free residents-only Hazardous Waste Collection Day, held every March, 9 am to 1 pm, at the landfill. No 2027 date is posted yet. Call 863-993-4826. Call DeSoto County Landfill & Environmental Services at 863-993-4826.",
+        "sources": [
+          "fl_desoto_hhwday"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The county pages read do not list clothes or textiles. Call the landfill at 863-993-4826. Call DeSoto County Landfill & Environmental Services at 863-993-4826.",
+        "sources": [
+          "fl_desoto_landfill"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "The landfill takes tree trimmings, mulch, logs, grass clippings and leaves at its yard trash area. Take everything out of plastic bags. In-county yard debris is $42 per ton. Womack Sanitation also picks up yard debris monthly for its customers (863-494-1580). Call DeSoto County Landfill & Environmental Services at 863-993-4826.",
+        "sources": [
+          "fl_desoto_landfill",
+          "fl_desoto_tipping",
+          "fl_desoto_yard"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "fl_desoto_recycling",
+          "fl_desoto_landfill"
+        ],
+        "why": "OneTrip couldn't confirm Arcadia East area's curbside pickup for paper and cardboard. Call DeSoto County Landfill & Environmental Services at 863-993-4826."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The county recycling flyer says hazardous aerosol cans (spray paint, bug spray) are not accepted for recycling. It does not say what to do with empty cans. Call 863-993-4826. Call DeSoto County Landfill & Environmental Services at 863-993-4826.",
+          "sources": [
+            "fl_desoto_recycling"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "The county recycling flyer says spray paint and other hazardous aerosol cans are not accepted in the recycling trailers. Paint is taken at the landfill lean-to, but spray paint cans are not listed. Call 863-993-4826. Call DeSoto County Landfill & Environmental Services at 863-993-4826.",
+          "sources": [
+            "fl_desoto_recycling",
+            "fl_desoto_landfill",
+            "fl_desoto_hhwday"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "The county recycling flyer says hazardous aerosol cans (bug spray, etc.) are not accepted in the recycling trailers. The March collection day takes household hazardous waste such as solvents and cleaners but does not list aerosols. Call 863-993-4826. Call DeSoto County Landfill & Environmental Services at 863-993-4826.",
+          "sources": [
+            "fl_desoto_recycling",
+            "fl_desoto_hhwday"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. The county recycling flyer says spray paint and other hazardous aerosol cans are not accepted in the recycling trailers. Paint is taken at the landfill lean-to, but spray paint cans are not listed. Call 863-993-4826. The county recycling flyer says hazardous aerosol cans (bug spray, etc.) are not accepted in the recycling trailers. The March collection day takes household hazardous waste such as solvents and cleaners but does not list aerosols. Call 863-993-4826. Call DeSoto County Landfill & Environmental Services at 863-993-4826.",
+          "sources": [
+            "fl_desoto_recycling",
+            "fl_desoto_landfill",
+            "fl_desoto_hhwday"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Arcadia East area's policy for bottles and cans, so it won't guess. Call DeSoto County Landfill & Environmental Services at 863-993-4826.",
+        "sources": [
+          "fl_dep_hhw"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Arcadia East area's policy for fluorescent tubes, so it won't guess. Call DeSoto County Landfill & Environmental Services at 863-993-4826.",
+          "sources": [
+            "fl_dep_hhw"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Arcadia East area's policy for CFLs, so it won't guess. Call DeSoto County Landfill & Environmental Services at 863-993-4826.",
+          "sources": [
+            "fl_dep_hhw"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Arcadia East area's policy for LED and older-style bulbs, so it won't guess. Call DeSoto County Landfill & Environmental Services at 863-993-4826.",
+          "sources": [
+            "fl_dep_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call DeSoto County Landfill & Environmental Services at 863-993-4826.",
+          "sources": [
+            "fl_dep_hhw"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Arcadia East area's policy for car tires, so it won't guess. Call DeSoto County Landfill & Environmental Services at 863-993-4826.",
+        "sources": [
+          "fl_dep_hhw"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Arcadia East area's policy for fridges, freezers and other cooling appliances, so it won't guess. Call DeSoto County Landfill & Environmental Services at 863-993-4826.",
+          "sources": [
+            "fl_dep_hhw"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Arcadia East area's policy for large appliances, so it won't guess. Call DeSoto County Landfill & Environmental Services at 863-993-4826.",
+          "sources": [
+            "fl_dep_hhw"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Arcadia East area's policy for scrap metal, so it won't guess. Call DeSoto County Landfill & Environmental Services at 863-993-4826.",
+          "sources": [
+            "fl_dep_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call DeSoto County Landfill & Environmental Services at 863-993-4826.",
+          "sources": [
+            "fl_dep_hhw"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Arcadia East area's policy for propane tanks, so it won't guess. Call DeSoto County Landfill & Environmental Services at 863-993-4826.",
+          "sources": [
+            "fl_dep_hhw"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Arcadia East area sends these, so it won't guess. Never put one in the trash or recycling. Call DeSoto County Landfill & Environmental Services at 863-993-4826.",
+          "sources": [
+            "fl_desoto_landfill"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call DeSoto County Landfill & Environmental Services at 863-993-4826.",
+          "sources": [
+            "fl_dep_hhw"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "fl_desoto_landfill"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

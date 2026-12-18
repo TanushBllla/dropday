@@ -1,0 +1,522 @@
+{
+  "region": "District 601 area, Prince Edward County, VA",
+  "town": {
+    "name": "District 601 area",
+    "county": "Prince Edward County, VA",
+    "geoid": "5114792603",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.co.prince-edward.va.us/Departments/Waste-Management, call Prince Edward County at 434-392-8837.",
+  "sources": {
+    "pe_waste": {
+      "title": "Prince Edward County Waste Management",
+      "url": "https://www.co.prince-edward.va.us/Departments/Waste-Management",
+      "last_checked": "2026-12-15"
+    },
+    "pe_recycling": {
+      "title": "Prince Edward County Recycling",
+      "url": "https://www.co.prince-edward.va.us/Departments/Waste-Management/Recycling",
+      "last_checked": "2026-12-15"
+    },
+    "pe_schedule2026": {
+      "title": "Prince Edward County Landfill Operating Schedule - 2026",
+      "url": "https://www.co.prince-edward.va.us/files/assets/county/v/2/waste/documents/2026-landfill-operating-schedule-rev-9-2026.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "pe_siteregs": {
+      "title": "Prince Edward County Convenience Centers Site Regulations",
+      "url": "https://www.co.prince-edward.va.us/files/assets/county/v/1/waste/documents/convenience-centers-site-r.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "district_601_area_items_1": {
+      "title": "District 601 area: Recycling information",
+      "url": "https://www.deq.virginia.gov/",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "State pages blocked",
+      "detail": "Virginia DEQ (deq.virginia.gov) returned 403 to us, so state law on electronics, mercury bulbs, paint and household hazardous waste was not read.",
+      "source": "pe_waste"
+    },
+    {
+      "topic": "Hazardous waste",
+      "detail": "County pages list no household hazardous waste days or site.",
+      "source": "pe_recycling"
+    },
+    {
+      "topic": "Addresses",
+      "detail": "Convenience center towns and ZIPs are not on the county page; Prospect and Worsham street numbers differ between the page text and linked map image names.",
+      "source": "pe_waste"
+    },
+    {
+      "topic": "Holiday closures",
+      "detail": "County says convenience centers and the landfill are closed Christmas Day and New Year's Day (Dec 25, 2026 and Jan 1, 2027). The landfill closes at noon Dec 24 and Dec 26; the county does not say if convenience centers do.",
+      "source": "pe_waste"
+    },
+    {
+      "topic": "Residents only",
+      "detail": "Convenience centers are for Prince Edward County residents and property owners only; no commercial waste.",
+      "source": "pe_siteregs"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Prince Edward County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "pe_waste"
+    }
+  ],
+  "facilities": {
+    "pe_cc_darlington_heights": {
+      "name": "Darlington Heights Convenience Center (Prince Edward County)",
+      "address": "2872 Buffalo Church Road, Prince Edward County, VA (town and ZIP not on county page)",
+      "where": "Manned county convenience center",
+      "regular_hours": {
+        "Tue": [
+          [
+            "07:00",
+            "19:00"
+          ]
+        ],
+        "Thu": [
+          [
+            "07:00",
+            "19:00"
+          ]
+        ],
+        "Sat": [
+          [
+            "07:00",
+            "19:00"
+          ]
+        ],
+        "Sun": [
+          [
+            "12:30",
+            "17:30"
+          ]
+        ]
+      },
+      "phone": "434-248-5696",
+      "sources": [
+        "pe_waste",
+        "pe_recycling",
+        "pe_siteregs"
+      ],
+      "schedule_notes": [
+        "County page says closed Mon/Wed/Fri each week. Site policies: each site has a weekly schedule of open and closed days. Hours for all sites: Mon-Sat 7am-7pm, Sun 12:30-5:30pm.",
+        "County lists all sites closed on New Year's Day, July 4, Thanksgiving and Christmas. The county does not say whether sites close early on Dec 24 or Dec 26 (the landfill does)."
+      ],
+      "closures": [
+        "2026-12-25",
+        "2027-01-01"
+      ],
+      "closures_checked": true,
+      "eligibility_known": true,
+      "eligibility": [
+        "Prince Edward County residents and property owners only. Out-of-county trash and commercial waste (including landlords' tenant waste) are not accepted."
+      ],
+      "prep": [
+        "Non-hazardous household waste only; no free liquids, liquid paint, batteries, oil, ammunition, asbestos or propane tanks.",
+        "Paint cans are accepted only if the top is removed and the paint is dry.",
+        "Cardboard: corrugated boxes only. Plastic: containers only. Newspaper only.",
+        "Only brush or small pieces of trees; max five car tires per vehicle per day."
+      ]
+    },
+    "pe_landfill": {
+      "name": "Prince Edward County Landfill",
+      "address": "130 Trashmore Road, Farmville, VA 23901",
+      "where": "County landfill",
+      "regular_hours": {
+        "Mon": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "Tue": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "Wed": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "Thu": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "Fri": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "Sat": [
+          [
+            "08:00",
+            "12:00"
+          ]
+        ]
+      },
+      "phone": "434-392-3675",
+      "sources": [
+        "pe_waste",
+        "pe_schedule2026"
+      ],
+      "schedule_notes": [
+        "Last load 3:30pm Mon-Fri and 11:30am Sat.",
+        "Pays by credit card only since Oct 1, 2025.",
+        "2026 schedule: closed Dec 17, 2026 from 11:30am to 2:30pm; closes at noon (last load 11:30am) on Dec 24 and Dec 26, 2026.",
+        "Closed all day Dec 25, 2026 and Jan 1, 2027. The 2026 schedule lists no later 2027 dates."
+      ],
+      "closures": [
+        "2026-12-25",
+        "2027-01-01"
+      ],
+      "closures_checked": true,
+      "eligibility_known": true,
+      "eligibility": [
+        "County residents may bring bagged household waste at no charge; businesses and haulers pay."
+      ],
+      "prep": []
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "facility",
+        "facility": "pe_cc_darlington_heights",
+        "why": "The county recycling page lists electronics as accepted at its manned convenience centers (county residents and property owners only). The site policies do not mention electronics, so call first. Darlington Heights is listed first; the other six centers are also listed and each is open on different days.",
+        "sources": [
+          "pe_recycling",
+          "pe_siteregs",
+          "pe_waste"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "facility",
+        "facility": "pe_cc_darlington_heights",
+        "why": "The county recycling page lists electronics as accepted at its manned convenience centers (county residents and property owners only). The site policies do not mention electronics, so call first. Darlington Heights is listed first; the other six centers are also listed and each is open on different days.",
+        "sources": [
+          "pe_recycling",
+          "pe_siteregs",
+          "pe_waste"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The county accepts only plastic containers like milk jugs and bottles for recycling, and the pages do not list plastic bags. Call the county at 434-392-8837 before you go. Call Prince Edward County at 434-392-8837.",
+        "sources": [
+          "pe_recycling",
+          "pe_siteregs"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "Convenience center policies prohibit liquid paint and hazardous materials. The county names no other drop-off. Call the county at 434-392-8837. Call Prince Edward County at 434-392-8837.",
+          "sources": [
+            "pe_siteregs",
+            "pe_recycling"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "Convenience center policies prohibit liquid paint. Paint cans are accepted only if the top is removed and the paint is dry. For liquid paint, call the county at 434-392-8837. Call Prince Edward County at 434-392-8837.",
+          "sources": [
+            "pe_siteregs",
+            "pe_recycling"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. Convenience center policies prohibit liquid paint and hazardous materials. The county names no other drop-off. Call the county at 434-392-8837. Convenience center policies prohibit liquid paint. Paint cans are accepted only if the top is removed and the paint is dry. For liquid paint, call the county at 434-392-8837. Call Prince Edward County at 434-392-8837.",
+          "sources": [
+            "pe_siteregs",
+            "pe_recycling"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "Convenience center policies prohibit batteries, and the county pages do not mention alkaline batteries. Call the county at 434-392-8837 to check. Call Prince Edward County at 434-392-8837.",
+          "sources": [
+            "pe_siteregs",
+            "pe_recycling"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "The county recycling page says high-energy and household rechargeable batteries go to Lowe's in Farmville, a store, so OneTrip cannot pick a site. Call first to confirm. Call Prince Edward County at 434-392-8837.",
+          "sources": [
+            "pe_recycling"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "Convenience centers do not accept batteries. The county recycling page says car batteries go to J & J Recycling in Farmville, a private business with no hours on the county page. Call before you go. Call Prince Edward County at 434-392-8837.",
+          "sources": [
+            "pe_siteregs",
+            "pe_recycling"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. Convenience center policies prohibit batteries, and the county pages do not mention alkaline batteries. Call the county at 434-392-8837 to check. The county recycling page says high-energy and household rechargeable batteries go to Lowe's in Farmville, a store, so OneTrip cannot pick a site. Call first to confirm. Convenience centers do not accept batteries. The county recycling page says car batteries go to J & J Recycling in Farmville, a private business with no hours on the county page. Call before you go. Call Prince Edward County at 434-392-8837.",
+          "sources": [
+            "pe_siteregs",
+            "pe_recycling"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "Convenience centers do not accept oil. The county recycling page says to check local auto shops for oil and antifreeze and names no site. Call Prince Edward County at 434-392-8837.",
+        "sources": [
+          "pe_siteregs",
+          "pe_recycling"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "Convenience centers prohibit hazardous materials, and the county pages list no household hazardous waste days or site. Call the county at 434-392-8837. Call Prince Edward County at 434-392-8837.",
+        "sources": [
+          "pe_siteregs",
+          "pe_recycling"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The county pages do not mention textiles. Virginia DEQ's website refused our request (403), so we could not read state policies for this item. Call the county at 434-392-8837 to check. Call Prince Edward County at 434-392-8837.",
+        "sources": [
+          "pe_recycling"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "facility",
+        "facility": "pe_landfill",
+        "why": "The county landfill page lists brush as accepted, and bagged residential waste is free for county residents. Convenience centers take only brush or small pieces of trees; leaves and grass are not mentioned, so call first for those.",
+        "sources": [
+          "pe_waste",
+          "pe_siteregs"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "pe_recycling",
+          "pe_siteregs"
+        ],
+        "why": "OneTrip couldn't confirm District 601 area's curbside pickup for paper and cardboard. Call Prince Edward County at 434-392-8837."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The county pages do not mention aerosol cans. Virginia DEQ's website refused our request (403), so we could not read state policies for this item. Call the county at 434-392-8837 to check. Call Prince Edward County at 434-392-8837.",
+          "sources": [
+            "pe_recycling"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "Convenience centers prohibit hazardous materials, and the county pages do not mention aerosol cans. Call the county at 434-392-8837 to check. Call Prince Edward County at 434-392-8837.",
+          "sources": [
+            "pe_siteregs",
+            "pe_recycling"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "Convenience centers prohibit hazardous materials, and the county pages do not mention aerosol cans. Call the county at 434-392-8837 to check. Call Prince Edward County at 434-392-8837.",
+          "sources": [
+            "pe_siteregs",
+            "pe_recycling"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. Convenience centers prohibit hazardous materials, and the county pages do not mention aerosol cans. Call the county at 434-392-8837 to check. Call Prince Edward County at 434-392-8837.",
+          "sources": [
+            "pe_siteregs",
+            "pe_recycling"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find District 601 area's policy for bottles and cans, so it won't guess. Call Prince Edward County at 434-392-8837.",
+        "sources": [
+          "district_601_area_items_1"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 601 area's policy for fluorescent tubes, so it won't guess. Call Prince Edward County at 434-392-8837.",
+          "sources": [
+            "district_601_area_items_1"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 601 area's policy for CFLs, so it won't guess. Call Prince Edward County at 434-392-8837.",
+          "sources": [
+            "district_601_area_items_1"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 601 area's policy for LED and older-style bulbs, so it won't guess. Call Prince Edward County at 434-392-8837.",
+          "sources": [
+            "district_601_area_items_1"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Prince Edward County at 434-392-8837.",
+          "sources": [
+            "district_601_area_items_1"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find District 601 area's policy for car tires, so it won't guess. Call Prince Edward County at 434-392-8837.",
+        "sources": [
+          "district_601_area_items_1"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 601 area's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Prince Edward County at 434-392-8837.",
+          "sources": [
+            "district_601_area_items_1"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 601 area's policy for large appliances, so it won't guess. Call Prince Edward County at 434-392-8837.",
+          "sources": [
+            "district_601_area_items_1"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 601 area's policy for scrap metal, so it won't guess. Call Prince Edward County at 434-392-8837.",
+          "sources": [
+            "district_601_area_items_1"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Prince Edward County at 434-392-8837.",
+          "sources": [
+            "district_601_area_items_1"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 601 area's policy for propane tanks, so it won't guess. Call Prince Edward County at 434-392-8837.",
+          "sources": [
+            "district_601_area_items_1"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where District 601 area sends these, so it won't guess. Never put one in the trash or recycling. Call Prince Edward County at 434-392-8837.",
+          "sources": [
+            "pe_waste"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Prince Edward County at 434-392-8837.",
+          "sources": [
+            "district_601_area_items_1"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "pe_waste"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

@@ -1,0 +1,106 @@
+{
+ "_about": "Which county sites to plan for each area, so residents aren't all sent to one site when a closer one takes the same item. Proposed by an auditor from the county's own text (data/<folder>/county.json) and challenged by a second reader on 2026-12-15. by_site keys are 'site|item'; '*' means every area; by_area puts that area's closest site first. Applied by scripts/build_county_rules.py. A value of \"check\" means the only plannable site is far from that area (yard waste: Kealakehe in Kona, about two hours from East Hawaii and Ka'u); the item becomes check-first there, naming the closer stations.",
+ "by_site": {
+  "hi_mrks_hilo|electronics": {
+   "*": [
+    "hi_mrks_hilo",
+    "hi_mrks_kona"
+   ]
+  },
+  "hi_mrks_hilo|battery_lead_acid": {
+   "*": [
+    "hi_mrks_hilo",
+    "hi_mrks_kona"
+   ]
+  },
+  "hi_kealakehe_reuse|textiles": {
+   "*": [
+    "hi_kealakehe_reuse",
+    "hi_hilo_reuse"
+   ]
+  },
+  "hi_hawi_ts|cardboard_paper": {
+   "*": [
+    "hi_hawi_ts",
+    "hi_kealakehe_ts"
+   ]
+  }
+ },
+ "by_area": {
+  "Hilo area": {
+   "hi_mrks_hilo|electronics": "hi_mrks_hilo",
+   "hi_mrks_hilo|battery_lead_acid": "hi_mrks_hilo",
+   "hi_kealakehe_reuse|textiles": "hi_hilo_reuse",
+   "hi_kealakehe_ts|yard_waste": "check"
+  },
+  "Keaau-Mountain View area": {
+   "hi_mrks_hilo|electronics": "hi_mrks_hilo",
+   "hi_mrks_hilo|battery_lead_acid": "hi_mrks_hilo",
+   "hi_kealakehe_reuse|textiles": "hi_hilo_reuse",
+   "hi_kealakehe_ts|yard_waste": "check"
+  },
+  "Pahoa-Kalapana area": {
+   "hi_mrks_hilo|electronics": "hi_mrks_hilo",
+   "hi_mrks_hilo|battery_lead_acid": "hi_mrks_hilo",
+   "hi_kealakehe_reuse|textiles": "hi_hilo_reuse",
+   "hi_kealakehe_ts|yard_waste": "check"
+  },
+  "Papaikou-Wailea area": {
+   "hi_mrks_hilo|electronics": "hi_mrks_hilo",
+   "hi_mrks_hilo|battery_lead_acid": "hi_mrks_hilo",
+   "hi_kealakehe_reuse|textiles": "hi_hilo_reuse",
+   "hi_kealakehe_ts|yard_waste": "check"
+  },
+  "North Hilo area": {
+   "hi_mrks_hilo|electronics": "hi_mrks_hilo",
+   "hi_mrks_hilo|battery_lead_acid": "hi_mrks_hilo",
+   "hi_kealakehe_reuse|textiles": "hi_hilo_reuse",
+   "hi_kealakehe_ts|yard_waste": "check"
+  },
+  "Honokaa-Kukuihaele area": {
+   "hi_mrks_hilo|electronics": "hi_mrks_hilo",
+   "hi_mrks_hilo|battery_lead_acid": "hi_mrks_hilo",
+   "hi_kealakehe_reuse|textiles": "hi_hilo_reuse",
+   "hi_hawi_ts|cardboard_paper": "hi_hawi_ts",
+   "hi_kealakehe_ts|yard_waste": "check"
+  },
+  "Paauhau-Paauilo area": {
+   "hi_mrks_hilo|electronics": "hi_mrks_hilo",
+   "hi_mrks_hilo|battery_lead_acid": "hi_mrks_hilo",
+   "hi_kealakehe_reuse|textiles": "hi_hilo_reuse",
+   "hi_hawi_ts|cardboard_paper": "hi_hawi_ts",
+   "hi_kealakehe_ts|yard_waste": "check"
+  },
+  "North Kohala area": {
+   "hi_mrks_hilo|electronics": "hi_mrks_kona",
+   "hi_mrks_hilo|battery_lead_acid": "hi_mrks_kona",
+   "hi_kealakehe_reuse|textiles": "hi_kealakehe_reuse",
+   "hi_hawi_ts|cardboard_paper": "hi_hawi_ts"
+  },
+  "South Kohala area": {
+   "hi_mrks_hilo|electronics": "hi_mrks_kona",
+   "hi_mrks_hilo|battery_lead_acid": "hi_mrks_kona",
+   "hi_kealakehe_reuse|textiles": "hi_kealakehe_reuse",
+   "hi_hawi_ts|cardboard_paper": "hi_hawi_ts"
+  },
+  "North Kona area": {
+   "hi_mrks_hilo|electronics": "hi_mrks_kona",
+   "hi_mrks_hilo|battery_lead_acid": "hi_mrks_kona",
+   "hi_kealakehe_reuse|textiles": "hi_kealakehe_reuse",
+   "hi_hawi_ts|cardboard_paper": "hi_kealakehe_ts"
+  },
+  "South Kona area": {
+   "hi_mrks_hilo|electronics": "hi_mrks_kona",
+   "hi_mrks_hilo|battery_lead_acid": "hi_mrks_kona",
+   "hi_kealakehe_reuse|textiles": "hi_kealakehe_reuse",
+   "hi_hawi_ts|cardboard_paper": "hi_kealakehe_ts"
+  },
+  "Kau area": {
+   "hi_mrks_hilo|electronics": "hi_mrks_kona",
+   "hi_mrks_hilo|battery_lead_acid": "hi_mrks_kona",
+   "hi_kealakehe_reuse|textiles": "hi_kealakehe_reuse",
+   "hi_hawi_ts|cardboard_paper": "hi_kealakehe_ts",
+   "hi_kealakehe_ts|yard_waste": "check"
+  }
+ }
+}

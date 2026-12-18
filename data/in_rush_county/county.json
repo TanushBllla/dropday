@@ -1,0 +1,315 @@
+{
+ "_about": "Rush County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Rush County",
+ "state": "IN",
+ "sources": {
+  "in_rush_recycling": {
+   "title": "Rush County SWMD (Clean Green Rush): Recycling",
+   "url": "https://www.cleangreenrush.org/recycling.html",
+   "date": "undated web page (copyright 2025)"
+  },
+  "in_rush_toxaway": {
+   "title": "Rush County SWMD: Household Hazardous Waste (Tox-Away Center)",
+   "url": "https://www.cleangreenrush.org/tox-away.html",
+   "date": "undated web page (copyright 2025)"
+  },
+  "in_rush_tires": {
+   "title": "Rush County SWMD: Tire Recycling",
+   "url": "https://www.cleangreenrush.org/tire-recycling.html",
+   "date": "undated web page (copyright 2025)"
+  },
+  "in_rush_guide": {
+   "title": "Rush County Recycling Guide (A-Z)",
+   "url": "https://www.cleangreenrush.org/assets/pdf/2025RushCoRecyclingGuide.pdf",
+   "date": "2025 guide"
+  },
+  "in_rush_county_page": {
+   "title": "Rush County: Solid Waste Management District",
+   "url": "https://rushcounty.in.gov/solid-waste-district/",
+   "date": "undated web page"
+  },
+  "in_idem_ewaste": {
+   "title": "IDEM: Electronic Waste",
+   "url": "https://www.in.gov/idem/recycle/electronic-waste",
+   "date": "undated web page (copyright 2026)"
+  },
+  "in_idem_swmd": {
+   "title": "IDEM: Solid Waste Management Districts",
+   "url": "https://www.in.gov/idem/recycle/solid-waste-management-districts",
+   "date": "undated web page"
+  }
+ },
+ "facilities": {
+  "rush_toxaway": {
+   "name": "Rush County Tox-Away Center",
+   "address": "225 S Smiley Ave, Rushville, IN 46173",
+   "where": "Smiley Avenue site, Rushville. The district's web page prints 217 S Smiley Ave; its 2025 guide prints 225.",
+   "phone": "765-938-1342",
+   "sources": [
+    "in_rush_toxaway",
+    "in_rush_guide"
+   ],
+   "regular_hours": {},
+   "event_dates": {
+    "2027-02-06": [
+     [
+      "08:00",
+      "12:00"
+     ]
+    ],
+    "2027-03-06": [
+     [
+      "08:00",
+      "12:00"
+     ]
+    ],
+    "2027-04-03": [
+     [
+      "08:00",
+      "12:00"
+     ]
+    ],
+    "2027-05-01": [
+     [
+      "08:00",
+      "12:00"
+     ]
+    ],
+    "2027-06-05": [
+     [
+      "08:00",
+      "12:00"
+     ]
+    ],
+    "2027-08-07": [
+     [
+      "08:00",
+      "12:00"
+     ]
+    ],
+    "2027-10-02": [
+     [
+      "08:00",
+      "12:00"
+     ]
+    ],
+    "2027-11-06": [
+     [
+      "08:00",
+      "12:00"
+     ]
+    ],
+    "2027-12-04": [
+     [
+      "08:00",
+      "12:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Open the first Saturday of each month, 8:00 am to 12:00 noon. Dates here follow that rule; they are not a posted calendar.",
+    "If a holiday is on or near the first Saturday, the district says to contact it for the next Tox-Away Day. Jan 2, Jul 3 and Sep 4, 2027 are left out for that reason."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "All Rush County residents."
+   ],
+   "prep": [
+    "Also accepted: fluorescent bulbs, sharps containers, clean styrofoam, car seats (straps and fabric removed), printer cartridges, butane lighters.",
+    "No latex paint and no medication."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "facility",
+   "facility": "rush_toxaway",
+   "why": "Indiana law bans households from throwing out TVs, computers, monitors and printers, so they must be recycled. The district's Tox-Away Center takes electronics on Tox-Away Saturdays. Goodwill in Rushville takes reusable ones.",
+   "sources": [
+    "in_rush_toxaway",
+    "in_rush_guide",
+    "in_idem_ewaste"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county guide says plastic bags do not go in the recycling bins. It lists Kroger, 202 S Main St, Rushville (765-932-5511) for plastic bag recycling. OneTrip has not verified store hours.",
+   "sources": [
+    "in_rush_guide",
+    "in_rush_recycling"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county guide points to donation, not a county site: Goodwill (1548 N Main St, Rushville), The Giving Krue (411 W 5th St), consignment shops and charity drop boxes. Call first for what they take.",
+   "sources": [
+    "in_rush_guide"
+   ]
+  },
+  "yard_waste": {
+   "route": "home",
+   "facility": null,
+   "why": "The district says to leave grass clippings on the lawn, mulch leaves with your mower or compost them. The guide mentions other leaf options in certain areas but the list is not readable, and no county yard waste drop-off is listed. Ask the district about brush and limbs.",
+   "sources": [
+    "in_rush_guide"
+   ]
+  },
+  "paint_oil": {
+   "route": "facility",
+   "facility": "rush_toxaway",
+   "why": "Oil-based paint and stain are hazardous. The Rush County Tox-Away Center takes this for all Rush County residents on the first Saturday of the month, 8 a.m. to noon.",
+   "sources": [
+    "in_rush_toxaway",
+    "in_rush_guide"
+   ]
+  },
+  "paint_latex": {
+   "route": "home",
+   "facility": null,
+   "why": "Latex paint is not accepted at Tox-Away. Mix in cat litter or sand, dry it with the lid off, then put it in the trash.",
+   "sources": [
+    "in_rush_toxaway",
+    "in_rush_guide"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "facility",
+   "facility": "rush_toxaway",
+   "why": "The district says alkaline batteries (AA, AAA, C, D, 9-volt) should be recycled, and Tox-Away takes them. Tape 9-volt terminals. The Rush County Tox-Away Center takes this for all Rush County residents on the first Saturday of the month, 8 a.m. to noon.",
+   "sources": [
+    "in_rush_toxaway",
+    "in_rush_guide"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "facility",
+   "facility": "rush_toxaway",
+   "why": "Rechargeable batteries are hazardous. The Rush County Tox-Away Center takes this for all Rush County residents on the first Saturday of the month, 8 a.m. to noon.",
+   "sources": [
+    "in_rush_toxaway",
+    "in_rush_guide"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "facility",
+   "facility": "rush_toxaway",
+   "why": "Vehicle batteries are accepted at Tox-Away. Battery dealers must also take old ones. The Rush County Tox-Away Center takes this for all Rush County residents on the first Saturday of the month, 8 a.m. to noon.",
+   "sources": [
+    "in_rush_toxaway",
+    "in_rush_guide"
+   ]
+  },
+  "motor_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county guide lists auto parts stores for used motor oil (Advance Auto, AutoZone, O'Reilly in Rushville). OneTrip has not verified their hours. The district also lists oil filters and automotive fluids under hazardous waste, so call 765-938-1342.",
+   "sources": [
+    "in_rush_guide",
+    "in_rush_toxaway"
+   ]
+  },
+  "household_chemicals": {
+   "route": "facility",
+   "facility": "rush_toxaway",
+   "why": "Household and garage chemicals, cleaners, solvents and pesticides are accepted. The Rush County Tox-Away Center takes this for all Rush County residents on the first Saturday of the month, 8 a.m. to noon.",
+   "sources": [
+    "in_rush_toxaway",
+    "in_rush_guide"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "facility",
+   "facility": "rush_toxaway",
+   "why": "The county guide says aerosol cans, empty or not, should go to hazardous waste disposal. The Rush County Tox-Away Center takes this for all Rush County residents on the first Saturday of the month, 8 a.m. to noon.",
+   "sources": [
+    "in_rush_guide",
+    "in_rush_toxaway"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "facility",
+   "facility": "rush_toxaway",
+   "why": "The county guide says aerosol cans with paint need proper disposal through household hazardous waste. The Rush County Tox-Away Center takes this for all Rush County residents on the first Saturday of the month, 8 a.m. to noon.",
+   "sources": [
+    "in_rush_guide",
+    "in_rush_toxaway"
+   ]
+  },
+  "aerosol_other": {
+   "route": "facility",
+   "facility": "rush_toxaway",
+   "why": "The county guide says aerosol cans with cleaning agents need proper disposal through household hazardous waste. The Rush County Tox-Away Center takes this for all Rush County residents on the first Saturday of the month, 8 a.m. to noon.",
+   "sources": [
+    "in_rush_guide",
+    "in_rush_toxaway"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "verify",
+   "facility": null,
+   "why": "Rushville city residents get curbside recycling (Street Department 765-932-2575). Other county residents use the free bins at 225 S Smiley Ave, Rushville. Keep cardboard and glass in their own bins and do not bag items. The page gives no bin hours.",
+   "sources": [
+    "in_rush_recycling",
+    "in_rush_guide"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "Address mismatch",
+   "detail": "District web page says 217 S Smiley Ave; the 2025 guide says 225 S Smiley Ave. Call 765-938-1342 before going.",
+   "source": "in_rush_toxaway"
+  },
+  {
+   "topic": "No posted 2027 calendar",
+   "detail": "Only a first-Saturday rule is printed, with no dated calendar. Holiday-weekend dates need a call.",
+   "source": "in_rush_toxaway"
+  },
+  {
+   "topic": "Phone numbers differ",
+   "detail": "The county page lists 317-695-0565; the district site and guide list 765-938-1342. Office is by appointment.",
+   "source": "in_rush_county_page"
+  },
+  {
+   "topic": "Free tire drop-off",
+   "detail": "Rush County households only: Rush County Highway Department, 1352 E State Road 44, Mon-Fri 7:00-10:30 am and 12:00-3:30 pm except holidays. Check in at the office and sign a self-certification.",
+   "source": "in_rush_tires"
+  },
+  {
+   "topic": "Recycling bins",
+   "detail": "Free bins at 225 S Smiley Ave take paper, cardboard, metal cans, glass, plastics 1-5 and 7. No hours are posted. Rushville city has curbside recycling.",
+   "source": "in_rush_recycling"
+  },
+  {
+   "topic": "Electronics ban",
+   "detail": "Indiana households may not throw out electronics, including TVs, computers and printers.",
+   "source": "in_idem_ewaste"
+  },
+  {
+   "topic": "Medication",
+   "detail": "Permanent drop box at CVS, 101 W 1st St, Rushville, during store hours.",
+   "source": "in_rush_toxaway"
+  },
+  {
+   "topic": "Dates follow a rule",
+   "detail": "The 2027 Tox-Away dates listed here come from the district's printed 'first Saturday of the month' rule, not a posted calendar. Call 765-938-1342 to confirm, especially near holidays.",
+   "source": "in_rush_toxaway"
+  }
+ ],
+ "contact": {
+  "name": "Rush County Solid Waste Management District",
+  "phone": "765-938-1342",
+  "url": "https://www.cleangreenrush.org"
+ },
+ "directory": {
+  "title": "Solid Waste Management Districts",
+  "url": "https://www.in.gov/idem/recycle/solid-waste-management-districts",
+  "agency": "IDEM"
+ },
+ "unverified": "Did not check IDEM statewide pages for E-Cycle sites, paint, or thermostat programs, or any facility list beyond the district's own pages. No holiday closure list found. Motor oil, plastic bag, textile and bin hours not verified. The guide's leaf and brush options are not readable in the PDF text. Tox-Away dates are computed from the first-Saturday rule.",
+ "layer_only": true
+}

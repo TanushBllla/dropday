@@ -1,0 +1,549 @@
+{
+ "_about": "King County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "King County",
+ "state": "WA",
+ "sources": {
+  "wa_kc_hhw_sites": {
+   "title": "King County Hazardous Waste Program: Disposal facilities",
+   "url": "https://kingcounty.gov/en/dept/dnrp/waste-services/hazardous-waste-program/household/disposal-facilities",
+   "date": "undated web page, viewed 2026-12-16"
+  },
+  "wa_kc_hhw_home": {
+   "title": "King County Hazardous Waste Program: Household waste resources",
+   "url": "https://kingcounty.gov/en/dept/dnrp/waste-services/hazardous-waste-program/household",
+   "date": "undated web page, viewed 2026-12-16"
+  },
+  "wa_kc_wastemobile": {
+   "title": "King County Wastemobile",
+   "url": "https://kingcounty.gov/en/dept/dnrp/waste-services/hazardous-waste-program/wastemobile",
+   "date": "undated web page, viewed 2026-12-16"
+  },
+  "wa_kc_swfac": {
+   "title": "King County Solid Waste Facilities",
+   "url": "https://kingcounty.gov/en/dept/dnrp/waste-services/garbage-recycling-compost/solid-waste-facilities",
+   "date": "undated web page, viewed 2026-12-16"
+  },
+  "wa_kc_factoria": {
+   "title": "King County Factoria Recycling & Transfer Station",
+   "url": "https://kingcounty.gov/en/dept/dnrp/waste-services/garbage-recycling-compost/solid-waste-facilities/factoria",
+   "date": "undated web page, viewed 2026-12-16"
+  },
+  "wa_kc_aerosols": {
+   "title": "King County HHW product: Aerosols",
+   "url": "https://kingcounty.gov/en/dept/dnrp/waste-services/hazardous-waste-program/household/products/aerosols",
+   "date": "undated web page, viewed 2026-12-16"
+  },
+  "wa_kc_spraypaint": {
+   "title": "King County HHW product: Spray paint",
+   "url": "https://kingcounty.gov/en/dept/dnrp/waste-services/hazardous-waste-program/household/products/spray-paint",
+   "date": "undated web page, viewed 2026-12-16"
+  },
+  "wa_kc_batteries": {
+   "title": "King County HHW product: Batteries",
+   "url": "https://kingcounty.gov/en/dept/dnrp/waste-services/hazardous-waste-program/household/products/batteries",
+   "date": "undated web page, viewed 2026-12-16"
+  },
+  "wa_kc_carbatt": {
+   "title": "King County HHW product: Car batteries",
+   "url": "https://kingcounty.gov/en/dept/dnrp/waste-services/hazardous-waste-program/household/products/car-batteries",
+   "date": "undated web page, viewed 2026-12-16"
+  },
+  "wa_kc_motoroil": {
+   "title": "King County HHW product: Motor oil",
+   "url": "https://kingcounty.gov/en/dept/dnrp/waste-services/hazardous-waste-program/household/products/motor-oil",
+   "date": "undated web page, viewed 2026-12-16"
+  },
+  "wa_kc_oilpaint": {
+   "title": "King County HHW product: Paint, oil-based",
+   "url": "https://kingcounty.gov/en/dept/dnrp/waste-services/hazardous-waste-program/household/products/paint-oil-based",
+   "date": "undated web page, viewed 2026-12-16"
+  },
+  "wa_kc_cleaners": {
+   "title": "King County HHW product: All-purpose cleaners",
+   "url": "https://kingcounty.gov/en/dept/dnrp/waste-services/hazardous-waste-program/household/products/all-purpose-cleaners",
+   "date": "undated web page, viewed 2026-12-16"
+  },
+  "wa_kc_electronics": {
+   "title": "King County HHW product: Electronics",
+   "url": "https://kingcounty.gov/en/dept/dnrp/waste-services/hazardous-waste-program/household/products/electronics",
+   "date": "undated web page, viewed 2026-12-16"
+  },
+  "wa_kc_paint": {
+   "title": "King County Paint recycling",
+   "url": "https://kingcounty.gov/en/dept/dnrp/waste-services/garbage-recycling-compost/services/paint-recycling",
+   "date": "undated web page, viewed 2026-12-16"
+  },
+  "wa_kc_textile": {
+   "title": "King County Textile recycling",
+   "url": "https://kingcounty.gov/en/dept/dnrp/waste-services/garbage-recycling-compost/services/textile-recycling",
+   "date": "undated web page, viewed 2026-12-16"
+  },
+  "wa_kc_recycleright": {
+   "title": "King County How to recycle right",
+   "url": "https://kingcounty.gov/en/dept/dnrp/waste-services/garbage-recycling-compost/services/recycling/how-to-recycle-right",
+   "date": "undated web page, viewed 2026-12-16"
+  },
+  "wa_kc_curbside": {
+   "title": "King County Residential recycling collection",
+   "url": "https://kingcounty.gov/en/dept/dnrp/waste-services/garbage-recycling-compost/services/recycling/residential-collection",
+   "date": "undated web page, viewed 2026-12-16"
+  },
+  "wa_kc_yard": {
+   "title": "King County Food & yard waste",
+   "url": "https://kingcounty.gov/en/dept/dnrp/waste-services/garbage-recycling-compost/services/food-yard-waste",
+   "date": "undated web page, viewed 2026-12-16"
+  },
+  "wa_ecy_ecycle": {
+   "title": "Washington Ecology: E-Cycle Washington",
+   "url": "https://ecology.wa.gov/waste-toxics/reducing-recycling-waste/our-recycling-programs/electronics-e-cycle",
+   "date": "undated web page, viewed 2026-12-16"
+  },
+  "wa_ecy_paint": {
+   "title": "Washington Ecology: PaintCare",
+   "url": "https://ecology.wa.gov/waste-toxics/reducing-recycling-waste/our-recycling-programs/paint-stewardship",
+   "date": "undated web page, viewed 2026-12-16"
+  },
+  "wa_ecy_battery": {
+   "title": "Washington Ecology: Battery stewardship",
+   "url": "https://ecology.wa.gov/waste-toxics/reducing-recycling-waste/our-recycling-programs/battery-stewardship",
+   "date": "updated after 2026-12-14 (page cites Dec. 14, 2026 letter)"
+  },
+  "wa_ecy_programs": {
+   "title": "Washington Ecology: Our recycling programs",
+   "url": "https://ecology.wa.gov/waste-toxics/reducing-recycling-waste/our-recycling-programs",
+   "date": "undated web page, viewed 2026-12-16"
+  }
+ },
+ "facilities": {
+  "wa_factoria_hhw": {
+   "name": "Factoria household hazardous waste site",
+   "address": "13800 SE 32nd Street, Bellevue, WA 98005",
+   "where": "At the Factoria Recycling & Transfer Station.",
+   "phone": "206-296-4692",
+   "sources": [
+    "wa_kc_hhw_sites",
+    "wa_kc_swfac"
+   ],
+   "regular_hours": {
+    "Tue": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "09:00",
+      "17:00"
+     ]
+    ],
+    "Sun": [
+     [
+      "09:00",
+      "17:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Hazardous waste drop-off is closed Mondays. Transfer station garbage hours differ."
+   ],
+   "closures": [
+    "2026-12-25",
+    "2027-01-01",
+    "2027-11-25",
+    "2027-12-25"
+   ],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "Free. Open to King County residents, including Seattle. No appointment needed."
+   ],
+   "prep": [
+    "Keep products in original containers; label unmarked ones.",
+    "Don't mix products. Secure containers so they don't tip or leak.",
+    "Limit 50 gallons per trip (25 gallons for gas, oil and antifreeze). Containers 5 gallons or less.",
+    "Tape the ends of lithium and rechargeable batteries."
+   ]
+  },
+  "wa_south_county_hhw": {
+   "name": "South County household hazardous waste site",
+   "address": "35101 West Valley Highway South, Algona, WA 98001",
+   "where": "At the South County Recycling & Transfer Station.",
+   "phone": "206-296-4692",
+   "sources": [
+    "wa_kc_hhw_sites",
+    "wa_kc_swfac"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "09:00",
+      "17:00"
+     ]
+    ],
+    "Sun": [
+     [
+      "09:00",
+      "17:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Closed Wednesdays."
+   ],
+   "closures": [
+    "2026-12-25",
+    "2027-01-01",
+    "2027-11-25",
+    "2027-12-25"
+   ],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "Free. Open to King County residents, including Seattle. No appointment needed."
+   ],
+   "prep": [
+    "Keep products in original containers; label unmarked ones.",
+    "Don't mix products. Secure containers so they don't tip or leak.",
+    "Limit 50 gallons per trip (25 gallons for gas, oil and antifreeze). Containers 5 gallons or less.",
+    "Tape the ends of lithium and rechargeable batteries."
+   ]
+  },
+  "wa_north_seattle_hhw": {
+   "name": "North Seattle household hazardous waste site",
+   "address": "12550 Stone Avenue North, Seattle, WA 98133",
+   "where": "King County hazardous waste site in north Seattle.",
+   "phone": "206-296-4692",
+   "sources": [
+    "wa_kc_hhw_sites",
+    "wa_kc_swfac"
+   ],
+   "regular_hours": {
+    "Sun": [
+     [
+      "09:00",
+      "17:00"
+     ]
+    ],
+    "Mon": [
+     [
+      "09:00",
+      "17:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "09:00",
+      "17:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Open Sunday through Tuesday only."
+   ],
+   "closures": [
+    "2026-12-25",
+    "2027-01-01",
+    "2027-07-04",
+    "2027-11-25",
+    "2027-12-25"
+   ],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "Free. Open to King County residents, including Seattle. No appointment needed."
+   ],
+   "prep": [
+    "Keep products in original containers; label unmarked ones.",
+    "Don't mix products. Secure containers so they don't tip or leak.",
+    "Limit 50 gallons per trip (25 gallons for gas, oil and antifreeze). Containers 5 gallons or less.",
+    "Tape the ends of lithium and rechargeable batteries."
+   ]
+  },
+  "wa_south_seattle_hhw": {
+   "name": "South Seattle household hazardous waste site",
+   "address": "8100 2nd Avenue South, Seattle, WA 98108",
+   "where": "Next to the Seattle south transfer station.",
+   "phone": "206-296-4692",
+   "sources": [
+    "wa_kc_hhw_sites",
+    "wa_kc_swfac"
+   ],
+   "regular_hours": {
+    "Thu": [
+     [
+      "09:00",
+      "17:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "09:00",
+      "17:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "09:00",
+      "17:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Open Thursday through Saturday only."
+   ],
+   "closures": [
+    "2026-12-25",
+    "2027-01-01",
+    "2027-07-04",
+    "2027-11-25",
+    "2027-12-25"
+   ],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "Free. Open to King County residents, including Seattle. No appointment needed."
+   ],
+   "prep": [
+    "Keep products in original containers; label unmarked ones.",
+    "Don't mix products. Secure containers so they don't tip or leak.",
+    "Limit 50 gallons per trip (25 gallons for gas, oil and antifreeze). Containers 5 gallons or less.",
+    "Tape the ends of lithium and rechargeable batteries."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "verify",
+   "facility": null,
+   "why": "King County says the hazardous waste sites do not take electronics. E-Cycle Washington takes computers, laptops, monitors, tablets, e-readers and TVs for free at its collection sites; find one at https://ecology.wa.gov/waste-toxics/reducing-recycling-waste/our-recycling-programs/electronics-e-cycle or call 1-800-RECYCLE. King County says electronics must be recycled and are banned from the garbage; they are also not accepted at its transfer stations or hazardous waste sites. Seattle-served areas have had a garbage ban since Jan. 1, 2024. Call ahead: some sites refuse broken old TVs.",
+   "sources": [
+    "wa_kc_electronics",
+    "wa_ecy_ecycle",
+    "wa_kc_hhw_sites"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "King County says do not put plastic bags in the recycling bin. It offers free plastic bag and wrap drop-off at the Shoreline and Bow Lake recycling and transfer stations. Hours are Mon-Fri 7:30 a.m.-5 p.m. and Sat-Sun 8:30-5:30 at Shoreline, and recycle-area hours Mon-Fri 6 a.m.-8 p.m., Sat-Sun 8:30-5:30 at Bow Lake. Only people who live or work in the King County service area (not Seattle or Milton) may use them. If you can't get there, King County says reuse the bags or put them in the garbage.",
+   "sources": [
+    "wa_kc_recycleright",
+    "wa_kc_swfac"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "King County says clean, dry textiles can be donated at thrift stores and drop boxes such as Goodwill, Value Village and the Salvation Army. Use the county's Textile recycling page to find one near you. Residents outside Seattle and Milton can also use textile bins in the main recycling area at the Factoria, Houghton, Renton and Shoreline transfer stations.",
+   "sources": [
+    "wa_kc_textile"
+   ]
+  },
+  "yard_waste": {
+   "route": "home",
+   "facility": null,
+   "why": "In King County, a private company collects yard waste at the curb, the same company that collects your garbage; contact it to sign up. Seattle residents use Seattle Public Utilities.",
+   "sources": [
+    "wa_kc_yard",
+    "wa_kc_curbside"
+   ]
+  },
+  "paint_oil": {
+   "route": "facility",
+   "facility": "wa_factoria_hhw",
+   "why": "King County takes oil-based paint, paint strippers and thinners from residents at its hazardous waste sites for free (limit 50 gallons per trip). Same items are also taken at South County (Algona), North Seattle and South Seattle; check days, since each site has different open days. PaintCare retail drop-off sites also take oil-based house paint; use the locator at https://www.paintcare.org or call 855-724-6809.",
+   "sources": [
+    "wa_kc_oilpaint",
+    "wa_kc_paint",
+    "wa_ecy_paint"
+   ]
+  },
+  "paint_latex": {
+   "route": "home",
+   "facility": null,
+   "why": "King County says latex paint that has hardened can go in the garbage with the lid off so the hauler can see it is solid. Do not put liquid latex paint in the garbage. You can also take it to a PaintCare drop-off site, found at https://www.paintcare.org or by calling 855-724-6809. King County hazardous waste sites do not take latex paint.",
+   "sources": [
+    "wa_kc_paint",
+    "wa_ecy_paint",
+    "wa_kc_wastemobile"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "facility",
+   "facility": "wa_factoria_hhw",
+   "why": "King County hazardous waste sites take household batteries, including alkaline (single battery up to 25 pounds, 50 pounds total per visit). The county page does not say alkaline batteries may go in the garbage. In Seattle-served areas batteries are banned from the garbage since Jan. 1, 2024. Same items are also taken at South County (Algona), North Seattle and South Seattle; check days, since each site has different open days.",
+   "sources": [
+    "wa_kc_batteries",
+    "wa_kc_hhw_sites"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "facility",
+   "facility": "wa_factoria_hhw",
+   "why": "King County hazardous waste sites take lithium and other rechargeable batteries. Tape the ends or bag each one. Limit 25 pounds per battery and 50 pounds total per visit. Batteries are banned from the garbage in Seattle-served areas since Jan. 1, 2024. State law starts a battery collection program for portable batteries on July 1, 2027. Same items are also taken at South County (Algona), North Seattle and South Seattle; check days, since each site has different open days.",
+   "sources": [
+    "wa_kc_batteries",
+    "wa_ecy_battery",
+    "wa_kc_hhw_sites"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "facility",
+   "facility": "wa_factoria_hhw",
+   "why": "King County hazardous waste sites take car and marine lead-acid batteries, up to 5 per visit. Electric-vehicle batteries are not accepted. Same items are also taken at South County (Algona), North Seattle and South Seattle; check days, since each site has different open days.",
+   "sources": [
+    "wa_kc_batteries",
+    "wa_kc_carbatt"
+   ]
+  },
+  "motor_oil": {
+   "route": "facility",
+   "facility": "wa_factoria_hhw",
+   "why": "King County hazardous waste sites take motor oil, up to 25 gallons per trip in containers of 5 gallons or less. Do not mix it with other fluids. Many auto shops and stores that sell oil also take it back. Same items are also taken at South County (Algona), North Seattle and South Seattle; check days, since each site has different open days.",
+   "sources": [
+    "wa_kc_motoroil",
+    "wa_kc_hhw_sites"
+   ]
+  },
+  "household_chemicals": {
+   "route": "facility",
+   "facility": "wa_factoria_hhw",
+   "why": "King County hazardous waste sites take household cleaners, pesticides, pool chemicals, solvents and similar products for free. Limit 50 gallons per trip, containers 5 gallons or less. Do not mix products. Same items are also taken at South County (Algona), North Seattle and South Seattle; check days, since each site has different open days.",
+   "sources": [
+    "wa_kc_cleaners",
+    "wa_kc_wastemobile",
+    "wa_kc_hhw_sites"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "home",
+   "facility": null,
+   "why": "King County says empty aerosol cans can go in the garbage.",
+   "sources": [
+    "wa_kc_aerosols"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "facility",
+   "facility": "wa_factoria_hhw",
+   "why": "King County hazardous waste sites take full or partly full spray paint cans. Empty cans can go in the garbage. Same items are also taken at South County (Algona), North Seattle and South Seattle; check days, since each site has different open days.",
+   "sources": [
+    "wa_kc_spraypaint"
+   ]
+  },
+  "aerosol_other": {
+   "route": "facility",
+   "facility": "wa_factoria_hhw",
+   "why": "King County hazardous waste sites take aerosol cans that are not empty. Empty cans can go in the garbage. Same items are also taken at South County (Algona), North Seattle and South Seattle; check days, since each site has different open days.",
+   "sources": [
+    "wa_kc_aerosols"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "home",
+   "facility": null,
+   "why": "King County says put clean, dry paper and cardboard (paperboard and corrugated boxes) in your curbside recycling bin. Your hauler handles pickup. Check your city's guide for local rules.",
+   "sources": [
+    "wa_kc_recycleright",
+    "wa_kc_curbside"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "No Wastemobile dates",
+   "detail": "The traveling Wastemobile season has ended. King County says the 2027 schedule will be posted in February 2027. No event dates are listed.",
+   "source": "wa_kc_wastemobile"
+  },
+  {
+   "topic": "Holiday closures",
+   "detail": "Hazardous waste sites close on Thanksgiving, Christmas and New Year's Day. North and South Seattle sites also close July 4. Dates after 2027 are computed from these named holidays.",
+   "source": "wa_kc_hhw_sites"
+  },
+  {
+   "topic": "Seattle and Milton",
+   "detail": "King County transfer stations are for people who live or work in the county service area, which excludes Seattle and Milton. The hazardous waste sites are open to all King County residents, including Seattle.",
+   "source": "wa_kc_swfac"
+  },
+  {
+   "topic": "Fees from Jan. 1, 2027",
+   "detail": "Solid waste disposal fees go up on Jan. 1, 2027. Hazardous waste drop-off is free.",
+   "source": "wa_kc_swfac"
+  },
+  {
+   "topic": "Home pickup",
+   "detail": "Residents 65 or older or with a disability, and without a vehicle, can book a free home hazardous waste pickup on Wednesdays by calling 206-296-4692. It does not take latex paint, electronics, tires or medicine.",
+   "source": "wa_kc_hhw_sites"
+  },
+  {
+   "topic": "Bow Lake construction",
+   "detail": "Recycling containers are moving around at Bow Lake during construction.",
+   "source": "wa_kc_swfac"
+  },
+  {
+   "topic": "Seattle hazardous waste hours",
+   "detail": "North Seattle is open only Sun-Tue and South Seattle only Thu-Sat, so pick the site that matches the day.",
+   "source": "wa_kc_hhw_sites"
+  },
+  {
+   "topic": "Electronics",
+   "detail": "King County says electronics are banned from the garbage and are not taken at its hazardous waste sites or transfer stations. Use E-Cycle Washington.",
+   "source": "wa_kc_electronics"
+  }
+ ],
+ "contact": {
+  "name": "King County Hazardous Waste Management Program (Haz Waste Help Line)",
+  "phone": "206-296-4692",
+  "url": "https://kingcounty.gov/en/dept/dnrp/waste-services/hazardous-waste-program"
+ },
+ "directory": {
+  "title": "King County Residential recycling collection (pick your city)",
+  "url": "https://kingcounty.gov/en/dept/dnrp/waste-services/garbage-recycling-compost/services/recycling/residential-collection",
+  "agency": "King County Solid Waste Division"
+ },
+ "unverified": "Not read: addresses and accepted-material lists for transfer stations (Bow Lake, Shoreline, Factoria garbage side etc.), so they are not listed as facilities. Electronics drop-off sites and PaintCare sites are retail locator programs, not facilities. Closure dates for 2027 are inferred from named holidays. Transfer-station holiday closures were not read. No state landfill ban for electronics outside Seattle was confirmed. Hours as printed on the county pages in Dec 2026. Checked 2026-12-16: the county page does not say yard waste is taken at county transfer stations, so that claim was removed.",
+ "layer_only": true
+}

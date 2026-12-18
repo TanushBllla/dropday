@@ -1,0 +1,302 @@
+{
+ "_about": "Swain County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Swain County",
+ "state": "NC",
+ "sources": {
+  "nc_swain_waste": {
+   "title": "Swain County Waste Management & Recycling Center",
+   "url": "https://www.swaincountync.gov/waste-management/",
+   "date": "web page, undated; county site shows last modified 2026-11-06 (lists a Nov 18, 2026 event)"
+  },
+  "nc_swain_holiday": {
+   "title": "Swain County Holiday Schedule (lists 2025 holidays)",
+   "url": "https://www.swaincountync.gov/holiday-schedule/",
+   "date": "2025 schedule, undated web page"
+  },
+  "nc_deq_bans": {
+   "title": "North Carolina Landfill Disposal Bans",
+   "url": "https://www.deq.nc.gov/north-carolina-landfill-disposal-bans",
+   "date": "undated web page (lists items effective Dec 1, 2026)"
+  },
+  "nc_deq_electronics": {
+   "title": "Electronics: Recycling Opportunities for NC Households",
+   "url": "https://www.deq.nc.gov/about/divisions/environmental-assistance-and-customer-service/recycling-and-materials-management/recycle-right/special-recyclables/electronics/households",
+   "date": "undated web page"
+  },
+  "nc_deq_batteries": {
+   "title": "Lithium-Ion Batteries (NC DEQ)",
+   "url": "https://www.deq.nc.gov/batteries",
+   "date": "undated web page"
+  },
+  "nc_deq_hhw": {
+   "title": "Household Hazardous Waste (NC DEQ)",
+   "url": "https://www.deq.nc.gov/about/divisions/environmental-assistance-and-customer-service/recycling-and-materials-management/recycle-right/special-recyclables/household-hazardous-waste",
+   "date": "undated web page (map data FY 2024-25)"
+  },
+  "nc_deq_directories": {
+   "title": "Recycling Directories and Maps (Local Solid Waste Program Contacts)",
+   "url": "https://www.deq.nc.gov/about/divisions/environmental-assistance-and-customer-service/recycling-and-materials-management/recycling-directories-and-maps",
+   "date": "undated web page"
+  },
+  "nc_deq_rmms": {
+   "title": "Recycling and Materials Management Section",
+   "url": "https://www.deq.nc.gov/about/divisions/environmental-assistance-and-customer-service/recycling-and-materials-management",
+   "date": "undated web page"
+  }
+ },
+ "facilities": {
+  "swain_convenience": {
+   "name": "Swain County Waste Management & Convenience Site",
+   "address": "1422 Old US Hwy 19, Bryson City, NC 28713",
+   "where": "Green recycling compactors and rolloffs, plus a convenience site for motor oil, car batteries and electronics. Ask staff where each item goes.",
+   "phone": "828-488-4999",
+   "sources": [
+    "nc_swain_waste",
+    "nc_swain_holiday"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Sun": [
+     [
+      "13:00",
+      "17:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "The county page lists these as 'New Hours of Operation' for Waste Management and does not say which area they cover.",
+    "The Recycle Center next door (appliances, large scrap metal, used tires) is open Mon-Fri 7:00 a.m. to 4:30 p.m.",
+    "The county page says the landfill is closed until further notice while DEQ investigates illegal dumping. It does not say the convenience site or recycling compactors are closed. Call 828-488-4999 before you go.",
+    "The page gives a mailing address of 1492 US Hwy 19 South; the physical address above is the one on the same page."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "County-run site. The county page encourages Swain County residents to recycle there and funds it with a county sanitation fee. It does not post a separate residency rule."
+   ],
+   "prep": [
+    "Take recycling out of plastic bags before putting it in the green compactor.",
+    "Empty all containers.",
+    "Flatten cardboard and put it in the cardboard rolloff.",
+    "Drain motor oil and filters.",
+    "Electronics cost $5.00 per item."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "facility",
+   "facility": "swain_convenience",
+   "why": "North Carolina bans computer equipment and TVs from landfills. The county convenience site takes TVs, computers and electronics for $5.00 per item. See staff for where to drop them.",
+   "sources": [
+    "nc_swain_waste",
+    "nc_deq_bans",
+    "nc_deq_electronics"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county does not take bags or thin film in the green recycling compactor. It says to put them in the brown trash compactors, or return shopping bags to a retail store. Call 828-488-4999 with questions.",
+   "sources": [
+    "nc_swain_waste"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county page does not list clothing or textiles. Call Swain County Waste Management at 828-488-4999.",
+   "sources": [
+    "nc_swain_waste"
+   ]
+  },
+  "yard_waste": {
+   "route": "verify",
+   "facility": null,
+   "why": "North Carolina bans yard trash from landfills. The Swain County page does not say where to take yard waste. Call 828-488-4999.",
+   "sources": [
+    "nc_deq_bans",
+    "nc_swain_waste"
+   ]
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county page only says to dry out paint and put it in the trash and does not separate oil-based paint. A county pesticide and chemical drop-off was held Nov 18, 2026, and no later date is posted. Call 828-488-4999.",
+   "sources": [
+    "nc_swain_waste"
+   ]
+  },
+  "paint_latex": {
+   "route": "home",
+   "facility": null,
+   "why": "The county says to open the lid, mix in oil dry or sawdust, let the paint dry out, then put it in the trash.",
+   "sources": [
+    "nc_swain_waste"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "verify",
+   "facility": null,
+   "why": "Neither the county page nor the state pages say how to dispose of alkaline batteries. Call 828-488-4999.",
+   "sources": [
+    "nc_swain_waste",
+    "nc_deq_bans"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "verify",
+   "facility": null,
+   "why": "North Carolina bans lithium-ion batteries from landfills (effective Dec 1, 2026) and says never put rechargeables in trash or recycling. Use a store drop-off from The Battery Network locator linked on the DEQ page, or ask the county. The county page does not list them. Locator: https://batterynetwork.org/locator/",
+   "sources": [
+    "nc_deq_batteries",
+    "nc_deq_bans",
+    "nc_swain_waste"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "facility",
+   "facility": "swain_convenience",
+   "why": "State law bans lead-acid batteries from landfills. The county convenience site takes car batteries. See staff for where to drop them.",
+   "sources": [
+    "nc_swain_waste",
+    "nc_deq_bans"
+   ]
+  },
+  "motor_oil": {
+   "route": "facility",
+   "facility": "swain_convenience",
+   "why": "State law bans used oil and oil filters from landfills. The county convenience site takes motor oil and filters if they are drained.",
+   "sources": [
+    "nc_swain_waste",
+    "nc_deq_bans"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county says it does not take chemicals, insecticides or herbicides at the regular site. It held a free pesticide and chemical drop-off on Nov 18, 2026, and no 2027 date is posted. Call 828-488-9719 ext. 2226.",
+   "sources": [
+    "nc_swain_waste",
+    "nc_deq_hhw"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "facility",
+   "facility": "swain_convenience",
+   "why": "The county takes aluminum, tin and aerosol cans in the green recycling compactor if they are completely empty.",
+   "sources": [
+    "nc_swain_waste"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county only lists empty aerosol cans, and says it does not take chemicals. Call 828-488-4999 about cans that still have paint in them.",
+   "sources": [
+    "nc_swain_waste"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county only lists empty aerosol cans, and says it does not take chemicals. Call 828-488-4999 about cans that are not empty.",
+   "sources": [
+    "nc_swain_waste"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "facility",
+   "facility": "swain_convenience",
+   "why": "The state page does not say if Swain County has curbside. The county site takes mixed paper in the green compactor and flattened corrugated cardboard in a separate green rolloff, with no plastic bags.",
+   "sources": [
+    "nc_swain_waste"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "Landfill closed",
+   "detail": "The county page says the Swain County landfill is closed until further notice while DEQ investigates illegal dumping. It does not say whether the convenience site and recycling compactors stay open. Call before you go.",
+   "source": "nc_swain_waste"
+  },
+  {
+   "topic": "Holiday closures not verified",
+   "detail": "The county lists closure dates only for 2025 (for example Dec 24 and 25). No 2026 or 2027 closure dates are posted, so none are listed here.",
+   "source": "nc_swain_holiday"
+  },
+  {
+   "topic": "No 2027 hazardous waste event",
+   "detail": "The pesticide and chemical drop-off was Nov 18, 2026, 8 a.m. to 3 p.m. No later date is posted.",
+   "source": "nc_swain_waste"
+  },
+  {
+   "topic": "Fees",
+   "detail": "Electronics cost $5.00 per item. Building materials cost 3.1 cents per pound. Homes pay a county sanitation fee (listed at $115 on a 2021-22 schedule).",
+   "source": "nc_swain_waste"
+  },
+  {
+   "topic": "State bans",
+   "detail": "NC bans from landfills: computers and TVs, lead-acid batteries, lithium-ion batteries (from Dec 1, 2026), used oil, oil filters, yard trash, plastic bottles, scrap tires, white goods, antifreeze, wooden pallets, aluminum cans.",
+   "source": "nc_deq_bans"
+  },
+  {
+   "topic": "Hours unclear",
+   "detail": "The county page's 'New Hours of Operation' do not say which area they cover.",
+   "source": "nc_swain_waste"
+  },
+  {
+   "topic": "Holiday list is from 2025",
+   "detail": "The 'Holidays Closed' list on the waste page matches 2025 weekdays (for example Dec 24 and 25 as Wednesday and Thursday). It is not confirmed for 2026, so no closure dates are listed. Call before holidays.",
+   "source": "nc_swain_waste"
+  }
+ ],
+ "contact": {
+  "name": "Swain County Waste Management (Jerry Jenkins, supervisor)",
+  "phone": "828-488-4999",
+  "url": "https://www.swaincountync.gov/waste-management/"
+ },
+ "directory": {
+  "title": "Recycling Directories and Maps (Local Solid Waste Program Contacts)",
+  "url": "https://www.deq.nc.gov/about/divisions/environmental-assistance-and-customer-service/recycling-and-materials-management/recycling-directories-and-maps",
+  "agency": "NC DEQ Recycling and Materials Management Section"
+ },
+ "unverified": "Not found: yard waste, textiles, alkaline battery and oil-based paint rules for Swain County; 2026-27 closure dates; whether the convenience site stays open during the landfill closure; a residency rule. NC has no statewide paint stewardship program, and no official statewide source was found for it. DEQ search was unavailable so the DEQ county contact map was not read.",
+ "layer_only": true
+}

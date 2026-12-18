@@ -1,0 +1,411 @@
+{
+  "region": "Portsmouth, Portsmouth city, VA",
+  "town": {
+    "name": "Portsmouth",
+    "county": "Portsmouth city, VA",
+    "geoid": "5174095123",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.portsmouthva.gov/2439/Waste-Management, call Portsmouth Waste Management at 757-393-8629.",
+  "sources": {
+    "va_port_wm": {
+      "title": "Portsmouth Waste Management (city page)",
+      "url": "https://www.portsmouthva.gov/2439/Waste-Management",
+      "last_checked": "2026-12-15"
+    },
+    "va_port_rules": {
+      "title": "Portsmouth Refuse Collection Rules and Regulations",
+      "url": "https://www.portsmouthva.gov/refuse-collection-rules-regulations",
+      "last_checked": "2026-12-15"
+    },
+    "va_port_bulk": {
+      "title": "Portsmouth Bulk Pick Up",
+      "url": "https://www.portsmouthva.gov/bulk-pick-up",
+      "last_checked": "2026-12-15"
+    },
+    "va_port_events": {
+      "title": "Portsmouth 2027 Recycling Event Dates (flyer)",
+      "url": "https://www.portsmouthva.gov/asset/02807973-c697-46c0-bd78-271168c3e43c",
+      "last_checked": "2026-12-15"
+    },
+    "va_ahg_hhw": {
+      "title": "askHRgreen: Household Hazardous Waste Disposal",
+      "url": "https://askhrgreen.org/learn/recycling-and-waste-reduction/household-hazardous-waste-disposal/",
+      "last_checked": "2026-12-15"
+    },
+    "va_ahg_batt": {
+      "title": "askHRgreen: Battery Recycling and Disposal",
+      "url": "https://askhrgreen.org/learn/recycling-and-waste-reduction/battery-disposal/",
+      "last_checked": "2026-12-15"
+    },
+    "va_ahg_elec": {
+      "title": "askHRgreen: Electronics Recycling",
+      "url": "https://askhrgreen.org/learn/recycling-and-waste-reduction/electronics-recycling-donating/",
+      "last_checked": "2026-12-15"
+    },
+    "va_ahg_wizard": {
+      "title": "askHRgreen Waste Wizard",
+      "url": "https://askhrgreen.org/learn/recycling-and-waste-reduction/recycling-lookup/",
+      "last_checked": "2026-12-15"
+    },
+    "va_port_hol": {
+      "title": "Portsmouth 2027 Holiday Trash Pickup Schedule (image)",
+      "url": "https://www.portsmouthva.gov/asset/34e7dbfb-09fe-4968-aabe-52d2ea4a1871",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "Event items unknown",
+      "detail": "The 2027 recycling event flyer lists dates and place only, so no item is routed to it.",
+      "source": "va_port_events"
+    },
+    {
+      "topic": "Blocked sites",
+      "detail": "spsava.gov (regional disposal authority) and the state DEQ site returned 403, so SPSA and state law pages were not read. Web search quota ran out.",
+      "source": "va_port_wm"
+    },
+    {
+      "topic": "Bulk pick up",
+      "detail": "Schedule bulk items by calling 757-393-8629 or the online form. Hazardous waste is prohibited.",
+      "source": "va_port_bulk"
+    },
+    {
+      "topic": "2027 holiday trash schedule",
+      "detail": "Curbside collection moves after some holidays: Monday Jan 4 (New Year's), Monday June 21 (Juneteenth), Saturday Nov 27 (Thanksgiving), Monday Dec 27 (Christmas), Monday Jan 3, 2028. Dates are subject to change; call 757-393-8629.",
+      "source": "va_port_hol"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Portsmouth city's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "va_port_wm"
+    }
+  ],
+  "facilities": {},
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "Portsmouth's pages do not say where to take TVs and computers. The regional askHRgreen page says electronics should not be treated like regular trash and points to its recycling tool and store take-back programs. Use the askHRgreen Waste Wizard (askhrgreen.org) to see what Portsmouth takes, or call Portsmouth Waste Management at 757-393-8629. Call Portsmouth Waste Management at 757-393-8629.",
+        "sources": [
+          "va_ahg_elec",
+          "va_ahg_wizard"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "Portsmouth's pages do not say where to take TVs and computers. The regional askHRgreen page says electronics should not be treated like regular trash and points to its recycling tool and store take-back programs. Use the askHRgreen Waste Wizard (askhrgreen.org) to see what Portsmouth takes, or call Portsmouth Waste Management at 757-393-8629. Call Portsmouth Waste Management at 757-393-8629.",
+        "sources": [
+          "va_ahg_elec",
+          "va_ahg_wizard"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The Portsmouth pages we could read do not say whether plastic bags are collected. Use the askHRgreen Waste Wizard (askhrgreen.org) to see what Portsmouth takes, or call Portsmouth Waste Management at 757-393-8629. Call Portsmouth Waste Management at 757-393-8629.",
+        "sources": [
+          "va_ahg_wizard"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "Portsmouth says not to put paint or oil in waste cans. The pages we could read do not name a drop-off site. Call 757-393-8629 or use the Waste Wizard. Call Portsmouth Waste Management at 757-393-8629.",
+          "sources": [
+            "va_port_rules",
+            "va_ahg_wizard"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "askHRgreen says latex (water-based) paint may be thrown away once it is completely dried out with the lid off, but policies vary by locality. Portsmouth says not to put paint in waste cans. Call Portsmouth Waste Management at 757-393-8629 before putting it out. Call Portsmouth Waste Management at 757-393-8629.",
+          "sources": [
+            "va_ahg_hhw",
+            "va_port_rules"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. Portsmouth says not to put paint or oil in waste cans. The pages we could read do not name a drop-off site. Call 757-393-8629 or use the Waste Wizard. askHRgreen says latex (water-based) paint may be thrown away once it is completely dried out with the lid off, but policies vary by locality. Portsmouth says not to put paint in waste cans. Call Portsmouth Waste Management at 757-393-8629 before putting it out. Call Portsmouth Waste Management at 757-393-8629.",
+          "sources": [
+            "va_port_rules",
+            "va_ahg_wizard",
+            "va_ahg_hhw"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "home",
+          "why": "No trip needed: askHRgreen says regular AA, AAA, C, D and 9-volt batteries may be safely placed in the trash. Policies can vary by locality, so check the Waste Wizard if unsure.",
+          "sources": [
+            "va_ahg_batt"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "askHRgreen says rechargeable, lithium-ion and button batteries always need special recycling or disposal. Portsmouth's pages do not name a site. Use the askHRgreen Waste Wizard (askhrgreen.org) to see what Portsmouth takes, or call Portsmouth Waste Management at 757-393-8629. Call Portsmouth Waste Management at 757-393-8629.",
+          "sources": [
+            "va_ahg_batt",
+            "va_ahg_wizard"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "askHRgreen says car batteries always need special handling. Portsmouth's pages do not name a site. Use the askHRgreen Waste Wizard (askhrgreen.org) to see what Portsmouth takes, or call Portsmouth Waste Management at 757-393-8629. Call Portsmouth Waste Management at 757-393-8629.",
+          "sources": [
+            "va_ahg_batt",
+            "va_ahg_wizard"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. No trip needed: askHRgreen says regular AA, AAA, C, D and 9-volt batteries may be safely placed in the trash. Policies can vary by locality, so check the Waste Wizard if unsure. askHRgreen says rechargeable, lithium-ion and button batteries always need special recycling or disposal. Portsmouth's pages do not name a site. Use the askHRgreen Waste Wizard (askhrgreen.org) to see what Portsmouth takes, or call Portsmouth Waste Management at 757-393-8629. askHRgreen says car batteries always need special handling. Portsmouth's pages do not name a site. Use the askHRgreen Waste Wizard (askhrgreen.org) to see what Portsmouth takes, or call Portsmouth Waste Management at 757-393-8629. Call Portsmouth Waste Management at 757-393-8629.",
+          "sources": [
+            "va_ahg_batt",
+            "va_ahg_wizard"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "Portsmouth says not to put oil in waste cans. The pages we could read do not name a drop-off site. Call 757-393-8629 or use the Waste Wizard. Call Portsmouth Waste Management at 757-393-8629.",
+        "sources": [
+          "va_port_rules",
+          "va_ahg_wizard"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "Portsmouth says hazardous waste and chemicals are not allowed in cans or bulk pick up. Portsmouth lists recycling events at I.C. Norcom High School (Apr 17, Aug 14, Nov 20, 2027), but the flyer does not say which items are accepted. Call 757-393-8629 before going. Call Portsmouth Waste Management at 757-393-8629.",
+        "sources": [
+          "va_port_bulk",
+          "va_port_rules",
+          "va_port_events"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The Portsmouth pages do not cover old clothing. Use the askHRgreen Waste Wizard (askhrgreen.org) or call 757-393-8629. Call Portsmouth Waste Management at 757-393-8629.",
+        "sources": [
+          "va_ahg_wizard"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "home",
+        "why": "No trip needed: portsmouth collects leaves and grass clippings at the curb on your normal trash day, in clear plastic bags only. Limit is 20 bags a week, 20 pounds each. Set out after 5 PM the day before and by 7 AM. Tree and shrub trimmings can go out as bulk pick up (request it online or call 757-393-8629).",
+        "sources": [
+          "va_port_rules",
+          "va_port_bulk"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "va_port_rules"
+        ],
+        "why": "OneTrip couldn't confirm Portsmouth's curbside pickup for paper and cardboard. Call Portsmouth Waste Management at 757-393-8629."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The Portsmouth pages do not say how to handle empty aerosol cans. Use the askHRgreen Waste Wizard (askhrgreen.org) to see what Portsmouth takes, or call Portsmouth Waste Management at 757-393-8629. Call Portsmouth Waste Management at 757-393-8629.",
+          "sources": [
+            "va_ahg_wizard"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "Spray paint with product left is household hazardous waste. Portsmouth does not name a site on the pages we could read. Call 757-393-8629. Call Portsmouth Waste Management at 757-393-8629.",
+          "sources": [
+            "va_port_rules",
+            "va_ahg_hhw"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "Cans with product left may be household hazardous waste. Portsmouth does not name a site on the pages we could read. Call 757-393-8629. Call Portsmouth Waste Management at 757-393-8629.",
+          "sources": [
+            "va_port_rules",
+            "va_ahg_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. Spray paint with product left is household hazardous waste. Portsmouth does not name a site on the pages we could read. Call 757-393-8629. Cans with product left may be household hazardous waste. Portsmouth does not name a site on the pages we could read. Call 757-393-8629. Call Portsmouth Waste Management at 757-393-8629.",
+          "sources": [
+            "va_port_rules",
+            "va_ahg_hhw"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Portsmouth's policy for bottles and cans, so it won't guess. Call Portsmouth Waste Management at 757-393-8629.",
+        "sources": [
+          "va_ahg_wizard"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Portsmouth's policy for fluorescent tubes, so it won't guess. Call Portsmouth Waste Management at 757-393-8629.",
+          "sources": [
+            "va_ahg_wizard"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Portsmouth's policy for CFLs, so it won't guess. Call Portsmouth Waste Management at 757-393-8629.",
+          "sources": [
+            "va_ahg_wizard"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Portsmouth's policy for LED and older-style bulbs, so it won't guess. Call Portsmouth Waste Management at 757-393-8629.",
+          "sources": [
+            "va_ahg_wizard"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Portsmouth Waste Management at 757-393-8629.",
+          "sources": [
+            "va_ahg_wizard"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Portsmouth's policy for car tires, so it won't guess. Call Portsmouth Waste Management at 757-393-8629.",
+        "sources": [
+          "va_ahg_wizard"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Portsmouth's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Portsmouth Waste Management at 757-393-8629.",
+          "sources": [
+            "va_ahg_wizard"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Portsmouth's policy for large appliances, so it won't guess. Call Portsmouth Waste Management at 757-393-8629.",
+          "sources": [
+            "va_ahg_wizard"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Portsmouth's policy for scrap metal, so it won't guess. Call Portsmouth Waste Management at 757-393-8629.",
+          "sources": [
+            "va_ahg_wizard"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Portsmouth Waste Management at 757-393-8629.",
+          "sources": [
+            "va_ahg_wizard"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Portsmouth's policy for propane tanks, so it won't guess. Call Portsmouth Waste Management at 757-393-8629.",
+          "sources": [
+            "va_ahg_wizard"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Portsmouth sends these, so it won't guess. Never put one in the trash or recycling. Call Portsmouth Waste Management at 757-393-8629.",
+          "sources": [
+            "va_port_wm"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Portsmouth Waste Management at 757-393-8629.",
+          "sources": [
+            "va_ahg_wizard"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "va_port_wm"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

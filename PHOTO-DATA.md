@@ -83,7 +83,8 @@ The script won't train until **every** class has:
 
 ## How to take the photos
 
-1. **One item per photo**, filling most of the frame.
+1. **One item per photo**, filling most of the frame. (The app can find several items in one photo, but the
+   trained classifier learns best from one item at a time.)
 2. **Vary everything else:**
    - background: floor, table, counter, garage shelf;
    - lighting: daylight, lamp, dim;

@@ -1,0 +1,578 @@
+{
+  "region": "San Lorenzo Valley area, Santa Cruz County, CA",
+  "town": {
+    "name": "San Lorenzo Valley area",
+    "county": "Santa Cruz County, CA",
+    "geoid": "0608792850",
+    "area": true
+  },
+  "fallback_contact": "Check https://cdi.santacruzcountyca.gov/PublicWorks/RecyclingSolidWaste.aspx, call Santa Cruz County Recycling and Solid Waste Services at (831) 454-2160.",
+  "sources": {
+    "ca_sc_hhw": {
+      "title": "Household Hazardous Waste (HHW), County of Santa Cruz",
+      "url": "https://cdi.santacruzcountyca.gov/PublicWorks/RecyclingSolidWaste/HouseholdHazardousWaste(HHW).aspx",
+      "last_checked": "2026-12-15"
+    },
+    "ca_sc_rate": {
+      "title": "Rate Schedule Effective July 1, 2026 (updated 2026-06-30 version linked from the county HHW page), County Recycling and Solid Waste Disposal Facilities",
+      "url": "https://cdi.santacruzcountyca.gov/Portals/35/CDI/PublicWorks/Recycling%20and%20Solid%20Waste%20Services/Files/20260630%20updated%20FINAL_%20Rate_Schedule_2026-27.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "ca_sc_rsw": {
+      "title": "Recycling & Solid Waste, County of Santa Cruz",
+      "url": "https://cdi.santacruzcountyca.gov/PublicWorks/RecyclingSolidWaste.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "ca_sc_benlomond": {
+      "title": "Ben Lomond Transfer Station Improvement Project",
+      "url": "https://cdi.santacruzcountyca.gov/BenLomondTransferStationImprovementProject.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "ca_sc_holiday": {
+      "title": "Recycling and Solid Waste Holiday Operating Schedule for 2024",
+      "url": "https://cdi.santacruzcountyca.gov/Portals/19/Recycling%20and%20Solid%20Waste%202024%20Holiday%20Schedule%20-%2020231106_1.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "ca_sc_bvguide": {
+      "title": "Buena Vista Landfill Diversion and Recycling Guide",
+      "url": "https://cdi.santacruzcountyca.gov/Portals/19/BV%20Diversion%20Guide%20Final.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "ca_sc_zw_sf": {
+      "title": "Zero Waste newsletter for single-family customers (GreenWaste, County of Santa Cruz), Fall 2025",
+      "url": "https://www.cdi.santacruzcountyca.gov/Portals/35/CDI/PublicWorks/Recycling%20and%20Solid%20Waste%20Services/Fall%20zerowaste_9-25_county_sf.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "ca_sc_city_rrf": {
+      "title": "Resource Recovery Facility (Landfill), City of Santa Cruz",
+      "url": "https://www.santacruzca.gov/Government/City-Departments/Public-Works/Resource-Recovery/Landfill-Resource-Recovery-Facility",
+      "last_checked": "2026-12-15"
+    },
+    "ca_paintcare": {
+      "title": "PaintCare California",
+      "url": "https://www.paintcare.org/states/california/",
+      "last_checked": "2026-12-15"
+    },
+    "ca_calrecycle_ewaste": {
+      "title": "CalRecycle Electronic Waste (eRecycle directory)",
+      "url": "https://calrecycle.ca.gov/electronics/",
+      "last_checked": "2026-12-15"
+    },
+    "ca_sc_rate_ada": {
+      "title": "Rate Schedule Effective July 1, 2026 (earlier ADA version)",
+      "url": "https://cdi.santacruzcountyca.gov/Portals/35/CDI/PublicWorks/Recycling%20and%20Solid%20Waste%20Services/FINAL%20Rate_Schedule_2026-27_ADA.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "ca_sc_hhw_flyer": {
+      "title": "County HHW program flyer",
+      "url": "https://cdi.santacruzcountyca.gov/Portals/35/CDI/PublicWorks/Recycling%20and%20Solid%20Waste%20Services/Files/20260917%20%20HHW%20FLYER.pdf",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "Ben Lomond Transfer Station schedule",
+      "detail": "Open days vary during construction from Aug 31, 2026; call (831) 454-2430.",
+      "source": "ca_sc_rate"
+    },
+    {
+      "topic": "Watsonville residents",
+      "detail": "City of Watsonville residents cannot use the county HHW sites; they call (831) 768-3133. They pay a 28% surcharge at county disposal sites.",
+      "source": "ca_sc_hhw"
+    },
+    {
+      "topic": "Conflicting eligibility at City of Santa Cruz site",
+      "detail": "The county lists it for unincorporated and three-city residents; the city says it serves City of Santa Cruz residents. OneTrip routes to Buena Vista first.",
+      "source": "ca_sc_city_rrf"
+    },
+    {
+      "topic": "No 2027 events",
+      "detail": "No one-day collection events were posted on the pages read.",
+      "source": "ca_sc_hhw"
+    },
+    {
+      "topic": "Ben Lomond HHW closed",
+      "detail": "The county HHW page and project page say the Ben Lomond household hazardous waste facility is closed Aug 21, 2026 until September 2027. The June 2026 rate sheet still lists it Thursdays; treat it as closed. Use Buena Vista or the City of Santa Cruz site.",
+      "source": "ca_sc_benlomond"
+    },
+    {
+      "topic": "Holiday closures",
+      "detail": "County says its sites are closed Thanksgiving, Christmas and New Year's Day (subject to change), and Christmas Eve hours are 7:30-11:30 am. The county HHW sites are not open Thursdays (Buena Vista), so Dec 24 only affects the landfill. The City of Santa Cruz site closes at noon Dec 24 and Dec 31 and is closed Dec 25 and Jan 1.",
+      "source": "ca_sc_rsw"
+    },
+    {
+      "topic": "State pages blocked",
+      "detail": "DTSC returned 403 and the City of Santa Cruz site returned 403 to direct download (it was readable through a fetch tool). State battery, e-waste and bulb trash-ban policies could not be confirmed from state sites; only the county rate sheet's e-waste and hazardous waste bans are cited.",
+      "source": "ca_calrecycle_ewaste"
+    },
+    {
+      "topic": "Appointment-only business HHW",
+      "detail": "Small-business hazardous waste at Buena Vista is by appointment only; the household routes here are walk-in.",
+      "source": "ca_sc_rate"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Santa Cruz County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "ca_sc_hhw"
+    }
+  ],
+  "facilities": {
+    "ca_bv_landfill": {
+      "name": "Buena Vista Landfill (county recycling and disposal)",
+      "address": "1231 Buena Vista Dr., Watsonville, CA 95076",
+      "where": "1 mile south of Highway 1, west of Watsonville",
+      "regular_hours": {
+        "Mon": [
+          [
+            "07:30",
+            "15:30"
+          ]
+        ],
+        "Tue": [
+          [
+            "07:30",
+            "15:30"
+          ]
+        ],
+        "Wed": [
+          [
+            "07:30",
+            "14:30"
+          ]
+        ],
+        "Thu": [
+          [
+            "07:30",
+            "15:30"
+          ]
+        ],
+        "Fri": [
+          [
+            "07:30",
+            "15:30"
+          ]
+        ],
+        "Sat": [
+          [
+            "07:30",
+            "15:30"
+          ]
+        ]
+      },
+      "phone": "(831) 454-5153",
+      "sources": [
+        "ca_sc_rsw",
+        "ca_sc_rate",
+        "ca_sc_bvguide"
+      ],
+      "schedule_notes": [
+        "Open Mon, Tue, Thu, Fri, Sat 7:30 am-3:30 pm; Wed 7:30 am-2:30 pm. Closed Sunday, Thanksgiving, Christmas and New Year's Day (subject to change).",
+        "Closes at 11:30 am on Christmas Eve (Dec 24).",
+        "Fees apply for most loads. TVs and monitors: 5 free per day."
+      ],
+      "closures": [
+        "2026-12-25",
+        "2027-01-01"
+      ],
+      "closures_checked": true,
+      "eligibility_known": true,
+      "eligibility": [
+        "Proof of residency is required for all loads.",
+        "Loads from the cities of Capitola, Santa Cruz and Watsonville pay a 28% surcharge."
+      ],
+      "prep": [
+        "Broken TVs and monitors must be in a garbage bag.",
+        "Tarp or secure your load."
+      ]
+    },
+    "ca_bv_hhw": {
+      "name": "Buena Vista Household Hazardous Waste facility",
+      "address": "1231 Buena Vista Dr., Watsonville, CA 95076",
+      "where": "At the Buena Vista Landfill",
+      "regular_hours": {
+        "Wed": [
+          [
+            "07:30",
+            "14:30"
+          ]
+        ],
+        "Fri": [
+          [
+            "07:30",
+            "15:30"
+          ]
+        ],
+        "Sat": [
+          [
+            "07:30",
+            "15:30"
+          ]
+        ]
+      },
+      "phone": "(831) 454-2606",
+      "sources": [
+        "ca_sc_hhw",
+        "ca_sc_rate",
+        "ca_sc_hhw_flyer"
+      ],
+      "schedule_notes": [
+        "HHW hours: Wed 7:30 am-2:30 pm; Fri and Sat 7:30 am-3:30 pm.",
+        "Limits: 15 gallons liquid or 125 lbs solid per day, containers 5 gallons or smaller. Motor oil and antifreeze: 5 gallons per day.",
+        "Closed Dec 25, 2026 and Jan 1, 2027 (Fridays). Not open Thursdays or Sundays."
+      ],
+      "closures": [
+        "2026-12-25",
+        "2027-01-01"
+      ],
+      "closures_checked": true,
+      "eligibility_known": true,
+      "eligibility": [
+        "Free for residents of unincorporated Santa Cruz County and the cities of Scotts Valley, Capitola and Santa Cruz. Proof of residency required.",
+        "Not available to City of Watsonville residents; they call (831) 768-3133."
+      ],
+      "prep": [
+        "Keep items in original or labeled containers, upright, and do not mix chemicals.",
+        "Staff may refuse unlabeled, leaking, unknown or commercial waste.",
+        "Lab chemicals, nitrous oxide canisters, medicines and sharps are not accepted."
+      ]
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "facility",
+        "facility": "ca_bv_landfill",
+        "why": "The county rate sheet lists TVs, computer monitors and other CRT, plasma or LCD devices as e-waste, with 5 free per day, and says disposal of e-waste is prohibited at county sites. Buena Vista is open Mon-Sat (Wed closes 2:30). Other sites: Ben Lomond Transfer Station (call first, days vary) and the City of Santa Cruz Resource Recovery Facility, Mon-Sat 7:30-3:30, which says it accepts e-waste but is open to City residents. Laptops and computers are not named on the rate sheet, so call (831) 454-5153 if unsure. CalRecycle's electronics page points to its eRecycle directory of approved collectors.",
+        "sources": [
+          "ca_sc_rate",
+          "ca_sc_city_rrf",
+          "ca_calrecycle_ewaste"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "facility",
+        "facility": "ca_bv_landfill",
+        "why": "The county rate sheet lists TVs, computer monitors and other CRT, plasma or LCD devices as e-waste, with 5 free per day, and says disposal of e-waste is prohibited at county sites. Buena Vista is open Mon-Sat (Wed closes 2:30). Other sites: Ben Lomond Transfer Station (call first, days vary) and the City of Santa Cruz Resource Recovery Facility, Mon-Sat 7:30-3:30, which says it accepts e-waste but is open to City residents. Laptops and computers are not named on the rate sheet, so call (831) 454-5153 if unsure. CalRecycle's electronics page points to its eRecycle directory of approved collectors.",
+        "sources": [
+          "ca_sc_rate",
+          "ca_sc_city_rrf",
+          "ca_calrecycle_ewaste"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "home",
+        "why": "No trip needed: the county's GreenWaste newsletter says clear stretchy film and bubble wrap can go in the blue recycling cart when bagged together in a clear plastic bag, knotted shut. City of Santa Cruz, Capitola, Scotts Valley and Watsonville residents should check their own city's policies.",
+        "sources": [
+          "ca_sc_zw_sf"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "facility",
+          "facility": "ca_bv_hhw",
+          "why": "Oil-based and latex paint are accepted at the county household hazardous waste sites, up to 15 gallons a day. PaintCare retail sites also take paint; use its locator at paintcare.org (OneTrip cannot pick a store). Household hazardous waste is free for residents of unincorporated Santa Cruz County, Scotts Valley, Capitola and Santa Cruz (bring proof of residency). Watsonville residents are not served there and should call (831) 768-3133. Buena Vista is open Wed 7:30-2:30 and Fri/Sat 7:30-3:30. Other site: City of Santa Cruz Resource Recovery Facility, 605 Dimeo Ln., Saturdays 7:30 am-3:30 pm.",
+          "sources": [
+            "ca_sc_hhw",
+            "ca_paintcare"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "facility",
+          "facility": "ca_bv_hhw",
+          "why": "Latex and oil-based paint are accepted at the county household hazardous waste sites, up to 15 gallons a day. PaintCare retail sites are another option; use its locator at paintcare.org. The county page does not say whether dried latex paint may go in the trash. Household hazardous waste is free for residents of unincorporated Santa Cruz County, Scotts Valley, Capitola and Santa Cruz (bring proof of residency). Watsonville residents are not served there and should call (831) 768-3133. Buena Vista is open Wed 7:30-2:30 and Fri/Sat 7:30-3:30. Other site: City of Santa Cruz Resource Recovery Facility, 605 Dimeo Ln., Saturdays 7:30 am-3:30 pm.",
+          "sources": [
+            "ca_sc_hhw",
+            "ca_paintcare"
+          ]
+        },
+        "Not sure": {
+          "type": "facility",
+          "facility": "ca_bv_hhw",
+          "why": "Oil-based and latex paint are accepted at the county household hazardous waste sites, up to 15 gallons a day. PaintCare retail sites also take paint; use its locator at paintcare.org (OneTrip cannot pick a store). Household hazardous waste is free for residents of unincorporated Santa Cruz County, Scotts Valley, Capitola and Santa Cruz (bring proof of residency). Watsonville residents are not served there and should call (831) 768-3133. Buena Vista is open Wed 7:30-2:30 and Fri/Sat 7:30-3:30. Other site: City of Santa Cruz Resource Recovery Facility, 605 Dimeo Ln., Saturdays 7:30 am-3:30 pm.",
+          "sources": [
+            "ca_sc_hhw",
+            "ca_paintcare"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "facility",
+          "facility": "ca_bv_hhw",
+          "why": "The county HHW page lists household batteries (alkaline, button, nickel-cadmium) as accepted. The county rate sheet says hazardous waste is prohibited in trash and landfill; we could not read the state battery-law page, so whether trash disposal is banned is not confirmed here. Household hazardous waste is free for residents of unincorporated Santa Cruz County, Scotts Valley, Capitola and Santa Cruz (bring proof of residency). Watsonville residents are not served there and should call (831) 768-3133. Buena Vista is open Wed 7:30-2:30 and Fri/Sat 7:30-3:30. Other site: City of Santa Cruz Resource Recovery Facility, 605 Dimeo Ln., Saturdays 7:30 am-3:30 pm.",
+          "sources": [
+            "ca_sc_hhw",
+            "ca_sc_rate",
+            "ca_sc_hhw_flyer"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "facility",
+          "facility": "ca_bv_hhw",
+          "why": "The county HHW page lists button and nickel-cadmium batteries; the rate sheet also lists lithium-ion batteries. Call (831) 454-2606 to confirm lithium before going. The county also lists retail battery take-back locations on its HHW page. Household hazardous waste is free for residents of unincorporated Santa Cruz County, Scotts Valley, Capitola and Santa Cruz (bring proof of residency). Watsonville residents are not served there and should call (831) 768-3133. Buena Vista is open Wed 7:30-2:30 and Fri/Sat 7:30-3:30. Other site: City of Santa Cruz Resource Recovery Facility, 605 Dimeo Ln., Saturdays 7:30 am-3:30 pm.",
+          "sources": [
+            "ca_sc_hhw",
+            "ca_sc_rate",
+            "ca_sc_hhw_flyer"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "The county's Buena Vista guide (updated 2019) shows car batteries as accepted at the landfill, but it is old and no current county page confirms it. Call (831) 454-5153 to confirm before going. Call Santa Cruz County Recycling and Solid Waste Services at (831) 454-2160.",
+          "sources": [
+            "ca_sc_bvguide",
+            "ca_sc_rate"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. The county HHW page lists household batteries (alkaline, button, nickel-cadmium) as accepted. The county rate sheet says hazardous waste is prohibited in trash and landfill; we could not read the state battery-law page, so whether trash disposal is banned is not confirmed here. Household hazardous waste is free for residents of unincorporated Santa Cruz County, Scotts Valley, Capitola and Santa Cruz (bring proof of residency). Watsonville residents are not served there and should call (831) 768-3133. Buena Vista is open Wed 7:30-2:30 and Fri/Sat 7:30-3:30. Other site: City of Santa Cruz Resource Recovery Facility, 605 Dimeo Ln., Saturdays 7:30 am-3:30 pm. The county HHW page lists button and nickel-cadmium batteries; the rate sheet also lists lithium-ion batteries. Call (831) 454-2606 to confirm lithium before going. The county also lists retail battery take-back locations on its HHW page. Household hazardous waste is free for residents of unincorporated Santa Cruz County, Scotts Valley, Capitola and Santa Cruz (bring proof of residency). Watsonville residents are not served there and should call (831) 768-3133. Buena Vista is open Wed 7:30-2:30 and Fri/Sat 7:30-3:30. Other site: City of Santa Cruz Resource Recovery Facility, 605 Dimeo Ln., Saturdays 7:30 am-3:30 pm. The county's Buena Vista guide (updated 2019) shows car batteries as accepted at the landfill, but it is old and no current county page confirms it. Call (831) 454-5153 to confirm before going. Call Santa Cruz County Recycling and Solid Waste Services at (831) 454-2160.",
+          "sources": [
+            "ca_sc_hhw",
+            "ca_sc_rate",
+            "ca_sc_hhw_flyer",
+            "ca_sc_bvguide"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "facility",
+        "facility": "ca_bv_hhw",
+        "why": "Motor oil, oil filters and antifreeze are accepted, limit 5 gallons per day. Household hazardous waste is free for residents of unincorporated Santa Cruz County, Scotts Valley, Capitola and Santa Cruz (bring proof of residency). Watsonville residents are not served there and should call (831) 768-3133. Buena Vista is open Wed 7:30-2:30 and Fri/Sat 7:30-3:30. Other site: City of Santa Cruz Resource Recovery Facility, 605 Dimeo Ln., Saturdays 7:30 am-3:30 pm.",
+        "sources": [
+          "ca_sc_hhw"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "facility",
+        "facility": "ca_bv_hhw",
+        "why": "Cleaning products, solvents, pesticides, pool chemicals and photo chemicals are accepted. Household hazardous waste is free for residents of unincorporated Santa Cruz County, Scotts Valley, Capitola and Santa Cruz (bring proof of residency). Watsonville residents are not served there and should call (831) 768-3133. Buena Vista is open Wed 7:30-2:30 and Fri/Sat 7:30-3:30. Other site: City of Santa Cruz Resource Recovery Facility, 605 Dimeo Ln., Saturdays 7:30 am-3:30 pm.",
+        "sources": [
+          "ca_sc_hhw"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "No county page we could read says where to take clothing and textiles. Call Recycling and Solid Waste Services at (831) 454-2160 or check your city before a trip. Call Santa Cruz County Recycling and Solid Waste Services at (831) 454-2160.",
+        "sources": [
+          "ca_sc_rsw"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "home",
+        "why": "No trip needed: in unincorporated areas, GreenWaste says leaves and small branches go in the green organics cart. City residents (Santa Cruz, Capitola, Scotts Valley, Watsonville) should check their own city's service. Buena Vista also takes clean wood and yard waste for a fee ($70 per ton, $22.50 minimum).",
+        "sources": [
+          "ca_sc_zw_sf",
+          "ca_sc_rate"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "ca_sc_zw_sf"
+        ],
+        "why": "OneTrip couldn't confirm San Lorenzo Valley area's curbside pickup for paper and cardboard. Call Santa Cruz County Recycling and Solid Waste Services at (831) 454-2160."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The county pages we read do not say what to do with fully empty aerosol cans. Call (831) 454-2160 or check your curbside guide. Call Santa Cruz County Recycling and Solid Waste Services at (831) 454-2160.",
+          "sources": [
+            "ca_sc_hhw"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "facility",
+          "facility": "ca_bv_hhw",
+          "why": "Non-empty aerosols, including spray paint, are accepted. Household hazardous waste is free for residents of unincorporated Santa Cruz County, Scotts Valley, Capitola and Santa Cruz (bring proof of residency). Watsonville residents are not served there and should call (831) 768-3133. Buena Vista is open Wed 7:30-2:30 and Fri/Sat 7:30-3:30. Other site: City of Santa Cruz Resource Recovery Facility, 605 Dimeo Ln., Saturdays 7:30 am-3:30 pm.",
+          "sources": [
+            "ca_sc_hhw"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "facility",
+          "facility": "ca_bv_hhw",
+          "why": "Non-empty aerosols are accepted. Household hazardous waste is free for residents of unincorporated Santa Cruz County, Scotts Valley, Capitola and Santa Cruz (bring proof of residency). Watsonville residents are not served there and should call (831) 768-3133. Buena Vista is open Wed 7:30-2:30 and Fri/Sat 7:30-3:30. Other site: City of Santa Cruz Resource Recovery Facility, 605 Dimeo Ln., Saturdays 7:30 am-3:30 pm.",
+          "sources": [
+            "ca_sc_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "facility",
+          "facility": "ca_bv_hhw",
+          "why": "Non-empty aerosols, including spray paint, are accepted. Household hazardous waste is free for residents of unincorporated Santa Cruz County, Scotts Valley, Capitola and Santa Cruz (bring proof of residency). Watsonville residents are not served there and should call (831) 768-3133. Buena Vista is open Wed 7:30-2:30 and Fri/Sat 7:30-3:30. Other site: City of Santa Cruz Resource Recovery Facility, 605 Dimeo Ln., Saturdays 7:30 am-3:30 pm.",
+          "sources": [
+            "ca_sc_hhw"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find San Lorenzo Valley area's policy for bottles and cans, so it won't guess. Call Santa Cruz County Recycling and Solid Waste Services at (831) 454-2160.",
+        "sources": [
+          "ca_sc_rsw"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find San Lorenzo Valley area's policy for fluorescent tubes, so it won't guess. Call Santa Cruz County Recycling and Solid Waste Services at (831) 454-2160.",
+          "sources": [
+            "ca_sc_rsw"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find San Lorenzo Valley area's policy for CFLs, so it won't guess. Call Santa Cruz County Recycling and Solid Waste Services at (831) 454-2160.",
+          "sources": [
+            "ca_sc_rsw"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find San Lorenzo Valley area's policy for LED and older-style bulbs, so it won't guess. Call Santa Cruz County Recycling and Solid Waste Services at (831) 454-2160.",
+          "sources": [
+            "ca_sc_rsw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Santa Cruz County Recycling and Solid Waste Services at (831) 454-2160.",
+          "sources": [
+            "ca_sc_rsw"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find San Lorenzo Valley area's policy for car tires, so it won't guess. Call Santa Cruz County Recycling and Solid Waste Services at (831) 454-2160.",
+        "sources": [
+          "ca_sc_rsw"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find San Lorenzo Valley area's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Santa Cruz County Recycling and Solid Waste Services at (831) 454-2160.",
+          "sources": [
+            "ca_sc_rsw"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find San Lorenzo Valley area's policy for large appliances, so it won't guess. Call Santa Cruz County Recycling and Solid Waste Services at (831) 454-2160.",
+          "sources": [
+            "ca_sc_rsw"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find San Lorenzo Valley area's policy for scrap metal, so it won't guess. Call Santa Cruz County Recycling and Solid Waste Services at (831) 454-2160.",
+          "sources": [
+            "ca_sc_rsw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Santa Cruz County Recycling and Solid Waste Services at (831) 454-2160.",
+          "sources": [
+            "ca_sc_rsw"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find San Lorenzo Valley area's policy for propane tanks, so it won't guess. Call Santa Cruz County Recycling and Solid Waste Services at (831) 454-2160.",
+          "sources": [
+            "ca_sc_rsw"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where San Lorenzo Valley area sends these, so it won't guess. Never put one in the trash or recycling. Call Santa Cruz County Recycling and Solid Waste Services at (831) 454-2160.",
+          "sources": [
+            "ca_sc_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Santa Cruz County Recycling and Solid Waste Services at (831) 454-2160.",
+          "sources": [
+            "ca_sc_rsw"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "ca_sc_hhw"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

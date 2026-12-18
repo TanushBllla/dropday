@@ -1,0 +1,408 @@
+{
+  "region": "Kimbrough township, Lincoln County, AR",
+  "town": {
+    "name": "Kimbrough township",
+    "county": "Lincoln County, AR",
+    "geoid": "0507992043",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.myseagreen.com/contact, call Southeast Arkansas Regional Solid Waste Management District (SEAGreen), Director of Solid Waste and Recycling at 870-536-1971.",
+  "sources": {
+    "ar_deq_rswmd": {
+      "title": "Regional Solid Waste Management Districts (DEQ)",
+      "url": "https://www.adeq.state.ar.us/sw/programs/rswmd.aspx?D_District=Southeast%20Arkansas%20RSWMD",
+      "last_checked": "2026-12-15"
+    },
+    "ar_deq_hhw": {
+      "title": "Household Hazardous Waste (DEQ)",
+      "url": "https://www.adeq.state.ar.us/poa/recycling/hazwaste.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "ar_deq_electronics": {
+      "title": "Electronics Reuse and Recycling (DEQ)",
+      "url": "https://www.adeq.state.ar.us/poa/recycling/electronics.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "ar_deq_ewaste": {
+      "title": "E-waste Collection Centers (DEQ)",
+      "url": "https://www.adeq.state.ar.us/poa/recycling/ewaste.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "ar_sea_recycling": {
+      "title": "Recycling, Southeast Arkansas Economic Development District",
+      "url": "https://www.southeastarkansas.org/recycling",
+      "last_checked": "2026-12-15"
+    },
+    "ar_seagreen_locations": {
+      "title": "Recycling Locations, SEAGreen Solid Waste and Recycling Division",
+      "url": "https://www.myseagreen.com/recycling-locations",
+      "last_checked": "2026-12-15"
+    },
+    "ar_seagreen_ewaste": {
+      "title": "E-Waste, SEAGreen",
+      "url": "https://www.myseagreen.com/e-waste",
+      "last_checked": "2026-12-15"
+    },
+    "ar_seagreen_faqs": {
+      "title": "FAQs, SEAGreen",
+      "url": "https://www.myseagreen.com/faqs",
+      "last_checked": "2026-12-15"
+    },
+    "ar_seagreen_contact": {
+      "title": "Contact, SEAGreen",
+      "url": "https://www.myseagreen.com/contact",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No usable Lincoln County facility",
+      "detail": "The Southeast Arkansas district lists one Lincoln County site (Lincoln County Road Shop, Star City) with no accepted items and no hours. No Lincoln County page of its own was found.",
+      "source": "ar_seagreen_locations"
+    },
+    {
+      "topic": "Hours disagree",
+      "detail": "The state and the district give different hours for the Pine Bluff center. Confirm by phone.",
+      "source": "ar_deq_hhw"
+    },
+    {
+      "topic": "No event dates",
+      "detail": "No 2027 or other one-day collection events were found for Lincoln County.",
+      "source": "ar_sea_recycling"
+    },
+    {
+      "topic": "Electronics law",
+      "detail": "Arkansas gave DEQ authority to ban e-waste from landfills starting January 2010, but the ban has not been put in place. Residents may put e-waste in household trash unless the local landfill restricts it.",
+      "source": "ar_deq_electronics"
+    },
+    {
+      "topic": "District pages are undated",
+      "detail": "The district pages show no dates, and its recycling page lists no events, so hours may be out of date. Its own recycling page says 14 locations in 7 counties and does not name Lincoln County, but its locations page lists the Star City site.",
+      "source": "ar_sea_recycling"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Lincoln County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "ar_deq_rswmd"
+    }
+  ],
+  "facilities": {},
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "Arkansas has not put its landfill ban on electronics into effect, so state law lets you put e-waste in the household trash unless your local landfill says no. The district takes computers, laptops and TVs at its e-waste drop-offs, including the Pine Bluff center. The district does not say whether Lincoln County residents can use that center or what the Star City site takes. Call 870-536-1971 or 870-850-0235 first. Call Southeast Arkansas Regional Solid Waste Management District (SEAGreen), Director of Solid Waste and Recycling at 870-536-1971.",
+        "sources": [
+          "ar_deq_electronics",
+          "ar_seagreen_ewaste",
+          "ar_seagreen_locations",
+          "ar_deq_ewaste"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "Arkansas has not put its landfill ban on electronics into effect, so state law lets you put e-waste in the household trash unless your local landfill says no. The district takes computers, laptops and TVs at its e-waste drop-offs, including the Pine Bluff center. The district does not say whether Lincoln County residents can use that center or what the Star City site takes. Call 870-536-1971 or 870-850-0235 first. Call Southeast Arkansas Regional Solid Waste Management District (SEAGreen), Director of Solid Waste and Recycling at 870-536-1971.",
+        "sources": [
+          "ar_deq_electronics",
+          "ar_seagreen_ewaste",
+          "ar_seagreen_locations",
+          "ar_deq_ewaste"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The district's recycling guide lists empty plastic bottles and jugs with the caps on. It does not mention plastic bags. Ask the district before you bring bags. Call Southeast Arkansas Regional Solid Waste Management District (SEAGreen), Director of Solid Waste and Recycling at 870-536-1971.",
+        "sources": [
+          "ar_seagreen_faqs"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "Oil-based paint is household hazardous waste. The state says household hazardous waste centers take paint and solvents. The nearest listed center is the Jefferson County Recycling Center in Pine Bluff (870-850-0235). No page says Lincoln County residents may use it, so call first. Call Southeast Arkansas Regional Solid Waste Management District (SEAGreen), Director of Solid Waste and Recycling at 870-536-1971.",
+          "sources": [
+            "ar_deq_hhw"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "home",
+          "why": "No trip needed: the district says old paint in cans should be dried out first and then thrown out with your other trash.",
+          "sources": [
+            "ar_seagreen_faqs"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. Oil-based paint is household hazardous waste. The state says household hazardous waste centers take paint and solvents. The nearest listed center is the Jefferson County Recycling Center in Pine Bluff (870-850-0235). No page says Lincoln County residents may use it, so call first. No trip needed: the district says old paint in cans should be dried out first and then thrown out with your other trash. Call Southeast Arkansas Regional Solid Waste Management District (SEAGreen), Director of Solid Waste and Recycling at 870-536-1971.",
+          "sources": [
+            "ar_deq_hhw",
+            "ar_seagreen_faqs"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "The pages we read do not say how to dispose of alkaline batteries. The state says household hazardous waste centers take household batteries. Call the Pine Bluff center (870-850-0235) to ask whether Lincoln County residents may use it. Call Southeast Arkansas Regional Solid Waste Management District (SEAGreen), Director of Solid Waste and Recycling at 870-536-1971.",
+          "sources": [
+            "ar_deq_hhw"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "The state says household hazardous waste centers take household batteries, but it does not name rechargeable or lithium types. Call the Pine Bluff center (870-850-0235) first, and ask whether Lincoln County residents may use it. Call Southeast Arkansas Regional Solid Waste Management District (SEAGreen), Director of Solid Waste and Recycling at 870-536-1971.",
+          "sources": [
+            "ar_deq_hhw"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "The state says household hazardous waste centers take auto batteries. The nearest listed center is the Jefferson County Recycling Center in Pine Bluff (870-850-0235). No page says Lincoln County residents may use it, so call first. Call Southeast Arkansas Regional Solid Waste Management District (SEAGreen), Director of Solid Waste and Recycling at 870-536-1971.",
+          "sources": [
+            "ar_deq_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. The pages we read do not say how to dispose of alkaline batteries. The state says household hazardous waste centers take household batteries. Call the Pine Bluff center (870-850-0235) to ask whether Lincoln County residents may use it. The state says household hazardous waste centers take household batteries, but it does not name rechargeable or lithium types. Call the Pine Bluff center (870-850-0235) first, and ask whether Lincoln County residents may use it. The state says household hazardous waste centers take auto batteries. The nearest listed center is the Jefferson County Recycling Center in Pine Bluff (870-850-0235). No page says Lincoln County residents may use it, so call first. Call Southeast Arkansas Regional Solid Waste Management District (SEAGreen), Director of Solid Waste and Recycling at 870-536-1971.",
+          "sources": [
+            "ar_deq_hhw"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "The state says household hazardous waste centers take used oil. The nearest listed center is the Jefferson County Recycling Center in Pine Bluff (870-850-0235). No page says Lincoln County residents may use it, so call first. Call Southeast Arkansas Regional Solid Waste Management District (SEAGreen), Director of Solid Waste and Recycling at 870-536-1971.",
+        "sources": [
+          "ar_deq_hhw"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "The state says household hazardous waste centers take cleaners, herbicides, pesticides and solvents in household amounts. The nearest listed center is the Jefferson County Recycling Center in Pine Bluff (870-850-0235). No page says Lincoln County residents may use it, so call first. Bring items in original labeled containers. Call Southeast Arkansas Regional Solid Waste Management District (SEAGreen), Director of Solid Waste and Recycling at 870-536-1971.",
+        "sources": [
+          "ar_deq_hhw"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The state and district pages we read do not list clothing or textiles. Check with the district at 870-536-1971. Call Southeast Arkansas Regional Solid Waste Management District (SEAGreen), Director of Solid Waste and Recycling at 870-536-1971.",
+        "sources": [
+          "ar_seagreen_locations"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "The state and district pages we read do not say how Lincoln County handles yard waste. Call the Lincoln County Road Shop at 870-628-4340 or the district at 870-536-1971. Call Southeast Arkansas Regional Solid Waste Management District (SEAGreen), Director of Solid Waste and Recycling at 870-536-1971.",
+        "sources": [
+          "ar_seagreen_locations"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "ar_seagreen_faqs",
+          "ar_seagreen_locations"
+        ],
+        "why": "OneTrip couldn't confirm Kimbrough township's curbside pickup for paper and cardboard. Call Southeast Arkansas Regional Solid Waste Management District (SEAGreen), Director of Solid Waste and Recycling at 870-536-1971."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The pages we read do not say how to handle empty aerosol cans. Ask the district at 870-536-1971. Call Southeast Arkansas Regional Solid Waste Management District (SEAGreen), Director of Solid Waste and Recycling at 870-536-1971.",
+          "sources": [
+            "ar_seagreen_faqs"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "The state does not say how to handle spray paint that is not empty. The state says household hazardous waste centers take paint and solvents, so call the Pine Bluff center (870-850-0235) to ask. Call Southeast Arkansas Regional Solid Waste Management District (SEAGreen), Director of Solid Waste and Recycling at 870-536-1971.",
+          "sources": [
+            "ar_deq_hhw"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "The state does not say how to handle aerosol cans that are not empty. Call the Pine Bluff household hazardous waste center (870-850-0235) to ask. Call Southeast Arkansas Regional Solid Waste Management District (SEAGreen), Director of Solid Waste and Recycling at 870-536-1971.",
+          "sources": [
+            "ar_deq_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. The state does not say how to handle spray paint that is not empty. The state says household hazardous waste centers take paint and solvents, so call the Pine Bluff center (870-850-0235) to ask. The state does not say how to handle aerosol cans that are not empty. Call the Pine Bluff household hazardous waste center (870-850-0235) to ask. Call Southeast Arkansas Regional Solid Waste Management District (SEAGreen), Director of Solid Waste and Recycling at 870-536-1971.",
+          "sources": [
+            "ar_deq_hhw"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Kimbrough township's policy for bottles and cans, so it won't guess. Call Southeast Arkansas Regional Solid Waste Management District (SEAGreen), Director of Solid Waste and Recycling at 870-536-1971.",
+        "sources": [
+          "ar_deq_rswmd"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Kimbrough township's policy for fluorescent tubes, so it won't guess. Call Southeast Arkansas Regional Solid Waste Management District (SEAGreen), Director of Solid Waste and Recycling at 870-536-1971.",
+          "sources": [
+            "ar_deq_rswmd"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Kimbrough township's policy for CFLs, so it won't guess. Call Southeast Arkansas Regional Solid Waste Management District (SEAGreen), Director of Solid Waste and Recycling at 870-536-1971.",
+          "sources": [
+            "ar_deq_rswmd"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Kimbrough township's policy for LED and older-style bulbs, so it won't guess. Call Southeast Arkansas Regional Solid Waste Management District (SEAGreen), Director of Solid Waste and Recycling at 870-536-1971.",
+          "sources": [
+            "ar_deq_rswmd"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Southeast Arkansas Regional Solid Waste Management District (SEAGreen), Director of Solid Waste and Recycling at 870-536-1971.",
+          "sources": [
+            "ar_deq_rswmd"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Kimbrough township's policy for car tires, so it won't guess. Call Southeast Arkansas Regional Solid Waste Management District (SEAGreen), Director of Solid Waste and Recycling at 870-536-1971.",
+        "sources": [
+          "ar_deq_rswmd"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Kimbrough township's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Southeast Arkansas Regional Solid Waste Management District (SEAGreen), Director of Solid Waste and Recycling at 870-536-1971.",
+          "sources": [
+            "ar_deq_rswmd"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Kimbrough township's policy for large appliances, so it won't guess. Call Southeast Arkansas Regional Solid Waste Management District (SEAGreen), Director of Solid Waste and Recycling at 870-536-1971.",
+          "sources": [
+            "ar_deq_rswmd"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Kimbrough township's policy for scrap metal, so it won't guess. Call Southeast Arkansas Regional Solid Waste Management District (SEAGreen), Director of Solid Waste and Recycling at 870-536-1971.",
+          "sources": [
+            "ar_deq_rswmd"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Southeast Arkansas Regional Solid Waste Management District (SEAGreen), Director of Solid Waste and Recycling at 870-536-1971.",
+          "sources": [
+            "ar_deq_rswmd"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Kimbrough township's policy for propane tanks, so it won't guess. Call Southeast Arkansas Regional Solid Waste Management District (SEAGreen), Director of Solid Waste and Recycling at 870-536-1971.",
+          "sources": [
+            "ar_deq_rswmd"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Kimbrough township sends these, so it won't guess. Never put one in the trash or recycling. Call Southeast Arkansas Regional Solid Waste Management District (SEAGreen), Director of Solid Waste and Recycling at 870-536-1971.",
+          "sources": [
+            "ar_deq_rswmd"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Southeast Arkansas Regional Solid Waste Management District (SEAGreen), Director of Solid Waste and Recycling at 870-536-1971.",
+          "sources": [
+            "ar_deq_rswmd"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "ar_deq_rswmd"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

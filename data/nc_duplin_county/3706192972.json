@@ -1,0 +1,529 @@
+{
+  "region": "Smith township, Duplin County, NC",
+  "town": {
+    "name": "Smith township",
+    "county": "Duplin County, NC",
+    "geoid": "3706192972",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.deq.nc.gov/about/divisions/environmental-assistance-and-customer-service/recycling-and-materials-management, call NC DEQ Recycling and Materials Management (Matt James, general assistance) at 919-707-8142.",
+  "sources": {
+    "nc_duplin_sw": {
+      "title": "Duplin County Solid Waste & Recycling (department page)",
+      "url": "https://www.duplinnc.gov/214/Solid-Waste-Recycling",
+      "last_checked": "2026-12-15"
+    },
+    "nc_duplin_sites": {
+      "title": "Duplin County Solid Waste & Recycling Collection Centers (Collection Site Information PDF)",
+      "url": "https://www.duplinnc.gov/DocumentCenter/View/341/Collection-Site-Information-PDF",
+      "last_checked": "2026-12-15"
+    },
+    "nc_duplin_rates": {
+      "title": "Duplin County Rate Schedule (solid waste fees)",
+      "url": "https://www.duplinnc.gov/DocumentCenter/View/342/Rate-Schedule-PDF",
+      "last_checked": "2026-12-15"
+    },
+    "nc_deq_bans": {
+      "title": "North Carolina Landfill Disposal Bans (NC DEQ)",
+      "url": "https://www.deq.nc.gov/north-carolina-landfill-disposal-bans",
+      "last_checked": "2026-12-15"
+    },
+    "nc_deq_lithium": {
+      "title": "Lithium-Ion Batteries (NC DEQ)",
+      "url": "https://www.deq.nc.gov/batteries",
+      "last_checked": "2026-12-15"
+    },
+    "nc_deq_hhw": {
+      "title": "Household Hazardous Waste (NC DEQ Solid Waste Section)",
+      "url": "https://www.deq.nc.gov/about/divisions/waste-management/solid-waste-section/special-wastes-and-alternative-handling/household-hazardous-waste",
+      "last_checked": "2026-12-15"
+    },
+    "nc_deq_hhw_perm": {
+      "title": "Permanent HHW Collection Facilities (NC DEQ)",
+      "url": "https://deq.nc.gov/about/divisions/waste-management/solid-waste-section/special-wastes-and-alternative-handling/household-hazardous-waste/permanent-household-hazardous-waste-collection-facilities",
+      "last_checked": "2026-12-15"
+    },
+    "nc_deq_hhw_events": {
+      "title": "Temporary HHW Collection Events (NC DEQ)",
+      "url": "https://edocs.deq.nc.gov/WasteManagement/0/edoc/1261223/Temp_HHW_Collection_Events.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "nc_deq_fluor": {
+      "title": "Fluorescent Lights and Mercury Thermostats (NC DEQ)",
+      "url": "https://www.deq.nc.gov/about/divisions/environmental-assistance-and-customer-service/recycling-and-materials-management/recycle-right/special-recyclables/fluorescent-lights-and-mercury-thermostats",
+      "last_checked": "2026-12-15"
+    },
+    "nc_deq_lgcontacts": {
+      "title": "Local Solid Waste Programs (NC DEQ)",
+      "url": "https://www.deq.nc.gov/recycling/lgcontacts",
+      "last_checked": "2026-12-15"
+    },
+    "nc_deq_leadacid": {
+      "title": "Lead Acid Batteries (NC DEQ)",
+      "url": "https://www.deq.nc.gov/about/divisions/waste-management/solid-waste-section/special-wastes-and-alternative-handling/batteries",
+      "last_checked": "2026-12-15"
+    },
+    "nc_deq_elec": {
+      "title": "Electronics Management (NC DEQ)",
+      "url": "https://www.deq.nc.gov/about/divisions/waste-management/solid-waste-section/special-wastes-and-alternative-handling/electronics-management",
+      "last_checked": "2026-12-15"
+    },
+    "nc_duplin_holiday": {
+      "title": "Duplin County Holiday Calendar (links to NC state employee holiday schedule)",
+      "url": "https://www.duplinnc.gov/342/Holiday-Calendar",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "Who may use the sites",
+      "detail": "The county describes the 15 collection sites as for its rural residences, funded by a yearly household availability fee ($110 in the 2026-27 rate schedule), with no contractors or businesses. It does not say if town residents may use them, so items only the sites take are routed to verify. The landfill has no stated limit.",
+      "source": "nc_duplin_sites"
+    },
+    {
+      "topic": "Holiday closures",
+      "detail": "The county's Holiday Calendar link goes to the NC state employee holiday list, and no county page says its sites follow it. The county page said all sites were closed July 4, 2026, not the state's July 3 date. No closure dates are listed; call 910-289-3091 before holidays.",
+      "source": "nc_duplin_holiday"
+    },
+    {
+      "topic": "Site list is older",
+      "detail": "The collection site PDF was created in January 2022. The hours match the current county page, but call to confirm.",
+      "source": "nc_duplin_sites"
+    },
+    {
+      "topic": "No household hazardous waste program",
+      "detail": "Duplin County is not on the NC DEQ permanent HHW facility list and no Duplin event is on the 2026-11-16 temporary event list. No 2027 event dates are posted.",
+      "source": "nc_deq_hhw_perm"
+    },
+    {
+      "topic": "No state paint program",
+      "detail": "We found no statewide paint stewardship drop-off program on NC DEQ pages.",
+      "source": "nc_deq_hhw"
+    },
+    {
+      "topic": "Lithium-ion ban",
+      "detail": "NC banned lithium-ion batteries from landfill disposal starting 2026-12-01.",
+      "source": "nc_deq_bans"
+    },
+    {
+      "topic": "Mercury bulbs",
+      "detail": "The state bans fluorescent lights and mercury thermostats only from unlined C&D landfills; households are strongly encouraged to recycle them. The county pages do not list them.",
+      "source": "nc_deq_fluor"
+    },
+    {
+      "topic": "Two sites share a road name",
+      "detail": "Site 12 (376 Landfill Road) and the landfill (325 Landfill Road) are different places in Rose Hill.",
+      "source": "nc_duplin_sites"
+    },
+    {
+      "topic": "Landfill hours and no recycling sorting",
+      "detail": "The landfill is open Monday to Friday only. Collection sites are the only listed place for oil, lead-acid batteries and paper; the landfill page lists metal, tires and electronics.",
+      "source": "nc_duplin_sw"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Duplin County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "nc_duplin_sw"
+    }
+  ],
+  "facilities": {
+    "duplin_landfill": {
+      "name": "Duplin County Solid Waste Department and Landfill",
+      "address": "325 Landfill Road, Rose Hill, NC 28349",
+      "where": "Main county landfill and solid waste office in Rose Hill.",
+      "regular_hours": {
+        "Mon": [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ],
+        "Tue": [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ],
+        "Wed": [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ],
+        "Thu": [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ],
+        "Fri": [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ]
+      },
+      "phone": "910-289-3091",
+      "sources": [
+        "nc_duplin_sw",
+        "nc_duplin_sites",
+        "nc_duplin_rates"
+      ],
+      "schedule_notes": [
+        "Monday through Friday, 7 am to 5 pm. The last load is accepted at 4:30 pm.",
+        "Tires are accepted free at this landfill. Yard and land-clearing debris is $25 per ton and garbage and furnishings are $60 per ton on the 2026-27 rate schedule (effective 2026-07-01).",
+        "Electronics, scrap metal and tires are free (the county says no charge to the public).",
+        "Whole-house demolition debris is not accepted. Sharps must be in a sealed plastic container."
+      ],
+      "closures": [],
+      "closures_checked": false,
+      "eligibility_known": true,
+      "eligibility": [
+        "The county says the landfill's recycling areas for metal, tires and electronics are at no charge to the public. It does not name a residency rule."
+      ],
+      "prep": [
+        "Cover and secure your load. NC law requires it."
+      ]
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "facility",
+        "facility": "duplin_landfill",
+        "why": "Duplin County takes TVs, computers, printers, monitors and similar electronics at no charge at its landfill in Rose Hill. NC law bans computer equipment and TVs from landfills. Collection Sites 3, 6, 8, 10, 12, 13 and 15 also list electronics, but the county describes the sites as for rural residences.",
+        "sources": [
+          "nc_duplin_sites",
+          "nc_duplin_sw",
+          "nc_deq_bans",
+          "nc_deq_elec"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "facility",
+        "facility": "duplin_landfill",
+        "why": "Duplin County takes TVs, computers, printers, monitors and similar electronics at no charge at its landfill in Rose Hill. NC law bans computer equipment and TVs from landfills. Collection Sites 3, 6, 8, 10, 12, 13 and 15 also list electronics, but the county describes the sites as for rural residences.",
+        "sources": [
+          "nc_duplin_sites",
+          "nc_duplin_sw",
+          "nc_deq_bans",
+          "nc_deq_elec"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The county page says plastic bags and plastic grocery bags do not go in its recycling bins. It does not list a place to take them, so ask the county solid waste office at 910-289-3091. Call NC DEQ Recycling and Materials Management (Matt James, general assistance) at 919-707-8142.",
+        "sources": [
+          "nc_duplin_sites"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "Duplin County is not on the state list of permanent hazardous waste sites, and its collection sites take paint cans only if empty or filled with something to absorb the paint. Call 910-289-3091 for oil-based paint. Call NC DEQ Recycling and Materials Management (Matt James, general assistance) at 919-707-8142.",
+          "sources": [
+            "nc_duplin_sites",
+            "nc_deq_hhw_perm",
+            "nc_deq_hhw"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "home",
+          "why": "No trip needed: the state says to let paint air dry or mix it with litter. The county accepts paint cans at its collection sites only if they are empty or filled with something to absorb the paint.",
+          "sources": [
+            "nc_deq_hhw",
+            "nc_duplin_sites"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. Duplin County is not on the state list of permanent hazardous waste sites, and its collection sites take paint cans only if empty or filled with something to absorb the paint. Call 910-289-3091 for oil-based paint. No trip needed: the state says to let paint air dry or mix it with litter. The county accepts paint cans at its collection sites only if they are empty or filled with something to absorb the paint. Call NC DEQ Recycling and Materials Management (Matt James, general assistance) at 919-707-8142.",
+          "sources": [
+            "nc_duplin_sites",
+            "nc_deq_hhw_perm",
+            "nc_deq_hhw"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "The county page says its collection sites do not take household (alkaline) batteries. It does not say how to throw them away, so ask 910-289-3091. Call NC DEQ Recycling and Materials Management (Matt James, general assistance) at 919-707-8142.",
+          "sources": [
+            "nc_duplin_sites"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "Lithium-ion batteries are banned from NC landfills as of December 1, 2026. Take them to a store drop-off (use the locator on the NC DEQ batteries page) or a local government site. The county page says its sites do not take NiCad batteries and does not list rechargeables. Call NC DEQ Recycling and Materials Management (Matt James, general assistance) at 919-707-8142.",
+          "sources": [
+            "nc_deq_lithium",
+            "nc_deq_bans",
+            "nc_duplin_sites"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "County collection sites list car, truck, marine and mower batteries, but the county describes the sites as for its rural residences. Call 910-289-3091 if you live in a town. NC bans lead-acid batteries from landfills, and retailers must take one back when you buy a new battery. Call NC DEQ Recycling and Materials Management (Matt James, general assistance) at 919-707-8142.",
+          "sources": [
+            "nc_duplin_sites",
+            "nc_deq_bans",
+            "nc_deq_leadacid"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. The county page says its collection sites do not take household (alkaline) batteries. It does not say how to throw them away, so ask 910-289-3091. Lithium-ion batteries are banned from NC landfills as of December 1, 2026. Take them to a store drop-off (use the locator on the NC DEQ batteries page) or a local government site. The county page says its sites do not take NiCad batteries and does not list rechargeables. County collection sites list car, truck, marine and mower batteries, but the county describes the sites as for its rural residences. Call 910-289-3091 if you live in a town. NC bans lead-acid batteries from landfills, and retailers must take one back when you buy a new battery. Call NC DEQ Recycling and Materials Management (Matt James, general assistance) at 919-707-8142.",
+          "sources": [
+            "nc_duplin_sites",
+            "nc_deq_lithium",
+            "nc_deq_bans",
+            "nc_deq_leadacid"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "County collection sites list used motor oil (pour it into the drum, no water, antifreeze or gasoline), but the county describes the sites as for its rural residences. Call 910-289-3091 if you live in a town. NC bans used oil from landfills. Call NC DEQ Recycling and Materials Management (Matt James, general assistance) at 919-707-8142.",
+        "sources": [
+          "nc_duplin_sites",
+          "nc_deq_bans"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "Duplin County is not on the NC list of permanent household hazardous waste sites and no county event is posted. Call the county solid waste office at 910-289-3091. Call NC DEQ Recycling and Materials Management (Matt James, general assistance) at 919-707-8142.",
+        "sources": [
+          "nc_deq_hhw_perm",
+          "nc_deq_hhw_events",
+          "nc_duplin_sites"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The county and state pages we checked do not say where to take clothing or textiles. Ask the county solid waste office at 910-289-3091. Call NC DEQ Recycling and Materials Management (Matt James, general assistance) at 919-707-8142.",
+        "sources": [
+          "nc_duplin_sw"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "facility",
+        "facility": "duplin_landfill",
+        "why": "The county says yard debris (leaves, limbs, stumps) must go to the landfill, for a small charge. The state bans yard trash from landfill disposal, and the county says only vegetative debris may legally be burned.",
+        "sources": [
+          "nc_duplin_sites",
+          "nc_duplin_rates",
+          "nc_deq_bans"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "nc_duplin_sites",
+          "nc_duplin_sw"
+        ],
+        "why": "OneTrip couldn't confirm Smith township's curbside pickup for paper and cardboard. Call NC DEQ Recycling and Materials Management (Matt James, general assistance) at 919-707-8142."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The county page says aerosol cans such as hairspray, shaving cream and cleanser cans do not go in its food can recycling bin. Ask 910-289-3091 what to do with empty ones. Call NC DEQ Recycling and Materials Management (Matt James, general assistance) at 919-707-8142.",
+          "sources": [
+            "nc_duplin_sites"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "The county page says spray paint cans do not go in its recycling bins, and Duplin County has no hazardous waste site listed. Call 910-289-3091. Call NC DEQ Recycling and Materials Management (Matt James, general assistance) at 919-707-8142.",
+          "sources": [
+            "nc_duplin_sites",
+            "nc_deq_hhw_perm"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "The county page says aerosol cans do not go in its recycling bins, and Duplin County has no hazardous waste site listed. Call 910-289-3091. Call NC DEQ Recycling and Materials Management (Matt James, general assistance) at 919-707-8142.",
+          "sources": [
+            "nc_duplin_sites",
+            "nc_deq_hhw_perm"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. The county page says spray paint cans do not go in its recycling bins, and Duplin County has no hazardous waste site listed. Call 910-289-3091. The county page says aerosol cans do not go in its recycling bins, and Duplin County has no hazardous waste site listed. Call 910-289-3091. Call NC DEQ Recycling and Materials Management (Matt James, general assistance) at 919-707-8142.",
+          "sources": [
+            "nc_duplin_sites",
+            "nc_deq_hhw_perm"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Smith township's policy for bottles and cans, so it won't guess. Call NC DEQ Recycling and Materials Management (Matt James, general assistance) at 919-707-8142.",
+        "sources": [
+          "nc_deq_lgcontacts"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Smith township's policy for fluorescent tubes, so it won't guess. Call NC DEQ Recycling and Materials Management (Matt James, general assistance) at 919-707-8142.",
+          "sources": [
+            "nc_deq_lgcontacts"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Smith township's policy for CFLs, so it won't guess. Call NC DEQ Recycling and Materials Management (Matt James, general assistance) at 919-707-8142.",
+          "sources": [
+            "nc_deq_lgcontacts"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Smith township's policy for LED and older-style bulbs, so it won't guess. Call NC DEQ Recycling and Materials Management (Matt James, general assistance) at 919-707-8142.",
+          "sources": [
+            "nc_deq_lgcontacts"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call NC DEQ Recycling and Materials Management (Matt James, general assistance) at 919-707-8142.",
+          "sources": [
+            "nc_deq_lgcontacts"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Smith township's policy for car tires, so it won't guess. Call NC DEQ Recycling and Materials Management (Matt James, general assistance) at 919-707-8142.",
+        "sources": [
+          "nc_deq_lgcontacts"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Smith township's policy for fridges, freezers and other cooling appliances, so it won't guess. Call NC DEQ Recycling and Materials Management (Matt James, general assistance) at 919-707-8142.",
+          "sources": [
+            "nc_deq_lgcontacts"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Smith township's policy for large appliances, so it won't guess. Call NC DEQ Recycling and Materials Management (Matt James, general assistance) at 919-707-8142.",
+          "sources": [
+            "nc_deq_lgcontacts"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Smith township's policy for scrap metal, so it won't guess. Call NC DEQ Recycling and Materials Management (Matt James, general assistance) at 919-707-8142.",
+          "sources": [
+            "nc_deq_lgcontacts"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call NC DEQ Recycling and Materials Management (Matt James, general assistance) at 919-707-8142.",
+          "sources": [
+            "nc_deq_lgcontacts"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Smith township's policy for propane tanks, so it won't guess. Call NC DEQ Recycling and Materials Management (Matt James, general assistance) at 919-707-8142.",
+          "sources": [
+            "nc_deq_lgcontacts"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Smith township sends these, so it won't guess. Never put one in the trash or recycling. Call NC DEQ Recycling and Materials Management (Matt James, general assistance) at 919-707-8142.",
+          "sources": [
+            "nc_duplin_sw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call NC DEQ Recycling and Materials Management (Matt James, general assistance) at 919-707-8142.",
+          "sources": [
+            "nc_deq_lgcontacts"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "nc_duplin_sw"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

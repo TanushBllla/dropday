@@ -1,0 +1,323 @@
+{
+ "_about": "Nassau County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Nassau County",
+ "state": "FL",
+ "sources": {
+  "fl_nassau_crc": {
+   "title": "The Convenience Recycling Center (Nassau County)",
+   "url": "https://www.nassaucountyfl.com/368/Convenience-Recycling-Center",
+   "date": "undated web page, lists Nov 2026 and Apr 2027 events"
+  },
+  "fl_nassau_recycling": {
+   "title": "Recycling Program (Nassau County)",
+   "url": "https://www.nassaucountyfl.com/189/Recycling-Program",
+   "date": "undated web page, lists Apr 2027 event"
+  },
+  "fl_nassau_guide": {
+   "title": "Nassau County Residential Recycling Guide",
+   "url": "https://www.nassaucountyfl.com/DocumentCenter/View/31436/-Recycling-Guide--ENG",
+   "date": "undated PDF (current county guide)"
+  },
+  "fl_nassau_hhw2027": {
+   "title": "Household Hazardous Waste Collection flyer, April 10, 2027",
+   "url": "https://www.nassaucountyfl.com/DocumentCenter/View/32132",
+   "date": "2027 event flyer"
+  },
+  "fl_dep_hhw": {
+   "title": "Household Hazardous Waste (Florida DEP)",
+   "url": "https://floridadep.gov/waste/permitting-compliance-assistance/content/household-hazardous-waste",
+   "date": "Last modified Aug 26, 2026"
+  },
+  "fl_nassau_hol": {
+   "title": "Nassau County 2026 Holiday Schedule (linked from the Convenience Recycling Center page)",
+   "url": "https://www.nassaucountyfl.com/DocumentCenter/View/29089/2025-Holiday-Schedule-",
+   "date": "2026 holiday schedule (county holidays through Jan 1, 2027)"
+  }
+ },
+ "facilities": {
+  "nassau_convenience_center": {
+   "name": "Nassau County Convenience Recycling Center",
+   "address": "46026 Landfill Rd, Callahan, FL 32011",
+   "where": "County landfill site in Callahan, West Nassau.",
+   "phone": "904-530-6700",
+   "sources": [
+    "fl_nassau_crc",
+    "fl_nassau_guide",
+    "fl_nassau_hol"
+   ],
+   "regular_hours": {
+    "Tue": [
+     [
+      "08:00",
+      "12:30"
+     ],
+     [
+      "13:00",
+      "17:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "08:00",
+      "12:30"
+     ],
+     [
+      "13:00",
+      "17:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "08:00",
+      "12:30"
+     ],
+     [
+      "13:00",
+      "17:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "08:00",
+      "12:30"
+     ],
+     [
+      "13:00",
+      "17:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:30",
+      "12:00"
+     ]
+    ]
+   },
+   "event_dates": {},
+   "schedule_notes": [
+    "Closed 12:30 to 1:00 PM for lunch Tue-Fri. Closed Monday and Sunday.",
+    "County holidays ahead: Dec 24 and 25, 2026 and Jan 1, 2027. The county holiday schedule is linked from this center's page but does not name the center, so call 904-530-6700 to confirm. No 2027 holiday schedule is posted yet."
+   ],
+   "closures": [
+    "2026-12-24",
+    "2026-12-25",
+    "2027-01-01"
+   ],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "Nassau County residents only, free.",
+    "No more than 2 loads in 7 days; no rental or foreclosure clean-outs; no yard waste or construction debris.",
+    "Tires: 4 per year per household, off the rim."
+   ],
+   "prep": [
+    "Break down cardboard and keep recyclables loose, not bagged.",
+    "Electronics, latex paint, clothing and car batteries are taken at the Callahan center only, not at the Yulee or Bryceville drop-offs."
+   ]
+  },
+  "nassau_hhw_event": {
+   "name": "Nassau County Household Hazardous Waste Collection (one-day event)",
+   "address": "Nassau County Road Department, 86200 Gene Lasserre Blvd, Yulee, FL 32097",
+   "where": "Enter from Chester Rd, turn left onto Courtney Isles Way, then left into the event. The Gene Lasserre Blvd gate is exit only.",
+   "phone": "904-530-6700",
+   "sources": [
+    "fl_nassau_hhw2027",
+    "fl_nassau_recycling"
+   ],
+   "regular_hours": {},
+   "event_dates": {
+    "2027-04-10": [
+     [
+      "08:00",
+      "12:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Held twice a year; the next date posted is April 10, 2027, 8 AM to noon or until capacity. No fall 2027 date posted yet.",
+    "Accepted-items list is from the April 2027 flyer."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Proof of Nassau County residency required.",
+    "No commercial loads without prior approval; small businesses call 352-334-0440."
+   ],
+   "prep": [
+    "Sharps must be in a closed metal or plastic container.",
+    "Gasoline max 20 gallons per vehicle.",
+    "Large appliances or items with freon go to the Callahan center instead."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "facility",
+   "facility": "nassau_convenience_center",
+   "why": "The Convenience Recycling Center in Callahan accepts electronics year-round for Nassau County residents, free. Tube TVs are accepted but not recycled. The April 10, 2027 hazardous waste event in Yulee also takes electronics.",
+   "sources": [
+    "fl_nassau_crc",
+    "fl_nassau_guide",
+    "fl_nassau_hhw2027"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county recycling guide says plastic bags are not accepted at any county recycling location, and recyclables should not be bagged. Check with your garbage hauler for how to dispose of them.",
+   "sources": [
+    "fl_nassau_guide"
+   ]
+  },
+  "textiles": {
+   "route": "facility",
+   "facility": "nassau_convenience_center",
+   "why": "The Convenience Recycling Center lists old clothing as an accepted free item for Nassau County residents.",
+   "sources": [
+    "fl_nassau_crc"
+   ]
+  },
+  "yard_waste": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county says yard waste is not accepted at the Convenience Recycling Center. The county pages we checked do not list another yard waste drop-off. Call Solid Waste at 904-530-6700 or ask your garbage hauler.",
+   "sources": [
+    "fl_nassau_crc",
+    "fl_nassau_guide"
+   ]
+  },
+  "paint_oil": {
+   "route": "facility",
+   "facility": "nassau_hhw_event",
+   "why": "Oil-based paint and paint thinners are listed for the county hazardous waste event. Nassau County Household Hazardous Waste Collection event, Saturday April 10, 2027, 8 AM to noon (or until capacity), at the County Road Department in Yulee. Bring proof of Nassau County residency. The county holds the event twice a year; no fall 2027 date is posted. The Callahan center takes latex paint only.",
+   "sources": [
+    "fl_nassau_hhw2027",
+    "fl_nassau_crc"
+   ]
+  },
+  "paint_latex": {
+   "route": "facility",
+   "facility": "nassau_convenience_center",
+   "why": "The Convenience Recycling Center in Callahan accepts latex paint for Nassau County residents. Paints are also taken at the April 10, 2027 hazardous waste event in Yulee.",
+   "sources": [
+    "fl_nassau_crc",
+    "fl_nassau_guide",
+    "fl_nassau_hhw2027"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "facility",
+   "facility": "nassau_hhw_event",
+   "why": "The county event lists batteries of all types. Nassau County Household Hazardous Waste Collection event, Saturday April 10, 2027, 8 AM to noon (or until capacity), at the County Road Department in Yulee. Bring proof of Nassau County residency. The county holds the event twice a year; no fall 2027 date is posted. The Florida DEP page does not say whether alkaline batteries may go in household trash.",
+   "sources": [
+    "fl_nassau_hhw2027",
+    "fl_dep_hhw"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "facility",
+   "facility": "nassau_hhw_event",
+   "why": "The county event lists batteries of all types. Nassau County Household Hazardous Waste Collection event, Saturday April 10, 2027, 8 AM to noon (or until capacity), at the County Road Department in Yulee. Bring proof of Nassau County residency. The county holds the event twice a year; no fall 2027 date is posted. Florida DEP also points residents to Call2Recycle drop-offs (1-877-2RECYCLE, call2recycle.org) for rechargeable batteries; pick a store there.",
+   "sources": [
+    "fl_nassau_hhw2027",
+    "fl_dep_hhw"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "facility",
+   "facility": "nassau_convenience_center",
+   "why": "The Convenience Recycling Center accepts automotive batteries year-round for Nassau County residents.",
+   "sources": [
+    "fl_nassau_crc",
+    "fl_nassau_guide"
+   ]
+  },
+  "motor_oil": {
+   "route": "facility",
+   "facility": "nassau_hhw_event",
+   "why": "Used oil, lubricants and oil filters are listed for the county event. Nassau County Household Hazardous Waste Collection event, Saturday April 10, 2027, 8 AM to noon (or until capacity), at the County Road Department in Yulee. Bring proof of Nassau County residency. The county holds the event twice a year; no fall 2027 date is posted. The Callahan center does not list motor oil (only used cooking oil).",
+   "sources": [
+    "fl_nassau_hhw2027",
+    "fl_nassau_crc"
+   ]
+  },
+  "household_chemicals": {
+   "route": "facility",
+   "facility": "nassau_hhw_event",
+   "why": "Household cleaners, corrosives, pesticides, pool chemicals, solvents and fertilizers are listed for the county event. Nassau County Household Hazardous Waste Collection event, Saturday April 10, 2027, 8 AM to noon (or until capacity), at the County Road Department in Yulee. Bring proof of Nassau County residency. The county holds the event twice a year; no fall 2027 date is posted. The recycling guide says chemicals are not accepted at the Callahan center.",
+   "sources": [
+    "fl_nassau_hhw2027",
+    "fl_nassau_guide"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages we checked do not say how to dispose of empty aerosol cans. Ask Solid Waste at 904-530-6700 before putting them in recycling.",
+   "sources": [
+    "fl_nassau_guide"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "facility",
+   "facility": "nassau_hhw_event",
+   "why": "Aerosol cans and paints are listed for the county hazardous waste event. Nassau County Household Hazardous Waste Collection event, Saturday April 10, 2027, 8 AM to noon (or until capacity), at the County Road Department in Yulee. Bring proof of Nassau County residency. The county holds the event twice a year; no fall 2027 date is posted. ",
+   "sources": [
+    "fl_nassau_hhw2027"
+   ]
+  },
+  "aerosol_other": {
+   "route": "facility",
+   "facility": "nassau_hhw_event",
+   "why": "Aerosol cans are listed for the county hazardous waste event. Nassau County Household Hazardous Waste Collection event, Saturday April 10, 2027, 8 AM to noon (or until capacity), at the County Road Department in Yulee. Bring proof of Nassau County residency. The county holds the event twice a year; no fall 2027 date is posted. ",
+   "sources": [
+    "fl_nassau_hhw2027"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "facility",
+   "facility": "nassau_convenience_center",
+   "why": "Nassau County does not provide curbside recycling; contact your garbage hauler to set it up. You can drop broken-down dry cardboard, office paper, newspaper and magazines at the Convenience Recycling Center (also at the Yulee and Bryceville sites). Shredded paper is not accepted.",
+   "sources": [
+    "fl_nassau_guide",
+    "fl_nassau_crc",
+    "fl_nassau_recycling"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "Only one hazardous waste day",
+   "detail": "The county event is April 10, 2027 only. Between events, hazardous items other than latex paint and car batteries have no county drop-off listed.",
+   "source": "fl_nassau_hhw2027"
+  },
+  {
+   "topic": "No curbside recycling",
+   "detail": "The county does not provide curbside recycling. Contact your garbage hauler. Two satellite drop-offs (Yulee, 86200 Gene Lasserre Blvd; Bryceville, 7282 Motes Rd) take basic recyclables; their hours were not posted.",
+   "source": "fl_nassau_guide"
+  },
+  {
+   "topic": "State trash rules",
+   "detail": "Florida DEP says e-cigarettes should not go in household trash or recycling bins. The page lists no other banned household item.",
+   "source": "fl_dep_hhw"
+  },
+  {
+   "topic": "Holiday closures",
+   "detail": "Holiday schedule lists Dec 24, Dec 25 and Jan 1; call before going on those days.",
+   "source": "fl_nassau_hol"
+  }
+ ],
+ "contact": {
+  "name": "Nassau County Solid Waste",
+  "phone": "904-530-6700",
+  "url": "https://www.nassaucountyfl.com/228/Solid-Waste"
+ },
+ "directory": {
+  "title": "Household Hazardous Waste (Florida DEP; residents are directed to their county or city program)",
+  "url": "https://floridadep.gov/waste/permitting-compliance-assistance/content/household-hazardous-waste",
+  "agency": "Florida Department of Environmental Protection"
+ },
+ "unverified": "Did not verify: Yulee and Bryceville satellite site hours, 2026-27 holiday closures, statewide paint/e-waste/thermostat programs (Florida DEP page did not address them), and curbside yard waste rules from haulers. Keep Nassau Beautiful A-Z lookup is a nonprofit lead only.",
+ "layer_only": true
+}

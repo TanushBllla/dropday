@@ -1,0 +1,585 @@
+{
+  "region": "Portland, Chautauqua County, NY",
+  "town": {
+    "name": "Portland",
+    "county": "Chautauqua County, NY",
+    "geoid": "3601359421",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.chqgov.com/340/Landfill, call Chautauqua County Division of Solid Waste (Landfill office); household hazardous waste line 716-661-8424 at 716-661-8422.",
+  "sources": {
+    "ny_chq_landfill": {
+      "title": "Chautauqua County Landfill and transfer stations (Dept. of Public Facilities)",
+      "url": "https://www.chqgov.com/340/Landfill",
+      "last_checked": "2026-12-15"
+    },
+    "ny_chq_recycling": {
+      "title": "Chautauqua County: Recycling",
+      "url": "https://www.chqgov.com/344/Recycling",
+      "last_checked": "2026-12-15"
+    },
+    "ny_chq_unacceptable": {
+      "title": "Chautauqua County: Unacceptable Items",
+      "url": "https://www.chqgov.com/landfill/unacceptable-items",
+      "last_checked": "2026-12-15"
+    },
+    "ny_chq_guide2026": {
+      "title": "2026 Residential Waste & Recycling Guide brochure (fees, hours, recycling)",
+      "url": "https://www.chqgov.com/sites/default/files/document-files/2026-03/2026%20Residential%20Waste%20%26%20Recycling%20Guide%20Brochure.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "ny_chq_holidays2026": {
+      "title": "Chautauqua County Landfill 2026 Holiday Schedule",
+      "url": "https://www.chqgov.com/sites/default/files/document-files/2026-01/Holidays%202026%20Landfill.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "ny_chq_hhw_page": {
+      "title": "Chautauqua County: Hazardous Waste Collection Schedules",
+      "url": "https://www.chqgov.com/landfill/hazardous-waste-collection-schedules",
+      "last_checked": "2026-12-15"
+    },
+    "ny_chq_hhw_form2026": {
+      "title": "2026 Household Hazardous Waste Drop-Off Day registration form",
+      "url": "https://www.chqgov.com/sites/default/files/inline-files/2026%20Household%20Hazardous%20Waste%20Form_All%20Locations_2.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "ny_chq_hhw_news_falconer": {
+      "title": "Chautauqua County to Host Household Hazardous Waste Drop-Off Day in Falconer",
+      "url": "https://www.chqgov.com/landfill/news/chautauqua-county-host-household-hazardous-waste-drop-day-falconer",
+      "last_checked": "2026-12-15"
+    },
+    "ny_dec_ewaste": {
+      "title": "NYSDEC: Recycling Consumer Electronic Waste",
+      "url": "https://dec.ny.gov/chemical/66872.html",
+      "last_checked": "2026-12-15"
+    },
+    "ny_dec_rechargeable": {
+      "title": "NYSDEC: Rechargeable Battery Recycling",
+      "url": "https://dec.ny.gov/environmental-protection/recycling-composting/rechargeable-battery-recycling",
+      "last_checked": "2026-12-15"
+    },
+    "ny_dec_leadacid": {
+      "title": "NYSDEC: Lead-Acid Batteries",
+      "url": "https://dec.ny.gov/environmental-protection/recycling-composting/lead-acid-batteries",
+      "last_checked": "2026-12-15"
+    },
+    "ny_dec_paint": {
+      "title": "NYSDEC: PostConsumer Paint Collection Program",
+      "url": "https://dec.ny.gov/environmental-protection/recycling-composting/postconsumer-paint-collection",
+      "last_checked": "2026-12-15"
+    },
+    "ny_paintcare": {
+      "title": "PaintCare: New York paint drop-off sites",
+      "url": "https://www.paintcare.org/states/new-york/",
+      "last_checked": "2026-12-15"
+    },
+    "ny_dec_bags": {
+      "title": "NYSDEC: Plastic Bag Waste Reduction",
+      "url": "https://dec.ny.gov/environmental-protection/recycling-composting/nys-plastics-reduction-laws/plastic-bag-waste-reduction",
+      "last_checked": "2026-12-15"
+    },
+    "ny_dec_recycling": {
+      "title": "NYSDEC: Recycling and Composting",
+      "url": "https://dec.ny.gov/environmental-protection/recycling-composting",
+      "last_checked": "2026-12-15"
+    },
+    "ny_dec_lrc": {
+      "title": "NYSDEC: Local Recycling Coordinator and DEC Recycling Contacts",
+      "url": "https://dec.ny.gov/environmental-protection/recycling-composting/local-recycling-coordinator-dec-contacts",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No 2027 hazardous waste dates",
+      "detail": "The county held two household hazardous waste days in 2026 (June 27 in Dunkirk, Aug 29 in Falconer). No 2027 dates are posted. Registration form required; households only.",
+      "source": "ny_chq_hhw_news_falconer"
+    },
+    {
+      "topic": "No 2027 holiday schedule",
+      "detail": "Only the 2026 holiday schedule is posted. It shows Jan 1, 2027 closed at all sites. Other 2027 closures are not posted.",
+      "source": "ny_chq_holidays2026"
+    },
+    {
+      "topic": "Hours differ by station",
+      "detail": "Stations are open only on set days and some days are commercial only. Check the day before you go.",
+      "source": "ny_chq_landfill"
+    },
+    {
+      "topic": "Payment",
+      "detail": "Transfer stations take cash or check only. Credit cards are not accepted.",
+      "source": "ny_chq_guide2026"
+    },
+    {
+      "topic": "Electronics not taken at Ellery",
+      "detail": "Ellery does not accept electronics or small appliances.",
+      "source": "ny_chq_recycling"
+    },
+    {
+      "topic": "State disposal bans",
+      "detail": "New York bans covered electronics (since Jan 1, 2015), rechargeable batteries and car batteries from the trash.",
+      "source": "ny_dec_ewaste"
+    },
+    {
+      "topic": "Paint program",
+      "detail": "PaintCare drop-off sites in New York take latex and oil-based house paint for free. The state plan was conditionally approved Sept 2, 2026. OneTrip can't pick a site.",
+      "source": "ny_paintcare"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Chautauqua County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "ny_chq_landfill"
+    }
+  ],
+  "facilities": {
+    "ny_chq_south_ts": {
+      "name": "South County Transfer Station",
+      "address": "2570 South Work Street, Falconer, NY 14733",
+      "where": "Southern Chautauqua County, near Jamestown",
+      "regular_hours": {
+        "Tue": [
+          [
+            "07:00",
+            "15:00"
+          ]
+        ],
+        "Thu": [
+          [
+            "07:00",
+            "15:00"
+          ]
+        ],
+        "Sat": [
+          [
+            "07:00",
+            "15:00"
+          ]
+        ],
+        "Fri": [
+          [
+            "12:00",
+            "15:00"
+          ]
+        ]
+      },
+      "phone": "716-665-6894",
+      "sources": [
+        "ny_chq_landfill",
+        "ny_chq_guide2026",
+        "ny_chq_holidays2026"
+      ],
+      "schedule_notes": [
+        "Residents: Tue, Thu, Sat 7am-3pm and Fri 12pm-3pm. Wednesday is commercial only. Closed Monday and Sunday.",
+        "Closed on county holidays (all four small stations closed on every 2026 holiday listed)."
+      ],
+      "closures": [
+        "2026-12-25",
+        "2027-01-01"
+      ],
+      "closures_checked": true,
+      "eligibility_known": true,
+      "eligibility": [
+        "County transfer station for residential customers. The county pages do not state a residency check; commercial haulers have separate days. Cash or check only, no credit cards."
+      ],
+      "prep": [
+        "Bring cash or check. Electronics and small appliances are free; garbage is charged by the bag.",
+        "Rinse containers; flatten cardboard; keep paper dry."
+      ]
+    },
+    "ny_chq_ellery_ts": {
+      "name": "Ellery (Landfill) Transfer Station",
+      "address": "3889 Towerville Road, Ellery, NY 14712",
+      "where": "At the county landfill site near Jamestown (the brochure prints the mailing town as Jamestown, NY 14701)",
+      "regular_hours": {
+        "Mon": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "Wed": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "Fri": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "Sat": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ]
+      },
+      "phone": "716-661-8461",
+      "sources": [
+        "ny_chq_landfill",
+        "ny_chq_guide2026",
+        "ny_chq_holidays2026"
+      ],
+      "schedule_notes": [
+        "Mon, Wed, Fri, Sat 8am-4pm. These are not the landfill's own hours.",
+        "Does NOT take electronics or small appliances. Only station that takes yard waste ($1 per bag, $5 per cubic yard).",
+        "Open on some 2026 holidays, but closed Dec 25, 2026 and Jan 1, 2027."
+      ],
+      "closures": [
+        "2026-12-25",
+        "2027-01-01"
+      ],
+      "closures_checked": true,
+      "eligibility_known": true,
+      "eligibility": [
+        "County transfer station for residential customers. The county pages do not state a residency check; commercial haulers have separate days. Cash or check only, no credit cards."
+      ],
+      "prep": [
+        "Bring cash or check."
+      ]
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "facility",
+        "facility": "ny_chq_south_ts",
+        "why": "The county says all electronics (computers, laptops, tablets, TVs, monitors, printers) are free at its transfer stations, but not at Ellery. New York State bans electronics from the trash. Other stations that take electronics: North County (Fredonia) and West County (Sherman). Ellery does not.",
+        "sources": [
+          "ny_chq_recycling",
+          "ny_chq_guide2026",
+          "ny_dec_ewaste"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "facility",
+        "facility": "ny_chq_south_ts",
+        "why": "The county says all electronics (computers, laptops, tablets, TVs, monitors, printers) are free at its transfer stations, but not at Ellery. New York State bans electronics from the trash. Other stations that take electronics: North County (Fredonia) and West County (Sherman). Ellery does not.",
+        "sources": [
+          "ny_chq_recycling",
+          "ny_chq_guide2026",
+          "ny_dec_ewaste"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The county does not take plastic bags at transfer stations. Take clean bags and film plastic to a store collection bin; state law says stores that must follow the bag law have to host one. OneTrip can't pick a store for you. Call Chautauqua County Division of Solid Waste (Landfill office); household hazardous waste line 716-661-8424 at 716-661-8422.",
+        "sources": [
+          "ny_chq_unacceptable",
+          "ny_dec_bags"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "The county takes oil-based paint only at its household hazardous waste days, and none are posted after 2026. PaintCare drop-off sites also take oil-based house paint for free. Use the PaintCare locator at https://www.paintcare.org/drop-off-sites/ ; OneTrip can't pick a site for you. Call Chautauqua County Division of Solid Waste (Landfill office); household hazardous waste line 716-661-8424 at 716-661-8422.",
+          "sources": [
+            "ny_chq_unacceptable",
+            "ny_dec_paint",
+            "ny_paintcare"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "home",
+          "why": "No trip needed: the county says to dry latex paint with sand or kitty litter, then put it in your regular garbage. You can also use a PaintCare site (https://www.paintcare.org/drop-off-sites/).",
+          "sources": [
+            "ny_chq_unacceptable",
+            "ny_paintcare"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. The county takes oil-based paint only at its household hazardous waste days, and none are posted after 2026. PaintCare drop-off sites also take oil-based house paint for free. Use the PaintCare locator at https://www.paintcare.org/drop-off-sites/ ; OneTrip can't pick a site for you. No trip needed: the county says to dry latex paint with sand or kitty litter, then put it in your regular garbage. You can also use a PaintCare site (https://www.paintcare.org/drop-off-sites/). Call Chautauqua County Division of Solid Waste (Landfill office); household hazardous waste line 716-661-8424 at 716-661-8422.",
+          "sources": [
+            "ny_chq_unacceptable",
+            "ny_dec_paint",
+            "ny_paintcare"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "home",
+          "why": "No trip needed: the county says normal single-use alkaline batteries are not hazardous and can go in your regular garbage.",
+          "sources": [
+            "ny_chq_unacceptable",
+            "ny_chq_guide2026"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "Rechargeable batteries (lithium-ion, NiCd, NiMH, sealed lead and battery packs) are illegal to put in the trash in New York. Return them to a store that sells them. The county transfer stations and household hazardous waste days do not take batteries. Find stores at https://batterynetwork.org/state-recycling-laws/new-york/ . Call Chautauqua County Division of Solid Waste (Landfill office); household hazardous waste line 716-661-8424 at 716-661-8422.",
+          "sources": [
+            "ny_dec_rechargeable",
+            "ny_chq_unacceptable",
+            "ny_chq_hhw_form2026"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "It is illegal to throw away car batteries in New York. Stores that sell them must take up to two per month for free. The county transfer stations do not take them; most scrap metal recyclers do too. Call Chautauqua County Division of Solid Waste (Landfill office); household hazardous waste line 716-661-8424 at 716-661-8422.",
+          "sources": [
+            "ny_dec_leadacid",
+            "ny_chq_unacceptable"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. No trip needed: the county says normal single-use alkaline batteries are not hazardous and can go in your regular garbage. Rechargeable batteries (lithium-ion, NiCd, NiMH, sealed lead and battery packs) are illegal to put in the trash in New York. Return them to a store that sells them. The county transfer stations and household hazardous waste days do not take batteries. Find stores at https://batterynetwork.org/state-recycling-laws/new-york/ . It is illegal to throw away car batteries in New York. Stores that sell them must take up to two per month for free. The county transfer stations do not take them; most scrap metal recyclers do too. Call Chautauqua County Division of Solid Waste (Landfill office); household hazardous waste line 716-661-8424 at 716-661-8422.",
+          "sources": [
+            "ny_chq_unacceptable",
+            "ny_chq_guide2026",
+            "ny_dec_rechargeable",
+            "ny_chq_hhw_form2026",
+            "ny_dec_leadacid"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "The county does not take motor oil at transfer stations or hazardous waste days. The county page says service stations must take up to 5 gallons a day from a person; call first. Call Chautauqua County Division of Solid Waste (Landfill office); household hazardous waste line 716-661-8424 at 716-661-8422.",
+        "sources": [
+          "ny_chq_unacceptable",
+          "ny_chq_guide2026",
+          "ny_chq_hhw_form2026"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "The county takes household chemicals (pool chemicals, solvents, antifreeze, pesticides, cleaners) only at free household hazardous waste days, with a registration form. Two were held in 2026 (Dunkirk and Falconer). No 2027 dates are posted yet. Call 716-661-8424. Call Chautauqua County Division of Solid Waste (Landfill office); household hazardous waste line 716-661-8424 at 716-661-8422.",
+        "sources": [
+          "ny_chq_hhw_page",
+          "ny_chq_hhw_form2026",
+          "ny_chq_hhw_news_falconer"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The county and state pages we checked do not list clothing or textile drop-off. Call the county Solid Waste office at 716-661-8422 or check Recycle Right NY. Call Chautauqua County Division of Solid Waste (Landfill office); household hazardous waste line 716-661-8424 at 716-661-8422.",
+        "sources": [
+          "ny_chq_recycling"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "facility",
+        "facility": "ny_chq_ellery_ts",
+        "why": "Yard waste is taken only at the Ellery transfer station. It costs $1 per bag or $5 per cubic yard.",
+        "sources": [
+          "ny_chq_guide2026",
+          "ny_chq_landfill"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "ny_chq_recycling",
+          "ny_chq_guide2026"
+        ],
+        "why": "OneTrip couldn't confirm Portland's curbside pickup for paper and cardboard. Call Chautauqua County Division of Solid Waste (Landfill office); household hazardous waste line 716-661-8424 at 716-661-8422."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The county brochure says no spray cans in its metal recycling. It does not say what to do with empty cans. Call 716-661-8422 before you go. Call Chautauqua County Division of Solid Waste (Landfill office); household hazardous waste line 716-661-8424 at 716-661-8422.",
+          "sources": [
+            "ny_chq_guide2026"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "Spray paints that are not empty are taken only at the county's household hazardous waste days. No 2027 dates are posted yet. Call 716-661-8424. Call Chautauqua County Division of Solid Waste (Landfill office); household hazardous waste line 716-661-8424 at 716-661-8422.",
+          "sources": [
+            "ny_chq_hhw_form2026",
+            "ny_chq_hhw_page"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "Cans that are not empty are taken only at the county's household hazardous waste days. No 2027 dates are posted yet. Call 716-661-8424. Call Chautauqua County Division of Solid Waste (Landfill office); household hazardous waste line 716-661-8424 at 716-661-8422.",
+          "sources": [
+            "ny_chq_hhw_form2026",
+            "ny_chq_hhw_news_falconer"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. Spray paints that are not empty are taken only at the county's household hazardous waste days. No 2027 dates are posted yet. Call 716-661-8424. Cans that are not empty are taken only at the county's household hazardous waste days. No 2027 dates are posted yet. Call 716-661-8424. Call Chautauqua County Division of Solid Waste (Landfill office); household hazardous waste line 716-661-8424 at 716-661-8422.",
+          "sources": [
+            "ny_chq_hhw_form2026",
+            "ny_chq_hhw_page",
+            "ny_chq_hhw_news_falconer"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Portland's policy for bottles and cans, so it won't guess. Call Chautauqua County Division of Solid Waste (Landfill office); household hazardous waste line 716-661-8424 at 716-661-8422.",
+        "sources": [
+          "ny_dec_lrc"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Portland's policy for fluorescent tubes, so it won't guess. Call Chautauqua County Division of Solid Waste (Landfill office); household hazardous waste line 716-661-8424 at 716-661-8422.",
+          "sources": [
+            "ny_dec_lrc"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Portland's policy for CFLs, so it won't guess. Call Chautauqua County Division of Solid Waste (Landfill office); household hazardous waste line 716-661-8424 at 716-661-8422.",
+          "sources": [
+            "ny_dec_lrc"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Portland's policy for LED and older-style bulbs, so it won't guess. Call Chautauqua County Division of Solid Waste (Landfill office); household hazardous waste line 716-661-8424 at 716-661-8422.",
+          "sources": [
+            "ny_dec_lrc"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Chautauqua County Division of Solid Waste (Landfill office); household hazardous waste line 716-661-8424 at 716-661-8422.",
+          "sources": [
+            "ny_dec_lrc"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Portland's policy for car tires, so it won't guess. Call Chautauqua County Division of Solid Waste (Landfill office); household hazardous waste line 716-661-8424 at 716-661-8422.",
+        "sources": [
+          "ny_dec_lrc"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Portland's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Chautauqua County Division of Solid Waste (Landfill office); household hazardous waste line 716-661-8424 at 716-661-8422.",
+          "sources": [
+            "ny_dec_lrc"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Portland's policy for large appliances, so it won't guess. Call Chautauqua County Division of Solid Waste (Landfill office); household hazardous waste line 716-661-8424 at 716-661-8422.",
+          "sources": [
+            "ny_dec_lrc"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Portland's policy for scrap metal, so it won't guess. Call Chautauqua County Division of Solid Waste (Landfill office); household hazardous waste line 716-661-8424 at 716-661-8422.",
+          "sources": [
+            "ny_dec_lrc"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Chautauqua County Division of Solid Waste (Landfill office); household hazardous waste line 716-661-8424 at 716-661-8422.",
+          "sources": [
+            "ny_dec_lrc"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Portland's policy for propane tanks, so it won't guess. Call Chautauqua County Division of Solid Waste (Landfill office); household hazardous waste line 716-661-8424 at 716-661-8422.",
+          "sources": [
+            "ny_dec_lrc"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Portland sends these, so it won't guess. Never put one in the trash or recycling. Call Chautauqua County Division of Solid Waste (Landfill office); household hazardous waste line 716-661-8424 at 716-661-8422.",
+          "sources": [
+            "ny_chq_landfill"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Chautauqua County Division of Solid Waste (Landfill office); household hazardous waste line 716-661-8424 at 716-661-8422.",
+          "sources": [
+            "ny_dec_lrc"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "ny_chq_landfill"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

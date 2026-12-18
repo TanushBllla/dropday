@@ -1,0 +1,254 @@
+{
+ "_about": "Jones County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Jones County",
+ "state": "NC",
+ "sources": {
+  "nc_jones_solidwaste": {
+   "title": "Jones County Solid Waste (fees, landfill hours, contacts)",
+   "url": "https://jonescountync.gov/departments/solid-waste/",
+   "date": "undated web page (site footer 2026)"
+  },
+  "nc_gs_130a_309_10": {
+   "title": "N.C. General Statute 130A-309.10 (landfill disposal bans)",
+   "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_130A/GS_130A-309.10.html",
+   "date": "undated web page (current statute text, lists provision effective 2026-12-01)"
+  },
+  "nc_deq_special": {
+   "title": "NC DEQ Special Recyclables",
+   "url": "https://www.deq.nc.gov/about/divisions/environmental-assistance-and-customer-service/recycling/general-recycling-information/special-recyclables",
+   "date": "undated web page"
+  },
+  "nc_deq_hhw": {
+   "title": "NC DEQ Household Hazardous Waste (HHW collection programs map)",
+   "url": "https://www.deq.nc.gov/about/divisions/environmental-assistance-and-customer-service/recycling-and-materials-management/recycle-right/special-recyclables/household-hazardous-waste",
+   "date": "map covers fiscal year 2024-2025"
+  },
+  "nc_deq_leadacid": {
+   "title": "NC DEQ Lead Acid Batteries",
+   "url": "https://www.deq.nc.gov/about/divisions/waste-management/solid-waste-section/special-wastes-and-alternative-handling/batteries",
+   "date": "undated web page"
+  },
+  "nc_deq_lgcontacts": {
+   "title": "NC DEQ Local Solid Waste Programs (find your community)",
+   "url": "https://www.deq.nc.gov/recycling/lgcontacts",
+   "date": "undated web page"
+  },
+  "nc_deq_fluor": {
+   "title": "NC DEQ Fluorescent Lights and Mercury Thermostats",
+   "url": "https://www.deq.nc.gov/about/divisions/environmental-assistance-and-customer-service/recycling-and-materials-management/recycle-right/special-recyclables/fluorescent-lights-and-mercury-thermostats",
+   "date": "undated web page"
+  }
+ },
+ "facilities": {
+  "jones_landfill": {
+   "name": "Jones County Landfill",
+   "address": "832 Landfill Road, Trenton, NC 28585",
+   "where": "County landfill off Landfill Road, Trenton",
+   "phone": "252-448-1779",
+   "sources": [
+    "nc_jones_solidwaste"
+   ],
+   "regular_hours": {
+    "Tue": [
+     [
+      "09:00",
+      "16:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "09:00",
+      "16:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "09:00",
+      "16:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Open Tuesday, Thursday and Saturday, 9am to 4pm.",
+    "Fees: $5 minimum; household and C/D waste $100 per ton; electronics $8 each; used oil, tires and recyclables free."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": false,
+   "eligibility": [
+    "The county page does not say who may use the landfill. Call 252-448-1779 to confirm before you go."
+   ],
+   "prep": [
+    "Electronics cost $8 each. Call to confirm what the recyclables and used oil areas accept."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "facility",
+   "facility": "jones_landfill",
+   "why": "North Carolina law bans computers and TVs from landfills. The county landfill lists electronics at $8 each. The page does not say who may use the landfill, so call 252-448-1779 first. Other county sites that take them: none listed.",
+   "sources": [
+    "nc_jones_solidwaste",
+    "nc_gs_130a_309_10"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county page does not mention plastic bags. Call Jones County Solid Waste at 252-448-8000 (curbside) or the landfill at 252-448-1779 to ask.",
+   "sources": [
+    "nc_jones_solidwaste"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county page does not mention clothing or textiles. Call Jones County Solid Waste at 252-448-8000 (curbside) or the landfill at 252-448-1779 to ask.",
+   "sources": [
+    "nc_jones_solidwaste"
+   ]
+  },
+  "yard_waste": {
+   "route": "verify",
+   "facility": null,
+   "why": "State law bans yard trash from most landfills unless the landfill has separate yard trash composting. The county page does not say if its landfill takes yard waste. Call Jones County Solid Waste at 252-448-8000 (curbside) or the landfill at 252-448-1779 to ask.",
+   "sources": [
+    "nc_gs_130a_309_10",
+    "nc_jones_solidwaste"
+   ]
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "Neither the county page nor the state pages we read say how to handle oil-based paint. No Jones County household hazardous waste program is listed. Check the state HHW map or call the county.",
+   "sources": [
+    "nc_deq_hhw",
+    "nc_jones_solidwaste"
+   ]
+  },
+  "paint_latex": {
+   "route": "verify",
+   "facility": null,
+   "why": "Neither the county page nor the state pages we read say how to dispose of latex paint. Call Jones County Solid Waste at 252-448-8000 (curbside) or the landfill at 252-448-1779 to ask.",
+   "sources": [
+    "nc_jones_solidwaste",
+    "nc_deq_special"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county and state pages we read do not say how to dispose of alkaline batteries. Call Jones County Solid Waste at 252-448-8000 (curbside) or the landfill at 252-448-1779 to ask.",
+   "sources": [
+    "nc_jones_solidwaste",
+    "nc_deq_special"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "verify",
+   "facility": null,
+   "why": "North Carolina law bans lithium-ion batteries from landfills as of December 1, 2026. The county page does not list a battery drop-off, so ask the county where to take them.",
+   "sources": [
+    "nc_gs_130a_309_10",
+    "nc_jones_solidwaste",
+    "nc_deq_special"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "verify",
+   "facility": null,
+   "why": "State law bans car and other lead-acid batteries from landfills. Stores that sell them must take old ones when you buy a new one. The county page does not list a lead-acid drop-off.",
+   "sources": [
+    "nc_deq_leadacid",
+    "nc_gs_130a_309_10"
+   ]
+  },
+  "motor_oil": {
+   "route": "facility",
+   "facility": "jones_landfill",
+   "why": "State law bans used oil from landfills. The county landfill lists used oil as free. Other county sites that take it: none listed.",
+   "sources": [
+    "nc_jones_solidwaste",
+    "nc_gs_130a_309_10"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county page lists no household hazardous waste program. NC DEQ has a map of local HHW programs; check it or call the county before taking chemicals anywhere.",
+   "sources": [
+    "nc_deq_hhw",
+    "nc_jones_solidwaste"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county and state pages we read do not say how to dispose of empty aerosol cans. Call Jones County Solid Waste at 252-448-8000 (curbside) or the landfill at 252-448-1779 to ask.",
+   "sources": [
+    "nc_jones_solidwaste"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county and state pages we read do not cover spray paint cans that are not empty. No Jones County hazardous waste program is listed. Call Jones County Solid Waste at 252-448-8000 (curbside) or the landfill at 252-448-1779 to ask.",
+   "sources": [
+    "nc_jones_solidwaste",
+    "nc_deq_hhw"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county and state pages we read do not cover aerosol cans that are not empty. No Jones County hazardous waste program is listed. Call Jones County Solid Waste at 252-448-8000 (curbside) or the landfill at 252-448-1779 to ask.",
+   "sources": [
+    "nc_jones_solidwaste",
+    "nc_deq_hhw"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county page does not say how paper and cardboard are collected. It lists recyclables as free at the landfill, but does not say which ones. Call Jones County Solid Waste at 252-448-8000 (curbside) or the landfill at 252-448-1779 to ask.",
+   "sources": [
+    "nc_jones_solidwaste"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "No convenience centers or HHW program found",
+   "detail": "The Jones County page lists only the landfill (and curbside trash service). It lists no convenience centers, household hazardous waste days, or recycling center. Not confirmed absent; ask the county.",
+   "source": "nc_jones_solidwaste"
+  },
+  {
+   "topic": "Landfill access not stated",
+   "detail": "The page does not say if all residents may use the landfill or whether holiday closures apply. No holiday closure dates were found.",
+   "source": "nc_jones_solidwaste"
+  },
+  {
+   "topic": "Lithium-ion ban",
+   "detail": "North Carolina law bans lithium-ion batteries from landfills and incinerators as of December 1, 2026.",
+   "source": "nc_gs_130a_309_10"
+  },
+  {
+   "topic": "No PaintCare-type program found",
+   "detail": "We found no official North Carolina paint stewardship drop-off list, so paint routes are verify.",
+   "source": "nc_deq_special"
+  }
+ ],
+ "contact": {
+  "name": "Jones County Solid Waste (Sherry Koonce, curbside) / NC DEQ Recycling and Materials Management",
+  "phone": "252-448-8000",
+  "url": "https://jonescountync.gov/departments/solid-waste/"
+ },
+ "directory": {
+  "title": "Local Solid Waste Programs (find your community's recycling page and drop-off)",
+  "url": "https://www.deq.nc.gov/recycling/lgcontacts",
+  "agency": "NC DEQ Division of Environmental Assistance and Customer Service"
+ },
+ "unverified": "The county's accepted-items list for the landfill, holiday closures, eligibility, curbside recycling, convenience centers and HHW were not on any page we could read. Web search was unavailable, and NC DEQ pages with accordion content (electronics, HHW, e-waste manufacturer take-back) did not show their body text. Not fetched: DEQ HHW map data, Jones County Facebook. Town (Trenton, Pollocksville, Maysville) pages were not checked. Checker (2026-12-16) re-fetched the county solid waste page, county holidays page (no landfill closure dates) and statute 130A-309.10; no newer official page found and all values matched.",
+ "layer_only": true
+}

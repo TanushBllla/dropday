@@ -1,0 +1,426 @@
+{
+  "region": "District 2 area, Coffee County, TN",
+  "town": {
+    "name": "District 2 area",
+    "county": "Coffee County, TN",
+    "geoid": "4703190222",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.coffeecountytn.gov/186/Rural-Solid-Waste, call Coffee County Rural Solid Waste (Rennie Bell, Director) at 931-723-5139.",
+  "sources": {
+    "tn_cc_rsw": {
+      "title": "Coffee County Rural Solid Waste (convenience centers, recycling, used tires)",
+      "url": "https://www.coffeecountytn.gov/186/Rural-Solid-Waste",
+      "last_checked": "2026-12-15"
+    },
+    "tn_cc_locations": {
+      "title": "Coffee County convenience center pages (hours, addresses)",
+      "url": "https://www.coffeecountytn.gov/187/Convenience-Center-Locations",
+      "last_checked": "2026-12-15"
+    },
+    "tn_cc_recycling_center": {
+      "title": "Coffee County Recycling Center",
+      "url": "https://coffeecountytn.gov/281/Recyclables",
+      "last_checked": "2026-12-15"
+    },
+    "tn_cc_recycling_guide": {
+      "title": "Coffee County Recycling Guide (flyer)",
+      "url": "https://www.coffeecountytn.gov/DocumentCenter/View/5716/Coffee-County-Recycling-Flyer",
+      "last_checked": "2026-12-15"
+    },
+    "tn_tdec_hhw": {
+      "title": "TDEC Household Hazardous Waste Program",
+      "url": "https://www.tn.gov/environment/program-areas/solid-waste/materials-management/hhw-program.html",
+      "last_checked": "2026-12-15"
+    },
+    "tn_tdec_hhw_2026": {
+      "title": "TDEC 2026 Household Hazardous Waste Schedule (PDF)",
+      "url": "https://www.tn.gov/content/dam/tn/environment/solid-waste/documents/materials-management/remediated/mm-hhw-collections/2026-hhw-events.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "tn_tdec_bopae": {
+      "title": "TDEC Household Batteries, Oil, Paint, Antifreeze, and Electronics (BOPAE)",
+      "url": "https://www.tn.gov/environment/program-areas/solid-waste/materials-management/bopae.html",
+      "last_checked": "2026-12-15"
+    },
+    "tn_tdec_oil_map": {
+      "title": "TDEC used oil / recycling centers interactive map",
+      "url": "https://tdeconline.tn.gov/TNRecyclingCenters/",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "Rural residents only",
+      "detail": "The ten convenience centers are only for rural Coffee County residents. Residents of Manchester and Tullahoma should ask their city. The county pages do not say who may use the Recycling Center or the tire and paint site.",
+      "source": "tn_cc_rsw"
+    },
+    {
+      "topic": "No 2027 hazardous waste dates",
+      "detail": "TDEC's 2026 schedule had Coffee County events in 2026. No 2027 dates are posted; TDEC says spring schedules are usually posted in January.",
+      "source": "tn_tdec_hhw_2026"
+    },
+    {
+      "topic": "Mobile events no longer take paint, electronics or alkaline batteries",
+      "detail": "TDEC says mobile hazardous waste events do not take alkaline batteries, paint or electronics; contact the local solid waste department.",
+      "source": "tn_tdec_hhw"
+    },
+    {
+      "topic": "Facility hours undated",
+      "detail": "Convenience center, Recycling Center and Thursday tire and paint hours come from county web pages with no printed date. No holiday closure dates are listed.",
+      "source": "tn_cc_locations"
+    },
+    {
+      "topic": "Tires",
+      "detail": "Households may bring up to 8 used tires a year free on Thursdays 7 a.m. to 3 p.m. at 2180 Murfreesboro Hwy.",
+      "source": "tn_cc_rsw"
+    },
+    {
+      "topic": "Recycling Center open to all?",
+      "detail": "The county Recycling Center page does not say whether city residents may use it. Cardboard is routed there; call first if you live in Manchester or Tullahoma.",
+      "source": "tn_cc_recycling_center"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Coffee County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "tn_cc_rsw"
+    }
+  ],
+  "facilities": {},
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "Coffee County's pages do not list computers or TVs. TDEC says to contact your local solid waste department for guidance, and says electronics are no longer taken at mobile hazardous waste events. Call 931-723-5139 to ask. Call Coffee County Rural Solid Waste (Rennie Bell, Director) at 931-723-5139.",
+        "sources": [
+          "tn_cc_rsw",
+          "tn_cc_recycling_guide",
+          "tn_tdec_hhw",
+          "tn_tdec_bopae"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "Coffee County's pages do not list computers or TVs. TDEC says to contact your local solid waste department for guidance, and says electronics are no longer taken at mobile hazardous waste events. Call 931-723-5139 to ask. Call Coffee County Rural Solid Waste (Rennie Bell, Director) at 931-723-5139.",
+        "sources": [
+          "tn_cc_rsw",
+          "tn_cc_recycling_guide",
+          "tn_tdec_hhw",
+          "tn_tdec_bopae"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The Coffee County Recycling Guide says do not recycle plastic bags, wrap and film, and notes in-store drop-off. The county does not name a store, so check with the store. Call Coffee County Rural Solid Waste (Rennie Bell, Director) at 931-723-5139.",
+        "sources": [
+          "tn_cc_recycling_guide"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "TDEC says oil-based paint is hazardous, cannot go in the trash, and should go to a county paint collection facility if available. The county flyer lists paint at Rural Solid Waste (2180 Murfreesboro Hwy, Manchester), Thursdays 7 a.m. to 3 p.m., but does not say if oil-based is taken. Call 931-723-5139 before you go. Mobile hazardous waste events no longer take paint. Call Coffee County Rural Solid Waste (Rennie Bell, Director) at 931-723-5139.",
+          "sources": [
+            "tn_tdec_bopae",
+            "tn_tdec_hhw",
+            "tn_cc_recycling_guide",
+            "tn_cc_rsw"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "home",
+          "why": "No trip needed: TDEC says latex paint is not hazardous. Dry it with kitty litter, sawdust or shredded paper, then put it in the trash. It is illegal in Tennessee to put wet latex paint in a landfill.",
+          "sources": [
+            "tn_tdec_bopae"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. TDEC says oil-based paint is hazardous, cannot go in the trash, and should go to a county paint collection facility if available. The county flyer lists paint at Rural Solid Waste (2180 Murfreesboro Hwy, Manchester), Thursdays 7 a.m. to 3 p.m., but does not say if oil-based is taken. Call 931-723-5139 before you go. Mobile hazardous waste events no longer take paint. No trip needed: TDEC says latex paint is not hazardous. Dry it with kitty litter, sawdust or shredded paper, then put it in the trash. It is illegal in Tennessee to put wet latex paint in a landfill. Call Coffee County Rural Solid Waste (Rennie Bell, Director) at 931-723-5139.",
+          "sources": [
+            "tn_tdec_bopae",
+            "tn_tdec_hhw",
+            "tn_cc_recycling_guide",
+            "tn_cc_rsw"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "home",
+          "why": "No trip needed: TDEC says alkaline batteries sold after May 13, 1996 contain no mercury and may go in the regular trash. Tape the ends of 6-volt and 9-volt batteries. The county guide says not to put them in recycling.",
+          "sources": [
+            "tn_tdec_bopae",
+            "tn_cc_recycling_guide"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "TDEC says lithium-ion, nickel-cadmium, nickel-metal hydride and small sealed lead batteries must be recycled and cannot go in the trash or curbside recycling. Tape the terminals. Coffee County does not list a drop-off. TDEC points to Call2Recycle (call2recycle.org), Earth911 and retail takeback to find a site, so OneTrip cannot pick one for you. Call Coffee County Rural Solid Waste (Rennie Bell, Director) at 931-723-5139.",
+          "sources": [
+            "tn_tdec_bopae",
+            "tn_tdec_hhw"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "TDEC says car batteries cannot go in the trash and can be recycled at almost all auto parts stores and county convenience centers. Coffee County's pages do not list batteries at its centers, and the centers are for rural residents only. Call 931-723-5139 to ask. Call Coffee County Rural Solid Waste (Rennie Bell, Director) at 931-723-5139.",
+          "sources": [
+            "tn_tdec_bopae",
+            "tn_cc_rsw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. No trip needed: TDEC says alkaline batteries sold after May 13, 1996 contain no mercury and may go in the regular trash. Tape the ends of 6-volt and 9-volt batteries. The county guide says not to put them in recycling. TDEC says lithium-ion, nickel-cadmium, nickel-metal hydride and small sealed lead batteries must be recycled and cannot go in the trash or curbside recycling. Tape the terminals. Coffee County does not list a drop-off. TDEC points to Call2Recycle (call2recycle.org), Earth911 and retail takeback to find a site, so OneTrip cannot pick one for you. TDEC says car batteries cannot go in the trash and can be recycled at almost all auto parts stores and county convenience centers. Coffee County's pages do not list batteries at its centers, and the centers are for rural residents only. Call 931-723-5139 to ask. Call Coffee County Rural Solid Waste (Rennie Bell, Director) at 931-723-5139.",
+          "sources": [
+            "tn_tdec_bopae",
+            "tn_cc_recycling_guide",
+            "tn_tdec_hhw",
+            "tn_cc_rsw"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "TDEC says to take used oil to a used oil collection center (up to 5 gallons a day from do-it-yourselfers). Find one near you on TDEC's map. Coffee County's pages do not list used oil. Call Coffee County Rural Solid Waste (Rennie Bell, Director) at 931-723-5139.",
+        "sources": [
+          "tn_tdec_bopae",
+          "tn_tdec_oil_map"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "TDEC runs free mobile hazardous waste events for households in spring and fall. No 2027 Coffee County dates are posted yet. TDEC says schedules are usually posted in January (spring) and August (fall). Call 931-723-5139 for updates. Call Coffee County Rural Solid Waste (Rennie Bell, Director) at 931-723-5139.",
+        "sources": [
+          "tn_tdec_hhw",
+          "tn_tdec_hhw_2026"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "No official Coffee County or TDEC page found lists clothing or textiles. Call 931-723-5139 to ask. Call Coffee County Rural Solid Waste (Rennie Bell, Director) at 931-723-5139.",
+        "sources": [
+          "tn_cc_rsw"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "No official Coffee County or TDEC page found covers yard waste. Call 931-723-5139 to ask. Call Coffee County Rural Solid Waste (Rennie Bell, Director) at 931-723-5139.",
+        "sources": [
+          "tn_cc_rsw"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "tn_cc_recycling_center",
+          "tn_cc_recycling_guide",
+          "tn_cc_rsw"
+        ],
+        "why": "OneTrip couldn't confirm District 2 area's curbside pickup for paper and cardboard. Call Coffee County Rural Solid Waste (Rennie Bell, Director) at 931-723-5139."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "No official Coffee County or TDEC page found says what to do with empty aerosol cans. Call 931-723-5139 to ask. Call Coffee County Rural Solid Waste (Rennie Bell, Director) at 931-723-5139.",
+          "sources": [
+            "tn_cc_rsw",
+            "tn_tdec_hhw"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "TDEC says its mobile hazardous waste events accept aerosols and compressed gas from households. No Coffee County event is posted after Dec 15, 2026. TDEC usually posts spring dates in January. Call 931-723-5139 for 2027 dates. Call Coffee County Rural Solid Waste (Rennie Bell, Director) at 931-723-5139.",
+          "sources": [
+            "tn_tdec_hhw",
+            "tn_tdec_hhw_2026"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "TDEC says its mobile hazardous waste events accept aerosols and compressed gas from households. No Coffee County event is posted after Dec 15, 2026. TDEC usually posts spring dates in January. Call 931-723-5139 for 2027 dates. Call Coffee County Rural Solid Waste (Rennie Bell, Director) at 931-723-5139.",
+          "sources": [
+            "tn_tdec_hhw",
+            "tn_tdec_hhw_2026"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. TDEC says its mobile hazardous waste events accept aerosols and compressed gas from households. No Coffee County event is posted after Dec 15, 2026. TDEC usually posts spring dates in January. Call 931-723-5139 for 2027 dates. Call Coffee County Rural Solid Waste (Rennie Bell, Director) at 931-723-5139.",
+          "sources": [
+            "tn_tdec_hhw",
+            "tn_tdec_hhw_2026"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find District 2 area's policy for bottles and cans, so it won't guess. Call Coffee County Rural Solid Waste (Rennie Bell, Director) at 931-723-5139.",
+        "sources": [
+          "tn_tdec_hhw"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 2 area's policy for fluorescent tubes, so it won't guess. Call Coffee County Rural Solid Waste (Rennie Bell, Director) at 931-723-5139.",
+          "sources": [
+            "tn_tdec_hhw"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 2 area's policy for CFLs, so it won't guess. Call Coffee County Rural Solid Waste (Rennie Bell, Director) at 931-723-5139.",
+          "sources": [
+            "tn_tdec_hhw"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 2 area's policy for LED and older-style bulbs, so it won't guess. Call Coffee County Rural Solid Waste (Rennie Bell, Director) at 931-723-5139.",
+          "sources": [
+            "tn_tdec_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Coffee County Rural Solid Waste (Rennie Bell, Director) at 931-723-5139.",
+          "sources": [
+            "tn_tdec_hhw"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find District 2 area's policy for car tires, so it won't guess. Call Coffee County Rural Solid Waste (Rennie Bell, Director) at 931-723-5139.",
+        "sources": [
+          "tn_tdec_hhw"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 2 area's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Coffee County Rural Solid Waste (Rennie Bell, Director) at 931-723-5139.",
+          "sources": [
+            "tn_tdec_hhw"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 2 area's policy for large appliances, so it won't guess. Call Coffee County Rural Solid Waste (Rennie Bell, Director) at 931-723-5139.",
+          "sources": [
+            "tn_tdec_hhw"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 2 area's policy for scrap metal, so it won't guess. Call Coffee County Rural Solid Waste (Rennie Bell, Director) at 931-723-5139.",
+          "sources": [
+            "tn_tdec_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Coffee County Rural Solid Waste (Rennie Bell, Director) at 931-723-5139.",
+          "sources": [
+            "tn_tdec_hhw"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 2 area's policy for propane tanks, so it won't guess. Call Coffee County Rural Solid Waste (Rennie Bell, Director) at 931-723-5139.",
+          "sources": [
+            "tn_tdec_hhw"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where District 2 area sends these, so it won't guess. Never put one in the trash or recycling. Call Coffee County Rural Solid Waste (Rennie Bell, Director) at 931-723-5139.",
+          "sources": [
+            "tn_cc_rsw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Coffee County Rural Solid Waste (Rennie Bell, Director) at 931-723-5139.",
+          "sources": [
+            "tn_tdec_hhw"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "tn_cc_rsw"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

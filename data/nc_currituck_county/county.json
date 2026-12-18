@@ -1,0 +1,935 @@
+{
+ "_about": "Currituck County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Currituck County",
+ "state": "NC",
+ "sources": {
+  "cur_dropoff": {
+   "title": "Solid Waste & Recycling Drop Off Facilities - Currituck County Public Works",
+   "url": "https://currituckcountync.gov/public-works/waste-dropoff-facilities/",
+   "date": "web page, last modified 2026-10-12 (read 2026-12-16)"
+  },
+  "cur_accepted": {
+   "title": "Convenience Centers Acceptable Items - Currituck County",
+   "url": "https://www.currituckcountync.gov/public-works/convenience-centers-accepted-items/",
+   "date": "web page, last modified 2024-11-20 (read 2026-12-16)"
+  },
+  "cur_brochure": {
+   "title": "Recycling in Currituck County brochure (Recycle Right for a Greener State)",
+   "url": "https://www.currituckcountync.gov/wp-content/uploads/recycle-brochure-english.pdf",
+   "date": "PDF created October 2022 (out of date; not relied on)"
+  },
+  "cur_closings": {
+   "title": "County Office Closings for December (holiday closings and changes)",
+   "url": "https://currituckcountync.gov/post/office-closings-december/",
+   "date": "web page, last modified 2026-12-07 (lists Dec 2026 and Jan 2027 dates)"
+  },
+  "cur_hhw_2026": {
+   "title": "Household Hazardous Waste Collection is April 11",
+   "url": "https://currituckcountync.gov/news/household-hazardous-waste-collection-is-april-11/",
+   "date": "2026-03-12"
+  },
+  "cur_permit": {
+   "title": "Currituck County Access Permit Online Application",
+   "url": "https://currituckcountync.gov/access-permits",
+   "date": "web page, last modified 2026-10-23 (permits shown as valid 2025-2026)"
+  },
+  "nc_banned": {
+   "title": "North Carolina Landfill Disposal Bans (NC DEQ)",
+   "url": "https://deq.nc.gov/conservation/recycling/banned-materials",
+   "date": "undated web page, read 2026-12-16"
+  },
+  "nc_electronics": {
+   "title": "Electronics: Recycling Opportunities for North Carolina Households (NC DEQ)",
+   "url": "https://www.deq.nc.gov/about/divisions/environmental-assistance-and-customer-service/recycling-and-materials-management/recycle-right/special-recyclables/electronics/households",
+   "date": "undated web page, read 2026-12-16"
+  },
+  "nc_lithium": {
+   "title": "Lithium-Ion Batteries (NC DEQ)",
+   "url": "https://www.deq.nc.gov/batteries",
+   "date": "undated web page, read 2026-12-16"
+  },
+  "nc_leadacid": {
+   "title": "Lead Acid Batteries (NC DEQ Solid Waste Section)",
+   "url": "https://www.deq.nc.gov/about/divisions/waste-management/solid-waste-section/special-wastes-and-alternative-handling/batteries",
+   "date": "undated web page, read 2026-12-16"
+  },
+  "nc_hhw": {
+   "title": "Household Hazardous Waste (NC DEQ Solid Waste Section)",
+   "url": "https://www.deq.nc.gov/about/divisions/waste-management/solid-waste-section/special-wastes-and-alternative-handling/household-hazardous-waste",
+   "date": "undated web page, read 2026-12-16"
+  },
+  "nc_hhw_map": {
+   "title": "Household Hazardous Waste collection programs map (NC DEQ DEACS)",
+   "url": "https://www.deq.nc.gov/about/divisions/environmental-assistance-and-customer-service/recycling-and-materials-management/recycle-right/special-recyclables/household-hazardous-waste",
+   "date": "map covers Fiscal Year 2024-2025"
+  },
+  "nc_fluor": {
+   "title": "Fluorescent Lights and Mercury Thermostats (NC DEQ)",
+   "url": "https://www.deq.nc.gov/about/divisions/environmental-assistance-and-customer-service/recycling-and-materials-management/recycle-right/special-recyclables/fluorescent-lights-and-mercury-thermostats",
+   "date": "undated web page, read 2026-12-16"
+  },
+  "nc_lgcontacts": {
+   "title": "Local Solid Waste Programs map (NC DEQ)",
+   "url": "https://www.deq.nc.gov/recycling/lgcontacts",
+   "date": "undated web page, read 2026-12-16"
+  },
+  "nc_special": {
+   "title": "Special Recyclables (NC DEQ)",
+   "url": "https://www.deq.nc.gov/about/divisions/environmental-assistance-and-customer-service/recycling/general-recycling-information/special-recyclables",
+   "date": "undated web page, read 2026-12-16"
+  }
+ },
+ "facilities": {
+  "currituck_moyock": {
+   "name": "Moyock Convenience Center",
+   "address": "101 Panther Landing Road, Moyock, NC 27958",
+   "where": "County-run staffed convenience center",
+   "phone": "252-232-2504",
+   "sources": [
+    "cur_dropoff",
+    "cur_closings",
+    "cur_permit"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "13:00",
+      "19:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Sun": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Tuesday opens at 1:00 p.m. (other days 7:00 a.m. to 7:00 p.m.); Sunday 7:00 a.m. to 7:00 p.m.",
+    "Closes at 5:00 p.m. on Dec 24 and Dec 31 (2026), and is closed Dec 25, 2026 and Jan 1, 2027.",
+    "Also closed Easter Sunday, Memorial Day, Independence Day, Labor Day and Thanksgiving Day."
+   ],
+   "closures": [
+    "2026-12-25",
+    "2027-01-01"
+   ],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "Residential waste and recycling only; no business or commercial waste.",
+    "Residents must display a Currituck County Access Permit on the vehicle windshield. The county's permit page says permits are valid for 2025-2026; ask the county about 2027 permits (252-232-6001)."
+   ],
+   "prep": [
+    "Rinse and empty bottles, jars and cans. Flatten cardboard. Keep plastic bags out of the recycling containers.",
+    "Takes electronics."
+   ]
+  },
+  "currituck_barco": {
+   "name": "Barco Convenience Center",
+   "address": "183 Shortcut Road, Barco, NC 27917",
+   "where": "County-run staffed convenience center",
+   "phone": "252-232-2504",
+   "sources": [
+    "cur_dropoff",
+    "cur_closings",
+    "cur_permit"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Sun": [
+     [
+      "13:00",
+      "19:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Sunday 1:00 p.m. to 7:00 p.m.",
+    "Closes at 5:00 p.m. on Dec 24 and Dec 31 (2026), and is closed Dec 25, 2026 and Jan 1, 2027.",
+    "Also closed Easter Sunday, Memorial Day, Independence Day, Labor Day and Thanksgiving Day."
+   ],
+   "closures": [
+    "2026-12-25",
+    "2027-01-01"
+   ],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "Residential waste and recycling only; no business or commercial waste.",
+    "Residents must display a Currituck County Access Permit on the vehicle windshield. The county's permit page says permits are valid for 2025-2026; ask the county about 2027 permits (252-232-6001)."
+   ],
+   "prep": [
+    "Rinse and empty bottles, jars and cans. Flatten cardboard. Keep plastic bags out of the recycling containers.",
+    "Takes electronics."
+   ]
+  },
+  "currituck_knotts_island": {
+   "name": "Knotts Island Convenience Center",
+   "address": "180 Knotts Island Road, Knotts Island, NC 27950",
+   "where": "County-run staffed convenience center",
+   "phone": "252-232-2504",
+   "sources": [
+    "cur_dropoff",
+    "cur_closings",
+    "cur_permit"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Sun": [
+     [
+      "13:00",
+      "19:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Closes at 5:00 p.m. on Dec 24 and Dec 31 (2026), and is closed Dec 25, 2026 and Jan 1, 2027.",
+    "Also closed Easter Sunday, Memorial Day, Independence Day, Labor Day and Thanksgiving Day."
+   ],
+   "closures": [
+    "2026-12-25",
+    "2027-01-01"
+   ],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "Residential waste and recycling only; no business or commercial waste.",
+    "Residents must display a Currituck County Access Permit on the vehicle windshield. The county's permit page says permits are valid for 2025-2026; ask the county about 2027 permits (252-232-6001)."
+   ],
+   "prep": [
+    "Rinse and empty bottles, jars and cans. Flatten cardboard. Keep plastic bags out of the recycling containers.",
+    "Takes electronics."
+   ]
+  },
+  "currituck_shawboro": {
+   "name": "Shawboro Convenience Center",
+   "address": "426 Shawboro Road, Shawboro, NC 27973",
+   "where": "County-run staffed convenience center",
+   "phone": "252-232-2504",
+   "sources": [
+    "cur_dropoff",
+    "cur_closings",
+    "cur_permit"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Sun": [
+     [
+      "13:00",
+      "19:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Closes at 5:00 p.m. on Dec 24 and Dec 31 (2026), and is closed Dec 25, 2026 and Jan 1, 2027.",
+    "Also closed Easter Sunday, Memorial Day, Independence Day, Labor Day and Thanksgiving Day."
+   ],
+   "closures": [
+    "2026-12-25",
+    "2027-01-01"
+   ],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "Residential waste and recycling only; no business or commercial waste.",
+    "Residents must display a Currituck County Access Permit on the vehicle windshield. The county's permit page says permits are valid for 2025-2026; ask the county about 2027 permits (252-232-6001)."
+   ],
+   "prep": [
+    "Rinse and empty bottles, jars and cans. Flatten cardboard. Keep plastic bags out of the recycling containers.",
+    "Takes electronics."
+   ]
+  },
+  "currituck_powells_point": {
+   "name": "Powells Point Convenience Center",
+   "address": "309 North Spot Road, Powells Point, NC 27966",
+   "where": "County-run staffed convenience center",
+   "phone": "252-232-2504",
+   "sources": [
+    "cur_dropoff",
+    "cur_closings",
+    "cur_permit"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Sun": [
+     [
+      "13:00",
+      "19:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Closes at 5:00 p.m. on Dec 24 and Dec 31 (2026), and is closed Dec 25, 2026 and Jan 1, 2027.",
+    "Also closed Easter Sunday, Memorial Day, Independence Day, Labor Day and Thanksgiving Day."
+   ],
+   "closures": [
+    "2026-12-25",
+    "2027-01-01"
+   ],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "Residential waste and recycling only; no business or commercial waste.",
+    "Residents must display a Currituck County Access Permit on the vehicle windshield. The county's permit page says permits are valid for 2025-2026; ask the county about 2027 permits (252-232-6001)."
+   ],
+   "prep": [
+    "Rinse and empty bottles, jars and cans. Flatten cardboard. Keep plastic bags out of the recycling containers.",
+    "Takes electronics."
+   ]
+  },
+  "currituck_gibbs_woods": {
+   "name": "Gibbs Woods Convenience Center",
+   "address": "132 Reeds Road, Knotts Island, NC 27950",
+   "where": "County-run staffed convenience center",
+   "phone": "252-232-2504",
+   "sources": [
+    "cur_dropoff",
+    "cur_closings",
+    "cur_permit"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Sun": [
+     [
+      "13:00",
+      "19:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Closes at 5:00 p.m. on Dec 24 and Dec 31 (2026), and is closed Dec 25, 2026 and Jan 1, 2027.",
+    "Also closed Easter Sunday, Memorial Day, Independence Day, Labor Day and Thanksgiving Day."
+   ],
+   "closures": [
+    "2026-12-25",
+    "2027-01-01"
+   ],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "Residential waste and recycling only; no business or commercial waste.",
+    "Residents must display a Currituck County Access Permit on the vehicle windshield. The county's permit page says permits are valid for 2025-2026; ask the county about 2027 permits (252-232-6001)."
+   ],
+   "prep": [
+    "Rinse and empty bottles, jars and cans. Flatten cardboard. Keep plastic bags out of the recycling containers.",
+    "Takes electronics."
+   ]
+  },
+  "currituck_grandy": {
+   "name": "Grandy Convenience Center",
+   "address": "6815 Caratoke Highway, Grandy, NC 27939",
+   "where": "County-run staffed convenience center",
+   "phone": "252-232-2504",
+   "sources": [
+    "cur_dropoff",
+    "cur_closings",
+    "cur_permit"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "13:00",
+      "19:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Sun": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Tuesday opens at 1:00 p.m. (other days 7:00 a.m. to 7:00 p.m.); Sunday 7:00 a.m. to 7:00 p.m.",
+    "Closes at 5:00 p.m. on Dec 24 and Dec 31 (2026), and is closed Dec 25, 2026 and Jan 1, 2027.",
+    "Also closed Easter Sunday, Memorial Day, Independence Day, Labor Day and Thanksgiving Day."
+   ],
+   "closures": [
+    "2026-12-25",
+    "2027-01-01"
+   ],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "Residential waste and recycling only; no business or commercial waste.",
+    "Residents must display a Currituck County Access Permit on the vehicle windshield. The county's permit page says permits are valid for 2025-2026; ask the county about 2027 permits (252-232-6001)."
+   ],
+   "prep": [
+    "Rinse and empty bottles, jars and cans. Flatten cardboard. Keep plastic bags out of the recycling containers.",
+    "Does not take electronics (county web page)."
+   ]
+  },
+  "currituck_carova": {
+   "name": "Carova Beach Convenience Center",
+   "address": "2030 Ocean Pearl Road, Carova, NC 27927",
+   "where": "County-run staffed convenience center",
+   "phone": "252-232-2504",
+   "sources": [
+    "cur_dropoff",
+    "cur_closings",
+    "cur_permit"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Sun": [
+     [
+      "13:00",
+      "19:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Sunday 1:00 p.m. to 7:00 p.m. most of the year. From the weekend before Memorial Day through the weekend after Labor Day, Sunday hours are 7:00 a.m. to 7:00 p.m.",
+    "Closes at 5:00 p.m. on Dec 24 and Dec 31 (2026), and is closed Dec 25, 2026 and Jan 1, 2027.",
+    "Also closed Easter Sunday, Memorial Day, Independence Day, Labor Day and Thanksgiving Day."
+   ],
+   "closures": [
+    "2026-12-25",
+    "2027-01-01"
+   ],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "Residential waste and recycling only; no business or commercial waste.",
+    "Residents must display a Currituck County Access Permit on the vehicle windshield. The county's permit page says permits are valid for 2025-2026; ask the county about 2027 permits (252-232-6001)."
+   ],
+   "prep": [
+    "Rinse and empty bottles, jars and cans. Flatten cardboard. Keep plastic bags out of the recycling containers.",
+    "Does not take electronics (county web page)."
+   ]
+  },
+  "currituck_transfer_station": {
+   "name": "Currituck County Transfer Station",
+   "address": "216 Airport Road, Maple, NC 27956",
+   "where": "County transfer station for household, bulky, yard and construction waste",
+   "phone": "252-232-2504",
+   "sources": [
+    "cur_dropoff",
+    "cur_accepted",
+    "cur_closings"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "08:00",
+      "16:15"
+     ]
+    ],
+    "Tue": [
+     [
+      "08:00",
+      "16:15"
+     ]
+    ],
+    "Wed": [
+     [
+      "08:00",
+      "16:15"
+     ]
+    ],
+    "Thu": [
+     [
+      "08:00",
+      "16:15"
+     ]
+    ],
+    "Fri": [
+     [
+      "08:00",
+      "16:15"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:00",
+      "12:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Winter (Oct 1 to Apr 30): Mon-Fri 8:00 a.m. to 4:15 p.m., Sat 8:00 a.m. to noon. Summer (May 1 to Sep 30): Mon-Sat 8:00 a.m. to 4:15 p.m.",
+    "Closed Sundays, New Year's Day, Memorial Day, Independence Day, Labor Day, Thanksgiving Day and Christmas Day.",
+    "Fee is $105 per ton for in-county waste; property owners get the first 500 pounds free."
+   ],
+   "closures": [
+    "2026-12-25",
+    "2027-01-01"
+   ],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "Open to residential and commercial customers; fees apply. Property owners of Currituck County get the first 500 pounds free if the waste was generated in the county."
+   ],
+   "prep": [
+    "Take freon-containing appliances and yard waste loads larger than a 5x8 foot truck bed here."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "facility",
+   "facility": "currituck_moyock",
+   "why": "North Carolina bans computer equipment and televisions from landfills. The county takes computers, TVs, monitors and similar electronics at its convenience centers, except Grandy and Carova Beach. Other sites that take them: Barco, Knotts Island, Shawboro, Powells Point and Gibbs Woods.",
+   "sources": [
+    "cur_accepted",
+    "nc_banned",
+    "nc_electronics"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county says plastic bags and plastic wrap must be kept out of the recycling containers. It does not name a plastic bag drop-off. Ask Public Works at 252-232-2504.",
+   "sources": [
+    "cur_accepted"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county lists clothing and textiles as items to keep out of the recycling containers, and does not name a textile drop-off. Ask Public Works at 252-232-2504 where to take them.",
+   "sources": [
+    "cur_accepted"
+   ]
+  },
+  "yard_waste": {
+   "route": "facility",
+   "facility": "currituck_moyock",
+   "why": "North Carolina bans yard trash from landfills. County convenience centers take lawn clippings and limbs under 8 feet long and 4 inches wide. A load bigger than a 5x8 foot truck bed goes to the Transfer Station in Maple. Other convenience centers take it too.",
+   "sources": [
+    "cur_accepted",
+    "nc_banned"
+   ]
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county convenience centers do not take hazardous waste. Oil-based paint was accepted at the free county Household Hazardous Waste event on April 11, 2026. No 2027 date is posted yet, so call Public Works at 252-232-2504.",
+   "sources": [
+    "cur_accepted",
+    "cur_hhw_2026"
+   ]
+  },
+  "paint_latex": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county does not list paint at its convenience centers. The state household hazardous waste page says to let paint air dry and mix it with litter, but it does not say where to put it. Call Public Works at 252-232-2504 before you throw it out.",
+   "sources": [
+    "cur_accepted",
+    "nc_hhw"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county page says to see the convenience center attendant for batteries. It does not say whether alkaline batteries may go in the trash. Batteries were also taken at the April 11, 2026 county hazardous waste event. Call Public Works at 252-232-2504 before you go.",
+   "sources": [
+    "cur_accepted",
+    "cur_hhw_2026",
+    "nc_hhw"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "verify",
+   "facility": null,
+   "why": "North Carolina bans lithium-ion batteries from landfills as of December 1, 2026. Never put rechargeable batteries in trash or recycling. The county page lists 'all batteries (car, lithium, etc.)' under 'see convenience center attendant', so ask the attendant or Public Works (252-232-2504) before you go. The state also points to store drop-offs (Battery Network locator, https://batterynetwork.org/locator/).",
+   "sources": [
+    "nc_lithium",
+    "nc_banned",
+    "cur_accepted",
+    "cur_hhw_2026"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "facility",
+   "facility": "currituck_moyock",
+   "why": "State law bans lead-acid batteries from landfills, and stores must take one back when you buy a new one. The county convenience centers also take car batteries. Other sites: Barco, Knotts Island, Shawboro, Powells Point, Gibbs Woods, Grandy and Carova Beach.",
+   "sources": [
+    "cur_accepted",
+    "nc_leadacid",
+    "nc_banned"
+   ]
+  },
+  "motor_oil": {
+   "route": "facility",
+   "facility": "currituck_moyock",
+   "why": "The county takes used motor oil, oil filters and antifreeze at its convenience centers. State law bans used oil and oil filters from landfills. Other sites: Barco, Knotts Island, Shawboro, Powells Point, Gibbs Woods, Grandy and Carova Beach.",
+   "sources": [
+    "cur_accepted",
+    "nc_banned"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "The convenience centers do not take hazardous waste. The county holds a free Household Hazardous Waste event each spring for residents. The 2026 event was April 11 in Barco and Corolla. No 2027 date is posted yet. Call Public Works at 252-232-2504.",
+   "sources": [
+    "cur_accepted",
+    "cur_hhw_2026"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county lists aerosol cans as an item to keep out of the recycling containers. It does not say whether empty cans can go in the trash. Call Public Works at 252-232-2504.",
+   "sources": [
+    "cur_accepted"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "Aerosols were accepted at the free county Household Hazardous Waste event on April 11, 2026. The convenience centers do not take them, and no 2027 event date is posted yet. Call Public Works at 252-232-2504.",
+   "sources": [
+    "cur_hhw_2026",
+    "cur_accepted"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "Aerosols were accepted at the free county Household Hazardous Waste event on April 11, 2026. The convenience centers do not take them, and no 2027 event date is posted yet. Call Public Works at 252-232-2504.",
+   "sources": [
+    "cur_hhw_2026",
+    "cur_accepted"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "facility",
+   "facility": "currituck_moyock",
+   "why": "The county has no curbside pickup except in Corolla. Take paper, cartons and cardboard to a convenience center and flatten the cardboard. Shredded paper, pizza boxes and food-tainted items are not accepted for recycling. Other sites: Barco, Knotts Island, Shawboro, Powells Point, Gibbs Woods, Grandy and Carova Beach.",
+   "sources": [
+    "cur_accepted"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "Access permit required",
+   "detail": "Residents must display a Currituck County Access Permit (solid waste permit decal) on the windshield to use any convenience center. Permit questions: 252-232-6001.",
+   "source": "cur_permit"
+  },
+  {
+   "topic": "Household hazardous waste",
+   "detail": "The county holds one free event each spring. The 2026 event was April 11 (Barco 10 a.m. to 2 p.m., Corolla 10 a.m. to noon). No 2027 date is posted yet. Accepted last time: aerosols, antifreeze, batteries, fire extinguishers, propane tanks, pool chemicals, fertilizers, pesticides, fluorescent tubes, oil-based paints, caulk and adhesives.",
+   "source": "cur_hhw_2026"
+  },
+  {
+   "topic": "Corolla curbside",
+   "detail": "The county's only curbside service is in Corolla, run by Bay Disposal. Contact Public Works for details.",
+   "source": "cur_dropoff"
+  },
+  {
+   "topic": "Holiday hours",
+   "detail": "Convenience centers close at 5 p.m. on Dec 24 and Dec 31, 2026, and are closed Dec 25, 2026 and Jan 1, 2027. The Transfer Station is closed Dec 25 and Jan 1.",
+   "source": "cur_closings"
+  },
+  {
+   "topic": "Mercury bulbs and thermostats",
+   "detail": "The state strongly encourages households to recycle fluorescent bulbs and mercury thermostats. The county convenience center list does not name them, so ask Public Works.",
+   "source": "nc_fluor"
+  },
+  {
+   "topic": "Page dates",
+   "detail": "The acceptable-items page was last updated Nov 2024 and the brochure is from 2022. The drop-off page (updated Oct 2026) is the source for hours. Web page: electronics not at Grandy or Carova Beach; the 2022 brochure says only Grandy.",
+   "source": "cur_accepted"
+  },
+  {
+   "topic": "Not stated",
+   "detail": "No county or state page found says whether dried latex paint or alkaline batteries may go in the trash, so those items are marked verify.",
+   "source": "nc_hhw"
+  },
+  {
+   "topic": "2027 access permit",
+   "detail": "The county permit page, updated Oct 2026, says permits are valid for 2025-2026. Ask the county (252-232-6001) whether a new permit is needed in 2027.",
+   "source": "cur_permit"
+  },
+  {
+   "topic": "Batteries and light bulbs",
+   "detail": "The county acceptable-items page lists all batteries and light bulbs under 'see convenience center attendant'. Ask the attendant before you bring them.",
+   "source": "cur_accepted"
+  }
+ ],
+ "contact": {
+  "name": "Currituck County Public Works (county solid waste); state: NC DEQ Recycling and Materials Management Section, 919-707-8142",
+  "phone": "252-232-2504",
+  "url": "https://currituckcountync.gov/public-works/waste-dropoff-facilities/"
+ },
+ "directory": {
+  "title": "Local Solid Waste Programs map: find your town or county's recycling and drop-off page",
+  "url": "https://www.deq.nc.gov/recycling/lgcontacts",
+  "agency": "NC DEQ Division of Environmental Assistance and Customer Service"
+ },
+ "unverified": "No 2027 Household Hazardous Waste event date is posted. Not found on official pages: whether alkaline batteries or dried latex paint may go in the trash, textile or plastic bag drop-offs, statewide paint or Call2Recycle drop-off details beyond the Battery Network locator. Whether batteries and bulbs are accepted at the centers (county says see attendant) is unconfirmed. Corolla curbside pickup days were not checked.",
+ "layer_only": true
+}

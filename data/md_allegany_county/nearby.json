@@ -1,0 +1,37 @@
+{
+ "_about": "Which county sites to plan for each area, so residents aren't all sent to one site when a closer one takes the same item. Proposed by an auditor from the county's own text (data/<folder>/county.json) and challenged by a second reader on 2026-12-15. by_site keys are 'site|item'; '*' means every area; by_area puts that area's closest site first. Applied by scripts/build_county_rules.py.",
+ "by_site": {
+  "mountainview|motor_oil": {
+   "*": [
+    "mountainview",
+    "mv_smith",
+    "oldtown"
+   ]
+  },
+  "mountainview|cardboard_paper": {
+   "*": [
+    "mountainview",
+    "mv_smith",
+    "oldtown"
+   ]
+  }
+ },
+ "by_area": {
+  "Orleans area (District 1)": {
+   "mountainview|motor_oil": "mv_smith",
+   "mountainview|cardboard_paper": "mv_smith"
+  },
+  "Oldtown area (District 2)": {
+   "mountainview|motor_oil": "oldtown",
+   "mountainview|cardboard_paper": "oldtown"
+  },
+  "Flintstone area (District 3)": {
+   "mountainview|motor_oil": "mv_smith",
+   "mountainview|cardboard_paper": "mv_smith"
+  },
+  "North Branch area (District 16)": {
+   "mountainview|motor_oil": "oldtown",
+   "mountainview|cardboard_paper": "oldtown"
+  }
+ }
+}

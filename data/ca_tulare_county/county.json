@@ -1,0 +1,166 @@
+{
+ "_about": "Tulare County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Tulare County",
+ "state": "CA",
+ "sources": {
+  "ca_calrecycle_hhw": {
+   "title": "CalRecycle Household Hazardous Waste",
+   "url": "https://calrecycle.ca.gov/homehazwaste/",
+   "date": "undated web page"
+  },
+  "ca_calrecycle_ewaste": {
+   "title": "CalRecycle Electronic Waste",
+   "url": "https://calrecycle.ca.gov/electronics/",
+   "date": "undated web page (mentions SB 1215 effective 2026-01-01)"
+  },
+  "ca_paintcare": {
+   "title": "PaintCare California",
+   "url": "https://www.paintcare.org/states/california/",
+   "date": "web page, last modified 2026-12-15"
+  },
+  "ca_paintcare_sites": {
+   "title": "PaintCare drop-off site locator",
+   "url": "https://www.paintcare.org/drop-off-sites/",
+   "date": "undated web page"
+  }
+ },
+ "facilities": {},
+ "items": {
+  "electronics": {
+   "route": "verify",
+   "facility": null,
+   "why": "California treats broken TV and monitor tubes and mercury bulbs in screens as hazardous waste. Use the state's eRecycle directory to find an approved collector. Tulare County's own solid waste pages were blocked to us, so no county site is confirmed. Call the county or check the county site before you go.",
+   "sources": [
+    "ca_calrecycle_ewaste"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "The state page we could read does not say. Check with your hauler or the county.",
+   "sources": []
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "The state page we could read does not say. Check with your hauler or the county.",
+   "sources": []
+  },
+  "yard_waste": {
+   "route": "verify",
+   "facility": null,
+   "why": "The state page we could read does not say. Check with your hauler or the county.",
+   "sources": []
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "PaintCare takes house paint, stains, sealers and varnish at retail sites. Find one with the PaintCare locator and filter by Tulare County. OneTrip cannot pick a store for you.",
+   "sources": [
+    "ca_paintcare",
+    "ca_paintcare_sites"
+   ]
+  },
+  "paint_latex": {
+   "route": "verify",
+   "facility": null,
+   "why": "PaintCare takes house paint at retail sites. The page does not say whether dried latex paint may go in the trash, so check with your hauler or the PaintCare locator.",
+   "sources": [
+    "ca_paintcare",
+    "ca_paintcare_sites"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "verify",
+   "facility": null,
+   "why": "The state page we could read does not say about alkaline batteries. Tulare County's own solid waste pages were blocked to us, so no county site is confirmed. Call the county or check the county site before you go.",
+   "sources": [
+    "ca_calrecycle_hhw"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "verify",
+   "facility": null,
+   "why": "California bans hazardous waste in the trash, and the state page does not cover batteries. Tulare County's own solid waste pages were blocked to us, so no county site is confirmed. Call the county or check the county site before you go.",
+   "sources": [
+    "ca_calrecycle_hhw"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "verify",
+   "facility": null,
+   "why": "The state page we could read does not say. Tulare County's own solid waste pages were blocked to us, so no county site is confirmed. Call the county or check the county site before you go.",
+   "sources": [
+    "ca_calrecycle_hhw"
+   ]
+  },
+  "motor_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "CalRecycle links to certified used oil collection centers. Use its motor oil center list to find one near you.",
+   "sources": [
+    "ca_calrecycle_hhw"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "California says it is illegal to put hazardous waste in the garbage, down drains or on the ground. Tulare County's own solid waste pages were blocked to us, so no county site is confirmed. Call the county or check the county site before you go.",
+   "sources": [
+    "ca_calrecycle_hhw"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "The state page we could read does not say. Check with your hauler or the county.",
+   "sources": []
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "Not-empty spray paint is household hazardous waste in California, which may not go in the trash. Tulare County's own solid waste pages were blocked to us, so no county site is confirmed. Call the county or check the county site before you go.",
+   "sources": [
+    "ca_calrecycle_hhw"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "Not-empty aerosols may be hazardous waste, which California bans from the trash. Tulare County's own solid waste pages were blocked to us, so no county site is confirmed. Call the county or check the county site before you go.",
+   "sources": [
+    "ca_calrecycle_hhw"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "verify",
+   "facility": null,
+   "why": "The state page we could read does not say. Check with your hauler or the county.",
+   "sources": []
+  }
+ },
+ "flags": [
+  {
+   "topic": "County sites blocked",
+   "detail": "tularecounty.ca.gov, calrecycle.ca.gov (via curl) and dtsc.ca.gov refused automated access (403), so county HHW, convenience center and hours were not verified.",
+   "source": "ca_calrecycle_hhw"
+  },
+  {
+   "topic": "City-run sites not listed",
+   "detail": "Search results mention city-run HHW sites (for example Visalia, Tulare, Porterville) but only city pages say so and eligibility was not verified, so they are not listed.",
+   "source": "ca_calrecycle_hhw"
+  }
+ ],
+ "contact": {
+  "name": "CalRecycle Used Oil and Household Hazardous Waste",
+  "phone": null,
+  "url": "https://calrecycle.ca.gov/homehazwaste/"
+ },
+ "directory": {
+  "title": "CalRecycle Household Hazardous Waste",
+  "url": "https://calrecycle.ca.gov/homehazwaste/",
+  "agency": "CalRecycle"
+ },
+ "unverified": "No Tulare County facilities, hours or item rules were confirmed. County pages were blocked (403).",
+ "layer_only": true
+}

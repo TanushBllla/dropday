@@ -1,0 +1,439 @@
+{
+  "region": "Glen Ridge Borough, Essex County, NJ",
+  "town": {
+    "name": "Glen Ridge Borough",
+    "county": "Essex County",
+    "geoid": "3401326610"
+  },
+  "fallback_contact": "Check https://www.ecuanj.com/contact/, call Essex County Utilities Authority (ECUA) at (973) 792-9060, or ask Glen Ridge Borough at 973-748-8400 ext. 223, or use the free Recycle Coach app.",
+  "sources": {
+    "essex_hhw_page": {
+      "title": "ECUA: Household Hazardous Waste Collection",
+      "url": "https://www.ecuanj.com/household-hazardous-waste-collection/",
+      "last_checked": "2026-12-15"
+    },
+    "essex_ewaste_page": {
+      "title": "ECUA: Computer and Electronics Recycling",
+      "url": "https://www.ecuanj.com/computer-and-electronics-recycling/",
+      "last_checked": "2026-12-15"
+    },
+    "essex_recycling_page": {
+      "title": "ECUA: Essex County Recycling",
+      "url": "https://www.ecuanj.com/essex-county-recycling/",
+      "last_checked": "2026-12-15"
+    },
+    "essex_solid_waste_page": {
+      "title": "ECUA: Essex County Solid Waste Management",
+      "url": "https://www.ecuanj.com/essex-county-solid-waste-management/",
+      "last_checked": "2026-12-15"
+    },
+    "essex_dart_rules_pdf": {
+      "title": "DART 540 Doremus Ave: Residential Area Drop Off Rules",
+      "url": "https://www.ecuanj.com/wp-content/uploads/2021/03/AERI-Directions-Instructions.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "essex_avoid_spark_page": {
+      "title": "ECUA: Avoid The Spark",
+      "url": "https://www.ecuanj.com/portfolio/avoid-the-spark/",
+      "last_checked": "2026-12-15"
+    },
+    "essex_county_events_api": {
+      "title": "Essex County NJ events calendar (recycling, hazardous, electronics searches)",
+      "url": "https://essexcountynj.org/wp-json/tribe/events/v1/events?search=recycling&start_date=2026-01-01&end_date=2027-12-31",
+      "last_checked": "2026-12-15"
+    },
+    "essex_contact_page": {
+      "title": "ECUA: Contact",
+      "url": "https://www.ecuanj.com/contact/",
+      "last_checked": "2026-12-15"
+    },
+    "glen_ridge_borough_town": {
+      "title": "Glen Ridge Borough: recycling and public works",
+      "url": "https://www.glenridgenj.org/recycling/",
+      "last_checked": "2026-12-15"
+    },
+    "glen_ridge_borough_items_1": {
+      "title": "Glen Ridge Borough: Garbage",
+      "url": "https://www.glenridgenj.org/garbage/",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No 2027 dates yet",
+      "detail": "ECUA's last hazardous waste day (Oct 3, 2026) and e-waste day (Oct 17, 2026) have passed. No 2027 dates were posted on ECUA's site or the county calendar as of Dec 15, 2026.",
+      "source": "essex_county_events_api"
+    },
+    {
+      "topic": "Events only, no year-round county site",
+      "detail": "Essex County has no year-round hazardous waste or electronics drop-off. Both run only on one-day events in Cedar Grove.",
+      "source": "essex_hhw_page"
+    },
+    {
+      "topic": "Alkaline batteries",
+      "detail": "ECUA's hazardous waste day refuses AA, AAA, C, D and 9V batteries, but ECUA also says never put any batteries in recycling or garbage. It points to Call2Recycle drop-offs.",
+      "source": "essex_recycling_page"
+    },
+    {
+      "topic": "Latex paint",
+      "detail": "ECUA lists latex paint as not accepted at hazardous waste day and gives no other instructions.",
+      "source": "essex_hhw_page"
+    },
+    {
+      "topic": "Bulky waste drop-off costs money",
+      "detail": "The DART site at 540 Doremus Ave, Newark takes residential bulky waste Wed 2-5 PM and Sat 9 AM-1 PM, for a fee by weight (card or check, no cash). It is not listed for hazardous waste or electronics.",
+      "source": "essex_solid_waste_page"
+    },
+    {
+      "topic": "Town drop-off centers",
+      "detail": "ECUA lists town recycling drop-off centers with hours (e.g. Belleville, Bloomfield, Cedar Grove, Fairfield, Newark, West Orange); many towns are curbside only. These are for each town's own residents and belong in the town layer.",
+      "source": "essex_recycling_page"
+    },
+    {
+      "topic": "Sharps",
+      "detail": "Never bring syringes to the hazardous waste day or put them in recycling.",
+      "source": "essex_solid_waste_page"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "Tires and propane tanks are marked ask: the borough only says bulk pickup will not accept them.",
+      "source": "glen_ridge_borough_town"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "Scrap metal and ordinary appliances are marked ask: the borough says scrap metal must not go in the curbside bin, and bulk pickup takes '4-6 large items', but it never says metal or washers/dryers are taken.",
+      "source": "glen_ridge_borough_town"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "Other bulbs are marked ask: light bulbs are only listed as not allowed in the recycling bin.",
+      "source": "glen_ridge_borough_town"
+    }
+  ],
+  "facilities": {},
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "Essex County takes computers, laptops and TVs only at free ECUA e-waste days in Cedar Grove. The last one was Oct 17, 2026, and no 2027 dates are posted yet; call ECUA at (973) 792-9060. Ask Glen Ridge Borough at 973-748-8400 ext. 223. Glen Ridge takes laptops and other electronics only at the monthly Electronics Drop Off (second Saturday, 9-1) at 122 Carteret Street.",
+        "sources": [
+          "essex_ewaste_page",
+          "essex_county_events_api",
+          "glen_ridge_borough_town"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "Essex County takes computers, laptops and TVs only at free ECUA e-waste days in Cedar Grove. The last one was Oct 17, 2026, and no 2027 dates are posted yet; call ECUA at (973) 792-9060. Ask Glen Ridge Borough at 973-748-8400 ext. 223.",
+        "sources": [
+          "essex_ewaste_page",
+          "essex_county_events_api"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "ECUA says no plastic bags of any kind go in curbside bins. Take them to a supermarket or store that collects plastic bags and film. Ask Glen Ridge Borough at 973-748-8400 ext. 223.",
+        "sources": [
+          "essex_recycling_page"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "ECUA takes oil-based paints and stains at its hazardous waste day in Cedar Grove. No 2027 date is posted yet; call (973) 792-9060. Ask Glen Ridge Borough at 973-748-8400 ext. 223.",
+          "sources": [
+            "essex_hhw_page",
+            "essex_county_events_api"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "ECUA does not accept latex paint at its hazardous waste day. Its pages do not say how to throw it out, so ask your town. Ask Glen Ridge Borough at 973-748-8400 ext. 223. Glen Ridge says to take the lid off latex paint and let it dry (cat litter helps), then put the dry can in household trash.",
+          "sources": [
+            "essex_hhw_page",
+            "glen_ridge_borough_town"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. ECUA takes oil-based paints and stains at its hazardous waste day in Cedar Grove. No 2027 date is posted yet; call (973) 792-9060. ECUA does not accept latex paint at its hazardous waste day. Its pages do not say how to throw it out, so ask your town. Ask Glen Ridge Borough at 973-748-8400 ext. 223.",
+          "sources": [
+            "essex_hhw_page",
+            "essex_county_events_api"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "ECUA does not take AA, AAA, C, D or 9V batteries at its hazardous waste day. It also says never to put any batteries in your recycling or garbage, so ask your town or use a Call2Recycle drop-off. Ask Glen Ridge Borough at 973-748-8400 ext. 223.",
+          "sources": [
+            "essex_hhw_page",
+            "essex_recycling_page"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "Rechargeable batteries can start fires, so never put them in recycling or garbage. ECUA takes them at its hazardous waste day (no 2027 date yet), or use a Call2Recycle drop-off. Ask Glen Ridge Borough at 973-748-8400 ext. 223.",
+          "sources": [
+            "essex_hhw_page",
+            "essex_recycling_page",
+            "essex_avoid_spark_page"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "Car batteries must be recycled in Essex County. ECUA takes them at its hazardous waste day, but no 2027 date is posted yet; call (973) 792-9060. Ask Glen Ridge Borough at 973-748-8400 ext. 223.",
+          "sources": [
+            "essex_hhw_page",
+            "essex_recycling_page"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. ECUA does not take AA, AAA, C, D or 9V batteries at its hazardous waste day. It also says never to put any batteries in your recycling or garbage, so ask your town or use a Call2Recycle drop-off. Rechargeable batteries can start fires, so never put them in recycling or garbage. ECUA takes them at its hazardous waste day (no 2027 date yet), or use a Call2Recycle drop-off. Car batteries must be recycled in Essex County. ECUA takes them at its hazardous waste day, but no 2027 date is posted yet; call (973) 792-9060. Ask Glen Ridge Borough at 973-748-8400 ext. 223.",
+          "sources": [
+            "essex_hhw_page",
+            "essex_recycling_page",
+            "essex_avoid_spark_page"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "Used motor oil must be recycled in Essex County. ECUA takes it at its hazardous waste day, but no 2027 date is posted yet; call (973) 792-9060. Ask Glen Ridge Borough at 973-748-8400 ext. 223.",
+        "sources": [
+          "essex_hhw_page",
+          "essex_recycling_page"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "ECUA takes household cleaners, pesticides, pool chemicals and similar items at its hazardous waste day in Cedar Grove. No 2027 date is posted yet; call (973) 792-9060. Ask Glen Ridge Borough at 973-748-8400 ext. 223.",
+        "sources": [
+          "essex_hhw_page"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "ECUA's pages do not say how to recycle clothing or textiles. Ask your town's recycling coordinator. Ask Glen Ridge Borough at 973-748-8400 ext. 223.",
+        "sources": [
+          "essex_recycling_page"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "Leaves must be recycled everywhere in Essex County, but your town runs the collection. Check your town's leaf and yard waste schedule. Ask Glen Ridge Borough at 973-748-8400 ext. 223. Glen Ridge picks up garden and yard debris at the curb on your first collection day each week, in biodegradable paper bags or tied bundles (branches cut to 30 inches, bags under 45 lb). Bagged leaves are collected Nov 2 to Dec 16, 2026. Plastic bags are not collected.",
+        "sources": [
+          "essex_recycling_page",
+          "glen_ridge_borough_town"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "home",
+        "sources": [
+          "glen_ridge_borough_town"
+        ],
+        "why": "No trip needed: Glen Ridge Borough collects paper and cardboard at the curb. Flatten boxes, keep paper clean and dry, and never bag recyclables. Check the town's schedule for your day."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "ECUA's pages do not say what to do with empty aerosol cans. Its hazardous waste day does not take empty containers. Ask Glen Ridge Borough at 973-748-8400 ext. 223.",
+          "sources": [
+            "essex_hhw_page"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "ECUA takes aerosol spray paints at its hazardous waste day in Cedar Grove. No 2027 date is posted yet; call (973) 792-9060. Ask Glen Ridge Borough at 973-748-8400 ext. 223.",
+          "sources": [
+            "essex_hhw_page"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "ECUA's hazardous waste list names only aerosol spray paints. Call (973) 792-9060 about other aerosol cans. Ask Glen Ridge Borough at 973-748-8400 ext. 223.",
+          "sources": [
+            "essex_hhw_page"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. ECUA takes aerosol spray paints at its hazardous waste day in Cedar Grove. No 2027 date is posted yet; call (973) 792-9060. ECUA's hazardous waste list names only aerosol spray paints. Call (973) 792-9060 about other aerosol cans. Ask Glen Ridge Borough at 973-748-8400 ext. 223.",
+          "sources": [
+            "essex_hhw_page"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "home",
+        "why": "No trip needed: Glen Ridge Borough collects bottles and cans at the curb. Clear, brown and green glass bottles and jars and tin, aluminum or steel cans go in weekly single-stream curbside recycling. Remove and discard all caps.",
+        "sources": [
+          "glen_ridge_borough_town"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "Do not put CFLs in trash or recycling. Glen Ridge says CFLs can be dropped off at any Home Depot customer service desk. Ask Glen Ridge Borough at 973-748-8400 ext. 223.",
+          "sources": [
+            "glen_ridge_borough_town"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "Do not put CFLs in trash or recycling. Glen Ridge says CFLs can be dropped off at any Home Depot customer service desk. Ask Glen Ridge Borough at 973-748-8400 ext. 223.",
+          "sources": [
+            "glen_ridge_borough_town"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Glen Ridge Borough's policy for LED and older-style bulbs, so it won't guess. Ask Glen Ridge Borough at 973-748-8400 ext. 223.",
+          "sources": [
+            "glen_ridge_borough_town"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Ask Glen Ridge Borough at 973-748-8400 ext. 223.",
+          "sources": [
+            "glen_ridge_borough_town"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Glen Ridge Borough's policy for car tires, so it won't guess. Ask Glen Ridge Borough at 973-748-8400 ext. 223.",
+        "sources": [
+          "glen_ridge_borough_town"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "home",
+          "why": "No trip needed: Glen Ridge Borough picks up fridges, freezers and other cooling appliances at the curb if you arrange it first. Refrigerators, freezers, air conditioners and dehumidifiers are picked up by the Borough on Wednesday mornings by appointment only. Call 973-748-8400 ext. 223.",
+          "sources": [
+            "glen_ridge_borough_items_1"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Glen Ridge Borough's policy for large appliances, so it won't guess. Ask Glen Ridge Borough at 973-748-8400 ext. 223.",
+          "sources": [
+            "glen_ridge_borough_town"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Glen Ridge Borough's policy for scrap metal, so it won't guess. Ask Glen Ridge Borough at 973-748-8400 ext. 223.",
+          "sources": [
+            "glen_ridge_borough_town"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Ask Glen Ridge Borough at 973-748-8400 ext. 223.",
+          "sources": [
+            "glen_ridge_borough_items_1",
+            "glen_ridge_borough_town"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Glen Ridge Borough's policy for propane tanks, so it won't guess. Ask Glen Ridge Borough at 973-748-8400 ext. 223.",
+          "sources": [
+            "glen_ridge_borough_town"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Glen Ridge Borough sends these, so it won't guess. Never put one in the trash or recycling. Ask Glen Ridge Borough at 973-748-8400 ext. 223.",
+          "sources": [
+            "essex_hhw_page"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Ask Glen Ridge Borough at 973-748-8400 ext. 223.",
+          "sources": [
+            "glen_ridge_borough_town"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "essex_hhw_page"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

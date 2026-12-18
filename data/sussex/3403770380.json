@@ -57,6 +57,11 @@
       "url": "https://scmua.org/wp-content/uploads/2026/12/2027-Recyclng-Event-Schedule-1-1-pdf.jpg",
       "last_checked": "2026-12-14"
     },
+    "scmua_hhw_flyer_2027": {
+      "title": "SCMUA Household Hazardous Waste Day flyer (June 5, 2027)",
+      "url": "https://scmua.org/wp-content/uploads/2026/12/HHW-Spring-2027-flyer.jpg",
+      "last_checked": "2026-12-14"
+    },
     "scmua_batteries": {
       "title": "SCMUA battery recycling flyer (July 2026)",
       "url": "https://scmua.org/wp-content/uploads/2026/07/Batteries-web-2026-July.png",
@@ -71,6 +76,11 @@
       "title": "Trash Collection and Recycling - Borough of Stanhope",
       "url": "https://stanhopenj.gov/resident-resources/trash-collection-and-recycling/",
       "last_checked": "2026-12-14"
+    },
+    "scmua_rates_2027": {
+      "title": "SCMUA rate schedule (from December 1, 2026, PDF)",
+      "url": "https://scmua.org/wp-content/uploads/2026/11/SCMUA-FY27-FINAL-RATE-SCHEDULE-2027-12-1-26-SW-only.pdf",
+      "last_checked": "2026-12-15"
     }
   },
   "facilities": {
@@ -227,6 +237,81 @@
       ],
       "prep": []
     },
+    "scmua_vegetative": {
+      "name": "SCMUA Vegetative Waste (brush and leaves)",
+      "address": "34 South Route 94, Lafayette, NJ 07848",
+      "where": "Pickups and vehicles with trailers cross the scale",
+      "regular_hours": {
+        "Mon": [
+          [
+            "07:00",
+            "14:00"
+          ]
+        ],
+        "Tue": [
+          [
+            "07:00",
+            "14:00"
+          ]
+        ],
+        "Wed": [
+          [
+            "07:00",
+            "14:00"
+          ]
+        ],
+        "Thu": [
+          [
+            "07:00",
+            "14:00"
+          ]
+        ],
+        "Fri": [
+          [
+            "07:00",
+            "14:00"
+          ]
+        ],
+        "Sat": [
+          [
+            "07:00",
+            "14:00"
+          ]
+        ]
+      },
+      "phone": "(973) 579-6998",
+      "sources": [
+        "scmua_vegetative",
+        "scmua_holidays_2026",
+        "scmua_holidays_2027"
+      ],
+      "schedule_notes": [
+        "Brush $0.02/lb, $5.00 minimum; no charge for 2 or fewer bags or barrels. Keep brush, leaves and grass apart. Leaves in brown paper bags or loose.",
+        "Holiday closures come from SCMUA's 2026 holiday page and its 2027 holiday PDF. The 2027 PDF lists 'Solid Waste Facilities' and doesn't name the Recycling Center separately."
+      ],
+      "closures": [
+        "2026-11-11",
+        "2026-11-26",
+        "2026-12-25",
+        "2027-01-01",
+        "2027-02-15",
+        "2027-05-31",
+        "2027-07-05",
+        "2027-09-06",
+        "2027-10-11",
+        "2027-11-11",
+        "2027-11-25",
+        "2027-12-25",
+        "2028-01-01"
+      ],
+      "closures_checked": true,
+      "eligibility_known": true,
+      "eligibility": [
+        "Sussex County residents only. SCMUA only accepts waste generated in Sussex County. Its pages don't say what proof of residency is checked.",
+        "Rented trucks (U-Haul, Home Depot, Lowe's and the like) aren't allowed for hauling waste."
+      ],
+      "prep": []
+    },
     "scmua_hhw_day": {
       "name": "SCMUA Household Hazardous Waste Day",
       "address": "34 South Route 94, Lafayette, NJ 07848",
@@ -255,11 +340,15 @@
       "eligibility": [
         "Sussex County residents only. Household waste only; no businesses."
       ],
-      "prep": [],
+      "prep": [
+        "Original or labeled containers only. No empty containers.",
+        "Put everything in the rear cargo area and stay in your vehicle."
+      ],
       "sources": [
         "scmua_hhw",
         "scmua_events_2027",
-        "scmua_brochure_2027"
+        "scmua_brochure_2027",
+        "scmua_hhw_flyer_2027"
       ]
     },
     "stanhope_borough_dropoff": {
@@ -409,7 +498,19 @@
           "sources": [
             "stanhope_borough_source_1"
           ],
-          "why": "Stanhope Borough's own drop-off takes car batteries. SCMUA also takes them, for a fee."
+          "why": "Stanhope Borough's own drop-off takes car batteries. SCMUA also takes them, for a fee.",
+          "alternatives": [
+            {
+              "type": "facility",
+              "facility": "scmua_convenience",
+              "why": "SCMUA takes car batteries at the Residents' Convenience Area for a fee by weight. Its pages disagree on the rate ($0.15 or $0.0625 per pound).",
+              "sources": [
+                "scmua_bulk",
+                "scmua_hhw"
+              ],
+              "backup": true
+            }
+          ]
         },
         "Not sure": {
           "type": "verify",
@@ -425,10 +526,11 @@
       "route": {
         "type": "facility",
         "facility": "scmua_recycling",
-        "why": "SCMUA takes used motor oil and antifreeze free, up to 5 gallons (its web page says per person, its 2027 brochure per car per day).",
+        "why": "SCMUA takes used motor oil and antifreeze free, up to 5 gallons (its web page says per person, its 2027 brochure per car per day). Stanhope's own Smith Street yard also takes motor oil and antifreeze in closed plastic containers, Wednesdays and Saturdays 8 AM-4 PM.",
         "sources": [
           "scmua_recycling",
-          "scmua_brochure_2027"
+          "scmua_brochure_2027",
+          "stanhope_borough_town"
         ]
       }
     },
@@ -463,6 +565,17 @@
         "why": "Stanhope Borough's own drop-off takes brush or leaves. SCMUA in Lafayette takes them too.",
         "sources": [
           "stanhope_borough_source_1"
+        ],
+        "alternatives": [
+          {
+            "type": "facility",
+            "facility": "scmua_vegetative",
+            "why": "SCMUA takes brush (under 24 inches across, under 6 feet long) and leaves. Up to 2 bags or barrels is free; more is $0.02 per pound with a $5 minimum.",
+            "sources": [
+              "scmua_vegetative"
+            ],
+            "backup": true
+          }
         ]
       }
     },
@@ -516,6 +629,146 @@
         }
       }
     },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "home",
+        "why": "No trip needed: Stanhope Borough collects bottles and cans at the curb. Every Wednesday. Rinse glass bottles. No plastic bags.",
+        "sources": [
+          "stanhope_borough_source_1"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "facility",
+          "facility": "scmua_convenience",
+          "why": "SCMUA takes unbroken fluorescent tubes: the first 10 are free, then $1.32 per pound.",
+          "sources": [
+            "scmua_hhw",
+            "scmua_rates_2027",
+            "stanhope_borough_source_1"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "Up to 10 bulbs are free at SCMUA on any business day, then $1.32 per pound. SCMUA says to take CFLs to Home Depot or Lowe's. Call the store first. Ask Stanhope Borough public works at 973-347-6368.",
+          "sources": [
+            "stanhope_borough_source_1",
+            "scmua_hhw"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Stanhope Borough's policy for LED and older-style bulbs, so it won't guess. Ask Stanhope Borough public works at 973-347-6368.",
+          "sources": [
+            "scmua_recycling"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Ask Stanhope Borough public works at 973-347-6368.",
+          "sources": [
+            "scmua_hhw",
+            "stanhope_borough_source_1"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "facility",
+        "facility": "stanhope_borough_dropoff",
+        "why": "Recycling Center at the DPW Yard takes car tires. Car, light truck, motorcycle and bicycle tires. $2 each, $3 with rim. Pay first at Borough Hall, 77 Main Street, Monday to Friday 8:30 to 4:30, and bring the receipt.",
+        "sources": [
+          "stanhope_borough_source_1"
+        ],
+        "alternatives": [
+          {
+            "type": "facility",
+            "facility": "scmua_convenience",
+            "why": "SCMUA takes up to 4 car tires for $4.50 each, with or without rims. Cash or check.",
+            "sources": [
+              "scmua_faq",
+              "scmua_rates_2027"
+            ],
+            "backup": true
+          }
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "home",
+          "why": "No trip needed: Stanhope Borough picks up fridges, freezers and other cooling appliances at the curb if you arrange it first. Buy a $12 green sticker at Borough Hall and put the item out before 7 a.m. Wednesday.",
+          "sources": [
+            "stanhope_borough_source_1"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "home",
+          "why": "No trip needed: Stanhope Borough picks up large appliances at the curb if you arrange it first. By appointment only. Buy a $5 yellow sticker at Borough Hall and put the item out before 7 a.m. Wednesday.",
+          "sources": [
+            "stanhope_borough_source_1"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "facility",
+          "facility": "scmua_convenience",
+          "why": "SCMUA takes scrap metal for $0.15 per pound. Big loads are weighed on the truck scale instead ($10 minimum).",
+          "sources": [
+            "scmua_bulk",
+            "scmua_brochure_2027"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Ask Stanhope Borough public works at 973-347-6368.",
+          "sources": [
+            "stanhope_borough_source_1",
+            "scmua_bulk"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "facility",
+          "facility": "scmua_convenience",
+          "why": "SCMUA takes 20-pound grill tanks for a small charge by weight.",
+          "sources": [
+            "scmua_brochure_2027",
+            "scmua_faq"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "SCMUA's pages disagree about small cylinders: one takes them, another says 20-pound tanks only. Call (973) 579-6998 first.",
+          "sources": [
+            "scmua_faq",
+            "scmua_brochure_2027"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Ask Stanhope Borough public works at 973-347-6368.",
+          "sources": [
+            "scmua_brochure_2027",
+            "scmua_faq"
+          ]
+        }
+      }
+    },
     "not_supported": {
       "label": "Something else (not listed)",
       "route": {
@@ -523,7 +776,7 @@
         "sources": [
           "scmua_recycling"
         ],
-        "why": "OneTrip doesn't have a verified rule for this item yet, so it won't guess."
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
       }
     }
   },

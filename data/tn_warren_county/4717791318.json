@@ -1,0 +1,489 @@
+{
+  "region": "District 7 area, Warren County, TN",
+  "town": {
+    "name": "District 7 area",
+    "county": "Warren County, TN",
+    "geoid": "4717791318",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.warrencountytn.gov/departments/sanitation_department/index.php, call Warren County Sanitation Department at 931-473-6874.",
+  "sources": {
+    "tn_warren_san": {
+      "title": "Warren County Sanitation Department",
+      "url": "https://www.warrencountytn.gov/departments/sanitation_department/index.php",
+      "last_checked": "2026-12-15"
+    },
+    "tn_warren_cc": {
+      "title": "Warren County Convenience Centers",
+      "url": "https://www.warrencountytn.gov/departments/sanitation_department/convenience_centers.php",
+      "last_checked": "2026-12-15"
+    },
+    "tn_tdec_hhw": {
+      "title": "TDEC Household Hazardous Waste Program",
+      "url": "https://www.tn.gov/environment/program-areas/solid-waste/materials-management/hhw-program.html",
+      "last_checked": "2026-12-15"
+    },
+    "tn_tdec_hhw2026": {
+      "title": "TDEC 2026 HHW mobile collection events",
+      "url": "https://www.tn.gov/content/dam/tn/environment/solid-waste/documents/materials-management/remediated/mm-hhw-collections/2026-hhw-events.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "tn_tdec_hhw_warren_2025": {
+      "title": "TDEC news: HHW collection in Monroe, Montgomery, Warren Counties",
+      "url": "https://www.tn.gov/environment/news/2025/9/22/hhw-collection-monroe-montgomery-warren-counties.html",
+      "last_checked": "2026-12-15"
+    },
+    "tn_tdec_bopae": {
+      "title": "TDEC Household Batteries, Oil, Paint, Antifreeze, and Electronics (BOPAE)",
+      "url": "https://www.tn.gov/environment/program-areas/solid-waste/materials-management/bopae.html",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No 2027 hazardous waste date",
+      "detail": "The 2026 event was 9/26/2026 at 1186 Belmont Dr. TDEC posts the spring schedule by February. Not posted yet.",
+      "source": "tn_tdec_hhw"
+    },
+    {
+      "topic": "Holiday closures",
+      "detail": "County holiday schedule found was for 2025 only. No 2026 or 2027 closure dates confirmed.",
+      "source": "tn_warren_san"
+    },
+    {
+      "topic": "Hours table",
+      "detail": "County page shows two hour columns. Read as: Fairgrounds longer hours, all other centers shorter hours; matches the page's office hours footer.",
+      "source": "tn_warren_san"
+    },
+    {
+      "topic": "Wednesday-only site",
+      "detail": "Batteries, used oil, paint and tires only on Wednesdays 7 AM to 2 PM at 1186 Belmont Drive.",
+      "source": "tn_warren_san"
+    },
+    {
+      "topic": "Not checked",
+      "detail": "Curbside pickup in the City of McMinnville is run by the city, not the county, and was not checked.",
+      "source": "tn_warren_san"
+    },
+    {
+      "topic": "State BOPAE page not checked",
+      "detail": "tn.gov BOPAE page blocked the checker (403); battery/paint guidance relies on the TDEC HHW page and county page.",
+      "source": "tn_tdec_bopae"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Warren County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "tn_warren_san"
+    }
+  ],
+  "facilities": {
+    "wc_fairgrounds": {
+      "name": "Fairgrounds Convenience Center",
+      "address": "477 Fairgrounds Road, McMinnville, TN (ZIP not listed on county page)",
+      "where": "Main, central convenience center with longer hours",
+      "regular_hours": {
+        "Mon": [
+          [
+            "06:00",
+            "19:00"
+          ]
+        ],
+        "Tue": [
+          [
+            "06:00",
+            "19:00"
+          ]
+        ],
+        "Thu": [
+          [
+            "06:00",
+            "19:00"
+          ]
+        ],
+        "Fri": [
+          [
+            "06:00",
+            "19:00"
+          ]
+        ],
+        "Sat": [
+          [
+            "06:00",
+            "14:00"
+          ]
+        ]
+      },
+      "phone": "931-473-0853",
+      "sources": [
+        "tn_warren_san",
+        "tn_warren_cc"
+      ],
+      "schedule_notes": [
+        "All sites are closed Wednesday and Sunday.",
+        "Longer hours than the other centers. County page lists electronic scrap and batteries here."
+      ],
+      "closures": [],
+      "closures_checked": false,
+      "eligibility_known": false,
+      "eligibility": [
+        "Page says these centers are for disposal of residential solid waste in Warren County. It does not state a proof-of-residency rule; call 931-473-6874 to ask."
+      ],
+      "prep": []
+    },
+    "wc_sanitation_office": {
+      "name": "Warren County Sanitation Department (main office)",
+      "address": "1186 Belmont Drive, McMinnville, TN 37110",
+      "where": "Main sanitation office. Used tires, 6/12/24 volt batteries, used oil and household paint, on Wednesdays only.",
+      "regular_hours": {
+        "Wed": [
+          [
+            "07:00",
+            "14:00"
+          ]
+        ]
+      },
+      "phone": "931-473-6874",
+      "sources": [
+        "tn_warren_san",
+        "tn_warren_cc"
+      ],
+      "schedule_notes": [
+        "Wednesdays 7 AM to 2 PM for batteries (6, 12, 24 volt), used oil, household paint and used tires. The 2026 state mobile hazardous waste event was held at this site."
+      ],
+      "closures": [],
+      "closures_checked": false,
+      "eligibility_known": false,
+      "eligibility": [
+        "Page says no businesses. Tires: Warren County households get 8 free per year."
+      ],
+      "prep": [
+        "Used oil and paint: bring household amounts only."
+      ]
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "facility",
+        "facility": "wc_fairgrounds",
+        "why": "The county page lists electronic scrap at the Fairgrounds Convenience Center only. The state says electronics are no longer taken at mobile hazardous waste events. Call 931-473-6874 to confirm which items they take.",
+        "sources": [
+          "tn_warren_cc",
+          "tn_tdec_hhw"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "facility",
+        "facility": "wc_fairgrounds",
+        "why": "The county page lists electronic scrap at the Fairgrounds Convenience Center only. The state says electronics are no longer taken at mobile hazardous waste events. Call 931-473-6874 to confirm which items they take.",
+        "sources": [
+          "tn_warren_cc",
+          "tn_tdec_hhw"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The county page does not list plastic bags. It lists plastic only as beverage containers at some centers. Call 931-473-6874. Call Warren County Sanitation Department at 931-473-6874.",
+        "sources": [
+          "tn_warren_cc"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "The county takes 'household paint' on Wednesdays 7 AM to 2 PM at 1186 Belmont Drive (no businesses), but its page does not say if oil-based paint is included. The state says oil-based paint is collected at fixed sites, not at mobile hazardous waste events. Call 931-473-6874 first. Call Warren County Sanitation Department at 931-473-6874.",
+          "sources": [
+            "tn_warren_san",
+            "tn_tdec_hhw"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "facility",
+          "facility": "wc_sanitation_office",
+          "why": "The county takes household paint on Wednesdays 7 AM to 2 PM at 1186 Belmont Drive (no businesses). The state says paint is no longer taken at mobile hazardous waste events. No official page found says dried latex may go in the trash.",
+          "sources": [
+            "tn_warren_san",
+            "tn_tdec_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. The county takes 'household paint' on Wednesdays 7 AM to 2 PM at 1186 Belmont Drive (no businesses), but its page does not say if oil-based paint is included. The state says oil-based paint is collected at fixed sites, not at mobile hazardous waste events. Call 931-473-6874 first. The county takes household paint on Wednesdays 7 AM to 2 PM at 1186 Belmont Drive (no businesses). The state says paint is no longer taken at mobile hazardous waste events. No official page found says dried latex may go in the trash. Call Warren County Sanitation Department at 931-473-6874.",
+          "sources": [
+            "tn_warren_san",
+            "tn_tdec_hhw"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "home",
+          "why": "No trip needed: the state says alkaline batteries sold after May 13, 1996 have no mercury added and may go in the regular trash.",
+          "sources": [
+            "tn_tdec_hhw"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "The county page lists batteries at the Fairgrounds center but not which types. The state's mobile event page is unclear on rechargeable batteries. Call 931-473-6874 before going. Call Warren County Sanitation Department at 931-473-6874.",
+          "sources": [
+            "tn_warren_cc",
+            "tn_tdec_hhw"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "facility",
+          "facility": "wc_sanitation_office",
+          "why": "The county takes 6, 12 and 24 volt batteries on Wednesdays 7 AM to 2 PM at 1186 Belmont Drive (no businesses). The page does not name the battery type, so ask if unsure.",
+          "sources": [
+            "tn_warren_san"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. No trip needed: the state says alkaline batteries sold after May 13, 1996 have no mercury added and may go in the regular trash. The county page lists batteries at the Fairgrounds center but not which types. The state's mobile event page is unclear on rechargeable batteries. Call 931-473-6874 before going. The county takes 6, 12 and 24 volt batteries on Wednesdays 7 AM to 2 PM at 1186 Belmont Drive (no businesses). The page does not name the battery type, so ask if unsure. Call Warren County Sanitation Department at 931-473-6874.",
+          "sources": [
+            "tn_tdec_hhw",
+            "tn_warren_cc",
+            "tn_warren_san"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "facility",
+        "facility": "wc_sanitation_office",
+        "why": "The county takes used oil on Wednesdays 7 AM to 2 PM at 1186 Belmont Drive (no businesses).",
+        "sources": [
+          "tn_warren_san"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "The state mobile hazardous waste event takes household chemicals. Warren County's 2026 event was 9/26/2026, 9 AM to 1 PM, at 1186 Belmont Drive. No 2027 date is posted yet. Any Tennessee resident may attend; households only. Call Warren County Sanitation Department at 931-473-6874.",
+        "sources": [
+          "tn_tdec_hhw",
+          "tn_tdec_hhw2026"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The county and state pages checked do not list clothing or textiles. Call 931-473-6874. Call Warren County Sanitation Department at 931-473-6874.",
+        "sources": [
+          "tn_warren_cc"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "The county page does not say if yard waste is taken at the convenience centers. Call 931-473-6874. Call Warren County Sanitation Department at 931-473-6874.",
+        "sources": [
+          "tn_warren_cc"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "tn_warren_cc",
+          "tn_warren_san"
+        ],
+        "why": "OneTrip couldn't confirm District 7 area's curbside pickup for paper and cardboard. Call Warren County Sanitation Department at 931-473-6874."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "No official page checked says how to dispose of empty aerosol cans. The state says empty containers of any kind are not accepted at hazardous waste events. Call 931-473-6874. Call Warren County Sanitation Department at 931-473-6874.",
+          "sources": [
+            "tn_tdec_hhw"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "The state mobile hazardous waste event takes aerosols and compressed gas. No 2027 Warren County date is posted yet. Paint is not taken at those events. Call Warren County Sanitation Department at 931-473-6874.",
+          "sources": [
+            "tn_tdec_hhw"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "The state mobile hazardous waste event takes aerosols and compressed gas. No 2027 Warren County date is posted yet. Call 931-473-6874 for year-round options. Call Warren County Sanitation Department at 931-473-6874.",
+          "sources": [
+            "tn_tdec_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. The state mobile hazardous waste event takes aerosols and compressed gas. No 2027 Warren County date is posted yet. Paint is not taken at those events. The state mobile hazardous waste event takes aerosols and compressed gas. No 2027 Warren County date is posted yet. Call 931-473-6874 for year-round options. Call Warren County Sanitation Department at 931-473-6874.",
+          "sources": [
+            "tn_tdec_hhw"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find District 7 area's policy for bottles and cans, so it won't guess. Call Warren County Sanitation Department at 931-473-6874.",
+        "sources": [
+          "tn_tdec_hhw"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 7 area's policy for fluorescent tubes, so it won't guess. Call Warren County Sanitation Department at 931-473-6874.",
+          "sources": [
+            "tn_tdec_hhw"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 7 area's policy for CFLs, so it won't guess. Call Warren County Sanitation Department at 931-473-6874.",
+          "sources": [
+            "tn_tdec_hhw"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 7 area's policy for LED and older-style bulbs, so it won't guess. Call Warren County Sanitation Department at 931-473-6874.",
+          "sources": [
+            "tn_tdec_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Warren County Sanitation Department at 931-473-6874.",
+          "sources": [
+            "tn_tdec_hhw"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find District 7 area's policy for car tires, so it won't guess. Call Warren County Sanitation Department at 931-473-6874.",
+        "sources": [
+          "tn_tdec_hhw"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 7 area's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Warren County Sanitation Department at 931-473-6874.",
+          "sources": [
+            "tn_tdec_hhw"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 7 area's policy for large appliances, so it won't guess. Call Warren County Sanitation Department at 931-473-6874.",
+          "sources": [
+            "tn_tdec_hhw"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 7 area's policy for scrap metal, so it won't guess. Call Warren County Sanitation Department at 931-473-6874.",
+          "sources": [
+            "tn_tdec_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Warren County Sanitation Department at 931-473-6874.",
+          "sources": [
+            "tn_tdec_hhw"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 7 area's policy for propane tanks, so it won't guess. Call Warren County Sanitation Department at 931-473-6874.",
+          "sources": [
+            "tn_tdec_hhw"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where District 7 area sends these, so it won't guess. Never put one in the trash or recycling. Call Warren County Sanitation Department at 931-473-6874.",
+          "sources": [
+            "tn_warren_san"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Warren County Sanitation Department at 931-473-6874.",
+          "sources": [
+            "tn_tdec_hhw"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "tn_warren_san"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

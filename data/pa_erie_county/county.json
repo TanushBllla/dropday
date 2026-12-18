@@ -1,0 +1,309 @@
+{
+ "_about": "Erie County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Erie County",
+ "state": "PA",
+ "sources": {
+  "pa_erie_recycling": {
+   "title": "Recycling | Erie County, PA (Planning and Community Development)",
+   "url": "https://eriecountypa.gov/departments/planning-and-community-development/programs/recycling/",
+   "date": "undated web page (lists 2026 event dates, fetched 2026-12-16)"
+  },
+  "pa_dep_electronics": {
+   "title": "Electronics | PA Department of Environmental Protection",
+   "url": "https://www.pa.gov/agencies/dep/residents/recycling-and-disposal/electronics",
+   "date": "undated web page"
+  },
+  "pa_dep_hhw": {
+   "title": "Household Hazardous Waste | PA DEP",
+   "url": "https://www.pa.gov/agencies/dep/residents/recycling-and-disposal/household-hazardous-waste",
+   "date": "undated web page"
+  },
+  "pa_dep_motor_oil": {
+   "title": "Motor Oil | PA DEP",
+   "url": "https://www.pa.gov/agencies/dep/residents/recycling-and-disposal/motor-oil",
+   "date": "undated web page"
+  },
+  "pa_dep_batteries": {
+   "title": "Household Battery Recycling | PA DEP",
+   "url": "https://www.pa.gov/agencies/dep/programs-and-services/waste-programs/recycling-in-pennsylvania/public-recycling-resources/household-battery-recycling",
+   "date": "undated web page"
+  },
+  "pa_dep_cdra_sites": {
+   "title": "2024 CDRA Collection Sites (PDF), PA DEP",
+   "url": "https://files.dep.state.pa.us/Waste/Recycling/RecyclingPortalFiles/Documents/2024/2024_Collection_Sites.pdf",
+   "date": "2024"
+  },
+  "pa_dep_curbside_special": {
+   "title": "Special Waste Materials Curbside Collection Programs | PA DEP",
+   "url": "https://www.pa.gov/agencies/dep/residents/recycling-and-disposal/special-waste-materials-curbside-collection-programs",
+   "date": "undated web page"
+  },
+  "pa_dep_hhw_programs": {
+   "title": "HHW Collection Programs | PA DEP",
+   "url": "https://www.pa.gov/agencies/dep/programs-and-services/waste-programs/solid-waste-programs/hazardous-waste-program/household/hhw-collection-programs",
+   "date": "undated web page (lists 2026 events)"
+  },
+  "pa_dep_county_coordinators": {
+   "title": "County Recycling Coordinators | PA DEP",
+   "url": "https://www.pa.gov/agencies/dep/programs-and-services/waste-programs/recycling-in-pennsylvania/public-recycling-resources/county-recycling-coordinators",
+   "date": "undated web page"
+  },
+  "pa_dep_composting": {
+   "title": "Composting | PA DEP",
+   "url": "https://www.pa.gov/agencies/dep/residents/recycling-and-disposal/composting",
+   "date": "undated web page"
+  }
+ },
+ "facilities": {
+  "erie_prowaste": {
+   "name": "Pro Waste (electronics and glass drop-off)",
+   "address": "813 East 18th Street, Erie, PA (ZIP not listed by the county)",
+   "where": "Private recycler listed on the Erie County recycling page",
+   "phone": "814-455-5119",
+   "sources": [
+    "pa_erie_recycling"
+   ],
+   "regular_hours": {},
+   "schedule_notes": [
+    "The county page gives no hours. Call first.",
+    "The county says Pro Waste takes TVs and computers and that fees apply."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": false,
+   "eligibility": [
+    "The county page does not say who may use it. It lists no residency limit."
+   ],
+   "prep": [
+    "Call first to confirm the item is accepted and any fee."
+   ]
+  },
+  "erie_lincoln": {
+   "name": "Lincoln Recycling (electronics)",
+   "address": "1602 Selinger Avenue, Erie, PA (ZIP not listed by the county)",
+   "where": "Private recycler listed on the Erie County recycling page",
+   "phone": "814-838-7628",
+   "sources": [
+    "pa_erie_recycling"
+   ],
+   "regular_hours": {},
+   "schedule_notes": [
+    "The county page gives no hours. Call first.",
+    "The county says Lincoln Recycling takes some electronics, including computer monitors and TVs, and that fees apply."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": false,
+   "eligibility": [
+    "The county page does not say who may use it. It lists no residency limit."
+   ],
+   "prep": [
+    "Call first to confirm the item is accepted and any fee."
+   ]
+  },
+  "erie_franklin_dropoff": {
+   "name": "Franklin Recycling Drop-Off Center",
+   "address": "10411 Route 98, Edinboro, PA 16412",
+   "where": "Franklin Township, listed as a recycling drop-off on the Erie County page",
+   "phone": "None listed",
+   "sources": [
+    "pa_erie_recycling"
+   ],
+   "regular_hours": {},
+   "schedule_notes": [
+    "The county page gives no hours or accepted-item list for this center."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": false,
+   "eligibility": [
+    "The county page does not say whether non-township residents may use it."
+   ],
+   "prep": [
+    "Call first to confirm the item is accepted and any fee."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county page says TVs and computers are banned from landfills. Pennsylvania's Covered Device Recycling Act makes manufacturers provide recycling programs. Erie County lists Goodwill (free, computers) and Staples (free, computers, limit 7 items, no TVs). Pro Waste (813 East 18th Street) and Lincoln Recycling (1602 Selinger Avenue) take TVs and computers for a fee. Best Buy in Pennsylvania takes no monitors or TVs. Call first and ask about any fee.",
+   "sources": [
+    "pa_dep_electronics",
+    "pa_erie_recycling",
+    "pa_dep_cdra_sites"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county says plastic bags are not accepted in curbside bins in Erie County. It says many grocery stores take used plastic grocery bags. Check with your store.",
+   "sources": [
+    "pa_erie_recycling"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county page has no textile drop-off list. Try a donation site and call first, or ask the county recycling program at 814-451-7326.",
+   "sources": [
+    "pa_erie_recycling"
+   ]
+  },
+  "yard_waste": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county page has no yard waste drop-off, only home composting tips. Ask your town about yard waste pickup or call the county recycling program at 814-451-7326.",
+   "sources": [
+    "pa_erie_recycling",
+    "pa_dep_composting"
+   ]
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "Neither the county nor the state page gives a paint drop-off. Erie County's household hazardous waste events take chemicals for a fee, but no 2027 dates are posted yet. Call 814-451-7326.",
+   "sources": [
+    "pa_erie_recycling",
+    "pa_dep_hhw"
+   ]
+  },
+  "paint_latex": {
+   "route": "verify",
+   "facility": null,
+   "why": "Neither the county nor the state page names a paint drop-off. DEP says household hazardous waste may go in regular trash only if no collection program is available or before the next event, with no free liquid left and only small amounts over several pickups. Erie County HHW events (fee, pre-registration) have no 2027 dates yet. Call 814-451-7326.",
+   "sources": [
+    "pa_dep_hhw",
+    "pa_erie_recycling"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "home",
+   "facility": null,
+   "why": "DEP says alkaline and zinc-carbon batteries are no longer considered hazardous and may go in your normal household trash.",
+   "sources": [
+    "pa_dep_batteries"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "verify",
+   "facility": null,
+   "why": "DEP names Batteries Plus, Home Depot, Lowe's and Staples as places that may take rechargeable and lithium batteries, and lists Call2Recycle as another option. Cover the terminals with tape or bag each battery. Call ahead. Erie County HHW events may also take them, but no 2027 dates are posted yet.",
+   "sources": [
+    "pa_dep_batteries",
+    "pa_dep_hhw"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "verify",
+   "facility": null,
+   "why": "Neither the Erie County page nor the DEP pages we read give a car battery drop-off. Call the county recycling program at 814-451-7326.",
+   "sources": [
+    "pa_erie_recycling",
+    "pa_dep_hhw"
+   ]
+  },
+  "motor_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "The state says to search RecycleSearch (recyclesearch.com) for 'motor oil' and call the place first to confirm it still takes it. You can also call the county recycling program at 814-451-7326 or the DEP Recycling Hotline at 1-800-346-4242.",
+   "sources": [
+    "pa_dep_motor_oil"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "Erie County runs household hazardous waste and electronics events for all county residents, run by Noble Environmental. They cost $0.50 per pound and need pre-registration (412-567-6566). All posted 2026 dates have passed and no 2027 dates are posted yet. Residents of Fairview Township, Girard (borough and township), Harborcreek Township and Platea Borough can book the At Your Door pickup at 800-449-7587.",
+   "sources": [
+    "pa_erie_recycling",
+    "pa_dep_curbside_special",
+    "pa_dep_hhw"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county and DEP pages we read do not say how to handle empty aerosol cans. Ask your hauler or the county recycling program at 814-451-7326.",
+   "sources": [
+    "pa_erie_recycling"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "Neither page covers spray paint. It would count as household hazardous waste: take it to a county HHW event when dates are posted (fee, pre-registration), or ask the county at 814-451-7326.",
+   "sources": [
+    "pa_erie_recycling",
+    "pa_dep_hhw"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "Neither page covers other aerosols. Ask the county recycling program at 814-451-7326 or watch for a county HHW event.",
+   "sources": [
+    "pa_erie_recycling",
+    "pa_dep_hhw"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "home",
+   "facility": null,
+   "why": "The county says curbside bins take newspaper, full-sized office paper, flattened cardboard and flattened paperboard. Not shredded or glossy paper, and not food-soiled items like pizza boxes. Curbside service depends on your town, so check with your municipality.",
+   "sources": [
+    "pa_erie_recycling"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "No 2027 HHW dates",
+   "detail": "Erie County lists HHW and electronics events only for 2026 (last was Nov 14, 2026). None for 2027 is posted yet. Events are Saturday mornings, usually 9am-noon, open to all county residents, $0.50 per pound ($5 per pound for propane cylinders), pre-registration required (412-567-6566).",
+   "source": "pa_erie_recycling"
+  },
+  {
+   "topic": "Events are not facilities",
+   "detail": "HHW events move between sites (Greene Twp, Summit Twp, East Middle School in Erie, Albion), so they are not listed as facilities. Re-check the county page in early 2027.",
+   "source": "pa_erie_recycling"
+  },
+  {
+   "topic": "Curbside depends on town",
+   "detail": "Curbside recycling is run by each municipality. Glass is not taken curbside except in Millcreek and Harborcreek. The county lists free glass drop-off bins across the county.",
+   "source": "pa_erie_recycling"
+  },
+  {
+   "topic": "State electronics ban",
+   "detail": "Under Pennsylvania's Covered Device Recycling Act, TVs and computers are banned from landfills. The county says most electronics options charge a fee.",
+   "source": "pa_erie_recycling"
+  },
+  {
+   "topic": "No hours listed",
+   "detail": "The county page lists no hours for Pro Waste, Lincoln Recycling or the Franklin center, so no item is routed as a facility trip.",
+   "source": "pa_erie_recycling"
+  },
+  {
+   "topic": "Undated source",
+   "detail": "The county recycling page has no printed date.",
+   "source": "pa_erie_recycling"
+  },
+  {
+   "topic": "Residents-only sites",
+   "detail": "The county lists free glass and cardboard drop-offs at Wesleyville Borough, North East Township and Summit Township for those municipalities' residents only. DEP also lists Waste Management curbside electronics/HHW for Lake City, Lawrence Park, Millcreek, Union City and Corry, but the county page names only five towns, so ask your hauler.",
+   "source": "pa_erie_recycling"
+  }
+ ],
+ "contact": {
+  "name": "Erie County Recycling Program (Planning and Community Development)",
+  "phone": "814-451-7326",
+  "url": "https://eriecountypa.gov/departments/planning-and-community-development/programs/recycling/"
+ },
+ "directory": {
+  "title": "County Recycling Coordinators (look up your county and town recycling program)",
+  "url": "https://www.pa.gov/agencies/dep/programs-and-services/waste-programs/recycling-in-pennsylvania/public-recycling-resources/county-recycling-coordinators",
+  "agency": "PA Department of Environmental Protection"
+ },
+ "unverified": "Not found: Erie County HHW or electronics dates for 2027; hours for Pro Waste, Lincoln Recycling and the Franklin center; ZIP codes for Pro Waste and Lincoln (county page omits them); county rules for yard waste, textiles, car batteries, aerosols and paint; the DEP coordinator table for Erie County (loads by script, not read). No PA paint, thermostat or lead-acid battery pages were found on the DEP pages read.",
+ "layer_only": true
+}

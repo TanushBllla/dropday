@@ -1,0 +1,461 @@
+{
+  "region": "District 8 area, Mecklenburg County, VA",
+  "town": {
+    "name": "District 8 area",
+    "county": "Mecklenburg County, VA",
+    "geoid": "5111792303",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.mecklenburgva.com/244/County-Landfill-and-Convenience-Centers, call Mecklenburg County (landfill and convenience centers) at 434-738-6191.",
+  "sources": {
+    "va_meck_cc": {
+      "title": "County Landfill and Convenience Centers - Mecklenburg County, VA",
+      "url": "https://www.mecklenburgva.com/244/County-Landfill-and-Convenience-Centers",
+      "last_checked": "2026-12-15"
+    },
+    "va_meck_regional": {
+      "title": "Regional Landfill - Mecklenburg County, VA (Southside Regional Public Service Authority, Butchers Creek)",
+      "url": "https://www.mecklenburgva.com/245/Regional-Landfill",
+      "last_checked": "2026-12-15"
+    },
+    "va_meck_recycling": {
+      "title": "Recycling - Mecklenburg County, VA",
+      "url": "https://www.mecklenburgva.com/390/Recycling",
+      "last_checked": "2026-12-15"
+    },
+    "va_deq_blocked": {
+      "title": "Virginia DEQ recycling guidance by material - blocked (HTTP 403), not read",
+      "url": "https://www.deq.virginia.gov/land-waste/waste-management/recycling/statewide-recycling-programs/recycling-guidance-by-material",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "state pages blocked",
+      "detail": "Virginia DEQ refused our request (HTTP 403), so state policies on electronics, paint, batteries and mercury were not read.",
+      "source": "va_deq_blocked"
+    },
+    {
+      "topic": "limited accepted items",
+      "detail": "The county pages list only household waste, aluminum cans, newspaper, cardboard, appliances, furniture, metal, brush and similar bulky items. No electronics, paint, battery, oil or chemical program is listed.",
+      "source": "va_meck_cc"
+    },
+    {
+      "topic": "residents only",
+      "detail": "Convenience centers are for county residents only. Violations of disposing at the wrong site are prosecuted under county code. Report to 434-738-6191.",
+      "source": "va_meck_cc"
+    },
+    {
+      "topic": "holiday closures",
+      "detail": "The county convenience center page lists no holiday closures. The county site's calendar shows county offices closed Dec 24 and Dec 25, 2026, but that is not stated for the convenience centers; call first.",
+      "source": "va_meck_cc"
+    },
+    {
+      "topic": "no 2027 event dates",
+      "detail": "No household hazardous waste or electronics event dates were posted.",
+      "source": "va_meck_cc"
+    },
+    {
+      "topic": "Trading Post days",
+      "detail": "The Trading Post Convenience Center is closed Tuesdays and Thursdays.",
+      "source": "va_meck_cc"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Mecklenburg County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "va_meck_cc"
+    }
+  ],
+  "facilities": {
+    "va_meck_bracey": {
+      "name": "Bracey Convenience Center",
+      "address": "7724 Hwy 903, Bracey, VA 23919",
+      "where": "County convenience center (staffed)",
+      "regular_hours": {
+        "Mon": [
+          [
+            "06:30",
+            "19:00"
+          ]
+        ],
+        "Tue": [
+          [
+            "06:30",
+            "19:00"
+          ]
+        ],
+        "Wed": [
+          [
+            "06:30",
+            "19:00"
+          ]
+        ],
+        "Thu": [
+          [
+            "06:30",
+            "19:00"
+          ]
+        ],
+        "Fri": [
+          [
+            "06:30",
+            "19:00"
+          ]
+        ],
+        "Sat": [
+          [
+            "06:30",
+            "19:00"
+          ]
+        ],
+        "Sun": [
+          [
+            "13:00",
+            "18:00"
+          ]
+        ]
+      },
+      "phone": "434-738-6191",
+      "sources": [
+        "va_meck_cc"
+      ],
+      "schedule_notes": [
+        "The county says hours are Monday to Saturday 6:30 a.m. to 8:00 p.m. (7:00 p.m. in winter) and Sunday 1:00 p.m. to 6:00 p.m. OneTrip uses 7:00 p.m. so the plan is safe all year. The page does not say which dates count as winter.",
+        "No holiday closure dates are posted on the county page."
+      ],
+      "closures": [],
+      "closures_checked": false,
+      "eligibility_known": true,
+      "eligibility": [
+        "Convenience centers are for Mecklenburg County residents only."
+      ],
+      "prep": [
+        "No liquids are allowed at any county site.",
+        "Household garbage goes only in the green boxes. Convenience centers have separate containers for household waste, aluminum cans, newspaper, cardboard, appliances, furniture, metal and brush. An attendant will direct you."
+      ]
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "The county pages do not list computers, laptops or TVs, and the county says convenience centers collect only household waste, cans, paper, cardboard, appliances, furniture, metal and brush. Virginia DEQ's e-waste page could not be read. Call 434-738-6191 before throwing electronics away. Call Mecklenburg County (landfill and convenience centers) at 434-738-6191.",
+        "sources": [
+          "va_meck_cc",
+          "va_deq_blocked"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "The county pages do not list computers, laptops or TVs, and the county says convenience centers collect only household waste, cans, paper, cardboard, appliances, furniture, metal and brush. Virginia DEQ's e-waste page could not be read. Call 434-738-6191 before throwing electronics away. Call Mecklenburg County (landfill and convenience centers) at 434-738-6191.",
+        "sources": [
+          "va_meck_cc",
+          "va_deq_blocked"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The county pages do not list this item. Call Mecklenburg County at 434-738-6191. The county recycling page does not mention bags. Call Mecklenburg County (landfill and convenience centers) at 434-738-6191.",
+        "sources": [
+          "va_meck_recycling"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "The county says liquids are not accepted at any of its sites and the regional landfill takes no hazardous materials. No paint drop-off is listed. Call 434-738-6191. Call Mecklenburg County (landfill and convenience centers) at 434-738-6191.",
+          "sources": [
+            "va_meck_cc",
+            "va_meck_regional"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "The county says no liquids are allowed at its sites and does not list paint. Virginia DEQ's page could not be read, so the state rule on drying latex paint is unverified. Call 434-738-6191. Call Mecklenburg County (landfill and convenience centers) at 434-738-6191.",
+          "sources": [
+            "va_meck_cc",
+            "va_deq_blocked"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. The county says liquids are not accepted at any of its sites and the regional landfill takes no hazardous materials. No paint drop-off is listed. Call 434-738-6191. The county says no liquids are allowed at its sites and does not list paint. Virginia DEQ's page could not be read, so the state rule on drying latex paint is unverified. Call 434-738-6191. Call Mecklenburg County (landfill and convenience centers) at 434-738-6191.",
+          "sources": [
+            "va_meck_cc",
+            "va_meck_regional",
+            "va_deq_blocked"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "The county pages do not list this item. Call Mecklenburg County at 434-738-6191. Call Mecklenburg County (landfill and convenience centers) at 434-738-6191.",
+          "sources": [
+            "va_meck_cc"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "The county pages do not list this item. Call Mecklenburg County at 434-738-6191. Call Mecklenburg County (landfill and convenience centers) at 434-738-6191.",
+          "sources": [
+            "va_meck_cc"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "The county pages do not list car batteries. Metals go in the metal container, but batteries are not named. Call 434-738-6191. Call Mecklenburg County (landfill and convenience centers) at 434-738-6191.",
+          "sources": [
+            "va_meck_cc"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. The county pages do not list this item. Call Mecklenburg County at 434-738-6191. The county pages do not list car batteries. Metals go in the metal container, but batteries are not named. Call 434-738-6191. Call Mecklenburg County (landfill and convenience centers) at 434-738-6191.",
+          "sources": [
+            "va_meck_cc"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "The county says no liquids are accepted at any of its sites. Used oil is not listed. Call 434-738-6191. Call Mecklenburg County (landfill and convenience centers) at 434-738-6191.",
+        "sources": [
+          "va_meck_cc"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "The regional landfill takes no hazardous materials and the county lists no household hazardous waste day. Call 434-738-6191. Call Mecklenburg County (landfill and convenience centers) at 434-738-6191.",
+        "sources": [
+          "va_meck_cc",
+          "va_meck_regional"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The county pages do not list this item. Call Mecklenburg County at 434-738-6191. Call Mecklenburg County (landfill and convenience centers) at 434-738-6191.",
+        "sources": [
+          "va_meck_cc"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "facility",
+        "facility": "va_meck_bracey",
+        "why": "The county takes brush at its convenience centers (and at the regional landfill, where brush, stumps and yard debris cost $10 per ton). Other county sites that take the same items: Jonbil, Wayside, Pen Road and The Trading Post (closed Tuesdays and Thursdays).",
+        "sources": [
+          "va_meck_cc",
+          "va_meck_regional"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "va_meck_cc",
+          "va_meck_recycling"
+        ],
+        "why": "OneTrip couldn't confirm District 8 area's curbside pickup for paper and cardboard. Call Mecklenburg County (landfill and convenience centers) at 434-738-6191."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The county pages do not list this item. Call Mecklenburg County at 434-738-6191. Call Mecklenburg County (landfill and convenience centers) at 434-738-6191.",
+          "sources": [
+            "va_meck_cc"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "The county pages do not list this item. Call Mecklenburg County at 434-738-6191. Hazardous materials are not accepted at the regional landfill. Call Mecklenburg County (landfill and convenience centers) at 434-738-6191.",
+          "sources": [
+            "va_meck_cc",
+            "va_meck_regional"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "The county pages do not list this item. Call Mecklenburg County at 434-738-6191. Hazardous materials are not accepted at the regional landfill. Call Mecklenburg County (landfill and convenience centers) at 434-738-6191.",
+          "sources": [
+            "va_meck_cc",
+            "va_meck_regional"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. The county pages do not list this item. Call Mecklenburg County at 434-738-6191. Hazardous materials are not accepted at the regional landfill. Call Mecklenburg County (landfill and convenience centers) at 434-738-6191.",
+          "sources": [
+            "va_meck_cc",
+            "va_meck_regional"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find District 8 area's policy for bottles and cans, so it won't guess. Call Mecklenburg County (landfill and convenience centers) at 434-738-6191.",
+        "sources": [
+          "va_deq_blocked"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 8 area's policy for fluorescent tubes, so it won't guess. Call Mecklenburg County (landfill and convenience centers) at 434-738-6191.",
+          "sources": [
+            "va_deq_blocked"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 8 area's policy for CFLs, so it won't guess. Call Mecklenburg County (landfill and convenience centers) at 434-738-6191.",
+          "sources": [
+            "va_deq_blocked"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 8 area's policy for LED and older-style bulbs, so it won't guess. Call Mecklenburg County (landfill and convenience centers) at 434-738-6191.",
+          "sources": [
+            "va_deq_blocked"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Mecklenburg County (landfill and convenience centers) at 434-738-6191.",
+          "sources": [
+            "va_deq_blocked"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find District 8 area's policy for car tires, so it won't guess. Call Mecklenburg County (landfill and convenience centers) at 434-738-6191.",
+        "sources": [
+          "va_deq_blocked"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 8 area's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Mecklenburg County (landfill and convenience centers) at 434-738-6191.",
+          "sources": [
+            "va_deq_blocked"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 8 area's policy for large appliances, so it won't guess. Call Mecklenburg County (landfill and convenience centers) at 434-738-6191.",
+          "sources": [
+            "va_deq_blocked"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 8 area's policy for scrap metal, so it won't guess. Call Mecklenburg County (landfill and convenience centers) at 434-738-6191.",
+          "sources": [
+            "va_deq_blocked"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Mecklenburg County (landfill and convenience centers) at 434-738-6191.",
+          "sources": [
+            "va_deq_blocked"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 8 area's policy for propane tanks, so it won't guess. Call Mecklenburg County (landfill and convenience centers) at 434-738-6191.",
+          "sources": [
+            "va_deq_blocked"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where District 8 area sends these, so it won't guess. Never put one in the trash or recycling. Call Mecklenburg County (landfill and convenience centers) at 434-738-6191.",
+          "sources": [
+            "va_meck_cc"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Mecklenburg County (landfill and convenience centers) at 434-738-6191.",
+          "sources": [
+            "va_deq_blocked"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "va_meck_cc"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

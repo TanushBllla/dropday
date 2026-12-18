@@ -1,0 +1,266 @@
+{
+ "_about": "Hampshire County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Hampshire County",
+ "state": "WV",
+ "sources": {
+  "wv_hc_recycling": {
+   "title": "H. C. Recycling Center (Hampshire County Commission)",
+   "url": "http://hampshirewv.com/recycling.html",
+   "date": "undated web page (server shows last modified 2025-12-29)"
+  },
+  "wv_dep_recycling_dir": {
+   "title": "WV Materials Recycling Directory (WV DEP), Hampshire County entries",
+   "url": "https://dep.wv.gov/environmental-advocate/reap/recycling/Documents/WV%20Recycling%20Directory.pdf",
+   "date": "Revised 2023"
+  },
+  "wv_dep_recycling_page": {
+   "title": "Recycling and Waste Reduction (WV DEP REAP)",
+   "url": "https://dep.wv.gov/environmental-advocate/reap/recycling",
+   "date": "undated web page"
+  },
+  "wv_swmb_plan": {
+   "title": "West Virginia Solid Waste Management Plan (WV Solid Waste Management Board)",
+   "url": "https://swmb.wv.gov/media/70/download",
+   "date": "undated PDF, uses CY2023 data"
+  },
+  "wv_swmb_transfer": {
+   "title": "WV Operational Transfer Stations list (Solid Waste Management Board)",
+   "url": "https://swmb.wv.gov/media/49/download",
+   "date": "undated PDF (file modified 2026-03-04)"
+  },
+  "wv_dep_tires": {
+   "title": "Scheduled Tire Collection Events (WV DEP REAP)",
+   "url": "https://dep.wv.gov/environmental-advocate/reap/tires/Pages/TireCollectionEvents.aspx",
+   "date": "undated web page, lists 2026 events"
+  },
+  "wv_dep_ced_news": {
+   "title": "Covered Electronic Devices Again Being Accepted at West Virginia Landfills (WV DEP)",
+   "url": "https://dep.wv.gov/news/Pages/Covered-Electronic-Devices-Again-Being-Accepted-at-West-Virginia-Landfills.aspx",
+   "date": "undated news release (about the July 1, 2016 change)"
+  },
+  "wv_swmb_home": {
+   "title": "WV Solid Waste Management Board",
+   "url": "https://swmb.wv.gov/",
+   "date": "2026 (page footer)"
+  }
+ },
+ "facilities": {
+  "hampshire_county_recycling_center": {
+   "name": "Hampshire County Recycling Center",
+   "address": "Kerr Drive, Augusta, WV 26704",
+   "where": "Off Route 50 between Shanks and Augusta. Turn onto Dolan Drive (the road to the Regional Jail), then right onto Kerr Drive.",
+   "phone": "304-822-5112",
+   "sources": [
+    "wv_hc_recycling",
+    "wv_dep_recycling_dir"
+   ],
+   "regular_hours": {
+    "Wed": [
+     [
+      "08:00",
+      "12:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:00",
+      "12:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Open Wednesday and Saturday, 8:00 am to noon, except major holidays.",
+    "From May to September the center is also open Thursday 4:00 pm to 7:00 pm.",
+    "Operated by the Hampshire County Commission. The phone is the Commission office (2023 state directory)."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": false,
+   "eligibility": [],
+   "prep": [
+    "Materials must be clean and dry.",
+    "Flatten cardboard.",
+    "Remove plastic or metal labels and rings from glass."
+   ]
+  },
+  "romney_transfer_station": {
+   "name": "Region VIII Romney (Northern) Transfer Station",
+   "address": "348 Landfill Rd, Romney, WV 26757",
+   "where": "North of Romney, on Landfill Road.",
+   "phone": "304-257-2644",
+   "sources": [
+    "wv_swmb_transfer",
+    "wv_dep_tires"
+   ],
+   "regular_hours": {},
+   "schedule_notes": [
+    "The state tire page lists 8:00 am to 4:00 pm Monday to Friday and 8:00 am to noon Saturday for ongoing tire drop-off only. No official page says what else this station takes from households, so no items are routed here."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": false,
+   "eligibility": [],
+   "prep": []
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "verify",
+   "facility": null,
+   "why": "West Virginia lets landfills take TVs and computer monitors again, unless a county or regional solid waste authority finds a cost-effective recycling option. Hampshire County's choice is not posted, so call Region VIII Solid Waste Authority at 304-257-2644. The state also points to Staples or Best Buy and to free maker take-back programs.",
+   "sources": [
+    "wv_dep_ced_news",
+    "wv_swmb_plan",
+    "wv_dep_recycling_page"
+   ]
+  },
+  "plastic_bags": {
+   "route": "facility",
+   "facility": "hampshire_county_recycling_center",
+   "why": "The county recycling center page says film plastic (#2 and #4), such as grocery and bread bags, is collected there and sent to Trex. The state DEP also says to use your local grocery or department store; the 2023 state directory listed bins at Food Lion in Romney.",
+   "sources": [
+    "wv_hc_recycling",
+    "wv_dep_recycling_page",
+    "wv_dep_recycling_dir"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "No official Hampshire County or state page lists a clothing or textile drop-off.",
+   "sources": []
+  },
+  "yard_waste": {
+   "route": "verify",
+   "facility": null,
+   "why": "West Virginia has banned yard waste from landfills since January 1, 1997. No Hampshire County yard waste drop-off is listed. Call Region VIII Solid Waste Authority at 304-257-2644.",
+   "sources": [
+    "wv_swmb_plan"
+   ]
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "No Hampshire County or state page lists a place that takes oil-based paint. The state calls paint a household hazardous waste. Call Region VIII Solid Waste Authority at 304-257-2644.",
+   "sources": [
+    "wv_swmb_plan"
+   ]
+  },
+  "paint_latex": {
+   "route": "verify",
+   "facility": null,
+   "why": "No Hampshire County or state page says how to handle latex paint, and West Virginia has no paint stewardship site list. Call Region VIII Solid Waste Authority at 304-257-2644.",
+   "sources": [
+    "wv_swmb_plan"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "verify",
+   "facility": null,
+   "why": "No official Hampshire County or state page says whether alkaline batteries may go in the trash or where to take them.",
+   "sources": []
+  },
+  "battery_rechargeable": {
+   "route": "verify",
+   "facility": null,
+   "why": "No Hampshire County drop-off is listed. The state DEP has a recycling locator map where you can search for batteries by zip code.",
+   "sources": [
+    "wv_dep_recycling_page"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "verify",
+   "facility": null,
+   "why": "West Virginia has banned lead-acid batteries from landfills since June 1, 1994. The state plan says most are collected at local auto repair garages. No Hampshire County drop-off is listed.",
+   "sources": [
+    "wv_swmb_plan"
+   ]
+  },
+  "motor_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "The state DEP says to take used motor oil to local auto shops or parts stores. No Hampshire County site is listed, so call ahead.",
+   "sources": [
+    "wv_dep_recycling_page"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "The state plan says household hazardous waste, such as pesticides, bleach, gasoline and paint thinner, is not allowed in West Virginia landfills. No Hampshire County drop-off or collection day is listed, so call Region VIII Solid Waste Authority at 304-257-2644 or the Hampshire County Commission at 304-822-5112.",
+   "sources": [
+    "wv_swmb_plan",
+    "wv_dep_recycling_dir"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "No official Hampshire County or state page says how to handle empty aerosol cans.",
+   "sources": []
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "No Hampshire County site is listed for spray paint cans that are not empty. The state calls paint a household hazardous waste. Call Region VIII Solid Waste Authority at 304-257-2644.",
+   "sources": [
+    "wv_swmb_plan"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "No Hampshire County site is listed for aerosol cans that are not empty. Call Region VIII Solid Waste Authority at 304-257-2644.",
+   "sources": [
+    "wv_swmb_plan"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "facility",
+   "facility": "hampshire_county_recycling_center",
+   "why": "The county recycling center takes flattened corrugated cardboard and mixed paper (newspaper, magazines, junk mail, office paper), clean and dry. Flattened cardboard also goes in dumpsters at the old Capon Bridge Middle School, Hometown Solutions in Augusta, and T&S Market in Springfield. The state page lists no curbside rule.",
+   "sources": [
+    "wv_hc_recycling"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "Recycling center hours",
+   "detail": "The county center is open Wed and Sat 8 am to noon all year. Thursday 4 to 7 pm is May to September only. Closed on major holidays; dates are not listed.",
+   "source": "wv_hc_recycling"
+  },
+  {
+   "topic": "No 2027 event dates",
+   "detail": "No one-day collection events for Hampshire County were found for 2027.",
+   "source": "wv_dep_recycling_page"
+  },
+  {
+   "topic": "Eligibility not stated",
+   "detail": "The recycling center page does not say whether it is limited to county residents. The Commission runs it.",
+   "source": "wv_hc_recycling"
+  },
+  {
+   "topic": "Old directory",
+   "detail": "The state recycling directory is from 2023. Call ahead before driving.",
+   "source": "wv_dep_recycling_dir"
+  },
+  {
+   "topic": "Hazardous waste",
+   "detail": "No county hazardous waste or paint collection program was found. The only listed county hazardous waste program in the directory is in another county.",
+   "source": "wv_swmb_plan"
+  }
+ ],
+ "contact": {
+  "name": "Region VIII Solid Waste Authority (Romney Transfer Station)",
+  "phone": "304-257-2644",
+  "url": "https://swmb.wv.gov/"
+ },
+ "directory": {
+  "title": "WV Materials Recycling Directory and recycling locator map",
+  "url": "https://dep.wv.gov/environmental-advocate/reap/recycling",
+  "agency": "WV Department of Environmental Protection (REAP)"
+ },
+ "unverified": "The Region VIII Solid Waste Authority's own website could not be found, so what the Romney Transfer Station accepts from households (electronics, hazardous waste, oil, paint, batteries) is unknown. The county page does not state residency limits or holiday closure dates. Hampshire County's choice under the electronics landfill rule was not found. No PaintCare or statewide hazardous waste program was found for West Virginia.",
+ "layer_only": true
+}

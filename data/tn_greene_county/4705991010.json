@@ -1,0 +1,385 @@
+{
+  "region": "District 6 area, Greene County, TN",
+  "town": {
+    "name": "District 6 area",
+    "county": "Greene County, TN",
+    "geoid": "4705991010",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.greenecountytngov.com/solid-waste/, call Greene County Solid Waste at (423) 798-1794.",
+  "sources": {
+    "tn_greene_sw": {
+      "title": "Greene County, TN - Solid Waste (convenience centers)",
+      "url": "https://www.greenecountytngov.com/solid-waste/",
+      "last_checked": "2026-12-15"
+    },
+    "tn_tdec_hhw": {
+      "title": "TDEC Household Hazardous Waste Program (mobile collections)",
+      "url": "https://www.tn.gov/environment/program-areas/solid-waste/materials-management/hhw-program.html",
+      "last_checked": "2026-12-15"
+    },
+    "tn_tdec_hhw_greene2025": {
+      "title": "HHW Mobile Collection in Greene, Henry, Overton Counties Saturday September 6",
+      "url": "https://www.tn.gov/environment/news/2025/9/1/hhw-mobile-collection-greene-henry-overton-counties.html",
+      "last_checked": "2026-12-15"
+    },
+    "tn_tdec_hhw_sched": {
+      "title": "TDEC HHW event schedule",
+      "url": "https://www.tn.gov/environment/program-areas/solid-waste/materials-management/hhw-program/hhw-event-schedule.html",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "Old county page",
+      "detail": "The county convenience center page was posted in 2017. Hours and item lists may have changed, so OneTrip does not plan trips to the centers. Call (423) 798-1794 (795 Hal Henard Rd, Suite 2, Greeneville, TN 37743; Mon-Fri 6:00am-2:30pm).",
+      "source": "tn_greene_sw"
+    },
+    {
+      "topic": "No hazardous waste event dates",
+      "detail": "Greene County's last TDEC mobile event was Sept 6, 2025. The 2026 and 2027 schedules could not be read (schedule page blocked). The spring schedule is posted by February. Any Tennessee resident may attend any event.",
+      "source": "tn_tdec_hhw"
+    },
+    {
+      "topic": "Not accepted",
+      "detail": "The convenience centers do not take brush, tree limbs, lumber or construction materials. Used tires: 4 per year at the centers.",
+      "source": "tn_greene_sw"
+    },
+    {
+      "topic": "Tires and rentals",
+      "detail": "Tires at the main office are by appointment, Mon and Wed only, check or money order only.",
+      "source": "tn_greene_sw"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Greene County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "tn_greene_sw"
+    }
+  ],
+  "facilities": {},
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "The county page says the convenience centers take used computers and monitors. TVs are not listed. TDEC says electronics are not taken at its hazardous waste events and to contact your local solid waste office. The county page listing the 17 centers is from 2017 and no current hours were found, so call (423) 798-1794 for hours first. Call Greene County Solid Waste at (423) 798-1794.",
+        "sources": [
+          "tn_greene_sw",
+          "tn_tdec_hhw"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "The county page says the convenience centers take used computers and monitors. TVs are not listed. TDEC says electronics are not taken at its hazardous waste events and to contact your local solid waste office. The county page listing the 17 centers is from 2017 and no current hours were found, so call (423) 798-1794 for hours first. Call Greene County Solid Waste at (423) 798-1794.",
+        "sources": [
+          "tn_greene_sw",
+          "tn_tdec_hhw"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The county page lists plastic recycling (Debusk takes #1 and #2 only) but does not say whether bags are taken. Call the Solid Waste office at (423) 798-1794. Call Greene County Solid Waste at (423) 798-1794.",
+        "sources": [
+          "tn_greene_sw"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "TDEC says oil-based paint is not taken at its mobile events. It says to use it up, give it away, or take it to the county paint collection site if there is one. The county page lists none. Call (423) 798-1794. Call Greene County Solid Waste at (423) 798-1794.",
+          "sources": [
+            "tn_greene_sw",
+            "tn_tdec_hhw"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "home",
+          "why": "No trip needed: TDEC says latex paint should be used up, given away, or dried out and put in your regular garbage. Kitty litter, sawdust or shredded paper helps it dry.",
+          "sources": [
+            "tn_tdec_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. TDEC says oil-based paint is not taken at its mobile events. It says to use it up, give it away, or take it to the county paint collection site if there is one. The county page lists none. Call (423) 798-1794. No trip needed: TDEC says latex paint should be used up, given away, or dried out and put in your regular garbage. Kitty litter, sawdust or shredded paper helps it dry. Call Greene County Solid Waste at (423) 798-1794.",
+          "sources": [
+            "tn_greene_sw",
+            "tn_tdec_hhw"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "home",
+          "why": "No trip needed: TDEC says alkaline batteries sold after May 13, 1996 have no mercury and may go in the regular trash.",
+          "sources": [
+            "tn_tdec_hhw"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "TDEC says rechargeable batteries and cell phones can be recycled, and points to the Call2Recycle drop-off locator. TDEC's 2025 Greene event notice listed lithium and button batteries as accepted. The county page only says 'batteries'. Call (423) 798-1794. Call Greene County Solid Waste at (423) 798-1794.",
+          "sources": [
+            "tn_greene_sw",
+            "tn_tdec_hhw",
+            "tn_tdec_hhw_greene2025"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "TDEC says car batteries can be recycled through your county solid waste department or at auto parts stores. The county page only says 'batteries'. Call (423) 798-1794 before you go. Call Greene County Solid Waste at (423) 798-1794.",
+          "sources": [
+            "tn_greene_sw",
+            "tn_tdec_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. No trip needed: TDEC says alkaline batteries sold after May 13, 1996 have no mercury and may go in the regular trash. TDEC says rechargeable batteries and cell phones can be recycled, and points to the Call2Recycle drop-off locator. TDEC's 2025 Greene event notice listed lithium and button batteries as accepted. The county page only says 'batteries'. Call (423) 798-1794. TDEC says car batteries can be recycled through your county solid waste department or at auto parts stores. The county page only says 'batteries'. Call (423) 798-1794 before you go. Call Greene County Solid Waste at (423) 798-1794.",
+          "sources": [
+            "tn_tdec_hhw",
+            "tn_greene_sw",
+            "tn_tdec_hhw_greene2025"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "The county page lists used motor oil at the centers, but it says Debusk does not list it. TDEC says used oil is recycled locally. The county page listing the 17 centers is from 2017 and no current hours were found, so call (423) 798-1794 for hours first. Call Greene County Solid Waste at (423) 798-1794.",
+        "sources": [
+          "tn_greene_sw",
+          "tn_tdec_hhw"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "TDEC runs free mobile hazardous waste events for any Tennessee household, with no appointment. Greene County's last one was Sept 6, 2025 at the Greene County Fairgrounds, Greeneville. The 2026 and 2027 schedules could not be read. Call (423) 798-1794 or check the TDEC schedule. TDEC says ordinary household cleaners can be used up or washed down the drain (go slowly if you have a septic tank). Call Greene County Solid Waste at (423) 798-1794.",
+        "sources": [
+          "tn_tdec_hhw",
+          "tn_tdec_hhw_greene2025",
+          "tn_tdec_hhw_sched"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The county page says clothing, shoes, linens and curtains go in textile bins at all centers except Romeo. Donations go to America's Thrift Stores for Make-A-Wish East Tennessee. The county page listing the 17 centers is from 2017 and no current hours were found, so call (423) 798-1794 for hours first. Call Greene County Solid Waste at (423) 798-1794.",
+        "sources": [
+          "tn_greene_sw"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "The county page says the convenience centers do not accept brush, tree limbs or lumber. Call (423) 798-1794 to ask where yard waste can go. Call Greene County Solid Waste at (423) 798-1794.",
+        "sources": [
+          "tn_greene_sw"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "tn_greene_sw"
+        ],
+        "why": "OneTrip couldn't confirm District 6 area's curbside pickup for paper and cardboard. Call Greene County Solid Waste at (423) 798-1794."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "home",
+          "why": "No trip needed: TDEC says empty containers of any kind are not taken at its hazardous waste events and should go in the normal trash.",
+          "sources": [
+            "tn_tdec_hhw"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "TDEC's mobile events accept aerosols that still have contents. No event date is posted that we could read. Call (423) 798-1794 or check the TDEC schedule. Call Greene County Solid Waste at (423) 798-1794.",
+          "sources": [
+            "tn_tdec_hhw",
+            "tn_tdec_hhw_sched"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "TDEC's mobile events accept aerosols and compressed gas that still have contents. No event date is posted that we could read. Call (423) 798-1794 or check the TDEC schedule. Call Greene County Solid Waste at (423) 798-1794.",
+          "sources": [
+            "tn_tdec_hhw",
+            "tn_tdec_hhw_sched"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. TDEC's mobile events accept aerosols that still have contents. No event date is posted that we could read. Call (423) 798-1794 or check the TDEC schedule. TDEC's mobile events accept aerosols and compressed gas that still have contents. No event date is posted that we could read. Call (423) 798-1794 or check the TDEC schedule. Call Greene County Solid Waste at (423) 798-1794.",
+          "sources": [
+            "tn_tdec_hhw",
+            "tn_tdec_hhw_sched"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find District 6 area's policy for bottles and cans, so it won't guess. Call Greene County Solid Waste at (423) 798-1794.",
+        "sources": [
+          "tn_tdec_hhw"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 6 area's policy for fluorescent tubes, so it won't guess. Call Greene County Solid Waste at (423) 798-1794.",
+          "sources": [
+            "tn_tdec_hhw"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 6 area's policy for CFLs, so it won't guess. Call Greene County Solid Waste at (423) 798-1794.",
+          "sources": [
+            "tn_tdec_hhw"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 6 area's policy for LED and older-style bulbs, so it won't guess. Call Greene County Solid Waste at (423) 798-1794.",
+          "sources": [
+            "tn_tdec_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Greene County Solid Waste at (423) 798-1794.",
+          "sources": [
+            "tn_tdec_hhw"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find District 6 area's policy for car tires, so it won't guess. Call Greene County Solid Waste at (423) 798-1794.",
+        "sources": [
+          "tn_tdec_hhw"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 6 area's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Greene County Solid Waste at (423) 798-1794.",
+          "sources": [
+            "tn_tdec_hhw"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 6 area's policy for large appliances, so it won't guess. Call Greene County Solid Waste at (423) 798-1794.",
+          "sources": [
+            "tn_tdec_hhw"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 6 area's policy for scrap metal, so it won't guess. Call Greene County Solid Waste at (423) 798-1794.",
+          "sources": [
+            "tn_tdec_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Greene County Solid Waste at (423) 798-1794.",
+          "sources": [
+            "tn_tdec_hhw"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 6 area's policy for propane tanks, so it won't guess. Call Greene County Solid Waste at (423) 798-1794.",
+          "sources": [
+            "tn_tdec_hhw"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where District 6 area sends these, so it won't guess. Never put one in the trash or recycling. Call Greene County Solid Waste at (423) 798-1794.",
+          "sources": [
+            "tn_greene_sw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Greene County Solid Waste at (423) 798-1794.",
+          "sources": [
+            "tn_tdec_hhw"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "tn_greene_sw"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

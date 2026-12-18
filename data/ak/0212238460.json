@@ -1,0 +1,375 @@
+{
+  "region": "Kenai-Cook Inlet census subarea, Kenai Peninsula Borough, AK",
+  "town": {
+    "name": "Kenai-Cook Inlet census subarea",
+    "county": "Kenai Peninsula Borough, AK",
+    "geoid": "0212238460",
+    "area": true
+  },
+  "fallback_contact": "Check https://dec.alaska.gov/eh/solid-waste/contacts/, call Alaska DEC Solid Waste Program (Rebecca Colvin) at 907-269-7802.",
+  "sources": {
+    "ak_dec_swm": {
+      "title": "Alaska DEC Solid Waste Program",
+      "url": "https://dec.alaska.gov/eh/solid-waste/",
+      "last_checked": "2026-12-15"
+    },
+    "ak_dec_dispose": {
+      "title": "Alaska DEC: How Do I Dispose Of...?",
+      "url": "https://dec.alaska.gov/eh/solid-waste/how-do-i-dispose-of/",
+      "last_checked": "2026-12-15"
+    },
+    "ak_dec_contacts": {
+      "title": "Alaska DEC Solid Waste contacts",
+      "url": "https://dec.alaska.gov/eh/solid-waste/contacts/",
+      "last_checked": "2026-12-15"
+    },
+    "ak_paintcare_states": {
+      "title": "PaintCare program states (Alaska not listed)",
+      "url": "https://www.paintcare.org/paintcare-states/",
+      "last_checked": "2026-12-15"
+    },
+    "ak_call2recycle": {
+      "title": "Call2Recycle drop-off locator",
+      "url": "https://www.call2recycle.org/locator/",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "Blocked pages",
+      "detail": "Most deep DEC pages (recycling, e-waste, batteries, hazardous waste, plastic bag bans, reduce-reuse-recycle) and the Call2Recycle locator returned 403 to automated fetches, so they were not read. Marked blocked.",
+      "source": "ak_dec_swm"
+    },
+    {
+      "topic": "No PaintCare in Alaska",
+      "detail": "Alaska is not on PaintCare's list of program states as fetched 2026-12-16.",
+      "source": "ak_paintcare_states"
+    },
+    {
+      "topic": "No statewide facility",
+      "detail": "No statewide drop-off site open to every Alaska resident was found on official state pages, so no facilities are listed.",
+      "source": "ak_dec_swm"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Alaska's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "ak_dec_swm"
+    }
+  ],
+  "facilities": {},
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "The state pages we could read do not list a statewide e-waste drop-off. Ask your borough, city or local landfill, or call DEC Solid Waste at 907-269-7802. Call Alaska DEC Solid Waste Program (Rebecca Colvin) at 907-269-7802.",
+        "sources": [
+          "ak_dec_dispose"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "The state pages we could read do not list a statewide e-waste drop-off. Ask your borough, city or local landfill, or call DEC Solid Waste at 907-269-7802. Call Alaska DEC Solid Waste Program (Rebecca Colvin) at 907-269-7802.",
+        "sources": [
+          "ak_dec_dispose"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "DEC lists a Plastic Bag Bans page on its solid waste site, but it blocked our fetch, so we cannot say what it requires. Check https://dec.alaska.gov/eh/solid-waste/ (Reduce, Reuse, Recycle) and your local policies. Call Alaska DEC Solid Waste Program (Rebecca Colvin) at 907-269-7802.",
+        "sources": [
+          "ak_dec_swm"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "PaintCare's official state list does not include Alaska, so no statewide paint take-back site list exists there. DEC lists lead-based paint guidance for homes at https://dec.alaska.gov/eh/solid-waste/how-do-i-dispose-of/residential-lead-based-paint/. Ask your local landfill or borough. Call Alaska DEC Solid Waste Program (Rebecca Colvin) at 907-269-7802.",
+          "sources": [
+            "ak_paintcare_states",
+            "ak_dec_dispose"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "PaintCare's official state list does not include Alaska, so no statewide paint take-back site list exists there. The DEC pages we could read do not say latex paint may go in the trash. Ask your local landfill or borough. Call Alaska DEC Solid Waste Program (Rebecca Colvin) at 907-269-7802.",
+          "sources": [
+            "ak_paintcare_states",
+            "ak_dec_dispose"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. PaintCare's official state list does not include Alaska, so no statewide paint take-back site list exists there. DEC lists lead-based paint guidance for homes at https://dec.alaska.gov/eh/solid-waste/how-do-i-dispose-of/residential-lead-based-paint/. Ask your local landfill or borough. PaintCare's official state list does not include Alaska, so no statewide paint take-back site list exists there. The DEC pages we could read do not say latex paint may go in the trash. Ask your local landfill or borough. Call Alaska DEC Solid Waste Program (Rebecca Colvin) at 907-269-7802.",
+          "sources": [
+            "ak_paintcare_states",
+            "ak_dec_dispose"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "The state pages we could read do not say alkaline batteries may go in the trash. Ask your borough, city or local landfill, or call DEC Solid Waste at 907-269-7802. Call Alaska DEC Solid Waste Program (Rebecca Colvin) at 907-269-7802.",
+          "sources": [
+            "ak_dec_dispose"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "No statewide battery program is listed on the DEC pages we could read. Call2Recycle runs a store drop-off locator at https://www.call2recycle.org/locator/, but it blocked our fetch, so we could not confirm Alaska sites. Check it by ZIP code or ask your local landfill. Call Alaska DEC Solid Waste Program (Rebecca Colvin) at 907-269-7802.",
+          "sources": [
+            "ak_dec_dispose",
+            "ak_call2recycle"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "The state pages we could read do not give a statewide rule for car batteries. Ask your borough, city or local landfill, or call DEC Solid Waste at 907-269-7802. Call Alaska DEC Solid Waste Program (Rebecca Colvin) at 907-269-7802.",
+          "sources": [
+            "ak_dec_dispose"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. The state pages we could read do not say alkaline batteries may go in the trash. Ask your borough, city or local landfill, or call DEC Solid Waste at 907-269-7802. No statewide battery program is listed on the DEC pages we could read. Call2Recycle runs a store drop-off locator at https://www.call2recycle.org/locator/, but it blocked our fetch, so we could not confirm Alaska sites. Check it by ZIP code or ask your local landfill. The state pages we could read do not give a statewide rule for car batteries. Ask your borough, city or local landfill, or call DEC Solid Waste at 907-269-7802. Call Alaska DEC Solid Waste Program (Rebecca Colvin) at 907-269-7802.",
+          "sources": [
+            "ak_dec_dispose",
+            "ak_call2recycle"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "The state pages we could read do not list a statewide used oil collection program. Ask your borough, city or local landfill, or call DEC Solid Waste at 907-269-7802. Call Alaska DEC Solid Waste Program (Rebecca Colvin) at 907-269-7802.",
+        "sources": [
+          "ak_dec_dispose"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "DEC's disposal page points to the EPA hazardous waste basics page and gives no statewide household hazardous waste program or site list. Ask your borough, city or local landfill, or call DEC Solid Waste at 907-269-7802. Call Alaska DEC Solid Waste Program (Rebecca Colvin) at 907-269-7802.",
+        "sources": [
+          "ak_dec_dispose"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "No statewide textile program is listed on the DEC pages we could read. Ask your borough, city or local landfill, or call DEC Solid Waste at 907-269-7802. Call Alaska DEC Solid Waste Program (Rebecca Colvin) at 907-269-7802.",
+        "sources": [
+          "ak_dec_swm"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "No statewide yard waste rule is listed on the DEC pages we could read. Ask your borough, city or local landfill, or call DEC Solid Waste at 907-269-7802. Call Alaska DEC Solid Waste Program (Rebecca Colvin) at 907-269-7802.",
+        "sources": [
+          "ak_dec_swm"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "ak_dec_swm"
+        ],
+        "why": "OneTrip couldn't confirm Kenai-Cook Inlet census subarea's curbside pickup for paper and cardboard. Call Alaska DEC Solid Waste Program (Rebecca Colvin) at 907-269-7802."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The state pages we could read do not say how to handle empty aerosol cans. Ask your borough, city or local landfill, or call DEC Solid Waste at 907-269-7802. Call Alaska DEC Solid Waste Program (Rebecca Colvin) at 907-269-7802.",
+          "sources": [
+            "ak_dec_dispose"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "The state pages we could read do not cover cans that still contain spray paint. Ask your borough, city or local landfill, or call DEC Solid Waste at 907-269-7802. Call Alaska DEC Solid Waste Program (Rebecca Colvin) at 907-269-7802.",
+          "sources": [
+            "ak_dec_dispose"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "The state pages we could read do not cover cans that are not empty. Ask your borough, city or local landfill, or call DEC Solid Waste at 907-269-7802. Call Alaska DEC Solid Waste Program (Rebecca Colvin) at 907-269-7802.",
+          "sources": [
+            "ak_dec_dispose"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. The state pages we could read do not cover cans that still contain spray paint. Ask your borough, city or local landfill, or call DEC Solid Waste at 907-269-7802. The state pages we could read do not cover cans that are not empty. Ask your borough, city or local landfill, or call DEC Solid Waste at 907-269-7802. Call Alaska DEC Solid Waste Program (Rebecca Colvin) at 907-269-7802.",
+          "sources": [
+            "ak_dec_dispose"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Kenai-Cook Inlet census subarea's policy for bottles and cans, so it won't guess. Call Alaska DEC Solid Waste Program (Rebecca Colvin) at 907-269-7802.",
+        "sources": [
+          "ak_dec_swm"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Kenai-Cook Inlet census subarea's policy for fluorescent tubes, so it won't guess. Call Alaska DEC Solid Waste Program (Rebecca Colvin) at 907-269-7802.",
+          "sources": [
+            "ak_dec_swm"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Kenai-Cook Inlet census subarea's policy for CFLs, so it won't guess. Call Alaska DEC Solid Waste Program (Rebecca Colvin) at 907-269-7802.",
+          "sources": [
+            "ak_dec_swm"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Kenai-Cook Inlet census subarea's policy for LED and older-style bulbs, so it won't guess. Call Alaska DEC Solid Waste Program (Rebecca Colvin) at 907-269-7802.",
+          "sources": [
+            "ak_dec_swm"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Alaska DEC Solid Waste Program (Rebecca Colvin) at 907-269-7802.",
+          "sources": [
+            "ak_dec_swm"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Kenai-Cook Inlet census subarea's policy for car tires, so it won't guess. Call Alaska DEC Solid Waste Program (Rebecca Colvin) at 907-269-7802.",
+        "sources": [
+          "ak_dec_swm"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Kenai-Cook Inlet census subarea's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Alaska DEC Solid Waste Program (Rebecca Colvin) at 907-269-7802.",
+          "sources": [
+            "ak_dec_swm"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Kenai-Cook Inlet census subarea's policy for large appliances, so it won't guess. Call Alaska DEC Solid Waste Program (Rebecca Colvin) at 907-269-7802.",
+          "sources": [
+            "ak_dec_swm"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Kenai-Cook Inlet census subarea's policy for scrap metal, so it won't guess. Call Alaska DEC Solid Waste Program (Rebecca Colvin) at 907-269-7802.",
+          "sources": [
+            "ak_dec_swm"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Alaska DEC Solid Waste Program (Rebecca Colvin) at 907-269-7802.",
+          "sources": [
+            "ak_dec_swm"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Kenai-Cook Inlet census subarea's policy for propane tanks, so it won't guess. Call Alaska DEC Solid Waste Program (Rebecca Colvin) at 907-269-7802.",
+          "sources": [
+            "ak_dec_swm"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Kenai-Cook Inlet census subarea sends these, so it won't guess. Never put one in the trash or recycling. Call Alaska DEC Solid Waste Program (Rebecca Colvin) at 907-269-7802.",
+          "sources": [
+            "ak_dec_swm"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Alaska DEC Solid Waste Program (Rebecca Colvin) at 907-269-7802.",
+          "sources": [
+            "ak_dec_swm"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "ak_dec_swm"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

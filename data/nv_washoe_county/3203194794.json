@@ -1,0 +1,507 @@
+{
+  "region": "Sparks area, Washoe County, NV",
+  "town": {
+    "name": "Sparks area",
+    "county": "Washoe County, NV",
+    "geoid": "3203194794",
+    "area": true
+  },
+  "fallback_contact": "Check https://ndep.nv.gov/nevada-recycles, call Nevada Division of Environmental Protection, Nevada Recycles at 800-597-5865.",
+  "sources": {
+    "nv_ndep_where": {
+      "title": "NDEP: Where Can I Recycle & Take My Waste? (Washoe County section)",
+      "url": "https://ndep.nv.gov/nevada-recycles/recycle/where-can-i-recycle",
+      "last_checked": "2026-12-15"
+    },
+    "nv_ndep_what": {
+      "title": "NDEP: What Can I Recycle?",
+      "url": "https://ndep.nv.gov/nevada-recycles/recycle/what-can-i-recycle",
+      "last_checked": "2026-12-15"
+    },
+    "nv_ndep_special": {
+      "title": "NDEP: Special Waste (e-waste, household hazardous waste)",
+      "url": "https://ndep.nv.gov/nevada-recycles/recycle/special-waste",
+      "last_checked": "2026-12-15"
+    },
+    "nnph_faq": {
+      "title": "Northern Nevada Public Health FAQ: Waste Reduction, Recycling, and Disposal",
+      "url": "https://www.washoecounty.gov/health/faq/waste-reduction-recycling-and-disposal/index.php",
+      "last_checked": "2026-12-15"
+    },
+    "wm_washoe": {
+      "title": "WM (county franchise hauler) Washoe County residential page",
+      "url": "https://www.wm.com/location/nevada/northern-nevada/washoecounty/residential/index.jsp",
+      "last_checked": "2026-12-15"
+    },
+    "wm_brochure": {
+      "title": "WM Washoe County Residential Service Brochure (transfer station hours)",
+      "url": "https://cdn.sanity.io/files/mg4hutlo/production/3ea600e76ea12069459622218331e7c65c67f53c.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "graymar_hhw": {
+      "title": "GrayMar Environmental: Household Hazardous Waste Drop-off (Reno)",
+      "url": "https://graymarenv.com/hhw-dropoff-reno-nevada/",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No county-run hazardous waste site found",
+      "detail": "The pages checked show used oil, antifreeze and car batteries at WM transfer stations. They show no official county drop-off for paint, chemicals or spray cans. WM's Washoe page describes a free hazardous waste voucher for its customers, used with GrayMar, a private company.",
+      "source": "nv_ndep_where"
+    },
+    {
+      "topic": "Hours are from a hauler brochure",
+      "detail": "Transfer station hours come from a WM brochure with no printed date (file modified Oct 2024), not a county page. Call 775-329-8822 to confirm.",
+      "source": "wm_brochure"
+    },
+    {
+      "topic": "Incline Village",
+      "detail": "NDEP also lists the Incline transfer station for oil, antifreeze and car batteries. No hours were found, so it is not listed as a facility.",
+      "source": "nv_ndep_where"
+    },
+    {
+      "topic": "No 2027 event dates",
+      "detail": "No one-day hazardous waste events for 2027 were found. The Lockwood free dump day flyer could not be downloaded.",
+      "source": "wm_washoe"
+    },
+    {
+      "topic": "Holiday dates",
+      "detail": "WM names the closed holidays but not observed dates. 4 July 2027 is a Sunday, so the closed day may differ. Call to confirm.",
+      "source": "wm_brochure"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Washoe County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "nv_ndep_where"
+    }
+  ],
+  "facilities": {
+    "commercial_row_ts": {
+      "name": "Commercial Row Transfer Station",
+      "address": "1390 E. Commercial Row, Reno, NV 89512",
+      "where": "WM transfer station in Reno.",
+      "regular_hours": {
+        "Mon": [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ],
+        "Tue": [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ],
+        "Wed": [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ],
+        "Thu": [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ],
+        "Fri": [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ],
+        "Sat": [
+          [
+            "08:00",
+            "16:30"
+          ]
+        ],
+        "Sun": [
+          [
+            "08:00",
+            "16:30"
+          ]
+        ]
+      },
+      "phone": "775-329-8822",
+      "sources": [
+        "nv_ndep_where",
+        "wm_brochure"
+      ],
+      "schedule_notes": [
+        "Hours are from a WM brochure with no printed date (file modified Oct 2024). Call to confirm before you go.",
+        "The brochure lists closures for the 4th of July, Thanksgiving, Christmas and New Year's Day. It gives no observed dates, so the closure dates here are the holidays themselves.",
+        "The phone number is WM's Washoe customer service line, not a direct station line.",
+        "WM transfer stations take Visa, MasterCard, Discover or personal check. Cash is not accepted."
+      ],
+      "closures": [
+        "2026-12-25",
+        "2027-01-01",
+        "2027-07-04",
+        "2027-11-25",
+        "2027-12-25"
+      ],
+      "closures_checked": false,
+      "eligibility_known": false,
+      "eligibility": [
+        "NDEP lists used oil, used antifreeze and car battery collection here without naming any limit. Fees were not posted. Call to ask."
+      ],
+      "prep": [
+        "Bring used oil in a sealed container with nothing mixed in.",
+        "Do not mix oil with antifreeze, gasoline or other fluids.",
+        "Bring a card or personal check. WM says cash is not accepted."
+      ]
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "NDEP says to contact local stores for electronics and lists R2 or e-Stewards certified recyclers as the best choice. WM says electronic waste does not go in your trash cart. An older (2023) health office FAQ says homeowners may trash a computer as a last resort, so follow WM's rule and do not trash it. WM's page says it mails a free hazardous waste voucher to its residential customers for use with GrayMar, a private company in Reno. GrayMar's own page lists a drop-off at 13203 S. Virginia St, Reno, Monday to Friday 8am to 3pm, with a per-pound fee, and says it takes computers, monitors, printers and TVs. OneTrip cannot confirm that as an official site. Call Nevada Division of Environmental Protection, Nevada Recycles at 800-597-5865.",
+        "sources": [
+          "nv_ndep_what",
+          "nv_ndep_special",
+          "wm_washoe",
+          "graymar_hhw",
+          "nnph_faq"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "NDEP says to contact local stores for electronics and lists R2 or e-Stewards certified recyclers as the best choice. WM says electronic waste does not go in your trash cart. An older (2023) health office FAQ says homeowners may trash a computer as a last resort, so follow WM's rule and do not trash it. WM's page says it mails a free hazardous waste voucher to its residential customers for use with GrayMar, a private company in Reno. GrayMar's own page lists a drop-off at 13203 S. Virginia St, Reno, Monday to Friday 8am to 3pm, with a per-pound fee, and says it takes computers, monitors, printers and TVs. OneTrip cannot confirm that as an official site. Call Nevada Division of Environmental Protection, Nevada Recycles at 800-597-5865.",
+        "sources": [
+          "nv_ndep_what",
+          "nv_ndep_special",
+          "wm_washoe",
+          "graymar_hhw",
+          "nnph_faq"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "home",
+        "why": "No trip needed: NDEP says plastic bags do not go in the recycling cart. Take them to a grocery store or put them in the trash. WM lists plastic bags as acceptable trash.",
+        "sources": [
+          "nv_ndep_what",
+          "wm_washoe"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "No official Washoe page lists a drop-off for oil-based paint. WM says paint does not go in your trash cart and NDEP says to use a local household hazardous waste program. WM's page says it mails a free hazardous waste voucher to its residential customers for use with GrayMar, a private company in Reno. GrayMar's own page lists a drop-off at 13203 S. Virginia St, Reno, Monday to Friday 8am to 3pm, with a per-pound fee. OneTrip cannot confirm that as an official site. Call Nevada Division of Environmental Protection, Nevada Recycles at 800-597-5865.",
+          "sources": [
+            "nv_ndep_what",
+            "nv_ndep_special",
+            "wm_washoe",
+            "graymar_hhw"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "home",
+          "why": "No trip needed: washoe County's health office says to remove the lid and let latex paint dry solid. Add kitty litter if there is more than half an inch. Then put it in your household trash. NDEP's statewide page says the same: dry latex paint can go in the trash.",
+          "sources": [
+            "nnph_faq",
+            "nv_ndep_where"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. No official Washoe page lists a drop-off for oil-based paint. WM says paint does not go in your trash cart and NDEP says to use a local household hazardous waste program. WM's page says it mails a free hazardous waste voucher to its residential customers for use with GrayMar, a private company in Reno. GrayMar's own page lists a drop-off at 13203 S. Virginia St, Reno, Monday to Friday 8am to 3pm, with a per-pound fee. OneTrip cannot confirm that as an official site. No trip needed: washoe County's health office says to remove the lid and let latex paint dry solid. Add kitty litter if there is more than half an inch. Then put it in your household trash. NDEP's statewide page says the same: dry latex paint can go in the trash. Call Nevada Division of Environmental Protection, Nevada Recycles at 800-597-5865.",
+          "sources": [
+            "nv_ndep_what",
+            "nv_ndep_special",
+            "wm_washoe",
+            "graymar_hhw",
+            "nnph_faq",
+            "nv_ndep_where"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "NDEP says alkaline batteries are hard to recycle, and some Batteries Plus stores take them for a fee. NDEP's list says to contact local stores for batteries. WM's page says its free GrayMar voucher can be used for batteries, but WM's trash list does not say whether alkaline batteries may go in the cart, so ask WM at 775-329-8822. Call Nevada Division of Environmental Protection, Nevada Recycles at 800-597-5865.",
+          "sources": [
+            "nv_ndep_where",
+            "nv_ndep_what",
+            "wm_washoe"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "NDEP points to the Call2Recycle locator (https://www.call2recycle.org/locator/) for rechargeable batteries. That program has many store sites, so OneTrip cannot pick one for you. Call Nevada Division of Environmental Protection, Nevada Recycles at 800-597-5865.",
+          "sources": [
+            "nv_ndep_where"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "facility",
+          "facility": "commercial_row_ts",
+          "why": "NDEP says car battery collection is available at the Commercial Row, Stead and Incline transfer stations. Commercial Row has the longest hours. Stead (listed second) also takes them. Fees were not posted, so call 775-329-8822 first.",
+          "sources": [
+            "nv_ndep_where",
+            "wm_brochure"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. NDEP says alkaline batteries are hard to recycle, and some Batteries Plus stores take them for a fee. NDEP's list says to contact local stores for batteries. WM's page says its free GrayMar voucher can be used for batteries, but WM's trash list does not say whether alkaline batteries may go in the cart, so ask WM at 775-329-8822. NDEP points to the Call2Recycle locator (https://www.call2recycle.org/locator/) for rechargeable batteries. That program has many store sites, so OneTrip cannot pick one for you. NDEP says car battery collection is available at the Commercial Row, Stead and Incline transfer stations. Commercial Row has the longest hours. Stead (listed second) also takes them. Fees were not posted, so call 775-329-8822 first. Call Nevada Division of Environmental Protection, Nevada Recycles at 800-597-5865.",
+          "sources": [
+            "nv_ndep_where",
+            "nv_ndep_what",
+            "wm_washoe",
+            "wm_brochure"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "facility",
+        "facility": "commercial_row_ts",
+        "why": "NDEP says used oil collection is available at the Commercial Row, Stead and Incline transfer stations. Stead (listed second) also takes it. Washoe's health office says many auto parts stores also take up to 5 gallons. Fees were not posted, so call 775-329-8822 first.",
+        "sources": [
+          "nv_ndep_where",
+          "nnph_faq",
+          "wm_brochure"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "NDEP says to use a local household hazardous waste program. WM says household cleaners do not go in the trash cart. An older county page says to solidify some products and trash them, so ask before you do that. WM's page says it mails a free hazardous waste voucher to its residential customers for use with GrayMar, a private company in Reno. GrayMar's own page lists a drop-off at 13203 S. Virginia St, Reno, Monday to Friday 8am to 3pm, with a per-pound fee. OneTrip cannot confirm that as an official site. Call Nevada Division of Environmental Protection, Nevada Recycles at 800-597-5865.",
+        "sources": [
+          "nv_ndep_what",
+          "wm_washoe",
+          "nnph_faq",
+          "graymar_hhw"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "home",
+        "why": "No trip needed: NDEP says clothing should be donated or put in the landfill trash. WM lists textiles as acceptable trash and says to donate them if lightly used.",
+        "sources": [
+          "nv_ndep_what",
+          "wm_washoe"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "home",
+        "why": "No trip needed: NDEP says yard waste can be composted or put in the trash. Washoe County's health office says there is no green waste program, so compost it at home. WM's brochure also lists yard waste under what goes in the trash cart.",
+        "sources": [
+          "nv_ndep_what",
+          "nnph_faq",
+          "wm_brochure"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "wm_brochure",
+          "nv_ndep_where",
+          "nnph_faq"
+        ],
+        "why": "OneTrip couldn't confirm Sparks area's curbside pickup for paper and cardboard. Call Nevada Division of Environmental Protection, Nevada Recycles at 800-597-5865."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "No official Washoe page says what to do with empty spray cans. Ask WM at 775-329-8822 whether they go in the trash or recycling cart. Call Nevada Division of Environmental Protection, Nevada Recycles at 800-597-5865.",
+          "sources": [
+            "wm_washoe"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "No official Washoe page lists a drop-off for spray paint with product left in it. Treat it as household hazardous waste. WM's page says it mails a free hazardous waste voucher to its residential customers for use with GrayMar, a private company in Reno. GrayMar's own page lists a drop-off at 13203 S. Virginia St, Reno, Monday to Friday 8am to 3pm, with a per-pound fee. OneTrip cannot confirm that as an official site. Call Nevada Division of Environmental Protection, Nevada Recycles at 800-597-5865.",
+          "sources": [
+            "nv_ndep_special",
+            "graymar_hhw"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "No official Washoe page lists a drop-off for other spray cans with product left in them. Treat them as household hazardous waste. WM's page says it mails a free hazardous waste voucher to its residential customers for use with GrayMar, a private company in Reno. GrayMar's own page lists a drop-off at 13203 S. Virginia St, Reno, Monday to Friday 8am to 3pm, with a per-pound fee. OneTrip cannot confirm that as an official site. Call Nevada Division of Environmental Protection, Nevada Recycles at 800-597-5865.",
+          "sources": [
+            "nv_ndep_special",
+            "graymar_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. No official Washoe page lists a drop-off for spray paint with product left in it. Treat it as household hazardous waste. WM's page says it mails a free hazardous waste voucher to its residential customers for use with GrayMar, a private company in Reno. GrayMar's own page lists a drop-off at 13203 S. Virginia St, Reno, Monday to Friday 8am to 3pm, with a per-pound fee. OneTrip cannot confirm that as an official site. No official Washoe page lists a drop-off for other spray cans with product left in them. Treat them as household hazardous waste. WM's page says it mails a free hazardous waste voucher to its residential customers for use with GrayMar, a private company in Reno. GrayMar's own page lists a drop-off at 13203 S. Virginia St, Reno, Monday to Friday 8am to 3pm, with a per-pound fee. OneTrip cannot confirm that as an official site. Call Nevada Division of Environmental Protection, Nevada Recycles at 800-597-5865.",
+          "sources": [
+            "nv_ndep_special",
+            "graymar_hhw"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Sparks area's policy for bottles and cans, so it won't guess. Call Nevada Division of Environmental Protection, Nevada Recycles at 800-597-5865.",
+        "sources": [
+          "nv_ndep_where"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Sparks area's policy for fluorescent tubes, so it won't guess. Call Nevada Division of Environmental Protection, Nevada Recycles at 800-597-5865.",
+          "sources": [
+            "nv_ndep_where"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Sparks area's policy for CFLs, so it won't guess. Call Nevada Division of Environmental Protection, Nevada Recycles at 800-597-5865.",
+          "sources": [
+            "nv_ndep_where"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Sparks area's policy for LED and older-style bulbs, so it won't guess. Call Nevada Division of Environmental Protection, Nevada Recycles at 800-597-5865.",
+          "sources": [
+            "nv_ndep_where"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Nevada Division of Environmental Protection, Nevada Recycles at 800-597-5865.",
+          "sources": [
+            "nv_ndep_where"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Sparks area's policy for car tires, so it won't guess. Call Nevada Division of Environmental Protection, Nevada Recycles at 800-597-5865.",
+        "sources": [
+          "nv_ndep_where"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Sparks area's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Nevada Division of Environmental Protection, Nevada Recycles at 800-597-5865.",
+          "sources": [
+            "nv_ndep_where"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Sparks area's policy for large appliances, so it won't guess. Call Nevada Division of Environmental Protection, Nevada Recycles at 800-597-5865.",
+          "sources": [
+            "nv_ndep_where"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Sparks area's policy for scrap metal, so it won't guess. Call Nevada Division of Environmental Protection, Nevada Recycles at 800-597-5865.",
+          "sources": [
+            "nv_ndep_where"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Nevada Division of Environmental Protection, Nevada Recycles at 800-597-5865.",
+          "sources": [
+            "nv_ndep_where"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Sparks area's policy for propane tanks, so it won't guess. Call Nevada Division of Environmental Protection, Nevada Recycles at 800-597-5865.",
+          "sources": [
+            "nv_ndep_where"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Sparks area sends these, so it won't guess. Never put one in the trash or recycling. Call Nevada Division of Environmental Protection, Nevada Recycles at 800-597-5865.",
+          "sources": [
+            "nv_ndep_where"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Nevada Division of Environmental Protection, Nevada Recycles at 800-597-5865.",
+          "sources": [
+            "nv_ndep_where"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "nv_ndep_where"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

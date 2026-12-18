@@ -9,7 +9,9 @@ Run with:  python app.py
 """
 
 import html
+import json
 import os
+import re
 import time
 import tempfile
 from datetime import date, timedelta
@@ -17,11 +19,12 @@ from pathlib import Path
 from urllib.parse import quote_plus
 
 import county_plan as cp
-from before_after import ASSETS, before_after
+from before_after import ASSETS, before_after, picture
 import gradio as gr
 
 import model as ml
 import phone_link as phone
+import detect as dt
 import photo as ph
 import places as pl
 import rules as rl
@@ -40,14 +43,45 @@ if PHOTO_MODEL is not None:  # load the image network now, so the first photo is
 CHESTERFIELD, OLD_BRIDGE = "3400512670", "3402354705"  # Census town ids
 RULESETS = {geoid: rl.load(rl.DATA / name) for geoid, name in pl.STATEWIDE["verified_towns"].items()}
 RULES = RULESETS[CHESTERFIELD]  # item labels and questions are the same in every town's rules (tested)
+# Light (statewide-only) layers plan a place from its state's programs alone: the app still plans them, but counts and
+# lists only places planned from their own town's or county's official pages.
+LIGHT_DIRS = {f.parent.name for f in rl.DATA.glob("*/county.json") if json.loads(f.read_text(encoding="utf-8")).get("light")}
+LIGHT = {g for g, name in pl.STATEWIDE["verified_towns"].items() if Path(name).parent.name in LIGHT_DIRS}
+FULL = [g for g in RULESETS if g not in LIGHT]
+FULL_SET = set(FULL)
+ALL_STATES = sorted({pl.state_of(g) for g in RULESETS}, key=lambda s: (s != "NJ", pl.STATE_NAMES[s]))
 HOOK_TOWNS = [RULESETS[g]["town"]["name"] for g in (CHESTERFIELD, OLD_BRIDGE) if g in RULESETS]  # the two-county demo
+def area_of(geoid):
+    """Where a town is counted on the page: its county in New Jersey, its state elsewhere."""
+    return pl.TOWNS[geoid]["county"] if pl.state_of(geoid) == "NJ" else pl.STATE_NAMES[pl.state_of(geoid)]
+
+
 BY_COUNTY = {}  # county -> its verified towns, by name
-for _g in sorted(RULESETS, key=lambda g: RULESETS[g]["town"]["name"]):
+for _g in sorted(FULL, key=lambda g: RULESETS[g]["town"]["name"]):
     BY_COUNTY.setdefault(RULESETS[_g]["town"]["county"], []).append(_g)
 BURLINGTON = BY_COUNTY.get("Burlington County", [])
-OCEAN = BY_COUNTY.get("Ocean County", [])
-SUSSEX = BY_COUNTY.get("Sussex County", [])
-GROUPED = dict(sorted(((c, t) for c, t in BY_COUNTY.items() if len(t) > 1), key=lambda ct: -len(ct[1])))  # counties listed as a count, not by name
+BY_AREA = {}
+for _g in BY_COUNTY.values():
+    for _t in _g:
+        BY_AREA.setdefault(area_of(_t), []).append(_t)
+GROUPED = dict(sorted(((c, t) for c, t in BY_AREA.items() if len(t) > 2), key=lambda ct: -len(ct[1])))  # areas listed as a count; 1-2 towns are named
+AREA_SIZE = {}
+for _t in pl.TOWNS:
+    AREA_SIZE[area_of(_t)] = AREA_SIZE.get(area_of(_t), 0) + 1
+COVERED_STATES = sorted({pl.state_of(g) for g in FULL}, key=lambda s: (s != "NJ", pl.STATE_NAMES[s]))
+LOOKUP_STATES = sorted({row["state"] for row in pl.TOWNS.values()}, key=lambda s: (s != "NJ", pl.STATE_NAMES[s]))
+NEW_ENGLAND = {"CT", "MA", "ME", "NH", "RI", "VT"}
+
+
+def states_phrase(states):
+    """'New Jersey', 'New Jersey and Rhode Island', or 'New Jersey, Delaware and New England' once three or more
+    New England states are in."""
+    ne = [s for s in states if s in NEW_ENGLAND]
+    names = [pl.STATE_NAMES[s] for s in states if s not in NEW_ENGLAND or len(ne) < 3] + (["New England"] if len(ne) >= 3 else [])
+    return names[0] if len(names) == 1 else ", ".join(names[:-1]) + " and " + names[-1]
+
+
+WHERE = "the US" if len(LOOKUP_STATES) >= 50 else states_phrase(LOOKUP_STATES)   # where the town box finds towns
 MAX_ITEMS = 8
 ITEM_CHOICES = [(info["label"], item_id) for item_id, info in RULES["items"].items()]
 EXAMPLE = "a dead Chromebook\nthe plastic bags my groceries came in\nhalf a can of paint"
@@ -56,6 +90,11 @@ PLAN_PLACEHOLDER = '<p class="placeholder">Your trip shows up here after you pre
 
 
 # ---------- text helpers ----------
+
+def lower_first(text):
+    """'Compact fluorescent (CFL, ...)' -> 'compact fluorescent (CFL, ...)': keeps short forms like CFL and AC."""
+    return text[:1].lower() + text[1:]
+
 
 def today():
     """Today's date. One function so tests can pin it."""
@@ -128,6 +167,31 @@ def directions_link(address):
     return "https://www.google.com/maps/dir/?api=1&destination=" + quote_plus(address)
 
 
+def route_link(addresses):
+    """One Google Maps link with every stop in order. There is no starting point in it on purpose: Google Maps
+    uses the person's own location, or the page script adds the address they typed, in their browser only."""
+    *on_the_way, last = addresses
+    return directions_link(last) + "&travelmode=driving&waypoints=" + quote_plus("|".join(on_the_way))
+
+
+def one_route(plan):
+    """The addresses for one drive, or None when the stops can't share a trip (or Maps on a phone can't hold them)."""
+    stops = plan["stops"]
+    together = (plan["day_windows"] if plan["day"] else
+                plan["shared_windows"] and not any("event_dates" in s["facility"] for s in stops))
+    return [s["facility"]["address"] for s in stops] if 2 <= len(stops) <= 4 and together else None
+
+
+def route_button(plan):
+    addresses = one_route(plan)
+    if not addresses:
+        return ""
+    every = "both stops" if len(addresses) == 2 else f"all {len(addresses)} stops"
+    return (f'<div class="route-go"><a class="btn-primary" href="{html.escape(route_link(addresses))}" target="_blank" '
+            f'rel="noopener">Get directions to {every}</a><p>Google Maps opens with every stop added in order. It starts '
+            "from your address if you typed one, or from where you are.</p></div>")
+
+
 def source_links(source_ids, sources=None):
     """Official sources, folded away until the person opens them."""
     sources = sources or RULES["sources"]
@@ -144,7 +208,7 @@ def source_links(source_ids, sources=None):
 
 def describe(entry):
     name = f"“{entry['text']}” → {entry['label']}" if entry["text"] else entry["label"]
-    return esc(f"{name} ({entry['detail'].lower()})" if entry.get("detail") else name)
+    return esc(f"{name} ({lower_first(entry['detail'])})" if entry.get("detail") else name)
 
 
 # ---------- step 2: confirm matches ----------
@@ -182,7 +246,7 @@ def row_hint(text, s):
         return row_card(heading, "clarify", "What's in the can, and is it empty? Spray paint is <strong>Paint</strong>. "
                         "Bug spray, cleaners and other chemicals are <strong>Household chemicals</strong>. "
                         "For an empty can or anything else, pick <strong>Something else</strong>: OneTrip has no "
-                        "verified local rule for empty spray cans, so it will tell you who to ask.")
+                        "local policy on file for empty spray cans, so it will tell you who to ask.")
     if s["reason"] == "unsupported_close":
         item = next(c for c in s["choices"] if c != "not_supported")
         return row_card(heading, "clarify", f"OneTrip can't tell if this is <strong>{esc(label(item))}</strong> or something "
@@ -208,7 +272,7 @@ def chosen_hint(texts, i, item_id, detail):
         return row_card(heading, "unsupported", "OneTrip won't add this to your trip. It will tell you who to ask instead.")
     if rl.question(RULES, item_id) and not detail:
         return row_card(heading, "detail", f"You chose <strong>{esc(label(item_id))}</strong>. Answer the question below so OneTrip knows where this goes.")
-    chosen = label(item_id) + (f" ({detail.lower()})" if detail else "")
+    chosen = label(item_id) + (f" ({lower_first(detail)})" if detail else "")
     return row_card(heading, "ready", f"You chose <strong>{esc(chosen)}</strong>.")
 
 
@@ -270,22 +334,33 @@ def items_feedback(text):
 
 def append_row(texts, text, hint, value, choices, status):
     """Add one row after the existing ones, leaving their answers untouched."""
+    return append_rows(texts, [(text, hint, value, choices)], status)
+
+
+def append_rows(texts, rows, status):
+    """Add rows after the existing ones. Each row is (text, hint function, suggested item or None, one-tap choices)."""
     texts = list(texts)
-    free = [k for k, t in enumerate(texts) if t is None]  # slots left by removed rows
-    if len(texts) < MAX_ITEMS:
-        i = len(texts)
-        texts.append(text)
-    elif free:
-        i = free[0]
-        texts[i] = text
-    else:
-        return row_noop(texts, f"OneTrip plans up to {MAX_ITEMS} items at a time. Remove one to add another.")
     updates = [[gr.update()] * MAX_ITEMS for _ in range(5)]
-    updates[0][i] = gr.update(visible=True)
-    updates[1][i] = gr.update(value=hint(texts, i))
-    updates[2][i] = gr.update(value=value)
-    updates[3][i] = detail_update(value)
-    updates[4][i] = quick_update(choices)
+    for n, (text, hint, value, choices) in enumerate(rows):
+        free = [k for k, t in enumerate(texts) if t is None]  # slots left by removed rows
+        if len(texts) < MAX_ITEMS:
+            i = len(texts)
+            texts.append(text)
+        elif free:
+            i = free[0]
+            texts[i] = text
+        elif n == 0:
+            return row_noop(texts, f"OneTrip plans up to {MAX_ITEMS} items at a time. Remove one to add another.")
+        else:
+            left = len(rows) - n
+            status = (f"OneTrip plans up to {MAX_ITEMS} items at a time, so {left} more "
+                      f"{'item' if left == 1 else 'items'} in the photo didn't fit. " + status)
+            break
+        updates[0][i] = gr.update(visible=True)
+        updates[1][i] = gr.update(value=hint(texts, i))
+        updates[2][i] = gr.update(value=value)
+        updates[3][i] = detail_update(value)
+        updates[4][i] = quick_update(choices)
     return ([texts, status, gr.update()] + [u for group in updates for u in group]
             + [gr.update(visible=True), gr.update(visible=True), gr.update(visible=False), gr.update(visible=True)])
 
@@ -344,7 +419,7 @@ def add_item(texts):
                       "Choose what each item is and answer any questions, then press **Make my trip plan**.")
 
 
-# ---------- photo path: one item per photo, a suggestion only ----------
+# ---------- photo path: one row per kind of item in the photo, a suggestion only ----------
 
 def photo_hint(s):
     """The row note for a photo. The photo only suggests a category; the person confirms it."""
@@ -360,12 +435,13 @@ def photo_hint(s):
                             "whether it's empty, so tap <strong>Aerosol or spray can</strong> below and OneTrip "
                             "will ask.")
         score = f"photo score {s['ranked'][0][1]:.2f}"  # a ranking score, not a chance of being right
+        more = f" OneTrip saw about {s['count']} of these." if s.get("count", 1) > 1 else ""
         if s["status"] == "sure":
             best = f"<strong>{esc(label(s['preselect']))}</strong>"
             if rl.question(RULES, s["preselect"]):
-                return row_card(heading, "detail", f"The photo looks like {best} ({score}). A photo can't show "
+                return row_card(heading, "detail", f"The photo looks like {best} ({score}).{more} A photo can't show "
                                 "the type, so answer the question below. Change it if that's wrong.")
-            return row_card(heading, "matched", f"The photo looks like {best} ({score}). Change it below if that's wrong.")
+            return row_card(heading, "matched", f"The photo looks like {best} ({score}).{more} Change it below if that's wrong.")
         options = " or ".join(f"<strong>{esc(label(c))}</strong>" for c in s["choices"]) or "something else"
         return row_card(heading, "clarify", f"OneTrip isn't sure from the photo. It might be {options}. Tap the one "
                         "that fits, or choose from the full list. " + retry)
@@ -399,12 +475,15 @@ def add_photo(path, texts):
 
 
 def add_image(img, texts, where="The photo"):
-    """One opened photo -> one new editable row with the photo's suggestion."""
-    s = ph.suggest(PHOTO_MODEL, img)
-    name = f"Photo {sum(1 for t in texts if t and t.startswith('Photo ')) + 1}"
-    status = (f"Check the photo's suggestion below and answer any questions. {where} has already been deleted. "
+    """One opened photo -> one new editable row for each kind of item OneTrip sees in it."""
+    found = dt.suggest(img, lambda part: ph.suggest(PHOTO_MODEL, part)) if PHOTO_MODEL else [ph.suggest(None, img)]
+    n = len({t.split(",")[0] for t in texts if t and t.startswith("Photo ")}) + 1
+    names = [f"Photo {n}, item {k}" for k in range(1, len(found) + 1)] if len(found) > 1 else [f"Photo {n}"]
+    seen = (f"OneTrip saw {len(found)} kinds of items. Remove any that aren't there, and add anything it missed."
+            if len(found) > 1 else "Check the photo's suggestion below and answer any questions.")
+    status = (f"{seen} {where} has already been deleted. "
               "Pressing **Make my trip plan** confirms the items as they're shown.")
-    return append_row(texts, name, photo_hint(s), s["preselect"], s["choices"], status)
+    return append_rows(texts, [(name, photo_hint(s), s["preselect"], s["choices"]) for name, s in zip(names, found)], status)
 
 
 # ---------- phone camera link: a QR code on the computer, photos sent from the phone ----------
@@ -449,7 +528,7 @@ def phone_page_load(request: gr.Request):
     code = request.query_params.get("pair", "") if request else ""
     if phone.known(code):
         msg = ('<p class="phone-ok">Connected to your computer.</p><p>Tap the box below and choose '
-               "<strong>Take Photo</strong>. One item per photo. Each photo goes to the item list on your computer.</p>")
+               "<strong>Take Photo</strong>. A photo can show one item or a few. Each one goes to the item list on your computer.</p>")
     else:
         msg = ('<p class="field-error">This link has expired or isn\u2019t from this computer. Scan the QR code on the '
                "computer again.</p>")
@@ -476,7 +555,7 @@ def send_phone_photo(path, code, sent):
             "<p>Take another, or go back to the computer to check each item.</p>"), gr.update(value=None), sent
 
 
-# ---------- where: town or ZIP (New Jersey only, never a street address) ----------
+# ---------- where: town or ZIP (the states in the lookup). A street address is optional and stays in the browser ----------
 
 def town_note(kind, chip, body):
     """The line under the town box. kind: ok (verified), dir (directory only) or ask (needs a fix)."""
@@ -489,17 +568,21 @@ def town_status(geoid):
     if not geoid:
         return ""
     name = f"<strong>{esc(pl.label(geoid))}.</strong>"
+    if geoid in LIGHT:
+        state = pl.STATE_NAMES.get(pl.state_of(geoid), "your state")
+        return town_note("dir", "Statewide guidance", f"{name} OneTrip hasn't read this area's local pages yet. It shows "
+                         f"which official {esc(state)} programs take each item and where to look up the nearest site.")
     if pl.is_verified(geoid):
-        return town_note("ok", "Verified town", f"{name} OneTrip has verified trip planning here: "
-                         "stops, hours and visit days come from official local rules.")
+        return town_note("ok", "Ready to plan", f"{name} OneTrip can plan your whole trip here, "
+                         "using official local policies.")
     program = pl.county_program(geoid)
     if cp.plannable(program, today()):
-        return town_note("dir", "County level only", f"{name} OneTrip hasn't verified this town yet. It can plan a "
+        return town_note("dir", "County level only", f"{name} OneTrip doesn't cover this town's own policies yet. It can plan a "
                          "trip for the hazardous waste items your county's drop-off takes, and points you to the "
                          "official directory for everything else.")
     county_too = pl.county_confirmed(program, today())
     waiting = pl.county_waiting(program, today())
-    return town_note("dir", "Directory only", f"{name} OneTrip hasn't verified this town yet. Instead of planning stops, it "
+    return town_note("dir", "Directory only", f"{name} OneTrip doesn't cover this town's own policies yet. Instead of planning stops, it "
                      + ("shows your county's confirmed hazardous waste drop-off and points you to the official directory."
                         if county_too else
                         "shows your county's hazardous waste program (no upcoming dates posted yet) and points you to the "
@@ -518,8 +601,11 @@ def resolve_town(query):
         return (None, town_note("ask", "Choose one", f"That {what} more than one town. Choose yours below."),
                 gr.update(visible=True, value=None, choices=[(pl.label(g), g) for g in result["candidates"]]))
     if result["status"] == "empty":
-        return None, town_note("ask", "Town needed", "Type a New Jersey town or ZIP code."), hide
-    return (None, town_note("ask", "Not found", f"No New Jersey town or ZIP code matches “{esc(query.strip())}”. "
+        return None, town_note("ask", "Town needed", f"Type a town or ZIP code in {WHERE}."), hide
+    if re.match(r"\s*\d+\s+[A-Za-z]", query):
+        return (None, town_note("ask", "Looks like a street address", "Type it in the street address box below instead, "
+                                "then press <strong>Use this address</strong>."), hide)
+    return (None, town_note("ask", "Not found", f"No town or ZIP code in {WHERE} matches “{esc(query.strip())}”. "
                             "Check the spelling, or try your 5-digit ZIP code."), hide)
 
 
@@ -536,11 +622,27 @@ def on_town(value):
     return geoid, note, picker, (gr.update(value=geoid) if geoid else gr.update())
 
 
+def on_address(place, town):
+    """The optional street address. The page script keeps the address in the browser and sends only `place`: its ZIP
+    code or town name ("" when it has neither, None when the box is empty)."""
+    keep = (town, gr.update(), gr.update(), gr.update())
+    if place is None:
+        return (town, town_note("ask", "Address needed", "Type a street address first, or just pick your town above."), *keep[2:])
+    if not place:
+        return (town, town_note("ask", "No ZIP code in that address", "Add the ZIP code so OneTrip can find your town, or "
+                                "keep the town picked above. Your directions will start from that address."), *keep[2:])
+    geoid, note, picker = resolve_town(place)
+    if geoid:  # mail addresses can name a neighbouring town, so say where this came from
+        source = "ZIP code" if place.isdigit() else "town name"
+        note = note.replace("</p></div>", f" Found from the {source} in your address. If that isn't your town, pick yours above.</p></div>")
+    return geoid, note, picker, gr.update(value=geoid)
+
+
 def other_town(town):
     """The verified town to compare with: the other county's demo town, so the two plans come from different
     rules (Old Bridge for every Burlington town, Chesterfield for Old Bridge). None when there isn't one."""
     pick = CHESTERFIELD if town == OLD_BRIDGE else OLD_BRIDGE
-    return pick if pick in RULESETS and pick != town else next((g for g in RULESETS if g != town), None)
+    return pick if pick in RULESETS and pick != town else next((g for g in FULL if g != town), None)
 
 
 def demo_day():
@@ -564,7 +666,7 @@ def suggest_example():
     when = (f"The visit day is set to **{day_label(date.fromisoformat(day))}**, the next day {other} takes paint. "
             if day else "")
     out[1] = (f"Example pile loaded. {when}Answer the paint question, press **Make my trip plan**, then "
-              f"press **Compare with {other}** to see the same pile under another town's rules.")
+              f"press **Compare with {other}** to see the same pile under another town's policies.")
     return out
 
 
@@ -574,7 +676,7 @@ def day_choices(today_override=None):
     """'Any day' plus the next six weeks. Past dates are never offered."""
     start = today_override or today()
     days = [start + timedelta(days=i) for i in range(42)]
-    return [("Any day (show regular hours)", "")] + [(day_label(d), d.isoformat()) for d in days]
+    return [("Any day", "")] + [(day_label(d), d.isoformat()) for d in days]
 
 
 def day_label(day):
@@ -625,7 +727,7 @@ def make_plan(texts, town, day_iso, *values):
     if not live_rows(texts):
         return '<p class="placeholder">Add at least one item first.</p>'
     if not town:
-        return needs_more("Choose your town", "Pick your town in step 1 so OneTrip knows which local rules apply. "
+        return needs_more("Choose your town", "Pick your town in step 1 so OneTrip knows which local policies apply. "
                           '<a class="dd-jump" href="#town">Go to the town box</a>')
     try:
         day = parse_day(day_iso)
@@ -666,7 +768,7 @@ def item_name(entry):
 
 
 def item_kind(entry):
-    return esc(entry["label"] + (f", {entry['detail'].lower()}" if entry.get("detail") else ""))
+    return esc(entry["label"] + (f", {lower_first(entry['detail'])}" if entry.get("detail") else ""))
 
 
 def next_event(stop):
@@ -678,15 +780,14 @@ def next_event(stop):
 def visit_block(stop, day, first):
     """Visit time first: the verified day window, or clearly labeled regular hours or event date."""
     f = stop["facility"]
-    notes = bullet_list((esc(n) for n in f["schedule_notes"]), "schedule-notes")
     if day is None and "event_dates" in f:
         when, status = next_event(stop)
         return (f'<p class="visit-time">{day_label(when)}: {times(status["hours"])}</p>'
-                '<p class="visit-label">One-day event. Pick that day above to plan the trip around it.</p>' + notes)
+                '<p class="visit-label">One-day event. Pick that day above to plan around it.</p>')
     if day is None:
         lines = "<br>".join(esc(p) for p in format_hours(f["regular_hours"]).split("; "))
         return (f'<p class="visit-time">{lines}</p><p class="visit-label">Regular hours. '
-                "Pick a visit day above to check published closures.</p>" + notes)
+                "Pick a day above to check for closures.</p>")
     status = stop["status"]
     out = f'<p class="visit-time">{day_label(day)}: {times(status["hours"])}</p>'
     if status["status"] == "uncertain":
@@ -696,14 +797,30 @@ def visit_block(stop, day, first):
         out += ('<p class="visit-warn" role="note">Regular hours. OneTrip hasn\'t checked this site\'s holiday '
                 "closures, so call or check before you go.</p>")
     else:
-        kind = "Scheduled one-day event." if "event_dates" in f else "Regular hours, no published closure that day."
-        out += f'<p class="visit-label">{kind}' + (" This stop closes first, so go here first." if first else "") + "</p>"
-    return out + notes
+        kind = "One-day event." if "event_dates" in f else "Open that day. No closures posted."
+        out += f'<p class="visit-label">{kind}' + (" Go here first: it closes earlier." if first else "") + "</p>"
+    return out
+
+
+# Words that mean a note changes what the person has to do. Those notes always stay in view; the rest fold away.
+CONDITION = re.compile(r"\b(only|must|never|no|not|up to|under|limit|fee|labeled|unlabeled|doesn't|don't|aren't|isn't|stopped|call|depends?)\b|\$", re.I)
+PAPERS = re.compile(r"\b(proof|IDs?|I\.D\.|identification|license|stickers?|permit|must|limit(ed)?|required)\b|\bID\b|no exceptions|no entry", re.I)
+
+
+# Who or what is turned away at the gate, and facts about the trip itself (closed, how many visits, how to pay).
+GATE = re.compile(r"\b(vehicles?|trucks?|trailers?|rentals?|rented|commercial|contractors?)\b", re.I)
+TRIP_NOTE = re.compile(r"\bclosed (on )?((all|every) )?holidays?\b|\bclosed (thanksgiving|christmas)\b"
+                       r"|\b(visits?|loads?|trips?)\b[^.]*\bper (day|month)\b|\bcash\b", re.I)
+AS_PRINTED = re.compile(r"hours as (printed|published)", re.I)
+# Notes about one kind of item show only when that item is going to this stop.
+ITEM_NOTES = ((re.compile(r"^paint\b", re.I), {"paint", "motor_oil"}),
+              (re.compile(r"^lithium\b", re.I), {"battery"}))
 
 
 def bring_line(entry, day):
-    line = (f'<strong>{item_name(entry)}</strong> <span class="kind">({item_kind(entry)})</span>'
-            f'<span class="why">{esc(entry["why"])}</span>')
+    line = f'<strong>{item_name(entry)}</strong> <span class="kind">({item_kind(entry)})</span>'
+    if CONDITION.search(entry["why"]):
+        line += f'<span class="why">{esc(entry["why"])}</span>'
     if day is None and entry.get("only_dates") and entry.get("next_date"):
         when, status = entry["next_date"]
         line += f'<span class="why"><strong>Only on set days.</strong> Next: {day_label(when)}, {times(status["hours"])}.</span>'
@@ -712,23 +829,44 @@ def bring_line(entry, day):
             f"<span>{line}</span></label>")
 
 
-def stop_block(n, stop, day, first, rules):
+def need_to_know(stop):
+    """Splits a stop's policies in two: what everyone must see before driving there (who can use it, which vehicles
+    are turned away, papers to bring, holidays, visit limits, how to pay, how to pack an item) and the rest, which
+    waits under "More details"."""
     f = stop["facility"]
-    before = list(f["eligibility"]) + list(f["prep"]) + [p for e in stop["items"] for p in e.get("prep", [])]
-    before_cls = "before" if f.get("eligibility_known", True) else "before unknown"
+    items = {e.get("item") for e in stop["items"]}
+
+    def about_this_trip(line):
+        """True or False for a note about one kind of item, None for a note about everything."""
+        return next((bool(ids & items) for pattern, ids in ITEM_NOTES if pattern.search(line)), None)
+
+    show = [e for n, e in enumerate(f["eligibility"])
+            if n == 0 or PAPERS.search(e) or (GATE.search(e) and about_this_trip(e) is not False)]
+    show += [x for x in f["schedule_notes"] if not AS_PRINTED.match(x) and (about_this_trip(x) or TRIP_NOTE.search(x))]
+    show += list(f["prep"]) + [p for e in stop["items"] for p in e.get("prep", [])]
+    return list(dict.fromkeys(show)), [e for e in f["eligibility"] if e not in show]
+
+
+def stop_block(n, stop, day, first, rules):
+    """One stop, in the order people need it: when, where, what to bring, what to know. Everything else folds."""
+    f = stop["facility"]
+    show, rest = need_to_know(stop)
+    known = "before" if f.get("eligibility_known", True) else "before unknown"
     phone = f'<br>Phone {esc(f["phone"])}' if f["phone"] else ""
-    item_sources = [sid for e in stop["items"] for sid in e["sources"]]
-    rules_n = f"{len(before)} rule" + ("" if len(before) == 1 else "s")
-    before_html = (f'<details class="fold" open><summary><h4>Before you go</h4><span class="fold-n">{rules_n}</span>'
-                   f'</summary>{bullet_list((esc(b) for b in before), before_cls)}</details>' if before else "")
+    plain_why = [f"{item_name(e)}: {esc(e['why'])}" for e in stop["items"] if not CONDITION.search(e["why"])]
+    more = "".join(f"<h4>{title}</h4>{bullet_list(lines)}" for title, lines in (
+        ("Other policies", [esc(x) for x in rest]), ("About the hours", [esc(x) for x in f["schedule_notes"] if x not in show]),
+        ("Why this stop", plain_why)) if lines)
+    sources = source_links(f["sources"] + [sid for e in stop["items"] for sid in e["sources"]], rules["sources"])
     return (f'<section class="stop"><span class="stop-mark" aria-hidden="true">{n}</span><div class="stop-body">'
             f'<p class="stop-num">Stop {n}</p><h3>{esc(f["name"])}</h3>'
             + visit_block(stop, day, first)
+            + f'<p class="addr">{esc(f["address"])}{f'<br><span class="muted">{esc(f["where"])}</span>' if f["where"] else ""}{phone}</p>'
+            + f'<p class="directions">{icon("pin")}{link(directions_link(f["address"]), "Directions to this stop")}</p>'
             + f'<h4>Bring</h4>{bullet_list((bring_line(e, day) for e in stop["items"]), "bring")}'
-            + before_html
-            + f'<h4>Where</h4><p class="addr">{esc(f["address"])}{f'<br><span class="muted">{esc(f["where"])}</span>' if f["where"] else ""}{phone}</p>'
-            + f'<p class="directions">{icon("pin")}{link(directions_link(f["address"]), "Directions in Google Maps")}</p>'
-            + source_links(f["sources"] + item_sources, rules["sources"]) + "</div></section>")
+            + (f"<h4>Good to know</h4>{bullet_list((esc(x) for x in show), known)}" if show else "")
+            + (f'<details class="fold more"><summary><h4>More details</h4></summary>{more}</details>' if more else "")
+            + sources + "</div></section>")
 
 
 def summary_block(plan, rules):
@@ -739,28 +877,36 @@ def summary_block(plan, rules):
     title = f"{lead} for {day_label(day)}: {len(stops)} stop{plural}" if day else f"{lead}: {len(stops)} stop{plural}"
     routed = sum(len(s["items"]) for s in stops) + len(plan["home"])
     total = routed + len(plan["check_first"]) + sum(len(s["items"]) for s in plan["not_this_day"])
-    day_text = day_label(day) if day else "Any day (regular hours)"
+    day_text = day_label(day) if day else "Any day"
     meter = "".join(f'<i class="{"on" if k < routed else "off"}" style="--i:{k}"></i>' for k in range(total))
-    basis = ("using the county program's official pages (county level only)." if county_only
-             else "using verified local rules.")
+    basis = "using the county program's official pages (county level only)." if county_only else ""
     said = (f"{'County-level drop-off' if county_only else 'Trip'} plan for {rules['town']['name']}, {day_text}: "
-            f"{len(stops)} stop{plural}, {routed} of {total} placed.")
+            f"{len(stops)} stop{plural}, {routed} of {total} sorted.")
     out = [f'<div class="sign{" sign-svc" if county_only else ""}"><div class="sign-ctx"><p class="trip-where">{icon("pin")}{esc(rules["town"]["name"])}, '
            f'{esc(rules["town"]["county"])}</p><p class="trip-day">{icon("calendar")}{day_text}</p></div>'
            f'<h2>{title}</h2>',
            f'<p class="coverage"><span class="meter" aria-hidden="true">{meter}</span>'
-           f'<strong>{routed} of {count(range(total))} placed</strong> {basis}</p>'
+           f'<strong>{routed} of {count(range(total))} sorted</strong> {basis}</p>'
            f'<span class="sr-only" data-dd-announce="trip">{esc(said)}</span>']
     notes_from = len(out)  # everything after this is a notice, shown under the sign
     if county_only:
-        out.append(f'<p class="visit-warn county-only" role="note"><strong>County level only.</strong> OneTrip hasn\'t '
-                   f"verified {esc(rules['town']['name'])}. This trip covers only the items "
+        out.append(f'<p class="visit-warn county-only" role="note"><strong>County level only.</strong> OneTrip doesn\'t '
+                   f"cover {esc(rules['town']['name'])}'s own policies yet. This trip covers only the items "
                    f"{esc(rules['town']['county'])}'s program lists as accepted at its year-round site. Your town's own drop-off site and "
-                   "curbside rules aren't checked here, so everything else is under “Needs checking”.</p>")
+                   "curbside pickup aren't checked here, so everything else is under “Needs checking”.</p>")
+    if rules["town"].get("geoid") in LIGHT:
+        state = pl.STATE_NAMES.get(pl.state_of(rules["town"]["geoid"]), "your state")
+        out.append(f'<p class="visit-warn county-only" role="note"><strong>Statewide guidance only.</strong> OneTrip '
+                   f"hasn't read {esc(rules['town']['county'])}'s or {esc(rules['town']['name'])}'s own pages yet, so it plans no "
+                   f"local stop. Each item below says which official {esc(state)} program takes it and where to look up "
+                   "the nearest site.</p>")
     weekly = [s for s in stops if "event_dates" not in s["facility"]]
     events = [s for s in stops if "event_dates" in s["facility"]]
     if not stops:
         out.append("<p class=\"when\">No stop on this trip. See below for what to do with each item.</p>")
+    elif day and any(s["status"]["status"] == "uncertain" for s in stops):
+        out.append(f'<p class="when"><strong>{day_label(day)} is a holiday, so call first.</strong> '
+                   "The times below are regular hours.</p>")
     elif day and plan["day_windows"]:
         start, end = plan["day_windows"][0]
         both = "both stops are" if len(stops) == 2 else f"all {len(stops)} stops are"
@@ -772,18 +918,17 @@ def summary_block(plan, rules):
         out.append('<p class="when">These stops aren\'t open at the same time that day, so visit them separately.</p>')
     elif plan["shared_windows"]:
         both = "Both stops" if len(weekly) == 2 else f"All {len(weekly)} stops"
-        shared = "; ".join(f"{d} {format_time(s)}–{format_time(e)}" for d, s, e in plan["shared_windows"])
-        out.append(f'<p class="when">{both} are open <strong>{shared}</strong> (regular hours). '
-                   "Pick a visit day above to check published closures.</p>")
+        shared = "".join(f"<span>{d} {format_time(s)}–{format_time(e)}</span>" for d, s, e in plan["shared_windows"])
+        out.append(f'<p class="when">{both} are open at these times:<strong class="when-list">{shared}</strong></p>')
     elif plan["shared_windows"] is not None:
-        out.append('<p class="when">No shared opening window. These stops are never open at the same time '
+        out.append('<p class="when">These stops are never open at the same time '
                    "during regular hours, so plan a separate trip for each one.</p>")
     elif weekly and not events:
-        out.append('<p class="when">Regular hours are below. Pick a visit day above to check published closures.</p>')
+        out.append('<p class="when">Go any time it\'s open. The hours are below.</p>')
     if not day and events:
         when, _ = next_event(events[0])
         out.append(f'<p class="when">Includes a one-day event on <strong>{day_label(when)}</strong>. '
-                   "Pick that day above to plan the trip around it.</p>")
+                   "Pick that day above to plan around it.</p>")
     blocked = sum(len(s["items"]) for s in plan["not_this_day"])
     if blocked:
         out.append(f'<p class="visit-warn" role="note">{count(range(blocked))} can\'t go on {day_label(day)}: a stop is '
@@ -796,13 +941,13 @@ def summary_block(plan, rules):
         out.append('<p class="visit-warn" role="note">Holiday: OneTrip doesn\'t have holiday hours for at least one stop. '
                    "Call or check before you go.</p>")
     checked, days_old = rules_checked(rules)
-    meta = f"Rules last checked {checked:%b} {checked.day}, {checked.year}."
+    meta = f"Policies checked {checked:%b} {checked.day}, {checked.year}."
     compare = (' <a class="dd-jump" href="#compare">Compare towns</a>'
                if not county_only and other_town(next((g for g, r in RULESETS.items() if r is rules), None)) else "")
     out.append(f'<p class="meta">{meta} <a class="dd-jump" href="#town">Change town</a> '
                f'<a class="dd-jump" href="#day">Change day</a>{compare}</p>')
     if days_old > STALE_AFTER_DAYS:
-        out.append(f'<p class="visit-warn" role="note">These rules were checked {days_old} days ago and '
+        out.append(f'<p class="visit-warn" role="note">These policies were checked {days_old} days ago and '
                    "may be out of date. Check the sources before you go.</p>")
     # The sign holds the headline lines ("when" sentences); warnings sit under it in their own color.
     sign = [x for x in out[:notes_from]] + [x for x in out[notes_from:] if 'class="when"' in x]
@@ -813,7 +958,7 @@ def summary_block(plan, rules):
 def format_plan(plan, rules=None):
     rules = rules or RULES
     day = plan["day"]
-    out = [summary_block(plan, rules)]
+    out = [summary_block(plan, rules), route_button(plan)]
     if plan["stops"]:
         out.append('<div class="stops">' + "".join(
             stop_block(n, stop, day, (n == 1 and len(plan["stops"]) > 1 and day is not None), rules)
@@ -860,7 +1005,7 @@ def county_item_line(entry, program):
     name = f'<strong>{item_name(full)}</strong> <span class="kind">({item_kind(full)})</span>'
     keys = county_keys(entry)
     if not keys:
-        return f"{name}: not a county hazardous-waste item. Check your town's rules in Recycle Coach."
+        return f"{name}: not a county hazardous-waste item. Check your town's policies in Recycle Coach."
     names = pl.COUNTY_HHW["accept_keys"]
     said = {k: program["accepts"].get(k) for k in keys}
     notes = [program["accept_notes"][k] for k in keys if k in program["accept_notes"]]
@@ -922,7 +1067,7 @@ def county_block(geoid, confirmed):
         out.append(f'<p class="cty-small">{esc(program["more"])}</p>')
     if program["who"]:
         out.append('<details class="fold" open><summary><h4>Who can use it</h4>'
-                   f'<span class="fold-n">{len(program["who"])} rule{"" if len(program["who"]) == 1 else "s"}</span></summary>'
+                   f'<span class="fold-n">{len(program["who"])} polic{"y" if len(program["who"]) == 1 else "ies"}</span></summary>'
                    + bullet_list(esc(w) for w in program["who"]) + "</details>")
     if program.get("phone"):
         out.append(f'<p class="cty-small">Questions: {esc(program["phone"])}</p>')
@@ -948,7 +1093,7 @@ def county_waiting_block(geoid, program, confirmed, now):
         out.append(f'<p class="cty-small">{esc(program["more"])}</p>')
     if program["who"]:
         out.append('<details class="fold"><summary><h4>Who can use it</h4>'
-                   f'<span class="fold-n">{len(program["who"])} rule{"" if len(program["who"]) == 1 else "s"}</span></summary>'
+                   f'<span class="fold-n">{len(program["who"])} polic{"y" if len(program["who"]) == 1 else "ies"}</span></summary>'
                    + bullet_list(esc(w) for w in program["who"]) + "</details>")
     if program.get("phone"):
         out.append(f'<p class="cty-small">Questions: {esc(program["phone"])}</p>')
@@ -957,14 +1102,17 @@ def county_waiting_block(geoid, program, confirmed, now):
     return "".join(out)
 
 
+def directory_lines(geoid):
+    """Where to check a town's own rules (places.directory): New Jersey's Recycle Coach page and county coordinator,
+    or another state's own directory and recycling office."""
+    d = pl.directory(geoid)
+    return [(link(url, text) if url else esc(text)) + esc(rest) for url, text, rest in d["lines"]], d
+
+
 def directory_links(geoid):
-    """Where to check a town's own rules: NJDEP's Recycle Coach page and the county recycling coordinator."""
-    county, info = pl.county_info(geoid)
-    links = [f"{link(info['recycle_coach_url'], f'Recycle Coach for {county}')} (NJDEP): your town's recycling "
-             "rules and drop-off information.",
-             f"County recycling coordinator: {esc(info['coordinator_agency'])} (NJDEP list)."]
-    return (f'<section class="directory"><h3>{icon("book")}Where to check your town\'s rules</h3>' + bullet_list(links)
-            + source_links(["njdep_recycle_coach", "njdep_coordinators"], pl.STATEWIDE["sources"]) + "</section>")
+    lines, d = directory_lines(geoid)
+    return (f'<section class="directory"><h3>{icon("book")}Where to check your town\'s policies</h3>' + bullet_list(lines)
+            + source_links(d["ids"], d["sources"]) + "</section>")
 
 
 def format_directory(geoid, confirmed, day=None):
@@ -975,10 +1123,7 @@ def format_directory(geoid, confirmed, day=None):
     if plan is not None:
         trip = format_plan(plan, county_rules)
         return trip[:-len("</div>")] + directory_links(geoid) + "</div>"
-    county, info = pl.county_info(geoid)
-    links = [f"{link(info['recycle_coach_url'], f'Recycle Coach for {county}')} (NJDEP): your town's recycling "
-             "rules and drop-off information.",
-             f"County recycling coordinator: {esc(info['coordinator_agency'])} (NJDEP list)."]
+    links, d = directory_lines(geoid)
     block = county_block(geoid, confirmed)
     program = pl.county_program(geoid)
     waiting = pl.county_waiting(program, today())
@@ -988,7 +1133,7 @@ def format_directory(geoid, confirmed, day=None):
     return ('<div class="trip"><header class="trip-head"><div class="sign sign-dir"><div class="sign-ctx">'
             f'<p class="trip-where">{icon("pin")}{esc(pl.label(geoid))}</p></div><h2>Directory only</h2>'
             f'<span class="sr-only" data-dd-announce="trip">Directory only for {esc(pl.label(geoid))}.</span></div>'
-            '<p class="visit-warn county-only" role="note">OneTrip hasn\'t verified trip planning for this town, so it won\'t '
+            '<p class="visit-warn county-only" role="note">OneTrip doesn\'t cover this town\'s own policies yet, so it won\'t '
             "suggest town stops, town hours or a visit day. "
             + ("Below is your county's hazardous waste program from its own page (it hasn't posted upcoming dates yet), "
                "then the official directory for everything else.</p>" if waiting and block else
@@ -996,9 +1141,9 @@ def format_directory(geoid, confirmed, day=None):
                if block else "Use the official directory below.</p>")
             + '<p class="meta"><a class="dd-jump" href="#town">Change town</a></p></header>'
             + block
-            + f'<section class="directory"><h3>{icon("book")}Where to check your town\'s rules</h3>' + bullet_list(links) + "</section>"
+            + f'<section class="directory"><h3>{icon("book")}Where to check your town\'s policies</h3>' + bullet_list(links) + "</section>"
             + items
-            + source_links(["njdep_recycle_coach", "njdep_coordinators"], pl.STATEWIDE["sources"]) + "</div>")
+            + source_links(d["ids"], d["sources"]) + "</div>")
 
 
 def compare_towns(texts, town, day_iso, *values):
@@ -1032,12 +1177,12 @@ def compare_towns(texts, town, day_iso, *values):
         shown = '<span class="cmp-flag">Shown above</span>' if geoid == town else ""
         cols.append(f'<div class="cmp-col{now}"><p class="cmp-town">{esc(rules["town"]["name"])}{shown}</p>'
                     f'<p class="cmp-big">{len(stops)} stop{"" if len(stops) == 1 else "s"}</p>'
-                    f'<p class="cmp-placed"><strong>{routed} of {count(range(total))} placed</strong></p>'
+                    f'<p class="cmp-placed"><strong>{routed} of {count(range(total))} sorted</strong></p>'
                     f'<ul>{"".join(rows)}</ul></div>')
     when = f"on {day_label(day)}" if day else "on any day (regular hours)"
     return (f'<section class="compare">'
             f'<p class="cmp-lede" data-dd-announce="compare">The same {count(confirmed)} and the same answers, {when}. '
-            "Every difference below comes from each town's official rules.</p>"
+            "Every difference comes from each town's official policies.</p>"
             f'<div class="cmp-grid">{"".join(cols)}</div></section>')
 
 
@@ -1090,17 +1235,21 @@ def plan_text(plan, rules=None):
     day = plan["day"]
     out = [f"OneTrip trip checklist: {rules['town']['name']}{' for ' + day_label(day) if day else ''} "
            f"(made {today().isoformat()})",
-           f"Rules last checked {checked.isoformat()}. Hours can change: check the sources before you go.", ""]
+           f"Policies last checked {checked.isoformat()}. Hours can change: check the sources before you go.", ""]
     if rules.get("scope") == cp.SCOPE:
-        out[2:2] = [f"COUNTY LEVEL ONLY: OneTrip hasn't verified {rules['town']['name']}. This covers only the items "
+        out[2:2] = [f"COUNTY LEVEL ONLY: OneTrip doesn't cover {rules['town']['name']}'s own policies yet. This covers only the items "
                     f"{rules['town']['county']}'s program lists as accepted at its year-round site. Check everything else "
                     "with your town."]
-    if day and plan["day_windows"]:
+    if day and any(s["status"]["status"] == "uncertain" for s in plan["stops"]):
+        out += [f"{day_label(day)} is a holiday, so call first. The times below are regular hours.", ""]
+    elif day and plan["day_windows"]:
         start, end = plan["day_windows"][0]
         out += [f"Go between {format_time(start)} and {format_time(end)}, when all stops are open.", ""]
     elif plan["shared_windows"]:
         out += ["Open at the same time (regular hours): "
                 + "; ".join(f"{d} {format_time(s)}-{format_time(e)}" for d, s, e in plan["shared_windows"]), ""]
+    if one_route(plan):
+        out += [f"Directions to every stop: {route_link(one_route(plan))}", ""]
     for n, stop in enumerate(plan["stops"], 1):
         f = stop["facility"]
         out += [f"STOP {n}: {f['name']}"]
@@ -1112,7 +1261,7 @@ def plan_text(plan, rules=None):
         else:
             out += [f"Regular hours: {format_hours(f['regular_hours'])}"]
         for e in stop["items"]:
-            out += [f"[ ] {e['text'] or e['label']} ({e['label']}{', ' + e['detail'].lower() if e.get('detail') else ''})"]
+            out += [f"[ ] {e['text'] or e['label']} ({e['label']}{', ' + lower_first(e['detail']) if e.get('detail') else ''})"]
             if day is None and e.get("only_dates") and e.get("next_date"):
                 when, status = e["next_date"]
                 out += [f"    Only on set days. Next: {day_label(when)}, {times(status['hours'])}"]
@@ -1178,15 +1327,20 @@ def refresh_checklist(plan_now, texts, town, day_iso, *values):
 def about_markdown():
     n_train = len(ml.load_examples(ml.TRAIN_CSV)[0])
     towns = []
+    researched = {}   # areas built by scripts/build_county_rules.py: summed up once, each town's own sources are in its plan
     for geoid, rules in RULESETS.items():
-        if (geoid in BURLINGTON and geoid != CHESTERFIELD or geoid in OCEAN and geoid != OCEAN[0]
-                or geoid in SUSSEX and geoid != SUSSEX[0]):
+        folder = pl.STATEWIDE["verified_towns"][geoid].partition("/")[0]
+        if "/" in pl.STATEWIDE["verified_towns"][geoid] and folder not in ("burlington", "ocean", "monmouth", "sussex"):
+            researched.setdefault(rules["town"]["county"] if pl.state_of(geoid) == "NJ" else area_of(geoid), []).append(rules)
+            continue
+        if (geoid in BURLINGTON and geoid != CHESTERFIELD
+                or any(geoid in BY_COUNTY.get(c, [])[1:] for c in ("Ocean County", "Monmouth County", "Sussex County"))):
             continue
         sources = "\n".join(f"- [{s['title']}]({s['url']}), last checked {s['last_checked']}"
                             for s in rules["sources"].values())
         flags = "\n".join(f"- **{f['topic']}:** {f['detail']}" for f in rules["verification_flags"])
         towns.append(f"**{rules['town']['name']}, {rules['town']['county']}: official sources**\n{sources}\n\n"
-                     f"**Flagged for verification**\n{flags}")
+                     f"**Still to double-check**\n{flags}")
     burl = []
     for geoid in BURLINGTON:
         if geoid == CHESTERFIELD:
@@ -1199,42 +1353,44 @@ def about_markdown():
     if burl:
         towns.append(f"**The other Burlington County towns: official sources** (each also uses the county sources listed "
                      f"under Chesterfield)\n" + "\n".join(burl))
-    ocean = []
-    for geoid in OCEAN[1:]:
-        rules = RULESETS[geoid]
-        own = [s for k, s in rules["sources"].items() if not k.startswith("ocean_")]
-        flags = [f for f in rules["verification_flags"] if f["topic"].startswith("How OneTrip")]
-        line = f"- **{rules['town']['name']}:** " + (", ".join(f"[{s['title']}]({s['url']}), checked {s['last_checked']}" for s in own)
-                                                    or "no town drop-off; county centers only")
-        ocean.append(line + "".join(f"\n  - {f['detail']}" for f in flags))
-    if ocean:
-        towns.append(f"**The other Ocean County towns: official sources** (each also uses the county sources listed under "
-                     f"{RULESETS[OCEAN[0]]['town']['name']})\n" + "\n".join(ocean))
-    sussex = []
-    for geoid in SUSSEX[1:]:
-        rules = RULESETS[geoid]
-        own = [s for k, s in rules["sources"].items() if not k.startswith("scmua_")]
-        flags = [f for f in rules["verification_flags"] if f["topic"].startswith("How OneTrip")]
-        line = f"- **{rules['town']['name']}:** " + (", ".join(f"[{s['title']}]({s['url']}), checked {s['last_checked']}" for s in own)
-                                                    or "no town page found; SCMUA only")
-        sussex.append(line + "".join(f"\n  - {f['detail']}" for f in flags))
-    if sussex:
-        towns.append(f"**The other Sussex County towns: official sources** (each also uses the SCMUA sources listed under "
-                     f"{RULESETS[SUSSEX[0]]['town']['name']})\n" + "\n".join(sussex))
+    for county, prefix, shared, none in (
+            ("Ocean County", "ocean_", "county sources", "no town drop-off; county centers only"),
+            ("Monmouth County", "monmouth_guide", "county sources", "no town page found; county sites only"),
+            ("Sussex County", "scmua_", "SCMUA sources", "no town page found; SCMUA only")):
+        rest = []
+        for geoid in BY_COUNTY.get(county, [])[1:]:
+            rules = RULESETS[geoid]
+            first = RULESETS[BY_COUNTY[county][0]]["sources"]
+            own = [s for k, s in rules["sources"].items() if not (k.startswith(prefix) or k in first)]
+            flags = [f for f in rules["verification_flags"] if f["topic"].startswith("How OneTrip")]
+            line = f"- **{rules['town']['name']}:** " + (", ".join(f"[{s['title']}]({s['url']}), checked {s['last_checked']}" for s in own) or none)
+            rest.append(line + "".join(f"\n  - {f['detail']}" for f in flags))
+        if rest:
+            towns.append(f"**The other {county} towns: official sources** (each also uses the {shared} listed under "
+                         f"{RULESETS[BY_COUNTY[county][0]]['town']['name']})\n" + "\n".join(rest))
+    for area, group in sorted(researched.items()):
+        shared = set(group[0]["sources"]).intersection(*(r["sources"] for r in group[1:]))
+        listed = "\n".join(f"- [{s['title']}]({s['url']}), last checked {s['last_checked']}"
+                           for k, s in group[0]["sources"].items() if k in shared)
+        towns.append(f"**{area}: {len(group)} towns, each read from its own official pages and checked by a second reader.** "
+                     "Each town's own sources and notes are listed with its trip plan. Shared sources:\n" + listed)
     town_text = "\n\n".join(towns)
+    other = [s for s in LOOKUP_STATES if s != "NJ"]
+    other_states_text = (f"In {join_and([pl.STATE_NAMES[s] for s in other])}, a town OneTrip doesn't cover gets that state's "
+                         "own official directory and recycling office.\n" if other else "")
     unverified = {row["county"] for g, row in pl.TOWNS.items() if g not in RULESETS}  # counties not fully verified
     shown = [name for name, c in pl.COUNTY_HHW["counties"].items() if pl.county_confirmed(c, today()) and name in unverified]
     planned = planned_counties()
     planned_text = (f"In the other towns of {join_and(planned)}, it plans county-level drop-off trips: only the items the "
                     "county program's own page lists as accepted at its year-round site, with its published hours, marked "
-                    '"County level only". Those towns\' own rules aren\'t verified.\n' if planned else "")
+                    '"County level only". OneTrip doesn\'t cover those towns\' own policies yet.\n' if planned else "")
     info_only = [n for n in shown if n not in planned]
     county_text = (f'For towns in {join_and(info_only)}, it also shows the county\'s hazardous waste drop-off, marked '
                    '"County level only". A county is shown only when its official page gave the accepted items and a '
                    "place with a time that is still ahead.\n" if info_only else "")
     waiting = [n for n, c in pl.COUNTY_HHW["counties"].items() if pl.county_waiting(c, today())]
     county_text += (f"In the other {len(waiting)} counties ({', '.join(waiting)}), it shows the county's hazardous waste "
-                    "program and rules from its own page, with \"No upcoming dates posted yet\" and no date, time or place "
+                    "program and policies from its own page, with \"No upcoming dates posted yet\" and no date, time or place "
                     "until the county posts one. All 21 counties were last read on "
                     f"{pl.COUNTY_HHW['dates_rechecked']['on']}. {pl.COUNTY_HHW['dates_rechecked']['note'].split('. ', 1)[1]}\n"
                     if waiting else "")
@@ -1244,8 +1400,13 @@ def about_markdown():
                   "spray can, clothes or shoes) for you to confirm. It uses a pretrained image network (MobileNetV3 "
                   "Small) with a scikit-learn logistic regression trained on 9,168 reviewed photos from open datasets. "
                   "It got 92.4% of 1,833 held-out photos right, but those came from the same datasets, so that number "
-                  "is optimistic. **It hasn't been tested on phone photos yet**, which is why it only suggests: you "
-                  "confirm every item, a spray can is never pre-filled, and the town's rules still decide the trip. "
+                  "is optimistic. " + ("A published object detector (OWLv2, not trained by OneTrip) finds several items "
+                  "in one photo, including kinds the first model doesn't know, and each becomes its own row. Those "
+                  "newer kinds are only offered, never filled in. On 120 test collages of 2 to 4 items it offered "
+                  "240 of 345 items, and 10 of its 120 filled-in rows were wrong. Collages aren't real photos of a "
+                  "pile, so expect less. " if dt.available() else "") +
+                  "**It hasn't been tested on phone photos yet**, which is why it only suggests: you "
+                  "confirm every item, a spray can is never pre-filled, and the town's policies still decide the trip. "
                   "Photos are read on this computer and deleted right away.")
     extra = sum(len(ml.load_examples(ml.ROOT / e["path"])[0]) for e in CONFIG["settings"].get("extra_training", []))
     built = ("TF-IDF word features plus small pretrained word embeddings, with logistic regression, trained on "
@@ -1254,7 +1415,7 @@ def about_markdown():
              f"TF-IDF features + logistic regression, trained on {n_train} synthetic starter phrases written for this project")
     return f"""
 **How it works.** A small machine-learning model ({built}) suggests what each line is. You confirm or
-correct every suggestion. Only then does OneTrip look up the official rule for that item in your town. The
+correct every suggestion. Only then does OneTrip look up the official policy for that item in your town. The
 model never decides where anything goes.
 
 **When OneTrip asks instead of guessing.** It leaves the answer blank and shows one-tap choices when
@@ -1265,111 +1426,114 @@ things ("bags", "sacks", "notebook", "oil"). These cutoffs were chosen on valida
 Paint and batteries always get a follow-up question, because the type changes where they go.
 The model score ranks the model's guesses. It is not the chance that the guess is right.
 
-**Where OneTrip plans trips.** Verified towns: {verified_towns_text()}.
+**Where OneTrip plans trips.** Full trips: {verified_towns_text()}.
 {planned_text}For every other New Jersey town it shows the official directory instead: NJDEP's Recycle Coach page and
 county recycling coordinator ([NJDEP list]({pl.STATEWIDE["sources"]["njdep_coordinators"]["url"]})).
+{other_states_text}
 {county_text}Town and ZIP lookup uses Census 2020 data; Census ZIP areas approximate USPS ZIP codes.
 
 {town_text}
 
 **Photos.** {photo_text}
 
-{"**Data credit.** Contains information licensed under the Open Government Licence – Toronto (Waste Wizard item names, used to train the item model)." + chr(10) + chr(10) if extra else ""}**Privacy.** OneTrip never asks for your home address, only a town or ZIP code. It only shows public facility addresses.
+{"**Data credit.** Contains information licensed under the Open Government Licence – Toronto (Waste Wizard item names, used to train the item model)." + chr(10) + chr(10) if extra else ""}**Privacy.** OneTrip needs only a town or ZIP code. A street address is optional: it stays in your browser, OneTrip gets only its ZIP code or town name, and the full address goes to Google Maps only when you open directions.
 """
 
 
-# ---------- look: warm paper, light big type, one deep-teal sign for verified routes ----------
-# Reference: &why's GWH Impact Report case (why.de/cases/gwh-impact-report): cream paper, near-black text,
-# large light headlines with tight tracking, pill buttons with a lime primary, full-width black bands, and a
-# block mosaic in GWH's teal / lime / peach / pink. The mosaic here is plain CSS squares, not their artwork.
-# Meaning never rides on colour alone: solid deep-teal sign = a verified route; pale mint outlined sign =
-# information only (directory, county level); peach = check first. The words always say it too.
+# ---------- look: "Jersey Notice", a public notice in New Jersey's state colours ----------
+# trip green and buff on newsprint, set like the notice board outside a municipal building. Three colours carry
+# meaning and nothing decorative uses them: solid trip green = verified, act on it; buff with a DASHED edge =
+# information only; rust with a SOLID left rule = check first. The words and an icon always say it too.
+# Archivo (wide, heavy) for headings and the one big number; Public Sans for everything people read.
+# Prompt and spec: docs/redesign/. Built with the taste-skill, no-ai-design-slop and frontend-design skills.
 
 THEME = gr.themes.Base(
-    primary_hue="lime",
-    neutral_hue="stone",
-    font=[gr.themes.GoogleFont("Atkinson Hyperlegible Next", weights=(300, 400, 600, 700)), "system-ui", "sans-serif"],
+    primary_hue="green",
+    neutral_hue="slate",
+    font=[gr.themes.GoogleFont("Public Sans", weights=(400, 600, 700)), "system-ui", "sans-serif"],
 ).set(
-    body_background_fill="#FBF7F0",          # cream paper (the reference's page colour)
-    body_background_fill_dark="#121212",
+    body_background_fill="#F6F3EC",          # newsprint
+    body_background_fill_dark="#0F1319",
     background_fill_primary="#FFFFFF",
-    background_fill_primary_dark="#1C1C1C",
+    background_fill_primary_dark="#181D26",
     background_fill_secondary="#FFFFFF",
-    background_fill_secondary_dark="#1C1C1C",
+    background_fill_secondary_dark="#181D26",
     block_background_fill="transparent",
     block_background_fill_dark="transparent",
     block_border_width="0px",
     block_padding="0px",
-    block_border_color="#E7E0D5",
-    block_border_color_dark="#2A2724",
-    border_color_primary="#E7E0D5",
-    border_color_primary_dark="#2A2724",
-    body_text_color="#141414",               # 17.3:1 on the paper
-    body_text_color_dark="#F3EFE8",          # 16.4:1
-    body_text_color_subdued="#5C5650",       # 6.8:1
-    body_text_color_subdued_dark="#B8B0A6",  # 8.7:1
-    block_label_text_color="#141414",
-    block_label_text_color_dark="#F3EFE8",
-    block_title_text_color="#141414",
-    block_title_text_color_dark="#F3EFE8",
-    block_title_text_weight="600",
+    block_border_color="#DCD6C8",
+    block_border_color_dark="#262D38",
+    border_color_primary="#DCD6C8",
+    border_color_primary_dark="#262D38",
+    body_text_color="#14181F",               # 16.1:1 on the paper
+    body_text_color_dark="#ECEEF2",          # 16.0:1
+    body_text_color_subdued="#4F5663",       # 6.7:1
+    body_text_color_subdued_dark="#A7AEBA",  # 8.3:1
+    block_label_text_color="#14181F",
+    block_label_text_color_dark="#ECEEF2",
+    block_title_text_color="#14181F",
+    block_title_text_color_dark="#ECEEF2",
+    block_title_text_weight="700",
     block_title_text_size="1rem",
     block_info_text_size="0.95rem",
     input_background_fill="#FFFFFF",
-    input_background_fill_dark="#1C1C1C",
-    input_border_width="1px",
-    input_border_color="#857D74",            # 4.1:1 against the input fill
-    input_border_color_dark="#7D766E",       # 3.8:1
-    input_border_color_hover="#141414",
-    input_border_color_hover_dark="#F3EFE8",
-    input_border_color_focus="#141414",
-    input_border_color_focus_dark="#DDF781",
-    input_radius="14px",
-    input_text_size="1.05rem",
-    input_placeholder_color="#5C5650",       # 7.2:1 on white
-    input_placeholder_color_dark="#B8B0A6",
-    color_accent="#0B4A46",
-    color_accent_soft="#DDF2EE",
-    color_accent_soft_dark="#10302D",
-    checkbox_border_color="#857D74",         # unchecked radios and boxes need a 3:1 edge
-    checkbox_border_color_dark="#7D766E",
-    checkbox_background_color_selected="#0B4A46",
-    checkbox_background_color_selected_dark="#3CBFB5",
-    checkbox_border_color_selected="#0B4A46",
-    checkbox_border_color_selected_dark="#3CBFB5",
+    input_background_fill_dark="#181D26",
+    input_border_width="1.5px",
+    input_border_color="#7A8290",            # 3.9:1 against the input fill
+    input_border_color_dark="#6D7686",       # 3.7:1
+    input_border_color_hover="#14181F",
+    input_border_color_hover_dark="#ECEEF2",
+    input_border_color_focus="#1A5F38",
+    input_border_color_focus_dark="#8CCFA5",
+    input_radius="10px",
+    input_text_size="1.0625rem",
+    input_placeholder_color="#4F5663",       # 7.4:1 on white
+    input_placeholder_color_dark="#A7AEBA",
+    color_accent="#1A5F38",
+    color_accent_soft="#E1F0E5",
+    color_accent_soft_dark="#132E1E",
+    checkbox_border_color="#7A8290",         # unchecked radios and boxes need a 3:1 edge
+    checkbox_border_color_dark="#6D7686",
+    checkbox_background_color_selected="#1A5F38",
+    checkbox_background_color_selected_dark="#8CCFA5",
+    checkbox_border_color_selected="#1A5F38",
+    checkbox_border_color_selected_dark="#8CCFA5",
     checkbox_label_background_fill="#FFFFFF",
-    checkbox_label_background_fill_dark="#1C1C1C",
-    checkbox_label_border_color="#857D74",
-    checkbox_label_border_color_dark="#7D766E",
-    button_primary_background_fill="#DDF781",          # lime pill, black text 15.5:1
-    button_primary_background_fill_dark="#DDF781",
-    button_primary_background_fill_hover="#CDEB5E",
-    button_primary_background_fill_hover_dark="#E8FBA6",
-    button_primary_border_color="#141414",             # lime has no edge on cream (1.1:1), so the pill is outlined
-    button_primary_border_color_dark="#DDF781",
-    button_primary_text_color="#141414",
-    button_primary_text_color_dark="#141414",
+    checkbox_label_background_fill_dark="#181D26",
+    checkbox_label_border_color="#7A8290",
+    checkbox_label_border_color_dark="#6D7686",
+    checkbox_label_text_color_selected="#FFFFFF",
+    checkbox_label_text_color_selected_dark="#0F1319",
+    button_primary_background_fill="#1A5F38",          # trip green, white text 8.1:1
+    button_primary_background_fill_dark="#8CCFA5",
+    button_primary_background_fill_hover="#124627",
+    button_primary_background_fill_hover_dark="#A9DDBC",
+    button_primary_border_color="#1A5F38",
+    button_primary_border_color_dark="#8CCFA5",
+    button_primary_text_color="#FFFFFF",
+    button_primary_text_color_dark="#0F1319",
     button_secondary_background_fill="#FFFFFF",
-    button_secondary_background_fill_dark="#1C1C1C",
-    button_secondary_background_fill_hover="#F3EEE6",
-    button_secondary_background_fill_hover_dark="#2A2724",
-    button_secondary_border_color="#141414",
-    button_secondary_border_color_dark="#B8B0A6",
-    button_secondary_text_color="#141414",
-    button_secondary_text_color_dark="#F3EFE8",
-    button_large_radius="999px",
-    button_large_text_weight="600",
-    button_large_text_size="1.05rem",
-    button_small_radius="999px",
-    button_small_text_weight="600",
+    button_secondary_background_fill_dark="#181D26",
+    button_secondary_background_fill_hover="#ECEAE5",
+    button_secondary_background_fill_hover_dark="#232A35",
+    button_secondary_border_color="#14181F",
+    button_secondary_border_color_dark="#A7AEBA",
+    button_secondary_text_color="#14181F",
+    button_secondary_text_color_dark="#ECEEF2",
+    button_large_radius="10px",
+    button_large_text_weight="700",
+    button_large_text_size="1.0625rem",
+    button_small_radius="10px",
+    button_small_text_weight="700",
     button_small_text_size="0.95rem",
     button_small_padding="0.55rem 1.1rem",
-    link_text_color="#0B6B64",               # 6.0:1
-    link_text_color_dark="#8EDDD4",          # 12.0:1
-    link_text_color_hover="#0B4A46",
-    link_text_color_hover_dark="#BFE9E3",
+    link_text_color="#1A5F38",               # 7.4:1
+    link_text_color_dark="#8CCFA5",          # 8.7:1
+    link_text_color_hover="#124627",
+    link_text_color_hover_dark="#CFEBD8",
     button_border_width="1.5px",
-    block_radius="16px",
+    block_radius="14px",
     block_shadow="none",
     block_shadow_dark="none",
     layout_gap="14px",
@@ -1383,33 +1547,53 @@ THEME = gr.themes.Base(
 LIGHT_FIRST = ("<script>(function(){var u=new URL(window.location.href);"
                "if(!u.searchParams.has('__theme')){u.searchParams.set('__theme','light');"
                "window.location.replace(u.toString());}})();</script>")
+STATIC = Path(__file__).parent / "static"  # page scripts, served by gr.set_static_paths like the pictures
+
+
+def motion_loader():
+    """Loads the local GSAP files, then motion.js, in that order. With reduced motion it loads nothing, and a
+    missing file hides nothing: the finished page is the default and only motion.js changes it."""
+    names = ("vendor/gsap.min.js", "vendor/ScrollTrigger.min.js", "motion.js")
+    # ?v= is the file's save time, so a browser never keeps an old copy after an edit
+    urls = [f"gradio_api/file=static/{name}?v={int((STATIC / name).stat().st_mtime)}" for name in names]
+    return ("<script>(function(){if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;"
+            + repr(urls) + ".forEach(function(u){var s=document.createElement('script');s.src=u;s.async=false;"
+            "document.head.appendChild(s);});})();</script>")
+
+
 HEAD = (LIGHT_FIRST + '<link rel="preconnect" href="https://fonts.googleapis.com">'
         '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
-        '<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@300;400;600;700&display=swap" rel="stylesheet">')
+        '<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..800&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">'
+        + motion_loader())
 
 CSS = """
 /* Light mode stays light on a computer set to dark: Gradio's page style paints the body from the system setting. */
 html:not(.dark) body:not(.dark) { background: var(--body-background-fill) !important; color: var(--body-text-color) !important; }
-/* Tokens. Light: cream paper, near-black ink. Ratios are on the paper unless noted. */
-:root { --dd-paper: #FBF7F0; --dd-surface: #FFFFFF; --dd-ink: #141414; --dd-muted: #5C5650;     /* 17.3, 6.8 */
-        --dd-line: #857D74; --dd-border: #E7E0D5;                                               /* 4.1 control edge on white; hairline */
-        --dd-sign: #0B4A46; --dd-sign-soft: #BFE9E3;                                            /* white 10.1; mint 7.7 on it */
-        --dd-accent: #0B4A46; --dd-accent-hover: #083A37; --dd-lime: #DDF781; --dd-band: #000000;
-        --dd-ok-text: #0B6B64; --dd-ok-soft: #EEF8C8;                                           /* 6.0 */
-        --dd-svc: #0E8A81; --dd-svc-text: #0B5C56; --dd-svc-soft: #DDF2EE;                      /* 4.0 edge; 6.7 on soft */
-        --dd-amber-bg: #FCE5D6; --dd-amber-text: #7A3410; --dd-amber-border: #C2612B;           /* 7.4; edge 3.9 */
-        --dd-off-bg: #EFEAE2; --dd-off-text: #3D3833; --dd-route: #CFC6B8; --dd-focus: #0B4A46;
-        --dd-t1: #0B4A46; --dd-t2: #2BB7AE; --dd-t3: #C9E85A; --dd-t4: #F7B497; --dd-t5: #F6DEDA; --dd-t6: #FFFFFF;
-        --dd-reflect: rgba(255, 255, 255, .9); --dd-ease: cubic-bezier(.2, .7, .2, 1);
-        --dd-display: "Atkinson Hyperlegible Next", system-ui, sans-serif; }
-.dark { --dd-paper: #121212; --dd-surface: #1C1C1C; --dd-ink: #F3EFE8; --dd-muted: #B8B0A6;     /* 16.4, 8.7 */
-        --dd-line: #7D766E; --dd-border: #2A2724;                                               /* 3.8 on surface */
-        --dd-sign: #0B4A46; --dd-sign-soft: #BFE9E3;                                            /* white 10.1; its edge is the white ring */
-        --dd-accent: #3CBFB5; --dd-accent-hover: #5ACDC4; --dd-band: #000000;
-        --dd-ok-text: #8EDDD4; --dd-ok-soft: #1F2A12;                                           /* 12.0 */
-        --dd-svc: #3CBFB5; --dd-svc-text: #BFE9E3; --dd-svc-soft: #10302D;                      /* 8.3 edge; 10.8 */
-        --dd-amber-bg: #3A2217; --dd-amber-text: #F7C3A3; --dd-amber-border: #D9814F;           /* 9.4; edge 6.4 */
-        --dd-off-bg: #2A2622; --dd-off-text: #E6E0D8; --dd-route: #3A3632; --dd-focus: #DDF781; }
+/* Tokens (Jersey Notice). Light: newsprint, near-black blue ink. Ratios are on the paper unless noted. */
+:root { --dd-paper: #F6F3EC; --dd-surface: #FFFFFF; --dd-ink: #14181F; --dd-muted: #4F5663;      /* 16.1, 6.7 */
+        --dd-line: #7A8290; --dd-border: #DCD6C8;                                               /* 3.9 control edge on white; hairline */
+        --dd-green: #1A5F38; --dd-green-hover: #124627; --dd-green-soft: #E1F0E5; --dd-sign-sub: #CFEBD8; /* white 8.1; blue text 7.4 */
+        --dd-sign-fill: #1A5F38; --dd-buff: #E2C98F; --dd-on-green: #FFFFFF;                     /* buff on blue 5.0; text on a blue fill 8.1 */
+        --dd-info-soft: #F4EAD3; --dd-info-text: #5C4512; --dd-info-edge: #8A6A22;              /* 7.6; dashed edge 4.6 */
+        --dd-ask-soft: #FCE4DE; --dd-ask-text: #8A2E0C; --dd-ask-edge: #B8461F;                 /* 7.0; solid edge 4.8 */
+        --dd-band: #14181F; --dd-band-ink: #F6F3EC; --dd-band-muted: #B9BEC8;                   /* 16.1; 9.5 */
+        --dd-off-bg: #ECE9E2; --dd-off-text: #3D424B; --dd-route: #C9C2B3; --dd-focus: #1A5F38;
+        --dd-shadow: 0 1px 1px rgba(20, 24, 31, .04), 0 6px 16px -8px rgba(20, 24, 31, .14);
+        --dd-reflect: rgba(255, 255, 255, .9); --dd-ease: cubic-bezier(.22, 1, .36, 1);
+        --dd-display: "Archivo", "Public Sans", system-ui, sans-serif; --dd-body: "Public Sans", system-ui, sans-serif; }
+.dark { --dd-paper: #0F1319; --dd-surface: #181D26; --dd-ink: #ECEEF2; --dd-muted: #A7AEBA;     /* 16.0, 8.3 */
+        --dd-line: #6D7686; --dd-border: #262D38;                                               /* 3.7 on surface */
+        --dd-green: #8CCFA5; --dd-green-hover: #A9DDBC; --dd-green-soft: #132E1E; --dd-sign-sub: #CFEBD8;
+        --dd-sign-fill: #1A5F38; --dd-buff: #EBD7A6; --dd-on-green: #0F1319;                     /* the sign keeps trip green + a light ring; on blue 8.7 */
+        --dd-info-soft: #2A2315; --dd-info-text: #EBD7A6; --dd-info-edge: #B8995A;
+        --dd-ask-soft: #33190E; --dd-ask-text: #F6B99C; --dd-ask-edge: #D9784D;
+        --dd-band: #070A0E; --dd-band-ink: #ECEEF2; --dd-band-muted: #A7AEBA;
+        --dd-off-bg: #252B35; --dd-off-text: #E1E4EA; --dd-route: #343C49; --dd-focus: #F0CF78; --dd-shadow: none; }
+/* Old names point at the new tokens. Declared on .dark too, so they re-resolve there (Gradio sets .dark below :root). */
+:root, .dark { --dd-sign: var(--dd-sign-fill); --dd-sign-soft: var(--dd-sign-sub); --dd-accent: var(--dd-green);
+  --dd-accent-hover: var(--dd-green-hover); --dd-lime: var(--dd-buff); --dd-ok-text: var(--dd-green); --dd-ok-soft: var(--dd-green-soft);
+  --dd-svc: var(--dd-info-edge); --dd-svc-text: var(--dd-info-text); --dd-svc-soft: var(--dd-info-soft);
+  --dd-amber-bg: var(--dd-ask-soft); --dd-amber-text: var(--dd-ask-text); --dd-amber-border: var(--dd-ask-edge); }
 .gradio-container { max-width: 860px !important; margin: 0 auto !important; padding: 0 0 0 !important; }
 /* The bands paint past the column; Gradio clips its container, so let them through (shadows never widen the page). */
 .gradio-container { overflow: visible !important; }
@@ -1437,11 +1621,6 @@ html, body { overflow-x: clip; }
            letter-spacing: -.035em; margin: .6rem 0 0; max-width: 15ch; text-wrap: balance; }
 .mast-lede { margin: 1.1rem 0 0 auto; max-width: 34rem; font-size: 1.1rem; line-height: 1.55; color: var(--dd-ink); }
 .mast-cov { margin: 1.3rem 0 0 auto; max-width: 34rem; color: var(--dd-muted); font-size: .97rem; line-height: 1.55; }
-/* The mosaic: decorative squares in the reference's block colours. It carries no information. */
-.mosaic { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 4px; margin: 2rem 0 0; }
-.mosaic i { aspect-ratio: 1; border-radius: 4px; background: var(--c);
-            box-shadow: inset 0 -5px 0 rgba(0, 0, 0, .12), inset 0 2px 0 rgba(255, 255, 255, .35); }
-.mosaic i:nth-child(n+25) { display: none; }
 /* The hook: a full-width black band, like the reference's "From start to finish." section. */
 .hook { margin: 3rem 0 0; padding: 3rem 0 2.6rem; }
 .hook .eyebrow { color: #B8B0A6; }
@@ -1530,7 +1709,7 @@ button.primary:not(.dd-busy)::after { content: ""; width: 1em; height: 1em; marg
 footer { display: none !important; }  /* Gradio's own footer; OneTrip's is below */
 .foot { margin: 3rem 0 0; padding: 2.4rem max(0px, calc(100% - 62ch)) 3rem 0; color: #B8B0A6; font-size: .95rem; line-height: 1.6; }
 .foot strong { display: block; margin-bottom: .5rem; color: #FBF7F0; font: 300 1.6rem/1.2 var(--dd-display); letter-spacing: -.02em; }
-.step-h, #plan .sign { scroll-margin-top: 1rem; }
+.step-h, #plan .sign { scroll-margin-top: 5.5rem; }
 .step-h h2:focus, #plan .sign h2:focus { outline: none; }  /* focused by script after it appears; not a control */
 #photo-ready { padding: .2rem 0 .5rem; }
 .phone-card { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.25rem; margin-top: .75rem;
@@ -1916,7 +2095,405 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   .secondary-actions > * { flex: 1 1 100% !important; min-width: 0 !important; width: 100% !important; }
   .cmp-grid { grid-template-columns: 1fr; }
 }
+/* ==== Jersey Notice (2026-12-14): one system over the rules above. Prompt and spec: docs/redesign/. ==== */
+.gradio-container, .gradio-container .prose { --font: var(--dd-body); font-family: var(--dd-body); }
+body, .gradio-container { font-size: 1.0625rem; line-height: 1.5; }
+.ic { stroke-width: 1.75; }
+.cmp-big, .hook-num, .visit-time, .when, .stop-mark, .meta, .cty-date, .hook-areas small, .step-n, .how li span, .mast-fact {
+  font-variant-numeric: tabular-nums lining-nums; }
+
+/* Masthead: a plain bar with a hairline, then a left-aligned notice. */
+.mast { padding: 0; }
+.mast-bar { min-height: 56px; border-bottom: 1px solid var(--dd-border); }
+.mast-pill { display: flex; width: 100%; justify-content: space-between; padding: 0; border-radius: 0; background: none; color: var(--dd-ink); }
+.mast-brand { padding: 0; background: none; border-radius: 0; color: var(--dd-ink); font-family: var(--dd-display); font-weight: 800; font-size: 1.125rem; line-height: 1; font-stretch: 112%; gap: .55rem; }
+.mast-brand svg { width: 28px; height: 28px; }
+.mast-brand svg rect:first-child { fill: var(--dd-green); }
+.dark .mast-brand svg rect:first-child { fill: var(--dd-sign-fill); }
+.mast-links { display: inline-flex; gap: .25rem; }
+.mast-pill a { color: var(--dd-ink) !important; font-size: 1rem; font-weight: 600; padding: 0 .6rem; border-radius: 0; background: none !important;
+               text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+.mast-pill a:hover { text-decoration-thickness: 2px; }
+.mast-pill a:focus-visible { outline-color: var(--dd-focus) !important; }
+.mast-hero { padding: 3rem 0 0; }
+.mast-eyebrow, .eyebrow { font-family: var(--dd-body); font-weight: 600; font-size: .9375rem; line-height: 1.4; letter-spacing: 0; text-transform: none; color: var(--dd-muted); }
+.mast-eyebrow { margin-top: 0; }
+.mast h1 { font-family: var(--dd-display); font-weight: 800; font-size: clamp(2.4rem, 8.2vw, 4.25rem); line-height: 1.02; font-stretch: 112%; letter-spacing: -.02em;
+           margin: .7rem 0 0; max-width: 14ch; color: var(--dd-ink); }
+.mast-lede { margin: 1.2rem 0 0; max-width: 38ch; font-size: 1.2rem; line-height: 1.5; }
+.mast-fact { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .65rem; margin: 1.4rem 0 0;
+             font-family: var(--dd-display); font-weight: 700; font-size: 1.25rem; line-height: 1.3; font-stretch: 104%; color: var(--dd-ink); }
+.mast-go { margin: 1.6rem 0 0; }
+.btn-primary { display: inline-flex; align-items: center; gap: .5rem; min-height: 52px; padding: 0 1.4rem; border-radius: 10px;
+               background: var(--dd-green); color: #fff !important; font-family: var(--dd-body); font-weight: 700; font-size: 1.0625rem; line-height: 1; text-decoration: none !important; }
+.btn-primary, .btn-primary:visited { color: var(--dd-on-green) !important; }
+.btn-primary::after { content: ""; width: 1.05em; height: 1.05em; background: currentColor;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14M13 6l6 6-6 6'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14M13 6l6 6-6 6'/%3E%3C/svg%3E") center / contain no-repeat; }
+.mast-cov { margin: 1.4rem 0 0; max-width: 66ch; font-size: 1rem; color: var(--dd-band-muted); }
+.hook .mast-cov strong { color: var(--dd-band-ink); }
+
+/* How it works: a ruled list, not tiles. */
+.how { display: grid; grid-template-columns: 1fr; gap: 0; margin: 2.6rem 0 0; }
+.how li { flex-direction: row; align-items: center; gap: .9rem; min-height: 56px; padding: .9rem 0; border-radius: 0; background: none !important;
+          border-top: 1px solid var(--dd-border); font-weight: 600; font-size: 1.0625rem; color: var(--dd-ink); }
+.how li:last-child { border-bottom: 1px solid var(--dd-border); }
+.how li span { display: grid; place-items: center; flex: none; width: 2.25rem; height: 2.25rem; border-radius: 8px;
+               box-shadow: inset 0 0 0 1.5px var(--dd-green); color: var(--dd-green) !important; font-family: var(--dd-display); font-weight: 800; font-size: 1.2rem; line-height: 1; letter-spacing: 0; }
+@media (min-width: 768px) {
+  .how { grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid var(--dd-border); border-bottom: 1px solid var(--dd-border); }
+  .how li, .how li:last-child { border: 0; padding: 1rem 1.1rem; }
+  .how li:first-child { padding-left: 0; }
+  .how li + li { border-left: 1px solid var(--dd-border); }
+}
+
+/* Before/after: stamps for the tags, a white handle, no captions under it. */
+.ba-h { font-family: var(--dd-display); font-weight: 700; font-size: clamp(1.7rem, 5vw, 2.35rem); line-height: 1.1; font-stretch: 108%; letter-spacing: -.015em; }
+.ba-stage { border-radius: 14px; }
+.ba-tag { border-radius: 6px; font-family: var(--dd-body); font-weight: 700; font-size: .875rem; line-height: 1; padding: .45rem .7rem; box-shadow: none !important; }
+.ba-tag-after { background: var(--dd-sign-fill); color: #fff !important; }
+.ba-tag-before { background: #14181F; color: #F6F3EC !important; }
+.ba-handle { width: 2px; margin-left: -1px; background: #fff; box-shadow: 0 0 0 1px rgba(20, 24, 31, .4); }
+.ba-handle::after { content: none; }
+.ba-handle svg { position: absolute; top: 50%; left: 50%; width: 48px; height: 48px; margin: -24px 0 0 -24px; padding: 12px; box-sizing: border-box;
+                 border-radius: 50%; background: #fff; color: #14181F; box-shadow: inset 0 0 0 1.5px #14181F, 0 2px 8px rgba(20, 24, 31, .25); }
+
+/* The towns band: one big number from the app's data, then a ruled list of verified areas. */
+.hook { padding: 3rem 0 2.8rem; }
+.hook .eyebrow { color: var(--dd-band-muted); }
+.hook-top { display: grid; gap: 1.2rem; align-items: end; }
+.hook-line { font-family: var(--dd-display); font-weight: 700; font-size: clamp(1.7rem, 5vw, 2.35rem); line-height: 1.1; font-stretch: 108%; letter-spacing: -.015em; color: var(--dd-band-ink); }
+.hook-count p { margin: 0; color: var(--dd-buff) !important; font-family: var(--dd-body); font-weight: 600; font-size: 1.05rem; line-height: 1.2; }
+.hook .hook-count p.hook-num { font-family: var(--dd-display); font-weight: 800; font-size: clamp(5rem, 22vw, 10rem); line-height: .9;
+  font-stretch: 125%; letter-spacing: -.02em; }
+@media (min-width: 768px) { .hook-top { grid-template-columns: 7fr 5fr; } .hook-count { text-align: right; } }
+.hook-areas { display: block; margin-top: 2rem; border-top: 1px solid rgba(246, 243, 236, .18); }
+.hook-areas p, .hook-areas p + p { display: flex; flex-direction: row; align-items: baseline; justify-content: space-between; gap: .5rem 1rem;
+  min-height: 0; padding: .85rem 0; border-radius: 0; background: none !important; border-bottom: 1px solid rgba(246, 243, 236, .18);
+  font-family: var(--dd-display); font-weight: 600; font-size: 1.25rem; line-height: 1.25; letter-spacing: 0; text-align: left; }
+.hook-areas p, .hook-areas p span { color: var(--dd-band-ink) !important; }
+.hook-areas p small { color: var(--dd-buff) !important; font-family: var(--dd-body); font-weight: 600; font-size: 1rem; line-height: 1.2; opacity: 1; text-align: right; }
+
+/* Steps: a hairline, a blue numbered square, a strong heading. */
+.step { margin-top: 3.5rem; padding-top: 3.5rem; border-top: 1px solid var(--dd-border); }
+.step-n { display: inline-grid; place-items: center; width: 2rem; height: 2rem; border-radius: 6px; background: var(--dd-green) !important;
+          color: #fff; font-family: var(--dd-display); font-weight: 800; font-size: 1rem; line-height: 1; }
+.dark .step-n { background: var(--dd-sign-fill) !important; box-shadow: inset 0 0 0 1.5px #8CCFA5; }
+.step-h .eyebrow { gap: .6rem; }
+.step-h h2 { font-family: var(--dd-display); font-weight: 700; font-size: clamp(1.7rem, 5vw, 2.35rem); line-height: 1.1; font-stretch: 108%; letter-spacing: -.015em; margin-top: .7rem; }
+.step-sub { font-size: 1.0625rem; }
+#about h3, #about h4, .photo-h, .phone-mast h1 { font-family: var(--dd-display); font-weight: 700; }
+.phone-mast h1 { font-stretch: 108%; }
+
+/* One button pair: trip green primary, ink-outlined secondary, plus plain text links. */
+button.primary { border-radius: 10px !important; min-height: 52px; padding-left: 1.4rem !important; }
+button.primary:not(.dd-busy)::after {
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14M13 6l6 6-6 6'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14M13 6l6 6-6 6'/%3E%3C/svg%3E") center / contain no-repeat; }
+.secondary-actions button:first-child, .compare-box button, #add-typed-btn, .add-row button {
+  border: 1.5px solid var(--dd-ink) !important; border-radius: 10px !important; min-height: 48px; }
+.compare-box button { border-radius: 10px !important; }
+@media (hover: hover) and (pointer: fine) {
+  button.primary, .btn-primary, .secondary-actions button, .compare-box button, .add-row button {
+    transition: background-color 150ms var(--dd-ease), transform 150ms var(--dd-ease); }
+  button.primary:hover, .btn-primary:hover { transform: translateY(-1px); }
+  .btn-primary:hover { background: var(--dd-green-hover); }
+  button.primary:hover::after, .btn-primary:hover::after { transform: translateX(5px); transition: transform 150ms var(--dd-ease); }
+  button.primary:active, .btn-primary:active { transform: translateY(1px) scale(.985); transition-duration: 90ms; }
+  .secondary-actions button:active, .compare-box button:active, .add-row button:active { transform: scale(.97); }
+  .secondary-actions button:last-child:hover { text-decoration-thickness: 2px; }
+  .ba-stage:hover .ba-handle svg { transform: scale(1.06); transition: transform 150ms var(--dd-ease); }
+}
+
+/* Stamps: one shape for every status, always a word and an icon. */
+.chip, .tag { border-radius: 6px; font-size: .875rem; font-weight: 700; letter-spacing: .01em; padding: .3rem .65rem .3rem .5rem; border-width: 1.5px; }
+.chip-ok { background: var(--dd-sign-fill); border-color: var(--dd-sign-fill); color: #fff; }
+.dark .chip-ok { box-shadow: inset 0 0 0 1.5px #8CCFA5; }
+.chip-dir { border-style: dashed; border-color: var(--dd-info-edge); }
+.tag-ask { background: var(--dd-ask-soft); }
+.status-ok { color: var(--dd-green); }
+
+/* Item rows: one card each; rows that need an answer get the check-first rule. */
+.item-row:not(.item-row .item-row) { border: 1px solid var(--dd-border) !important; border-radius: 14px !important; background: var(--dd-surface) !important;
+  padding: .4rem 1rem .2rem !important; margin-top: .75rem; }
+.item-row:not(.item-row .item-row):has(.tag-ask) { background: var(--dd-ask-soft) !important; border-left: 4px solid var(--dd-ask-edge) !important; }
+.item-row:not(.item-row .item-row):has(.tag-off) { border-left: 4px solid var(--dd-line) !important; }
+.item-row:has(.tag-ask) .block:not(.item-hint), .item-row:has(.tag-off) .block:not(.item-hint),
+.item-row:has(.tag-ask) .item-hint .html-container, .item-row:has(.tag-off) .item-hint .html-container { padding-left: 0 !important; padding-right: 0 !important; }
+.item-name { font-size: 1.0625rem; }
+
+/* Quick picks and the follow-up question: secondary shape; selected is blue with a check. */
+.quick-pick label, .detail-q label { border: 1.5px solid var(--dd-line) !important; border-radius: 10px !important; font-weight: 600 !important; }
+.quick-pick label:has(input:checked), .quick-pick label.selected, .detail-q label:has(input:checked) {
+  background: var(--dd-green) !important; border-color: var(--dd-green) !important; color: var(--dd-on-green) !important; }
+.quick-pick label:has(input:checked) span, .quick-pick label.selected span, .detail-q label:has(input:checked) span { color: var(--dd-on-green) !important; }
+.quick-pick label:has(input:checked)::before, .quick-pick label.selected::before, .detail-q label:has(input:checked)::before {
+  content: ""; width: 1em; height: 1em; margin-right: .4em; flex: none; background: currentColor;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m5 12.5 4.5 4.5L19 7.5'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m5 12.5 4.5 4.5L19 7.5'/%3E%3C/svg%3E") center / contain no-repeat; }
+.review-ok { border-left: 4px solid var(--dd-green); border-radius: 10px; }
+.review-ok .ic { color: var(--dd-green); }
+.review-ask, .field-error { border-left: 4px solid var(--dd-ask-edge); border-radius: 10px; }
+
+/* Step 4: a trip green notice on top, then the plan in one white card at reading size. */
+.sign { background: var(--dd-sign-fill); border-radius: 16px; padding: 1.5rem; box-shadow: var(--dd-shadow); }
+.dark .sign:not(.sign-svc):not(.sign-dir) { box-shadow: inset 0 0 0 1.5px #8CCFA5; }
+.sign .trip-where, .sign .trip-day { color: var(--dd-sign-sub); font-family: var(--dd-body); font-weight: 600; font-size: 1rem; line-height: 1.3; }
+#plan .sign h2 { font-family: var(--dd-display); font-weight: 800; font-size: clamp(2rem, 7vw, 3rem); line-height: 1.04; font-stretch: 108%; letter-spacing: -.02em; }
+.sign .when, .sign .coverage { font-size: 1.125rem; }
+.meter i { background: var(--dd-buff); }
+.sign-svc, .sign-dir, .dark .sign.sign-svc, .dark .sign.sign-dir { background: var(--dd-info-soft); box-shadow: none; border: 1.5px dashed var(--dd-info-edge); }
+.sign-svc .meter i { background: var(--dd-green); }
+#plan .sign.sign-svc .meter i.off { box-shadow: inset 0 0 0 1.5px var(--dd-green); }
+#plan { font-size: 1.125rem; }
+#plan li, #plan .addr { font-size: 1.0625rem; }
+.trip > .stops, .trip > .fold, .trip > .not-today, .trip > .check-first, .trip > .home, .trip > .directory { max-width: 62ch; }
+.stops { margin: 1.25rem 0 0; padding: 1.25rem 1.25rem .5rem; background: var(--dd-surface); border: 1px solid var(--dd-border); border-radius: 16px; }
+.stop { grid-template-columns: 2.25rem minmax(0, 1fr); column-gap: 1rem; }
+.stop::before { left: calc(1.125rem - 1px); top: 2.45rem; }
+.stop-mark { width: 2.25rem; height: 2.25rem; border-radius: 8px; background: var(--dd-sign-fill); font-family: var(--dd-display); font-weight: 800; font-size: 1.1rem; line-height: 1; }
+.dark .stop-mark { box-shadow: inset 0 0 0 1.5px #8CCFA5; }
+.trip:has(.sign-svc) .stop-mark { background: var(--dd-info-soft); color: var(--dd-info-text); box-shadow: none; border: 1.5px dashed var(--dd-info-edge); }
+.stop-num { color: var(--dd-green); font-size: .9375rem; }
+#plan .stop h3 { font-family: var(--dd-display); font-weight: 700; font-size: 1.375rem; line-height: 1.25; font-stretch: 104%; }
+.visit-time { display: block; font-size: 1.1875rem; margin: .15rem 0 .1rem; }
+#plan ul.before li { font-size: 1.0625rem; color: var(--dd-ink); }
+#plan .stop h4, #plan .fold h4 { font-family: var(--dd-body); font-weight: 700; font-size: 1.0625rem; line-height: 1.3; }
+.directions { color: var(--dd-green); }
+.meta, .sources, .fold-n, .cty-date, .visit-label, .bring .why { font-size: .9375rem; }
+#plan .schedule-notes li { font-size: .9375rem; }
+.fold summary { min-height: 48px; }
+.tick input { width: 1.5rem; height: 1.5rem; border-radius: 6px !important; }
+.tick { min-height: 44px; align-items: flex-start; }
+.not-today, .check-first, .needs-more { border-radius: 14px; border-left: 4px solid var(--dd-ask-edge); box-shadow: inset 0 0 0 1.5px var(--dd-ask-edge); }
+.directory, .county { border-radius: 14px; border: 1.5px dashed var(--dd-info-edge); background: var(--dd-info-soft); }
+.visit-warn.county-only { border-left: 1.5px dashed var(--dd-info-edge); }
+#plan .not-today h3, #plan .check-first h3, #plan .home h3, #plan .directory h3, .compare h3, #plan .needs-more h2 { font-weight: 700; font-stretch: 104%; }
+
+/* Same pile, two towns: an ink header card, two plain columns. */
+.hook-sm { border-radius: 14px; }
+.hook-sm .hook-line { color: var(--dd-buff); }
+.hook-sm .hook-line .ic { stroke: var(--dd-buff); }
+.cmp-col { padding: 1rem; background: var(--dd-surface); border: 1px solid var(--dd-border); border-radius: 14px; }
+.cmp-town { padding: 0 0 .55rem; border-radius: 0; background: none; color: var(--dd-ink); border-bottom: 1.5px solid var(--dd-ink);
+            font-family: var(--dd-display); font-weight: 700; font-size: 1.25rem; line-height: 1.25; }
+.cmp-flag { border-radius: 6px; background: var(--dd-buff); color: #14181F !important; font-family: var(--dd-body); font-weight: 700; font-size: .875rem; line-height: 1.3; }
+.cmp-big { font-family: var(--dd-display); font-weight: 800; font-size: 2.25rem; line-height: 1.05; letter-spacing: -.02em; }
+.cmp-col li span { color: var(--dd-green); }
+
+/* Footer: the ink band once more, with the one credit line. */
+.foot { color: var(--dd-band-muted); font-size: 1rem; }
+.foot strong { font-family: var(--dd-display); font-weight: 700; font-size: 1.5rem; line-height: 1.2; font-stretch: 108%; letter-spacing: -.01em; color: var(--dd-band-ink); }
+.foot small { display: block; margin-top: .9rem; font-size: .9375rem; }
+.skip { border-radius: 6px; background: var(--dd-sign-fill); color: #fff !important; box-shadow: none; }
+
+@media (max-width: 560px) {
+  .mast-hero { padding-top: 2rem; }
+  .mast-pill a:not(:first-of-type) { display: inline-flex; }
+  .mast-links a + a { display: none !important; }
+  .btn-primary { display: flex; justify-content: center; width: 100%; }
+  .step { margin-top: 3rem; padding-top: 3rem; }
+  .stops { padding: 1rem .9rem .4rem; }
+  .hook-areas p, .hook-areas p + p { font-size: 1.1rem; }
+  .how li { padding: .8rem 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  button.primary, .btn-primary, .ba-handle svg, button.primary::after, .btn-primary::after { transition: none !important; transform: none !important; }
+}
+@media print {
+  .mast, .hook, .step:not(#trip-step), #about, .foot, .compare-box { display: none !important; }
+  .stops, .sign { box-shadow: none !important; border: 1px solid #000 !important; }
+  .stop { break-inside: avoid; }
+  #plan a[href^="http"]::after { content: " (" attr(href) ")"; font-size: .8em; }
+}
+@media (forced-colors: active) { .how li span, .step-n, .stops, .cmp-col { border: 1.5px solid CanvasText; } }
+/* Review fixes (2026-12-14) */
+button.icon.selected, button.icon.dd-qr { color: var(--dd-green) !important; }
+#plan .sign.sign-svc, #plan .sign.sign-dir { background: var(--dd-info-soft) !important; box-shadow: none !important; border: 1.5px dashed var(--dd-info-edge); color: var(--dd-ink); }
+.hook.hook-sm { padding: 1.25rem 1.5rem; }
+.trip > .stops, .trip > .fold, .trip > .not-today, .trip > .check-first, .trip > .home, .trip > .directory { max-width: none; }
+.stop > div { max-width: 62ch; }
+#trip-step button.sm { min-height: 48px; padding: 0 1.2rem !important; font-size: 1.0625rem !important; border: 1.5px solid var(--dd-ink) !important; border-radius: 10px !important; }
+.cmp-col li span, .cty-small { font-size: .9375rem; }
+.foot small, .foot { color: var(--dd-band-muted) !important; }
+.foot strong { color: var(--dd-band-ink) !important; }
+.ba-handle svg, .ba-handle svg path { stroke: #14181F !important; color: #14181F !important; }
+.chip-dir::before { content: ""; width: 1em; height: 1em; flex: none; background: currentColor;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M12 11v5.5M12 7.7v.2'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M12 11v5.5M12 7.7v.2'/%3E%3C/svg%3E") center / contain no-repeat; }
+.chip-dir:has(svg)::before { content: none; }
+@media (max-width: 560px) { .mast-links a + a, .mast-pill a:not(:first-of-type) { display: inline-flex !important; } .mast-pill a { padding: 0 .45rem; } }
+@media print { #plan details { display: block; } #plan a[href^="http"] { overflow-wrap: anywhere; }
+  #plan .directions { display: block !important; } #plan .directions a { display: inline !important; }
+  #plan a[href*="google.com/maps"]::after { content: none !important; } }  /* the street address is already printed */
+.cmp-grid { scroll-margin-top: 12px; }
+/* The web fonts wrap the opening text onto one more line than the stand-in font does. Keep that line's room from the
+   start, so nothing below moves when they arrive (widths measured). */
+.mast-lede { min-height: calc(4 * 1.5em); }
+@media (max-width: 398px) { .mast-lede { min-height: calc(5 * 1.5em); } }
+@media (max-width: 391px) { .mast h1 { min-height: calc(3 * 1.02em); } }
+/* ==== Motion (2026-12-14): docs/redesign/motion-spec.md ==== */
+/* The finished page is what this CSS draws. static/motion.js only plays the way there. */
+:root { --m-move: cubic-bezier(.76, 0, .24, 1); }
+/* Hero picture: a row of items, the route line and a pin. Its space is reserved here, so nothing shifts. */
+.mast-hero { position: relative; isolation: isolate; }
+.mast-stage { position: relative; z-index: -1; pointer-events: none; height: 200px; max-width: 480px; margin-top: 24px; }
+.mast-stage svg { display: block; width: 100%; height: 100%; overflow: visible; }
+.st-route { position: absolute; inset: 0; }
+.st-route path { fill: none; stroke: var(--dd-green); stroke-width: 4; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+.mast-stage .st-route-w { display: none; }
+.st-item { position: absolute; width: 56px; height: 56px; margin-left: -28px; top: 117px; }
+.st-laptop { left: 13%; } .st-bag { left: 32%; } .st-paint { left: 51%; } .st-towels { left: 70%; }
+.st-item svg * { stroke: var(--dd-ink); stroke-width: 3; stroke-linejoin: round; stroke-linecap: round; }
+.st-item .a { fill: var(--dd-surface); } .st-item .b { fill: var(--dd-green-soft); }
+.st-item .c { fill: var(--dd-buff); } .st-item .d { fill: var(--dd-ask-soft); } .st-item .n { fill: none; }
+.st-pin { position: absolute; left: 90%; top: 96px; width: 58px; height: 80px; margin-left: -29px; transform-origin: 50% 100%; }
+.st-pin .p { fill: var(--dd-sign-fill); stroke: var(--dd-green); stroke-width: 3; }
+.st-pin .st-check { fill: none; stroke: #fff; stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; }
+.st-ring { position: absolute; left: 90%; top: 176px; width: 64px; height: 20px; margin: -10px 0 0 -32px; border: 3px solid var(--dd-green); border-radius: 50%; opacity: 0; }
+@media (min-width: 900px) {  /* the column is always 812px here, so pixel places are safe */
+  .mast-hero { padding-bottom: 132px; }
+  .mast-stage { position: absolute; left: 0; right: 0; bottom: 0; height: 400px; max-width: none; margin: 0; }
+  .mast-stage .st-route-w { display: block; } .mast-stage .st-route-n { display: none; }
+  .st-item { width: 76px; height: 76px; margin-left: -38px; top: 278px; }
+  .st-laptop { left: 230px; } .st-bag { left: 340px; } .st-paint { left: 450px; } .st-towels { left: 560px; }
+  .st-pin { left: 716px; top: 130px; width: 80px; height: 110px; margin-left: -40px; }
+  .st-ring { left: 716px; top: 240px; }
+}
+/* motion.js adds m-armed only once GSAP is ready, and takes it off again within 3 seconds whatever happens. */
+html.m-armed .mast [data-enter], html.m-armed .mast-stage { opacity: 0; }
+.w-mask { display: inline-block; clip-path: inset(-.06em -.1em -.2em); }
+.w { display: inline-block; }
+.w-mask, .w, .hook-num .d, .hook-num .d span { color: inherit !important; }  /* not the prose colour */
+.chip-ok .ic * { color: #fff !important; }  /* Gradio's prose colour painted this check dark on blue */
+
+/* How list: the line passes 1, 2, 3. --p is the scroll progress; without the script it stays 0. */
+.how { position: relative; }
+.how::before { content: ""; position: absolute; background: var(--dd-green); pointer-events: none;
+  left: calc(1.125rem - 1.5px); top: 28px; bottom: 28px; width: 3px; transform: scaleY(var(--p, 0)); transform-origin: 50% 0; }
+.how li span { position: relative; isolation: isolate; background: var(--dd-paper); }
+.how li span::before { content: ""; position: absolute; inset: 0; z-index: -1; border-radius: inherit; background: var(--dd-green);
+  transform: scale(0); transition: transform 240ms var(--dd-ease); }
+.how li.on span::before { transform: none; }
+.how li.on span { color: var(--dd-on-green) !important; }
+@media (min-width: 768px) { .how::before { left: 0; right: 0; top: -2px; bottom: auto; width: auto; height: 3px;
+  transform: scaleX(var(--p, 0)); transform-origin: 0 50%; } }
+
+/* Before/after: the handle rides a transform instead of "left". */
+.ba-handle { left: 0; width: 100%; margin: 0; background: none; box-shadow: none; transform: translateX(var(--pos)); }
+.ba-handle::before { content: ""; position: absolute; top: 0; bottom: 0; left: -1px; width: 2px; background: #fff; box-shadow: 0 0 0 1px rgba(20, 24, 31, .4); }
+.ba-handle svg { left: 0; }
+
+/* Ink band: the two lines read as one hook; the number's digits can roll. */
+.hook-top .hook-line { display: block; margin-top: .15em; }
+.hook-top .eyebrow { font-family: var(--dd-display); font-weight: 700; font-size: clamp(1.7rem, 5vw, 2.35rem); line-height: 1.1; font-stretch: 108%; letter-spacing: -.015em; }
+.hook-num .d { display: inline-block; position: relative; clip-path: inset(0); }
+.hook-num .d::after { content: attr(data-reel); position: absolute; left: 0; top: 0; white-space: pre; transform: translateY(var(--y, 0%)); }
+
+/* Steps: a short piece of the route line sits on each step's top hairline. */
+.step-h { position: relative; }
+.step-h::before { content: ""; position: absolute; left: 0; top: calc(-3.5rem - 2px); width: 4rem; height: 3px; background: var(--dd-green); transform-origin: 0 50%; }
+@media (max-width: 560px) { .step-h::before { top: calc(-3rem - 2px); } }
+@keyframes m-check { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
+.quick-pick label:has(input:checked)::before, .detail-q label:has(input:checked)::before { animation: m-check 120ms var(--dd-ease); }
+
+/* Trip plan: the line draws from stop to stop as you scroll. A browser without scroll timelines shows it whole. */
+.stop { view-timeline: --dd-stop block; }
+.stop:not(:last-child)::after { content: ""; position: absolute; left: calc(1.125rem - 1.5px); top: 2.45rem; bottom: .2rem; width: 3px;
+  background: var(--dd-green); transform-origin: 50% 0; }
+.trip:has(.sign-svc) .stop:not(:last-child)::after { background: var(--dd-info-edge); }
+@keyframes m-draw { from { transform: scaleY(0); } }
+@media (prefers-reduced-motion: no-preference) {
+  .stop:not(:last-child)::after { animation: m-draw linear both; animation-timeline: --dd-stop;
+    animation-range: cover 40vh cover calc(100% - 60vh); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .stop::after, .how li span::before, .quick-pick label::before, .detail-q label::before { animation: none !important; transition: none !important; }
+  .secondary-actions button, .compare-box button, .add-row button { transition: none !important; transform: none !important; }
+}
+@media print { .mast-stage { display: none !important; } }
+@media (forced-colors: active) {
+  .mast-stage { display: none; } .mast-hero { padding-bottom: 0; }
+  .ba-handle { background: none; } .ba-handle::before { background: CanvasText; }
+}
+
+/* ==== Green, square, pictures (2026-12-14): the user's notes on the prototype ==== */
+/* Big boxes have square corners; buttons, chips, inputs and number marks inside them keep their rounding. */
+.item-row:not(.item-row .item-row) { border-radius: 0 !important; }
+#photo, #phone-cam { border-radius: 0 !important; }
+.sign, .sign-svc, .sign-dir, .stops, .not-today, .check-first, .needs-more, .directory, .county, .hook-sm, .cmp-col, .ba-stage,
+.review-ok, .review-ask, .field-error, .review, .visit-warn, .cty-wait, .phone-card, .empty, .waiting { border-radius: 0; }
+/* How it works: each step has its own picture under the words. */
+.how li { flex-wrap: wrap; align-content: flex-start; }
+.how li img { flex: 0 0 calc(100% - 3.15rem); width: calc(100% - 3.15rem); margin: .3rem 0 .4rem 3.15rem; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
+@media (min-width: 768px) {
+  .how li { flex-wrap: nowrap; display: grid; grid-template-columns: auto 1fr; grid-template-rows: minmax(3rem, auto) auto; }
+  .how li img { grid-column: 1 / -1; width: 100%; margin: .5rem 0 .3rem; }
+  .how { column-gap: 1.25rem; } .how li, .how li:last-child, .how li:first-child { padding: 1rem 0; } .how li + li { border-left: 0; }
+}
+.sign:not(.sign-svc):not(.sign-dir) .sign-ctx .ic * { stroke: var(--dd-sign-sub) !important; }
+/* One link, every stop. */
+.route-go { margin: 1.25rem 0 0; }
+.route-go p { margin: .6rem 0 0; max-width: 62ch; color: var(--dd-muted); font-size: 1rem; line-height: 1.5; }
+/* The plan reads at arm's length: bigger text, more air, one thing per line. */
+#plan .trip p, #plan .trip li, #plan .tick { font-size: 1.125rem; line-height: 1.5; }
+#plan .trip .stop-num, #plan .trip .visit-label, #plan .trip .why, #plan .trip .meta, #plan .trip .sources, #plan .trip .kind { font-size: 1rem; }
+#plan .trip h3 { font-size: 1.5rem; line-height: 1.2; }
+#plan .trip h4 { font-size: 1.125rem; }
+#plan .trip .visit-time { font-size: 1.3125rem; line-height: 1.4; }
+#plan .trip .addr { margin: .8rem 0 0; }
+#plan .trip .sign .when, #plan .trip .sign .coverage { font-size: 1.1875rem; }
+.when-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, max-content)); gap: .1rem 2rem; margin-top: .3rem; font-size: 1.25rem; }
+#plan .trip .when-list span { color: inherit !important; }
+@media (max-width: 640px) { #plan .trip .visit-time { font-size: 1.125rem; text-wrap: balance; } }
+.before li { margin: .3rem 0; }
+.more h4 { margin: 1rem 0 .2rem; }
+.more summary h4 { margin: 0; }
+/* Optional street address: looks like the boxes around it. */
+#address-row { align-items: flex-end; gap: .75rem; }
+.addr label { display: block; font-weight: 700; font-size: 1.0625rem; color: var(--dd-ink); }
+.addr label span { font-weight: 400; color: var(--dd-muted); }
+.addr p { margin: .15rem 0 .4rem; color: var(--dd-muted); font-size: 1rem; line-height: 1.45; }
+.addr input { width: 100%; box-sizing: border-box; min-height: 48px; padding: .6rem .8rem; border: 1.5px solid var(--dd-line); border-radius: 10px;
+  background: var(--dd-surface); color: var(--dd-ink); font: 400 1.0625rem/1.4 var(--dd-body); }
+.addr input::placeholder { color: var(--dd-muted); opacity: 1; }
+.addr input:focus-visible { outline: 3px solid var(--dd-focus); outline-offset: 2px; }
+#address-btn { flex: 0 0 auto; min-height: 48px; border-radius: 10px; }
+@media (max-width: 640px) {
+  #address-row { flex-direction: column; align-items: stretch; }
+  #address-row > * { width: 100%; flex: 0 0 auto; }
+}
+/* Towns band: one square per verified town. */
+.hook-areas p { flex-wrap: wrap; }
+.sq { --u: 14px; display: block; flex: none; width: calc(var(--n) * var(--u) - 4px); height: calc(var(--u) - 4px);
+  background: repeating-linear-gradient(90deg, var(--dd-buff) 0 calc(var(--u) - 4px), transparent calc(var(--u) - 4px) var(--u)); }
+.hook-areas .sq { margin-right: auto; }
+.sq-key { display: flex; align-items: center; gap: .6rem; margin: 1rem 0 0; color: var(--dd-band-muted) !important; font-size: 1rem; }
+@media (min-width: 768px) { .hook-areas p, .hook-areas p + p { display: grid; grid-template-columns: 12.2rem 1fr auto; align-items: center; } .sq { --u: 13px; }
+  .hook-areas p small { text-align: left; white-space: nowrap; } .hook-areas .sq { width: calc(35 * var(--u) - 4px); background-size: calc(var(--n) * var(--u) - 4px) 100%; background-repeat: no-repeat; } }
+@media (max-width: 560px) { .sq { --u: 9px; } .sq-key .sq { --u: 12px; } }
+/* A wide picture of where the trip happens closes the page. */
+.town-pic { width: 100vw; margin: 4rem 0 0 calc(50% - 50vw); }
+.town-pic img { display: block; width: 100%; height: clamp(220px, 34vw, 460px); object-fit: cover; object-position: 60% 60%; }
+.town-pic + .foot { margin-top: 0; }
+@media print { .how img, .town-pic { display: none; } }
 """
+
+def town_names():
+    """Every town the address box may pass on, in plain lower case: "old bridge township" and "old bridge"."""
+    names = set()
+    for row in pl.TOWNS.values():
+        full = " ".join(re.sub(r"[^a-z0-9 ]", " ", row["town"].lower()).split())
+        base, _, kind = full.rpartition(" ")
+        names |= {full, base} if kind in pl.TYPES + ("ccd",) and base else {full}
+    return sorted(names)
+
+
+def address_states():
+    """The states in the lookup, for the address box: abbreviations and names it strips from a typed address."""
+    return {s.lower(): pl.STATE_NAMES[s].lower() for s in LOOKUP_STATES}
+
 
 # One small script. It never changes what the app decides; it only helps people follow it:
 # - announces town, review and trip updates to screen readers through one polite live region;
@@ -1939,6 +2516,79 @@ JS = """
   let ready = false;
   setTimeout(() => { ready = true; }, 1500);  // don't read the starting page aloud
 
+  // Carry the page to an element instead of jumping: it speeds up, slows down, then the step's number pulses where you
+  // land. The goal is measured every frame, so rows still arriving can't throw it off. Scrolling or a key takes over.
+  let trip = 0, stopGlide = null;
+  window.ddGlide = (el, block, then) => {
+    if (stopGlide) stopGlide();  // a new glide replaces the old one, and its listeners
+    const me = ++trip, root = document.scrollingElement;
+    const goal = () => {
+      const box = el.getBoundingClientRect();
+      const gap = block === 'center' ? Math.max(0, (innerHeight - box.height) / 2) : parseFloat(getComputedStyle(el).scrollMarginTop) || 0;
+      return Math.max(0, Math.min(box.top + scrollY - gap, root.scrollHeight - innerHeight));
+    };
+    const land = () => {
+      const mark = el.querySelector('.step-n') || (el.closest('.step') || el).querySelector('.step-n');
+      if (mark && !calm.matches) mark.animate([{transform: 'scale(1)', boxShadow: '0 0 0 0 var(--dd-green)'},
+        {transform: 'scale(1.22)', offset: .35}, {transform: 'scale(1)', boxShadow: '0 0 0 14px transparent'}], {duration: 620, easing: 'ease-out'});
+      if (then) then();
+    };
+    if (calm.matches || document.hidden) { scrollTo({top: goal(), behavior: 'instant'}); land(); return; }
+    const from = scrollY, ms = Math.min(1200, 560 + Math.abs(goal() - from) * .16);
+    let start = null;
+    const quit = (e) => {
+      ['wheel', 'touchstart', 'keydown'].forEach((name) => removeEventListener(name, quit, true));
+      if (me !== trip) return;
+      trip++;
+      stopGlide = null;
+      if (e && e.type === 'keydown') { scrollTo({top: goal(), behavior: 'instant'}); land(); }
+    };
+    ['wheel', 'touchstart', 'keydown'].forEach((name) => addEventListener(name, quit, {capture: true, passive: true}));
+    stopGlide = quit;
+    const step = (now) => {
+      if (me !== trip) return;
+      start = start === null ? now : start;
+      const t = Math.min(1, (now - start) / ms), ease = t < .5 ? 4 * t * t * t : 1 - Math.pow(2 - 2 * t, 3) / 2;
+      scrollTo({top: from + (goal() - from) * ease, behavior: 'instant'});
+      if (t < 1) requestAnimationFrame(step); else { quit(); land(); }
+    };
+    requestAnimationFrame(step);
+  };
+
+  // The optional street address never leaves this page for OneTrip. ddPlace gives the app only a New Jersey ZIP code or
+  // a town name from this list, never other words from the box ('' when it finds neither); the directions links get
+  // the full address at the moment they are opened.
+  const TOWN_NAMES = new Set(__TOWN_NAMES__);
+  const STATES = __STATES__;                       // {"nj": "new jersey", ...}: the states the town box covers
+  const ZIP_START = new RegExp('\\\\b(?:' + __ZIP_STARTS__.join('|') + ')\\\\d{3}(?=(-\\\\d{4})?(?![\\\\w-]))', 'g');
+  const STATE_WORDS = new RegExp('\\\\b(' + [...Object.keys(STATES), ...Object.values(STATES), 'n j', 'usa'].join('|') + ')\\\\b', 'g');
+  const address = () => ((document.getElementById('dd-address') || {}).value || '').trim();
+  window.ddPlace = () => {
+    const text = address();
+    if (!text) return null;
+    const zips = [...text.matchAll(ZIP_START)]
+      .filter((m) => m.index > 0 || /^\\d{5}(-\\d{4})?\\s*(,|$)/.test(text));  // otherwise a number at the start is the house
+    if (zips.length) return zips[zips.length - 1][0];
+    const towns = text.split(',').map((x) => x.toLowerCase().replace(/[^a-z0-9 ]/g, ' ').replace(STATE_WORDS, ' ')
+      .replace(/\\btwp\\b/g, 'township').replace(/\\bboro\\b/g, 'borough').replace(/\\s+/g, ' ').trim()).filter((x) => TOWN_NAMES.has(x));
+    return towns.length ? towns[towns.length - 1] : '';
+  };
+  const addStart = (e) => {
+    const a = e.target.closest && e.target.closest('a[href^="https://www.google.com/maps/dir/"]');
+    if (!a) return;
+    const url = new URL(a.href), text = address(), place = window.ddPlace();
+    const label = ((document.querySelector('#town input') || {}).value || '').split(',').map((x) => x.trim());
+    const town = label[0], st = /^[A-Z]{2}$/.test(label[label.length - 1] || '') ? label[label.length - 1] : 'NJ';
+    const named = new RegExp('\\\\b(' + st + '|' + (STATES[st.toLowerCase()] || st) + ')\\\\b', 'i');
+    const full = !text ? '' : !place && town ? `${text}, ${town}, ${st}` : named.test(text) ? text : `${text}, ${st}`;
+    if (full) url.searchParams.set('origin', full); else url.searchParams.delete('origin');
+    a.href = url.href;
+  };
+  ['pointerdown', 'click', 'auxclick'].forEach((name) => document.addEventListener(name, addStart, true));
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter' && e.target.id === 'dd-address') { e.preventDefault(); document.getElementById('address-btn').click(); }
+  });
+
   // After a step appears (item rows), bring its heading into view and put focus there, so the next
   // Tab continues from that step. Does nothing when there are no rows to look at.
   window.ddGo = (selector) => {
@@ -1946,7 +2596,7 @@ JS = """
     if (!step || !step.querySelector(ROWS)) return;
     const head = step.querySelector('.step-h'), title = head && head.querySelector('h2');
     if (!head) return;
-    head.scrollIntoView({behavior: calm.matches ? 'auto' : 'smooth', block: 'start'});
+    window.ddGlide(head, 'start');
     if (title) { title.setAttribute('tabindex', '-1'); title.focus({preventScroll: true}); }
   };
 
@@ -1954,9 +2604,15 @@ JS = """
   window.ddShow = (selector) => {
     const el = document.querySelector(selector);
     if (!el) return;
-    el.scrollIntoView({behavior: calm.matches ? 'auto' : 'smooth', block: 'start'});
+    window.ddGlide(el, 'start');
     const title = el.querySelector('h2');
     if (title) { title.setAttribute('tabindex', '-1'); title.focus({preventScroll: true}); }
+  };
+
+  // On a phone the two towns stack, so after Compare bring both names and stop counts onto one screen.
+  window.ddCompare = () => {
+    const grid = document.querySelector('#compare-result .cmp-grid'), cols = grid ? grid.querySelectorAll('.cmp-col') : [];
+    if (cols.length > 1 && cols[0].offsetLeft === cols[1].offsetLeft) window.ddGlide(grid, 'start');
   };
 
   window.ddBusy = (id, on) => {
@@ -1997,17 +2653,21 @@ JS = """
     if (e.key === 'Tab') document.querySelectorAll('ul[class*=option]').forEach((u) => { u.tabIndex = -1; });
   }, true);
   // Gradio's page sets <base href="./">, so a plain "#town" link reloads the page (losing answers and the theme).
-  // The skip link and the nav links move within the page instead, and put focus where they point.
+  // The skip link, the nav links and the hero button move within the page instead, and put focus where they point.
   document.addEventListener('click', (e) => {
-    const a = e.target.closest && e.target.closest('a.skip, .mast-pill a');
+    const a = e.target.closest && e.target.closest('a.skip, .mast-pill a, .mast-go a');
     if (!a) return;
     const id = (a.getAttribute('href') || '').replace('#', '');
     const target = id && document.getElementById(id);
     if (!target) return;
     e.preventDefault();
-    target.scrollIntoView({block: 'start'});
-    const focusable = target.querySelector('input, button, textarea, summary') || target;
-    focusable.focus({preventScroll: true});
+    // Focusing the town box opens its list, which would cover the address box, so a button lands on the step's heading.
+    const title = !a.matches('.skip') && target.closest('.step') && target.closest('.step').querySelector('h2');
+    if (title) title.setAttribute('tabindex', '-1');
+    const focusable = title || target.querySelector('input, button, textarea, summary') || target;
+    const focus = () => focusable.focus({preventScroll: true});
+    if (a.matches('.skip')) { target.scrollIntoView({block: 'start'}); focus(); }
+    else window.ddGlide((target.closest('.step') || target).querySelector('.step-h') || target, 'start', focus);
   });
   document.addEventListener('focusout', (e) => {
     const t = e.target;
@@ -2040,7 +2700,7 @@ JS = """
       const target = document.querySelector(jump.getAttribute('href'));
       if (target) {
         e.preventDefault();
-        target.scrollIntoView({behavior: calm.matches ? 'auto' : 'smooth', block: 'center'});
+        window.ddGlide(target, 'center');
         // Land on what still needs an answer: the one-tap choices, then an unanswered question, then the list.
         const question = target.querySelector('.detail-q');
         const field = target.querySelector('.quick-pick input')
@@ -2113,8 +2773,15 @@ JS = """
   };
   new MutationObserver(addQrButton).observe(document.body, {childList: true, subtree: true});
   addQrButton();
+
+  // A printed plan shows its folded details and sources too, then folds them back.
+  window.addEventListener('beforeprint', () => document.querySelectorAll('#plan details:not([open])').forEach((d) => {
+    d.dataset.ddPrintOpen = '1'; d.open = true; }));
+  window.addEventListener('afterprint', () => document.querySelectorAll('#plan details[data-dd-print-open]').forEach((d) => {
+    d.open = false; delete d.dataset.ddPrintOpen; }));
 }
-"""
+""".replace("__TOWN_NAMES__", json.dumps(town_names())).replace("__STATES__", json.dumps(address_states())).replace(
+    "__ZIP_STARTS__", json.dumps(sorted({z[:2] for z in pl.ZIPS})))
 
 MARK = ('<svg viewBox="0 0 40 40" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="9" fill="var(--dd-sign)"/>'
         '<rect x="4.5" y="4.5" width="31" height="31" rx="6" fill="none" stroke="#fff" stroke-opacity=".9" stroke-width="1.6"/>'
@@ -2132,13 +2799,30 @@ def planned_counties():
             and any(row["county"] == name and g not in RULESETS for g, row in pl.TOWNS.items())]
 
 
+def planned_as_area(geoid):
+    """Planned from a county or state layer alone (a Census area, or a township with no waste program of its own)."""
+    rules = RULESETS.get(geoid)
+    return bool(rules and rules["town"].get("area")) or pl.is_area(geoid)
+
+
+def unit(towns):
+    """'areas' where a state is planned by Census area (no town government), else 'towns'."""
+    return "areas" if all(planned_as_area(g) for g in towns) else "towns"
+
+
+def coverage_count():
+    """'573 towns and 27 areas', or '534 towns'."""
+    areas = sum(1 for g in FULL if planned_as_area(g))
+    towns = len(FULL) - areas
+    return f"{towns:,} towns" + (f" and {areas:,} areas" if areas else "")
+
+
 def coverage_tiles():
     """(name, detail) per verified area: each county with several verified towns, then single towns by name."""
     tiles = []
-    for county, towns in GROUPED.items():
-        every = len(towns) == sum(1 for row in pl.TOWNS.values() if row["county"] == county)
-        tiles.append((county, f"{'all ' if every else ''}{len(towns)} towns"))
-    tiles += [(r["town"]["name"], r["town"]["county"]) for r in RULESETS.values() if r["town"]["county"] not in GROUPED]
+    for area, towns in GROUPED.items():
+        tiles.append((area, f"{'all ' if len(towns) == AREA_SIZE[area] else ''}{len(towns)} {unit(towns)}"))
+    tiles += [(RULESETS[g]["town"]["name"], RULESETS[g]["town"]["county"]) for g in FULL if area_of(g) not in GROUPED]
     return tiles
 
 
@@ -2146,10 +2830,14 @@ def hook_sign(_towns=None):
     """The signature: a full-width black band with the hook, then one tile per verified area (all of them, not two)."""
     if len(RULESETS) < 2:
         return ""
-    tiles = "".join(f"<p><span>{esc(name)}</span><small>{esc(detail)}</small></p>" for name, detail in coverage_tiles())
-    return (f'<div class="hook band"><p class="eyebrow">Same pile of stuff.</p>'
-            f'<p class="hook-line">{len(RULESETS)} NJ towns. Different plans.</p>'
-            f'<div class="hook-towns hook-areas" aria-label="Where trip planning is verified">{tiles}</div></div>')
+    tiles = "".join(f'<p><span>{esc(name)}</span><small>{esc(detail)}</small><i class="sq" aria-hidden="true" style="--n:{len(GROUPED.get(name, [name]))}"></i></p>'
+                    for name, detail in coverage_tiles())
+    return (f'<div class="hook band"><div class="hook-top"><div><p class="eyebrow">Same pile of stuff.</p>'
+            f'<p class="hook-line">{"%d NJ towns" % len(RULESETS) if COVERED_STATES == ["NJ"] else coverage_count()}. Different plans.</p></div>'
+            f'<div class="hook-count" aria-hidden="true"><p class="hook-num">{len(FULL):,}</p><p>{"towns" if COVERED_STATES == ["NJ"] else "places"} covered</p></div></div>'
+            f'<div class="hook-towns hook-areas" aria-label="Towns OneTrip covers">{tiles}</div>'
+            '<p class="sq-key" aria-hidden="true"><i class="sq" style="--n:1"></i>One square is one town{" or area" if any(planned_as_area(g) for g in FULL) else ""}.</p>'
+            + (_towns or "") + '</div>')
 
 
 def hook_markup(legend, towns, extra="", eyebrow=""):
@@ -2160,25 +2848,38 @@ def hook_markup(legend, towns, extra="", eyebrow=""):
     return f'<div class="hook{extra}">{top}<p class="hook-line">{legend}</p>{pair}</div>'
 
 
-# Decorative block mosaic (the reference's colours). A fixed pattern so the page looks the same on every load.
-MOSAIC_PATTERN = "152634215364412536251643361524543162263415"
-
-
-def mosaic():
-    colours = {"1": "--dd-t1", "2": "--dd-t2", "3": "--dd-t3", "4": "--dd-t4", "5": "--dd-t5", "6": "--dd-t6"}
-    cells = "".join(f'<i style="--c:var({colours[c]})"></i>' for c in MOSAIC_PATTERN[:24])
-    return f'<div class="mosaic" aria-hidden="true">{cells}</div>'
-
-
 def verified_towns_text(strong=False):
     """'35 Burlington County towns, all 33 Ocean County towns and Old Bridge Township' (single towns by name)."""
     wrap = (lambda t: f"<strong>{esc(t)}</strong>") if strong else (lambda t: t)
     parts = []
-    for county, towns in GROUPED.items():
-        every = len(towns) == sum(1 for row in pl.TOWNS.values() if row["county"] == county)
-        parts.append(wrap(f"{'all ' if every else ''}{len(towns)} {county} towns"))
-    parts += [wrap(r["town"]["name"]) for g, r in RULESETS.items() if r["town"]["county"] not in GROUPED]
+    for area, towns in GROUPED.items():
+        parts.append(wrap(f"{'all ' if len(towns) == AREA_SIZE[area] else ''}{len(towns)} {area} {unit(towns)}"))
+    parts += [wrap(RULESETS[g]["town"]["name"]) for g in FULL if area_of(g) not in GROUPED]
     return ", ".join(parts[:-1]) + " and " + parts[-1] if len(parts) > 1 else "".join(parts)
+
+
+def hero_stage():
+    """The hero picture: the example pile in a row, a route line and a pin. Decoration only, so screen readers skip
+    it and it has no words. This is the finished picture; static/motion.js plays the pile that leads up to it."""
+    return (
+        '<div class="mast-stage" aria-hidden="true">'
+        '<svg class="st-route st-route-w" viewBox="0 0 812 400"><path d="M6 356H600C664 356 716 330 716 240"/></svg>'
+        '<svg class="st-route st-route-n" viewBox="0 0 100 200" preserveAspectRatio="none"><path d="M0 176H90"/></svg>'
+        '<span class="st-item st-laptop"><svg viewBox="0 0 76 76">'
+        '<rect class="a" x="14" y="20" width="48" height="36" rx="4"/><rect class="b" x="20" y="26" width="36" height="24" rx="2"/>'
+        '<path class="a" d="M14 56h48l8 12a4 4 0 0 1-3 6H9a4 4 0 0 1-3-6z"/></svg></span>'
+        '<span class="st-item st-bag"><svg viewBox="0 0 76 76">'
+        '<path class="a" d="M16 30h44l6 38a6 6 0 0 1-6 6H16a6 6 0 0 1-6-6z"/><path class="n" d="M26 38V20a12 12 0 0 1 24 0v18"/></svg></span>'
+        '<span class="st-item st-paint"><svg viewBox="0 0 76 76">'
+        '<path class="n" d="M16 30a22 22 0 0 1 44 0"/><rect class="a" x="12" y="28" width="52" height="46" rx="4"/>'
+        '<path class="c" d="M12 32a4 4 0 0 1 4-4h44a4 4 0 0 1 4 4v10c-5 0-5 10-11 10s-5-10-11-10-5 16-11 16-5-16-10-16-4 6-9 6z"/></svg></span>'
+        '<span class="st-item st-towels"><svg viewBox="0 0 76 76">'
+        '<rect class="a" x="8" y="56" width="60" height="18" rx="9"/><rect class="d" x="11" y="38" width="54" height="18" rx="9"/>'
+        '<rect class="b" x="8" y="20" width="60" height="18" rx="9"/></svg></span>'
+        '<span class="st-ring"></span>'
+        '<span class="st-pin"><svg viewBox="0 0 80 110">'
+        '<path class="p" d="M40 108S6 70 6 40a34 34 0 0 1 68 0c0 30-34 68-34 68z"/><path class="st-check" d="m25 41 11 11 20-22"/></svg></span>'
+        '</div>')
 
 
 def masthead():
@@ -2186,33 +2887,51 @@ def masthead():
     verified = verified_towns_text(strong=True)
     counties = [c.replace(" County", "") for c in planned_counties()]
     named = ", ".join(counties[:-1]) + (" and " if len(counties) > 1 else "") + counties[-1] if counties else ""
-    county_line = (f"In the other towns across {esc(named)} {'counties' if len(counties) > 1 else 'County'}, it also plans "
-                   "county-level drop-off trips for hazardous waste, from the county's own pages; those towns' own "
-                   "rules aren't verified. " if counties else "")
-    county_line += ("Every town in all 21 New Jersey counties gets its county's hazardous waste program, with dates "
-                    "only when the county has posted them. ")
+    county_line = (f"In the other towns across {esc(named)} {'counties' if len(counties) > 1 else 'County'}, it plans "
+                   "hazardous waste drop-offs only, from the county's own pages. OneTrip doesn't "
+                   "cover those towns' own policies yet. " if counties else "")
     how = ('<ol class="how" aria-label="How it works">'
-           "<li><span>1</span>Type your stuff, or snap a photo</li>"
-           "<li><span>2</span>Confirm what each item is</li>"
-           "<li><span>3</span>Get one trip from official rules</li></ol>")
+           f'<li><span>1</span>Type your stuff, or snap a photo{picture("photo.jpg", 1280, 960)}</li>'
+           f'<li><span>2</span>Confirm what each item is{picture("pile.jpg", 1280, 960)}</li>'
+           f'<li><span>3</span>Get one trip, with every stop planned{picture("car.jpg", 1280, 960)}</li></ol>')
     bar = ('<nav class="mast-bar" aria-label="OneTrip"><div class="mast-pill">'
-           f'<p class="mast-brand">{MARK}OneTrip</p><a href="#town">Plan a trip</a><a href="#about">Sources</a></div></nav>')
+           f'<p class="mast-brand">{MARK}OneTrip</p><span class="mast-links"><a href="#town">Plan a trip</a>'
+           '<a href="#about">Sources</a></span></div></nav>')
+    others = [pl.STATE_NAMES[s] for s in LOOKUP_STATES       # states with towns OneTrip can't plan yet
+              if s != "NJ" and any(row["state"] == s and g not in FULL_SET for g, row in pl.TOWNS.items())]
+    cov = (f'<p class="mast-cov">OneTrip plans full trips in {verified}. {county_line}Anywhere else in New Jersey, it '
+           "shows your county's hazardous waste program and the official directory."
+           + (f" Elsewhere in {join_and(others) if len(others) < 40 else 'the other states'}, it shows the state's official programs and where to look." if others else "") + "</p>")
     return (f'<a class="skip" href="#town">Skip to Step 1: your town</a>'
-            f'<header class="mast">{bar}<p class="mast-eyebrow">New Jersey household drop-off planner</p>'
-            "<h1>Turn a pile of stuff into one verified drop-off trip.</h1>"
-            '<p class="mast-lede">Type what you want to get rid of, or snap a photo of it. OneTrip suggests what each thing is, you confirm it, '
-            "and your town's official rules decide where it goes.</p>"
-            f'<p class="mast-cov">Trip planning is verified for {verified}. {county_line}Everything else points to the '
-            "official directory, and OneTrip says so.</p>"
-            + mosaic() + how + before_after() + hook_sign(towns) + "</header>")
+            f'<header class="mast">{bar}<div class="mast-hero">'
+            f'<p class="mast-eyebrow" data-enter>{"New Jersey household drop-off planner" if COVERED_STATES == ["NJ"] else ("Household drop-off planner for all 50 states" if len(ALL_STATES) >= 50 else "Household drop-off planner for " + states_phrase(ALL_STATES))}</p>'
+            '<h1 data-enter>Turn a pile of stuff into one trip.</h1>'
+            '<p class="mast-lede" data-enter>Type what you want to get rid of, or snap a photo of it. OneTrip '
+            "suggests what each thing is, you confirm it, and your town's official policies decide where it goes.</p>"
+            f'<p class="mast-fact" data-enter><span class="chip chip-ok">{icon("check")}{"%d New Jersey towns" % len(RULESETS) if COVERED_STATES == ["NJ"] else f"{coverage_count()} in {len(COVERED_STATES)} states"}</span> '
+            + (f"Every stop follows official local policies. Everywhere else in {'all 50 states' if len(ALL_STATES) >= 50 else states_phrase(ALL_STATES)}, OneTrip points you to your state's official programs.</p>"
+               if LIGHT else "Every stop follows official local policies</p>")
+            + '<p class="mast-go" data-enter><a class="btn-primary" href="#town">Plan my trip</a></p>'
+            + hero_stage() + '</div>'
+            + how + before_after() + hook_sign(cov) + "</header>")
 
 
-STEP_TILES = ("var(--dd-t2)", "var(--dd-t3)", "var(--dd-t4)", "var(--dd-t1)")
+FOOTER = (f'<div class="town-pic">{picture("town.jpg", 1536, 864)}</div>'
+          '<p class="foot band"><strong>Check before you go.</strong>A town or ZIP code is all OneTrip needs. If you add a '
+          "street address, it stays in your browser until you open directions in Google Maps. Policies and hours can change, so check the official sources "
+          "before you go.<small>The pictures on this page are illustrations made with AI, not real places. Built for "
+          "Arbiter Hacks V1 with Python, scikit-learn and Gradio.</small></p>")
+
+
+# Plain HTML on purpose: a Gradio textbox would send what is typed to the app. The page script reads this one.
+ADDRESS_BOX = ('<div class="addr"><label for="dd-address">Street address <span>(optional)</span></label>'
+               '<p id="dd-address-info">Finds your town and starts your directions. It stays in your browser.</p>'
+               '<input id="dd-address" type="text" autocomplete="street-address" aria-describedby="dd-address-info" '
+               f'placeholder="Street, town{", NJ" if COVERED_STATES == ["NJ"] else ""} and ZIP code"></div>')
 
 
 def step_heading(n, title, sub=""):
-    return (f'<div class="step-h"><p class="eyebrow" aria-hidden="true"><span class="step-n" style="--c:{STEP_TILES[n - 1]}">'
-            f'</span>Step {n} of 4</p><h2><span class="sr-only">Step {n} of 4: </span>{title}</h2></div>'
+    return (f'<div class="step-h"><p class="eyebrow" aria-hidden="true"><span class="step-n">{n}</span>Step {n} of 4</p><h2><span class="sr-only">Step {n} of 4: </span>{title}</h2></div>'
             + (f'<p class="step-sub">{sub}</p>' if sub else ""))
 
 
@@ -2225,14 +2944,15 @@ def photo_readiness():
                 "<strong>you label yourself</strong>. It's read on this "
                 "computer and deleted right away.</p></div>")
     return (f'<div class="cov"><span class="chip chip-ask">{icon("camera")}Photo suggestions: on, still in testing</span>'
-            "<p>One item per photo. OneTrip suggests what it is and <strong>you confirm it</strong>. It hasn't been "
-            "tested on phone photos yet, so check each suggestion. The photo is read on this computer and deleted "
+            "<p>A photo can show one item or a few. OneTrip adds a row for each kind of item it sees, and "
+            "<strong>you confirm each one</strong>. It hasn't been tested on phone photos yet, so check every row, "
+            "remove any that aren't there and add anything it missed. The photo is read on this computer and deleted "
             "right away.</p></div>")
 
 
 def town_choices():
-    """Every New Jersey town, verified ones first and marked."""
-    verified = sorted(((f"{pl.label(g)} (verified)", g) for g in RULESETS), key=lambda c: c[0])
+    """Every town in the lookup, the ones OneTrip can plan first."""
+    verified = sorted(((pl.label(g), g) for g in RULESETS), key=lambda c: c[0])
     others = sorted(((pl.label(g), g) for g in pl.TOWNS if g not in RULESETS), key=lambda c: c[0])
     return verified + others
 
@@ -2248,7 +2968,7 @@ def busy_off(elem_id, go=""):
     return f"() => {{ window.ddBusy && window.ddBusy('{elem_id}', false);{then} }}"
 
 
-gr.set_static_paths(paths=[ASSETS])  # the before/after pictures
+gr.set_static_paths(paths=[ASSETS, STATIC])  # the before/after pictures and the page scripts
 
 with gr.Blocks(title="OneTrip", analytics_enabled=False) as demo:
     rows_state = gr.State([])
@@ -2259,9 +2979,14 @@ with gr.Blocks(title="OneTrip", analytics_enabled=False) as demo:
 
     with gr.Column(elem_classes="step"):
         plain(value=step_heading(1, "Where are you?"))
-        town_dd = gr.Dropdown(town_choices(), value=CHESTERFIELD, label="Town or ZIP code (New Jersey)",
+        town_dd = gr.Dropdown(town_choices(), value=CHESTERFIELD, label="Town or ZIP code" if len(LOOKUP_STATES) >= 50 else f"Town or ZIP code ({WHERE})",
                               allow_custom_value=True, filterable=True, elem_id="town",
-                              info="Start typing a town, or type a 5-digit ZIP code and press Enter. No street address needed.")
+                              info=("Any US town or ZIP code. Start typing a town, or type a 5-digit ZIP code and press Enter."
+                                    if len(LOOKUP_STATES) >= 50 else "Start typing a town, or type a 5-digit ZIP code and press Enter."))
+        with gr.Row(elem_id="address-row"):
+            plain(value=ADDRESS_BOX)
+            address_btn = gr.Button("Use this address", size="sm", min_width=150, elem_id="address-btn")
+        address_place = gr.Textbox(visible=False)  # holds only a ZIP code or town name, never the address
         town_html = plain(value=town_status(CHESTERFIELD), elem_id="town-note")
         town_pick = gr.Radio([], label="Which town do you mean?", visible=False, elem_classes="quick-pick")
 
@@ -2277,7 +3002,7 @@ with gr.Blocks(title="OneTrip", analytics_enabled=False) as demo:
         with gr.Column(elem_id="photo-path"):
             plain(value='<h3 class="photo-h">Or snap a photo <span>(optional)</span></h3>')
             plain(value=photo_readiness(), elem_id="photo-ready")
-            photo_in = gr.Image(label="One item per photo", sources=["upload", "webcam"], type="filepath",
+            photo_in = gr.Image(label="A photo of one item or a few", sources=["upload", "webcam"], type="filepath",
                                 height=220, elem_id="photo", buttons=[],
                                 placeholder="Drop a photo here or click to upload. On a phone you can use the camera.")
             if phone.ENABLED:
@@ -2292,7 +3017,7 @@ with gr.Blocks(title="OneTrip", analytics_enabled=False) as demo:
 
     with gr.Column(visible=False, elem_classes="step", elem_id="review") as step2:
         plain(value=step_heading(3, "Check each item",
-                                 "OneTrip suggests what each one is. You confirm it before any rule is looked up."))
+                                 "OneTrip suggests what each one is. Fix anything that looks wrong."))
         review_html = plain(elem_id="review-line")
         status_md = gr.Markdown(elem_id="notice")
         groups, hints, dropdowns, radios, quicks, removes = [], [], [], [], [], []
@@ -2315,9 +3040,9 @@ with gr.Blocks(title="OneTrip", analytics_enabled=False) as demo:
             add_typed_btn = gr.Button("Add", scale=1, min_width=90, elem_id="add-typed-btn")
 
     with gr.Column(visible=False, elem_classes="step", elem_id="trip-step") as step3:
-        plain(value=step_heading(4, "Pick a day and get your plan"))
-        day_dd = gr.Dropdown(day_choices(), value="", label="Visit day", elem_id="day",
-                             info="Pick a day to check published closures and set-day items. Change it any time to compare.")
+        plain(value=step_heading(4, "Get your trip plan"))
+        day_dd = gr.Dropdown(day_choices(), value="", label="When do you want to go?", elem_id="day",
+                             info="Not sure yet? Leave it as it is.")
         plan_btn = gr.Button("Make my trip plan", variant="primary", visible=False, elem_id="plan-btn")
         plan_html = gr.HTML(PLAN_PLACEHOLDER, elem_id="plan", js_on_load=None)
         with gr.Group(visible=False, elem_classes="compare-box", elem_id="compare") as compare_box:
@@ -2330,9 +3055,7 @@ with gr.Blocks(title="OneTrip", analytics_enabled=False) as demo:
 
     with gr.Accordion("How OneTrip works, sources, and what still needs checking", open=False, elem_id="about"):
         gr.Markdown(about_markdown())
-    plain(value='<p class="foot band"><strong>Check before you go.</strong>OneTrip uses town and public facility addresses '
-                "only and never asks for your home address. Rules and hours can change, so check the official sources "
-                "before you go. Built for Arbiter Hacks V1 with Python, scikit-learn and Gradio.</p>")
+    plain(value=FOOTER)
 
     row_outputs = ([rows_state, status_md, plan_html] + groups + hints + dropdowns + radios + quicks
                    + [step2, step3, download_btn, plan_btn])
@@ -2378,7 +3101,7 @@ with gr.Blocks(title="OneTrip", analytics_enabled=False) as demo:
     plan_btn.click(make_plan, plan_inputs, plan_html, **quiet
                    ).then(after_plan, shown, extras, **quiet).then(None, None, None, js=busy_off("plan-btn"))
     compare_btn.click(show_compare, plan_inputs, [compare_html, switch_btn, compare_btn], **quiet
-                      ).then(None, None, None, js=busy_off("compare-btn"))
+                      ).then(None, None, None, js="() => { window.ddBusy && window.ddBusy('compare-btn', false); window.ddCompare && window.ddCompare(); }")
     # Changing the town or the day re-plans an existing trip, so the same items can be compared:
     # same pile of stuff, two towns (or two days), two different plans.
     town_outputs = [town_state, town_html, town_pick]
@@ -2388,6 +3111,8 @@ with gr.Blocks(title="OneTrip", analytics_enabled=False) as demo:
     changes = [town_dd.input(on_town, town_dd, town_outputs + [town_dd], **latest),
                town_pick.input(choose_town, town_pick, town_outputs, **latest
                                ).then(lambda geoid: gr.update(value=geoid), town_state, town_dd, **quiet),
+               address_btn.click(on_address, [address_place, town_state], town_outputs + [town_dd],
+                                 js="(_, town) => [window.ddPlace ? window.ddPlace() : null, town]", **latest),
                day_dd.input(lambda: None, None, None, **latest),
                switch_btn.click(switch_town, town_state, town_outputs + [town_dd], **latest)]
     refreshed = [change.then(refresh_all, shown, [plan_html] + extras, **quiet) for change in changes]
@@ -2406,7 +3131,7 @@ if phone.ENABLED:
         plain(value=f'<header class="phone-mast"><p class="mast-brand">{MARK}OneTrip</p>'
                     "<h1>Send a photo to your computer</h1></header>")
         phone_msg = plain(elem_id="phone-msg")
-        phone_cam = gr.Image(label="One item per photo", sources=["upload"], type="filepath", height=260,
+        phone_cam = gr.Image(label="A photo of one item or a few", sources=["upload"], type="filepath", height=260,
                              elem_id="phone-cam", buttons=[], placeholder="Tap here, then choose Take Photo.")
         plain(value='<p class="phone-note">The photo goes straight to the computer that showed the QR code. '
                     "OneTrip reads it there and deletes it right away. You confirm every item on the computer.</p>")

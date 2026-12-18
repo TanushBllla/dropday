@@ -1,0 +1,461 @@
+{
+  "region": "Castlewood district, Russell County, VA",
+  "town": {
+    "name": "Castlewood district",
+    "county": "Russell County, VA",
+    "geoid": "5116790632",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.russellcountyva.us/158/Solid-Waste, call Russell County Solid Waste at (276) 889-8000.",
+  "sources": {
+    "va_rc_solidwaste": {
+      "title": "Solid Waste | Russell County, VA",
+      "url": "https://www.russellcountyva.us/158/Solid-Waste",
+      "last_checked": "2026-12-15"
+    },
+    "va_rc_faq": {
+      "title": "Russell County Solid Waste FAQs",
+      "url": "https://www.russellcountyva.us/Faq.aspx?TID=23",
+      "last_checked": "2026-12-15"
+    },
+    "va_rc_schedule": {
+      "title": "Russell County Convenience Site Schedule",
+      "url": "https://www.russellcountyva.us/ImageRepository/Document?documentId=1353",
+      "last_checked": "2026-12-15"
+    },
+    "va_rc_rules": {
+      "title": "Russell County Solid Waste Site Rules",
+      "url": "https://www.russellcountyva.us/DocumentCenter/View/422",
+      "last_checked": "2026-12-15"
+    },
+    "va_rc_recycling": {
+      "title": "Russell County Solid Waste & Recycling",
+      "url": "https://www.russellcountyva.us/DocumentCenter/View/798/Russell-County-Solid-Waste-and-Recycling",
+      "last_checked": "2026-12-15"
+    },
+    "va_rc_fees": {
+      "title": "Solid Waste Transfer Station Fees",
+      "url": "https://www.russellcountyva.us/DocumentCenter/View/2348/Tipping-Fees---September-2026",
+      "last_checked": "2026-12-15"
+    },
+    "va_rc_brush": {
+      "title": "Russell County Transfer Station: Brush & Tree Sizes Accepted",
+      "url": "https://www.russellcountyva.us/DocumentCenter/View/533",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "State pages blocked",
+      "detail": "Virginia DEQ (deq.virginia.gov) returned 403 for every page tried, so no state policies were confirmed.",
+      "source": "va_rc_solidwaste"
+    },
+    {
+      "topic": "Facility address",
+      "detail": "County pages give no street address for the convenience sites. Only the Transfer Station address is posted.",
+      "source": "va_rc_fees"
+    },
+    {
+      "topic": "Holiday closures",
+      "detail": "Manned sites close on: New Year's Day, Martin Luther King Day, Washington's Birthday, Easter, Memorial Day, Juneteenth, Independence Day, Labor Day, Columbus Day, Veterans Day, Thanksgiving Day, Christmas Eve, Christmas Day. Exact dates were not listed, so closures are not filled in.",
+      "source": "va_rc_schedule"
+    },
+    {
+      "topic": "Conflicting recycling info",
+      "detail": "The county FAQ says cardboard only. A 2020 flyer lists electronics, aluminum cans and clothing at Lebanon.",
+      "source": "va_rc_faq"
+    },
+    {
+      "topic": "Residents only",
+      "detail": "Only Russell County household trash is accepted at the sites. Tires, brush, commercial trash and truckloads go to the Transfer Station.",
+      "source": "va_rc_rules"
+    },
+    {
+      "topic": "Solid waste office",
+      "detail": "The county Solid Waste page lists its office at (276) 415-9102, Monday to Friday 8:30 AM to 4:30 PM. The main county number (276) 889-8000 is used elsewhere in this file.",
+      "source": "va_rc_solidwaste"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Russell County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "va_rc_solidwaste"
+    }
+  ],
+  "facilities": {
+    "va_rc_transfer": {
+      "name": "Russell County Solid Waste Transfer Station",
+      "address": "1786 Century Farm Rd, Castlewood, VA 24224",
+      "where": "Century Farm Road, Castlewood",
+      "regular_hours": {
+        "Mon": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "Tue": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "Wed": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "Thu": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "Fri": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ]
+      },
+      "phone": "(276) 889-8000",
+      "sources": [
+        "va_rc_fees",
+        "va_rc_rules",
+        "va_rc_brush"
+      ],
+      "schedule_notes": [
+        "No loads accepted after 3:30 PM.",
+        "Fees apply, paid at the site: brush and yard waste $80 per ton, $5 minimum; passenger tires $5 each (1 to 5)."
+      ],
+      "closures": [],
+      "closures_checked": false,
+      "eligibility_known": true,
+      "eligibility": [
+        "Waste generated in Russell County only."
+      ],
+      "prep": [
+        "Pay by cash, check or card (2.5% card fee).",
+        "Brush limits: limbs up to 4 inches across and 4 feet long; logs up to 30 inches across and 36 inches long; stumps and roots no bigger than 30 by 30 inches."
+      ]
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "An older county flyer (2020) says the Lebanon site took electronics but not TVs. The current county FAQ says the recycling sites take cardboard only. Call (276) 889-8000 to ask if electronics are still taken. Call Russell County Solid Waste at (276) 889-8000.",
+        "sources": [
+          "va_rc_recycling",
+          "va_rc_faq"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "An older county flyer (2020) says the Lebanon site took electronics but not TVs. The current county FAQ says the recycling sites take cardboard only. Call (276) 889-8000 to ask if electronics are still taken. Call Russell County Solid Waste at (276) 889-8000.",
+        "sources": [
+          "va_rc_recycling",
+          "va_rc_faq"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The county's 2020 flyer says paper and plastic are no longer recycled and should go in the trash compactors. The site policies still say to recycle plastic. Call (276) 889-8000 to ask which applies. Call Russell County Solid Waste at (276) 889-8000.",
+        "sources": [
+          "va_rc_recycling",
+          "va_rc_rules"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "Russell County's pages do not list this item, and Virginia's environmental agency website (DEQ) refused our request, so no state rule was confirmed. Call Russell County Solid Waste at (276) 889-8000 before you go. Call Russell County Solid Waste at (276) 889-8000.",
+          "sources": [
+            "va_rc_faq"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "Russell County's pages do not list this item, and Virginia's environmental agency website (DEQ) refused our request, so no state rule was confirmed. Call Russell County Solid Waste at (276) 889-8000 before you go. Call Russell County Solid Waste at (276) 889-8000.",
+          "sources": [
+            "va_rc_faq"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. Russell County's pages do not list this item, and Virginia's environmental agency website (DEQ) refused our request, so no state rule was confirmed. Call Russell County Solid Waste at (276) 889-8000 before you go. Call Russell County Solid Waste at (276) 889-8000.",
+          "sources": [
+            "va_rc_faq"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "Russell County's pages do not list this item, and Virginia's environmental agency website (DEQ) refused our request, so no state rule was confirmed. Call Russell County Solid Waste at (276) 889-8000 before you go. Call Russell County Solid Waste at (276) 889-8000.",
+          "sources": [
+            "va_rc_faq"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "Russell County's pages do not list this item, and Virginia's environmental agency website (DEQ) refused our request, so no state rule was confirmed. Call Russell County Solid Waste at (276) 889-8000 before you go. Call Russell County Solid Waste at (276) 889-8000.",
+          "sources": [
+            "va_rc_faq"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "Russell County's pages do not list this item, and Virginia's environmental agency website (DEQ) refused our request, so no state rule was confirmed. Call Russell County Solid Waste at (276) 889-8000 before you go. Call Russell County Solid Waste at (276) 889-8000.",
+          "sources": [
+            "va_rc_faq"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. Russell County's pages do not list this item, and Virginia's environmental agency website (DEQ) refused our request, so no state rule was confirmed. Call Russell County Solid Waste at (276) 889-8000 before you go. Call Russell County Solid Waste at (276) 889-8000.",
+          "sources": [
+            "va_rc_faq"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "Russell County's pages do not list this item, and Virginia's environmental agency website (DEQ) refused our request, so no state rule was confirmed. Call Russell County Solid Waste at (276) 889-8000 before you go. Call Russell County Solid Waste at (276) 889-8000.",
+        "sources": [
+          "va_rc_faq"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "The county's convenience sites take household trash only, and no county hazardous waste program was found. Russell County's pages do not list this item, and Virginia's environmental agency website (DEQ) refused our request, so no state rule was confirmed. Call Russell County Solid Waste at (276) 889-8000 before you go. Call Russell County Solid Waste at (276) 889-8000.",
+        "sources": [
+          "va_rc_faq"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "An older county flyer (2020) lists clothing and shoes at the Lebanon site. The current county FAQ lists cardboard only. Call (276) 889-8000 to confirm. Call Russell County Solid Waste at (276) 889-8000.",
+        "sources": [
+          "va_rc_recycling",
+          "va_rc_faq"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "facility",
+        "facility": "va_rc_transfer",
+        "why": "The county's fee sheet lists brush and yard waste at the Transfer Station in Castlewood for $80 per ton ($5 minimum). The convenience sites do not take brush. Limbs must be no thicker than 4 inches and 4 feet long.",
+        "sources": [
+          "va_rc_fees",
+          "va_rc_rules",
+          "va_rc_brush"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "va_rc_faq",
+          "va_rc_recycling"
+        ],
+        "why": "OneTrip couldn't confirm Castlewood district's curbside pickup for paper and cardboard. Call Russell County Solid Waste at (276) 889-8000."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "Russell County's pages do not list this item, and Virginia's environmental agency website (DEQ) refused our request, so no state rule was confirmed. Call Russell County Solid Waste at (276) 889-8000 before you go. Call Russell County Solid Waste at (276) 889-8000.",
+          "sources": [
+            "va_rc_faq"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "Russell County's pages do not list this item, and Virginia's environmental agency website (DEQ) refused our request, so no state rule was confirmed. Call Russell County Solid Waste at (276) 889-8000 before you go. Call Russell County Solid Waste at (276) 889-8000.",
+          "sources": [
+            "va_rc_faq"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "Russell County's pages do not list this item, and Virginia's environmental agency website (DEQ) refused our request, so no state rule was confirmed. Call Russell County Solid Waste at (276) 889-8000 before you go. Call Russell County Solid Waste at (276) 889-8000.",
+          "sources": [
+            "va_rc_faq"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. Russell County's pages do not list this item, and Virginia's environmental agency website (DEQ) refused our request, so no state rule was confirmed. Call Russell County Solid Waste at (276) 889-8000 before you go. Call Russell County Solid Waste at (276) 889-8000.",
+          "sources": [
+            "va_rc_faq"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Castlewood district's policy for bottles and cans, so it won't guess. Call Russell County Solid Waste at (276) 889-8000.",
+        "sources": [
+          "va_rc_solidwaste"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Castlewood district's policy for fluorescent tubes, so it won't guess. Call Russell County Solid Waste at (276) 889-8000.",
+          "sources": [
+            "va_rc_solidwaste"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Castlewood district's policy for CFLs, so it won't guess. Call Russell County Solid Waste at (276) 889-8000.",
+          "sources": [
+            "va_rc_solidwaste"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Castlewood district's policy for LED and older-style bulbs, so it won't guess. Call Russell County Solid Waste at (276) 889-8000.",
+          "sources": [
+            "va_rc_solidwaste"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Russell County Solid Waste at (276) 889-8000.",
+          "sources": [
+            "va_rc_solidwaste"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Castlewood district's policy for car tires, so it won't guess. Call Russell County Solid Waste at (276) 889-8000.",
+        "sources": [
+          "va_rc_solidwaste"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Castlewood district's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Russell County Solid Waste at (276) 889-8000.",
+          "sources": [
+            "va_rc_solidwaste"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Castlewood district's policy for large appliances, so it won't guess. Call Russell County Solid Waste at (276) 889-8000.",
+          "sources": [
+            "va_rc_solidwaste"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Castlewood district's policy for scrap metal, so it won't guess. Call Russell County Solid Waste at (276) 889-8000.",
+          "sources": [
+            "va_rc_solidwaste"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Russell County Solid Waste at (276) 889-8000.",
+          "sources": [
+            "va_rc_solidwaste"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Castlewood district's policy for propane tanks, so it won't guess. Call Russell County Solid Waste at (276) 889-8000.",
+          "sources": [
+            "va_rc_solidwaste"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Castlewood district sends these, so it won't guess. Never put one in the trash or recycling. Call Russell County Solid Waste at (276) 889-8000.",
+          "sources": [
+            "va_rc_solidwaste"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Russell County Solid Waste at (276) 889-8000.",
+          "sources": [
+            "va_rc_solidwaste"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "va_rc_solidwaste"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

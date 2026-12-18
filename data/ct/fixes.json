@@ -1,0 +1,194 @@
+{
+  "_about": "Corrections from the 2026-12-15 sanity audit: an auditor read every planned town stop against the town's own words, and a second reader tried to refute each fix. Only fixes that survived are here. scripts/build_county_rules.py applies them.",
+  "checked": "2026-12-15",
+  "fixes": [
+    {
+      "geoid": "0900302060",
+      "town": "Avon",
+      "action": "verify_item",
+      "facility": "avon_dropoff",
+      "items": [
+        "paint|Latex or water-based"
+      ],
+      "why": "Avon's transfer station takes latex paint only from April 1 to October 1. Outside those dates the paint area is closed. Check with the Avon transfer station before you bring paint.",
+      "evidence": "accepts_quote (Avon town page): \"Paint (Open April 1st - October 1st)\"; schedule_notes: \"Paint facility is open April 1st to October 1st only.\" The why text itself says paint is taken only from April 1 to October 1, but the paint stop uses the year-round Tue/Fri/Sat hours."
+    },
+    {
+      "geoid": "0900508210",
+      "town": "Bridgewater",
+      "action": "verify_item",
+      "facility": "bridgewater_dropoff",
+      "items": [
+        "light_bulbs|Fluorescent tube"
+      ],
+      "why": "Bridgewater's e-waste list names spiral CFL bulbs but not long fluorescent tubes, and it says lamps and lights are not accepted. Call Bridgewater Public Works before bringing tubes.",
+      "evidence": "accepts_quote E-waste list: \"CFL's, ...\" and \"UNACCEPTABLE: Vacuum Cleaners, Air Conditioners, Lamps/Lights\". dropday_decisions: \"Fluorescent set to drop-off for CFLs only; tubes are not named on the e-waste list.\" The why text says: \"Fluorescent tubes are not named, and lamps/lights are listed as unacceptable.\""
+    },
+    {
+      "geoid": "0900508210",
+      "town": "Bridgewater",
+      "action": "verify_item",
+      "facility": "bridgewater_dropoff",
+      "items": [
+        "metal_appliances|Fridge, freezer, AC, or dehumidifier"
+      ],
+      "why": "Bridgewater takes refrigerators and freezers, but its e-waste list says air conditioners and dehumidifiers are not accepted. Call Bridgewater Public Works before bringing a cooling appliance.",
+      "evidence": "accepts_quote: \"UNACCEPTABLE: Vacuum Cleaners, Air Conditioners, Lamps/Lights, Dehumidifiers, Small Kitchen Appliances. White Goods (Refrigerators, Stoves, Washers, Dryers, Hot Water Tanks, etc): These items can go in E-Waste ONLY for the towns of Bethel, Bridgewater and Redding.\" The why text says: \"Air conditioners and dehumidifiers are listed as unacceptable in e-waste.\""
+    },
+    {
+      "geoid": "0900304300",
+      "town": "Berlin",
+      "action": "verify_item",
+      "facility": "berlin_dropoff",
+      "items": [
+        "light_bulbs|Compact fluorescent (CFL, the spiral kind)"
+      ],
+      "why": "Berlin's accepted list names only long fluorescent tube bulbs, not the spiral CFL kind. Ask the Berlin transfer station (860-828-7022) whether it takes CFLs before bringing them.",
+      "evidence": "accepts_quote (Berlin acceptable items): \"Fluorescent Tube Light Bulbs\". No CFLs appear anywhere in the list. The CFL why text only says: \"Fluorescent tube light bulbs are accepted at the transfer station.\""
+    },
+    {
+      "geoid": "0900118500",
+      "town": "Danbury",
+      "action": "verify_item",
+      "facility": "danbury_dropoff",
+      "items": [
+        "metal_appliances|Fridge, freezer, AC, or dehumidifier",
+        "metal_appliances|Washer, dryer, stove, or dishwasher"
+      ],
+      "why": "Danbury's recycling page says appliances are taken 'at the transfer station' but doesn't say which one. It also says bulky items go to the Oak Ridge Transfer Station, not the Mom & Pop. Call HRRA at (203) 743-0405 before you go to ask which site takes your appliance.",
+      "evidence": "HRRA Information-Danbury page (https://hrra.org/information-danbury/), fetched again during review: 'Appliances with and without Freon are accepted at the transfer station' (no site named). The same page says 'Bulky waste, construction and demolition material is NOT accepted at the MOM & POP, but is accepted at the Oak Ridge Waste', and its bulky fee list is headed 'Accepted at Oak Ridge Transfer Station'. The researchers' checker decision and the why text both tell residents to call first."
+    },
+    {
+      "geoid": "0900517240",
+      "town": "Cornwall",
+      "action": "verify_item",
+      "facility": "cornwall_dropoff",
+      "items": [
+        "metal_appliances|Fridge, freezer, AC, or dehumidifier"
+      ],
+      "why": "Cornwall Transfer Station doesn't take bulky items like fridges and air conditioners on Sundays, and takes them only when it has space. Call the station at 860-672-4079 before you bring one.",
+      "evidence": "Schedule notes: 'No bulky waste on Sundays.' and 'Bulky waste accepted only when space is available; call first at 860-672-4079.' The item's own why says 'Not on Sundays (bulky waste).' The weekly hours include Sun 08:00-11:00 and there are no item-specific hours, so the planner can send a fridge on a Sunday."
+    },
+    {
+      "geoid": "0900722490",
+      "town": "East Hampton",
+      "action": "verify_item",
+      "facility": "east_hampton_dropoff",
+      "items": [
+        "propane_tank|Grill tank (about 20 pounds)"
+      ],
+      "why": "East Hampton's transfer station fee list only mentions propane tanks with the valve taken off, and grill tanks usually still have theirs. Call the town at 860-267-4747 before you bring a grill tank.",
+      "evidence": "The planned item's own why text says: \"The fee list only names 'Propane Tanks w/o valves' (no charge). A grill tank with its valve still on is not listed, so ask staff first.\" The site's accepts_quote (bulky waste, metal, waste oil, batteries, leaves, brush, electronics) does not name propane tanks at all."
+    },
+    {
+      "geoid": "0900552630",
+      "town": "New Milford",
+      "action": "verify_item",
+      "facility": "new_milford_dropoff",
+      "items": [
+        "light_bulbs|Fluorescent tube"
+      ],
+      "why": "The New Milford Recycling Center lists compact fluorescent (CFL) bulbs only. It doesn't mention long fluorescent tubes, so call the Recycling Center before you bring tubes.",
+      "evidence": "The planned why text says: 'Compact fluorescent (CFL) bulbs are accepted as electronic waste. Tubes are not mentioned.' The operator's accepted-electronics list (nmctrecycling.org, linked from the town page) names CFLs and no tubes."
+    },
+    {
+      "geoid": "0900352140",
+      "town": "Newington",
+      "action": "verify_item",
+      "facility": "newington_dropoff",
+      "items": [
+        "propane_tank|Grill tank (about 20 pounds)"
+      ],
+      "why": "Newington's gas cylinder page says it takes cylinders under 20 pounds, so a standard 20-pound grill tank may not be accepted. Call the Newington Transfer Station before you bring one.",
+      "evidence": "The planned why text says: 'Gas cylinders under twenty pounds, including propane, are taken at the Transfer Station.' The researchers' unverified note asks 'Whether a standard 20 lb propane tank is taken (the page says cylinders under twenty pounds)'. The decision adds that 'a 20 lb grill tank's fit is not certain'."
+    },
+    {
+      "geoid": "0900566420",
+      "town": "Salisbury",
+      "action": "verify_item",
+      "facility": "salisbury_dropoff",
+      "items": [
+        "yard_waste"
+      ],
+      "why": "The Salisbury/Sharon Transfer Station takes leaves only from September to December and from March to May, in brown paper bags. It does not take grass clippings, and brush is not on its list. Check with the transfer station before you go, especially from January to February or June to August.",
+      "evidence": "Research accepts_quote (Salisbury/Sharon Transfer Station): \"Leaves & Christmas Trees: Leaves Sept-Dec & Mar-May MUST be in paper bags. NO CLIPPINGS/GRASS.\" The planned why text itself says \"Leaves only, in brown paper bags, September-December and March-May. No grass clippings and no brush.\" The site's weekly hours are used all year, so the plan could send a resident in January-February or June-August, when leaves are not taken."
+    },
+    {
+      "geoid": "0901559980",
+      "town": "Plainfield",
+      "action": "verify_item",
+      "facility": "plainfield_dropoff",
+      "items": [
+        "metal_appliances|Fridge, freezer, AC, or dehumidifier"
+      ],
+      "why": "The town's list names air conditioners as bulky waste but does not name refrigerators, freezers or dehumidifiers. Check with the Plainfield transfer station or the Town before bringing a fridge, freezer or dehumidifier.",
+      "evidence": "Research accepts_quote (Plainfield Bulky Waste Transfer Station): \"Bulky Waste – Box springs, mattresses, stuffed chairs, wood furniture, EMPTY propane tanks, air conditioners, electronics ...\". The planned why text itself says \"Air conditioners are listed as bulky waste. Refrigerators and freezers are not named.\" Planning the whole fridge/freezer/AC/dehumidifier group there is not supported."
+    },
+    {
+      "geoid": "0901369220",
+      "town": "Somers",
+      "action": "verify_item",
+      "facility": "somers_dropoff",
+      "items": [
+        "paint|Latex or water-based"
+      ],
+      "why": "Somers takes paint only at the PaintCare shed on the first Saturday of the month, April through October, not during regular Recycling Center hours. Check with Somers Public Works before you bring paint.",
+      "evidence": "Digest why text for Somers Recycling Center: 'Paint is taken only at the PaintCare shed on the first Saturday of the month, April through October.' Research booklet quote: 'Paintcare Shed (First Saturday - April through October)'; schedule_notes: 'PaintCare shed: first Saturday of the month, April through October.'"
+    },
+    {
+      "geoid": "0900567960",
+      "town": "Sharon",
+      "action": "verify_item",
+      "facility": "sharon_dropoff",
+      "items": [
+        "yard_waste"
+      ],
+      "why": "The Salisbury/Sharon Transfer Station takes leaves only from September to December and March to May, and they must be in brown paper bags. It does not take brush or grass. Check with the transfer station before you bring yard waste.",
+      "evidence": "Research accepts_quote (2023-24 User Guide, salisburysharontransferstation.com): 'Leaves Sept-Dec & Mar-May MUST be in paper bags. NO CLIPPINGS/GRASS.' Digest why: 'Leaves only, in brown paper bags, September-December and March-May. No grass clippings and no brush.' The stop is planned for every week of the year."
+    },
+    {
+      "geoid": "0900587910",
+      "town": "Woodbury",
+      "action": "verify_item",
+      "facility": "woodbury_dropoff",
+      "items": [
+        "light_bulbs|Compact fluorescent (CFL, the spiral kind)"
+      ],
+      "why": "The Woodbury Transfer Station brochure says it does not take CFL (spiral) bulbs, only fluorescent tubes. Call the transfer station or the town to ask where CFLs should go.",
+      "evidence": "Woodbury accepts_quote (town residential brochure): 'FLOURESCENT BULBS – placed in area where electronics are held. NO: CFL's or broken bulbs.' The research decision also says 'CFLs are excluded'. The planned why text itself repeats 'No CFLs or broken bulbs.'"
+    },
+    {
+      "geoid": "0901588190",
+      "town": "Woodstock",
+      "action": "verify_item",
+      "facility": "woodstock_dropoff",
+      "items": [
+        "paint|Latex or water-based"
+      ],
+      "why": "Woodstock takes paint only on Tuesday, Friday and Saturday mornings, not in the afternoon or on Sundays. Ask the transfer station attendant for the exact paint drop-off times before you go.",
+      "evidence": "Woodstock accepts_quote: 'Paint— Tuesday, Friday and Saturday morning • Architectural paint only'. Schedule notes: 'Paint is taken Tuesday, Friday and Saturday morning only; see an attendant.' Decision: 'Paint has no separate clock hours because the town says only Tuesday, Friday and Saturday morning.' But paint is planned on the main site's hours: Tue/Fri/Sat/Sun 10:00-15:45."
+    },
+    {
+      "geoid": "0900586440",
+      "town": "Winchester",
+      "action": "verify_item",
+      "facility": "winchester_dropoff",
+      "items": [
+        "electronics"
+      ],
+      "why": "At Regional Refuse (RRDD1), all TVs go to the upper lot, which is closed on Wednesday evenings (4-7 PM). Bring TVs during the regular daytime hours. Other electronics can still be dropped off Wednesday evening.",
+      "evidence": "Winchester research schedule note: 'Televisions go to the upper lot, which is closed on Wednesday evenings. Bring TVs during daytime hours.' The hours_quote says Wednesday 4-7 PM is 'Limited access — the upper lot and scale are closed.' The electronics item (TVs) is still planned on hours that include Wed 16:00-19:00."
+    },
+    {
+      "geoid": "0900586440",
+      "town": "Winchester",
+      "action": "verify_item",
+      "facility": "winchester_dropoff",
+      "items": [
+        "metal_appliances|Pipes, pots, tools, or other metal"
+      ],
+      "why": "Scrap metal is not on Regional Refuse's (RRDD1) list of items taken on Wednesday evenings, and larger metal goes to the upper lot, which is closed then. Bring scrap metal during the regular daytime hours (Mon, Wed, Fri, Sat 7 AM-3 PM), or call RRDD1 first.",
+      "evidence": "Winchester decision: 'RRDD1's list of what residents may bring on Wednesday nights (paint, propane tanks, lightbulbs, batteries, food waste, e-waste, recycling, Styrofoam) does not include motor oil' (it does not include metal either). The why text says 'larger items go to the upper lot', and the hours_quote says the upper lot is closed Wednesday evening. Scrap metal is still planned on hours that include Wed 16:00-19:00."
+    }
+  ]
+}

@@ -1,0 +1,407 @@
+{
+  "region": "District 3 area, Stone County, MS",
+  "town": {
+    "name": "District 3 area",
+    "county": "Stone County, MS",
+    "geoid": "2813192070",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.mdeq.ms.gov/land/waste-division/solid-waste-management-programs/recycling/, call Jennifer Wells, State Recycling Coordinator, MDEQ at 601-961-5739.",
+  "sources": {
+    "ms_stone_rsw": {
+      "title": "Road & Solid Waste Department, Stone County Board of Supervisors",
+      "url": "https://www.stonecountyms.gov/road-solid-waste-department/",
+      "last_checked": "2026-12-15"
+    },
+    "ms_stone_notice": {
+      "title": "Stone County Solid Waste Public Notice (garbage pickup rules)",
+      "url": "https://www.stonecountyms.gov/wp-content/uploads/2024/12/Solid-Waste-Public-Notice-1.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "ms_mdeq_dir_stone": {
+      "title": "MDEQ Mississippi Recycling Directory: Stone County",
+      "url": "https://www.mdeq.ms.gov/land/waste-division/solid-waste-management-programs/recycling/recycling-directory/stone-county/",
+      "last_checked": "2026-12-15"
+    },
+    "ms_mdeq_dir": {
+      "title": "MDEQ Mississippi Recycling Directory",
+      "url": "https://www.mdeq.ms.gov/land/waste-division/solid-waste-management-programs/recycling/recycling-directory/",
+      "last_checked": "2026-12-15"
+    },
+    "ms_mdeq_recycling": {
+      "title": "MDEQ Recycling and Waste Reduction Programs",
+      "url": "https://www.mdeq.ms.gov/land/waste-division/solid-waste-management-programs/recycling/",
+      "last_checked": "2026-12-15"
+    },
+    "ms_mdeq_ewaste": {
+      "title": "MDEQ Electronic Waste",
+      "url": "https://www.mdeq.ms.gov/land/waste-division/solid-waste-management-programs/electronic-waste/",
+      "last_checked": "2026-12-15"
+    },
+    "ms_mdeq_hhw": {
+      "title": "MDEQ Household Hazardous Waste",
+      "url": "https://www.mdeq.ms.gov/household-hazardous-waste/",
+      "last_checked": "2026-12-15"
+    },
+    "ms_mdeq_hhw_guide": {
+      "title": "MDEQ Guide to Household Hazardous Waste (PDF)",
+      "url": "https://www.mdeq.ms.gov/wp-content/uploads/2019/03/Guide-to-Household-Hazardous-Waste.pdf",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No county recycling or hazardous waste program found",
+      "detail": "MDEQ's recycling directory says community recycling programs are not currently available in Stone County. The county pages checked list no household hazardous waste, electronics or recycling drop-off, and no event dates.",
+      "source": "ms_mdeq_dir_stone"
+    },
+    {
+      "topic": "County waste notice is old",
+      "detail": "The county's Solid Waste Public Notice says pickup is household garbage only (no grass clippings, furniture or scrap metal; those go to a Class I rubbish site) and bags must be tied, under 25 pounds, out by 7 a.m. The file is undated (metadata 2013/2017). The rubbish site location is not given. Garbage contractor: A1-McDuffie, 251-649-3819.",
+      "source": "ms_stone_notice"
+    },
+    {
+      "topic": "Appliances and tires only",
+      "detail": "The only county drop-off found takes appliances and waste tires on Saturdays, 8 a.m. to 4 p.m., at 523 South 1st Street, Wiggins. It takes none of the OneTrip item types.",
+      "source": "ms_stone_rsw"
+    },
+    {
+      "topic": "No statewide stewardship program found",
+      "detail": "MDEQ's pages checked show no statewide paint, e-waste, thermostat or battery stewardship program with an official drop-off list. MDEQ's e-waste program is informational. Not checked beyond MDEQ pages.",
+      "source": "ms_mdeq_ewaste"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Stone County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "ms_stone_rsw"
+    }
+  ],
+  "facilities": {},
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "MDEQ's e-waste page is informational only and lists no Stone County drop-off, and MDEQ says community recycling programs are not currently available in the county. Call the county road department at 601-928-9261 to ask if there is anywhere to take TVs and computers. Call Jennifer Wells, State Recycling Coordinator, MDEQ at 601-961-5739.",
+        "sources": [
+          "ms_mdeq_ewaste",
+          "ms_mdeq_dir_stone",
+          "ms_stone_rsw"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "MDEQ's e-waste page is informational only and lists no Stone County drop-off, and MDEQ says community recycling programs are not currently available in the county. Call the county road department at 601-928-9261 to ask if there is anywhere to take TVs and computers. Call Jennifer Wells, State Recycling Coordinator, MDEQ at 601-961-5739.",
+        "sources": [
+          "ms_mdeq_ewaste",
+          "ms_mdeq_dir_stone",
+          "ms_stone_rsw"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The sources checked do not mention recycling plastic bags. Stone County lists no drop-off for them, and MDEQ says community recycling programs are not currently available in the county. Call Jennifer Wells, State Recycling Coordinator, MDEQ at 601-961-5739.",
+        "sources": [
+          "ms_mdeq_dir_stone"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "MDEQ says to use up paint, give it away, or take it to a household hazardous waste event or permanent site if one is held nearby. No such event or site is listed for Stone County. If none is available, MDEQ says paint can be mixed with oil dry, sawdust or kitty litter, sealed in a plastic bag and put in the garbage. Call Jennifer Wells, State Recycling Coordinator, MDEQ at 601-961-5739.",
+          "sources": [
+            "ms_mdeq_hhw",
+            "ms_mdeq_dir_stone"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "home",
+          "why": "No trip needed: MDEQ says latex or water-based paint can be left open to dry out, or mixed with kitty litter or sawdust, then put out with the garbage. Use it up or give it away first if you can.",
+          "sources": [
+            "ms_mdeq_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. MDEQ says to use up paint, give it away, or take it to a household hazardous waste event or permanent site if one is held nearby. No such event or site is listed for Stone County. If none is available, MDEQ says paint can be mixed with oil dry, sawdust or kitty litter, sealed in a plastic bag and put in the garbage. No trip needed: MDEQ says latex or water-based paint can be left open to dry out, or mixed with kitty litter or sawdust, then put out with the garbage. Use it up or give it away first if you can. Call Jennifer Wells, State Recycling Coordinator, MDEQ at 601-961-5739.",
+          "sources": [
+            "ms_mdeq_hhw",
+            "ms_mdeq_dir_stone"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "The sources checked do not say if alkaline batteries may go in the trash. MDEQ says not to put household hazardous waste in the trash and to use a collection event if one is held. No event is listed for Stone County. Call Jennifer Wells, State Recycling Coordinator, MDEQ at 601-961-5739.",
+          "sources": [
+            "ms_mdeq_hhw_guide",
+            "ms_mdeq_dir_stone"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "No official Stone County or MDEQ page checked lists a drop-off for rechargeable or lithium batteries. MDEQ says to find auto shops and similar places that take batteries. Mississippi has no statewide program with an official drop-off list that we found. Call Jennifer Wells, State Recycling Coordinator, MDEQ at 601-961-5739.",
+          "sources": [
+            "ms_mdeq_hhw_guide",
+            "ms_mdeq_dir_stone"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "MDEQ says to look for auto repair shops, quick lube stations or gas stations that recycle used batteries. No specific place is listed for Stone County. Call Jennifer Wells, State Recycling Coordinator, MDEQ at 601-961-5739.",
+          "sources": [
+            "ms_mdeq_hhw_guide"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. The sources checked do not say if alkaline batteries may go in the trash. MDEQ says not to put household hazardous waste in the trash and to use a collection event if one is held. No event is listed for Stone County. No official Stone County or MDEQ page checked lists a drop-off for rechargeable or lithium batteries. MDEQ says to find auto shops and similar places that take batteries. Mississippi has no statewide program with an official drop-off list that we found. MDEQ says to look for auto repair shops, quick lube stations or gas stations that recycle used batteries. No specific place is listed for Stone County. Call Jennifer Wells, State Recycling Coordinator, MDEQ at 601-961-5739.",
+          "sources": [
+            "ms_mdeq_hhw_guide",
+            "ms_mdeq_dir_stone"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "MDEQ says to use auto repair shops, quick lube stations or gas stations that recycle used motor oil. No specific place is listed for Stone County. Call Jennifer Wells, State Recycling Coordinator, MDEQ at 601-961-5739.",
+        "sources": [
+          "ms_mdeq_hhw_guide"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "MDEQ says household hazardous waste such as pesticides, gasoline and antifreeze should go to a collection event or a permanent site if one is held nearby, and must not go in the trash or sink. No event or site is listed for Stone County. Call Jennifer Wells, State Recycling Coordinator, MDEQ at 601-961-5739.",
+        "sources": [
+          "ms_mdeq_hhw",
+          "ms_mdeq_hhw_guide",
+          "ms_mdeq_dir_stone"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The sources checked do not mention clothing or textiles. Stone County's pages list no drop-off for this, and MDEQ says community recycling programs are not currently available in the county. Call Jennifer Wells, State Recycling Coordinator, MDEQ at 601-961-5739.",
+        "sources": [
+          "ms_mdeq_dir_stone"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "The county's solid waste notice says county garbage pickup takes household garbage only and does not pick up grass clippings; they must go to a Class I rubbish site. The notice does not say where that site is or its hours. Call 601-928-9261. Call Jennifer Wells, State Recycling Coordinator, MDEQ at 601-961-5739.",
+        "sources": [
+          "ms_stone_notice",
+          "ms_stone_rsw"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "ms_stone_rsw",
+          "ms_stone_notice",
+          "ms_mdeq_dir_stone"
+        ],
+        "why": "OneTrip couldn't confirm District 3 area's curbside pickup for paper and cardboard. Call Jennifer Wells, State Recycling Coordinator, MDEQ at 601-961-5739."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "home",
+          "why": "No trip needed: MDEQ says completely empty containers can be put in the trash. Some communities recycle them, but none is listed for Stone County.",
+          "sources": [
+            "ms_mdeq_hhw_guide"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "Spray paint that is not empty counts as household hazardous waste. MDEQ says to take it to a collection event or permanent site if one is held nearby, and not to put it in the trash. None is listed for Stone County. Call Jennifer Wells, State Recycling Coordinator, MDEQ at 601-961-5739.",
+          "sources": [
+            "ms_mdeq_hhw_guide",
+            "ms_mdeq_dir_stone"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "Aerosol cans that are not empty may be hazardous. MDEQ says to finish the product first or use a hazardous waste event. None is listed for Stone County. Call Jennifer Wells, State Recycling Coordinator, MDEQ at 601-961-5739.",
+          "sources": [
+            "ms_mdeq_hhw_guide",
+            "ms_mdeq_dir_stone"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. Spray paint that is not empty counts as household hazardous waste. MDEQ says to take it to a collection event or permanent site if one is held nearby, and not to put it in the trash. None is listed for Stone County. Aerosol cans that are not empty may be hazardous. MDEQ says to finish the product first or use a hazardous waste event. None is listed for Stone County. Call Jennifer Wells, State Recycling Coordinator, MDEQ at 601-961-5739.",
+          "sources": [
+            "ms_mdeq_hhw_guide",
+            "ms_mdeq_dir_stone"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find District 3 area's policy for bottles and cans, so it won't guess. Call Jennifer Wells, State Recycling Coordinator, MDEQ at 601-961-5739.",
+        "sources": [
+          "ms_mdeq_dir"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 3 area's policy for fluorescent tubes, so it won't guess. Call Jennifer Wells, State Recycling Coordinator, MDEQ at 601-961-5739.",
+          "sources": [
+            "ms_mdeq_dir"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 3 area's policy for CFLs, so it won't guess. Call Jennifer Wells, State Recycling Coordinator, MDEQ at 601-961-5739.",
+          "sources": [
+            "ms_mdeq_dir"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 3 area's policy for LED and older-style bulbs, so it won't guess. Call Jennifer Wells, State Recycling Coordinator, MDEQ at 601-961-5739.",
+          "sources": [
+            "ms_mdeq_dir"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Jennifer Wells, State Recycling Coordinator, MDEQ at 601-961-5739.",
+          "sources": [
+            "ms_mdeq_dir"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find District 3 area's policy for car tires, so it won't guess. Call Jennifer Wells, State Recycling Coordinator, MDEQ at 601-961-5739.",
+        "sources": [
+          "ms_mdeq_dir"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 3 area's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Jennifer Wells, State Recycling Coordinator, MDEQ at 601-961-5739.",
+          "sources": [
+            "ms_mdeq_dir"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 3 area's policy for large appliances, so it won't guess. Call Jennifer Wells, State Recycling Coordinator, MDEQ at 601-961-5739.",
+          "sources": [
+            "ms_mdeq_dir"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 3 area's policy for scrap metal, so it won't guess. Call Jennifer Wells, State Recycling Coordinator, MDEQ at 601-961-5739.",
+          "sources": [
+            "ms_mdeq_dir"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Jennifer Wells, State Recycling Coordinator, MDEQ at 601-961-5739.",
+          "sources": [
+            "ms_mdeq_dir"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 3 area's policy for propane tanks, so it won't guess. Call Jennifer Wells, State Recycling Coordinator, MDEQ at 601-961-5739.",
+          "sources": [
+            "ms_mdeq_dir"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where District 3 area sends these, so it won't guess. Never put one in the trash or recycling. Call Jennifer Wells, State Recycling Coordinator, MDEQ at 601-961-5739.",
+          "sources": [
+            "ms_stone_rsw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Jennifer Wells, State Recycling Coordinator, MDEQ at 601-961-5739.",
+          "sources": [
+            "ms_mdeq_dir"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "ms_stone_rsw"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

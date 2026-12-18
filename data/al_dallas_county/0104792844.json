@@ -1,0 +1,390 @@
+{
+  "region": "Sardis area, Dallas County, AL",
+  "town": {
+    "name": "Sardis area",
+    "county": "Dallas County, AL",
+    "geoid": "0104792844",
+    "area": true
+  },
+  "fallback_contact": "Check https://adem.alabama.gov/waste/recycling-program, call ADEM Materials Management Section (Recycling) at 334-271-7770.",
+  "sources": {
+    "al_selma_inert": {
+      "title": "City of Selma Inert Landfill (construction and demolition landfill) page",
+      "url": "https://selma-al.gov/departments/inert-landfill/",
+      "last_checked": "2026-12-15"
+    },
+    "al_selma_pw": {
+      "title": "City of Selma Public Works page",
+      "url": "https://selma-al.gov/departments/public-works/",
+      "last_checked": "2026-12-15"
+    },
+    "al_adem_crt": {
+      "title": "ADEM fact sheet: Household Wastes - Management of CRTs & other electronic devices",
+      "url": "https://adem.alabama.gov/sites/default/files/legacyfiles/programs/land/landforms/CRTHouse.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "al_adem_oil": {
+      "title": "ADEM fact sheet: Household Hazardous Waste - Management of used oil",
+      "url": "https://adem.alabama.gov/sites/default/files/legacyfiles/programs/land/landforms/HouseHazWaste-MgmtOfUsedOil.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "al_adem_mercury": {
+      "title": "ADEM fact sheet: Household Hazardous Waste - Mercury-Containing Devices",
+      "url": "https://adem.alabama.gov/sites/default/files/legacyfiles/programs/land/landforms/HouseMercury.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "al_adem_aerosol": {
+      "title": "ADEM fact sheet: Management of Aerosol Containers",
+      "url": "https://adem.alabama.gov/sites/default/files/legacyfiles/programs/land/landforms/MgmtOfAerosolContainers.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "al_adem_recycling": {
+      "title": "ADEM Recycling Program",
+      "url": "https://adem.alabama.gov/waste/recycling-program",
+      "last_checked": "2026-12-15"
+    },
+    "al_adem_mms": {
+      "title": "ADEM Materials Management Section (Recycling) areas of responsibility",
+      "url": "https://adem.alabama.gov/sites/default/files/2025-09/MMSRecyclingAreasofResponsibility.pdf",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No qualifying facility found",
+      "detail": "We could not find an official Dallas County, county commission or regional solid waste authority website. The county's site addresses we tried did not load or were parked pages. So no facility is listed.",
+      "source": "al_adem_mms"
+    },
+    {
+      "topic": "Selma inert landfill is not for household items",
+      "detail": "The City of Selma runs a construction and demolition (inert) landfill at 4555 Water Avenue, Selma, AL 36703, Mon-Fri 7:00 am-3:00 pm (winter) or 6:00 am-2:00 pm (summer), 334-431-8566. The page lists no household items, and it is a city site that takes only money orders, cashier's checks or cards. It is not listed as a facility.",
+      "source": "al_selma_inert"
+    },
+    {
+      "topic": "State law",
+      "detail": "ADEM says household waste is exempt from hazardous waste policies in Alabama. The ADEM fact sheets we read do not ban electronics, used oil or mercury items from the landfill, but ADEM urges recycling and says many landfills refuse electronics. Mercury items such as thermostats and fluorescent tubes should go to household hazardous waste collection or recycling, not the landfill if you can help it.",
+      "source": "al_adem_mercury"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Dallas County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "al_selma_inert"
+    }
+  ],
+  "facilities": {},
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "ADEM says household electronics are not banned from Alabama landfills, but many landfills no longer take them and ADEM urges reuse or recycling. We found no official Dallas County drop-off. Call ADEM's Materials Management Section at 334-271-7770 to ask what Dallas County offers. Call ADEM Materials Management Section (Recycling) at 334-271-7770.",
+        "sources": [
+          "al_adem_crt",
+          "al_adem_mms"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "ADEM says household electronics are not banned from Alabama landfills, but many landfills no longer take them and ADEM urges reuse or recycling. We found no official Dallas County drop-off. Call ADEM's Materials Management Section at 334-271-7770 to ask what Dallas County offers. Call ADEM Materials Management Section (Recycling) at 334-271-7770.",
+        "sources": [
+          "al_adem_crt",
+          "al_adem_mms"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "We found no official Dallas County or regional page listing a drop-off for this. Call ADEM's Materials Management Section at 334-271-7770 to ask what Dallas County offers. Call ADEM Materials Management Section (Recycling) at 334-271-7770.",
+        "sources": [
+          "al_adem_mms"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "We found no official Dallas County or regional page listing a drop-off for this. Call ADEM's Materials Management Section at 334-271-7770 to ask what Dallas County offers. Alabama has no statewide paint stewardship program in the pages we read. Call ADEM Materials Management Section (Recycling) at 334-271-7770.",
+          "sources": [
+            "al_adem_mms"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "We found no official Dallas County or regional page listing a drop-off for this. Call ADEM's Materials Management Section at 334-271-7770 to ask what Dallas County offers. Call ADEM Materials Management Section (Recycling) at 334-271-7770.",
+          "sources": [
+            "al_adem_mms"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. We found no official Dallas County or regional page listing a drop-off for this. Call ADEM's Materials Management Section at 334-271-7770 to ask what Dallas County offers. Alabama has no statewide paint stewardship program in the pages we read. We found no official Dallas County or regional page listing a drop-off for this. Call ADEM's Materials Management Section at 334-271-7770 to ask what Dallas County offers. Call ADEM Materials Management Section (Recycling) at 334-271-7770.",
+          "sources": [
+            "al_adem_mms"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "We found no official Dallas County or regional page listing a drop-off for this. Call ADEM's Materials Management Section at 334-271-7770 to ask what Dallas County offers. Call ADEM Materials Management Section (Recycling) at 334-271-7770.",
+          "sources": [
+            "al_adem_mms"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "We found no official Dallas County or regional page listing a drop-off for this. Call ADEM's Materials Management Section at 334-271-7770 to ask what Dallas County offers. Call ADEM Materials Management Section (Recycling) at 334-271-7770.",
+          "sources": [
+            "al_adem_mms"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "We found no official Dallas County or regional page listing a drop-off for this. Call ADEM's Materials Management Section at 334-271-7770 to ask what Dallas County offers. Call ADEM Materials Management Section (Recycling) at 334-271-7770.",
+          "sources": [
+            "al_adem_mms"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. We found no official Dallas County or regional page listing a drop-off for this. Call ADEM's Materials Management Section at 334-271-7770 to ask what Dallas County offers. Call ADEM Materials Management Section (Recycling) at 334-271-7770.",
+          "sources": [
+            "al_adem_mms"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "ADEM says never put used oil in the trash, on the ground or down a drain. Take it to a store that accepts used oil, or to a municipal collection center if your town has one. We found no official Dallas County site. Call ADEM Materials Management Section (Recycling) at 334-271-7770.",
+        "sources": [
+          "al_adem_oil"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "We found no official Dallas County or regional page listing a drop-off for this. Call ADEM's Materials Management Section at 334-271-7770 to ask what Dallas County offers. Call ADEM Materials Management Section (Recycling) at 334-271-7770.",
+        "sources": [
+          "al_adem_mms"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "We found no official Dallas County or regional page listing a drop-off for this. Call ADEM's Materials Management Section at 334-271-7770 to ask what Dallas County offers. Call ADEM Materials Management Section (Recycling) at 334-271-7770.",
+        "sources": [
+          "al_adem_mms"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "We found no official Dallas County or regional page listing a drop-off for this. Call ADEM's Materials Management Section at 334-271-7770 to ask what Dallas County offers. Call ADEM Materials Management Section (Recycling) at 334-271-7770.",
+        "sources": [
+          "al_adem_mms"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "al_adem_mms"
+        ],
+        "why": "OneTrip couldn't confirm Sardis area's curbside pickup for paper and cardboard. Call ADEM Materials Management Section (Recycling) at 334-271-7770."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "home",
+          "why": "No trip needed: ADEM says empty, fully depressurized aerosol cans may be thrown out as regular trash, but that is the least preferred choice. Recycling empty cans as scrap metal is better.",
+          "sources": [
+            "al_adem_aerosol"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "ADEM says paint, solvent and pesticide aerosols can be hazardous, and cans that still have contents or pressure are a safety problem at landfills. We found no official Dallas County drop-off. Call ADEM's Materials Management Section at 334-271-7770 to ask what Dallas County offers. Call ADEM Materials Management Section (Recycling) at 334-271-7770.",
+          "sources": [
+            "al_adem_aerosol",
+            "al_adem_mms"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "ADEM says cans that are not empty are a fire and puncture risk at landfills. We found no official Dallas County drop-off. Call ADEM's Materials Management Section at 334-271-7770 to ask what Dallas County offers. Call ADEM Materials Management Section (Recycling) at 334-271-7770.",
+          "sources": [
+            "al_adem_aerosol",
+            "al_adem_mms"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. ADEM says paint, solvent and pesticide aerosols can be hazardous, and cans that still have contents or pressure are a safety problem at landfills. We found no official Dallas County drop-off. Call ADEM's Materials Management Section at 334-271-7770 to ask what Dallas County offers. ADEM says cans that are not empty are a fire and puncture risk at landfills. We found no official Dallas County drop-off. Call ADEM's Materials Management Section at 334-271-7770 to ask what Dallas County offers. Call ADEM Materials Management Section (Recycling) at 334-271-7770.",
+          "sources": [
+            "al_adem_aerosol",
+            "al_adem_mms"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Sardis area's policy for bottles and cans, so it won't guess. Call ADEM Materials Management Section (Recycling) at 334-271-7770.",
+        "sources": [
+          "al_adem_recycling"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Sardis area's policy for fluorescent tubes, so it won't guess. Call ADEM Materials Management Section (Recycling) at 334-271-7770.",
+          "sources": [
+            "al_adem_recycling"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Sardis area's policy for CFLs, so it won't guess. Call ADEM Materials Management Section (Recycling) at 334-271-7770.",
+          "sources": [
+            "al_adem_recycling"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Sardis area's policy for LED and older-style bulbs, so it won't guess. Call ADEM Materials Management Section (Recycling) at 334-271-7770.",
+          "sources": [
+            "al_adem_recycling"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call ADEM Materials Management Section (Recycling) at 334-271-7770.",
+          "sources": [
+            "al_adem_recycling"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Sardis area's policy for car tires, so it won't guess. Call ADEM Materials Management Section (Recycling) at 334-271-7770.",
+        "sources": [
+          "al_adem_recycling"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Sardis area's policy for fridges, freezers and other cooling appliances, so it won't guess. Call ADEM Materials Management Section (Recycling) at 334-271-7770.",
+          "sources": [
+            "al_adem_recycling"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Sardis area's policy for large appliances, so it won't guess. Call ADEM Materials Management Section (Recycling) at 334-271-7770.",
+          "sources": [
+            "al_adem_recycling"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Sardis area's policy for scrap metal, so it won't guess. Call ADEM Materials Management Section (Recycling) at 334-271-7770.",
+          "sources": [
+            "al_adem_recycling"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call ADEM Materials Management Section (Recycling) at 334-271-7770.",
+          "sources": [
+            "al_adem_recycling"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Sardis area's policy for propane tanks, so it won't guess. Call ADEM Materials Management Section (Recycling) at 334-271-7770.",
+          "sources": [
+            "al_adem_recycling"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Sardis area sends these, so it won't guess. Never put one in the trash or recycling. Call ADEM Materials Management Section (Recycling) at 334-271-7770.",
+          "sources": [
+            "al_selma_inert"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call ADEM Materials Management Section (Recycling) at 334-271-7770.",
+          "sources": [
+            "al_adem_recycling"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "al_selma_inert"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

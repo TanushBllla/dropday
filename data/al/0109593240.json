@@ -1,0 +1,394 @@
+{
+  "region": "Union Grove area, Marshall County, AL",
+  "town": {
+    "name": "Union Grove area",
+    "county": "Marshall County, AL",
+    "geoid": "0109593240",
+    "area": true
+  },
+  "fallback_contact": "Check https://adem.alabama.gov/waste/recycling-program, call ADEM Materials Management Section (Recycling) at 334-274-4201.",
+  "sources": {
+    "al_adem_recycling": {
+      "title": "ADEM Recycling Program (Materials Management Section)",
+      "url": "https://adem.alabama.gov/waste/recycling-program",
+      "last_checked": "2026-12-15"
+    },
+    "al_adem_hhw": {
+      "title": "ADEM fact sheet: Household Hazardous Waste, Practical Management for Every Home",
+      "url": "https://adem.alabama.gov/sites/default/files/2025-03/householdHW.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "al_adem_oil": {
+      "title": "ADEM fact sheet: Household Hazardous Waste - Management of Used Oil",
+      "url": "https://adem.alabama.gov/sites/default/files/legacyfiles/programs/land/landforms/HouseHazWaste-MgmtOfUsedOil.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "al_adem_crt": {
+      "title": "ADEM fact sheet: Household CRTs and other electronic devices",
+      "url": "https://adem.alabama.gov/sites/default/files/legacyfiles/programs/land/landforms/CRTHouse.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "al_adem_mercury": {
+      "title": "ADEM fact sheet: Household Mercury-Containing Devices",
+      "url": "https://adem.alabama.gov/sites/default/files/legacyfiles/programs/land/landforms/HouseMercury.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "al_adem_study": {
+      "title": "Alabama Recycling Study (prepared for ADEM)",
+      "url": "https://adem.alabama.gov/sites/default/files/2026-09/2026AlabamaRecyclingStudy.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "al_adem_guidance": {
+      "title": "ADEM Waste Guidance and Reports",
+      "url": "https://adem.alabama.gov/waste/guidance-and-reports",
+      "last_checked": "2026-12-15"
+    },
+    "al_adem_aerosol": {
+      "title": "ADEM fact sheet: Management of Aerosol Containers",
+      "url": "https://adem.alabama.gov/sites/default/files/legacyfiles/programs/land/landforms/MgmtOfAerosolContainers.pdf",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "Few household hazardous waste sites",
+      "detail": "ADEM's fact sheet says most Alabama communities have no household hazardous waste collection site, but some do. Fact sheet is dated May 2018.",
+      "source": "al_adem_hhw"
+    },
+    {
+      "topic": "No statewide e-waste, paint or battery drop-off network found",
+      "detail": "No statewide electronics law, PaintCare program or other product-stewardship drop-off list was found on ADEM pages. This is an absence in what was read, not a statement from ADEM.",
+      "source": "al_adem_recycling"
+    },
+    {
+      "topic": "Household waste is exempt",
+      "detail": "ADEM says household waste is exempt from hazardous waste policies in Alabama. Its fact sheets still recommend recycling or collection programs over landfill. Most fact sheets are dated May 2018; the aerosol sheet is February 2021.",
+      "source": "al_adem_crt"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Alabama's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "al_adem_recycling"
+    }
+  ],
+  "facilities": {},
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "ADEM says household electronics are not regulated as hazardous waste in Alabama, but many landfills no longer take TVs, monitors or computers. Ask your local solid waste office, or use a retailer take-back program such as Best Buy or Staples. Call ADEM Materials Management Section (Recycling) at 334-274-4201.",
+        "sources": [
+          "al_adem_crt",
+          "al_adem_recycling"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "ADEM says household electronics are not regulated as hazardous waste in Alabama, but many landfills no longer take TVs, monitors or computers. Ask your local solid waste office, or use a retailer take-back program such as Best Buy or Staples. Call ADEM Materials Management Section (Recycling) at 334-274-4201.",
+        "sources": [
+          "al_adem_crt",
+          "al_adem_recycling"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "ADEM does not say where plastic bags go. Check your local recycling policies before putting bags in a curbside bin. The 2026 ADEM-commissioned study says recycling programs it interviewed named plastic bags as a common contaminant. Call ADEM Materials Management Section (Recycling) at 334-274-4201.",
+        "sources": [
+          "al_adem_study"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "ADEM's household hazardous waste sheet says to check with your local government about household hazardous waste collection. ADEM says most Alabama communities have no household hazardous waste collection site, but some do. Ask your city, county or solid waste authority. Call ADEM Materials Management Section (Recycling) at 334-274-4201.",
+          "sources": [
+            "al_adem_hhw"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "ADEM's 2018 fact sheet says that if you have no other option, you may put household hazardous products in the regular trash only if you follow the label, leave no free liquid, and contain residue. It does not give a rule for paint specifically, so ask your local solid waste office first. ADEM says most Alabama communities have no household hazardous waste collection site, but some do. Ask your city, county or solid waste authority. Call ADEM Materials Management Section (Recycling) at 334-274-4201.",
+          "sources": [
+            "al_adem_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. ADEM's household hazardous waste sheet says to check with your local government about household hazardous waste collection. ADEM says most Alabama communities have no household hazardous waste collection site, but some do. Ask your city, county or solid waste authority. ADEM's 2018 fact sheet says that if you have no other option, you may put household hazardous products in the regular trash only if you follow the label, leave no free liquid, and contain residue. It does not give a rule for paint specifically, so ask your local solid waste office first. ADEM says most Alabama communities have no household hazardous waste collection site, but some do. Ask your city, county or solid waste authority. Call ADEM Materials Management Section (Recycling) at 334-274-4201.",
+          "sources": [
+            "al_adem_hhw"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "ADEM does not give a rule for alkaline batteries. Ask your local solid waste office. Call ADEM Materials Management Section (Recycling) at 334-274-4201.",
+          "sources": [
+            "al_adem_hhw"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "ADEM does not list drop-off sites for rechargeable or lithium batteries. Ask your local solid waste office or a retailer battery take-back program. Keep lithium batteries out of curbside recycling bins. Call ADEM Materials Management Section (Recycling) at 334-274-4201.",
+          "sources": [
+            "al_adem_hhw",
+            "al_adem_study"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "ADEM says to take spent lead acid (car) batteries back to the place where you bought them. Most dealers accept old batteries when you buy a new one. Call ADEM Materials Management Section (Recycling) at 334-274-4201.",
+          "sources": [
+            "al_adem_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. ADEM does not give a rule for alkaline batteries. Ask your local solid waste office. ADEM does not list drop-off sites for rechargeable or lithium batteries. Ask your local solid waste office or a retailer battery take-back program. Keep lithium batteries out of curbside recycling bins. ADEM says to take spent lead acid (car) batteries back to the place where you bought them. Most dealers accept old batteries when you buy a new one. Call ADEM Materials Management Section (Recycling) at 334-274-4201.",
+          "sources": [
+            "al_adem_hhw",
+            "al_adem_study"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "ADEM says to return used oil to retailers that accept it, or to a municipal collection center if your town has one. Some quick oil change shops also take household oil. Never put used oil in the trash or pour it on the ground or down a drain. Keep it in a clean container with a tight cap. Call ADEM Materials Management Section (Recycling) at 334-274-4201.",
+        "sources": [
+          "al_adem_oil"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "ADEM says to check with your local government to see if your community sponsors household hazardous waste collection. ADEM says most Alabama communities have no household hazardous waste collection site, but some do. Ask your city, county or solid waste authority. Call ADEM Materials Management Section (Recycling) at 334-274-4201.",
+        "sources": [
+          "al_adem_hhw",
+          "al_adem_recycling"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "ADEM does not have a statewide textile program. Ask your local recycling office or a donation center. Call ADEM Materials Management Section (Recycling) at 334-274-4201.",
+        "sources": [
+          "al_adem_recycling"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "ADEM does not set one statewide yard waste rule for households. Ask your city or county solid waste office. Call ADEM Materials Management Section (Recycling) at 334-274-4201.",
+        "sources": [
+          "al_adem_recycling"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "al_adem_study",
+          "al_adem_recycling"
+        ],
+        "why": "OneTrip couldn't confirm Union Grove area's curbside pickup for paper and cardboard. Call ADEM Materials Management Section (Recycling) at 334-274-4201."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "ADEM says empty, fully depressurized aerosol cans may be disposed of as solid waste, and empty cans sent for recycling are not regulated as waste. Local trash and recycling policies differ, so check with your local recycling office. Call ADEM Materials Management Section (Recycling) at 334-274-4201.",
+          "sources": [
+            "al_adem_aerosol"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "ADEM says a can with product left may be hazardous waste and must not be treated as empty. ADEM does not name a drop-off site. ADEM says most Alabama communities have no household hazardous waste collection site, but some do. Ask your city, county or solid waste authority. Call ADEM Materials Management Section (Recycling) at 334-274-4201.",
+          "sources": [
+            "al_adem_aerosol",
+            "al_adem_hhw"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "ADEM says a can with product left may be hazardous waste and must not be treated as empty. ADEM does not name a drop-off site. ADEM says most Alabama communities have no household hazardous waste collection site, but some do. Ask your city, county or solid waste authority. Call ADEM Materials Management Section (Recycling) at 334-274-4201.",
+          "sources": [
+            "al_adem_aerosol",
+            "al_adem_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. ADEM says a can with product left may be hazardous waste and must not be treated as empty. ADEM does not name a drop-off site. ADEM says most Alabama communities have no household hazardous waste collection site, but some do. Ask your city, county or solid waste authority. Call ADEM Materials Management Section (Recycling) at 334-274-4201.",
+          "sources": [
+            "al_adem_aerosol",
+            "al_adem_hhw"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Union Grove area's policy for bottles and cans, so it won't guess. Call ADEM Materials Management Section (Recycling) at 334-274-4201.",
+        "sources": [
+          "al_adem_recycling"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Union Grove area's policy for fluorescent tubes, so it won't guess. Call ADEM Materials Management Section (Recycling) at 334-274-4201.",
+          "sources": [
+            "al_adem_recycling"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Union Grove area's policy for CFLs, so it won't guess. Call ADEM Materials Management Section (Recycling) at 334-274-4201.",
+          "sources": [
+            "al_adem_recycling"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Union Grove area's policy for LED and older-style bulbs, so it won't guess. Call ADEM Materials Management Section (Recycling) at 334-274-4201.",
+          "sources": [
+            "al_adem_recycling"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call ADEM Materials Management Section (Recycling) at 334-274-4201.",
+          "sources": [
+            "al_adem_recycling"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Union Grove area's policy for car tires, so it won't guess. Call ADEM Materials Management Section (Recycling) at 334-274-4201.",
+        "sources": [
+          "al_adem_recycling"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Union Grove area's policy for fridges, freezers and other cooling appliances, so it won't guess. Call ADEM Materials Management Section (Recycling) at 334-274-4201.",
+          "sources": [
+            "al_adem_recycling"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Union Grove area's policy for large appliances, so it won't guess. Call ADEM Materials Management Section (Recycling) at 334-274-4201.",
+          "sources": [
+            "al_adem_recycling"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Union Grove area's policy for scrap metal, so it won't guess. Call ADEM Materials Management Section (Recycling) at 334-274-4201.",
+          "sources": [
+            "al_adem_recycling"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call ADEM Materials Management Section (Recycling) at 334-274-4201.",
+          "sources": [
+            "al_adem_recycling"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Union Grove area's policy for propane tanks, so it won't guess. Call ADEM Materials Management Section (Recycling) at 334-274-4201.",
+          "sources": [
+            "al_adem_recycling"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Union Grove area sends these, so it won't guess. Never put one in the trash or recycling. Call ADEM Materials Management Section (Recycling) at 334-274-4201.",
+          "sources": [
+            "al_adem_recycling"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call ADEM Materials Management Section (Recycling) at 334-274-4201.",
+          "sources": [
+            "al_adem_recycling"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "al_adem_recycling"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

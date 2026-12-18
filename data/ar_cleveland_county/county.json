@@ -1,0 +1,288 @@
+{
+ "_about": "Cleveland County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Cleveland County",
+ "state": "AR",
+ "sources": {
+  "ar_seagreen_recycling": {
+   "title": "SEAGreen (Southeast Arkansas RSWMD) Recycling Locations",
+   "url": "https://www.myseagreen.com/recycling-locations",
+   "date": "undated web page"
+  },
+  "ar_seagreen_ewaste": {
+   "title": "SEAGreen E-Waste program (accepted and not accepted list)",
+   "url": "https://www.myseagreen.com/e-waste",
+   "date": "undated web page"
+  },
+  "ar_seagreen_faqs": {
+   "title": "SEAGreen FAQs",
+   "url": "https://www.myseagreen.com/faqs",
+   "date": "undated web page"
+  },
+  "ar_seagreen_tires": {
+   "title": "SEAGreen Tires page",
+   "url": "https://www.myseagreen.com/tires",
+   "date": "undated web page"
+  },
+  "ar_seaedd_recycling": {
+   "title": "SEAEDD Recycling page",
+   "url": "https://www.southeastarkansas.org/recycling",
+   "date": "undated web page"
+  },
+  "ar_seaedd_swm": {
+   "title": "SEAEDD Solid Waste Management (district information)",
+   "url": "https://www.southeastarkansas.org/solid-waste-management",
+   "date": "undated web page (mentions a board meeting on 2025-08-07)"
+  },
+  "ar_deq_rswmd": {
+   "title": "ADEQ Regional Solid Waste Management Districts (Southeast Arkansas RSWMD lists Cleveland County)",
+   "url": "https://adeq.state.ar.us/sw/programs/rswmd.aspx",
+   "date": "undated web page, fetched 2026-12-16"
+  },
+  "ar_deq_hhw": {
+   "title": "ADEQ Household Hazardous Waste Collection Centers",
+   "url": "https://adeq.state.ar.us/poa/recycling/hazwaste.aspx",
+   "date": "undated web page, fetched 2026-12-16"
+  },
+  "ar_deq_electronics": {
+   "title": "ADEQ Electronics Reuse and Recycling",
+   "url": "https://adeq.state.ar.us/poa/recycling/electronics.aspx",
+   "date": "undated web page, fetched 2026-12-16"
+  },
+  "ar_deq_ewaste_db": {
+   "title": "ADEQ E-waste Collection Centers (searchable database; Cleveland County results could not be read by a plain page fetch)",
+   "url": "https://adeq.state.ar.us/poa/recycling/ewaste.aspx",
+   "date": "undated web page (database says data current as of 2026-12-16)"
+  },
+  "ar_deq_recycling": {
+   "title": "ADEQ Recycling Information",
+   "url": "https://adeq.state.ar.us/poa/recycling/",
+   "date": "undated web page, fetched 2026-12-16"
+  }
+ },
+ "facilities": {
+  "rison_recycling": {
+   "name": "City of Rison Recycling and Solid Waste Facility (Cleveland County Solid Waste Facility)",
+   "address": "6910 Highway 79 North, Rison, AR 71665",
+   "where": "Highway 79 North, Rison",
+   "phone": "870-325-7035",
+   "sources": [
+    "ar_seagreen_recycling",
+    "ar_seagreen_tires",
+    "ar_seaedd_recycling"
+   ],
+   "regular_hours": {
+    "Tue": [
+     [
+      "08:00",
+      "15:30"
+     ]
+    ],
+    "Wed": [
+     [
+      "08:00",
+      "15:30"
+     ]
+    ],
+    "Thu": [
+     [
+      "08:00",
+      "15:30"
+     ]
+    ],
+    "Fri": [
+     [
+      "08:00",
+      "15:30"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:00",
+      "15:30"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "The district's recycling list (and the district's other site) gives Tuesday to Saturday, 7:30 am to 3:30 pm. The district's tire list gives Tuesday to Saturday, 8:00 am to 4:00 pm for the Cleveland County Solid Waste Facility at the same address, phone 870-325-6214. Hours here use the overlap, 8:00 am to 3:30 pm. Call to confirm.",
+    "The recycling list says it takes cardboard, paper, metal, household waste and e-waste."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": false,
+   "eligibility": [
+    "The pages do not say who may use this site. They flag the Warren site as not open to the public but say nothing like that for Rison. Call before you go."
+   ],
+   "prep": [
+    "No prep is posted. Keep cardboard flat. Tires: up to four per household per month are free, then $2.90 each."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "facility",
+   "facility": "rison_recycling",
+   "why": "The district lists the Rison drop-off as taking e-waste. The district's e-waste list takes PCs, laptops, tablets, printers, and flat-screen, CRT and projection TVs. It does not take appliances, microwaves or vacuums. Arkansas law lets DEQ ban e-waste from landfills, but DEQ says the ban has not been put in place. The pages do not say who may use the site, so call 870-325-7035 first.",
+   "sources": [
+    "ar_seagreen_recycling",
+    "ar_seagreen_ewaste",
+    "ar_deq_electronics"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "The district's recycling guide lists only empty plastic bottles and jugs with caps on. It does not list plastic bags, so bags are not on the accepted list.",
+   "sources": [
+    "ar_seagreen_faqs"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "The district and state pages do not say where to take clothing or textiles.",
+   "sources": [
+    "ar_seagreen_recycling"
+   ]
+  },
+  "yard_waste": {
+   "route": "verify",
+   "facility": null,
+   "why": "The district and state pages do not say where Cleveland County residents can take yard waste. Ask your city or the Rison facility at 870-325-7035.",
+   "sources": [
+    "ar_seagreen_recycling"
+   ]
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "The district says old paint in cans should be dried out and put in the regular trash, but it does not single out oil-based paint. The state lists no household hazardous waste site in Cleveland County. Call 870-536-1971 before you throw it away or drive it anywhere.",
+   "sources": [
+    "ar_seagreen_faqs",
+    "ar_deq_hhw"
+   ]
+  },
+  "paint_latex": {
+   "route": "home",
+   "facility": null,
+   "why": "The district says old paint should be dried out first, for example by mixing it with sawdust or cat litter. Then put the dry can in your regular household trash.",
+   "sources": [
+    "ar_seagreen_faqs"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "verify",
+   "facility": null,
+   "why": "The district and state pages do not say how to dispose of alkaline batteries. Ask the district at 870-536-1971.",
+   "sources": [
+    "ar_deq_hhw"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "verify",
+   "facility": null,
+   "why": "The state says household hazardous waste sites take household batteries, but none is listed in Cleveland County. The state says NiCd batteries are a major source of cadmium in the trash. Call 870-536-1971 to ask where to take rechargeable batteries.",
+   "sources": [
+    "ar_deq_hhw",
+    "ar_deq_electronics"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "verify",
+   "facility": null,
+   "why": "The state says household hazardous waste sites take auto batteries, but none is listed in Cleveland County. Ask the district at 870-536-1971 where car batteries go.",
+   "sources": [
+    "ar_deq_hhw"
+   ]
+  },
+  "motor_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "The state says household hazardous waste sites take used oil, but none is listed in Cleveland County. Ask the district at 870-536-1971 where to take it.",
+   "sources": [
+    "ar_deq_hhw"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "The district says it collects household chemicals, but its Cleveland County listing shows no such service, and the state lists no household hazardous waste site in Cleveland County. The state does list the Jefferson County Recycling Center, 1800 B East Harding, Pine Bluff, 870-850-0235, for household hazardous waste, but the district's own page shows different hours and items. The pages do not say whether Cleveland residents may use it. Call first.",
+   "sources": [
+    "ar_seaedd_recycling",
+    "ar_seagreen_recycling",
+    "ar_deq_hhw"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "The district and state pages do not say how to dispose of empty aerosol cans.",
+   "sources": [
+    "ar_seagreen_faqs"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "The pages do not mention spray paint cans. The state lists no household hazardous waste site in Cleveland County. Call the district solid waste office at 870-536-1971 to ask where to take it.",
+   "sources": [
+    "ar_deq_hhw"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "The pages do not mention aerosol cans that are not empty. The state lists no household hazardous waste site in Cleveland County. Call the district solid waste office at 870-536-1971 to ask where to take it.",
+   "sources": [
+    "ar_deq_hhw"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "facility",
+   "facility": "rison_recycling",
+   "why": "The Rison drop-off takes cardboard and paper. The district's recycling guide says paper, flattened cardboard, empty bottles and jugs, and cans go in recycling carts, with no food on them. The pages do not say if Cleveland County has curbside recycling.",
+   "sources": [
+    "ar_seagreen_recycling",
+    "ar_seagreen_faqs"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "No hazardous waste site",
+   "detail": "The state household hazardous waste list shows no site in Cleveland County, and the state e-waste database could not be read here. Chemicals, oil, batteries and aerosols need a phone call to the district: 870-536-1971.",
+   "source": "ar_deq_hhw"
+  },
+  {
+   "topic": "Undated source pages",
+   "detail": "The district pages are undated, and the district lists the Rison site's hours two ways (7:30 am to 3:30 pm and 8:00 am to 4:00 pm). Confirm hours by phone.",
+   "source": "ar_seagreen_recycling"
+  },
+  {
+   "topic": "No 2027 event dates",
+   "detail": "No one-day collection events for 2027 were found.",
+   "source": "ar_seagreen_recycling"
+  },
+  {
+   "topic": "Electronics law",
+   "detail": "Arkansas law lets DEQ ban e-waste from landfills, but DEQ says the ban has not been put in place.",
+   "source": "ar_deq_electronics"
+  },
+  {
+   "topic": "Tires",
+   "detail": "Cleveland County Solid Waste Facility in Rison takes tires, Tuesday to Saturday, 870-325-6214. Four per household per month are free, then $2.90 each.",
+   "source": "ar_seagreen_tires"
+  }
+ ],
+ "contact": {
+  "name": "SEAGreen Solid Waste and Recycling Division (Southeast Arkansas RSWMD), Amber Thrower",
+  "phone": "870-536-1971",
+  "url": "https://www.myseagreen.com/contact"
+ },
+ "directory": {
+  "title": "ADEQ Regional Solid Waste Management Districts (look up your county's district and contact)",
+  "url": "https://adeq.state.ar.us/sw/programs/rswmd.aspx",
+  "agency": "Arkansas Division of Environmental Quality"
+ },
+ "unverified": "Not checked: Cleveland County's own website and the City of Rison's site (no working official page found). Not verified: who may use the Rison site, whether Cleveland has curbside recycling, the ADEQ e-waste database results for Cleveland County, and state rules for batteries, oil and aerosols for households. PaintCare and mercury thermostat programs were not checked; Arkansas stewardship pages were not found.",
+ "layer_only": true
+}

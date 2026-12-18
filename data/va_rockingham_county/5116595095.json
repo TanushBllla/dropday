@@ -1,0 +1,537 @@
+{
+  "region": "Plains district, Rockingham County, VA",
+  "town": {
+    "name": "Plains district",
+    "county": "Rockingham County, VA",
+    "geoid": "5116595095",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.rockinghamcountyva.gov/220/Public-Works, call Rockingham County Public Works (convenience sites) at 540-564-3008.",
+  "sources": {
+    "va_rock_landfill": {
+      "title": "Rockingham County Landfill page",
+      "url": "https://www.rockinghamcountyva.gov/451/Landfill",
+      "last_checked": "2026-12-15"
+    },
+    "va_rock_conv": {
+      "title": "Rockingham County Convenience Sites page",
+      "url": "https://www.rockinghamcountyva.gov/452/Convenience-Sites",
+      "last_checked": "2026-12-15"
+    },
+    "va_rock_brochure": {
+      "title": "Rockingham County Recycles brochure",
+      "url": "https://www.rockinghamcountyva.gov/DocumentCenter/View/22127/Recycling-Brochure-",
+      "last_checked": "2026-12-15"
+    },
+    "va_rock_pw": {
+      "title": "Rockingham County Public Works",
+      "url": "https://www.rockinghamcountyva.gov/220/Public-Works",
+      "last_checked": "2026-12-15"
+    },
+    "va_rock_hhw_banner": {
+      "title": "Rockingham County 2026 Household Hazardous Waste Collection banner (image on the Convenience Sites page)",
+      "url": "https://www.rockinghamcountyva.gov/452/Convenience-Sites",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No 2027 HHW dates",
+      "detail": "Hazardous waste events are held each spring and fall at the Landfill (2026: May 9 and Oct 10, 8 am to 12 pm). No 2027 dates were posted.",
+      "source": "va_rock_hhw_banner"
+    },
+    {
+      "topic": "Landfill vs. brochure",
+      "detail": "Landfill page says lead acid batteries not accepted; brochure says lead batteries are recyclable.",
+      "source": "va_rock_landfill"
+    },
+    {
+      "topic": "Convenience site ZIP codes",
+      "detail": "Source pages give no ZIP codes for convenience sites; ZIPs are not from the county and need checking.",
+      "source": "va_rock_conv"
+    },
+    {
+      "topic": "Virginia state pages blocked",
+      "detail": "deq.virginia.gov returned 403, so state law on electronics, paint, and statewide programs was not confirmed.",
+      "source": "va_rock_pw"
+    },
+    {
+      "topic": "City of Harrisonburg",
+      "detail": "Harrisonburg and Rockingham County share the landfill; Harrisonburg is its own layer.",
+      "source": "va_rock_landfill"
+    },
+    {
+      "topic": "Convenience site gate",
+      "detail": "Sites close at 5:00 pm but the entrance gate closes at 4:50 pm; hours are listed as 16:50 to be safe.",
+      "source": "va_rock_conv"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Rockingham County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "va_rock_landfill"
+    }
+  ],
+  "facilities": {
+    "va_rock_landfill": {
+      "name": "Rockingham County / Harrisonburg Landfill",
+      "address": "813 Greendale Rd, Harrisonburg, VA 22801",
+      "where": "County landfill; takes residential loads, yard debris and used oil",
+      "regular_hours": {
+        "Mon": [
+          [
+            "07:00",
+            "16:30"
+          ]
+        ],
+        "Tue": [
+          [
+            "07:00",
+            "16:30"
+          ]
+        ],
+        "Wed": [
+          [
+            "07:00",
+            "16:30"
+          ]
+        ],
+        "Thu": [
+          [
+            "07:00",
+            "16:30"
+          ]
+        ],
+        "Fri": [
+          [
+            "07:00",
+            "16:30"
+          ]
+        ],
+        "Sat": [
+          [
+            "07:00",
+            "16:30"
+          ]
+        ]
+      },
+      "phone": "540-564-3159",
+      "sources": [
+        "va_rock_landfill",
+        "va_rock_brochure"
+      ],
+      "schedule_notes": [
+        "Closes at 11:00 am on 2026-11-25 (past). Open regular hours on other holidays."
+      ],
+      "closures": [
+        "2026-12-24",
+        "2026-12-25",
+        "2027-01-01"
+      ],
+      "closures_checked": true,
+      "eligibility_known": true,
+      "eligibility": [
+        "County residents: residential loads under 250 lbs are free; over 250 lbs is $65 per ton.",
+        "Yard debris and grass clippings: no charge for residents."
+      ],
+      "prep": [
+        "Yard debris loose or in biodegradable bags only; no plastic bags or cardboard boxes."
+      ]
+    },
+    "va_rock_bergton": {
+      "name": "Bergton Convenience Site",
+      "address": "15163 Bergton Road, Bergton, VA",
+      "where": "County convenience site for household trash and recycling",
+      "regular_hours": {
+        "Mon": [
+          [
+            "07:00",
+            "16:50"
+          ]
+        ],
+        "Tue": [
+          [
+            "07:00",
+            "16:50"
+          ]
+        ],
+        "Thu": [
+          [
+            "07:00",
+            "16:50"
+          ]
+        ],
+        "Fri": [
+          [
+            "07:00",
+            "16:50"
+          ]
+        ],
+        "Sat": [
+          [
+            "07:00",
+            "16:50"
+          ]
+        ],
+        "Sun": [
+          [
+            "11:00",
+            "16:50"
+          ]
+        ]
+      },
+      "phone": "540-564-3008",
+      "sources": [
+        "va_rock_conv",
+        "va_rock_brochure"
+      ],
+      "schedule_notes": [
+        "Closed Wednesdays and major holidays. Open until 5:00 pm, but the entrance gate closes at 4:50 pm. Sunday opening time is 11:00 am; the 5:00 pm Sunday close is from the brochure.",
+        "Christmas Eve (2026-12-24) hours are listed as TBD; call to check."
+      ],
+      "closures": [
+        "2026-12-25",
+        "2027-01-01"
+      ],
+      "closures_checked": true,
+      "eligibility_known": true,
+      "eligibility": [
+        "Residential household waste and recycling only; no business waste.",
+        "Loads of 250 lbs or more are sent to the Landfill."
+      ],
+      "prep": [
+        "Break down cardboard boxes.",
+        "Tape terminals or bag NiMH, NiCd and lithium batteries separately."
+      ]
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "The county pages do not list computers or laptops. The Landfill takes console-style TVs at the current tipping rate. Call 540-564-3159 before you go. Call Rockingham County Public Works (convenience sites) at 540-564-3008.",
+        "sources": [
+          "va_rock_landfill"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "The county pages do not list computers or laptops. The Landfill takes console-style TVs at the current tipping rate. Call 540-564-3159 before you go. Call Rockingham County Public Works (convenience sites) at 540-564-3008.",
+        "sources": [
+          "va_rock_landfill"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "facility",
+        "facility": "va_rock_bergton",
+        "why": "The county brochure says grocery, bread, salt and trash bags are accepted for recycling. Woven bags are not. Other convenience sites: Elkton, Grottoes, Mauzy, Waggy's Creek.",
+        "sources": [
+          "va_rock_brochure",
+          "va_rock_conv"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "Oil-based paint is taken only at the county hazardous waste events. The county holds household hazardous waste events each spring and fall, but no 2027 dates are posted yet. The 2026 events were May 9 and Oct 10, 8 am to 12 pm, at the Landfill. Call 540-564-3008 to ask. Call Rockingham County Public Works (convenience sites) at 540-564-3008.",
+          "sources": [
+            "va_rock_brochure",
+            "va_rock_landfill",
+            "va_rock_hhw_banner"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "home",
+          "why": "No trip needed: the county says liquid latex paint cannot go in the trash. Let it dry with the lid off, or stir in kitty litter or sand, then put it in the normal trash. Latex paint is not taken at the hazardous waste event.",
+          "sources": [
+            "va_rock_brochure"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. Oil-based paint is taken only at the county hazardous waste events. The county holds household hazardous waste events each spring and fall, but no 2027 dates are posted yet. The 2026 events were May 9 and Oct 10, 8 am to 12 pm, at the Landfill. Call 540-564-3008 to ask. No trip needed: the county says liquid latex paint cannot go in the trash. Let it dry with the lid off, or stir in kitty litter or sand, then put it in the normal trash. Latex paint is not taken at the hazardous waste event. Call Rockingham County Public Works (convenience sites) at 540-564-3008.",
+          "sources": [
+            "va_rock_brochure",
+            "va_rock_landfill",
+            "va_rock_hhw_banner"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "facility",
+          "facility": "va_rock_bergton",
+          "why": "The county brochure says alkaline and carbon zinc batteries can be recycled with no special handling. It lists the Landfill and the convenience sites as recycling locations. Other sites: Elkton, Grottoes, Mauzy, Waggy's Creek.",
+          "sources": [
+            "va_rock_brochure"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "facility",
+          "facility": "va_rock_bergton",
+          "why": "The county accepts NiMH, NiCd and lithium batteries. Tape the terminals or put each in a zip bag first. Other sites: Elkton, Grottoes, Mauzy, Waggy's Creek.",
+          "sources": [
+            "va_rock_brochure"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "The county brochure lists lead batteries as recyclable, but the Landfill page lists lead acid batteries as not accepted. Call 540-564-3008 to confirm. Call Rockingham County Public Works (convenience sites) at 540-564-3008.",
+          "sources": [
+            "va_rock_brochure",
+            "va_rock_landfill"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. The county brochure says alkaline and carbon zinc batteries can be recycled with no special handling. It lists the Landfill and the convenience sites as recycling locations. Other sites: Elkton, Grottoes, Mauzy, Waggy's Creek. The county accepts NiMH, NiCd and lithium batteries. Tape the terminals or put each in a zip bag first. Other sites: Elkton, Grottoes, Mauzy, Waggy's Creek. The county brochure lists lead batteries as recyclable, but the Landfill page lists lead acid batteries as not accepted. Call 540-564-3008 to confirm. Call Rockingham County Public Works (convenience sites) at 540-564-3008.",
+          "sources": [
+            "va_rock_brochure",
+            "va_rock_landfill"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "facility",
+        "facility": "va_rock_landfill",
+        "why": "The county takes residential used motor oil at the Landfill and all five convenience sites. Antifreeze (no water) is taken at the Bergton site and the Landfill. No business oil.",
+        "sources": [
+          "va_rock_brochure"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "The Landfill does not take chemicals or cleaners. They go to the county hazardous waste events. The county holds household hazardous waste events each spring and fall, but no 2027 dates are posted yet. The 2026 events were May 9 and Oct 10, 8 am to 12 pm, at the Landfill. Call 540-564-3008 to ask. Call Rockingham County Public Works (convenience sites) at 540-564-3008.",
+        "sources": [
+          "va_rock_landfill",
+          "va_rock_brochure",
+          "va_rock_hhw_banner"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The county pages do not list clothing or textiles. Call 540-564-3008 to ask. Call Rockingham County Public Works (convenience sites) at 540-564-3008.",
+        "sources": [
+          "va_rock_brochure"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "facility",
+        "facility": "va_rock_landfill",
+        "why": "The Landfill takes yard debris and grass clippings at no charge for county residents. Use loose or biodegradable bags, not plastic bags or cardboard boxes.",
+        "sources": [
+          "va_rock_landfill"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "va_rock_brochure"
+        ],
+        "why": "OneTrip couldn't confirm Plains district's curbside pickup for paper and cardboard. Call Rockingham County Public Works (convenience sites) at 540-564-3008."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The county pages do not mention empty aerosol cans. Call 540-564-3008 to ask. Call Rockingham County Public Works (convenience sites) at 540-564-3008.",
+          "sources": [
+            "va_rock_brochure"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "The county pages do not list spray paint. Chemicals go to the hazardous waste events. The county holds household hazardous waste events each spring and fall, but no 2027 dates are posted yet. The 2026 events were May 9 and Oct 10, 8 am to 12 pm, at the Landfill. Call 540-564-3008 to ask. Call Rockingham County Public Works (convenience sites) at 540-564-3008.",
+          "sources": [
+            "va_rock_landfill",
+            "va_rock_brochure",
+            "va_rock_hhw_banner"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "The county pages do not list full aerosol cans. Chemicals go to the hazardous waste events. The county holds household hazardous waste events each spring and fall, but no 2027 dates are posted yet. The 2026 events were May 9 and Oct 10, 8 am to 12 pm, at the Landfill. Call 540-564-3008 to ask. Call Rockingham County Public Works (convenience sites) at 540-564-3008.",
+          "sources": [
+            "va_rock_landfill",
+            "va_rock_brochure",
+            "va_rock_hhw_banner"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. The county pages do not list spray paint. Chemicals go to the hazardous waste events. The county holds household hazardous waste events each spring and fall, but no 2027 dates are posted yet. The 2026 events were May 9 and Oct 10, 8 am to 12 pm, at the Landfill. Call 540-564-3008 to ask. The county pages do not list full aerosol cans. Chemicals go to the hazardous waste events. The county holds household hazardous waste events each spring and fall, but no 2027 dates are posted yet. The 2026 events were May 9 and Oct 10, 8 am to 12 pm, at the Landfill. Call 540-564-3008 to ask. Call Rockingham County Public Works (convenience sites) at 540-564-3008.",
+          "sources": [
+            "va_rock_landfill",
+            "va_rock_brochure",
+            "va_rock_hhw_banner"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Plains district's policy for bottles and cans, so it won't guess. Call Rockingham County Public Works (convenience sites) at 540-564-3008.",
+        "sources": [
+          "va_rock_conv"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Plains district's policy for fluorescent tubes, so it won't guess. Call Rockingham County Public Works (convenience sites) at 540-564-3008.",
+          "sources": [
+            "va_rock_conv"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Plains district's policy for CFLs, so it won't guess. Call Rockingham County Public Works (convenience sites) at 540-564-3008.",
+          "sources": [
+            "va_rock_conv"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Plains district's policy for LED and older-style bulbs, so it won't guess. Call Rockingham County Public Works (convenience sites) at 540-564-3008.",
+          "sources": [
+            "va_rock_conv"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Rockingham County Public Works (convenience sites) at 540-564-3008.",
+          "sources": [
+            "va_rock_conv"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Plains district's policy for car tires, so it won't guess. Call Rockingham County Public Works (convenience sites) at 540-564-3008.",
+        "sources": [
+          "va_rock_conv"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Plains district's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Rockingham County Public Works (convenience sites) at 540-564-3008.",
+          "sources": [
+            "va_rock_conv"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Plains district's policy for large appliances, so it won't guess. Call Rockingham County Public Works (convenience sites) at 540-564-3008.",
+          "sources": [
+            "va_rock_conv"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Plains district's policy for scrap metal, so it won't guess. Call Rockingham County Public Works (convenience sites) at 540-564-3008.",
+          "sources": [
+            "va_rock_conv"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Rockingham County Public Works (convenience sites) at 540-564-3008.",
+          "sources": [
+            "va_rock_conv"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Plains district's policy for propane tanks, so it won't guess. Call Rockingham County Public Works (convenience sites) at 540-564-3008.",
+          "sources": [
+            "va_rock_conv"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Plains district sends these, so it won't guess. Never put one in the trash or recycling. Call Rockingham County Public Works (convenience sites) at 540-564-3008.",
+          "sources": [
+            "va_rock_landfill"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Rockingham County Public Works (convenience sites) at 540-564-3008.",
+          "sources": [
+            "va_rock_conv"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "va_rock_landfill"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

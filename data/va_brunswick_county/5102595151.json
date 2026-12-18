@@ -1,0 +1,444 @@
+{
+  "region": "Powellton district, Brunswick County, VA",
+  "town": {
+    "name": "Powellton district",
+    "county": "Brunswick County, VA",
+    "geoid": "5102595151",
+    "area": true
+  },
+  "fallback_contact": "Check https://brunswick.hosted.civiclive.com/government/departments/solid_waste_recycling, call Brunswick County Solid Waste Management at 434-848-3562.",
+  "sources": {
+    "va_brunswick_swr": {
+      "title": "Solid Waste/Recycling - Brunswick County, VA (county page, read on the county's CivicLive host)",
+      "url": "https://brunswick.hosted.civiclive.com/government/departments/solid_waste_recycling",
+      "last_checked": "2026-12-15"
+    },
+    "va_brunswick_cc_pdf": {
+      "title": "Convenience Centers Recycling Locations and What to Recycle (county PDF)",
+      "url": "https://brunswick.hosted.civiclive.com/UserFiles/Servers/Server_10858796/File/Government/Departments/Solid%20Waste/CC%20names%20locations%20recyclables.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "va_brunswick_hhw_2018": {
+      "title": "Household Hazardous Waste Collection Day (county news post)",
+      "url": "https://brunswick.hosted.civiclive.com/news/older_news/household_hazardous_waste_collection_day",
+      "last_checked": "2026-12-15"
+    },
+    "powellton_district_items_1": {
+      "title": "Powellton district: Recycling guidance by material",
+      "url": "https://www.deq.virginia.gov/land-waste/waste-management/recycling/statewide-recycling-programs/recycling-guidance-by-material",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "county site blocked",
+      "detail": "The county's main site (brunswickco.com) refused automated access (Cloudflare check), so pages were read from the county's own CivicLive host. They carry no date.",
+      "source": "va_brunswick_swr"
+    },
+    {
+      "topic": "hours conflict",
+      "detail": "The county web page and the county PDF give different convenience center hours on Mon and Wed. Call 434-848-3562 before a trip.",
+      "source": "va_brunswick_cc_pdf"
+    },
+    {
+      "topic": "household hazardous waste",
+      "detail": "The county's only posted HHW day was April 21, 2018, at 100 Tobacco Street, Lawrenceville, 9 a.m. to 2 p.m. It was for county residents with ID. No 2027 dates found.",
+      "source": "va_brunswick_hhw_2018"
+    },
+    {
+      "topic": "landfill drop-off",
+      "detail": "The county says its Citizen's Waste Drop-Off Site at the landfill entrance (107 Mallard Crossing Rd, Lawrenceville) is open 24 hours a day, six days a week, closing Saturday 7 p.m. and reopening Monday 6:30 a.m. Household trash is free for residents. The county does not say it takes recycling or hazardous items.",
+      "source": "va_brunswick_swr"
+    },
+    {
+      "topic": "center count",
+      "detail": "The county says eleven convenience centers but lists twelve sites.",
+      "source": "va_brunswick_swr"
+    },
+    {
+      "topic": "state pages blocked",
+      "detail": "Virginia DEQ pages refused automated access (403), so state law on trash bans was not checked.",
+      "source": "va_brunswick_swr"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Brunswick County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "va_brunswick_swr"
+    }
+  ],
+  "facilities": {
+    "va_brunswick_cc_ante": {
+      "name": "Ante Convenience Center",
+      "address": "619 Paris Drive, Emporia, VA 23847",
+      "where": "County convenience center",
+      "regular_hours": {
+        "Mon": [
+          [
+            "07:00",
+            "19:00"
+          ]
+        ],
+        "Wed": [
+          [
+            "13:00",
+            "19:00"
+          ]
+        ],
+        "Fri": [
+          [
+            "07:00",
+            "19:00"
+          ]
+        ],
+        "Sat": [
+          [
+            "07:00",
+            "19:00"
+          ]
+        ],
+        "Sun": [
+          [
+            "13:00",
+            "19:00"
+          ]
+        ]
+      },
+      "phone": "434-348-9503",
+      "sources": [
+        "va_brunswick_swr",
+        "va_brunswick_cc_pdf"
+      ],
+      "schedule_notes": [
+        "The county's web page lists Mon, Wed, Fri and Sat 7 a.m. to 7 p.m. and Sun 1 p.m. to 7 p.m. The county's recycling PDF lists Mon and Fri 7 a.m. to 8 p.m., Wed 1 p.m. to 8 p.m., Sat 7 a.m. to 7 p.m., Sun 1 p.m. to 7 p.m. The hours shown are the times both agree on. Closed Tue and Thu. Call 434-848-3562 to confirm.",
+        "The county web page spells the street 'Pair's Drive' and the PDF spells it 'Paris Dr'. Confirm by phone."
+      ],
+      "closures": [],
+      "closures_checked": false,
+      "eligibility_known": true,
+      "eligibility": [
+        "For Brunswick County residents only."
+      ],
+      "prep": [
+        "Flatten cardboard. Paper and cardboard must be clean and free of food. Do not put glass, tires or plastic bags in the recycling bins."
+      ]
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "The county recycling PDF lists desktops, laptops, flat-screen and LCD, LED or plasma TVs under electronics, with the note 'call for additional'. It does not say which sites take them or when. Call Brunswick County Solid Waste at 434-848-3562. Call Brunswick County Solid Waste Management at 434-848-3562.",
+        "sources": [
+          "va_brunswick_cc_pdf"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "The county recycling PDF lists desktops, laptops, flat-screen and LCD, LED or plasma TVs under electronics, with the note 'call for additional'. It does not say which sites take them or when. Call Brunswick County Solid Waste at 434-848-3562. Call Brunswick County Solid Waste Management at 434-848-3562.",
+        "sources": [
+          "va_brunswick_cc_pdf"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The county plastic recycling list says 'NO plastic bags'. The county page does not name another place for them. Call Brunswick County Solid Waste at 434-848-3562. Call Brunswick County Solid Waste Management at 434-848-3562.",
+        "sources": [
+          "va_brunswick_swr"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "The county pages we could read do not list paint. Its household hazardous waste day was last posted for 2018. Call Brunswick County Solid Waste at 434-848-3562. Call Brunswick County Solid Waste Management at 434-848-3562.",
+          "sources": [
+            "va_brunswick_swr"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "The county pages we could read do not list paint, and we could not read the state's page. Ask the county before you go. Call Brunswick County Solid Waste at 434-848-3562. Call Brunswick County Solid Waste Management at 434-848-3562.",
+          "sources": [
+            "va_brunswick_swr"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. The county pages we could read do not list paint. Its household hazardous waste day was last posted for 2018. Call Brunswick County Solid Waste at 434-848-3562. The county pages we could read do not list paint, and we could not read the state's page. Ask the county before you go. Call Brunswick County Solid Waste at 434-848-3562. Call Brunswick County Solid Waste Management at 434-848-3562.",
+          "sources": [
+            "va_brunswick_swr"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "The county lists only car batteries and lawn mower batteries. It does not say what to do with household alkaline batteries. Call Brunswick County Solid Waste at 434-848-3562. Call Brunswick County Solid Waste Management at 434-848-3562.",
+          "sources": [
+            "va_brunswick_swr"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "The county lists only car batteries and lawn mower batteries. It does not list rechargeable, lithium or button batteries. Call Brunswick County Solid Waste at 434-848-3562. Call Brunswick County Solid Waste Management at 434-848-3562.",
+          "sources": [
+            "va_brunswick_swr"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "facility",
+          "facility": "va_brunswick_cc_ante",
+          "why": "The county accepts used batteries, listed as car batteries and lawn mower batteries, at its convenience centers. Other county convenience centers that take the same items: Alberta, Brodnax, Dolphin, Ebony, Freeman, Gasburg, Red Oak, South Brunswick, Totaro, Powelton and Warfield.",
+          "sources": [
+            "va_brunswick_cc_pdf",
+            "va_brunswick_swr"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. The county lists only car batteries and lawn mower batteries. It does not say what to do with household alkaline batteries. Call Brunswick County Solid Waste at 434-848-3562. The county lists only car batteries and lawn mower batteries. It does not list rechargeable, lithium or button batteries. Call Brunswick County Solid Waste at 434-848-3562. The county accepts used batteries, listed as car batteries and lawn mower batteries, at its convenience centers. Other county convenience centers that take the same items: Alberta, Brodnax, Dolphin, Ebony, Freeman, Gasburg, Red Oak, South Brunswick, Totaro, Powelton and Warfield. Call Brunswick County Solid Waste Management at 434-848-3562.",
+          "sources": [
+            "va_brunswick_swr",
+            "va_brunswick_cc_pdf"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "facility",
+        "facility": "va_brunswick_cc_ante",
+        "why": "The county accepts used oil at its convenience centers. Do not mix it with antifreeze, water, dirt or chemicals. Other county convenience centers that take the same items: Alberta, Brodnax, Dolphin, Ebony, Freeman, Gasburg, Red Oak, South Brunswick, Totaro, Powelton and Warfield.",
+        "sources": [
+          "va_brunswick_cc_pdf",
+          "va_brunswick_swr"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "The county ran a Household Hazardous Waste day for residents with proof of residence, but the only posting we found is from 2018. No current dates found. Call Brunswick County Solid Waste at 434-848-3562. Call Brunswick County Solid Waste Management at 434-848-3562.",
+        "sources": [
+          "va_brunswick_swr"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "facility",
+        "facility": "va_brunswick_cc_ante",
+        "why": "The county lists textiles (clothing, shoes and some linens) as accepted at its convenience centers. Other county convenience centers that take the same items: Alberta, Brodnax, Dolphin, Ebony, Freeman, Gasburg, Red Oak, South Brunswick, Totaro, Powelton and Warfield.",
+        "sources": [
+          "va_brunswick_cc_pdf",
+          "va_brunswick_swr"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "The county pages we could read do not say how to dispose of yard waste. Call Brunswick County Solid Waste at 434-848-3562. Call Brunswick County Solid Waste Management at 434-848-3562.",
+        "sources": [
+          "va_brunswick_swr"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "va_brunswick_cc_pdf",
+          "va_brunswick_swr"
+        ],
+        "why": "OneTrip couldn't confirm Powellton district's curbside pickup for paper and cardboard. Call Brunswick County Solid Waste Management at 434-848-3562."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The county pages we could read do not list aerosol cans. Call Brunswick County Solid Waste at 434-848-3562. Call Brunswick County Solid Waste Management at 434-848-3562.",
+          "sources": [
+            "va_brunswick_swr"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "The county pages we could read do not list aerosol cans or spray paint. Call Brunswick County Solid Waste at 434-848-3562. Call Brunswick County Solid Waste Management at 434-848-3562.",
+          "sources": [
+            "va_brunswick_swr"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "The county pages we could read do not list aerosol cans. Call Brunswick County Solid Waste at 434-848-3562. Call Brunswick County Solid Waste Management at 434-848-3562.",
+          "sources": [
+            "va_brunswick_swr"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. The county pages we could read do not list aerosol cans or spray paint. Call Brunswick County Solid Waste at 434-848-3562. The county pages we could read do not list aerosol cans. Call Brunswick County Solid Waste at 434-848-3562. Call Brunswick County Solid Waste Management at 434-848-3562.",
+          "sources": [
+            "va_brunswick_swr"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Powellton district's policy for bottles and cans, so it won't guess. Call Brunswick County Solid Waste Management at 434-848-3562.",
+        "sources": [
+          "powellton_district_items_1"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Powellton district's policy for fluorescent tubes, so it won't guess. Call Brunswick County Solid Waste Management at 434-848-3562.",
+          "sources": [
+            "powellton_district_items_1"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Powellton district's policy for CFLs, so it won't guess. Call Brunswick County Solid Waste Management at 434-848-3562.",
+          "sources": [
+            "powellton_district_items_1"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Powellton district's policy for LED and older-style bulbs, so it won't guess. Call Brunswick County Solid Waste Management at 434-848-3562.",
+          "sources": [
+            "powellton_district_items_1"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Brunswick County Solid Waste Management at 434-848-3562.",
+          "sources": [
+            "powellton_district_items_1"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Powellton district's policy for car tires, so it won't guess. Call Brunswick County Solid Waste Management at 434-848-3562.",
+        "sources": [
+          "powellton_district_items_1"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Powellton district's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Brunswick County Solid Waste Management at 434-848-3562.",
+          "sources": [
+            "powellton_district_items_1"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Powellton district's policy for large appliances, so it won't guess. Call Brunswick County Solid Waste Management at 434-848-3562.",
+          "sources": [
+            "powellton_district_items_1"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Powellton district's policy for scrap metal, so it won't guess. Call Brunswick County Solid Waste Management at 434-848-3562.",
+          "sources": [
+            "powellton_district_items_1"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Brunswick County Solid Waste Management at 434-848-3562.",
+          "sources": [
+            "powellton_district_items_1"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Powellton district's policy for propane tanks, so it won't guess. Call Brunswick County Solid Waste Management at 434-848-3562.",
+          "sources": [
+            "powellton_district_items_1"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Powellton district sends these, so it won't guess. Never put one in the trash or recycling. Call Brunswick County Solid Waste Management at 434-848-3562.",
+          "sources": [
+            "va_brunswick_swr"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Brunswick County Solid Waste Management at 434-848-3562.",
+          "sources": [
+            "powellton_district_items_1"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "va_brunswick_swr"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

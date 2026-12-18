@@ -1,0 +1,438 @@
+{
+  "_about": "Corrections from the 2026-12-15 sanity audit: an auditor read every planned town stop against the town's own words, and a second reader tried to refute each fix. Only fixes that survived are here. scripts/build_county_rules.py applies them.",
+  "checked": "2026-12-16",
+  "fixes": [
+    {
+      "geoid": "3301900260",
+      "town": "Acworth",
+      "action": "verify_item",
+      "facility": "acworth_dropoff",
+      "items": [
+        "yard_waste"
+      ],
+      "why": "Acworth's burn pit for brush only opens by appointment. Call the transfer station attendant at 603-835-6602 to set a time before you bring brush.",
+      "evidence": "Acworth town transfer station page (accepts_quote): \"The burn pit is now open by appointment, see Charlie to schedule.\" The planned why text also says \"by appointment only\"."
+    },
+    {
+      "geoid": "3301502820",
+      "town": "Auburn",
+      "action": "verify_item",
+      "facility": "auburn_dropoff",
+      "items": [
+        "yard_waste"
+      ],
+      "why": "The Auburn Transfer Station takes brush and bagged leaves only from spring to autumn. Call the station at (603) 391-3135 to check whether they are taking them now.",
+      "evidence": "Auburn Transfer Station flyer (accepts_quote): \"Special: Brush and Bagged Leaves: Spring-Autumn, Max 3\" diameter and 3' long\". schedule_notes and the why text both say Spring to Autumn only."
+    },
+    {
+      "geoid": "3301104500",
+      "town": "Bedford",
+      "action": "verify_item",
+      "facility": "bedford_dropoff",
+      "items": [
+        "light_bulbs|Compact fluorescent (CFL, the spiral kind)"
+      ],
+      "why": "Bedford's fee list names only fluorescent tubes 48 inches or longer. Ask the scale house at 603-472-4563 whether they take spiral CFL bulbs.",
+      "evidence": "Bedford Rates and Rules (accepts_quote) list only \"Fluorescent bulbs (each, 48 inches or larger in length) $1.00 each\". The planned why text itself says \"The policies do not mention compact fluorescent bulbs (CFLs), so ask the scale house attendant\"."
+    },
+    {
+      "geoid": "3301104900",
+      "town": "Bennington",
+      "action": "verify_item",
+      "facility": "bennington_dropoff",
+      "items": [
+        "light_bulbs|Compact fluorescent (CFL, the spiral kind)"
+      ],
+      "why": "Bennington's price list names only 3- to 4-foot and longer fluorescent tubes. Ask the transfer station at 603-588-3407 whether they take spiral CFL bulbs.",
+      "evidence": "Bennington Bulk Material Price List (accepts_quote): \"Florescent Bulbs 3'-4' $1\", with no compact bulbs listed. The planned why text says \"The price list does not mention CFLs.\""
+    },
+    {
+      "geoid": "3300104740",
+      "town": "Belmont",
+      "action": "verify_item",
+      "facility": "belmont_dropoff",
+      "items": [
+        "paint|Latex or water-based"
+      ],
+      "why": "The Concord Transfer Station takes latex paint only once it has dried out, and it does not take liquid paint. Dry the paint first or call 1-800-CASELLA to ask.",
+      "evidence": "Concord Transfer Station page (accepts_quote): \"Unacceptable Items: Chemicals (Wet/Dry), Gasoline, Oil-Based Paint (Dried Out Latex-Based Paint Only Accepted)\". The why text just says it \"takes latex paint\"."
+    },
+    {
+      "geoid": "3300907700",
+      "town": "Bristol",
+      "action": "verify_item",
+      "facility": "bristol_dropoff",
+      "items": [
+        "yard_waste"
+      ],
+      "why": "Bristol takes brush and yard waste only from the first Saturday in April through December 1, and then only Monday 10 am to 2 pm and Saturday 8 am to 4 pm. Call the Bristol Transfer Station before bringing yard waste.",
+      "evidence": "hours_quote (Bristol town page): 'Tree Limbs, Brush & Yard Waste: Monday - 10am to 2pm Saturday - 8 am to 4 pm Open from 1st Saturday in April through December 1'; decision: 'Yard waste hours are seasonal (April to December 1), so they are in schedule notes, not weekly hours.' The item is still planned at the regular Mon/Wed/Sat hours, all year."
+    },
+    {
+      "geoid": "3300908980",
+      "town": "Canaan",
+      "action": "verify_item",
+      "facility": "canaan_dropoff",
+      "items": [
+        "yard_waste"
+      ],
+      "why": "Canaan takes brush for its burn pile only some of the time. The town asks you to call 603-523-7952 first to find out if brush is being taken. Call before you go.",
+      "evidence": "schedule_notes (Canaan Transfer Station page): 'Call ahead (523-7952) to see if brush is being accepted for the burn pile.' The why text also says 'Call 603-523-7952 first to check that brush is being accepted.'"
+    },
+    {
+      "geoid": "3301309860",
+      "town": "Canterbury",
+      "action": "verify_item",
+      "facility": "canterbury_dropoff",
+      "items": [
+        "light_bulbs|LED, halogen, or old-style"
+      ],
+      "why": "Canterbury's sorting sheet lists only old-style incandescent bulbs, which go in the glass and ceramics bin. LED and halogen bulbs aren't mentioned, so ask the attendant before bringing them.",
+      "evidence": "accepts_quote (Canterbury sorting sheet): 'GLASS/CERAMICS (... incandescent light bulbs (not fluorescent), ceramics)'; no LED or halogen listed. The why text itself says 'LED and halogen bulbs are not mentioned.'"
+    },
+    {
+      "geoid": "3300907540",
+      "town": "Bridgewater",
+      "action": "verify_item",
+      "facility": "bridgewater_dropoff",
+      "items": [
+        "cardboard_paper"
+      ],
+      "why": "The HB Refuse District's list of recyclables names newspapers and magazines but not cardboard. Ask the attendant before bringing cardboard.",
+      "evidence": "dropday_decisions: 'The regulations do not list cardboard as a separate recyclable, so cardboard_paper=true is based on newspapers and magazines only.' The accepts_quote names only MAGAZINES and NEWSPAPERS ('Newsprint only please'), but the why text says the site takes cardboard."
+    },
+    {
+      "geoid": "3301306500",
+      "town": "Bow",
+      "action": "verify_item",
+      "facility": "bow_dropoff_2",
+      "items": [
+        "paint|Latex or water-based"
+      ],
+      "why": "The Concord Transfer Station only takes latex paint that has dried out completely. It won't take liquid paint, so dry it out first or check with the attendant.",
+      "evidence": "Concord accepts_quote: 'Unacceptable Items: Chemicals (Wet/Dry), Gasoline, Oil-Based Paint (Dried Out Latex-Based Paint Only Accepted)'; Bow decision: 'latex_paint=true there means dried latex only.' The why text just says 'takes latex paint'."
+    },
+    {
+      "geoid": "3301306980",
+      "town": "Bradford",
+      "action": "verify_item",
+      "facility": "bradford_dropoff_2",
+      "items": [
+        "paint|Latex or water-based"
+      ],
+      "why": "The Concord Transfer Station only takes latex paint that has dried out completely. It won't take liquid paint, so dry it out first or check with the attendant.",
+      "evidence": "Concord accepts_quote: '(Dried Out Latex-Based Paint Only Accepted)'; Concord schedule note in the research: 'Latex paint is taken only when dried out; oil-based paint is not accepted.' The why text just says 'takes latex paint'."
+    },
+    {
+      "geoid": "3301306260",
+      "town": "Boscawen",
+      "action": "verify_item",
+      "facility": "boscawen_dropoff_2",
+      "items": [
+        "paint|Latex or water-based"
+      ],
+      "why": "The Concord Transfer Station only takes latex paint that has dried out completely. It won't take liquid paint, so dry it out first or check with the attendant.",
+      "evidence": "Concord accepts_quote (Boscawen research, site 1): 'Unacceptable Items: Chemicals (Wet/Dry), Gasoline, Oil-Based Paint (Dried Out Latex-Based Paint Only Accepted)'. The why text just says 'takes latex paint'."
+    },
+    {
+      "geoid": "3301521380",
+      "town": "East Kingston",
+      "action": "verify_item",
+      "facility": "east_kingston_dropoff",
+      "items": [
+        "metal_appliances|Fridge, freezer, AC, or dehumidifier"
+      ],
+      "why": "Newton's station only takes fridges, freezers, air conditioners and dehumidifiers from April 1 to October 31. Call Newton Transfer Station at (603) 382-7250 before bringing one.",
+      "evidence": "Newton fee list (accepts_quote): 'Freon (Accepted April 1st- October 31st) Dehumidifier $40.00, Freezer ... Refrigerator ... Air Conditioner $40.00'. The schedule_notes say the same: 'only taken April through the end of October (or the first snowstorm)'. The planned why also says 'only April 1 to October 31', but the weekly hours are year-round."
+    },
+    {
+      "geoid": "3301521380",
+      "town": "East Kingston",
+      "action": "verify_item",
+      "facility": "east_kingston_dropoff",
+      "items": [
+        "laptop"
+      ],
+      "why": "Newton's fee list for East Kingston residents names TVs, monitors and printers but not laptops or computers, and East Kingston sends computers to its yearly e-waste curbside pickup. Check with the East Kingston Town Clerk or Newton Transfer Station first.",
+      "evidence": "Newton accepts_quote lists only 'TV's/Monitors $40.00, Consoles $60.00 ... Computer Printers and Stereos are FREE'. The East Kingston item note, which is also the planned why, says: 'Computers and TVs go out with the yearly White Goods and Electronic Waste curbside pickup ($25 sticker each). Newton's station takes TVs/monitors for a fee.'"
+    },
+    {
+      "geoid": "3300927300",
+      "town": "Franconia",
+      "action": "verify_item",
+      "facility": "franconia_dropoff",
+      "items": [
+        "laptop"
+      ],
+      "why": "The Tri-Town Transfer Station lists only old tube TVs and computer monitors, not laptops. Ask the Tri-Town attendant before bringing a laptop.",
+      "evidence": "The planned why itself says: 'Only CRT TVs and computer monitors are listed ($5 minimum, set by the attendant). Laptops are not named; ask the attendant.' The accepts_quote names only 'CRTs (TV/Computer Monitors) - $5 minimum'."
+    },
+    {
+      "geoid": "3300922020",
+      "town": "Easton",
+      "action": "verify_item",
+      "facility": "easton_dropoff",
+      "items": [
+        "laptop"
+      ],
+      "why": "The Tri-Town Transfer Station lists only old tube TVs and computer monitors, not laptops. Ask the Tri-Town attendant before bringing a laptop.",
+      "evidence": "The Easton accepts_quote uses the same Tri-Town source and lists only 'CRTs (TV/Computer Monitors) - $5 minimum, determined by attendant'. Laptops and computers are not named. Franconia's record for the same station says 'Laptops are not named; ask the attendant.'"
+    },
+    {
+      "geoid": "3301726020",
+      "town": "Farmington",
+      "action": "verify_item",
+      "facility": "farmington_dropoff",
+      "items": [
+        "bottles_cans"
+      ],
+      "why": "Farmington's transfer station lists aluminum and tin cans but not glass bottles. Ask the Farmington Transfer Station whether it takes glass bottles before bringing them.",
+      "evidence": "The accepts_quote lists only 'Aluminum Beverage/Tin Cans: Must be cleaned before disposal'. The decision says 'Glass bottles are not listed in the recycling guidelines, so only cans are described.' The planned why itself says 'Glass is not listed.'"
+    },
+    {
+      "geoid": "3301532900",
+      "town": "Hampstead",
+      "action": "verify_item",
+      "facility": "hampstead_dropoff",
+      "items": [
+        "laptop",
+        "electronics",
+        "battery|Car, truck, or other lead-acid"
+      ],
+      "why": "Hampstead says its residents may use the Raymond Transfer Station only for bulk items and construction debris. Call Raymond (603-898-3680) before bringing computers, TVs or car batteries.",
+      "evidence": "Site eligibility (from Hampstead's page): 'The Town of Derry Transfer Station and the Raymond Transfer Station are both available to Hampstead residents for bulk items and construction debris only.' The research's own site 'where' field also says 'bulk items and construction debris only'."
+    },
+    {
+      "geoid": "3300935220",
+      "town": "Hebron",
+      "action": "verify_item",
+      "facility": "hebron_dropoff",
+      "items": [
+        "yard_waste"
+      ],
+      "why": "Bristol's brush and yard waste area is open only from the first Saturday in April to December 1, and only Monday 10am-2pm and Saturday 8am-4pm. Check with the Bristol Transfer Station before bringing brush or leaves.",
+      "evidence": "hours_quote: 'Tree Limbs, Brush & Yard Waste: Monday - 10am to 2pm Saturday - 8 am to 4 pm Open from 1st Saturday in April through December 1'. The planned item uses the full regular hours, including Wednesday, all year."
+    },
+    {
+      "geoid": "3300529220",
+      "town": "Gilsum",
+      "action": "verify_item",
+      "facility": "gilsum_dropoff",
+      "items": [
+        "laptop"
+      ],
+      "why": "The Gilsum Transfer Station lists a fee for TVs and computer monitors but does not say it takes laptops. Ask the attendant before bringing one.",
+      "evidence": "accepts_quote lists only 'TV/computer monitor $15'. The why text itself says: 'it does not mention laptops.'"
+    },
+    {
+      "geoid": "3300930820",
+      "town": "Grafton",
+      "action": "verify_item",
+      "facility": "grafton_dropoff",
+      "items": [
+        "laptop"
+      ],
+      "why": "The Grafton Recycle Center fee list names TVs, copiers, scanners and computer monitors but not laptops. Ask the Recycle Center before bringing one.",
+      "evidence": "accepts_quote: 'TV'S, COPIERS, SCANNERS, COMPUTER MONITORS: $10 ea.' The why text says: 'The fee list names TVs, copiers, scanners and computer monitors ($10 each) but not laptops.'"
+    },
+    {
+      "geoid": "3301533060",
+      "town": "Hampton",
+      "action": "verify_item",
+      "facility": "hampton_dropoff",
+      "items": [
+        "laptop"
+      ],
+      "why": "The Hampton Transfer Station lists TVs, monitors, tablets, phones and computer accessories but does not name laptops. Ask the scale house attendant before bringing one.",
+      "evidence": "accepts_quote lists 'Tv's, computer monitors ... Cell Phone & Tablets, Computer peripherals ... Printers, Copiers, Fax machines'. The why text says 'laptops are not named', and the research's unverified field lists 'laptops specifically'."
+    },
+    {
+      "geoid": "3301540100",
+      "town": "Kingston",
+      "action": "verify_item",
+      "facility": "kingston_dropoff",
+      "items": [
+        "metal_appliances|Fridge, freezer, AC, or dehumidifier"
+      ],
+      "why": "The Newton Transfer Station only takes fridges, freezers, air conditioners and dehumidifiers from April 1 to October 31. Call the Newton Transfer Station before bringing one, especially in winter.",
+      "evidence": "Newton Transfer Station Fees Flyer (accepts_quote): \"Freon (Accepted April 1st- October 31st).\" The planned why text also says \"Freon items are taken only April through the end of October or the first snowstorm\", but the stop is planned on year-round weekly hours."
+    },
+    {
+      "geoid": "3301540100",
+      "town": "Kingston",
+      "action": "verify_item",
+      "facility": "kingston_dropoff",
+      "items": [
+        "laptop"
+      ],
+      "why": "Newton's fee flyer lists printers, stereos, TVs and monitors but not laptops, and it says no batteries. Ask the Newton Transfer Station attendant before bringing a laptop.",
+      "evidence": "Newton Transfer Station Fees Flyer (accepts_quote): \"Computer Printers and Stereos are FREE ... NO Batteries & Bulbs ... TV's/Monitors $40.00.\" Laptops are not named, and laptops have batteries."
+    },
+    {
+      "geoid": "3300936900",
+      "town": "Holderness",
+      "action": "verify_item",
+      "facility": "holderness_dropoff",
+      "items": [
+        "laptop"
+      ],
+      "why": "Holderness's fee schedule names only TVs and monitors, not laptops or computers. Ask the attendant at the Holderness Transfer/Recycling Center before bringing a laptop.",
+      "evidence": "Holderness fee schedule (accepts_quote) lists only \"Television Sets/Monitors (Under 32 inch)-$8/unit (32 inch and over)-$12/unit\". The planned why text itself says \"Laptops are not named.\""
+    },
+    {
+      "geoid": "3301940900",
+      "town": "Langdon",
+      "action": "verify_item",
+      "facility": "langdon_dropoff",
+      "items": [
+        "laptop"
+      ],
+      "why": "The Alstead / Langdon price list names monitors, keyboards, printers and TVs but not laptops. Ask the attendant or call the transfer station at (603) 835-2425 before bringing a laptop.",
+      "evidence": "The official Alstead / Langdon price list as of July 1, 2025 (alsteadnh.org Transfer Station Prices PDF, read in full) has computer monitor, keyboard and mouse, printer, fax machine and television lines, but no laptop or computer line. It also says to ask the attendant about anything not listed there."
+    },
+    {
+      "geoid": "3300538500",
+      "town": "Jaffrey",
+      "action": "verify_item",
+      "facility": "jaffrey_dropoff",
+      "items": [
+        "metal_appliances|Pipes, pots, tools, or other metal"
+      ],
+      "why": "Jaffrey's transfer station guide mentions a metal pile only for tire rims and does not list scrap metal as accepted. Ask the attendant at the Jaffrey Transfer Station before bringing other metal.",
+      "evidence": "Jaffrey accepts_quote does not list scrap metal. The planned why text says: \"The guide refers to a metal pile at the transfer station (tire rims go there). Ask the attendant about other metal.\""
+    },
+    {
+      "geoid": "3301552900",
+      "town": "Newton",
+      "action": "verify_item",
+      "facility": "newton_dropoff",
+      "items": [
+        "metal_appliances|Fridge, freezer, AC, or dehumidifier"
+      ],
+      "why": "Newton's transfer station only takes refrigerators, freezers, air conditioners and dehumidifiers from April through October, and it can stop earlier if the first snowstorm comes first. Call the transfer station before bringing one at any other time of year.",
+      "evidence": "Newton schedule_notes: 'Freezers, refrigerators and air conditioners are only accepted April through the end of October or the first snowstorm.' The why text itself says 'Only April 1 to October 31.' The dropday_decisions also say 'Coolant appliances are only taken April 1 to October 31, so a December trip should not plan on them.'"
+    },
+    {
+      "geoid": "3300961060",
+      "town": "Piermont",
+      "action": "verify_item",
+      "facility": "piermont_dropoff",
+      "items": [
+        "yard_waste"
+      ],
+      "why": "Piermont's 2023 operating plan says brush is taken only on the first and last Saturday of the month, but the transfer station is now open only on Sundays. Call the Piermont Transfer Station before bringing brush or yard waste on a Sunday.",
+      "evidence": "data/nh/towns.json, Piermont dropday_decisions: 'The operating plan says brush is taken only on the first and last Saturday of the month, but the current page says Saturdays are closed; brush timing is left to the attendant.' hours_quote: 'Saturdays: CLOSED / Sundays: 10:00 AM to 3:00 PM'. The only brush schedule in the sources is Saturdays only, and the planned stop is on Sunday."
+    },
+    {
+      "geoid": "3301566660",
+      "town": "Salem",
+      "action": "verify_item",
+      "facility": "salem_dropoff",
+      "items": [
+        "paint|Latex or water-based"
+      ],
+      "why": "Salem Transfer Station takes latex paint only when it is completely dried out. Liquid paint is refused, so dry it out first or check with the transfer station.",
+      "evidence": "Salem accepts_quote (data/nh/towns.json): 'Latex Paint only - must be dried up.' The why text a resident sees says only 'Salem Transfer Station takes latex paint.' and leaves out that condition. (Portsmouth's research set the same dried-paint-only rule to unknown.)"
+    },
+    {
+      "geoid": "3300974740",
+      "town": "Sugar Hill",
+      "action": "verify_item",
+      "facility": "sugar_hill_dropoff",
+      "items": [
+        "laptop"
+      ],
+      "why": "The Tri-Town Transfer Station's fee list names only old tube TVs and computer monitors, not laptops. Call the transfer station before bringing a laptop.",
+      "evidence": "Why text: 'Only CRT TVs and computer monitors are listed'; dropday_decisions: 'Electronics is marked taken only because CRT TVs and computer monitors are listed; laptops and other devices are not named.'"
+    },
+    {
+      "geoid": "3301366980",
+      "town": "Salisbury",
+      "action": "verify_item",
+      "facility": "salisbury_dropoff",
+      "items": [
+        "laptop"
+      ],
+      "why": "Salisbury's fee list names computer monitors and TVs, but not laptops or other computers. Ask the transfer station attendant before bringing a laptop.",
+      "evidence": "Why text: 'Computer monitors cost $5. Other computer parts are not listed.' The accepts_quote fee list (effective Dec 4, 2024) names televisions and computer monitors only."
+    },
+    {
+      "geoid": "3301571140",
+      "town": "South Hampton",
+      "action": "verify_item",
+      "facility": "south_hampton_dropoff_2",
+      "items": [
+        "laptop"
+      ],
+      "why": "Newton's list for South Hampton residents names printers, stereos, TVs and monitors, but not laptops. Check with the Newton Transfer Station before bringing one.",
+      "evidence": "Why text: 'Newton's non-resident list says computer printers and stereos are free; it does not list laptops.' accepts_quote: 'Computer Printers and Stereos are FREE ... TV's/Monitors $40.00'."
+    },
+    {
+      "geoid": "3301571140",
+      "town": "South Hampton",
+      "action": "verify_item",
+      "facility": "south_hampton_dropoff_2",
+      "items": [
+        "metal_appliances|Fridge, freezer, AC, or dehumidifier"
+      ],
+      "why": "Newton takes fridges, freezers, air conditioners and dehumidifiers only from April 1 to October 31 (or until the first snowstorm), so they are not taken from November through March. Check with the Newton Transfer Station before you go.",
+      "evidence": "accepts_quote: 'Freon (Accepted April 1st- October 31st) Refrigerator (doors removed) $40.00'; schedule_notes: 'Freezers, refrigerators and air conditioners are only accepted April through end of October (or the first snowstorm).'"
+    },
+    {
+      "geoid": "3300774180",
+      "town": "Stratford",
+      "action": "verify_item",
+      "facility": "stratford_dropoff",
+      "items": [
+        "light_bulbs|Compact fluorescent (CFL, the spiral kind)"
+      ],
+      "why": "Stratford's 2026 price sheet names only 4-foot and 8-foot fluorescent tubes, not spiral CFL bulbs. Ask the transfer station attendant before bringing CFLs.",
+      "evidence": "Stratford 2026 Recycling Center charges (revised 7/27/26) accepts_quote: '4 Ft Flo Light Bulbs/tubes, 8 Ft Flo Light Bulbs/tubes.' CFLs are not named anywhere in it."
+    },
+    {
+      "geoid": "3301585780",
+      "town": "Windham",
+      "action": "verify_item",
+      "facility": "windham_dropoff",
+      "items": [
+        "electronics",
+        "laptop"
+      ],
+      "why": "Windham's transfer station does not take TVs or computer monitors, and laptops have built-in screens. Call the Windham Transfer Station at (603) 426-5102 before bringing a TV, monitor or laptop.",
+      "evidence": "Research accepts_quote (2008 ordinance): 'Monitors or televisions are not acceptable.' Current town Special Instructions page (windhamnh.gov/257/Special-Instructions, fetched): 'Video display units (televisions, computer monitors, etc) are no longer general trash' and 'must be disposed of as hazardous waste.' The laptop why text itself says to call to check."
+    },
+    {
+      "geoid": "3301585780",
+      "town": "Windham",
+      "action": "verify_item",
+      "facility": "windham_dropoff",
+      "items": [
+        "battery|Rechargeable, lithium-ion, or button cell"
+      ],
+      "why": "Windham's only item list (from 2008) names car batteries and nickel-cadmium batteries, not lithium-ion or button cells. Call the Windham Transfer Station at (603) 426-5102 before bringing them.",
+      "evidence": "Research accepts_quote, Solid Waste Ordinance amended 2008: 'H) Batteries: Lead-acid storage batteries and nickel cadmium batteries'. The current web page does not mention batteries (confirmed on the Special Instructions page). Nearby Winchester and Wilton left rechargeable batteries unknown for the same lithium reason."
+    },
+    {
+      "geoid": "3301378580",
+      "town": "Warner",
+      "action": "verify_item",
+      "facility": "warner_dropoff",
+      "items": [
+        "laptop"
+      ],
+      "why": "Warner's fee list names TVs, monitors and printers but not laptops or computers. Ask the Warner Transfer Station attendant before bringing a laptop.",
+      "evidence": "The why text itself says: 'It does not list laptops or computers; ask the attendant.' Fee list (June 1, 2022) in accepts_quote names only TVs, monitors, microwaves, flat screens, printers and copiers."
+    },
+    {
+      "geoid": "3301176260",
+      "town": "Temple",
+      "action": "verify_item",
+      "facility": "temple_dropoff",
+      "items": [
+        "light_bulbs|LED, halogen, or old-style"
+      ],
+      "why": "The Wilton Recycling Center's brochure lists halogen bulbs with fluorescent lamps but says nothing about LED or regular old-style bulbs. Ask the Wilton Recycling Center attendant before bringing them.",
+      "evidence": "Temple accepts_quote (2017 brochure): 'FLUORESCENT LAMPS: CFL, tubes ... Halogen'. No LED or incandescent mention. Wilton's own research for the same site decided: 'other_bulbs is ask: the brochure lists halogen with fluorescent lamps but says nothing about LED or incandescent.'"
+    }
+  ]
+}

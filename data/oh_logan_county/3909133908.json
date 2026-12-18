@@ -1,0 +1,532 @@
+{
+  "region": "Harrison township, Logan County, OH",
+  "town": {
+    "name": "Harrison township",
+    "county": "Logan County, OH",
+    "geoid": "3909133908",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.logancountyrecycles.com/, call Logan County Solid Waste District at 937-599-1253.",
+  "sources": {
+    "oh_logan_swd_home": {
+      "title": "Logan County Solid Waste District home page",
+      "url": "https://www.logancountyrecycles.com/",
+      "last_checked": "2026-12-15"
+    },
+    "oh_logan_swd_contact": {
+      "title": "Logan County Solid Waste District: Contact Us (office hours)",
+      "url": "https://www.logancountyrecycles.com/contact-us",
+      "last_checked": "2026-12-15"
+    },
+    "oh_logan_swd_services": {
+      "title": "Logan County SWD: Services (PAYT, curbside, composting)",
+      "url": "https://www.logancountyrecycles.com/services",
+      "last_checked": "2026-12-15"
+    },
+    "oh_logan_charm_2026": {
+      "title": "CHARM 2026 schedule and disposal guide (PDF)",
+      "url": "https://www.logancountyrecycles.com/_files/ugd/9fdb19_3c9c96c7d2414b4dac83b59e2d660367.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "oh_logan_electronics": {
+      "title": "Logan County SWD: Recycling electronics",
+      "url": "https://www.logancountyrecycles.com/recycling-electronics",
+      "last_checked": "2026-12-15"
+    },
+    "oh_logan_batteries": {
+      "title": "Logan County SWD: Recycling batteries",
+      "url": "https://www.logancountyrecycles.com/recycling-batteries",
+      "last_checked": "2026-12-15"
+    },
+    "oh_logan_automotive": {
+      "title": "Logan County SWD: Recycling automotive",
+      "url": "https://www.logancountyrecycles.com/recycling-automotive",
+      "last_checked": "2026-12-15"
+    },
+    "oh_logan_household": {
+      "title": "Logan County SWD: Recycling household waste",
+      "url": "https://www.logancountyrecycles.com/recycling-household-waste",
+      "last_checked": "2026-12-15"
+    },
+    "oh_logan_paint": {
+      "title": "Logan County SWD: Recycling paint",
+      "url": "https://www.logancountyrecycles.com/recycling-paint",
+      "last_checked": "2026-12-15"
+    },
+    "oh_logan_paper": {
+      "title": "Logan County SWD: Recycling paper",
+      "url": "https://www.logancountyrecycles.com/recycling-paper",
+      "last_checked": "2026-12-15"
+    },
+    "oh_logan_packaging": {
+      "title": "Logan County SWD: Recycling packaging (cardboard)",
+      "url": "https://www.logancountyrecycles.com/recycling-packaging",
+      "last_checked": "2026-12-15"
+    },
+    "oh_logan_plastic_bags": {
+      "title": "Logan County SWD: Recycling plastic bags",
+      "url": "https://www.logancountyrecycles.com/reycycling-plastic-bags",
+      "last_checked": "2026-12-15"
+    },
+    "oh_logan_composting": {
+      "title": "Logan County SWD: Composting",
+      "url": "https://www.logancountyrecycles.com/composting",
+      "last_checked": "2026-12-15"
+    },
+    "oh_epa_swmd_list": {
+      "title": "Ohio EPA: Solid Waste Management Districts Coordinators and Directors list",
+      "url": "https://epa.ohio.gov/divisions-and-offices/materials-and-waste-management/guides-and-manuals/guidance-documents/smwd-coordinators-and-directors-list",
+      "last_checked": "2026-12-15"
+    },
+    "oh_logan_mercury": {
+      "title": "Logan County SWD: Recycling mercury",
+      "url": "https://www.logancountyrecycles.com/recycling-mercury",
+      "last_checked": "2026-12-15"
+    },
+    "oh_logan_plastic": {
+      "title": "Logan County SWD: Recycling plastic (Christmas lights note)",
+      "url": "https://www.logancountyrecycles.com/recycling-plastic",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "CHARM closed for winter",
+      "detail": "CHARM (household hazardous waste, oil-based paint, motor oil, lead-acid batteries) ran April to September in 2026. No 2027 dates were posted when checked on 2026-12-16.",
+      "source": "oh_logan_charm_2026"
+    },
+    {
+      "topic": "Ohio EPA pages unreachable",
+      "detail": "Ohio EPA pages returned 404 to my requests, so no state-law ban (electronics, mercury bulbs, yard waste) was confirmed from an official page.",
+      "source": "oh_epa_swmd_list"
+    },
+    {
+      "topic": "Battery page address mismatch",
+      "detail": "The batteries page says 1100 S Main St, but every other district page says 1100 S. Detroit St. We used S. Detroit St.",
+      "source": "oh_logan_batteries"
+    },
+    {
+      "topic": "Drop-off recycling sites",
+      "detail": "The Locations page lists neighborhood recycling and PAYT drop-off centers on an embedded map whose addresses did not appear in the page text. Not used as facilities.",
+      "source": "oh_logan_swd_home"
+    },
+    {
+      "topic": "Fluorescent bulbs",
+      "detail": "Fluorescent tubes, CFLs and LED bulbs are taken at the district office Monday to Friday for $0.30 per bulb (more for tubes over 12 ft). Incandescent bulbs go in the trash.",
+      "source": "oh_logan_household"
+    },
+    {
+      "topic": "Curbside",
+      "detail": "Curbside recycling is in Bellefontaine (PAYT trash plus curbside) and Lake Township. West Liberty has PAYT trash service; the page meta mentions curbside there but the page text does not confirm it.",
+      "source": "oh_logan_swd_services"
+    },
+    {
+      "topic": "Christmas lights",
+      "detail": "Christmas lights are accepted November 1 to January 31 with electronics at the main office, Monday to Friday.",
+      "source": "oh_logan_plastic"
+    },
+    {
+      "topic": "Mercury",
+      "detail": "Thermometers, thermostats and sealed mercury go to CHARM events only, double bagged. None are posted for winter.",
+      "source": "oh_logan_mercury"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Logan County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "oh_logan_swd_home"
+    }
+  ],
+  "facilities": {
+    "oh_logan_swd_office": {
+      "name": "Logan County Solid Waste District office",
+      "address": "1100 S. Detroit St., Bellefontaine, OH 43311",
+      "where": "District headquarters at the corner of S. Detroit St. and Lake Ave.",
+      "regular_hours": {
+        "Mon": [
+          [
+            "08:30",
+            "16:30"
+          ]
+        ],
+        "Tue": [
+          [
+            "08:30",
+            "16:30"
+          ]
+        ],
+        "Wed": [
+          [
+            "08:30",
+            "16:30"
+          ]
+        ],
+        "Thu": [
+          [
+            "08:30",
+            "16:30"
+          ]
+        ],
+        "Fri": [
+          [
+            "08:30",
+            "16:30"
+          ]
+        ]
+      },
+      "phone": "937-599-1253",
+      "sources": [
+        "oh_logan_swd_contact",
+        "oh_logan_electronics",
+        "oh_logan_batteries",
+        "oh_logan_plastic_bags",
+        "oh_logan_household"
+      ],
+      "schedule_notes": [
+        "Office hours Monday to Friday 8:30 am to 4:30 pm, closed weekends.",
+        "Takes electronics, fluorescent tubes, CFLs and LED bulbs, batteries, hardback books and plastic bags/film during office hours.",
+        "The district does not publish holiday closure dates. Call 937-599-1253 before a trip near a holiday."
+      ],
+      "closures": [],
+      "closures_checked": false,
+      "eligibility_known": true,
+      "eligibility": [
+        "Logan County Solid Waste District program. The pages list no residency limit."
+      ],
+      "prep": [
+        "Tape battery terminals. Batteries cost $1.00 per pound.",
+        "TVs and monitors: 10-19 inch monitors free, 20-39 inch flat screens $10, 40-79 inch flat screens $20, old CRT TVs $20, over 80 inch $30.",
+        "Bags must be clean.",
+        "Bulbs cost $0.30 each."
+      ]
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "facility",
+        "facility": "oh_logan_swd_office",
+        "why": "The district office takes computers, laptops and most electronics at no charge, Monday to Friday 8:30 am to 4:30 pm. TVs and larger monitors cost $10 to $30 (10-19 inch monitors are free). CHARM also takes them in season.",
+        "sources": [
+          "oh_logan_electronics",
+          "oh_logan_swd_contact",
+          "oh_logan_charm_2026"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "facility",
+        "facility": "oh_logan_swd_office",
+        "why": "The district office takes computers, laptops and most electronics at no charge, Monday to Friday 8:30 am to 4:30 pm. TVs and larger monitors cost $10 to $30 (10-19 inch monitors are free). CHARM also takes them in season.",
+        "sources": [
+          "oh_logan_electronics",
+          "oh_logan_swd_contact",
+          "oh_logan_charm_2026"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "facility",
+        "facility": "oh_logan_swd_office",
+        "why": "Clean grocery bags and film go in the blue roll-off container at the district office, 1100 S. Detroit St. Bags with liners, threads or cording go in the trash.",
+        "sources": [
+          "oh_logan_plastic_bags"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "Seasonal CHARM drop-off at 1100 S. Detroit St. The 2026 schedule ran April 22 to September, closed in July, and no 2027 dates are posted yet. Oil-based paint, stains and solvents are accepted there for 25 cents per pound. Call 937-599-1253 before you go. Call Logan County Solid Waste District at 937-599-1253.",
+          "sources": [
+            "oh_logan_charm_2026",
+            "oh_logan_paint"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "home",
+          "why": "No trip needed: the district says latex (water-based) paint is not recycled. Use it up, dry the rest with kitty litter or sawdust, then put it in the trash. Empty cans can be thrown away.",
+          "sources": [
+            "oh_logan_paint",
+            "oh_logan_charm_2026"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. Seasonal CHARM drop-off at 1100 S. Detroit St. The 2026 schedule ran April 22 to September, closed in July, and no 2027 dates are posted yet. Oil-based paint, stains and solvents are accepted there for 25 cents per pound. Call 937-599-1253 before you go. No trip needed: the district says latex (water-based) paint is not recycled. Use it up, dry the rest with kitty litter or sawdust, then put it in the trash. Empty cans can be thrown away. Call Logan County Solid Waste District at 937-599-1253.",
+          "sources": [
+            "oh_logan_charm_2026",
+            "oh_logan_paint"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "facility",
+          "facility": "oh_logan_swd_office",
+          "why": "The district says do not put batteries in curbside or recycling containers. Tape the terminals and take them to the district office, 1100 S. Detroit St. There is a $1.00 per pound fee. The page lists no alkaline trash exception, and we could not check Ohio EPA for one.",
+          "sources": [
+            "oh_logan_batteries"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "facility",
+          "facility": "oh_logan_swd_office",
+          "why": "Tape the terminals and take batteries to the district office, 1100 S. Detroit St. There is a $1.00 per pound fee. Do not put them in curbside or recycling containers.",
+          "sources": [
+            "oh_logan_batteries"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "Seasonal CHARM drop-off at 1100 S. Detroit St. The 2026 schedule ran April 22 to September, closed in July, and no 2027 dates are posted yet. Car, truck, motorcycle and boat lead-acid batteries are free but are only taken at CHARM events, not at the office. Call Logan County Solid Waste District at 937-599-1253.",
+          "sources": [
+            "oh_logan_automotive",
+            "oh_logan_charm_2026"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. The district says do not put batteries in curbside or recycling containers. Tape the terminals and take them to the district office, 1100 S. Detroit St. There is a $1.00 per pound fee. The page lists no alkaline trash exception, and we could not check Ohio EPA for one. Tape the terminals and take batteries to the district office, 1100 S. Detroit St. There is a $1.00 per pound fee. Do not put them in curbside or recycling containers. Seasonal CHARM drop-off at 1100 S. Detroit St. The 2026 schedule ran April 22 to September, closed in July, and no 2027 dates are posted yet. Car, truck, motorcycle and boat lead-acid batteries are free but are only taken at CHARM events, not at the office. Call Logan County Solid Waste District at 937-599-1253.",
+          "sources": [
+            "oh_logan_batteries",
+            "oh_logan_automotive",
+            "oh_logan_charm_2026"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "Seasonal CHARM drop-off at 1100 S. Detroit St. The 2026 schedule ran April 22 to September, closed in July, and no 2027 dates are posted yet. Used motor oil, brake and transmission fluid and antifreeze are taken free in closed, non-leaking containers, no 55-gallon drums. Call Logan County Solid Waste District at 937-599-1253.",
+        "sources": [
+          "oh_logan_charm_2026",
+          "oh_logan_automotive"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "Seasonal CHARM drop-off at 1100 S. Detroit St. The 2026 schedule ran April 22 to September, closed in July, and no 2027 dates are posted yet. It takes household cleaners, bleach, pool chemicals, pesticides and similar items from households only, at 25 cents per pound. Items must be in labeled, secure containers. Call Logan County Solid Waste District at 937-599-1253.",
+        "sources": [
+          "oh_logan_charm_2026",
+          "oh_logan_household"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The Logan County pages we checked do not list textiles. Call the district at 937-599-1253 to ask. Call Logan County Solid Waste District at 937-599-1253.",
+        "sources": [
+          "oh_logan_swd_home"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "The district pages do not give a yard waste drop-off. Its composting page lists wood and yard waste as acceptable in GoZERO composting carts at the district office, West Liberty Recycling Center, Lakeview Recycling Center and the Health Department, but it does not say bulk yard waste is welcome or what it costs. Call 937-599-1253. Call Logan County Solid Waste District at 937-599-1253.",
+        "sources": [
+          "oh_logan_composting"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "oh_logan_swd_services",
+          "oh_logan_packaging",
+          "oh_logan_paper"
+        ],
+        "why": "OneTrip couldn't confirm Harrison township's curbside pickup for paper and cardboard. Call Logan County Solid Waste District at 937-599-1253."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The district pages do not say how to handle empty aerosol cans. Call 937-599-1253. Call Logan County Solid Waste District at 937-599-1253.",
+          "sources": [
+            "oh_logan_charm_2026"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "Seasonal CHARM drop-off at 1100 S. Detroit St. The 2026 schedule ran April 22 to September, closed in July, and no 2027 dates are posted yet. It takes oil-based paint in spray cans and aerosol cans holding household products, at 25 cents per pound. Call Logan County Solid Waste District at 937-599-1253.",
+          "sources": [
+            "oh_logan_charm_2026"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "Seasonal CHARM drop-off at 1100 S. Detroit St. The 2026 schedule ran April 22 to September, closed in July, and no 2027 dates are posted yet. It lists aerosol spray cans containing household cleaners and similar products. Call 937-599-1253 to confirm other kinds. Call Logan County Solid Waste District at 937-599-1253.",
+          "sources": [
+            "oh_logan_charm_2026"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. Seasonal CHARM drop-off at 1100 S. Detroit St. The 2026 schedule ran April 22 to September, closed in July, and no 2027 dates are posted yet. It takes oil-based paint in spray cans and aerosol cans holding household products, at 25 cents per pound. Seasonal CHARM drop-off at 1100 S. Detroit St. The 2026 schedule ran April 22 to September, closed in July, and no 2027 dates are posted yet. It lists aerosol spray cans containing household cleaners and similar products. Call 937-599-1253 to confirm other kinds. Call Logan County Solid Waste District at 937-599-1253.",
+          "sources": [
+            "oh_logan_charm_2026"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Harrison township's policy for bottles and cans, so it won't guess. Call Logan County Solid Waste District at 937-599-1253.",
+        "sources": [
+          "oh_epa_swmd_list"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Harrison township's policy for fluorescent tubes, so it won't guess. Call Logan County Solid Waste District at 937-599-1253.",
+          "sources": [
+            "oh_epa_swmd_list"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Harrison township's policy for CFLs, so it won't guess. Call Logan County Solid Waste District at 937-599-1253.",
+          "sources": [
+            "oh_epa_swmd_list"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Harrison township's policy for LED and older-style bulbs, so it won't guess. Call Logan County Solid Waste District at 937-599-1253.",
+          "sources": [
+            "oh_epa_swmd_list"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Logan County Solid Waste District at 937-599-1253.",
+          "sources": [
+            "oh_epa_swmd_list"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Harrison township's policy for car tires, so it won't guess. Call Logan County Solid Waste District at 937-599-1253.",
+        "sources": [
+          "oh_epa_swmd_list"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Harrison township's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Logan County Solid Waste District at 937-599-1253.",
+          "sources": [
+            "oh_epa_swmd_list"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Harrison township's policy for large appliances, so it won't guess. Call Logan County Solid Waste District at 937-599-1253.",
+          "sources": [
+            "oh_epa_swmd_list"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Harrison township's policy for scrap metal, so it won't guess. Call Logan County Solid Waste District at 937-599-1253.",
+          "sources": [
+            "oh_epa_swmd_list"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Logan County Solid Waste District at 937-599-1253.",
+          "sources": [
+            "oh_epa_swmd_list"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Harrison township's policy for propane tanks, so it won't guess. Call Logan County Solid Waste District at 937-599-1253.",
+          "sources": [
+            "oh_epa_swmd_list"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Harrison township sends these, so it won't guess. Never put one in the trash or recycling. Call Logan County Solid Waste District at 937-599-1253.",
+          "sources": [
+            "oh_logan_swd_home"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Logan County Solid Waste District at 937-599-1253.",
+          "sources": [
+            "oh_epa_swmd_list"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "oh_logan_swd_home"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

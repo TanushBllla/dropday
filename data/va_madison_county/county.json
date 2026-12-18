@@ -1,0 +1,294 @@
+{
+ "_about": "Madison County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Madison County",
+ "state": "VA",
+ "sources": {
+  "va_mad_ts": {
+   "title": "Madison County: Transfer Station & Recycling Center",
+   "url": "https://www.madisonco.virginia.gov/196/Transfer-Station-Recycling-Center",
+   "date": "undated web page"
+  },
+  "va_mad_faq": {
+   "title": "Madison County: Transfer Station FAQs (hours)",
+   "url": "https://www.madisonco.virginia.gov/460/FAQs",
+   "date": "undated web page"
+  },
+  "va_mad_recycling": {
+   "title": "Madison County: Recycling at the Transfer Station",
+   "url": "https://www.madisonco.virginia.gov/487/Recycling",
+   "date": "undated web page (lists 2025 recycling rate)"
+  },
+  "va_mad_brush": {
+   "title": "Madison County: Free Brush Months",
+   "url": "https://www.madisonco.virginia.gov/480/Free-Brush-Month",
+   "date": "undated web page"
+  },
+  "va_mad_share": {
+   "title": "Madison County: Share Shed",
+   "url": "https://www.madisonco.virginia.gov/494/Share-Shed",
+   "date": "undated web page"
+  },
+  "va_mad_fees": {
+   "title": "Madison County FY27 Transfer Station Fees (PDF)",
+   "url": "https://www.madisonco.virginia.gov/DocumentCenter/View/2147/FY27-Transfer-Station-Fees-PDF",
+   "date": "FY27 (July 2026 - June 2027)"
+  },
+  "va_mad_rules": {
+   "title": "Madison County Transfer Station Operating Policies and Solid Waste Ordinance (PDF)",
+   "url": "https://www.madisonco.virginia.gov/DocumentCenter/View/252/Transfer-Station-Operating-Rules---Effective-August-1-2019-PDF",
+   "date": "Effective August 1, 2019"
+  },
+  "va_mad_other": {
+   "title": "Madison, VA resources for disposal or recycling of hazardous materials, Madison Presbyterian Church Green Team (PDF, posted on the county site; section VII of the operating policies)",
+   "url": "https://www.madisonco.virginia.gov/DocumentCenter/View/255/Madison-VA-resources-for-disposal-or-recycling-of-hazardous-materials---Madison-Presbyterian-Church-Green-Team-PDF",
+   "date": "August 15, 2018"
+  }
+ },
+ "facilities": {
+  "va_madison_transfer_station": {
+   "name": "Madison County Transfer Station & Recycling Center",
+   "address": "4592 Shelby Road, Rochelle, VA 22738",
+   "where": "County transfer station next to the Animal Shelter and the Share Shed.",
+   "phone": "540-948-3938",
+   "sources": [
+    "va_mad_ts",
+    "va_mad_faq",
+    "va_mad_rules",
+    "va_mad_fees",
+    "va_mad_recycling"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "08:30",
+      "17:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "08:30",
+      "17:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "08:30",
+      "17:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "08:30",
+      "17:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:30",
+      "16:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Closed Wednesday and Sunday.",
+    "The county page says the station is closed on Memorial Day, Fourth of July, Labor Day, Thanksgiving, Christmas and New Year's Day. No exact dates are posted.",
+    "The county may close for severe weather and posts it on its website and on the scale house phone message."
+   ],
+   "closures": [
+    "2026-12-25",
+    "2027-01-01"
+   ],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Madison County residents only (including the Town of Madison). Show a county hang tag hung from the rear-view mirror. Tags are free at the scale house. For a first tag, bring two forms of proof of residency and your driver's license.",
+    "Replacement or extra tags cost $5, limit 2 per household."
+   ],
+   "prep": [
+    "Bring bagged trash (free for residents). Put recycling in the marked bins: glass only, cardboard (broken down), aluminum, tires off rims, and a mixed bin.",
+    "No hazardous materials, batteries, or containers with liquid are accepted.",
+    "Fees: brush $70 per ton (free in October and March for residents), tires $7 each, appliances with freon $20 each, mattress $8. No charge for single-stream or scrap metal recycling."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages do not list computers or TVs, and the Share Shed turns them away. A 2018 list on the county site names K and K Electronic Recycling in Ruckersville, a business, so call it first. I could not check Virginia's state e-waste rules because the state agency site refused my request.",
+   "sources": [
+    "va_mad_share",
+    "va_mad_other"
+   ]
+  },
+  "plastic_bags": {
+   "route": "facility",
+   "facility": "va_madison_transfer_station",
+   "why": "The county says plastic bags do not go in the recycling bins. Put them in the trash at the transfer station.",
+   "sources": [
+    "va_mad_recycling"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages do not say where to take clothing or fabric, and the Share Shed does not take clothing of any sort. Call the transfer station at 540-948-3938.",
+   "sources": [
+    "va_mad_share"
+   ]
+  },
+  "yard_waste": {
+   "route": "facility",
+   "facility": "va_madison_transfer_station",
+   "why": "The transfer station takes brush and woody debris for $70 per ton. Residents drop brush free during Free Brush Months in October and March. Stumps and logs over 2 inches across, sawdust, chips and shavings are not accepted.",
+   "sources": [
+    "va_mad_fees",
+    "va_mad_brush",
+    "va_mad_rules"
+   ]
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county page says paint is not accepted unless hardened, and no paint drop-off is listed. A 2018 guide says to dry paint with kitty litter or sawdust and bag it. Call 540-948-3938 before doing this with oil-based paint.",
+   "sources": [
+    "va_mad_ts",
+    "va_mad_fees",
+    "va_mad_other"
+   ]
+  },
+  "paint_latex": {
+   "route": "home",
+   "facility": null,
+   "why": "The county page lists paint as not accepted at the transfer station unless it is hardened. Let latex paint dry out, close the can, and put it in your household trash.",
+   "sources": [
+    "va_mad_ts",
+    "va_mad_other"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "verify",
+   "facility": null,
+   "why": "Only a 2018 guide on the county site says non-rechargeable batteries can go in the trash, and no current page confirms it. The transfer station bans batteries in its rules. Call 540-948-3938 first.",
+   "sources": [
+    "va_mad_rules",
+    "va_mad_other"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "verify",
+   "facility": null,
+   "why": "The transfer station does not accept batteries. A 2018 guide on the county site names Lowe's and Batteries Plus in Charlottesville for rechargeable batteries. Call a store first, since stores change what they take.",
+   "sources": [
+    "va_mad_rules",
+    "va_mad_other"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county bans batteries at the transfer station. A 2018 guide on the county site says to return the old battery where you buy a new one, or ask an auto parts store.",
+   "sources": [
+    "va_mad_rules",
+    "va_mad_other"
+   ]
+  },
+  "motor_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county page lists oil as not accepted at the transfer station. A 2018 guide on the county site says the shop that changes your oil takes it, and that Madison Co-op and Jones Auto Parts have taken do-it-yourself oil. Call first.",
+   "sources": [
+    "va_mad_ts",
+    "va_mad_fees",
+    "va_mad_other"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "The transfer station accepts no hazardous materials, and I found no county collection day. The county's 2018 guide says the Virginia Department of Agriculture and Consumer Services runs pesticide collection days. The county site also links to an Earth911 search.",
+   "sources": [
+    "va_mad_fees",
+    "va_mad_other",
+    "va_mad_ts"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages do not mention aerosol cans. Call the transfer station at 540-948-3938 before you bring them.",
+   "sources": [
+    "va_mad_ts"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "Cans with product left count as hazardous, and the transfer station accepts no hazardous materials. The county pages give no other drop-off. Call 540-948-3938.",
+   "sources": [
+    "va_mad_fees"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "Cans with product left count as hazardous, and the transfer station accepts no hazardous materials. The county pages give no other drop-off. Call 540-948-3938.",
+   "sources": [
+    "va_mad_fees"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "facility",
+   "facility": "va_madison_transfer_station",
+   "why": "The county has no curbside pickup listed. Take broken-down cardboard to the cardboard bin. Newspaper, mixed paper and shredded paper go in the mixed bin with plastics #1 to #5 and tin cans.",
+   "sources": [
+    "va_mad_recycling",
+    "va_mad_rules"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "Hang tag required",
+   "detail": "You must show a free county hang tag to use the transfer station. Get it at the scale house on your first visit.",
+   "source": "va_mad_rules"
+  },
+  {
+   "topic": "State pages unchecked",
+   "detail": "The Virginia DEQ website returned 403 (blocked), so state rules on electronics, mercury bulbs, batteries and household hazardous waste were not verified.",
+   "source": "va_mad_ts"
+  },
+  {
+   "topic": "Old documents",
+   "detail": "The operating policies are from 2019 and the other-recycling list is from August 2018. Fees were updated for FY27. Hours are on the current FAQ page and match the 2019 policy.",
+   "source": "va_mad_rules"
+  },
+  {
+   "topic": "No household hazardous waste day found",
+   "detail": "No county household hazardous waste event or permanent site was listed on the county pages.",
+   "source": "va_mad_ts"
+  },
+  {
+   "topic": "Mercury bulbs",
+   "detail": "The county page says the transfer station does not take fluorescent or mercury bulbs and says Lowe's accepts them. Call Lowe's first.",
+   "source": "va_mad_ts"
+  },
+  {
+   "topic": "Share Shed",
+   "detail": "The Share Shed is for Madison County residents, takes only usable items, and does not take clothing, computers, TVs, paint or tires. The page lists no hours.",
+   "source": "va_mad_share"
+  }
+ ],
+ "contact": {
+  "name": "Madison County Transfer Station scale house",
+  "phone": "540-948-3938",
+  "url": "https://www.madisonco.virginia.gov/196/Transfer-Station-Recycling-Center"
+ },
+ "directory": {
+  "title": "Madison County: Transfer Station & Recycling Center",
+  "url": "https://www.madisonco.virginia.gov/196/Transfer-Station-Recycling-Center",
+  "agency": "Madison County, VA (state DEQ directory page not verified; site blocked)"
+ },
+ "unverified": "Virginia DEQ pages returned 403, so no state-law claims (electronics, mercury, batteries, HHW, paint) were verified. Holiday closure dates beyond Dec 25 2026 and Jan 1 2027 are not listed by the county. No retail locator (Call2Recycle, Earth911) was checked.",
+ "layer_only": true
+}

@@ -1,0 +1,280 @@
+{
+ "_about": "Jackson County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Jackson County",
+ "state": "KY",
+ "sources": {
+  "ky_jc_departments": {
+   "title": "Jackson County KY - Departments (Transfer Station and Recycling)",
+   "url": "https://jacksoncounty.ky.gov/Services/Pages/Departments.aspx",
+   "date": "undated web page (footer copyright 2017)"
+  },
+  "ky_jc_faq": {
+   "title": "Jackson County KY - FAQ",
+   "url": "https://jacksoncounty.ky.gov/Pages/FAQ.aspx",
+   "date": "undated web page"
+  },
+  "ky_eec_recfac": {
+   "title": "Kentucky Recycling Facilities By County (EEC Recycling and Local Assistance Branch)",
+   "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Documents/RecyclingFacilities.pdf",
+   "date": "2025-07-11 (printed)"
+  },
+  "ky_eec_swc": {
+   "title": "Kentucky County Solid Waste Coordinators directory (EEC)",
+   "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Documents/Solid%20Waste%20Coordinators.pdf",
+   "date": "2026-04-02 (printed \"Updated 4-2-26\")"
+  },
+  "ky_eec_escrap": {
+   "title": "Electronics Recycling (EEC)",
+   "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Pages/electronics-recycling.aspx",
+   "date": "undated web page"
+  },
+  "ky_eec_oil": {
+   "title": "Fact Sheet: Disposal of antifreeze and used oil (KY Dept for Environmental Protection)",
+   "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Documents/Disposal%20of%20antifreeze%20and%20used%20oil.pdf",
+   "date": "undated"
+  },
+  "ky_eec_burn": {
+   "title": "Open Burning (EEC Division for Air Quality)",
+   "url": "https://eec.ky.gov/Environmental-Protection/Air/Pages/Open-Burning.aspx",
+   "date": "undated web page"
+  },
+  "ky_eec_rla": {
+   "title": "Recycling and Local Assistance Branch contacts",
+   "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/Pages/Contact-Us-RLA.aspx",
+   "date": "undated web page"
+  }
+ },
+ "facilities": {
+  "ky_jackson_transfer_station": {
+   "name": "Jackson County Transfer Station and Recycling",
+   "address": "McCammon Ridge Rd, McKee, KY 40447",
+   "where": "Jackson County transfer station and recycling drop-off, McCammon Ridge Road, McKee. Run by the county; solid waste coordinator Jason Thomas on the state list (county page lists Barry Spivey).",
+   "phone": "606-287-7688",
+   "sources": [
+    "ky_jc_departments",
+    "ky_jc_faq",
+    "ky_eec_recfac"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:00",
+      "12:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Open Monday to Friday 8 a.m. to 4 p.m. and Saturday 8 a.m. to noon (county page, undated; state directory 2025-07-11 agrees).",
+    "The county page says to call for material requirements.",
+    "Holiday closure dates are not posted."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "The state directory lists this site as serving the county (Jackson County residents)."
+   ],
+   "prep": [
+    "Call 606-287-7688 before you go to confirm the site takes your item."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "facility",
+   "facility": "ky_jackson_transfer_station",
+   "why": "The state recycling directory lists e-scrap drop-off at the Jackson County Transfer Station. The state says residents should ask their county solid waste coordinator about e-scrap. Call 606-287-7688 first to confirm TVs and computers.",
+   "sources": [
+    "ky_eec_recfac",
+    "ky_eec_escrap",
+    "ky_jc_departments"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "The state directory lists only HDPE and PET plastic at the transfer station, not bags. Call 606-287-7688 to ask.",
+   "sources": [
+    "ky_jc_faq"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "No official Jackson County or state page lists clothing or textile drop-off. Call the transfer station at 606-287-7688.",
+   "sources": [
+    "ky_jc_faq"
+   ]
+  },
+  "yard_waste": {
+   "route": "verify",
+   "facility": null,
+   "why": "The state says burning brush and natural growth is generally allowed in most counties, but local rules may be stricter. No Jackson County page lists yard waste drop-off. Call 606-287-7688.",
+   "sources": [
+    "ky_eec_burn",
+    "ky_jc_faq"
+   ]
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "No official page says how Jackson County takes oil-based paint. Call the solid waste coordinator at 606-287-7688.",
+   "sources": [
+    "ky_jc_faq"
+   ]
+  },
+  "paint_latex": {
+   "route": "verify",
+   "facility": null,
+   "why": "No official page says how Jackson County takes latex paint. Call the solid waste coordinator at 606-287-7688.",
+   "sources": [
+    "ky_jc_faq"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "verify",
+   "facility": null,
+   "why": "No official page says whether alkaline batteries may go in the trash here. Call 606-287-7688.",
+   "sources": [
+    "ky_jc_faq"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "verify",
+   "facility": null,
+   "why": "No official page lists rechargeable, lithium or button batteries at a Jackson County site. Call 606-287-7688.",
+   "sources": [
+    "ky_jc_faq"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "facility",
+   "facility": "ky_jackson_transfer_station",
+   "why": "The state directory lists car batteries as accepted at the Jackson County Transfer Station. Call 606-287-7688 first to confirm.",
+   "sources": [
+    "ky_jc_departments",
+    "ky_eec_recfac"
+   ]
+  },
+  "motor_oil": {
+   "route": "facility",
+   "facility": "ky_jackson_transfer_station",
+   "why": "The state directory lists used oil as accepted at the Jackson County Transfer Station. The state says dumping used oil is illegal. Call 606-287-7688 first to confirm.",
+   "sources": [
+    "ky_eec_recfac",
+    "ky_eec_oil",
+    "ky_jc_departments"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county FAQ says to call the Solid Waste Coordinator at 606-287-7688 for household hazardous waste. No collection event dates are posted.",
+   "sources": [
+    "ky_jc_faq"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "No official page says how Jackson County handles empty aerosol cans. Call 606-287-7688.",
+   "sources": [
+    "ky_jc_faq"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "No official page covers spray paint cans that are not empty. Call 606-287-7688 and ask about household hazardous waste.",
+   "sources": [
+    "ky_jc_faq"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "No official page covers aerosol cans that are not empty. Call 606-287-7688 and ask about household hazardous waste.",
+   "sources": [
+    "ky_jc_faq"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "facility",
+   "facility": "ky_jackson_transfer_station",
+   "why": "The state directory lists cardboard and paper (OCC, newspaper, mixed paper) at the Jackson County Transfer Station. No curbside recycling page was found. Call 606-287-7688 to confirm.",
+   "sources": [
+    "ky_jc_departments",
+    "ky_eec_recfac"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "Facility page does not list items",
+   "detail": "The county page only says the transfer station accepts solid waste and various recycling products and to call for requirements. Item routes use the state recycling directory dated 2025-07-11.",
+   "source": "ky_jc_departments"
+  },
+  {
+   "topic": "No hazardous waste events posted",
+   "detail": "No household hazardous waste or 2027 collection event dates were found. The county FAQ says to call the coordinator.",
+   "source": "ky_jc_faq"
+  },
+  {
+   "topic": "No state paint, battery or e-waste program found",
+   "detail": "The state e-scrap page tells the public to contact their county solid waste coordinator. No statewide paint or battery stewardship drop-off list was found on official state pages.",
+   "source": "ky_eec_escrap"
+  },
+  {
+   "topic": "Coordinator name differs",
+   "detail": "State list (updated 4-2-26) names Jason Thomas; county page (undated, footer 2017) names Barry Spivey. Phone is the same.",
+   "source": "ky_eec_swc"
+  },
+  {
+   "topic": "Hours source",
+   "detail": "Hours (Mon-Fri 8-4, Sat 8-12) appear on the county page (undated, footer 2017) and in the state directory dated 2025-07-11. Call before you go.",
+   "source": "ky_eec_recfac"
+  }
+ ],
+ "contact": {
+  "name": "Kentucky Recycling and Local Assistance Branch (Derek Polly, manager)",
+  "phone": "502-782-6869",
+  "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/Pages/Contact-Us-RLA.aspx"
+ },
+ "directory": {
+  "title": "County Solid Waste Coordinator Directory",
+  "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Documents/Solid%20Waste%20Coordinators.pdf",
+  "agency": "Kentucky Energy and Environment Cabinet"
+ },
+ "unverified": "Statewide fact sheets on paint, batteries, mercury bulbs and universal waste were not found on official state pages, so those items are verify. Street number for the transfer station and holiday closures are not posted. County page is undated (footer 2017). The state directory lists material codes only, so call before bringing electronics.",
+ "layer_only": true
+}

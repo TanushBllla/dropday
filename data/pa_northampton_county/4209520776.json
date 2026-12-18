@@ -1,0 +1,430 @@
+{
+  "region": "East Bangor borough, Northampton County, PA",
+  "town": {
+    "name": "East Bangor borough",
+    "county": "Northampton County, PA",
+    "geoid": "4209520776",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.norcopa.gov/environmental-services, call Northampton County Environmental Services at 610-829-6415.",
+  "sources": {
+    "pa_nc_envsvc": {
+      "title": "Northampton County Environmental Services",
+      "url": "https://www.norcopa.gov/environmental-services",
+      "last_checked": "2026-12-15"
+    },
+    "pa_nc_hhw": {
+      "title": "Northampton County Household Hazardous Waste",
+      "url": "https://www.norcopa.gov/householdhazardouswaste",
+      "last_checked": "2026-12-15"
+    },
+    "pa_nc_ewaste": {
+      "title": "Northampton County Electronics Recycling",
+      "url": "https://www.norcopa.gov/electronicsrecycling",
+      "last_checked": "2026-12-15"
+    },
+    "pa_nc_faq": {
+      "title": "Northampton County Environmental Services FAQ",
+      "url": "https://norcopa.gov/envi-services-faq",
+      "last_checked": "2026-12-15"
+    },
+    "pa_nc_directory": {
+      "title": "Northampton County Drop-Off Locations for Disposal & Recycling (PDF)",
+      "url": "https://www.norcopa.gov/corecode/uploads/document/uploaded_pdfs/corecode/DIRECTORY_158.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "pa_dep_hhw": {
+      "title": "PA DEP Household Hazardous Waste",
+      "url": "https://www.pa.gov/agencies/dep/residents/recycling-and-disposal/household-hazardous-waste",
+      "last_checked": "2026-12-15"
+    },
+    "pa_dep_ewaste": {
+      "title": "PA DEP Electronics (Covered Device Recycling Act)",
+      "url": "https://www.pa.gov/agencies/dep/residents/recycling-and-disposal/electronics",
+      "last_checked": "2026-12-15"
+    },
+    "pa_dep_hhwevents": {
+      "title": "PA DEP HHW Collection Programs list",
+      "url": "https://www.pa.gov/agencies/dep/programs-and-services/waste-programs/solid-waste-programs/hazardous-waste-program/household/hhw-collection-programs",
+      "last_checked": "2026-12-15"
+    },
+    "pa_dep_recycling": {
+      "title": "PA DEP Recycling in Pennsylvania",
+      "url": "https://www.pa.gov/en/agencies/dep/programs-and-services/waste-programs/recycling-in-pennsylvania.html",
+      "last_checked": "2026-12-15"
+    },
+    "east_bangor_borough_items_1": {
+      "title": "East Bangor borough: Directory",
+      "url": "https://www.norcopa.gov/directory",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No HHW event scheduled",
+      "detail": "The county HHW page says no events are currently scheduled. DEP listed a county event on 10/3/26 at Northampton Community College, 3835 Green Pond Rd, Bethlehem 18020. That date has passed. Residents only, proof of residency and Eventbrite pre-registration required.",
+      "source": "pa_nc_hhw"
+    },
+    {
+      "topic": "No 2027 dates posted",
+      "detail": "No 2027 hazardous waste or electronics event dates are posted. Check the county page again in spring 2027.",
+      "source": "pa_nc_hhw"
+    },
+    {
+      "topic": "No facility hours posted",
+      "detail": "The county drop-off directory (updated 1/2025) and electronics page give no hours, so no item is routed to a facility. Call ahead.",
+      "source": "pa_nc_directory"
+    },
+    {
+      "topic": "Fees",
+      "detail": "Permanent electronics drop-offs say fees may apply. No manufacturer funds free recycling in Northampton County.",
+      "source": "pa_nc_faq"
+    },
+    {
+      "topic": "Source access",
+      "detail": "The county site blocked direct downloads (403). Pages were read through a fetch tool, and the directory PDF was read from a saved copy.",
+      "source": "pa_nc_envsvc"
+    },
+    {
+      "topic": "Unlisted hours",
+      "detail": "Several listed sites (Clean Earth) show different addresses on the county electronics page and the 1/2025 directory. Hours at all sites are unposted. The directory is dated 1/2025 and the county says to call to confirm.",
+      "source": "pa_nc_directory"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Northampton County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "pa_nc_envsvc"
+    }
+  ],
+  "facilities": {},
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "Pennsylvania law bans putting computers, laptops, monitors and TVs in the trash (county pages say since January 2013). No county-wide event is scheduled. The county lists these drop-offs (fees may apply, no hours posted): DRC Technologies in Northampton, Best Buy in Easton (TV size limits), Clean Earth and GER Solutions in Allentown, Goodwill in Bethlehem, and Staples (no TVs or monitors). Call before you go. Call Northampton County Environmental Services at 610-829-6415.",
+        "sources": [
+          "pa_nc_ewaste",
+          "pa_nc_faq",
+          "pa_dep_ewaste",
+          "pa_nc_directory"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "Pennsylvania law bans putting computers, laptops, monitors and TVs in the trash (county pages say since January 2013). No county-wide event is scheduled. The county lists these drop-offs (fees may apply, no hours posted): DRC Technologies in Northampton, Best Buy in Easton (TV size limits), Clean Earth and GER Solutions in Allentown, Goodwill in Bethlehem, and Staples (no TVs or monitors). Call before you go. Call Northampton County Environmental Services at 610-829-6415.",
+        "sources": [
+          "pa_nc_ewaste",
+          "pa_nc_faq",
+          "pa_dep_ewaste",
+          "pa_nc_directory"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The county pages do not say where to take plastic bags. Ask your town's recycling office or check the county drop-off directory. Call Northampton County Environmental Services at 610-829-6415.",
+        "sources": [
+          "pa_nc_directory"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "Oil-based paint, thinners, stains and varnish are taken at the county's free household hazardous waste event for county residents. No event is scheduled right now and you must pre-register on Eventbrite. Call Northampton County Environmental Services at 610-829-6415.",
+          "sources": [
+            "pa_nc_faq",
+            "pa_nc_hhw"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "The county says latex paint is not hazardous and is not taken at its hazardous waste event. Dry out open latex paint with kitty litter, sand or sawdust. Once solid, the county says it can go in the trash. Donate usable paint. The county FAQ says Habitat ReStore in Whitehall occasionally holds paint drop-off collections, with restrictions. Call Northampton County Environmental Services at 610-829-6415.",
+          "sources": [
+            "pa_nc_faq"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. Oil-based paint, thinners, stains and varnish are taken at the county's free household hazardous waste event for county residents. No event is scheduled right now and you must pre-register on Eventbrite. The county says latex paint is not hazardous and is not taken at its hazardous waste event. Dry out open latex paint with kitty litter, sand or sawdust. Once solid, the county says it can go in the trash. Donate usable paint. The county FAQ says Habitat ReStore in Whitehall occasionally holds paint drop-off collections, with restrictions. Call Northampton County Environmental Services at 610-829-6415.",
+          "sources": [
+            "pa_nc_faq",
+            "pa_nc_hhw"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "home",
+          "why": "No trip needed: the county says alkaline batteries can go in regular trash.",
+          "sources": [
+            "pa_nc_faq"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "The county says other batteries are taken at its household hazardous waste and electronics event, and none is scheduled now. Retail stores such as Best Buy and Home Depot also take rechargeable batteries per the county directory. Call2Recycle lists drop-off sites: https://www.call2recycle.org/locator/ Call Northampton County Environmental Services at 610-829-6415.",
+          "sources": [
+            "pa_nc_faq",
+            "pa_nc_directory",
+            "pa_dep_hhw"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "The county says to take car and motorcycle batteries to any store that sells them. The county directory lists auto shops such as AutoZone, Advance Auto Parts and Walmart Tire and Lube. Many give a discount on a new battery. Call Northampton County Environmental Services at 610-829-6415.",
+          "sources": [
+            "pa_nc_faq",
+            "pa_nc_directory"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. No trip needed: the county says alkaline batteries can go in regular trash. The county says other batteries are taken at its household hazardous waste and electronics event, and none is scheduled now. Retail stores such as Best Buy and Home Depot also take rechargeable batteries per the county directory. Call2Recycle lists drop-off sites: https://www.call2recycle.org/locator/ The county says to take car and motorcycle batteries to any store that sells them. The county directory lists auto shops such as AutoZone, Advance Auto Parts and Walmart Tire and Lube. Many give a discount on a new battery. Call Northampton County Environmental Services at 610-829-6415.",
+          "sources": [
+            "pa_nc_faq",
+            "pa_nc_directory",
+            "pa_dep_hhw"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "The county directory lists auto shops that take motor oil, such as Jiffy Lube and Walmart Tire and Lube in Easton. It gives no hours. DEP points to RecycleSearch: https://recyclesearch.com/profile/padep-facility-directory Call Northampton County Environmental Services at 610-829-6415.",
+        "sources": [
+          "pa_nc_directory",
+          "pa_dep_hhw"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "The county has no permanent hazardous waste site. It runs one free event a year at Northampton Community College for county residents, with Eventbrite pre-registration. No event is scheduled now. Call Northampton County Environmental Services at 610-829-6415.",
+        "sources": [
+          "pa_nc_hhw",
+          "pa_nc_faq"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The county directory lists donation sites such as Goodwill at 3926 Nazareth Pike, Bethlehem (610-866-1778) for clothing. The City of Bethlehem Theis/Cornfeld Recycling Center (635 Illick's Mill Rd, 610-865-7082, open to all) lists textiles too. No hours are posted, so call first. Call Northampton County Environmental Services at 610-829-6415.",
+        "sources": [
+          "pa_nc_directory"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "The county directory lists yard waste drop-off at First Regional Compost Authority in Northampton (610-262-1000), American Soil & Mulch in Bethlehem (610-882-1555) and Freemansburg Clean Fill (610-625-5022), plus resident-only town sites. No hours are posted and fees may apply, so call first. Call Northampton County Environmental Services at 610-829-6415.",
+        "sources": [
+          "pa_nc_directory"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "pa_dep_recycling",
+          "pa_nc_directory",
+          "pa_nc_faq"
+        ],
+        "why": "OneTrip couldn't confirm East Bangor borough's curbside pickup for paper and cardboard. Call Northampton County Environmental Services at 610-829-6415."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The county directory says empty aerosol cans are taken at the City of Bethlehem Theis/Cornfeld Recycling Center (open to all, 610-865-7082), East Penn Transfer Station, Bethlehem Landfill and WM Grand Central Landfill, and at town recycling sites. No hours are posted, so call first. Call Northampton County Environmental Services at 610-829-6415.",
+          "sources": [
+            "pa_nc_directory"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "Aerosols with contents count as household hazardous waste. The county event takes it for county residents, but none is scheduled now. Call Northampton County Environmental Services at 610-829-6415.",
+          "sources": [
+            "pa_nc_faq",
+            "pa_nc_hhw"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "Aerosols with contents count as household hazardous waste. The county event takes it for county residents, but none is scheduled now. Call Northampton County Environmental Services at 610-829-6415.",
+          "sources": [
+            "pa_nc_faq",
+            "pa_nc_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. Aerosols with contents count as household hazardous waste. The county event takes it for county residents, but none is scheduled now. Call Northampton County Environmental Services at 610-829-6415.",
+          "sources": [
+            "pa_nc_faq",
+            "pa_nc_hhw"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find East Bangor borough's policy for bottles and cans, so it won't guess. Call Northampton County Environmental Services at 610-829-6415.",
+        "sources": [
+          "east_bangor_borough_items_1"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find East Bangor borough's policy for fluorescent tubes, so it won't guess. Call Northampton County Environmental Services at 610-829-6415.",
+          "sources": [
+            "east_bangor_borough_items_1"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find East Bangor borough's policy for CFLs, so it won't guess. Call Northampton County Environmental Services at 610-829-6415.",
+          "sources": [
+            "east_bangor_borough_items_1"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find East Bangor borough's policy for LED and older-style bulbs, so it won't guess. Call Northampton County Environmental Services at 610-829-6415.",
+          "sources": [
+            "east_bangor_borough_items_1"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Northampton County Environmental Services at 610-829-6415.",
+          "sources": [
+            "east_bangor_borough_items_1"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find East Bangor borough's policy for car tires, so it won't guess. Call Northampton County Environmental Services at 610-829-6415.",
+        "sources": [
+          "east_bangor_borough_items_1"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find East Bangor borough's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Northampton County Environmental Services at 610-829-6415.",
+          "sources": [
+            "east_bangor_borough_items_1"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find East Bangor borough's policy for large appliances, so it won't guess. Call Northampton County Environmental Services at 610-829-6415.",
+          "sources": [
+            "east_bangor_borough_items_1"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find East Bangor borough's policy for scrap metal, so it won't guess. Call Northampton County Environmental Services at 610-829-6415.",
+          "sources": [
+            "east_bangor_borough_items_1"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Northampton County Environmental Services at 610-829-6415.",
+          "sources": [
+            "east_bangor_borough_items_1"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find East Bangor borough's policy for propane tanks, so it won't guess. Call Northampton County Environmental Services at 610-829-6415.",
+          "sources": [
+            "east_bangor_borough_items_1"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where East Bangor borough sends these, so it won't guess. Never put one in the trash or recycling. Call Northampton County Environmental Services at 610-829-6415.",
+          "sources": [
+            "pa_nc_envsvc"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Northampton County Environmental Services at 610-829-6415.",
+          "sources": [
+            "east_bangor_borough_items_1"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "pa_nc_envsvc"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

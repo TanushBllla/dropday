@@ -1,0 +1,218 @@
+{
+ "_about": "Taylor County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Taylor County",
+ "state": "FL",
+ "sources": {
+  "fl_tay_env": {
+   "title": "Taylor County Environmental Services",
+   "url": "https://www.taylorcountygov.com/departments/environmental_services/",
+   "date": "undated web page (mentions hours changing 11/2/2026)"
+  },
+  "fl_tay_roll": {
+   "title": "Taylor County roll-off schedule",
+   "url": "https://www.taylorcountygov.com/ROLLOFF SCHEDULE.pdf",
+   "date": "September 8, 2026 - November 1, 2026"
+  },
+  "fl_dep_hhwlist": {
+   "title": "FDEP HHW County Contact List",
+   "url": "https://floridadep.gov/sites/default/files/HHW_County_Contact_List_Oct2026.pdf",
+   "date": "Oct 2026"
+  },
+  "fl_dep_waste": {
+   "title": "FDEP Waste Reduction",
+   "url": "https://floridadep.gov/waste/waste-reduction",
+   "date": "undated web page"
+  },
+  "fl_dep_battery": {
+   "title": "FDEP Battery Main Page",
+   "url": "https://floridadep.gov/waste/permitting-compliance-assistance/content/battery-main-page",
+   "date": "undated web page"
+  }
+ },
+ "facilities": {
+  "taylor_hhw": {
+   "name": "Taylor County Environmental Services (household hazardous waste)",
+   "address": "3750 W. US 98, Perry, FL 32347",
+   "where": "Main office on US 98 West",
+   "phone": "850-838-3533",
+   "sources": [
+    "fl_tay_env",
+    "fl_dep_hhwlist"
+   ],
+   "regular_hours": {},
+   "schedule_notes": [
+    "The county page gives no open hours for household hazardous waste. Call before you go."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": false,
+   "eligibility": [
+    "The county page says residents may bring items. Residents of the beaches and Steinhatchee may use the collection centers in those areas instead."
+   ],
+   "prep": [
+    "Not accepted: gasoline, diesel fuel, explosives, ammunition, flares, propane tanks, liquid mercury."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "verify",
+   "facility": null,
+   "why": "Taylor County's page does not list electronics. Florida DEP says unwanted electronics should be recycled, not thrown away. Call 850-838-3533 to ask where to take them.",
+   "sources": [
+    "fl_tay_env",
+    "fl_dep_waste"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "Taylor County's page does not mention plastic bags. Call 850-838-3533 to ask.",
+   "sources": [
+    "fl_tay_env"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "Taylor County's page does not mention clothing or textiles. Call 850-838-3533 to ask.",
+   "sources": [
+    "fl_tay_env"
+   ]
+  },
+  "yard_waste": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county says its roll-off sites are for household garbage, yard waste and trash, but the posted schedule ended November 1, 2026 and the new hours were not on the page. Call the site or 850-838-3533.",
+   "sources": [
+    "fl_tay_env",
+    "fl_tay_roll"
+   ]
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": "taylor_hhw",
+   "why": "Taylor County takes household hazardous waste at its main office, 3750 W. US 98 in Perry. The county page gives no open hours, so call 850-838-3533 before you go. The county says residents may bring paint there.",
+   "sources": [
+    "fl_tay_env",
+    "fl_dep_hhwlist"
+   ]
+  },
+  "paint_latex": {
+   "route": "verify",
+   "facility": "taylor_hhw",
+   "why": "Taylor County takes household hazardous waste at its main office, 3750 W. US 98 in Perry. The county page gives no open hours, so call 850-838-3533 before you go. The county says residents may bring paint there. It does not say if dried latex paint can go in the trash.",
+   "sources": [
+    "fl_tay_env",
+    "fl_dep_hhwlist"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "verify",
+   "facility": null,
+   "why": "Neither Taylor County nor Florida DEP says whether alkaline batteries may go in the trash. Call 850-838-3533 to ask.",
+   "sources": [
+    "fl_tay_env",
+    "fl_dep_battery"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "verify",
+   "facility": null,
+   "why": "Florida law says nickel-cadmium and small sealed lead-acid rechargeable batteries must not go in the trash. DEP says local household hazardous waste programs accept rechargeable batteries from residents, but Taylor County does not list them. Call 850-838-3533 before you go.",
+   "sources": [
+    "fl_dep_battery",
+    "fl_tay_env"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "verify",
+   "facility": null,
+   "why": "Florida DEP says small sealed lead-acid batteries must be recycled, not thrown away. Taylor County does not list car batteries. Call 850-838-3533 to ask.",
+   "sources": [
+    "fl_dep_battery",
+    "fl_tay_env"
+   ]
+  },
+  "motor_oil": {
+   "route": "verify",
+   "facility": "taylor_hhw",
+   "why": "Taylor County takes household hazardous waste at its main office, 3750 W. US 98 in Perry. The county page gives no open hours, so call 850-838-3533 before you go. The county says residents may bring used motor oil there.",
+   "sources": [
+    "fl_tay_env",
+    "fl_dep_hhwlist"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": "taylor_hhw",
+   "why": "Taylor County takes household hazardous waste at its main office, 3750 W. US 98 in Perry. The county page gives no open hours, so call 850-838-3533 before you go. The county says residents may bring pesticides and other household chemicals there. It does not take gasoline, diesel, explosives, ammunition, flares, propane tanks or liquid mercury.",
+   "sources": [
+    "fl_tay_env",
+    "fl_dep_hhwlist"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "Neither Taylor County nor Florida DEP says what to do with empty aerosol cans. Call 850-838-3533 to ask.",
+   "sources": [
+    "fl_tay_env"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": "taylor_hhw",
+   "why": "Spray paint is not named on the county page, but the county takes paint and other household chemicals at its main office. Call 850-838-3533 to confirm before you go.",
+   "sources": [
+    "fl_tay_env"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county page does not name other aerosol products. Call 850-838-3533 to ask.",
+   "sources": [
+    "fl_tay_env"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county says residents may bring newspapers, aluminum and tin cans, plastic beverage bottles and cardboard to its collection sites. The posted site hours ended November 1, 2026, so call the site or 850-838-3533 first.",
+   "sources": [
+    "fl_tay_env",
+    "fl_tay_roll"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "Hours not posted",
+   "detail": "Taylor County's household hazardous waste hours are not on its page. The roll-off schedule PDF covers only Sept 8 - Nov 1, 2026; new Daylight Saving hours from 11/2/2026 are mentioned but not shown.",
+   "source": "fl_tay_roll"
+  },
+  {
+   "topic": "Roll-off sites",
+   "detail": "The county runs nine roll-off collection sites (e.g. Shady Grove, Harrison Blue, Carlton, Steinhatchee) but the schedule gives no addresses or lists of accepted items.",
+   "source": "fl_tay_roll"
+  },
+  {
+   "topic": "Mercury",
+   "detail": "The county does not accept liquid mercury.",
+   "source": "fl_tay_env"
+  }
+ ],
+ "contact": {
+  "name": "Taylor County Environmental Services",
+  "phone": "850-838-3533",
+  "url": "https://www.taylorcountygov.com/departments/environmental_services/"
+ },
+ "directory": {
+  "title": "FDEP Waste Reduction (county HHW and recycling contacts)",
+  "url": "https://floridadep.gov/waste/waste-reduction",
+  "agency": "Florida Department of Environmental Protection"
+ },
+ "unverified": "Open hours for the household hazardous waste site, roll-off site addresses and accepted items per site, electronics, batteries and aerosol handling in Taylor County were not found on official pages. The Florida DEP waste reduction and battery pages were re-read by the checker; the DEP electronics and mercury lamp pages were not fetched.",
+ "layer_only": true
+}

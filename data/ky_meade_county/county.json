@@ -1,0 +1,280 @@
+{
+ "_about": "Meade County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Meade County",
+ "state": "KY",
+ "sources": {
+  "ky_meade_swc": {
+   "title": "Meade County KY - Solid Waste & Recycle (county government page)",
+   "url": "https://www.meadeky.gov/239/Solid-Waste-Recycle",
+   "date": "undated web page"
+  },
+  "ky_eec_recfac": {
+   "title": "Kentucky Recycling Facilities By County (EEC Division of Waste Management directory, Meade County entries)",
+   "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Documents/RecyclingFacilities.pdf",
+   "date": "2025-07-11"
+  },
+  "ky_eec_escrap": {
+   "title": "Kentucky EEC - Electronics Recycling",
+   "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Pages/electronics-recycling.aspx",
+   "date": "undated web page"
+  },
+  "ky_eec_escrap_laws": {
+   "title": "Kentucky EEC - E-scrap Laws (Responsible Management of E-Scrap)",
+   "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Pages/e-scrap-laws.aspx",
+   "date": "undated web page"
+  },
+  "ky_eec_swc": {
+   "title": "Kentucky EEC - Solid Waste Coordinators directory (lists Meade County coordinator Jacob Butler, 750 Ready Mix Rd, 270-422-2868)",
+   "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Documents/Solid%20Waste%20Coordinators.pdf",
+   "date": "2026-04-02 (Updated 4-2-26)"
+  },
+  "ky_eec_oil": {
+   "title": "Kentucky DEP fact sheet - Disposal of antifreeze and used oil",
+   "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Documents/Disposal%20of%20antifreeze%20and%20used%20oil.pdf",
+   "date": "2017-01"
+  },
+  "ky_eec_rla": {
+   "title": "Kentucky EEC - Recycling and Local Assistance Branch",
+   "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/Pages/default.aspx",
+   "date": "undated web page"
+  }
+ },
+ "facilities": {
+  "meade_recycle_center": {
+   "name": "Meade County Solid Waste & Recycle (recycling center)",
+   "address": "750 Ready Mix Road, Brandenburg, KY 40108",
+   "where": "Brandenburg, off Ready Mix Road",
+   "phone": "270-422-2868",
+   "sources": [
+    "ky_meade_swc",
+    "ky_eec_recfac"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "07:30",
+      "16:30"
+     ]
+    ],
+    "Tue": [
+     [
+      "07:30",
+      "16:30"
+     ]
+    ],
+    "Wed": [
+     [
+      "07:30",
+      "16:30"
+     ]
+    ],
+    "Thu": [
+     [
+      "07:30",
+      "16:30"
+     ]
+    ],
+    "Fri": [
+     [
+      "07:30",
+      "16:30"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:00",
+      "15:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "The county page lists Recycle Hours as Monday to Friday 7:30 am to 4:30 pm and Saturday 8 am to 3 pm. It is undated.",
+    "The state directory (July 2025) listed Mon-Sat 8:00-5:00, so hours may have changed. Call before you go.",
+    "Sunday: closed (no Sunday hours listed)."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "The state directory says this site serves the whole county (Meade County residents). The county page does not state fees or ID rules; call to ask."
+   ],
+   "prep": [
+    "The state directory says to call for material requirements. Call 270-422-2868 before you go with anything other than basic recyclables."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "facility",
+   "facility": "meade_recycle_center",
+   "why": "The state's recycling directory lists e-scrap at the Meade County recycling center. Kentucky does not ban household electronics from the trash, but the state urges recycling. The state directory says to call for material requirements.",
+   "sources": [
+    "ky_eec_recfac",
+    "ky_eec_escrap_laws",
+    "ky_meade_swc"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "No official Meade County or state page says whether plastic bags are taken. The county lists only plastic bottles and jugs (HDPE, PET). Call 270-422-2868.",
+   "sources": [
+    "ky_eec_recfac"
+   ]
+  },
+  "textiles": {
+   "route": "facility",
+   "facility": "meade_recycle_center",
+   "why": "The state's recycling directory lists textiles at the Meade County recycling center. The state directory says to call for material requirements.",
+   "sources": [
+    "ky_eec_recfac",
+    "ky_meade_swc"
+   ]
+  },
+  "yard_waste": {
+   "route": "verify",
+   "facility": null,
+   "why": "No official page found says where Meade County residents take yard waste. Call the county solid waste office at 270-422-2868.",
+   "sources": [
+    "ky_meade_swc"
+   ]
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "No official page found for Meade County or Kentucky covers oil-based paint. Kentucky has no paint stewardship program that we could verify. Call 270-422-2868.",
+   "sources": [
+    "ky_meade_swc"
+   ]
+  },
+  "paint_latex": {
+   "route": "verify",
+   "facility": null,
+   "why": "No official page found for Meade County or Kentucky covers latex paint. Call 270-422-2868 before throwing it away.",
+   "sources": [
+    "ky_meade_swc"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "verify",
+   "facility": null,
+   "why": "No official page found says whether alkaline batteries can go in the trash or the recycling center. Call 270-422-2868.",
+   "sources": [
+    "ky_meade_swc"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "verify",
+   "facility": null,
+   "why": "No official page found lists rechargeable or lithium batteries for Meade County. Call 270-422-2868 before you go. Do not put lithium batteries in the trash or curbside bin.",
+   "sources": [
+    "ky_meade_swc"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "facility",
+   "facility": "meade_recycle_center",
+   "why": "The state's recycling directory lists car batteries at the Meade County recycling center. Chuck's Recycling in Ekron (a private scrap dealer) also lists car batteries; it is not a county site. The state directory says to call for material requirements.",
+   "sources": [
+    "ky_eec_recfac",
+    "ky_meade_swc"
+   ]
+  },
+  "motor_oil": {
+   "route": "facility",
+   "facility": "meade_recycle_center",
+   "why": "The state's recycling directory says the Meade County recycling center accepts used oil and antifreeze. Bring oil in a sealed unbreakable container. Dumping used oil is illegal in Kentucky. The state directory says to call for material requirements.",
+   "sources": [
+    "ky_eec_recfac",
+    "ky_eec_oil",
+    "ky_meade_swc"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "No official page found for a Meade County household hazardous waste site or event. Call 270-422-2868 or the state Recycling and Local Assistance Branch.",
+   "sources": [
+    "ky_meade_swc",
+    "ky_eec_rla"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "No official page found says how Meade County wants empty aerosol cans handled. Call 270-422-2868.",
+   "sources": [
+    "ky_meade_swc"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "No official page found for non-empty spray paint in Meade County. Call 270-422-2868.",
+   "sources": [
+    "ky_meade_swc"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "No official page found for non-empty aerosol cans in Meade County. Call 270-422-2868.",
+   "sources": [
+    "ky_meade_swc"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "facility",
+   "facility": "meade_recycle_center",
+   "why": "The state directory lists cardboard (OCC) and newspaper at the county recycling center. Curbside recycling is run only by the City of Brandenburg (newspaper, cans, plastic bottles), not countywide. The state directory says to call for material requirements.",
+   "sources": [
+    "ky_eec_recfac",
+    "ky_meade_swc"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "Hours conflict",
+   "detail": "County page hours (M-F 7:30-4:30, Sat 8-3) differ from the July 2025 state directory (Mon-Sat 8-5). Hours used are the county's. Call to confirm.",
+   "source": "ky_meade_swc"
+  },
+  {
+   "topic": "No item list from the county",
+   "detail": "The county page gives only address, phone and hours. What the site accepts comes from the state's July 2025 directory, so confirm by phone.",
+   "source": "ky_eec_recfac"
+  },
+  {
+   "topic": "Holiday closures",
+   "detail": "No holiday closure dates are posted. Call before a holiday trip.",
+   "source": "ky_meade_swc"
+  },
+  {
+   "topic": "Electronics law",
+   "detail": "Household electronics are not banned from Kentucky landfills; the state encourages recycling.",
+   "source": "ky_eec_escrap_laws"
+  },
+  {
+   "topic": "No 2027 events",
+   "detail": "No 2027 collection event dates found for Meade County.",
+   "source": "ky_meade_swc"
+  },
+  {
+   "topic": "Brandenburg curbside",
+   "detail": "City of Brandenburg offers curbside recycling to city customers only (737 High Street, 270-422-4981).",
+   "source": "ky_eec_recfac"
+  }
+ ],
+ "contact": {
+  "name": "Meade County Solid Waste Coordinator (Jacob Butler); state: EEC Division of Waste Management",
+  "phone": "270-422-2868",
+  "url": "https://www.meadeky.gov/239/Solid-Waste-Recycle"
+ },
+ "directory": {
+  "title": "Kentucky Solid Waste Coordinators directory (find your county's coordinator and recycling site)",
+  "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Documents/Solid%20Waste%20Coordinators.pdf",
+  "agency": "Kentucky Energy and Environment Cabinet, Division of Waste Management"
+ },
+ "unverified": "Not found: any county page listing accepted items, fees, ID rules, holiday closures, household hazardous waste, paint, batteries, aerosols, yard waste. State paint, battery and HHW fact sheets were 404 at current URLs. meadeky.com/recycle (old county site) is dead. Facebook not used. Public Works page empty. Used oil container and state e-waste points are from a 2017 fact sheet and a undated state page.",
+ "layer_only": true
+}

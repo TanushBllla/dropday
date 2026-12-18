@@ -1,0 +1,430 @@
+{
+  "region": "Markleysburg borough, Fayette County, PA",
+  "town": {
+    "name": "Markleysburg borough",
+    "county": "Fayette County, PA",
+    "geoid": "4205147560",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.fayettecountypa.org/242/Solid-Waste-Recycling-Stormwater, call Fayette County Recycling & Stormwater (Sheila Shea, Recycling Coordinator) at 724-430-4884.",
+  "sources": {
+    "pa_fayette_recycling": {
+      "title": "Fayette County, PA - Recycling & Stormwater (county page)",
+      "url": "https://www.fayettecountypa.org/242/Solid-Waste-Recycling-Stormwater",
+      "last_checked": "2026-12-15"
+    },
+    "pa_fayette_dropoff": {
+      "title": "Fayette County, PA - Drop Off Recycling Programs directory",
+      "url": "https://www.fayettecountypa.org/247/Drop-Off-Recycling-Programs",
+      "last_checked": "2026-12-15"
+    },
+    "pa_fayette_curbside": {
+      "title": "Fayette County, PA - Curbside Recycling Program directory",
+      "url": "https://www.fayettecountypa.org/246/Curbside-Recycling-Program",
+      "last_checked": "2026-12-15"
+    },
+    "pa_fayette_news_2022_cc": {
+      "title": "Fayette County news: Recycling Program Taking On PA Cleanways (convenience center notes)",
+      "url": "https://www.fayettecountypa.org/CivicAlerts.aspx?AID=243&ARC=567",
+      "last_checked": "2026-12-15"
+    },
+    "pa_fayette_news_2022_hhw": {
+      "title": "Fayette County news: Environmental Events Slated For Saturday (HHW event)",
+      "url": "https://www.fayettecountypa.org/CivicAlerts.aspx?AID=265&ARC=572",
+      "last_checked": "2026-12-15"
+    },
+    "pa_dep_hhw_programs": {
+      "title": "PA DEP - HHW Collection Programs",
+      "url": "https://www.pa.gov/agencies/dep/programs-and-services/waste-programs/solid-waste-programs/hazardous-waste-program/household/hhw-collection-programs",
+      "last_checked": "2026-12-15"
+    },
+    "pa_dep_ewaste_programs": {
+      "title": "PA DEP - Electronics Collection Programs (2026 CDRA sites)",
+      "url": "https://www.pa.gov/agencies/dep/programs-and-services/waste-programs/recycling-in-pennsylvania/electronics-recycling/electronics-collection-programs",
+      "last_checked": "2026-12-15"
+    },
+    "pa_dep_cdra": {
+      "title": "PA DEP - Covered Device Recycling Act (Act 108 of 2010)",
+      "url": "https://www.pa.gov/agencies/dep/programs-and-services/waste-programs/solid-waste-programs/hazardous-waste-program/household/covered-device-recycling-act",
+      "last_checked": "2026-12-15"
+    },
+    "pa_dep_hhw_faq": {
+      "title": "PA DEP - Household Hazardous Waste (FAQ: batteries, motor oil, trash rules)",
+      "url": "https://www.pa.gov/agencies/dep/programs-and-services/waste-programs/solid-waste-programs/hazardous-waste-program/household",
+      "last_checked": "2026-12-15"
+    },
+    "pa_dep_recycling": {
+      "title": "PA DEP - Recycling and Disposal (residents)",
+      "url": "https://www.pa.gov/agencies/dep/residents/recycling-and-disposal",
+      "last_checked": "2026-12-15"
+    },
+    "pa_dep_special_curbside": {
+      "title": "PA DEP - Special Waste Materials Curbside Collection Programs",
+      "url": "https://www.pa.gov/agencies/dep/residents/recycling-and-disposal/special-waste-materials-curbside-collection-programs",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No hours posted",
+      "detail": "The county Recycling Convenience Center's hours are not on any county page I could read, so no regular hours are recorded and every item routes to verify. A 2022 notice said the fourth Saturday monthly; a 2025 news story (not an official source) said weekdays. Call 724-430-4884.",
+      "source": "pa_fayette_news_2022_cc"
+    },
+    {
+      "topic": "No 2027 event dates",
+      "detail": "DEP lists the county HHW and electronics programs as ongoing with no days or times, and lists no 2027 dates.",
+      "source": "pa_dep_hhw_programs"
+    },
+    {
+      "topic": "Two phone numbers",
+      "detail": "DEP lists 724-430-4884 for the county HHW program and 724-437-9878 for the county electronics program. 724-430-4884 is the county recycling office number on the county site.",
+      "source": "pa_dep_ewaste_programs"
+    },
+    {
+      "topic": "Township-only electronics events",
+      "detail": "DEP lists quarterly electronics collections in Franklin Township (353 Town Country Road, Vanderbilt, 724-677-2171) and Jefferson Township (262 Stuckslager Road, Perryopolis, 724-326-4772), residents only. Not county-wide, so left out of facilities.",
+      "source": "pa_dep_ewaste_programs"
+    },
+    {
+      "topic": "Municipal drop-off bins",
+      "detail": "The county lists 15 municipal drop-off sites (cans, glass, newspaper, magazines, plastics #1 and #2). Some say 24 hours, but they are run by townships and the county page does not say all county residents may use them, so they are not facilities here.",
+      "source": "pa_fayette_dropoff"
+    },
+    {
+      "topic": "HHW curbside",
+      "detail": "DEP lists curbside special-waste collection only in Brownsville Township and Perryopolis Borough (Waste Management) and a provider named Noble Environmental.",
+      "source": "pa_dep_special_curbside"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Fayette County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "pa_fayette_recycling"
+    }
+  ],
+  "facilities": {},
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "Pennsylvania law (Covered Device Recycling Act) bars computers, monitors, peripherals and TVs from municipal waste disposal. DEP lists an ongoing Fayette County electronics program for county residents only, with no days or times posted. DEP lists 724-437-9878 for this program; the county recycling office is 724-430-4884. Call either for current days and hours. Call Fayette County Recycling & Stormwater (Sheila Shea, Recycling Coordinator) at 724-430-4884.",
+        "sources": [
+          "pa_dep_cdra",
+          "pa_dep_ewaste_programs",
+          "pa_fayette_recycling"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "Pennsylvania law (Covered Device Recycling Act) bars computers, monitors, peripherals and TVs from municipal waste disposal. DEP lists an ongoing Fayette County electronics program for county residents only, with no days or times posted. DEP lists 724-437-9878 for this program; the county recycling office is 724-430-4884. Call either for current days and hours. Call Fayette County Recycling & Stormwater (Sheila Shea, Recycling Coordinator) at 724-430-4884.",
+        "sources": [
+          "pa_dep_cdra",
+          "pa_dep_ewaste_programs",
+          "pa_fayette_recycling"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "A 2022 county notice says plastic bags were added to what the Recycling Convenience Center at 105 Romeo Lane accepts, but not in the green drop-off bins. The same notice calls that a one-day expansion in one place, so it is unclear if it still applies. Call 724-430-4884 to check. Call Fayette County Recycling & Stormwater (Sheila Shea, Recycling Coordinator) at 724-430-4884.",
+        "sources": [
+          "pa_fayette_news_2022_cc"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "Oil-based paint is household hazardous waste. DEP lists an ongoing Fayette County program for residents only but posts no days or times. Call 724-430-4884. The pages I read list no statewide paint take-back program. Call Fayette County Recycling & Stormwater (Sheila Shea, Recycling Coordinator) at 724-430-4884.",
+          "sources": [
+            "pa_dep_hhw_programs",
+            "pa_dep_hhw_faq"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "home",
+          "why": "No trip needed: DEP says a community with no collection program may put household hazardous waste in the regular trash if you read the label, let water-based liquids dry out or soak them up with cat litter or sawdust, and put it out in small amounts. Fayette County has an ongoing program with no posted days, so check with your hauler first or call 724-430-4884.",
+          "sources": [
+            "pa_dep_hhw_faq"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. Oil-based paint is household hazardous waste. DEP lists an ongoing Fayette County program for residents only but posts no days or times. Call 724-430-4884. The pages I read list no statewide paint take-back program. No trip needed: DEP says a community with no collection program may put household hazardous waste in the regular trash if you read the label, let water-based liquids dry out or soak them up with cat litter or sawdust, and put it out in small amounts. Fayette County has an ongoing program with no posted days, so check with your hauler first or call 724-430-4884. Call Fayette County Recycling & Stormwater (Sheila Shea, Recycling Coordinator) at 724-430-4884.",
+          "sources": [
+            "pa_dep_hhw_programs",
+            "pa_dep_hhw_faq"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "DEP points residents to the Call2Recycle drop-off locator for single-use and rechargeable batteries and does not say alkaline batteries can go in the trash. The county HHW program may also take them; call 724-430-4884. Call Fayette County Recycling & Stormwater (Sheila Shea, Recycling Coordinator) at 724-430-4884.",
+          "sources": [
+            "pa_dep_hhw_faq",
+            "pa_dep_hhw_programs"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "DEP points residents to the Call2Recycle drop-off locator (call2recycle.org) for rechargeable and lithium batteries. Many stores are drop-off sites, so pick one near you; OneTrip cannot pick a store for you. Call Fayette County Recycling & Stormwater (Sheila Shea, Recycling Coordinator) at 724-430-4884.",
+          "sources": [
+            "pa_dep_hhw_faq"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "The state and county pages I read do not say where to take car batteries. DEP lists batteries as household hazardous waste; ask the county recycling office at 724-430-4884. Call Fayette County Recycling & Stormwater (Sheila Shea, Recycling Coordinator) at 724-430-4884.",
+          "sources": [
+            "pa_dep_hhw_faq",
+            "pa_dep_hhw_programs"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. DEP points residents to the Call2Recycle drop-off locator for single-use and rechargeable batteries and does not say alkaline batteries can go in the trash. The county HHW program may also take them; call 724-430-4884. DEP points residents to the Call2Recycle drop-off locator (call2recycle.org) for rechargeable and lithium batteries. Many stores are drop-off sites, so pick one near you; OneTrip cannot pick a store for you. The state and county pages I read do not say where to take car batteries. DEP lists batteries as household hazardous waste; ask the county recycling office at 724-430-4884. Call Fayette County Recycling & Stormwater (Sheila Shea, Recycling Coordinator) at 724-430-4884.",
+          "sources": [
+            "pa_dep_hhw_faq",
+            "pa_dep_hhw_programs"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "DEP says to use RecycleSearch (recyclesearch.com) to find a used motor oil drop-off, or ask your county recycling coordinator at 724-430-4884. Call Fayette County Recycling & Stormwater (Sheila Shea, Recycling Coordinator) at 724-430-4884.",
+        "sources": [
+          "pa_dep_hhw_faq"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "DEP lists an ongoing Fayette County household hazardous waste program for county residents only, with no days or times posted. The county held a one-day event in June 2022 with a $20 fee and advance registration through the Pennsylvania Resources Council. Call 724-430-4884 for the current schedule. Call Fayette County Recycling & Stormwater (Sheila Shea, Recycling Coordinator) at 724-430-4884.",
+        "sources": [
+          "pa_dep_hhw_programs",
+          "pa_fayette_news_2022_hhw"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The county and state pages I read do not say where to take textiles. Ask the county recycling office at 724-430-4884. Call Fayette County Recycling & Stormwater (Sheila Shea, Recycling Coordinator) at 724-430-4884.",
+        "sources": [
+          "pa_fayette_recycling"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "The county lists yard waste as part of curbside service in some places (for example Connellsville City, Connellsville Township, North Union Township and Georges Township). Check with your own municipality or hauler. Call Fayette County Recycling & Stormwater (Sheila Shea, Recycling Coordinator) at 724-430-4884.",
+        "sources": [
+          "pa_fayette_curbside"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "pa_dep_recycling",
+          "pa_fayette_dropoff",
+          "pa_fayette_curbside"
+        ],
+        "why": "OneTrip couldn't confirm Markleysburg borough's curbside pickup for paper and cardboard. Call Fayette County Recycling & Stormwater (Sheila Shea, Recycling Coordinator) at 724-430-4884."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The county and state pages I read do not say how to handle empty aerosol cans. Ask your hauler or the county recycling office at 724-430-4884. Call Fayette County Recycling & Stormwater (Sheila Shea, Recycling Coordinator) at 724-430-4884.",
+          "sources": [
+            "pa_fayette_recycling"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "The 2022 county household hazardous waste event listed aerosol cans among accepted items. DEP lists an ongoing county HHW program for residents only with no days or times posted. Call 724-430-4884. Call Fayette County Recycling & Stormwater (Sheila Shea, Recycling Coordinator) at 724-430-4884.",
+          "sources": [
+            "pa_fayette_news_2022_hhw",
+            "pa_dep_hhw_programs"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "The 2022 county household hazardous waste event listed aerosol cans among accepted items. DEP lists an ongoing county HHW program for residents only with no days or times posted. Call 724-430-4884. Call Fayette County Recycling & Stormwater (Sheila Shea, Recycling Coordinator) at 724-430-4884.",
+          "sources": [
+            "pa_fayette_news_2022_hhw",
+            "pa_dep_hhw_programs"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. The 2022 county household hazardous waste event listed aerosol cans among accepted items. DEP lists an ongoing county HHW program for residents only with no days or times posted. Call 724-430-4884. Call Fayette County Recycling & Stormwater (Sheila Shea, Recycling Coordinator) at 724-430-4884.",
+          "sources": [
+            "pa_fayette_news_2022_hhw",
+            "pa_dep_hhw_programs"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Markleysburg borough's policy for bottles and cans, so it won't guess. Call Fayette County Recycling & Stormwater (Sheila Shea, Recycling Coordinator) at 724-430-4884.",
+        "sources": [
+          "pa_dep_recycling"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Markleysburg borough's policy for fluorescent tubes, so it won't guess. Call Fayette County Recycling & Stormwater (Sheila Shea, Recycling Coordinator) at 724-430-4884.",
+          "sources": [
+            "pa_dep_recycling"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Markleysburg borough's policy for CFLs, so it won't guess. Call Fayette County Recycling & Stormwater (Sheila Shea, Recycling Coordinator) at 724-430-4884.",
+          "sources": [
+            "pa_dep_recycling"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Markleysburg borough's policy for LED and older-style bulbs, so it won't guess. Call Fayette County Recycling & Stormwater (Sheila Shea, Recycling Coordinator) at 724-430-4884.",
+          "sources": [
+            "pa_dep_recycling"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Fayette County Recycling & Stormwater (Sheila Shea, Recycling Coordinator) at 724-430-4884.",
+          "sources": [
+            "pa_dep_recycling"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Markleysburg borough's policy for car tires, so it won't guess. Call Fayette County Recycling & Stormwater (Sheila Shea, Recycling Coordinator) at 724-430-4884.",
+        "sources": [
+          "pa_dep_recycling"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Markleysburg borough's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Fayette County Recycling & Stormwater (Sheila Shea, Recycling Coordinator) at 724-430-4884.",
+          "sources": [
+            "pa_dep_recycling"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Markleysburg borough's policy for large appliances, so it won't guess. Call Fayette County Recycling & Stormwater (Sheila Shea, Recycling Coordinator) at 724-430-4884.",
+          "sources": [
+            "pa_dep_recycling"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Markleysburg borough's policy for scrap metal, so it won't guess. Call Fayette County Recycling & Stormwater (Sheila Shea, Recycling Coordinator) at 724-430-4884.",
+          "sources": [
+            "pa_dep_recycling"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Fayette County Recycling & Stormwater (Sheila Shea, Recycling Coordinator) at 724-430-4884.",
+          "sources": [
+            "pa_dep_recycling"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Markleysburg borough's policy for propane tanks, so it won't guess. Call Fayette County Recycling & Stormwater (Sheila Shea, Recycling Coordinator) at 724-430-4884.",
+          "sources": [
+            "pa_dep_recycling"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Markleysburg borough sends these, so it won't guess. Never put one in the trash or recycling. Call Fayette County Recycling & Stormwater (Sheila Shea, Recycling Coordinator) at 724-430-4884.",
+          "sources": [
+            "pa_fayette_recycling"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Fayette County Recycling & Stormwater (Sheila Shea, Recycling Coordinator) at 724-430-4884.",
+          "sources": [
+            "pa_dep_recycling"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "pa_fayette_recycling"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

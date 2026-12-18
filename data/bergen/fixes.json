@@ -1,0 +1,39 @@
+{
+  "_about": "Corrections from the 2026-12-15 sanity audit: an auditor read every planned town stop against the town's own words, and a second reader tried to refute each fix. Only fixes that survived are here. scripts/build_county_rules.py applies them.",
+  "checked": "2026-12-15",
+  "fixes": [
+    {
+      "geoid": "3400346110",
+      "town": "Midland Park Borough",
+      "action": "verify_item",
+      "facility": "midland_park_borough_dropoff",
+      "items": [
+        "tires"
+      ],
+      "why": "Midland Park's Recycling Center takes car tires only in June (no rims, up to 4 tires per resident per year). Call the borough before bringing tires in any other month.",
+      "evidence": "accepts_quote (Midland Park recycling page): 'Auto tires are collected during the month of June (no rims). Limit 4 tires per resident per year.' The planned why text also says 'Not taken the rest of the year', and dropday_decisions says the tire drop-off should have empty weekly hours. It is still planned at the center's weekly hours."
+    },
+    {
+      "geoid": "3400376400",
+      "town": "Waldwick Borough",
+      "action": "verify_item",
+      "facility": "waldwick_borough_dropoff",
+      "items": [
+        "tires"
+      ],
+      "why": "Waldwick takes tires only at its Waste Disposal Days, held four times a year for Waldwick residents, and the 2027 dates are not posted yet. Check with the borough before bringing tires.",
+      "evidence": "Waste Disposal Days page (research accepts_quote): Waste Disposal Days are held once a quarter at the Recycling Center, and the accepted items include 'Tires, with or without rims'. dropday_decisions says car batteries and tires are taken only at quarterly Waste Disposal Days and get no weekly hours. The planned why text also says 'Only at the quarterly Waste Disposal Days'. Tires are still planned at the center's weekday and Saturday hours."
+    },
+    {
+      "geoid": "3400375140",
+      "town": "Upper Saddle River Borough",
+      "action": "verify_item",
+      "facility": "upper_saddle_river_borough_dropoff",
+      "items": [
+        "metal_appliances|Pipes, pots, tools, or other metal"
+      ],
+      "why": "The Recycling Depot's posted list names only bicycles as metal it takes. Ask the borough before bringing pipes, tools or other scrap metal.",
+      "evidence": "Depot accepts_quote lists commingled containers, paper and cardboard plus 'Bicycles Are Also Collected for Recycling', and nothing else in metal. dropday_decisions says: 'Other metal items are not listed, so residents should check before bringing pipes or grills.' The planned why text also says 'The page does not list other scrap metal.'"
+    }
+  ]
+}

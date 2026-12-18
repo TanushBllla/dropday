@@ -1,0 +1,564 @@
+{
+  "region": "District 5 area, DeSoto County, MS",
+  "town": {
+    "name": "District 5 area",
+    "county": "DeSoto County, MS",
+    "geoid": "2803393105",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.desotocountyms.gov/186/Solid-Waste, call DeSoto County Solid Waste & Recycling at 662-469-8152.",
+  "sources": {
+    "ms_dc_solid_waste": {
+      "title": "DeSoto County Solid Waste",
+      "url": "https://www.desotocountyms.gov/186/Solid-Waste",
+      "last_checked": "2026-12-15"
+    },
+    "ms_dc_rubbish_pits": {
+      "title": "DeSoto County Rubbish Pits",
+      "url": "https://www.desotocountyms.gov/193/Rubbish-Pits",
+      "last_checked": "2026-12-15"
+    },
+    "ms_dc_tire_ewaste_oil": {
+      "title": "DeSoto County Tire, E-Waste, Recycling & Oil Disposal",
+      "url": "https://www.desotocountyms.gov/736/Tire-E-Waste-Recycling-Oil-Disposal",
+      "last_checked": "2026-12-15"
+    },
+    "ms_dc_hhw": {
+      "title": "DeSoto County Household Hazardous Waste",
+      "url": "https://www.desotocountyms.gov/189/Household-Hazardous-Waste",
+      "last_checked": "2026-12-15"
+    },
+    "ms_dc_fall_cleanup": {
+      "title": "DeSoto County Fall Cleanup",
+      "url": "https://www.desotocountyms.gov/1000/Fall-Cleanup",
+      "last_checked": "2026-12-15"
+    },
+    "ms_dc_garbage_recycling": {
+      "title": "DeSoto County Household Garbage & Recycling",
+      "url": "https://www.desotocountyms.gov/735/Garbage-Recycling",
+      "last_checked": "2026-12-15"
+    },
+    "ms_dc_recycling_locations": {
+      "title": "DeSoto County recycling and e-waste/oil/tire locations flyer",
+      "url": "https://www.desotocountyms.gov/ImageRepository/Document?documentID=11539",
+      "last_checked": "2026-12-15"
+    },
+    "ms_mdeq_ewaste": {
+      "title": "MDEQ Electronic Waste program",
+      "url": "https://www.mdeq.ms.gov/land/waste-division/solid-waste-management-programs/electronic-waste/",
+      "last_checked": "2026-12-15"
+    },
+    "ms_mdeq_recycling": {
+      "title": "MDEQ Recycling and Waste Reduction Programs",
+      "url": "https://www.mdeq.ms.gov/land/waste-division/solid-waste-management-programs/recycling/",
+      "last_checked": "2026-12-15"
+    },
+    "ms_mdeq_recycling_directory_desoto": {
+      "title": "MDEQ Recycling Directory - DeSoto County",
+      "url": "https://www.mdeq.ms.gov/land/waste-division/solid-waste-management-programs/recycling/recycling-directory/desoto-county/",
+      "last_checked": "2026-12-15"
+    },
+    "district_5_area_items_1": {
+      "title": "District 5 area: Recycling directory",
+      "url": "https://www.mdeq.ms.gov/land/waste-division/solid-waste-management-programs/recycling/recycling-directory/",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No Household Hazardous Waste Day date",
+      "detail": "The county's annual Household Hazardous Waste Day shows next date TBA. Paint (oil-based), chemicals, aerosols and car batteries have no year-round county drop-off.",
+      "source": "ms_dc_hhw"
+    },
+    {
+      "topic": "County pages disagree on hours",
+      "detail": "The Rubbish Pits, Tire/E-Waste/Oil and Household Hazardous Waste pages give different opening times (for example 7:00 vs 7:30 AM, and Saturday 7:00 vs 8:00 AM). The hours in this file are the overlap of the pages. Call 662-469-8152 to confirm.",
+      "source": "ms_dc_tire_ewaste_oil"
+    },
+    {
+      "topic": "Olive Branch Maintenance Shop e-waste site left out",
+      "detail": "The county lists an e-waste drop-off at the Olive Branch Maintenance Shop, but the address reads 10414 Hwy 178 on one page and Hwy 78 on another, so it was not used.",
+      "source": "ms_dc_tire_ewaste_oil"
+    },
+    {
+      "topic": "Gwynn Road address",
+      "detail": "The county flyer prints the Environmental Services address as 2339 Gwynn Rd; the web pages print 2373 Gwynn Road. The web address is used.",
+      "source": "ms_dc_recycling_locations"
+    },
+    {
+      "topic": "Cities run their own garbage and recycling",
+      "detail": "County garbage service by Waste Connections covers unincorporated DeSoto County and the Town of Walls only. Hernando, Olive Branch, Southaven and other cities have their own programs.",
+      "source": "ms_dc_garbage_recycling"
+    },
+    {
+      "topic": "Holiday closures not checked",
+      "detail": "The county pages do not list holiday closure dates.",
+      "source": "ms_dc_solid_waste"
+    },
+    {
+      "topic": "Tire limits differ",
+      "detail": "The county Household Hazardous Waste page also mentions a limit of 5 tires per person at the HHW event; year-round sites allow 25 a month, no commercial vendors.",
+      "source": "ms_dc_hhw"
+    },
+    {
+      "topic": "E-waste site hours conflict",
+      "detail": "One county page says the Nesbit and Administration Building e-waste sites are open 24 hours; another says Nesbit is Mon-Fri 7 AM-3 PM and lists a 24-hour site at the Juvenile Justice Center instead. Only Mon-Fri 8 AM-3 PM is used for Nesbit; the Administration Building has no hours.",
+      "source": "ms_dc_hhw"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from DeSoto County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "ms_dc_solid_waste"
+    }
+  ],
+  "facilities": {
+    "ms_dc_rubbish_pit_sandidge": {
+      "name": "DeSoto County Rubbish Pit (Sandidge)",
+      "address": "5255 W. Sandidge Road, Olive Branch, MS 38654",
+      "where": "County rubbish facility; also takes e-waste, TVs and tires",
+      "regular_hours": {
+        "Mon": [
+          [
+            "07:30",
+            "16:30"
+          ]
+        ],
+        "Tue": [
+          [
+            "07:30",
+            "16:30"
+          ]
+        ],
+        "Wed": [
+          [
+            "07:30",
+            "16:30"
+          ]
+        ],
+        "Thu": [
+          [
+            "07:30",
+            "16:30"
+          ]
+        ],
+        "Fri": [
+          [
+            "07:30",
+            "16:30"
+          ]
+        ],
+        "Sat": [
+          [
+            "08:00",
+            "12:00"
+          ]
+        ]
+      },
+      "phone": "662-895-9705",
+      "sources": [
+        "ms_dc_rubbish_pits",
+        "ms_dc_tire_ewaste_oil",
+        "ms_dc_solid_waste"
+      ],
+      "schedule_notes": [
+        "Hours shown are the ones all county pages agree on all year. The Rubbish Pits page lists Mon-Fri 7:00 AM-4:30 PM and Saturday 7:00 AM-2:00 PM in summer (Mar 13-Nov 1, 2026) and 7:00 AM-noon in winter (Nov 2, 2026-Mar 14, 2027). The Household Hazardous Waste page lists Saturday as 8:00 AM, and the tire page lists weekdays from 7:30 AM, so the later starts are used.",
+        "Not accepted: household garbage, food containers, batteries."
+      ],
+      "closures": [],
+      "closures_checked": false,
+      "eligibility_known": true,
+      "eligibility": [
+        "DeSoto County residents. Up to four free visits per calendar month. Tires: limit 25 a month, no commercial vendors, no commercial or work vehicles."
+      ],
+      "prep": []
+    },
+    "ms_dc_env_services_shop": {
+      "name": "DeSoto County Environmental Services shop (Nesbit)",
+      "address": "2373 Gwynn Road, Nesbit, MS 38651",
+      "where": "Takes used oil and waste tires",
+      "regular_hours": {
+        "Mon": [
+          [
+            "08:00",
+            "15:00"
+          ]
+        ],
+        "Tue": [
+          [
+            "08:00",
+            "15:00"
+          ]
+        ],
+        "Wed": [
+          [
+            "08:00",
+            "15:00"
+          ]
+        ],
+        "Thu": [
+          [
+            "08:00",
+            "15:00"
+          ]
+        ],
+        "Fri": [
+          [
+            "08:00",
+            "15:00"
+          ]
+        ]
+      },
+      "phone": "662-469-8152",
+      "sources": [
+        "ms_dc_tire_ewaste_oil",
+        "ms_dc_recycling_locations"
+      ],
+      "schedule_notes": [
+        "The Tire/E-Waste/Oil page says Mon-Fri 8 AM-3 PM. The Household Hazardous Waste page says 7 AM-3 PM, so the later start is used.",
+        "Tires: limit 25 a month, no commercial vendors."
+      ],
+      "closures": [],
+      "closures_checked": false,
+      "eligibility_known": true,
+      "eligibility": [
+        "DeSoto County residents, personal use only for tires."
+      ],
+      "prep": []
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "facility",
+        "facility": "ms_dc_rubbish_pit_sandidge",
+        "why": "The county takes e-waste and TV recycling at the Sandidge Rubbish Pit in Olive Branch. It is also taken at the Environmental Services site in Nesbit (Mon-Fri). The county lists the Administration Building in Hernando too, but its hours are not confirmed. Mississippi's e-waste law covers state agencies; MDEQ's page does not say residents' electronics are banned from the trash.",
+        "sources": [
+          "ms_dc_tire_ewaste_oil",
+          "ms_dc_rubbish_pits",
+          "ms_dc_hhw",
+          "ms_mdeq_ewaste"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "facility",
+        "facility": "ms_dc_rubbish_pit_sandidge",
+        "why": "The county takes e-waste and TV recycling at the Sandidge Rubbish Pit in Olive Branch. It is also taken at the Environmental Services site in Nesbit (Mon-Fri). The county lists the Administration Building in Hernando too, but its hours are not confirmed. Mississippi's e-waste law covers state agencies; MDEQ's page does not say residents' electronics are banned from the trash.",
+        "sources": [
+          "ms_dc_tire_ewaste_oil",
+          "ms_dc_rubbish_pits",
+          "ms_dc_hhw",
+          "ms_mdeq_ewaste"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The county pages do not list plastic bags. MDEQ says the City of Hernando's drop-off bins take plastic grocery bags, but that is a city program. Ask your city or call county Solid Waste at 662-469-8152. Call DeSoto County Solid Waste & Recycling at 662-469-8152.",
+        "sources": [
+          "ms_dc_garbage_recycling",
+          "ms_mdeq_recycling_directory_desoto"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "The county says oil-based paint is hazardous waste and is accepted only at Household Hazardous Waste Day. The county's Household Hazardous Waste Day is held once a year (the Fall Cleanup page says May), and the next date is listed as TBA, so no date is posted yet. Paint is not allowed in Fall Cleanup dumpsters. Call DeSoto County Solid Waste & Recycling at 662-469-8152.",
+          "sources": [
+            "ms_dc_hhw",
+            "ms_dc_fall_cleanup"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "home",
+          "why": "No trip needed: the county says to dry latex paint (remove the lid, or mix in cat litter or mulch for larger amounts), then put the dried can in your regular garbage. Empty or dried cans go in the trash.",
+          "sources": [
+            "ms_dc_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. The county says oil-based paint is hazardous waste and is accepted only at Household Hazardous Waste Day. The county's Household Hazardous Waste Day is held once a year (the Fall Cleanup page says May), and the next date is listed as TBA, so no date is posted yet. Paint is not allowed in Fall Cleanup dumpsters. No trip needed: the county says to dry latex paint (remove the lid, or mix in cat litter or mulch for larger amounts), then put the dried can in your regular garbage. Empty or dried cans go in the trash. Call DeSoto County Solid Waste & Recycling at 662-469-8152.",
+          "sources": [
+            "ms_dc_hhw",
+            "ms_dc_fall_cleanup"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "No county or MDEQ page says alkaline batteries may go in the trash. The county's curbside trash service lists batteries as unacceptable, and the Rubbish Pit and Fall Cleanup dumpsters do not take batteries. The county says batteries can go to Household Hazardous Waste Day. Call county Solid Waste at 662-469-8152. Call DeSoto County Solid Waste & Recycling at 662-469-8152.",
+          "sources": [
+            "ms_dc_garbage_recycling",
+            "ms_dc_rubbish_pits",
+            "ms_dc_fall_cleanup"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "The county's curbside trash service lists batteries as unacceptable, the Rubbish Pit and Fall Cleanup dumpsters do not take them, and the county says batteries can go to Household Hazardous Waste Day (no date posted). No county or MDEQ page lists a year-round rechargeable or lithium drop-off. Call county Solid Waste at 662-469-8152. Call DeSoto County Solid Waste & Recycling at 662-469-8152.",
+          "sources": [
+            "ms_dc_garbage_recycling",
+            "ms_dc_rubbish_pits",
+            "ms_dc_fall_cleanup",
+            "ms_dc_hhw"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "The county lists car batteries as accepted at Household Hazardous Waste Day only. The county's Household Hazardous Waste Day is held once a year (the Fall Cleanup page says May), and the next date is listed as TBA, so no date is posted yet. Call DeSoto County Solid Waste & Recycling at 662-469-8152.",
+          "sources": [
+            "ms_dc_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. No county or MDEQ page says alkaline batteries may go in the trash. The county's curbside trash service lists batteries as unacceptable, and the Rubbish Pit and Fall Cleanup dumpsters do not take batteries. The county says batteries can go to Household Hazardous Waste Day. Call county Solid Waste at 662-469-8152. The county's curbside trash service lists batteries as unacceptable, the Rubbish Pit and Fall Cleanup dumpsters do not take them, and the county says batteries can go to Household Hazardous Waste Day (no date posted). No county or MDEQ page lists a year-round rechargeable or lithium drop-off. Call county Solid Waste at 662-469-8152. The county lists car batteries as accepted at Household Hazardous Waste Day only. The county's Household Hazardous Waste Day is held once a year (the Fall Cleanup page says May), and the next date is listed as TBA, so no date is posted yet. Call DeSoto County Solid Waste & Recycling at 662-469-8152.",
+          "sources": [
+            "ms_dc_garbage_recycling",
+            "ms_dc_rubbish_pits",
+            "ms_dc_fall_cleanup",
+            "ms_dc_hhw"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "facility",
+        "facility": "ms_dc_env_services_shop",
+        "why": "The county takes used oil Mon-Fri 8 AM-3 PM at the Environmental Services shop in Nesbit. Also: the Eastern Maintenance Shop (Olive Branch) and the Southern Maintenance Shop (Hernando). Motor oil is also accepted on Household Hazardous Waste Day.",
+        "sources": [
+          "ms_dc_tire_ewaste_oil",
+          "ms_dc_recycling_locations",
+          "ms_dc_hhw"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "The county says chemicals labeled caution, poisonous, toxic, flammable or corrosive (bleach, pesticides, pool chemicals, antifreeze, lighter fluid) go only to Household Hazardous Waste Day. The county's Household Hazardous Waste Day is held once a year (the Fall Cleanup page says May), and the next date is listed as TBA, so no date is posted yet. Call DeSoto County Solid Waste & Recycling at 662-469-8152.",
+        "sources": [
+          "ms_dc_hhw"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "No county or MDEQ page we found says where to take clothes or fabric. Call county Solid Waste at 662-469-8152. Call DeSoto County Solid Waste & Recycling at 662-469-8152.",
+        "sources": [
+          "ms_dc_solid_waste"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "facility",
+        "facility": "ms_dc_rubbish_pit_sandidge",
+        "why": "The county Rubbish Pit takes leaves and limbs, up to four free visits per month for each resident. The privately run Starlanding Rubbish Pit in Lake Cormorant also takes them (closed Saturdays, call 662-469-8152 for its hours).",
+        "sources": [
+          "ms_dc_rubbish_pits",
+          "ms_dc_solid_waste"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "ms_dc_garbage_recycling",
+          "ms_mdeq_recycling_directory_desoto"
+        ],
+        "why": "OneTrip couldn't confirm District 5 area's curbside pickup for paper and cardboard. Call DeSoto County Solid Waste & Recycling at 662-469-8152."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "No county page says what to do with an empty spray can. The county lists aerosol cans as accepted at Household Hazardous Waste Day. The county's Household Hazardous Waste Day is held once a year (the Fall Cleanup page says May), and the next date is listed as TBA, so no date is posted yet. Call county Solid Waste at 662-469-8152. Call DeSoto County Solid Waste & Recycling at 662-469-8152.",
+          "sources": [
+            "ms_dc_hhw"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "The county accepts aerosol cans and all paints only at Household Hazardous Waste Day. The county's Household Hazardous Waste Day is held once a year (the Fall Cleanup page says May), and the next date is listed as TBA, so no date is posted yet. Call DeSoto County Solid Waste & Recycling at 662-469-8152.",
+          "sources": [
+            "ms_dc_hhw"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "The county accepts aerosol cans only at Household Hazardous Waste Day. The county's Household Hazardous Waste Day is held once a year (the Fall Cleanup page says May), and the next date is listed as TBA, so no date is posted yet. Call DeSoto County Solid Waste & Recycling at 662-469-8152.",
+          "sources": [
+            "ms_dc_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. The county accepts aerosol cans and all paints only at Household Hazardous Waste Day. The county's Household Hazardous Waste Day is held once a year (the Fall Cleanup page says May), and the next date is listed as TBA, so no date is posted yet. The county accepts aerosol cans only at Household Hazardous Waste Day. The county's Household Hazardous Waste Day is held once a year (the Fall Cleanup page says May), and the next date is listed as TBA, so no date is posted yet. Call DeSoto County Solid Waste & Recycling at 662-469-8152.",
+          "sources": [
+            "ms_dc_hhw"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find District 5 area's policy for bottles and cans, so it won't guess. Call DeSoto County Solid Waste & Recycling at 662-469-8152.",
+        "sources": [
+          "district_5_area_items_1"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 5 area's policy for fluorescent tubes, so it won't guess. Call DeSoto County Solid Waste & Recycling at 662-469-8152.",
+          "sources": [
+            "district_5_area_items_1"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 5 area's policy for CFLs, so it won't guess. Call DeSoto County Solid Waste & Recycling at 662-469-8152.",
+          "sources": [
+            "district_5_area_items_1"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 5 area's policy for LED and older-style bulbs, so it won't guess. Call DeSoto County Solid Waste & Recycling at 662-469-8152.",
+          "sources": [
+            "district_5_area_items_1"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call DeSoto County Solid Waste & Recycling at 662-469-8152.",
+          "sources": [
+            "district_5_area_items_1"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find District 5 area's policy for car tires, so it won't guess. Call DeSoto County Solid Waste & Recycling at 662-469-8152.",
+        "sources": [
+          "district_5_area_items_1"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 5 area's policy for fridges, freezers and other cooling appliances, so it won't guess. Call DeSoto County Solid Waste & Recycling at 662-469-8152.",
+          "sources": [
+            "district_5_area_items_1"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 5 area's policy for large appliances, so it won't guess. Call DeSoto County Solid Waste & Recycling at 662-469-8152.",
+          "sources": [
+            "district_5_area_items_1"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 5 area's policy for scrap metal, so it won't guess. Call DeSoto County Solid Waste & Recycling at 662-469-8152.",
+          "sources": [
+            "district_5_area_items_1"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call DeSoto County Solid Waste & Recycling at 662-469-8152.",
+          "sources": [
+            "district_5_area_items_1"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 5 area's policy for propane tanks, so it won't guess. Call DeSoto County Solid Waste & Recycling at 662-469-8152.",
+          "sources": [
+            "district_5_area_items_1"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where District 5 area sends these, so it won't guess. Never put one in the trash or recycling. Call DeSoto County Solid Waste & Recycling at 662-469-8152.",
+          "sources": [
+            "ms_dc_solid_waste"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call DeSoto County Solid Waste & Recycling at 662-469-8152.",
+          "sources": [
+            "district_5_area_items_1"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "ms_dc_solid_waste"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

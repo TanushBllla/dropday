@@ -1,0 +1,313 @@
+{
+ "_about": "Sumter County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Sumter County",
+ "state": "FL",
+ "sources": {
+  "fl_sumter_solid": {
+   "title": "Sumter County Solid Waste",
+   "url": "https://www.sumtercountyfl.gov/222/Solid-Waste",
+   "date": "undated web page (rechecked 2026-12-16)"
+  },
+  "fl_sumter_fees": {
+   "title": "Solid Waste Fees for Citizens' Drop-off Area",
+   "url": "https://www.sumtercountyfl.gov/1267/Citizens-Drop-off-Area-Fees",
+   "date": "fees effective 2024-07-01"
+  },
+  "fl_sumter_amnesty": {
+   "title": "Household Electronics & Hazardous Waste Mobile Collection - Amnesty Day",
+   "url": "https://www.sumtercountyfl.gov/1236/Household-Electronics-Hazardous-Waste-Mo",
+   "date": "undated web page; shows 2027 dates 'coming soon' (fetched 2026-12-16)"
+  },
+  "fl_dep_hhw": {
+   "title": "FDEP Household Hazardous Waste",
+   "url": "https://floridadep.gov/waste/permitting-compliance-assistance/content/household-hazardous-waste",
+   "date": "undated web page"
+  },
+  "fl_dep_hhw_contacts": {
+   "title": "FDEP Florida Household Hazardous Waste Collection and Management Contacts",
+   "url": "https://floridadep.gov/sites/default/files/HHW_SQG_County_Contact_List_Jan2025.pdf",
+   "date": "January 2025"
+  },
+  "fl_dep_battery": {
+   "title": "FDEP Batteries",
+   "url": "https://floridadep.gov/waste/permitting-compliance-assistance/content/battery-main-page",
+   "date": "undated web page"
+  },
+  "fl_dep_electronics": {
+   "title": "FDEP Electronic Waste",
+   "url": "https://floridadep.gov/waste/permitting-compliance-assistance/content/electronics-waste",
+   "date": "undated web page"
+  },
+  "fl_dep_mercury": {
+   "title": "FDEP Mercury-Containing Lamps and Devices",
+   "url": "https://floridadep.gov/waste/permitting-compliance-assistance/content/mercury-main-page",
+   "date": "undated web page"
+  },
+  "fl_dep_recycling": {
+   "title": "FDEP Recycling",
+   "url": "https://floridadep.gov/waste/waste-reduction/content/recycling",
+   "date": "undated web page"
+  }
+ },
+ "facilities": {
+  "fl_sumter_cda": {
+   "name": "Sumter County Citizens' Drop-off Area (CDA)",
+   "address": "819 CR 529, Lake Panasoffkee, FL 33538",
+   "where": "Sumter County Solid Waste Unit",
+   "phone": "352-689-4400",
+   "sources": [
+    "fl_sumter_solid",
+    "fl_sumter_fees"
+   ],
+   "regular_hours": {
+    "Tue": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Closed Sunday and Monday. The county page does not list holiday closures; call 352-689-4400 before a holiday trip.",
+    "The county lists Tuesday to Saturday, 8 a.m. to 4 p.m. as the Solid Waste Unit hours at the same address as the drop-off area. It does not post separate drop-off hours, so call 352-689-4400 to confirm before a trip."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "The county page says the CDA is for residents. Some items cost money (for example electronics are $8.00 each and yard debris is $18.00 per cubic yard, fees effective July 1, 2024). Recyclables such as batteries, oil, and cardboard are free."
+   ],
+   "prep": [
+    "Paint cans, hazardous waste and household chemicals are not accepted here. See the Amnesty Day collection."
+   ]
+  },
+  "fl_sumter_amnesty": {
+   "name": "Sumter County Household Electronics & Hazardous Waste Mobile Collection (Amnesty Day)",
+   "address": "Location varies by event, Sumter County, FL",
+   "where": "Mobile collection events run by Sumter County Solid Waste",
+   "phone": "352-689-4400",
+   "sources": [
+    "fl_sumter_amnesty"
+   ],
+   "regular_hours": {},
+   "schedule_notes": [
+    "Events run 8 AM to 2 PM. The county page says 2027 dates are coming soon; none are posted yet."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": false,
+   "eligibility": [
+    "The county page does not state who may use the events. Call 352-689-4400 to confirm."
+   ],
+   "prep": [
+    "Keep products in original labeled containers, do not mix chemicals, and pack containers upright in a cardboard box.",
+    "Not accepted: biological or infectious waste, explosives, radioactive waste, empty paint cans, tires."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "facility",
+   "facility": "fl_sumter_cda",
+   "why": "The county page lists electronics at the Citizens' Drop-off Area. The fee schedule says $8.00 each for TVs, computers, monitors, printers or microwaves. Florida has no specific state law for discarded electronics, but DEP urges recycling.",
+   "sources": [
+    "fl_sumter_solid",
+    "fl_sumter_fees",
+    "fl_dep_electronics"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county page lists plastics #1 to #7 and clean paper bags as recyclables, but it does not say anything about plastic bags or film. Ask the county at 352-689-4400.",
+   "sources": [
+    "fl_sumter_solid"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county page does not list clothing or textiles. Ask the county at 352-689-4400.",
+   "sources": [
+    "fl_sumter_solid"
+   ]
+  },
+  "yard_waste": {
+   "route": "facility",
+   "facility": "fl_sumter_cda",
+   "why": "The Citizens' Drop-off Area takes brush, yard waste and debris for $18.00 per cubic yard. The county does not pick up trash or yard waste; some cities do, so check with your city.",
+   "sources": [
+    "fl_sumter_solid",
+    "fl_sumter_fees"
+   ]
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county says paint cans are not accepted at the CDA and large amounts of paint are hazardous waste taken only at Amnesty Day events. No 2027 dates are posted yet. Call 352-689-4400.",
+   "sources": [
+    "fl_sumter_solid",
+    "fl_sumter_amnesty"
+   ]
+  },
+  "paint_latex": {
+   "route": "home",
+   "facility": null,
+   "why": "The county says to let a small amount of latex paint dry with the lid off (kitty litter helps), then put it in the regular trash. Dried latex paint is not hazardous. Large amounts go to an Amnesty Day event.",
+   "sources": [
+    "fl_sumter_solid",
+    "fl_sumter_amnesty"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "facility",
+   "facility": "fl_sumter_cda",
+   "why": "The county lists normal household batteries as free recyclables at the Citizens' Drop-off Area.",
+   "sources": [
+    "fl_sumter_solid",
+    "fl_sumter_fees"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "facility",
+   "facility": "fl_sumter_cda",
+   "why": "The county lists rechargeable batteries at the Citizens' Drop-off Area at no charge. Florida law bans nickel-cadmium and small sealed lead-acid rechargeable batteries from the trash. Rechargeable batteries are also on the Amnesty Day list.",
+   "sources": [
+    "fl_sumter_solid",
+    "fl_sumter_fees",
+    "fl_sumter_amnesty",
+    "fl_dep_battery"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "facility",
+   "facility": "fl_sumter_cda",
+   "why": "The county lists car batteries at the Citizens' Drop-off Area, and its fee page says batteries are free to drop off.",
+   "sources": [
+    "fl_sumter_solid",
+    "fl_sumter_fees"
+   ]
+  },
+  "motor_oil": {
+   "route": "facility",
+   "facility": "fl_sumter_cda",
+   "why": "The county fee page says there is no fee for oil and oil filters at the Citizens' Drop-off Area. Automotive fluids are also on the Amnesty Day list.",
+   "sources": [
+    "fl_sumter_fees",
+    "fl_sumter_amnesty"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county does not take hazardous waste at the CDA. Cleaners, pesticides, solvents, pool chemicals and similar items go to Amnesty Day events. No 2027 dates are posted yet. Call 352-689-4400.",
+   "sources": [
+    "fl_sumter_solid",
+    "fl_sumter_amnesty"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages do not mention aerosol cans. Ask the county at 352-689-4400.",
+   "sources": [
+    "fl_sumter_solid"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages do not mention spray paint cans that still have contents. Paint and hazardous items are handled at Amnesty Day events. No 2027 dates are posted yet.",
+   "sources": [
+    "fl_sumter_solid",
+    "fl_sumter_amnesty"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages do not mention aerosol cans that still have contents. Hazardous household products go to Amnesty Day events. No 2027 dates are posted yet.",
+   "sources": [
+    "fl_sumter_solid",
+    "fl_sumter_amnesty"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "facility",
+   "facility": "fl_sumter_cda",
+   "why": "Sumter County does not provide trash or recycling pickup. The Citizens' Drop-off Area takes cardboard and mixed paper (magazines, newsprint, office paper, catalogs) for free. Your city or The Villages may offer pickup, so check with them.",
+   "sources": [
+    "fl_sumter_solid",
+    "fl_sumter_fees"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "No 2027 Amnesty Day dates yet",
+   "detail": "The county page says 2027 event updates are coming soon. Check the page or call 352-689-4400.",
+   "source": "fl_sumter_amnesty"
+  },
+  {
+   "topic": "No county pickup",
+   "detail": "Sumter County provides no trash or recycling pickup. Wildwood (352-330-1330), Bushnell (352-793-2591), Coleman (352-748-1017), Webster (352-793-2073), Center Hill (352-793-4431) and The Villages CDD (352-753-4508) are the contacts for service.",
+   "source": "fl_sumter_solid"
+  },
+  {
+   "topic": "State law on batteries",
+   "detail": "Florida law bans nickel-cadmium and small sealed lead-acid rechargeable batteries from the trash.",
+   "source": "fl_dep_battery"
+  },
+  {
+   "topic": "State law on mercury",
+   "detail": "Florida law bans mercury-containing devices (thermostats, thermometers, switches) from landfills and incinerators, including household ones. Household fluorescent lamps are exempt from the state lamp rules, and Amnesty Day lists fluorescent lamps.",
+   "source": "fl_dep_mercury"
+  },
+  {
+   "topic": "Statewide product-stewardship sites",
+   "detail": "Not checked: no official statewide paint-stewardship site was found. DEP points residents to Call2Recycle (1-877-2RECYCLE) for rechargeable batteries and cell phones.",
+   "source": "fl_dep_hhw"
+  },
+  {
+   "topic": "Hours checked",
+   "detail": "The CDA hours are from the county Solid Waste page, which is undated. Holiday closures are not listed.",
+   "source": "fl_sumter_solid"
+  }
+ ],
+ "contact": {
+  "name": "Sumter County Solid Waste Unit",
+  "phone": "352-689-4400",
+  "url": "https://www.sumtercountyfl.gov/222/Solid-Waste"
+ },
+ "directory": {
+  "title": "FDEP Household Hazardous Waste (every county has a program)",
+  "url": "https://floridadep.gov/waste/permitting-compliance-assistance/content/household-hazardous-waste",
+  "agency": "Florida Department of Environmental Protection"
+ },
+ "unverified": "No Amnesty Day dates or locations for 2027 are posted. Holiday closures for the CDA are not listed. CDA residency rules are not stated beyond 'residents'. City-level pickup rules (Wildwood, Bushnell, The Villages) were not checked. No official statewide paint-stewardship site was found.",
+ "layer_only": true
+}

@@ -1,0 +1,269 @@
+{
+ "_about": "Orleans Parish's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Orleans Parish",
+ "state": "LA",
+ "sources": {
+  "la_nola_dropoff": {
+   "title": "Recycling Drop-Off - City of New Orleans Department of Sanitation",
+   "url": "https://nola.gov/recycling-drop-off/",
+   "date": "page updated 2026-12-03"
+  },
+  "la_nola_recycling": {
+   "title": "Recycling - City of New Orleans",
+   "url": "https://nola.gov/sanitation/recycling/",
+   "date": "page updated 2026-12-03"
+  },
+  "la_nola_calendar_feed": {
+   "title": "City of New Orleans Sanitation events calendar (Trumba feed)",
+   "url": "https://www.trumba.com/calendars/sanitation.rss",
+   "date": "feed built 2025-12-15, lists events through 2026-12-26"
+  },
+  "la_nola_local_options": {
+   "title": "Local Recycling Options (City of New Orleans)",
+   "url": "https://nola.gov/nola/media/311/Files/Local-Recycling-Options.pdf",
+   "date": "undated PDF"
+  },
+  "la_nola_schedule": {
+   "title": "Trash & Recycling Collection Schedule - City of New Orleans",
+   "url": "https://nola.gov/sanitation-collection-schedules/",
+   "date": "page updated 2026-10-01"
+  },
+  "la_ldeq_hhw_pub": {
+   "title": "Safe Storage of Household Hazardous Waste (LSU AgCenter with LDEQ)",
+   "url": "https://deq.louisiana.gov/assets/docs/Water/Pub2994-K-NPS-Household-Hazardous-Waste.pdf",
+   "date": "2007-09"
+  },
+  "la_ldeq_recycling_resources": {
+   "title": "Recycling Resources and Recyclers - LDEQ",
+   "url": "https://www.deq.louisiana.gov/page/recycling-resources-and-recyclers",
+   "date": "undated web page"
+  },
+  "la_ldeq_recycling": {
+   "title": "Recycling in Louisiana - LDEQ",
+   "url": "https://www.deq.louisiana.gov/recycling",
+   "date": "undated web page"
+  }
+ },
+ "facilities": {
+  "la_nola_elysian_fields": {
+   "name": "City of New Orleans Recycling Drop-Off Center",
+   "address": "2829 Elysian Fields Avenue, New Orleans, LA 70122",
+   "where": "Orleans Parish",
+   "phone": "311 or (504) 539-3266",
+   "sources": [
+    "la_nola_dropoff",
+    "la_nola_calendar_feed",
+    "la_nola_recycling"
+   ],
+   "regular_hours": {},
+   "event_dates": {
+    "2026-12-19": [
+     [
+      "08:00",
+      "13:00"
+     ]
+    ],
+    "2026-12-26": [
+     [
+      "08:00",
+      "13:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "The page says the center is open weekly on Saturdays 8 a.m. to 1 p.m. but also says 'monthly' drop-off and 'Closed For 2027'. The city calendar feed lists only Dec 19 and Dec 26, 2026, so no weekly hours are recorded.",
+    "Only Dec 19 and Dec 26, 2026 are on the city calendar feed. Dec 19 is also a Shred Day.",
+    "No 2027 dates are posted. The city says the drop-off is closed for 2027."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Orleans Parish residents only. Businesses and organizations are not accepted."
+   ],
+   "prep": [
+    "Wash food containers. Do not bring recyclables in plastic bags.",
+    "Limits: 4 televisions, 5 tires, 50 lbs of glass."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "facility",
+   "facility": "la_nola_elysian_fields",
+   "why": "The city drop-off accepts computers, laptops, monitors, TVs (limit 4) and other e-waste, but only on posted dates: Dec 19 and Dec 26, 2026 (8 a.m. to 1 p.m.). It is closed for 2027. Best Buy is also listed by the city as an electronics option. Eligible city homes can also request a large item pickup for electronics through 311.",
+   "sources": [
+    "la_nola_dropoff",
+    "la_nola_calendar_feed",
+    "la_nola_local_options"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "The city says no plastic bags in curbside recycling and to drop them off at large retail or grocery stores. The city does not name a store or location.",
+   "sources": [
+    "la_nola_recycling"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "The city and state pages reviewed do not say where to take clothing or textiles. Ask 311 at (504) 539-3266.",
+   "sources": [
+    "la_nola_recycling"
+   ]
+  },
+  "yard_waste": {
+   "route": "verify",
+   "facility": null,
+   "why": "The city says no yard trimmings, woody waste, food or compost in curbside recycling, and the drop-off center is not taking composting materials. The city lists Compost Now as a compost option but gives no hours, so call 311 at (504) 539-3266 for yard waste rules.",
+   "sources": [
+    "la_nola_recycling",
+    "la_nola_dropoff",
+    "la_nola_local_options"
+   ]
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "The city lists paint and chemicals as household hazardous waste, taken only on HHW collection days. The only date posted is April 11, 2026, which has passed. Check nola.gov/sanitation/recycling for the next date.",
+   "sources": [
+    "la_nola_dropoff",
+    "la_nola_recycling"
+   ]
+  },
+  "paint_latex": {
+   "route": "verify",
+   "facility": null,
+   "why": "The city takes paint only on household hazardous waste days, and no future date is posted. A state extension sheet says dried leftover paint may go in the trash 'if local regulations permit', and the city page does not say. Ask 311.",
+   "sources": [
+    "la_nola_dropoff",
+    "la_ldeq_hhw_pub"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "facility",
+   "facility": "la_nola_elysian_fields",
+   "why": "The city drop-off accepts AA, AAA, C, D, 6 and 9 volt batteries, but only on posted dates: Dec 19 and Dec 26, 2026. Home Depot and Lowe's are also listed by the city for batteries.",
+   "sources": [
+    "la_nola_dropoff",
+    "la_nola_calendar_feed",
+    "la_nola_local_options"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "facility",
+   "facility": "la_nola_elysian_fields",
+   "why": "The city drop-off lists lithium batteries, on posted dates only: Dec 19 and Dec 26, 2026. It does not name other rechargeable types. Home Depot and Lowe's are listed by the city for batteries.",
+   "sources": [
+    "la_nola_dropoff",
+    "la_nola_calendar_feed",
+    "la_nola_local_options"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "verify",
+   "facility": null,
+   "why": "Louisiana bans lead-acid batteries from municipal landfills (2007 state sheet), so do not put them in the trash. The city drop-off page does not list car batteries. Many repair shops and recycling sites take them, so call first.",
+   "sources": [
+    "la_ldeq_hhw_pub",
+    "la_nola_dropoff"
+   ]
+  },
+  "motor_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "Louisiana bans used oil from municipal landfills (2007 state sheet). The city lists oil and oil filters for household hazardous waste days only, and none is posted ahead. Many auto repair shops take used oil. Call first.",
+   "sources": [
+    "la_ldeq_hhw_pub",
+    "la_nola_recycling"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "The city takes household chemicals only on household hazardous waste days, for Orleans Parish residents. No future date is posted; the last was April 11, 2026. Do not put them in the trash.",
+   "sources": [
+    "la_nola_dropoff"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "The city says no aerosol cans in curbside recycling. It does not say where empty cans go. Ask 311.",
+   "sources": [
+    "la_nola_recycling"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "The city does not list spray paint at the drop-off. Chemicals are taken only on household hazardous waste days, and none is posted ahead.",
+   "sources": [
+    "la_nola_dropoff"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "The city does not list aerosol cans for curbside or drop-off. Household hazardous waste days take chemicals, but none is posted ahead. Ask 311.",
+   "sources": [
+    "la_nola_dropoff",
+    "la_nola_recycling"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "home",
+   "facility": null,
+   "why": "The city offers weekly curbside recycling to homes the city serves. Flatten cardboard. Put paper, cartons and boxboard in the bin loose, not in plastic bags. No pizza boxes, soiled or shredded paper.",
+   "sources": [
+    "la_nola_recycling"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "Drop-off closed for 2027",
+   "detail": "The city page says the Recycling Drop-Off is closed for 2027. Only Dec 19 and 26, 2026 are posted. Electronics and batteries then have no city drop-off.",
+   "source": "la_nola_dropoff"
+  },
+  {
+   "topic": "No upcoming household hazardous waste day",
+   "detail": "The city page lists only April 11, 2026.",
+   "source": "la_nola_dropoff"
+  },
+  {
+   "topic": "Calendar feed age",
+   "detail": "The Trumba feed was built Dec 2025 and lists only two events after Dec 15, 2026. Confirm with 311.",
+   "source": "la_nola_calendar_feed"
+  },
+  {
+   "topic": "State landfill ban",
+   "detail": "Louisiana bans lead-acid batteries, used oil and whole tires from municipal landfills (2007 state sheet).",
+   "source": "la_ldeq_hhw_pub"
+  },
+  {
+   "topic": "Large item pickup",
+   "detail": "Eligible city-served homes can request large item pickup via 311 for electronics and up to 4 waste tires per weekly collection.",
+   "source": "la_nola_local_options"
+  },
+  {
+   "topic": "Mixed wording on the drop-off page",
+   "detail": "The city page says both 'open weekly on Saturdays' and 'monthly drop-off'. Only the two calendar dates are certain, so call 311 before you go.",
+   "source": "la_nola_dropoff"
+  }
+ ],
+ "contact": {
+  "name": "NOLA311 (City of New Orleans Department of Sanitation)",
+  "phone": "(504) 539-3266",
+  "url": "https://nola.gov/sanitation/recycling/"
+ },
+ "directory": {
+  "title": "Recycling Resources and Recyclers (parish and municipal)",
+  "url": "https://www.deq.louisiana.gov/page/recycling-resources-and-recyclers",
+  "agency": "Louisiana DEQ"
+ },
+ "unverified": "Yard waste, textiles, and 2027 household hazardous waste dates were not found. State electronics, paint, and thermostat programs were not checked. The nola.gov trash page is a landing page with no drop-off details. The calendar feed shows a build date of Dec 2025 but lists Dec 2026 events; the same two events appear in the .ics feed.",
+ "layer_only": true
+}

@@ -1,0 +1,87 @@
+{
+ "_about": "Which county sites to plan for each area, so residents aren't all sent to one site when a closer one takes the same item. Proposed by an auditor from the county's own text (data/<folder>/county.json) and challenged by a second reader on 2026-12-16. by_site keys are 'site|item'; '*' means every area; by_area puts that area's closest site first. Applied by scripts/build_county_rules.py.",
+ "by_site": {
+  "belleville|yard_waste": {
+   "*": [
+    "belleville",
+    "cameron",
+    "riley_rd",
+    "kennerly_rd",
+    "lone_star",
+    "fort_motte",
+    "sandy_run",
+    "stumphole",
+    "midway",
+    "landfill"
+   ]
+  },
+  "belleville|battery_lead_acid": {
+   "*": [
+    "belleville",
+    "cameron",
+    "riley_rd",
+    "kennerly_rd",
+    "lone_star",
+    "fort_motte",
+    "sandy_run",
+    "stumphole",
+    "midway",
+    "landfill"
+   ]
+  },
+  "belleville|motor_oil": {
+   "*": [
+    "belleville",
+    "cameron",
+    "riley_rd",
+    "kennerly_rd",
+    "lone_star",
+    "fort_motte",
+    "sandy_run",
+    "stumphole",
+    "midway",
+    "landfill"
+   ]
+  },
+  "belleville|cardboard_paper": {
+   "*": [
+    "belleville",
+    "cameron",
+    "riley_rd",
+    "kennerly_rd",
+    "lone_star",
+    "fort_motte",
+    "sandy_run",
+    "stumphole",
+    "midway",
+    "landfill"
+   ]
+  }
+ },
+ "by_area": {
+  "Cameron area": {
+   "belleville|yard_waste": "cameron",
+   "belleville|battery_lead_acid": "cameron",
+   "belleville|motor_oil": "cameron",
+   "belleville|cardboard_paper": "cameron"
+  },
+  "Fort Motte-Lone Star area": {
+   "belleville|yard_waste": "fort_motte",
+   "belleville|battery_lead_acid": "fort_motte",
+   "belleville|motor_oil": "fort_motte",
+   "belleville|cardboard_paper": "fort_motte"
+  },
+  "St. Matthews area": {
+   "belleville|yard_waste": "belleville",
+   "belleville|battery_lead_acid": "belleville",
+   "belleville|motor_oil": "belleville",
+   "belleville|cardboard_paper": "belleville"
+  },
+  "Sandy Run-Staley Crossroads area": {
+   "belleville|yard_waste": "sandy_run",
+   "belleville|battery_lead_acid": "sandy_run",
+   "belleville|motor_oil": "sandy_run",
+   "belleville|cardboard_paper": "sandy_run"
+  }
+ }
+}

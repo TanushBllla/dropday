@@ -1,0 +1,498 @@
+{
+  "region": "Hebron, Grafton County, NH",
+  "town": {
+    "name": "Hebron",
+    "county": "Grafton County, NH",
+    "geoid": "3300935220"
+  },
+  "fallback_contact": "Check https://www.des.nh.gov/waste/household-hazardous-waste, call NH Department of Environmental Services (NHDES), Household Hazardous Waste program at 603-271-2047, or ask Hebron at 603-744-2631.",
+  "sources": {
+    "nh_rsa_149m": {
+      "title": "NH RSA Chapter 149-M, Solid Waste Management (NH General Court, official statute text)",
+      "url": "https://www.gencourt.state.nh.us/rsa/html/X/149-M/149-M-mrg.htm",
+      "last_checked": "2026-12-15"
+    },
+    "nh_rsa_149m_27": {
+      "title": "NH RSA 149-M:27 Disposal Prohibited",
+      "url": "https://www.gencourt.state.nh.us/rsa/html/X/149-M/149-M-27.htm",
+      "last_checked": "2026-12-15"
+    },
+    "paintcare_states": {
+      "title": "PaintCare States (PaintCare, official program site)",
+      "url": "https://www.paintcare.org/paintcare-states/",
+      "last_checked": "2026-12-15"
+    },
+    "nh_des_hhw": {
+      "title": "NH DES Household Hazardous Waste (blocked: HTTP 403, not read; URL as linked from the City of Manchester and City of Portsmouth official pages)",
+      "url": "https://www.des.nh.gov/waste/household-hazardous-waste",
+      "last_checked": "2026-12-15"
+    },
+    "portsmouth_hhw": {
+      "title": "City of Portsmouth Household Hazardous Waste Day (official city page; gives the NH DES HHW phone)",
+      "url": "https://www.portsmouthnh.gov/publicworks/solid-waste-recycling/household-hazardous-waste-day",
+      "last_checked": "2026-12-15"
+    },
+    "manchester_hhw": {
+      "title": "City of Manchester Hazardous Waste (official city page; links to the NH DES HHW page)",
+      "url": "https://www.manchesternh.gov/Departments/Trash-and-Recycling/Hazardous-Waste",
+      "last_checked": "2026-12-15"
+    },
+    "hebron_town": {
+      "title": "Hebron: recycling and public works",
+      "url": "https://www.hebronnh.gov/1206/Trash-Recycling",
+      "last_checked": "2026-12-15"
+    },
+    "hebron_source_1": {
+      "title": "Transfer Station | Bristol, NH (with Hebron Trash & Recycling page)",
+      "url": "https://www.bristolnh.gov/1200/Transfer-Station",
+      "last_checked": "2026-12-15"
+    },
+    "hebron_items_1": {
+      "title": "Hebron: Recycling",
+      "url": "https://www.hebronnh.gov/1237/Recycling",
+      "last_checked": "2026-12-15"
+    },
+    "hebron_items_2": {
+      "title": "Hebron: Recycling information",
+      "url": "https://www.bristolnh.gov/DocumentCenter/View/683/SW-Fee-Schedule-Signed-12-2-2021-1PDF",
+      "last_checked": "2026-12-15"
+    },
+    "hebron_items_3": {
+      "title": "Hebron: Recycling",
+      "url": "https://www.bristolnh.gov/1316/Recycling",
+      "last_checked": "2026-12-15"
+    },
+    "hebron_items_4": {
+      "title": "Hebron: Permits",
+      "url": "https://www.bristolnh.gov/1317/Permits",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No statewide facility",
+      "detail": "OneTrip found no drop-off facility open to every New Hampshire resident. Towns mostly run their own transfer stations and household hazardous waste days.",
+      "source": "nh_rsa_149m"
+    },
+    {
+      "topic": "Electronics and batteries banned from the trash",
+      "detail": "State law bans electronic devices, wet-cell (car) batteries and, since July 1, 2025, lithium-ion batteries from landfills and incinerators.",
+      "source": "nh_rsa_149m_27"
+    },
+    {
+      "topic": "Mercury items banned from the trash",
+      "detail": "State law says no one may knowingly throw mercury-added products in landfills, transfer stations or incinerators; they must be kept separate for recycling or hazardous waste disposal.",
+      "source": "nh_rsa_149m"
+    },
+    {
+      "topic": "Yard waste banned from landfills",
+      "detail": "State law bans leaves and yard waste from landfills and incinerators.",
+      "source": "nh_rsa_149m_27"
+    },
+    {
+      "topic": "No PaintCare program",
+      "detail": "New Hampshire is not listed on PaintCare's list of states, so there is no PaintCare paint drop-off network here.",
+      "source": "paintcare_states"
+    },
+    {
+      "topic": "State agency site blocked",
+      "detail": "The NH DES website returned HTTP 403 to OneTrip, so its household hazardous waste collection list and recycling advice were not read.",
+      "source": "nh_des_hhw"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "Bristol's own pages say the station is only for Bristol residents 'other than contracted towns'; Hebron's official page says Hebron residents may use it and Hebron issues Bristol permits, so it is listed as Hebron's site.",
+      "source": "hebron_town"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "Seasonal yard waste hours were kept out of regular hours.",
+      "source": "hebron_town"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "Electronics marked accepted because the Bristol fee schedule prices computers, laptops and TVs for drop-off; the schedule dates from 2021, so fees may have changed.",
+      "source": "hebron_town"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "No future 2027 holiday dates are posted, so closures is empty.",
+      "source": "hebron_town"
+    }
+  ],
+  "facilities": {
+    "hebron_dropoff": {
+      "name": "Bristol Transfer Station",
+      "address": "100 Ayers Island Road, Bristol, NH 03222",
+      "where": "Town of Bristol's transfer station; Hebron residents may use it with a Bristol Transfer Station permit issued by Hebron.",
+      "regular_hours": {
+        "Mon": [
+          [
+            "07:00",
+            "16:00"
+          ]
+        ],
+        "Wed": [
+          [
+            "07:00",
+            "16:00"
+          ]
+        ],
+        "Sat": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ]
+      },
+      "phone": "603-744-0482",
+      "sources": [
+        "hebron_source_1"
+      ],
+      "schedule_notes": [
+        "Hours as published: Regular Hours: Monday and Wednesday - 7 am to 4 pm Saturday - 8 am to 4 pm. Tree Limbs, Brush & Yard Waste: Monday - 10am to 2pm Saturday - 8 am to 4 pm Open from 1st Saturday in April through December 1",
+        "Tree limbs, brush and yard waste area is seasonal: Monday 10am-2pm and Saturday 8am-4pm, from the 1st Saturday in April through December 1.",
+        "When a Town of Bristol holiday falls on an open day, the station is closed and normally opens the following day.",
+        "Bristol HHW Day 2026 was Thursday, September 3, 2026 (Lakes Region Planning Commission program)."
+      ],
+      "closures": [
+        "2026-12-25",
+        "2027-01-01",
+        "2027-11-25",
+        "2027-12-25"
+      ],
+      "closures_checked": false,
+      "eligibility_known": true,
+      "eligibility": [
+        "The Town of Hebron offers curbside pick-up through Casella Waste Systems, Inc. or you may utilize the Town of Bristol Transfer Station.",
+        "Town of Bristol Transfer Station permits are available through the Select Board's Office or the Town Clerk's office (Hebron).",
+        "The blue Bristol Transfer Station permit issued in 2025 is valid through 2026 and will be accepted at the Bristol Transfer Station.",
+        "Anyone who does not have a current, visible Transfer Station Permit on their vehicle will not be allowed to use the Bristol Transfer Station.",
+        "Fees apply to some items (see Bristol Solid Waste Fee Schedule, revised December 02, 2021)."
+      ],
+      "prep": []
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "facility",
+        "facility": "hebron_dropoff",
+        "why": "Bristol Transfer Station takes computers or laptops. Bristol charges $10 (under 19\") or $20 (over 19\") for laptops, monitors and TVs; computers (CPUs) $10.",
+        "sources": [
+          "hebron_source_1",
+          "hebron_town"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "facility",
+        "facility": "hebron_dropoff",
+        "why": "Bristol Transfer Station takes TVs or other electronics.",
+        "sources": [
+          "hebron_source_1"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip could not find a statewide rule for plastic bags. Check with your town transfer station. Ask Hebron at 603-744-2631.",
+        "sources": [
+          "nh_rsa_149m"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "New Hampshire is not on PaintCare's list of states, so there is no PaintCare paint drop-off network here. Ask your town about its household hazardous waste collection day. Ask Hebron at 603-744-2631.",
+          "sources": [
+            "paintcare_states"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "New Hampshire is not on PaintCare's list of states with a paint drop-off program, and OneTrip could not read the state's own advice on latex paint. Ask your town transfer station. Ask Hebron at 603-744-2631.",
+          "sources": [
+            "paintcare_states"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. New Hampshire is not on PaintCare's list of states, so there is no PaintCare paint drop-off network here. Ask your town about its household hazardous waste collection day. New Hampshire is not on PaintCare's list of states with a paint drop-off program, and OneTrip could not read the state's own advice on latex paint. Ask your town transfer station. Ask Hebron at 603-744-2631.",
+          "sources": [
+            "paintcare_states"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "State law limits mercury in alkaline batteries sold in New Hampshire, but OneTrip could not read state advice on throwing them away. Ask your town transfer station. Ask Hebron at 603-744-2631.",
+          "sources": [
+            "nh_rsa_149m"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "Since July 1, 2025, New Hampshire law (RSA 149-M:27) bans lithium-ion batteries from landfills and incinerators. Ask your town transfer station or household hazardous waste day how to recycle them; OneTrip found no statewide drop-off site. Ask Hebron at 603-744-2631.",
+          "sources": [
+            "nh_rsa_149m_27"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "New Hampshire law (RSA 149-M:27) bans wet-cell batteries, such as car batteries, from landfills and incinerators. Ask your town transfer station how it takes them. Ask Hebron at 603-744-2631.",
+          "sources": [
+            "nh_rsa_149m_27"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. State law limits mercury in alkaline batteries sold in New Hampshire, but OneTrip could not read state advice on throwing them away. Ask your town transfer station. Since July 1, 2025, New Hampshire law (RSA 149-M:27) bans lithium-ion batteries from landfills and incinerators. Ask your town transfer station or household hazardous waste day how to recycle them; OneTrip found no statewide drop-off site. New Hampshire law (RSA 149-M:27) bans wet-cell batteries, such as car batteries, from landfills and incinerators. Ask your town transfer station how it takes them. Ask Hebron at 603-744-2631.",
+          "sources": [
+            "nh_rsa_149m",
+            "nh_rsa_149m_27"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "State law lets towns fund collection of residents' used motor oil, car batteries and tires (RSA 149-M:18), but each town runs its own. Ask your town transfer station. Ask Hebron at 603-744-2631.",
+        "sources": [
+          "nh_rsa_149m"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "In New Hampshire, towns and regions hold their own household hazardous waste collection days. OneTrip could not read the state's list (the NH DES site blocked us), so check your town for dates or call NH DES at 603-271-2047. Ask Hebron at 603-744-2631.",
+        "sources": [
+          "nh_des_hhw",
+          "portsmouth_hhw"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip could not find a statewide rule for clothing and textiles. Check with your town transfer station. Ask Hebron at 603-744-2631.",
+        "sources": [
+          "nh_rsa_149m"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "Bristol's brush and yard waste area is open only from the first Saturday in April to December 1, and only Monday 10am-2pm and Saturday 8am-4pm. Check with the Bristol Transfer Station before bringing brush or leaves.",
+        "sources": [
+          "hebron_source_1",
+          "hebron_town"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "home",
+        "sources": [
+          "hebron_town"
+        ],
+        "why": "No trip needed: Hebron collects paper and cardboard at the curb. Flatten boxes, keep paper clean and dry, and never bag recyclables. Check the town's schedule for your day."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "OneTrip could not find a statewide rule for empty aerosol cans. Ask your town transfer station. Ask Hebron at 603-744-2631.",
+          "sources": [
+            "nh_rsa_149m"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "OneTrip could not find statewide advice for spray paint cans that are not empty. Ask your town about its household hazardous waste collection day. Ask Hebron at 603-744-2631.",
+          "sources": [
+            "nh_rsa_149m"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "OneTrip could not find statewide advice for aerosol cans that are not empty. Ask your town about its household hazardous waste collection day. Ask Hebron at 603-744-2631.",
+          "sources": [
+            "nh_rsa_149m"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. OneTrip could not find statewide advice for spray paint cans that are not empty. Ask your town about its household hazardous waste collection day. OneTrip could not find statewide advice for aerosol cans that are not empty. Ask your town about its household hazardous waste collection day. Ask Hebron at 603-744-2631.",
+          "sources": [
+            "nh_rsa_149m"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "home",
+        "why": "No trip needed: Hebron collects bottles and cans at the curb. Casella Zero-Sort curbside recycling; no need to sort recyclables. Glass and aluminum cans are also taken at the Bristol Transfer Station.",
+        "sources": [
+          "hebron_items_1"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Hebron's policy for fluorescent tubes, so it won't guess. Ask Hebron at 603-744-2631.",
+          "sources": [
+            "hebron_town"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Hebron's policy for CFLs, so it won't guess. Ask Hebron at 603-744-2631.",
+          "sources": [
+            "hebron_town"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Hebron's policy for LED and older-style bulbs, so it won't guess. Ask Hebron at 603-744-2631.",
+          "sources": [
+            "hebron_town"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Ask Hebron at 603-744-2631.",
+          "sources": [
+            "hebron_town"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "facility",
+        "facility": "hebron_dropoff",
+        "why": "Bristol Transfer Station takes car tires. Bristol fee schedule: car tires (without rims) $5.00 each.",
+        "sources": [
+          "hebron_items_2"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "facility",
+          "facility": "hebron_dropoff",
+          "why": "Bristol Transfer Station takes fridges, freezers and other cooling appliances. Refrigerator, freezer, air conditioner, dehumidifier (anything with freon): $15.00 each. Remove all doors from refrigerators first.",
+          "sources": [
+            "hebron_items_2"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "facility",
+          "facility": "hebron_dropoff",
+          "why": "Bristol Transfer Station takes large appliances. Stove, washer, dryer, hot water heater: no charge.",
+          "sources": [
+            "hebron_items_2"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "facility",
+          "facility": "hebron_dropoff",
+          "why": "Bristol Transfer Station takes scrap metal. Scrap metal is accepted for recycling at the Bristol Transfer Station; keep it separate from trash.",
+          "sources": [
+            "hebron_items_3"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Ask Hebron at 603-744-2631.",
+          "sources": [
+            "hebron_items_2",
+            "hebron_items_3"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "facility",
+          "facility": "hebron_dropoff",
+          "why": "Bristol Transfer Station takes propane tanks. Small propane tanks are collected at the upper Transfer Station. Bristol fee schedule (revised 2021): closed tanks 20 lb and smaller $5.00 each.",
+          "sources": [
+            "hebron_items_4"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Hebron sends these, so it won't guess. Never put one in the trash or recycling. Ask Hebron at 603-744-2631.",
+          "sources": [
+            "nh_rsa_149m"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Ask Hebron at 603-744-2631.",
+          "sources": [
+            "hebron_items_4"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "nh_rsa_149m"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

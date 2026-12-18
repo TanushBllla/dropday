@@ -1,0 +1,41 @@
+{
+ "_about": "Which county sites to plan for each area, so residents aren't all sent to one site when a closer one takes the same item. Proposed by an auditor from the county's own text (data/<folder>/county.json) and challenged by a second reader on 2026-12-16. by_site keys are 'site|item'; '*' means every area; by_area puts that area's closest site first. Applied by scripts/build_county_rules.py.",
+ "by_site": {
+  "allendale_rc|motor_oil": {
+   "*": [
+    "allendale_rc",
+    "sycamore_rc",
+    "appleton_rc",
+    "barton_rc",
+    "martin_rc"
+   ]
+  },
+  "allendale_rc|cardboard_paper": {
+   "*": [
+    "allendale_rc",
+    "sycamore_rc",
+    "appleton_rc",
+    "barton_rc",
+    "martin_rc"
+   ]
+  }
+ },
+ "by_area": {
+  "Allendale area": {
+   "allendale_rc|motor_oil": "allendale_rc",
+   "allendale_rc|cardboard_paper": "allendale_rc"
+  },
+  "Fairfax area": {
+   "allendale_rc|motor_oil": "barton_rc",
+   "allendale_rc|cardboard_paper": "barton_rc"
+  },
+  "Sycamore area": {
+   "allendale_rc|motor_oil": "sycamore_rc",
+   "allendale_rc|cardboard_paper": "sycamore_rc"
+  },
+  "Millett area": {
+   "allendale_rc|motor_oil": "martin_rc",
+   "allendale_rc|cardboard_paper": "martin_rc"
+  }
+ }
+}

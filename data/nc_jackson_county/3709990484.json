@@ -1,0 +1,714 @@
+{
+  "region": "Canada township, Jackson County, NC",
+  "town": {
+    "name": "Canada township",
+    "county": "Jackson County, NC",
+    "geoid": "3709990484",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.jacksonnc.org/175/Solid-Waste, call Jackson County Solid Waste (and NC DEQ Recycling: Alex Miller, 919-707-8190) at 828-586-2437.",
+  "sources": {
+    "nc_jackson_sw": {
+      "title": "Jackson County Solid Waste (county page: sites, hours, accepted items, holidays)",
+      "url": "https://www.jacksonnc.org/175/Solid-Waste",
+      "last_checked": "2026-12-15"
+    },
+    "nc_jackson_chart": {
+      "title": "Jackson County Solid Waste and Recycling Chart (PDF)",
+      "url": "https://www.jacksonnc.org/DocumentCenter/View/891",
+      "last_checked": "2026-12-15"
+    },
+    "nc_jackson_addr": {
+      "title": "Jackson County List of Staffed Recycling Centers: phones and addresses (PDF)",
+      "url": "https://www.jacksonnc.org/DocumentCenter/View/889",
+      "last_checked": "2026-12-15"
+    },
+    "nc_jackson_flyer": {
+      "title": "Jackson County Recycling Information Flyer (PDF)",
+      "url": "https://www.jacksonnc.org/DocumentCenter/View/890",
+      "last_checked": "2026-12-15"
+    },
+    "nc_jackson_fees": {
+      "title": "Jackson County Solid Waste Fee Schedule (PDF)",
+      "url": "https://www.jacksonnc.org/DocumentCenter/View/2069",
+      "last_checked": "2026-12-15"
+    },
+    "nc_jackson_dir_src": {
+      "title": "Jackson County directory: Staffed Recycling Center hours",
+      "url": "https://www.jacksonnc.org/m/directory/department?did=77",
+      "last_checked": "2026-12-15"
+    },
+    "nc_jackson_dir_ts": {
+      "title": "Jackson County directory: Transfer Station hours",
+      "url": "https://www.jacksonnc.org/m/directory/department?did=78",
+      "last_checked": "2026-12-15"
+    },
+    "nc_jackson_dir_cashiers": {
+      "title": "Jackson County directory: Cashiers Staffed Recycling Center hours",
+      "url": "https://www.jacksonnc.org/m/directory/department?did=76",
+      "last_checked": "2026-12-15"
+    },
+    "nc_deq_bans": {
+      "title": "NC DEQ: North Carolina Landfill Disposal Bans (G.S. 130A-309.10)",
+      "url": "https://deq.nc.gov/conservation/recycling/banned-materials",
+      "last_checked": "2026-12-15"
+    },
+    "nc_deq_elec": {
+      "title": "NC DEQ: Electronics recycling for households",
+      "url": "https://www.deq.nc.gov/about/divisions/environmental-assistance-and-customer-service/recycling-and-materials-management/recycle-right/special-recyclables/electronics/households",
+      "last_checked": "2026-12-15"
+    },
+    "nc_deq_batt": {
+      "title": "NC DEQ: Lithium-Ion Batteries",
+      "url": "https://www.deq.nc.gov/batteries",
+      "last_checked": "2026-12-15"
+    },
+    "nc_deq_hhw": {
+      "title": "NC DEQ Solid Waste Section: Household Hazardous Waste",
+      "url": "https://deq.nc.gov/about/divisions/waste-management/solid-waste-section/household-hazardous-waste",
+      "last_checked": "2026-12-15"
+    },
+    "nc_deq_hhw_perm": {
+      "title": "NC DEQ: Permanent Household Hazardous Waste Collection Facilities",
+      "url": "https://deq.nc.gov/about/divisions/waste-management/hhw/permanent-collection-facilities",
+      "last_checked": "2026-12-15"
+    },
+    "nc_deq_hhw_temp": {
+      "title": "NC DEQ: Temporary HHW Collection Events (PDF)",
+      "url": "https://edocs.deq.nc.gov/WasteManagement/0/edoc/1261223/Temp_HHW_Collection_Events.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "nc_deq_fluor": {
+      "title": "NC DEQ: Fluorescent Lights and Mercury Thermostats",
+      "url": "https://www.deq.nc.gov/about/divisions/environmental-assistance-and-customer-service/recycling-and-materials-management/recycle-right/special-recyclables/fluorescent-lights-and-mercury-thermostats",
+      "last_checked": "2026-12-15"
+    },
+    "nc_deq_lg": {
+      "title": "NC DEQ: Local Solid Waste Programs (find your community)",
+      "url": "https://www.deq.nc.gov/recycling/lgcontacts",
+      "last_checked": "2026-12-15"
+    },
+    "nc_deq_staff": {
+      "title": "NC DEQ: Recycling staff",
+      "url": "https://www.deq.nc.gov/about/divisions/environmental-assistance-and-customer-service/recycling/deacs-recycling-staff",
+      "last_checked": "2026-12-15"
+    },
+    "nc_jackson_brochure": {
+      "title": "Using Jackson County's Recycling Centers (brochure PDF)",
+      "url": "https://www.jacksonnc.org/DocumentCenter/View/901",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "Closures",
+      "detail": "All Jackson County solid waste facilities are closed Friday Dec 25, 2026 and Friday Jan 1, 2027. They reopen the next day. 2027 holiday dates other than Jan 1 are not posted yet.",
+      "source": "nc_jackson_sw"
+    },
+    {
+      "topic": "No 2027 events",
+      "detail": "No household hazardous waste collection events for Jackson County appear on the state's temporary event list dated 11/16/2026.",
+      "source": "nc_deq_hhw_temp"
+    },
+    {
+      "topic": "No hazardous waste site",
+      "detail": "Jackson County is not on NC DEQ's list of permanent household hazardous waste facilities. Paint thinner, oil-based paint, pesticides and similar items have no county drop-off listed.",
+      "source": "nc_deq_hhw_perm"
+    },
+    {
+      "topic": "Cashiers hours",
+      "detail": "The county's Cashiers page lists Mon-Fri 7-4 and Sat 7-3 (for construction and demolition waste from residents), while its general recycling center page lists Mon-Sat 7-6 (Nov-Mar) and 7-7 (Apr-Oct). Shorter hours used. Call 828-743-0341.",
+      "source": "nc_jackson_dir_cashiers"
+    },
+    {
+      "topic": "Dillsboro electronics",
+      "detail": "The county's text says Dillsboro does not take electronics, but its chart marks an X for electronics there. Dillsboro is left out for electronics. Its address list also shows motor oil at Dillsboro while the chart and page do not, so motor oil is routed elsewhere.",
+      "source": "nc_jackson_chart"
+    },
+    {
+      "topic": "Residents only",
+      "detail": "County sites take trash and household waste from Jackson County residents only. Recyclables are collected from all citizens. Commercial waste is not accepted at the recycling centers.",
+      "source": "nc_jackson_sw"
+    },
+    {
+      "topic": "Refrigerant items",
+      "detail": "The county no longer takes refrigerators, freezers, air conditioners or dehumidifiers. It sends residents to Metal Wood Recycling, 656 Skyland Drive, Sylva.",
+      "source": "nc_jackson_sw"
+    },
+    {
+      "topic": "Other items",
+      "detail": "Fluorescent bulbs (four feet or shorter, from residents) are taken at the Transfer Station. The county's text says any recycling center takes them, but its chart marks only the Transfer Station and Cashiers. Mercury thermostats are taken at the Transfer Station.",
+      "source": "nc_jackson_sw"
+    },
+    {
+      "topic": "Paint stewardship",
+      "detail": "No North Carolina paint stewardship program was found on the official pages checked.",
+      "source": "nc_deq_hhw"
+    },
+    {
+      "topic": "Address differences",
+      "detail": "The county's older brochure (2023) gives Balsam as 30 Oak Hill Dr. and Glenville as Highway 107 N., while its address list gives 30 Miner's Knoll and Highway 107 South. The brochure's Transfer Station Saturday hours (7-12) are older than the county web page (7-3), which is used.",
+      "source": "nc_jackson_brochure"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Jackson County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "nc_jackson_sw"
+    }
+  ],
+  "facilities": {
+    "balsam_src": {
+      "name": "Balsam Staffed Recycling Center",
+      "address": "30 Miner's Knoll, Sylva, NC 28779",
+      "where": "Jackson County staffed drop-off site (SRC). The county's address list says 30 Miner's Knoll; its older brochure says 30 Oak Hill Dr. Call 828-631-0572 to confirm before you go.",
+      "regular_hours": {
+        "Mon": [
+          [
+            "07:00",
+            "18:00"
+          ]
+        ],
+        "Tue": [
+          [
+            "07:00",
+            "18:00"
+          ]
+        ],
+        "Wed": [
+          [
+            "07:00",
+            "18:00"
+          ]
+        ],
+        "Thu": [
+          [
+            "07:00",
+            "18:00"
+          ]
+        ],
+        "Fri": [
+          [
+            "07:00",
+            "18:00"
+          ]
+        ],
+        "Sat": [
+          [
+            "07:00",
+            "18:00"
+          ]
+        ]
+      },
+      "phone": "828-631-0572",
+      "sources": [
+        "nc_jackson_sw",
+        "nc_jackson_chart",
+        "nc_jackson_addr",
+        "nc_jackson_dir_src",
+        "nc_jackson_brochure"
+      ],
+      "schedule_notes": [
+        "Open Monday to Saturday, closed Sunday. Hours are 7 am to 6 pm November through March and 7 am to 7 pm April through October. The 6 pm close is listed here because it applies all year.",
+        "All haulers must be in, unloaded and out by closing time."
+      ],
+      "closures": [
+        "2026-12-25",
+        "2027-01-01"
+      ],
+      "closures_checked": true,
+      "eligibility_known": true,
+      "eligibility": [
+        "Staffed Recycling Centers collect solid waste only from residents living in Jackson County, with no charge at the site. Recyclables are collected from all citizens.",
+        "County availability fee is charged per household."
+      ],
+      "prep": [
+        "Bring only household waste. No commercial waste, hazardous waste, liquids, or items with refrigerant."
+      ]
+    },
+    "cashiers_src": {
+      "name": "Cashiers Staffed Recycling Center",
+      "address": "4560 Highway 107 South, Cashiers, NC 28717",
+      "where": "Jackson County staffed drop-off site (SRC). Also takes antifreeze, motor oil, cooking oil, lead-acid batteries and free Christmas trees.",
+      "regular_hours": {
+        "Mon": [
+          [
+            "07:00",
+            "16:00"
+          ]
+        ],
+        "Tue": [
+          [
+            "07:00",
+            "16:00"
+          ]
+        ],
+        "Wed": [
+          [
+            "07:00",
+            "16:00"
+          ]
+        ],
+        "Thu": [
+          [
+            "07:00",
+            "16:00"
+          ]
+        ],
+        "Fri": [
+          [
+            "07:00",
+            "16:00"
+          ]
+        ],
+        "Sat": [
+          [
+            "07:00",
+            "15:00"
+          ]
+        ]
+      },
+      "phone": "828-743-0341",
+      "sources": [
+        "nc_jackson_sw",
+        "nc_jackson_chart",
+        "nc_jackson_addr",
+        "nc_jackson_dir_cashiers",
+        "nc_jackson_brochure"
+      ],
+      "schedule_notes": [
+        "The county's Cashiers page lists Monday to Friday 7 am to 4 pm and Saturday 7 am to 3 pm (53 hours a week), closed Sunday, and says these hours are for construction and demolition waste from residents. The county's general Staffed Recycling Center page lists longer hours (7 am to 6 pm), so these shorter hours are used to be safe. Call 828-743-0341 to confirm.",
+        "All haulers must be in, unloaded and out by closing time."
+      ],
+      "closures": [
+        "2026-12-25",
+        "2027-01-01"
+      ],
+      "closures_checked": true,
+      "eligibility_known": true,
+      "eligibility": [
+        "Staffed Recycling Centers collect solid waste only from residents living in Jackson County, with no charge at the site. Recyclables are collected from all citizens.",
+        "County availability fee is charged per household."
+      ],
+      "prep": [
+        "Bring only household waste. No commercial waste, hazardous waste, liquids, or items with refrigerant."
+      ]
+    },
+    "transfer_station": {
+      "name": "Jackson County Transfer Station",
+      "address": "1172 Mineral Springs Drive, Sylva, NC 28779",
+      "where": "County transfer station. Takes yard waste and brush (fee), tires, lead-acid batteries, motor oil, mercury thermostats, fluorescent bulbs (four feet or shorter), electronics and recyclables.",
+      "regular_hours": {
+        "Mon": [
+          [
+            "07:00",
+            "16:00"
+          ]
+        ],
+        "Tue": [
+          [
+            "07:00",
+            "16:00"
+          ]
+        ],
+        "Wed": [
+          [
+            "07:00",
+            "16:00"
+          ]
+        ],
+        "Thu": [
+          [
+            "07:00",
+            "16:00"
+          ]
+        ],
+        "Fri": [
+          [
+            "07:00",
+            "16:00"
+          ]
+        ],
+        "Sat": [
+          [
+            "07:00",
+            "15:00"
+          ]
+        ]
+      },
+      "phone": "828-586-7577",
+      "sources": [
+        "nc_jackson_sw",
+        "nc_jackson_chart",
+        "nc_jackson_addr",
+        "nc_jackson_dir_ts",
+        "nc_jackson_fees"
+      ],
+      "schedule_notes": [
+        "Open Monday to Friday 7 am to 4 pm and Saturday 7 am to 3 pm (53 hours a week), closed Sunday.",
+        "All haulers must be in, unloaded and out by closing time.",
+        "Tipping fees apply to some loads, such as brush and yard waste at $50.00 per ton (fee schedule effective July 1, 2026)."
+      ],
+      "closures": [
+        "2026-12-25",
+        "2027-01-01"
+      ],
+      "closures_checked": true,
+      "eligibility_known": true,
+      "eligibility": [
+        "County residents may use it. The county says Staffed Recycling Centers and the Transfer Station take residential waste only, not commercial waste."
+      ],
+      "prep": [
+        "Do not tape fluorescent bulbs for transport. Four-foot bulbs only; no eight-foot bulbs."
+      ]
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "facility",
+        "facility": "balsam_src",
+        "why": "Jackson County takes TVs, desktop computers, laptops, monitors, printers and scanners at its recycling centers and the Transfer Station, except Dillsboro. Also take them to: Cashiers SRC, Cullowhee SRC, Glenville SRC, Greens Creek SRC, Qualla SRC, Tuckasegee SRC, Jackson County Transfer Station. North Carolina law bans computer equipment and TVs from the landfill, so they cannot go in the trash.",
+        "sources": [
+          "nc_jackson_sw",
+          "nc_jackson_chart",
+          "nc_deq_bans",
+          "nc_deq_elec"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "facility",
+        "facility": "balsam_src",
+        "why": "Jackson County takes TVs, desktop computers, laptops, monitors, printers and scanners at its recycling centers and the Transfer Station, except Dillsboro. Also take them to: Cashiers SRC, Cullowhee SRC, Glenville SRC, Greens Creek SRC, Qualla SRC, Tuckasegee SRC, Jackson County Transfer Station. North Carolina law bans computer equipment and TVs from the landfill, so they cannot go in the trash.",
+        "sources": [
+          "nc_jackson_sw",
+          "nc_jackson_chart",
+          "nc_deq_bans",
+          "nc_deq_elec"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "home",
+        "why": "No trip needed: jackson County says plastic bags are not recyclable in its bins. They go in the trash bin at any recycling center, or you can return grocery bags to a grocery store.",
+        "sources": [
+          "nc_jackson_sw",
+          "nc_jackson_flyer"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "The county says its recycling centers and Transfer Station do not take liquid paint, and it does not take hazardous waste. The county page does not say how to dispose of oil-based paint, and Jackson County is not on the state's list of permanent household hazardous waste sites. Call Jackson County Solid Waste at 828-586-2437 before you go. Call Jackson County Solid Waste (and NC DEQ Recycling: Alex Miller, 919-707-8190) at 828-586-2437.",
+          "sources": [
+            "nc_jackson_sw",
+            "nc_deq_hhw_perm",
+            "nc_deq_hhw"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "home",
+          "why": "No trip needed: jackson County does not take liquid paint. Dry it out first by mixing in dirt, sand or kitty litter and leaving the lid off. Then put the can, lid removed, in the regular trash bin at any recycling center.",
+          "sources": [
+            "nc_jackson_sw",
+            "nc_deq_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. The county says its recycling centers and Transfer Station do not take liquid paint, and it does not take hazardous waste. The county page does not say how to dispose of oil-based paint, and Jackson County is not on the state's list of permanent household hazardous waste sites. Call Jackson County Solid Waste at 828-586-2437 before you go. No trip needed: jackson County does not take liquid paint. Dry it out first by mixing in dirt, sand or kitty litter and leaving the lid off. Then put the can, lid removed, in the regular trash bin at any recycling center. Call Jackson County Solid Waste (and NC DEQ Recycling: Alex Miller, 919-707-8190) at 828-586-2437.",
+          "sources": [
+            "nc_jackson_sw",
+            "nc_deq_hhw_perm",
+            "nc_deq_hhw"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "facility",
+          "facility": "balsam_src",
+          "why": "The county says alkaline batteries (flashlight and clock batteries) are accepted at all recycling centers and the Transfer Station. Also take them to: Cashiers SRC, Cullowhee SRC, Dillsboro SRC, Glenville SRC, Greens Creek SRC, Qualla SRC, Tuckasegee SRC, Jackson County Transfer Station.",
+          "sources": [
+            "nc_jackson_sw",
+            "nc_jackson_chart"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "North Carolina bans lithium-ion batteries from landfill disposal as of December 1, 2026, and says never to put rechargeable batteries in the trash or recycling bin. The county page does not list a rechargeable battery drop-off, so use a store drop-off from The Battery Network locator (batterynetwork.org/locator) or call Jackson County Solid Waste at 828-586-2437. Call Jackson County Solid Waste (and NC DEQ Recycling: Alex Miller, 919-707-8190) at 828-586-2437.",
+          "sources": [
+            "nc_deq_batt",
+            "nc_deq_bans",
+            "nc_jackson_sw"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "facility",
+          "facility": "cashiers_src",
+          "why": "Jackson County takes vehicle (lead-acid) batteries only at the Cashiers recycling center and the Transfer Station. Also take them to: Jackson County Transfer Station. North Carolina law bans lead-acid batteries from landfills.",
+          "sources": [
+            "nc_jackson_sw",
+            "nc_jackson_chart",
+            "nc_deq_bans"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. The county says alkaline batteries (flashlight and clock batteries) are accepted at all recycling centers and the Transfer Station. Also take them to: Cashiers SRC, Cullowhee SRC, Dillsboro SRC, Glenville SRC, Greens Creek SRC, Qualla SRC, Tuckasegee SRC, Jackson County Transfer Station. North Carolina bans lithium-ion batteries from landfill disposal as of December 1, 2026, and says never to put rechargeable batteries in the trash or recycling bin. The county page does not list a rechargeable battery drop-off, so use a store drop-off from The Battery Network locator (batterynetwork.org/locator) or call Jackson County Solid Waste at 828-586-2437. Jackson County takes vehicle (lead-acid) batteries only at the Cashiers recycling center and the Transfer Station. Also take them to: Jackson County Transfer Station. North Carolina law bans lead-acid batteries from landfills. Call Jackson County Solid Waste (and NC DEQ Recycling: Alex Miller, 919-707-8190) at 828-586-2437.",
+          "sources": [
+            "nc_jackson_sw",
+            "nc_jackson_chart",
+            "nc_deq_batt",
+            "nc_deq_bans"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "facility",
+        "facility": "cashiers_src",
+        "why": "Jackson County takes used motor oil (and used oil filters) at the Cashiers and Cullowhee recycling centers and the Transfer Station. Also take it to: Cullowhee SRC, Jackson County Transfer Station. North Carolina law bans used oil from landfills.",
+        "sources": [
+          "nc_jackson_sw",
+          "nc_jackson_chart",
+          "nc_deq_bans"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "Jackson County will not accept hazardous waste or liquid waste at its sites. The county page says to call the NC Cooperative Extension Service (828-586-4009) about pesticides. Jackson County is not on the state's list of permanent household hazardous waste sites, and no Jackson event is on the state's temporary event list dated 11/16/2026. Call Jackson County Solid Waste at 828-586-2437. Call Jackson County Solid Waste (and NC DEQ Recycling: Alex Miller, 919-707-8190) at 828-586-2437.",
+        "sources": [
+          "nc_jackson_sw",
+          "nc_deq_hhw_perm",
+          "nc_deq_hhw_temp"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "Jackson County has no clothing recycler. It asks residents to donate wearable clothing to local thrift stores (call first, for example Habitat for Humanity Resale Store 828-586-1232). Items beyond repair go in the trash bin at any recycling center. Call Jackson County Solid Waste (and NC DEQ Recycling: Alex Miller, 919-707-8190) at 828-586-2437.",
+        "sources": [
+          "nc_jackson_sw"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "facility",
+        "facility": "transfer_station",
+        "why": "Only the Transfer Station takes yard waste and brush, and the county charges a tipping fee ($50.00 per ton for brush and yard waste). North Carolina law bans yard trash from landfills. Unwanted Christmas trees are free for county residents at the Transfer Station and the Cashiers recycling center.",
+        "sources": [
+          "nc_jackson_sw",
+          "nc_jackson_chart",
+          "nc_jackson_fees",
+          "nc_deq_bans"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "nc_jackson_sw",
+          "nc_jackson_chart",
+          "nc_jackson_flyer"
+        ],
+        "why": "OneTrip couldn't confirm Canada township's curbside pickup for paper and cardboard. Call Jackson County Solid Waste (and NC DEQ Recycling: Alex Miller, 919-707-8190) at 828-586-2437."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "Jackson County's pages do not say whether the recycling centers take aerosol cans, and the county does not accept hazardous waste. Call Jackson County Solid Waste at 828-586-2437 before you go. Call Jackson County Solid Waste (and NC DEQ Recycling: Alex Miller, 919-707-8190) at 828-586-2437.",
+          "sources": [
+            "nc_jackson_sw",
+            "nc_jackson_flyer"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "Spray paint with product left in the can is household hazardous waste. The county does not accept hazardous waste and its pages do not list aerosols. Call Jackson County Solid Waste at 828-586-2437. Call Jackson County Solid Waste (and NC DEQ Recycling: Alex Miller, 919-707-8190) at 828-586-2437.",
+          "sources": [
+            "nc_jackson_sw",
+            "nc_deq_hhw"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "Jackson County's pages do not say whether the recycling centers take aerosol cans that still have product in them, and the county does not accept hazardous waste. Call Jackson County Solid Waste at 828-586-2437 before you go. Call Jackson County Solid Waste (and NC DEQ Recycling: Alex Miller, 919-707-8190) at 828-586-2437.",
+          "sources": [
+            "nc_jackson_sw",
+            "nc_deq_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. Spray paint with product left in the can is household hazardous waste. The county does not accept hazardous waste and its pages do not list aerosols. Call Jackson County Solid Waste at 828-586-2437. Jackson County's pages do not say whether the recycling centers take aerosol cans that still have product in them, and the county does not accept hazardous waste. Call Jackson County Solid Waste at 828-586-2437 before you go. Call Jackson County Solid Waste (and NC DEQ Recycling: Alex Miller, 919-707-8190) at 828-586-2437.",
+          "sources": [
+            "nc_jackson_sw",
+            "nc_deq_hhw"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Canada township's policy for bottles and cans, so it won't guess. Call Jackson County Solid Waste (and NC DEQ Recycling: Alex Miller, 919-707-8190) at 828-586-2437.",
+        "sources": [
+          "nc_deq_lg"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Canada township's policy for fluorescent tubes, so it won't guess. Call Jackson County Solid Waste (and NC DEQ Recycling: Alex Miller, 919-707-8190) at 828-586-2437.",
+          "sources": [
+            "nc_deq_lg"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Canada township's policy for CFLs, so it won't guess. Call Jackson County Solid Waste (and NC DEQ Recycling: Alex Miller, 919-707-8190) at 828-586-2437.",
+          "sources": [
+            "nc_deq_lg"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Canada township's policy for LED and older-style bulbs, so it won't guess. Call Jackson County Solid Waste (and NC DEQ Recycling: Alex Miller, 919-707-8190) at 828-586-2437.",
+          "sources": [
+            "nc_deq_lg"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Jackson County Solid Waste (and NC DEQ Recycling: Alex Miller, 919-707-8190) at 828-586-2437.",
+          "sources": [
+            "nc_deq_lg"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Canada township's policy for car tires, so it won't guess. Call Jackson County Solid Waste (and NC DEQ Recycling: Alex Miller, 919-707-8190) at 828-586-2437.",
+        "sources": [
+          "nc_deq_lg"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Canada township's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Jackson County Solid Waste (and NC DEQ Recycling: Alex Miller, 919-707-8190) at 828-586-2437.",
+          "sources": [
+            "nc_deq_lg"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Canada township's policy for large appliances, so it won't guess. Call Jackson County Solid Waste (and NC DEQ Recycling: Alex Miller, 919-707-8190) at 828-586-2437.",
+          "sources": [
+            "nc_deq_lg"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Canada township's policy for scrap metal, so it won't guess. Call Jackson County Solid Waste (and NC DEQ Recycling: Alex Miller, 919-707-8190) at 828-586-2437.",
+          "sources": [
+            "nc_deq_lg"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Jackson County Solid Waste (and NC DEQ Recycling: Alex Miller, 919-707-8190) at 828-586-2437.",
+          "sources": [
+            "nc_deq_lg"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Canada township's policy for propane tanks, so it won't guess. Call Jackson County Solid Waste (and NC DEQ Recycling: Alex Miller, 919-707-8190) at 828-586-2437.",
+          "sources": [
+            "nc_deq_lg"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Canada township sends these, so it won't guess. Never put one in the trash or recycling. Call Jackson County Solid Waste (and NC DEQ Recycling: Alex Miller, 919-707-8190) at 828-586-2437.",
+          "sources": [
+            "nc_jackson_sw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Jackson County Solid Waste (and NC DEQ Recycling: Alex Miller, 919-707-8190) at 828-586-2437.",
+          "sources": [
+            "nc_deq_lg"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "nc_jackson_sw"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

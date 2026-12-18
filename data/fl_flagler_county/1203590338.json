@@ -1,0 +1,440 @@
+{
+  "region": "Bunnell area, Flagler County, FL",
+  "town": {
+    "name": "Bunnell area",
+    "county": "Flagler County, FL",
+    "geoid": "1203590338",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.flaglercounty.gov/Government/Departments/Solid-Waste, call Flagler County Solid Waste at 386-313-4179.",
+  "sources": {
+    "fl_flagler_collection": {
+      "title": "Flagler County: Collection Site (household hazardous waste)",
+      "url": "https://www.flaglercounty.gov/County-Services/Waste-Recycling/Collection-Site",
+      "last_checked": "2026-12-15"
+    },
+    "fl_flagler_solidwaste": {
+      "title": "Flagler County: Solid Waste",
+      "url": "https://www.flaglercounty.gov/Government/Departments/Solid-Waste",
+      "last_checked": "2026-12-15"
+    },
+    "fl_flagler_ewaste": {
+      "title": "Flagler County: E Waste",
+      "url": "https://www.flaglercounty.gov/County-Services/Waste-Recycling/E-Waste",
+      "last_checked": "2026-12-15"
+    },
+    "fl_flagler_guidelines": {
+      "title": "Solid waste, recycling guidelines for unincorporated Flagler County",
+      "url": "https://www.flaglercounty.gov/News-articles/2025-06-18_2-Solid-Waste-Guidelines",
+      "last_checked": "2026-12-15"
+    },
+    "fl_dep_batteries": {
+      "title": "Florida Homeowner's Guide to Battery Recycling and Disposal (FDEP)",
+      "url": "https://floridadep.gov/sites/default/files/Battery-Fact-Sheet_09Dec15.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "fl_dep_hhw": {
+      "title": "FDEP: Household Hazardous Waste",
+      "url": "https://floridadep.gov/waste/permitting-compliance-assistance/content/household-hazardous-waste",
+      "last_checked": "2026-12-15"
+    },
+    "fl_dep_mercury": {
+      "title": "FDEP: Consumers/Residential Mercury",
+      "url": "https://floridadep.gov/waste/permitting-compliance-assistance/content/consumersresidential-mercury",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "Permanent HHW site closed",
+      "detail": "The Flagler Beach hazardous waste site closed indefinitely on Sept 18, 2026. Only Amnesty Days remain.",
+      "source": "fl_flagler_collection"
+    },
+    {
+      "topic": "Only one event posted",
+      "detail": "Only Jan 16, 2027 (8 a.m. to noon) is posted. More Amnesty Days are planned but not scheduled.",
+      "source": "fl_flagler_collection"
+    },
+    {
+      "topic": "Cities run their own trash",
+      "detail": "Bunnell 386-437-7500, Flagler Beach 386-517-2000, Palm Coast 386-986-2360. County curbside policies cover unincorporated areas only.",
+      "source": "fl_flagler_solidwaste"
+    },
+    {
+      "topic": "Waste Pro Bunnell hazardous waste drop-off not verified",
+      "detail": "A news report mentioned a Waste Pro drop-off in Bunnell for a fee. No county page confirms it, so it is left out.",
+      "source": "fl_flagler_solidwaste"
+    },
+    {
+      "topic": "County website blocks automated downloads",
+      "detail": "flaglercounty.gov returned 403 to curl; pages were read through WebFetch instead.",
+      "source": "fl_flagler_solidwaste"
+    },
+    {
+      "topic": "Amnesty Day eligibility not stated",
+      "detail": "The county page lists no residency rule for the Jan 16, 2027 event. Call 386-313-4179 if you live in a city such as Palm Coast.",
+      "source": "fl_flagler_collection"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Flagler County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "fl_flagler_collection"
+    }
+  ],
+  "facilities": {
+    "fl_flagler_hhw_amnesty": {
+      "name": "Flagler County Household Hazardous Waste Amnesty Day",
+      "address": "1700 S. Old Kings Road, Flagler Beach, FL 32136",
+      "where": "County collection site. The permanent site closed Sept 18, 2026. Open only on Amnesty Days.",
+      "regular_hours": {},
+      "phone": "386-313-4179",
+      "sources": [
+        "fl_flagler_collection",
+        "fl_flagler_solidwaste"
+      ],
+      "schedule_notes": [
+        "Free drop-off on scheduled Amnesty Days only.",
+        "The county plans a limited number of Amnesty Days each year. Only Jan 16, 2027 is posted.",
+        "Accepted per the county: paint, oils, fuel, pesticides and insecticides, pool chemicals, batteries, fluorescent bulbs and similar hazardous materials."
+      ],
+      "closures": [],
+      "closures_checked": false,
+      "eligibility_known": false,
+      "eligibility": [
+        "The county page does not say who may use it. Call 386-313-4179 to confirm."
+      ],
+      "prep": [
+        "Not accepted: electronic waste, ammunition, explosives, flares, biohazardous waste (sharps)."
+      ],
+      "event_dates": {
+        "2027-01-16": [
+          [
+            "08:00",
+            "12:00"
+          ]
+        ]
+      }
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "The county says computers, TVs (non-CRT) and similar electronics should not go in the regular trash. Its Amnesty Day page says electronic waste is not accepted, while its e-waste page says details will be shared later. No drop-off place or hours are posted. Call 386-313-4179. Call Flagler County Solid Waste at 386-313-4179.",
+        "sources": [
+          "fl_flagler_ewaste",
+          "fl_flagler_collection"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "The county says computers, TVs (non-CRT) and similar electronics should not go in the regular trash. Its Amnesty Day page says electronic waste is not accepted, while its e-waste page says details will be shared later. No drop-off place or hours are posted. Call 386-313-4179. Call Flagler County Solid Waste at 386-313-4179.",
+        "sources": [
+          "fl_flagler_ewaste",
+          "fl_flagler_collection"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The county pages we could read do not say where to take plastic bags. Call 386-313-4179 or your city. Call Flagler County Solid Waste at 386-313-4179.",
+        "sources": [
+          "fl_flagler_solidwaste"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "facility",
+          "facility": "fl_flagler_hhw_amnesty",
+          "why": "The county's hazardous waste site lists paint as accepted. The county site is open only on Amnesty Days; the next posted one is Saturday, Jan 16, 2027, 8 a.m. to noon.",
+          "sources": [
+            "fl_flagler_collection"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "facility",
+          "facility": "fl_flagler_hhw_amnesty",
+          "why": "The county lists paint as accepted; the page does not say latex paint may go in the trash. The county site is open only on Amnesty Days; the next posted one is Saturday, Jan 16, 2027, 8 a.m. to noon.",
+          "sources": [
+            "fl_flagler_collection"
+          ]
+        },
+        "Not sure": {
+          "type": "facility",
+          "facility": "fl_flagler_hhw_amnesty",
+          "why": "The county's hazardous waste site lists paint as accepted. The county site is open only on Amnesty Days; the next posted one is Saturday, Jan 16, 2027, 8 a.m. to noon.",
+          "sources": [
+            "fl_flagler_collection"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "home",
+          "why": "No trip needed: the state says alkaline batteries can go in the trash under state law (state fact sheet dated 2015).",
+          "sources": [
+            "fl_dep_batteries"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "facility",
+          "facility": "fl_flagler_hhw_amnesty",
+          "why": "The county lists batteries as accepted. The state says rechargeable, lithium-ion and button batteries should be recycled, not trashed. The county site is open only on Amnesty Days; the next posted one is Saturday, Jan 16, 2027, 8 a.m. to noon.",
+          "sources": [
+            "fl_flagler_collection",
+            "fl_dep_batteries"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "The state says retailers must take back car batteries when you buy a new one. The county page does not list them. Call Flagler County Solid Waste at 386-313-4179.",
+          "sources": [
+            "fl_dep_batteries"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. No trip needed: the state says alkaline batteries can go in the trash under state law (state fact sheet dated 2015). The county lists batteries as accepted. The state says rechargeable, lithium-ion and button batteries should be recycled, not trashed. The county site is open only on Amnesty Days; the next posted one is Saturday, Jan 16, 2027, 8 a.m. to noon. The state says retailers must take back car batteries when you buy a new one. The county page does not list them. Call Flagler County Solid Waste at 386-313-4179.",
+          "sources": [
+            "fl_dep_batteries",
+            "fl_flagler_collection"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "facility",
+        "facility": "fl_flagler_hhw_amnesty",
+        "why": "The county lists oils as accepted. The county site is open only on Amnesty Days; the next posted one is Saturday, Jan 16, 2027, 8 a.m. to noon.",
+        "sources": [
+          "fl_flagler_collection"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "facility",
+        "facility": "fl_flagler_hhw_amnesty",
+        "why": "The county lists pesticides, insecticides, fuel, pool chemicals and similar hazardous materials. The county site is open only on Amnesty Days; the next posted one is Saturday, Jan 16, 2027, 8 a.m. to noon.",
+        "sources": [
+          "fl_flagler_collection"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The county pages we could read do not say where to take clothing or textiles. Call 386-313-4179. Call Flagler County Solid Waste at 386-313-4179.",
+        "sources": [
+          "fl_flagler_solidwaste"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "home",
+        "why": "No trip needed: in unincorporated Flagler County, green yard waste is picked up at the curb on Wednesdays, up to 4 cubic yards. Leaves must be bagged or in containers. In Bunnell, Flagler Beach or Palm Coast, ask your city.",
+        "sources": [
+          "fl_flagler_guidelines",
+          "fl_flagler_solidwaste"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "fl_flagler_solidwaste"
+        ],
+        "why": "OneTrip couldn't confirm Bunnell area's curbside pickup for paper and cardboard. Call Flagler County Solid Waste at 386-313-4179."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "Neither the county nor the state pages we read say how to dispose of empty aerosol cans. Call 386-313-4179. Call Flagler County Solid Waste at 386-313-4179.",
+          "sources": [
+            "fl_flagler_collection"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "The county page lists paint and similar hazardous materials but does not name spray paint. Call 386-313-4179 before going. Call Flagler County Solid Waste at 386-313-4179.",
+          "sources": [
+            "fl_flagler_collection"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "The county page does not name aerosol products. Call 386-313-4179 before going. Call Flagler County Solid Waste at 386-313-4179.",
+          "sources": [
+            "fl_flagler_collection"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. The county page lists paint and similar hazardous materials but does not name spray paint. Call 386-313-4179 before going. The county page does not name aerosol products. Call 386-313-4179 before going. Call Flagler County Solid Waste at 386-313-4179.",
+          "sources": [
+            "fl_flagler_collection"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Bunnell area's policy for bottles and cans, so it won't guess. Call Flagler County Solid Waste at 386-313-4179.",
+        "sources": [
+          "fl_dep_hhw"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Bunnell area's policy for fluorescent tubes, so it won't guess. Call Flagler County Solid Waste at 386-313-4179.",
+          "sources": [
+            "fl_dep_hhw"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Bunnell area's policy for CFLs, so it won't guess. Call Flagler County Solid Waste at 386-313-4179.",
+          "sources": [
+            "fl_dep_hhw"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Bunnell area's policy for LED and older-style bulbs, so it won't guess. Call Flagler County Solid Waste at 386-313-4179.",
+          "sources": [
+            "fl_dep_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Flagler County Solid Waste at 386-313-4179.",
+          "sources": [
+            "fl_dep_hhw"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Bunnell area's policy for car tires, so it won't guess. Call Flagler County Solid Waste at 386-313-4179.",
+        "sources": [
+          "fl_dep_hhw"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Bunnell area's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Flagler County Solid Waste at 386-313-4179.",
+          "sources": [
+            "fl_dep_hhw"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Bunnell area's policy for large appliances, so it won't guess. Call Flagler County Solid Waste at 386-313-4179.",
+          "sources": [
+            "fl_dep_hhw"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Bunnell area's policy for scrap metal, so it won't guess. Call Flagler County Solid Waste at 386-313-4179.",
+          "sources": [
+            "fl_dep_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Flagler County Solid Waste at 386-313-4179.",
+          "sources": [
+            "fl_dep_hhw"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Bunnell area's policy for propane tanks, so it won't guess. Call Flagler County Solid Waste at 386-313-4179.",
+          "sources": [
+            "fl_dep_hhw"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Bunnell area sends these, so it won't guess. Never put one in the trash or recycling. Call Flagler County Solid Waste at 386-313-4179.",
+          "sources": [
+            "fl_flagler_collection"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Flagler County Solid Waste at 386-313-4179.",
+          "sources": [
+            "fl_dep_hhw"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "fl_flagler_collection"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

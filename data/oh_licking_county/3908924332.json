@@ -1,0 +1,434 @@
+{
+  "region": "Eden township, Licking County, OH",
+  "town": {
+    "name": "Eden township",
+    "county": "Licking County, OH",
+    "geoid": "3908924332",
+    "area": true
+  },
+  "fallback_contact": "Check https://lickingcounty.gov/depts/recycling/default.htm, call Licking County Recycling at 740-670-5125.",
+  "sources": {
+    "oh_lc_home": {
+      "title": "Licking County Recycling (county department page)",
+      "url": "https://lickingcounty.gov/depts/recycling/default.htm",
+      "last_checked": "2026-12-15"
+    },
+    "oh_lc_sites": {
+      "title": "Licking County Recycling - Recycling Sites & Schedule (image on Locations page)",
+      "url": "https://lickingcounty.gov/depts/recycling/location.htm",
+      "last_checked": "2026-12-15"
+    },
+    "oh_lc_items": {
+      "title": "Licking County Recycling - Items Accepted at Public Bins",
+      "url": "https://lickingcounty.gov/depts/recycling/recycle.htm",
+      "last_checked": "2026-12-15"
+    },
+    "oh_lc_faq": {
+      "title": "Licking County Recycling - Frequently Asked Questions",
+      "url": "https://lickingcounty.gov/depts/recycling/frequently_asked_questions.htm",
+      "last_checked": "2026-12-15"
+    },
+    "oh_lc_curb": {
+      "title": "Licking County Recycling - Curbside Recycling Information",
+      "url": "https://lickingcounty.gov/depts/recycling/curbside_recycling_information.htm",
+      "last_checked": "2026-12-15"
+    },
+    "oh_lc_shred": {
+      "title": "Licking County news: free paper shredding and electronics event Sept. 19, 2026",
+      "url": "https://lickingcounty.gov/news/displaynews.htm?NewsID=578&TargetID=1",
+      "last_checked": "2026-12-15"
+    },
+    "oh_cflp_list": {
+      "title": "CFLP Solid Waste District Recycling Information (where to take each material)",
+      "url": "https://lickingcounty.gov/civicax/filebank/blobdload.aspx?BlobID=107223&t=51285.86",
+      "last_checked": "2026-12-15"
+    },
+    "oh_cflp_site": {
+      "title": "CFLP Solid Waste District website (Recycling Opportunities, Licking drop-offs, paint, batteries, electronics)",
+      "url": "http://www.cflpswd.org/newcflp_003.htm",
+      "last_checked": "2026-12-15"
+    },
+    "oh_epa_lead": {
+      "title": "Ohio EPA: Lead-Acid Batteries Must be Recycled",
+      "url": "https://dam.assets.ohio.gov/image/upload/epa.ohio.gov/Portals/32/pdf/LeadAcidBatteryGuidance.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "oh_epa_hhw": {
+      "title": "Ohio EPA: Handling Household Hazardous Waste",
+      "url": "https://dam.assets.ohio.gov/image/upload/epa.ohio.gov/Portals/41/p2/HouseholdHW.pdf",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "Public bins have no posted hours",
+      "detail": "The county's site table gives a weekday 'Schedule' for each public bin site but does not say if that is pick-up days or open hours, so OneTrip lists no hours and routes items to 'verify'.",
+      "source": "oh_lc_sites"
+    },
+    {
+      "topic": "Closed site",
+      "detail": "The Community Wesleyan Church recycling site on Myrtle Avenue in Newark closed in early November 2026.",
+      "source": "oh_lc_home"
+    },
+    {
+      "topic": "No 2027 collection dates",
+      "detail": "The household hazardous waste day was Aug. 29, 2026, and the electronics and shredding event was Sept. 19, 2026. No 2027 dates are posted.",
+      "source": "oh_lc_faq"
+    },
+    {
+      "topic": "Old county lists",
+      "detail": "The county's brochure (2018 version found) and the CFLP list (March 2024) may be out of date, and the county says listed businesses are not endorsed.",
+      "source": "oh_cflp_list"
+    },
+    {
+      "topic": "Office takes nothing",
+      "detail": "The county recycling office does not accept items, except fluorescent tubes (limit 6).",
+      "source": "oh_lc_faq"
+    },
+    {
+      "topic": "Curbside recycling varies",
+      "detail": "Curbside recycling depends on the town and hauler; see the county curbside page.",
+      "source": "oh_lc_curb"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Licking County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "oh_lc_home"
+    }
+  ],
+  "facilities": {},
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "Ohio EPA's household hazardous waste guide says old electronics should be reused or recycled rather than landfilled, and the county and CFLP district list places that take them. The county's year-round list includes Best Buy in Heath (740-522-6606), Staples in Heath (740-522-5230) and Licking/Knox Goodwill. TVs often cost a fee: 345-JUNK (740-345-5865) and T.D.R. in Pataskala are listed. The county's Sept. 19, 2026 free event is over and did not take TVs. Call first. Call Licking County Recycling at 740-670-5125.",
+        "sources": [
+          "oh_epa_hhw",
+          "oh_lc_faq",
+          "oh_cflp_list",
+          "oh_lc_shred"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "Ohio EPA's household hazardous waste guide says old electronics should be reused or recycled rather than landfilled, and the county and CFLP district list places that take them. The county's year-round list includes Best Buy in Heath (740-522-6606), Staples in Heath (740-522-5230) and Licking/Knox Goodwill. TVs often cost a fee: 345-JUNK (740-345-5865) and T.D.R. in Pataskala are listed. The county's Sept. 19, 2026 free event is over and did not take TVs. Call first. Call Licking County Recycling at 740-670-5125.",
+        "sources": [
+          "oh_epa_hhw",
+          "oh_lc_faq",
+          "oh_cflp_list",
+          "oh_lc_shred"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The county and CFLP say most grocery and larger retail stores have a plastic bag recycling bin near the entrance. The public recycling bins do not take plastic bags. Call Licking County Recycling at 740-670-5125.",
+        "sources": [
+          "oh_cflp_list",
+          "oh_lc_items"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "home",
+          "why": "No trip needed: the county says paint may go in the household trash only after it is completely dry. Add cat litter, crumpled newspaper or paint hardener to speed drying, and leave the lid off so the hauler sees it is solid. Oil-based paint dries slowly. Usable paint can be donated.",
+          "sources": [
+            "oh_lc_faq",
+            "oh_cflp_site"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "home",
+          "why": "No trip needed: the county says paint may go in the household trash only after it is completely dry. Add cat litter, crumpled newspaper or paint hardener to speed drying. Usable paint can be donated, and Habitat for Humanity ReStore takes full cans of usable latex.",
+          "sources": [
+            "oh_lc_faq",
+            "oh_cflp_site"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. No trip needed: the county says paint may go in the household trash only after it is completely dry. Add cat litter, crumpled newspaper or paint hardener to speed drying, and leave the lid off so the hauler sees it is solid. Oil-based paint dries slowly. Usable paint can be donated. No trip needed: the county says paint may go in the household trash only after it is completely dry. Add cat litter, crumpled newspaper or paint hardener to speed drying. Usable paint can be donated, and Habitat for Humanity ReStore takes full cans of usable latex. Call Licking County Recycling at 740-670-5125.",
+          "sources": [
+            "oh_lc_faq",
+            "oh_cflp_site"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "The county FAQ says Batteries Unlimited (Heath/Hebron, 740-522-4351) also takes alkaline, and Staples in Heath takes them for a fee. The county does not say whether alkaline batteries may go in the trash. Call the store first. Call Licking County Recycling at 740-670-5125.",
+          "sources": [
+            "oh_lc_faq"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "The county FAQ lists Home Depot (Newark), Lowe's (Heath), Batteries Unlimited (Heath/Hebron) and Staples (Heath) for rechargeable batteries. These are retail stores, so call about button cell and lithium types. Call Licking County Recycling at 740-670-5125.",
+          "sources": [
+            "oh_lc_faq",
+            "oh_cflp_list"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "Ohio law bans putting lead-acid batteries in landfills and requires sellers to take your old battery when you buy a new one. The county says vehicle batteries are recycled at any auto parts store. Scrap yards in Newark also take them. Call Licking County Recycling at 740-670-5125.",
+          "sources": [
+            "oh_epa_lead",
+            "oh_lc_faq",
+            "oh_cflp_list"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. The county FAQ says Batteries Unlimited (Heath/Hebron, 740-522-4351) also takes alkaline, and Staples in Heath takes them for a fee. The county does not say whether alkaline batteries may go in the trash. Call the store first. The county FAQ lists Home Depot (Newark), Lowe's (Heath), Batteries Unlimited (Heath/Hebron) and Staples (Heath) for rechargeable batteries. These are retail stores, so call about button cell and lithium types. Ohio law bans putting lead-acid batteries in landfills and requires sellers to take your old battery when you buy a new one. The county says vehicle batteries are recycled at any auto parts store. Scrap yards in Newark also take them. Call Licking County Recycling at 740-670-5125.",
+          "sources": [
+            "oh_lc_faq",
+            "oh_cflp_list",
+            "oh_epa_lead"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "The CFLP district lists places that take used motor oil, including Advance Auto Parts, AutoZone and Astro Auto Parts in Licking County. Advance Auto takes up to 5 gallons a day. Call the store first. Call Licking County Recycling at 740-670-5125.",
+        "sources": [
+          "oh_cflp_list",
+          "oh_cflp_site"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "Licking County had a household hazardous waste day on Aug. 29, 2026, and no 2027 date is posted. The county's year-round option is Environmental Enterprises in Columbus (614-294-1300), which charges a fee (the CFLP list shows $50 per carload, dated March 2024). Ohio EPA says do not pour these on the ground or down storm drains. Call Licking County Recycling at 740-670-5125.",
+        "sources": [
+          "oh_lc_faq",
+          "oh_cflp_list",
+          "oh_epa_hhw"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The CFLP list names Goodwill, Salvation Army and St. Vincent de Paul (740-349-8425) for clothing. Call or check the store about what it takes. Call Licking County Recycling at 740-670-5125.",
+        "sources": [
+          "oh_cflp_list"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "The county lists private sites for yard waste: The Compost Farm (Alexandria, 740-924-4202), Hope Timber (Newark, 740-522-6558), Kurtz Bros. (Alexandria, 740-739-4637) and Ohio Mulch (Pataskala, 740-919-0277). Fees and limits may apply. Home composting is also suggested. Call Licking County Recycling at 740-670-5125.",
+        "sources": [
+          "oh_lc_faq"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "oh_lc_curb",
+          "oh_lc_items"
+        ],
+        "why": "OneTrip couldn't confirm Eden township's curbside pickup for paper and cardboard. Call Licking County Recycling at 740-670-5125."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The county says completely empty aerosol cans can go in the public recycling bins with the plastic caps and spray tips removed. The county posts no open hours for the bins, so check the site list and call 740-670-5125. Call Licking County Recycling at 740-670-5125.",
+          "sources": [
+            "oh_lc_items",
+            "oh_lc_faq"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "The county says to spray aerosol paint onto scrap cardboard until nothing comes out. Then the completely empty can may go in the public recycling bins with the cap and spray tip removed. It does not describe a drop-off for cans that are not empty. Call Licking County Recycling at 740-670-5125.",
+          "sources": [
+            "oh_lc_faq",
+            "oh_cflp_site"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "The county does not say what to do with aerosol cans that still have product. Empty cans can go in the public recycling bins. For full or partly full cans, call Licking County Recycling at 740-670-5125 or Environmental Enterprises in Columbus (614-294-1300). Call Licking County Recycling at 740-670-5125.",
+          "sources": [
+            "oh_lc_items",
+            "oh_lc_faq"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. The county says to spray aerosol paint onto scrap cardboard until nothing comes out. Then the completely empty can may go in the public recycling bins with the cap and spray tip removed. It does not describe a drop-off for cans that are not empty. The county does not say what to do with aerosol cans that still have product. Empty cans can go in the public recycling bins. For full or partly full cans, call Licking County Recycling at 740-670-5125 or Environmental Enterprises in Columbus (614-294-1300). Call Licking County Recycling at 740-670-5125.",
+          "sources": [
+            "oh_lc_faq",
+            "oh_cflp_site",
+            "oh_lc_items"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Eden township's policy for bottles and cans, so it won't guess. Call Licking County Recycling at 740-670-5125.",
+        "sources": [
+          "oh_lc_sites"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Eden township's policy for fluorescent tubes, so it won't guess. Call Licking County Recycling at 740-670-5125.",
+          "sources": [
+            "oh_lc_sites"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Eden township's policy for CFLs, so it won't guess. Call Licking County Recycling at 740-670-5125.",
+          "sources": [
+            "oh_lc_sites"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Eden township's policy for LED and older-style bulbs, so it won't guess. Call Licking County Recycling at 740-670-5125.",
+          "sources": [
+            "oh_lc_sites"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Licking County Recycling at 740-670-5125.",
+          "sources": [
+            "oh_lc_sites"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Eden township's policy for car tires, so it won't guess. Call Licking County Recycling at 740-670-5125.",
+        "sources": [
+          "oh_lc_sites"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Eden township's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Licking County Recycling at 740-670-5125.",
+          "sources": [
+            "oh_lc_sites"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Eden township's policy for large appliances, so it won't guess. Call Licking County Recycling at 740-670-5125.",
+          "sources": [
+            "oh_lc_sites"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Eden township's policy for scrap metal, so it won't guess. Call Licking County Recycling at 740-670-5125.",
+          "sources": [
+            "oh_lc_sites"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Licking County Recycling at 740-670-5125.",
+          "sources": [
+            "oh_lc_sites"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Eden township's policy for propane tanks, so it won't guess. Call Licking County Recycling at 740-670-5125.",
+          "sources": [
+            "oh_lc_sites"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Eden township sends these, so it won't guess. Never put one in the trash or recycling. Call Licking County Recycling at 740-670-5125.",
+          "sources": [
+            "oh_lc_home"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Licking County Recycling at 740-670-5125.",
+          "sources": [
+            "oh_lc_sites"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "oh_lc_home"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

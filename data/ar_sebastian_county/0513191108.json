@@ -1,0 +1,513 @@
+{
+  "region": "Township 4, Sebastian County, AR",
+  "town": {
+    "name": "Township 4",
+    "county": "Sebastian County, AR",
+    "geoid": "0513191108",
+    "area": true
+  },
+  "fallback_contact": "Check https://eccopartners.org/, call Sebastian County Solid Waste District (Eccopartners) at 479-452-4101.",
+  "sources": {
+    "ar_swd_howto": {
+      "title": "How Do I Recycle? (Sebastian County Solid Waste District / Eccopartners)",
+      "url": "https://eccopartners.org/how-do-i-recycle/",
+      "last_checked": "2026-12-15"
+    },
+    "ar_swd_faq": {
+      "title": "Recycling FAQs (Eccopartners)",
+      "url": "https://eccopartners.org/faqs/",
+      "last_checked": "2026-12-15"
+    },
+    "ar_swd_locations": {
+      "title": "Local Recycling Locations (Eccopartners)",
+      "url": "https://eccopartners.org/local-recycling-locations/",
+      "last_checked": "2026-12-15"
+    },
+    "ar_deq_hhw": {
+      "title": "Household Hazardous Waste Collection Centers (Arkansas DEQ)",
+      "url": "https://adeq.state.ar.us/poa/recycling/hazwaste.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "ar_deq_ewaste_seb": {
+      "title": "E-waste Collection Centers, Sebastian County search (Arkansas DEQ)",
+      "url": "https://adeq.state.ar.us/poa/recycling/ewaste.aspx?D_County=Sebastian",
+      "last_checked": "2026-12-15"
+    },
+    "ar_deq_rswmd": {
+      "title": "Regional Solid Waste Management Districts (Arkansas DEQ)",
+      "url": "https://adeq.state.ar.us/sw/programs/rswmd.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "ar_deq_universal": {
+      "title": "Universal Hazardous Wastes (Arkansas DEQ)",
+      "url": "https://adeq.state.ar.us/hazwaste/enforcement/universal.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "ar_seb_swmb": {
+      "title": "Solid Waste Management Board (Sebastian County)",
+      "url": "https://www.sebastiancountyar.gov/Departments/County-Judge/Boards-Commissions/Solid-Waste-Management-Board",
+      "last_checked": "2026-12-15"
+    },
+    "ar_greenwood_news": {
+      "title": "Greenwood Recycle (Eccopartners news post)",
+      "url": "https://eccopartners.org/news/greenwood-recycle-center/",
+      "last_checked": "2026-12-15"
+    },
+    "ar_swd_containers": {
+      "title": "Recycle Containers (Eccopartners news post)",
+      "url": "https://eccopartners.org/news/recycle-containers/",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "Fort Smith site blocked",
+      "detail": "The City of Fort Smith website refused our request (403), so landfill hours and residency policies come from the county district and DEQ pages only.",
+      "source": "ar_swd_howto"
+    },
+    {
+      "topic": "Lavaca site",
+      "detail": "The Lavaca Recycle Center (904 N Davis St) is for Lavaca residents only, so OneTrip does not route other residents there.",
+      "source": "ar_swd_howto"
+    },
+    {
+      "topic": "No event dates",
+      "detail": "No one-day collection events after 2026-12-15 were posted on the pages checked.",
+      "source": "ar_swd_howto"
+    },
+    {
+      "topic": "Holiday closures",
+      "detail": "No holiday closure dates are listed. Call before going near a holiday.",
+      "source": "ar_swd_howto"
+    },
+    {
+      "topic": "Curbside",
+      "detail": "Curbside recycling is only in Fort Smith and Barling. Fort Smith residents also get a free bulky-item pickup every 3 months by calling 479-784-2350.",
+      "source": "ar_swd_faq"
+    },
+    {
+      "topic": "Conflicting hours",
+      "detail": "Fort Smith Landfill Saturday hours differ between DEQ (to 3:30pm) and the district (to 12:00pm); OneTrip uses the shorter one. Greenwood Recycle Center days differ between district pages (Mon-Wed vs Mon-Fri, and every Saturday vs first Saturday only).",
+      "source": "ar_deq_hhw"
+    },
+    {
+      "topic": "Mansfield Convenience Center",
+      "detail": "DEQ's household hazardous waste list also shows a Mansfield Convenience Center, 601 East Center Street, Mansfield, 479-928-5552, 7am-3:30pm Mon-Fri. The page is undated and the district does not list it, and who may use it is not stated, so OneTrip does not route anyone there. Call first.",
+      "source": "ar_deq_hhw"
+    },
+    {
+      "topic": "Greenwood does not take hazardous items",
+      "detail": "The district's list names Greenwood for oil and household hazardous items, but Greenwood's own notice says it does not take batteries, motor oil, cleaning products or paint.",
+      "source": "ar_greenwood_news"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Sebastian County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "ar_swd_howto"
+    }
+  ],
+  "facilities": {
+    "ar_fort_smith_landfill": {
+      "name": "Fort Smith Landfill (household hazardous waste, electronics, recycling, yard waste)",
+      "address": "5900 Commerce Road, Fort Smith, AR (ZIP not given by the sources)",
+      "where": "Fort Smith Landfill, Commerce Road",
+      "regular_hours": {
+        "Mon": [
+          [
+            "07:30",
+            "16:30"
+          ]
+        ],
+        "Tue": [
+          [
+            "07:30",
+            "16:30"
+          ]
+        ],
+        "Wed": [
+          [
+            "07:30",
+            "16:30"
+          ]
+        ],
+        "Thu": [
+          [
+            "07:30",
+            "16:30"
+          ]
+        ],
+        "Fri": [
+          [
+            "07:30",
+            "16:30"
+          ]
+        ],
+        "Sat": [
+          [
+            "07:30",
+            "12:00"
+          ]
+        ]
+      },
+      "phone": "479-784-2350",
+      "sources": [
+        "ar_swd_howto",
+        "ar_swd_locations",
+        "ar_deq_hhw",
+        "ar_deq_ewaste_seb"
+      ],
+      "schedule_notes": [
+        "Eccopartners lists Mon-Fri 7:30am-4:30pm and Sat 7:30am-12:00pm. The older DEQ page lists Saturday 7:30am-3:30pm. OneTrip uses the shorter Saturday hours."
+      ],
+      "closures": [],
+      "closures_checked": false,
+      "eligibility_known": true,
+      "eligibility": [
+        "The county solid waste district lists this site for all Sebastian County residents and gives no residency limit. The City of Fort Smith site (which runs it) was blocked, so this could not be double-checked.",
+        "Household hazardous waste is for residents only, not businesses."
+      ],
+      "prep": [
+        "Keep products in original containers with original labels. Unlabeled or unknown products are not accepted. No bulk containers.",
+        "Paint limit is 5 gallons per day."
+      ]
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "facility",
+        "facility": "ar_fort_smith_landfill",
+        "why": "The Sebastian County Solid Waste District lists computers, laptops, printers, cell phones and TVs at the Fort Smith Landfill. DEQ's e-waste list for the county shows the same site. Greenwood Recycle Center and Barling Public Works are also listed. The district office (479-452-4101) says to call for drop-off information.",
+        "sources": [
+          "ar_swd_howto",
+          "ar_deq_ewaste_seb"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "facility",
+        "facility": "ar_fort_smith_landfill",
+        "why": "The Sebastian County Solid Waste District lists computers, laptops, printers, cell phones and TVs at the Fort Smith Landfill. DEQ's e-waste list for the county shows the same site. Greenwood Recycle Center and Barling Public Works are also listed. The district office (479-452-4101) says to call for drop-off information.",
+        "sources": [
+          "ar_swd_howto",
+          "ar_deq_ewaste_seb"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The district says plastic bags are not accepted at recycle centers. Take them to a grocery store drop-off. It lists six Walmart stores in Fort Smith and Greenwood. OneTrip cannot pick a store for you. Call Sebastian County Solid Waste District (Eccopartners) at 479-452-4101.",
+        "sources": [
+          "ar_swd_howto",
+          "ar_swd_faq"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "facility",
+          "facility": "ar_fort_smith_landfill",
+          "why": "The district says oil-based paint, stains, varnish and thinners go to the Fort Smith Landfill household hazardous waste site. Limit 5 gallons a day, residents only. Greenwood's own notice says it does not take paint. The Lavaca center is for Lavaca residents only.",
+          "sources": [
+            "ar_swd_howto",
+            "ar_greenwood_news"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "facility",
+          "facility": "ar_fort_smith_landfill",
+          "why": "The district says water-based (latex) paint goes to the Fort Smith Landfill. Limit 5 gallons a day, residents only. The pages checked do not say latex paint may go in the trash.",
+          "sources": [
+            "ar_swd_howto"
+          ]
+        },
+        "Not sure": {
+          "type": "facility",
+          "facility": "ar_fort_smith_landfill",
+          "why": "The district says oil-based paint, stains, varnish and thinners go to the Fort Smith Landfill household hazardous waste site. Limit 5 gallons a day, residents only. Greenwood's own notice says it does not take paint. The Lavaca center is for Lavaca residents only.",
+          "sources": [
+            "ar_swd_howto",
+            "ar_greenwood_news"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "DEQ says household hazardous waste centers take household batteries, but the district page lists only Davis Iron & Metal and Interstate Battery for batteries, with no set hours. Call 479-452-4101 to confirm where alkaline batteries go. Greenwood's notice says it does not take batteries. Call Sebastian County Solid Waste District (Eccopartners) at 479-452-4101.",
+          "sources": [
+            "ar_deq_hhw",
+            "ar_swd_howto",
+            "ar_greenwood_news"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "DEQ treats rechargeable batteries (such as nickel-cadmium) as universal waste that must be recycled. The district lists Davis Iron & Metal (479-783-8931) and Interstate Battery (479-648-9055) for batteries, without posted hours. Call first. Call Sebastian County Solid Waste District (Eccopartners) at 479-452-4101.",
+          "sources": [
+            "ar_deq_universal",
+            "ar_swd_howto"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "facility",
+          "facility": "ar_fort_smith_landfill",
+          "why": "The district lists car, truck, marine and motorcycle lead-acid batteries at the Fort Smith Landfill. Davis Iron & Metal and Interstate Battery also take batteries. Residents only.",
+          "sources": [
+            "ar_swd_howto"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. DEQ says household hazardous waste centers take household batteries, but the district page lists only Davis Iron & Metal and Interstate Battery for batteries, with no set hours. Call 479-452-4101 to confirm where alkaline batteries go. Greenwood's notice says it does not take batteries. DEQ treats rechargeable batteries (such as nickel-cadmium) as universal waste that must be recycled. The district lists Davis Iron & Metal (479-783-8931) and Interstate Battery (479-648-9055) for batteries, without posted hours. Call first. The district lists car, truck, marine and motorcycle lead-acid batteries at the Fort Smith Landfill. Davis Iron & Metal and Interstate Battery also take batteries. Residents only. Call Sebastian County Solid Waste District (Eccopartners) at 479-452-4101.",
+          "sources": [
+            "ar_deq_hhw",
+            "ar_swd_howto",
+            "ar_greenwood_news",
+            "ar_deq_universal"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "facility",
+        "facility": "ar_fort_smith_landfill",
+        "why": "The Fort Smith Landfill household hazardous waste site takes motor oil, oil filters and antifreeze. Walmart auto centers on Rogers Avenue and Zero Street take up to 5 quarts free. The district list also names Greenwood, but Greenwood's own notice says it does not take motor oil, so call before going there.",
+        "sources": [
+          "ar_swd_howto",
+          "ar_greenwood_news"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "facility",
+        "facility": "ar_fort_smith_landfill",
+        "why": "The Fort Smith Landfill takes household cleaners, pesticides and herbicides, thinners, strippers and some solvents. Items must be in original labeled containers. Residents only, no bulk containers.",
+        "sources": [
+          "ar_swd_howto",
+          "ar_deq_hhw"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "None of the official pages checked say where to take clothes or textiles. Call the Sebastian County Solid Waste District at 479-452-4101. Call Sebastian County Solid Waste District (Eccopartners) at 479-452-4101.",
+        "sources": [
+          "ar_swd_howto"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "facility",
+        "facility": "ar_fort_smith_landfill",
+        "why": "The district lists the Fort Smith Landfill for yard waste. The page does not say whether there is a fee, so call 479-784-2350 first.",
+        "sources": [
+          "ar_swd_howto"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "ar_swd_faq",
+          "ar_swd_howto",
+          "ar_swd_containers"
+        ],
+        "why": "OneTrip couldn't confirm Township 4's curbside pickup for paper and cardboard. Call Sebastian County Solid Waste District (Eccopartners) at 479-452-4101."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "facility",
+          "facility": "ar_fort_smith_landfill",
+          "why": "The district lists aerosol cans at the Fort Smith Landfill. The pages checked do not say whether empty cans may go in the trash or curbside bin.",
+          "sources": [
+            "ar_swd_howto"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "facility",
+          "facility": "ar_fort_smith_landfill",
+          "why": "The district lists aerosol cans with paint at the Fort Smith Landfill. Residents only.",
+          "sources": [
+            "ar_swd_howto"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "facility",
+          "facility": "ar_fort_smith_landfill",
+          "why": "The district lists aerosol cans at the Fort Smith Landfill household hazardous waste site. Residents only.",
+          "sources": [
+            "ar_swd_howto"
+          ]
+        },
+        "Not sure": {
+          "type": "facility",
+          "facility": "ar_fort_smith_landfill",
+          "why": "The district lists aerosol cans with paint at the Fort Smith Landfill. Residents only.",
+          "sources": [
+            "ar_swd_howto"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Township 4's policy for bottles and cans, so it won't guess. Call Sebastian County Solid Waste District (Eccopartners) at 479-452-4101.",
+        "sources": [
+          "ar_deq_rswmd"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Township 4's policy for fluorescent tubes, so it won't guess. Call Sebastian County Solid Waste District (Eccopartners) at 479-452-4101.",
+          "sources": [
+            "ar_deq_rswmd"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Township 4's policy for CFLs, so it won't guess. Call Sebastian County Solid Waste District (Eccopartners) at 479-452-4101.",
+          "sources": [
+            "ar_deq_rswmd"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Township 4's policy for LED and older-style bulbs, so it won't guess. Call Sebastian County Solid Waste District (Eccopartners) at 479-452-4101.",
+          "sources": [
+            "ar_deq_rswmd"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Sebastian County Solid Waste District (Eccopartners) at 479-452-4101.",
+          "sources": [
+            "ar_deq_rswmd"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Township 4's policy for car tires, so it won't guess. Call Sebastian County Solid Waste District (Eccopartners) at 479-452-4101.",
+        "sources": [
+          "ar_deq_rswmd"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Township 4's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Sebastian County Solid Waste District (Eccopartners) at 479-452-4101.",
+          "sources": [
+            "ar_deq_rswmd"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Township 4's policy for large appliances, so it won't guess. Call Sebastian County Solid Waste District (Eccopartners) at 479-452-4101.",
+          "sources": [
+            "ar_deq_rswmd"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Township 4's policy for scrap metal, so it won't guess. Call Sebastian County Solid Waste District (Eccopartners) at 479-452-4101.",
+          "sources": [
+            "ar_deq_rswmd"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Sebastian County Solid Waste District (Eccopartners) at 479-452-4101.",
+          "sources": [
+            "ar_deq_rswmd"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Township 4's policy for propane tanks, so it won't guess. Call Sebastian County Solid Waste District (Eccopartners) at 479-452-4101.",
+          "sources": [
+            "ar_deq_rswmd"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Township 4 sends these, so it won't guess. Never put one in the trash or recycling. Call Sebastian County Solid Waste District (Eccopartners) at 479-452-4101.",
+          "sources": [
+            "ar_swd_howto"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Sebastian County Solid Waste District (Eccopartners) at 479-452-4101.",
+          "sources": [
+            "ar_deq_rswmd"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "ar_swd_howto"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

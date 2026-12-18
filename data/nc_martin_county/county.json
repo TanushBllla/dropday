@@ -1,0 +1,301 @@
+{
+ "_about": "Martin County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Martin County",
+ "state": "NC",
+ "sources": {
+  "nc_martin_landfill": {
+   "title": "Martin County Landfill (department page)",
+   "url": "https://www.martincountync.gov/departments/landfill.php",
+   "date": "undated web page (site footer 2024)"
+  },
+  "nc_martin_trash": {
+   "title": "Martin County Trash Services",
+   "url": "https://www.martincountync.gov/services/trash_services.php",
+   "date": "undated web page (site footer 2024)"
+  },
+  "nc_deq_bans": {
+   "title": "North Carolina Landfill Disposal Bans, NC DEQ",
+   "url": "https://deq.nc.gov/conservation/recycling/banned-materials",
+   "date": "undated web page"
+  },
+  "nc_deq_elec": {
+   "title": "Recycling Opportunities for North Carolina Households (electronics), NC DEQ",
+   "url": "https://www.deq.nc.gov/about/divisions/environmental-assistance-and-customer-service/recycling-and-materials-management/recycle-right/special-recyclables/electronics/households",
+   "date": "undated web page"
+  },
+  "nc_deq_batt": {
+   "title": "Lithium-Ion Batteries, NC DEQ",
+   "url": "https://www.deq.nc.gov/batteries",
+   "date": "undated web page (lists the December 1, 2026 lithium-ion landfill ban)"
+  },
+  "nc_deq_lead": {
+   "title": "Lead Acid Batteries, NC DEQ Solid Waste Section",
+   "url": "https://www.deq.nc.gov/about/divisions/waste-management/solid-waste-section/special-wastes-and-alternative-handling/batteries",
+   "date": "undated web page"
+  },
+  "nc_deq_hhw": {
+   "title": "Household Hazardous Waste, NC DEQ",
+   "url": "https://www.deq.nc.gov/about/divisions/environmental-assistance-and-customer-service/recycling-and-materials-management/recycle-right/special-recyclables/household-hazardous-waste",
+   "date": "undated web page (map is FY 2024-25)"
+  },
+  "nc_deq_fluor": {
+   "title": "Fluorescent Lights and Mercury Thermostats, NC DEQ",
+   "url": "https://www.deq.nc.gov/about/divisions/environmental-assistance-and-customer-service/recycling-and-materials-management/recycle-right/special-recyclables/fluorescent-lights-and-mercury-thermostats",
+   "date": "undated web page"
+  },
+  "nc_deq_local": {
+   "title": "Local Solid Waste Programs, NC DEQ",
+   "url": "https://www.deq.nc.gov/recycling/lgcontacts",
+   "date": "undated web page"
+  },
+  "nc_deq_staff": {
+   "title": "DEACS Recycling Staff, NC DEQ",
+   "url": "https://www.deq.nc.gov/about/divisions/environmental-assistance-and-customer-service/recycling/deacs-recycling-staff",
+   "date": "undated web page"
+  }
+ },
+ "facilities": {
+  "martin_county_landfill": {
+   "name": "Martin County C&D Landfill (county drop-off)",
+   "address": "1445 Landfill Road, Williamston, NC 27892",
+   "where": "About 1.5 miles north of the McCaskey Road and West Main Street intersection, off McCaskey Road.",
+   "phone": "252-792-1240",
+   "sources": [
+    "nc_martin_landfill"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "08:00",
+      "16:30"
+     ]
+    ],
+    "Tue": [
+     [
+      "08:00",
+      "16:30"
+     ]
+    ],
+    "Wed": [
+     [
+      "08:00",
+      "16:30"
+     ]
+    ],
+    "Thu": [
+     [
+      "08:00",
+      "16:30"
+     ]
+    ],
+    "Fri": [
+     [
+      "08:00",
+      "16:30"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:00",
+      "12:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Closed on major holidays; the county page does not list the dates.",
+    "Open to all customers; no residency rule is posted."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "The county page says all customers (residential, business, institutional) are served."
+   ],
+   "prep": [
+    "Sort loads by material. Each accepted item has its own area and mixed loads must be separated.",
+    "Fee of $55 per ton for construction and demolition debris, leaf and limb or vegetative debris, and brown goods such as furniture.",
+    "No charge for appliances and metal, tires, or electronics.",
+    "Does not accept household garbage, paint, chemicals, batteries, paper or cardboard, clothes, propane tanks, Freon tanks, or motor oil and filters."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "facility",
+   "facility": "martin_county_landfill",
+   "why": "North Carolina bans computers and TVs from landfills. The county landfill lists televisions and electronics as accepted at no charge. No other county site is listed.",
+   "sources": [
+    "nc_martin_landfill",
+    "nc_deq_bans",
+    "nc_deq_elec"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county recycling program does not take grocery or sandwich bags. The county pages do not name a bag drop-off. Ask Green for Life at 252-792-0576.",
+   "sources": [
+    "nc_martin_trash"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages do not say where to take clothes. The county landfill says it does not accept clothes. Try a local charity.",
+   "sources": [
+    "nc_martin_landfill"
+   ]
+  },
+  "yard_waste": {
+   "route": "facility",
+   "facility": "martin_county_landfill",
+   "why": "State law bans yard trash from landfills. The county landfill accepts tree limbs and yard waste, with a $55 per ton fee.",
+   "sources": [
+    "nc_martin_landfill",
+    "nc_deq_bans"
+   ]
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county landfill does not accept paint, and the county pages list no paint drop-off or household hazardous waste program. Call Martin County Landfill at 252-792-1240 before you go.",
+   "sources": [
+    "nc_martin_landfill",
+    "nc_deq_hhw"
+   ]
+  },
+  "paint_latex": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county landfill does not accept paint. Only empty paint cans are accepted. The county and state pages checked do not say if dried latex paint may go in the trash. Call 252-792-1240.",
+   "sources": [
+    "nc_martin_landfill"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county landfill does not accept batteries, and the pages checked do not give a rule for alkaline batteries. Call 252-792-1240 or the state recycling office.",
+   "sources": [
+    "nc_martin_landfill",
+    "nc_deq_batt"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "verify",
+   "facility": null,
+   "why": "North Carolina bans lithium-ion batteries from landfills as of December 1, 2026. Never put rechargeable batteries in trash or recycling carts. The state says to bring them to a store drop-off (find one with The Battery Network locator map, linked from the NC DEQ batteries page) or ask Martin County about a battery drop-off. The county landfill does not accept batteries.",
+   "sources": [
+    "nc_deq_batt",
+    "nc_deq_bans",
+    "nc_martin_landfill"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "verify",
+   "facility": null,
+   "why": "State law bans lead-acid batteries from landfills. Retailers must take your old battery when you buy a new one. The county landfill does not accept batteries.",
+   "sources": [
+    "nc_deq_lead",
+    "nc_deq_bans",
+    "nc_martin_landfill"
+   ]
+  },
+  "motor_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "State law bans used oil and oil filters from landfills. The county landfill does not accept motor oil or filters, and no county oil drop-off is listed. Call 252-792-1240.",
+   "sources": [
+    "nc_deq_bans",
+    "nc_martin_landfill"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county landfill does not accept chemicals. No Martin County household hazardous waste program was found on the county pages. Call 252-792-1240 or the state recycling staff.",
+   "sources": [
+    "nc_martin_landfill",
+    "nc_deq_hhw"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "County recycling says no aerosol cans, because they are pressurized. The pages do not say where empty cans go. Call Green for Life at 252-792-0576.",
+   "sources": [
+    "nc_martin_trash"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county landfill does not accept paint or chemicals, and no household hazardous waste drop-off is listed. Do not put it in the recycling bin. Call 252-792-1240.",
+   "sources": [
+    "nc_martin_landfill",
+    "nc_martin_trash"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "No pressurized cans go in county recycling, and the landfill does not take chemicals. No drop-off is listed. Call 252-792-1240.",
+   "sources": [
+    "nc_martin_trash",
+    "nc_martin_landfill"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "home",
+   "facility": null,
+   "why": "Curbside recycling takes flattened cardboard boxes, paperboard, newspaper, magazines, catalogs, junk mail and phone books. No wet, food-soiled or waxed paper, and no pizza boxes. Pickup is the same day as trash.",
+   "sources": [
+    "nc_martin_trash"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "No household hazardous waste program found",
+   "detail": "The county pages checked list no household hazardous waste, paint, battery or oil drop-off. The state HHW map is an interactive map that could not be read here.",
+   "source": "nc_deq_hhw"
+  },
+  {
+   "topic": "Single drop-off site",
+   "detail": "The only county drop-off found is the landfill. There are no convenience centers listed; the county uses curbside cart pickup by Green for Life.",
+   "source": "nc_martin_trash"
+  },
+  {
+   "topic": "Fees",
+   "detail": "The landfill charges $55 per ton for yard waste, construction debris and furniture.",
+   "source": "nc_martin_landfill"
+  },
+  {
+   "topic": "Holiday closures",
+   "detail": "The landfill closes on major holidays, but the dates are not listed.",
+   "source": "nc_martin_landfill"
+  },
+  {
+   "topic": "Lithium-ion ban",
+   "detail": "The landfill ban on lithium-ion batteries took effect December 1, 2026.",
+   "source": "nc_deq_bans"
+  },
+  {
+   "topic": "Mercury bulbs",
+   "detail": "State law bans fluorescent lights and mercury thermostats from construction and demolition landfills. Households are strongly encouraged to recycle them.",
+   "source": "nc_deq_fluor"
+  }
+ ],
+ "contact": {
+  "name": "NC DEQ Recycling and Materials Management (Recycling Program Analyst, general assistance)",
+  "phone": "919-707-8142",
+  "url": "https://www.deq.nc.gov/about/divisions/environmental-assistance-and-customer-service/recycling/deacs-recycling-staff"
+ },
+ "directory": {
+  "title": "Local Solid Waste Programs (find your town or county)",
+  "url": "https://www.deq.nc.gov/recycling/lgcontacts",
+  "agency": "NC DEQ Division of Environmental Assistance and Customer Service"
+ },
+ "unverified": "Martin County's own pages list no household hazardous waste, paint, oil, battery or textile drop-off. The NC DEQ HHW map (FY 2024-25) is interactive and could not be read here, so Martin County HHW status is unconfirmed. Dried latex paint and alkaline battery trash rules were not found on the pages checked. Holiday closure dates and 2027 events are not posted. The county landfill page carries a 2024 footer; no newer county page was found (web search was unavailable).",
+ "layer_only": true
+}

@@ -1,0 +1,435 @@
+{
+  "region": "Jackson township, Blackford County, IN",
+  "town": {
+    "name": "Jackson township",
+    "county": "Blackford County, IN",
+    "geoid": "1800936774",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.blackfordcounty.com/200/Solid-Waste-District, call Blackford County Solid Waste District (Auditor's office) at 765-348-1620.",
+  "sources": {
+    "in_blackford_container": {
+      "title": "Blackford Container Collector (Blackford County)",
+      "url": "https://www.blackfordcounty.com/195/Blackford-Container-Collector",
+      "last_checked": "2026-12-15"
+    },
+    "in_blackford_swd": {
+      "title": "Solid Waste District (Blackford County)",
+      "url": "https://www.blackfordcounty.com/200/Solid-Waste-District",
+      "last_checked": "2026-12-15"
+    },
+    "in_idem_ecycle": {
+      "title": "Electronic Waste (IDEM Recycle Indiana)",
+      "url": "https://www.in.gov/idem/recycle/electronic-waste/",
+      "last_checked": "2026-12-15"
+    },
+    "in_idem_ecycle_how": {
+      "title": "How Do I Get Rid of Electronic Waste (IDEM)",
+      "url": "https://www.in.gov/idem/recycle/electronic-waste/how-do-i-get-rid-of-electronic-waste/",
+      "last_checked": "2026-12-15"
+    },
+    "in_idem_hhw": {
+      "title": "Household Hazardous Wastes (IDEM)",
+      "url": "https://www.in.gov/idem/health/household-hazardous-wastes",
+      "last_checked": "2026-12-15"
+    },
+    "in_idem_oil": {
+      "title": "Motor Oil, Oil Filters, and Antifreeze (IDEM)",
+      "url": "https://www.in.gov/idem/health/household-hazardous-wastes/motor-oil-oil-filters-and-antifreeze",
+      "last_checked": "2026-12-15"
+    },
+    "in_idem_recyclable": {
+      "title": "What Is Recyclable (IDEM Recycle Indiana)",
+      "url": "https://www.in.gov/idem/recycle/what-is-recyclable/",
+      "last_checked": "2026-12-15"
+    },
+    "in_idem_where": {
+      "title": "Where to Recycle (IDEM Recycle Indiana)",
+      "url": "https://www.in.gov/idem/recycle/where-to-recycle/",
+      "last_checked": "2026-12-15"
+    },
+    "in_idem_swmd": {
+      "title": "Solid Waste Management Districts (IDEM)",
+      "url": "https://www.in.gov/idem/recycle/solid-waste-management-districts",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No open dates",
+      "detail": "The county container site is closed December through March and has posted no 2027 dates, so no item can be routed there yet.",
+      "source": "in_blackford_container"
+    },
+    {
+      "topic": "Household hazardous waste day",
+      "detail": "The Solid Waste District holds a household hazardous waste day every odd-numbered year. 2027 is the next one and no date is posted yet. Call 765-348-1620.",
+      "source": "in_blackford_swd"
+    },
+    {
+      "topic": "Private recycler listed by the county",
+      "detail": "The county page lists Recycling Resource on South SR 3, Hartford City (765-499-1506), East Central Recycling in Muncie (765-282-1900) and the Jay County Landfill in Portland (260-726-2871) as nearby options. No hours or accepted items are posted, so they are not listed as facilities.",
+      "source": "in_blackford_container"
+    },
+    {
+      "topic": "State e-waste law",
+      "detail": "Indiana households may not throw out TVs, monitors, computers, laptops, tablets, printers and other listed electronics.",
+      "source": "in_idem_ecycle"
+    },
+    {
+      "topic": "No statewide paint program",
+      "detail": "The IDEM pages checked do not describe a statewide paint stewardship program, so none is listed.",
+      "source": "in_idem_hhw"
+    },
+    {
+      "topic": "Indiana HHW directory blocked",
+      "detail": "indianahhw.org returned 403 to a plain request, so it was not used.",
+      "source": "in_idem_swmd"
+    },
+    {
+      "topic": "IDEM e-waste collector list link broken",
+      "detail": "The IDEM link to the List of Indiana E-Cycle Registered Collectors by County returned a page-not-found error on 2026-12-16, so no registered Blackford County e-waste collector could be confirmed.",
+      "source": "in_idem_ecycle_how"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Blackford County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "in_blackford_container"
+    }
+  ],
+  "facilities": {},
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "Indiana law bans TVs, computers, monitors, printers and similar devices from household trash. The Blackford container site takes TVs and computers for $20 each, cash only, but it is open only on one Saturday a month from April to November and has no 2027 dates posted yet, so call 765-348-0306 before you go. IDEM also names manufacturer take-back programs (Best Buy, Dell, HP, Apple and others); its county list of E-Cycle collectors was not reachable when checked. Call Blackford County Solid Waste District (Auditor's office) at 765-348-1620.",
+        "sources": [
+          "in_idem_ecycle",
+          "in_idem_ecycle_how",
+          "in_blackford_container"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "Indiana law bans TVs, computers, monitors, printers and similar devices from household trash. The Blackford container site takes TVs and computers for $20 each, cash only, but it is open only on one Saturday a month from April to November and has no 2027 dates posted yet, so call 765-348-0306 before you go. IDEM also names manufacturer take-back programs (Best Buy, Dell, HP, Apple and others); its county list of E-Cycle collectors was not reachable when checked. Call Blackford County Solid Waste District (Auditor's office) at 765-348-1620.",
+        "sources": [
+          "in_idem_ecycle",
+          "in_idem_ecycle_how",
+          "in_blackford_container"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The county container site lists only plastic category 1 and 2 bottles and jugs as recyclables, not bags or film. No county or state page says where to drop off plastic bags. Call Blackford County Solid Waste District (Auditor's office) at 765-348-1620.",
+        "sources": [
+          "in_blackford_container"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "The county container site does not accept paint. The Solid Waste District holds a household hazardous waste day only in odd-numbered years, and no 2027 date is posted yet. Call 765-348-1620 to ask about it. Call Blackford County Solid Waste District (Auditor's office) at 765-348-1620.",
+          "sources": [
+            "in_blackford_container",
+            "in_blackford_swd",
+            "in_idem_hhw"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "home",
+          "why": "No trip needed: IDEM says paint can go in the regular trash only when it is completely dry. Let it dry out in the can, or mix in cat litter to speed it up. Good usable paint should be used up or given away.",
+          "sources": [
+            "in_idem_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. The county container site does not accept paint. The Solid Waste District holds a household hazardous waste day only in odd-numbered years, and no 2027 date is posted yet. Call 765-348-1620 to ask about it. No trip needed: IDEM says paint can go in the regular trash only when it is completely dry. Let it dry out in the can, or mix in cat litter to speed it up. Good usable paint should be used up or given away. Call Blackford County Solid Waste District (Auditor's office) at 765-348-1620.",
+          "sources": [
+            "in_blackford_container",
+            "in_blackford_swd",
+            "in_idem_hhw"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "Neither the county nor IDEM pages say how to dispose of alkaline batteries. Call the Solid Waste District at 765-348-1620. Call Blackford County Solid Waste District (Auditor's office) at 765-348-1620.",
+          "sources": [
+            "in_blackford_swd",
+            "in_idem_hhw"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "IDEM lists rechargeable batteries (Ni-Cd, Ni-MH, lithium-ion) as recyclable, but neither the county nor IDEM names a Blackford County drop-off. Call2Recycle runs a retail drop-off locator that OneTrip cannot pick a store from. Call Blackford County Solid Waste District (Auditor's office) at 765-348-1620.",
+          "sources": [
+            "in_idem_recyclable",
+            "in_idem_ecycle_how"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "IDEM says Indiana dealers must take your old car battery when you buy a new one, and lead-acid batteries may not go in a landfill. Ask the seller to take it. Call Blackford County Solid Waste District (Auditor's office) at 765-348-1620.",
+          "sources": [
+            "in_idem_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. Neither the county nor IDEM pages say how to dispose of alkaline batteries. Call the Solid Waste District at 765-348-1620. IDEM lists rechargeable batteries (Ni-Cd, Ni-MH, lithium-ion) as recyclable, but neither the county nor IDEM names a Blackford County drop-off. Call2Recycle runs a retail drop-off locator that OneTrip cannot pick a store from. IDEM says Indiana dealers must take your old car battery when you buy a new one, and lead-acid batteries may not go in a landfill. Ask the seller to take it. Call Blackford County Solid Waste District (Auditor's office) at 765-348-1620.",
+          "sources": [
+            "in_blackford_swd",
+            "in_idem_hhw",
+            "in_idem_recyclable",
+            "in_idem_ecycle_how"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "IDEM says many oil change shops and auto parts stores take used motor oil, and household hazardous waste programs do too. The county container site does not list oil, and no 2027 hazardous waste day is posted. Keep oil in a sealed container and do not mix it. Call Blackford County Solid Waste District (Auditor's office) at 765-348-1620.",
+        "sources": [
+          "in_idem_oil",
+          "in_blackford_container",
+          "in_blackford_swd"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "The county container site does not take hazardous materials, flammables, or yard and farm chemicals. The Solid Waste District holds a household hazardous waste day every odd-numbered year, so the next is in 2027 and no date is posted yet. Call 765-348-1620. Call Blackford County Solid Waste District (Auditor's office) at 765-348-1620.",
+        "sources": [
+          "in_blackford_container",
+          "in_blackford_swd",
+          "in_idem_hhw"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "IDEM says used clothing in good condition can be donated through charities. The county pages do not list a textile drop-off. Call Blackford County Solid Waste District (Auditor's office) at 765-348-1620.",
+        "sources": [
+          "in_idem_recyclable"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "IDEM says leaves are banned from Indiana landfills and should be composted. The county container site does not accept yard waste. Ask the county about local yard waste options. Call Blackford County Solid Waste District (Auditor's office) at 765-348-1620.",
+        "sources": [
+          "in_idem_recyclable",
+          "in_blackford_container"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "in_blackford_container",
+          "in_idem_recyclable"
+        ],
+        "why": "OneTrip couldn't confirm Jackson township's curbside pickup for paper and cardboard. Call Blackford County Solid Waste District (Auditor's office) at 765-348-1620."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "IDEM lists steel food, beverage and aerosol cans as recyclable metal, and the county container site takes all metal. The site is closed until April, so call before you go. Call Blackford County Solid Waste District (Auditor's office) at 765-348-1620.",
+          "sources": [
+            "in_idem_recyclable",
+            "in_blackford_container"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "Spray paint that is not empty is hazardous waste. The county container site does not take paint or flammables. Ask about the odd-year household hazardous waste day (next in 2027, no date posted) at 765-348-1620. Call Blackford County Solid Waste District (Auditor's office) at 765-348-1620.",
+          "sources": [
+            "in_blackford_container",
+            "in_blackford_swd"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "Aerosol cans that are not empty count as household hazardous waste. The county container site does not take hazardous materials. Ask about the odd-year household hazardous waste day (next in 2027, no date posted) at 765-348-1620. Call Blackford County Solid Waste District (Auditor's office) at 765-348-1620.",
+          "sources": [
+            "in_blackford_container",
+            "in_blackford_swd",
+            "in_idem_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. Spray paint that is not empty is hazardous waste. The county container site does not take paint or flammables. Ask about the odd-year household hazardous waste day (next in 2027, no date posted) at 765-348-1620. Aerosol cans that are not empty count as household hazardous waste. The county container site does not take hazardous materials. Ask about the odd-year household hazardous waste day (next in 2027, no date posted) at 765-348-1620. Call Blackford County Solid Waste District (Auditor's office) at 765-348-1620.",
+          "sources": [
+            "in_blackford_container",
+            "in_blackford_swd",
+            "in_idem_hhw"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Jackson township's policy for bottles and cans, so it won't guess. Call Blackford County Solid Waste District (Auditor's office) at 765-348-1620.",
+        "sources": [
+          "in_idem_where"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Jackson township's policy for fluorescent tubes, so it won't guess. Call Blackford County Solid Waste District (Auditor's office) at 765-348-1620.",
+          "sources": [
+            "in_idem_where"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Jackson township's policy for CFLs, so it won't guess. Call Blackford County Solid Waste District (Auditor's office) at 765-348-1620.",
+          "sources": [
+            "in_idem_where"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Jackson township's policy for LED and older-style bulbs, so it won't guess. Call Blackford County Solid Waste District (Auditor's office) at 765-348-1620.",
+          "sources": [
+            "in_idem_where"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Blackford County Solid Waste District (Auditor's office) at 765-348-1620.",
+          "sources": [
+            "in_idem_where"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Jackson township's policy for car tires, so it won't guess. Call Blackford County Solid Waste District (Auditor's office) at 765-348-1620.",
+        "sources": [
+          "in_idem_where"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Jackson township's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Blackford County Solid Waste District (Auditor's office) at 765-348-1620.",
+          "sources": [
+            "in_idem_where"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Jackson township's policy for large appliances, so it won't guess. Call Blackford County Solid Waste District (Auditor's office) at 765-348-1620.",
+          "sources": [
+            "in_idem_where"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Jackson township's policy for scrap metal, so it won't guess. Call Blackford County Solid Waste District (Auditor's office) at 765-348-1620.",
+          "sources": [
+            "in_idem_where"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Blackford County Solid Waste District (Auditor's office) at 765-348-1620.",
+          "sources": [
+            "in_idem_where"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Jackson township's policy for propane tanks, so it won't guess. Call Blackford County Solid Waste District (Auditor's office) at 765-348-1620.",
+          "sources": [
+            "in_idem_where"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Jackson township sends these, so it won't guess. Never put one in the trash or recycling. Call Blackford County Solid Waste District (Auditor's office) at 765-348-1620.",
+          "sources": [
+            "in_blackford_container"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Blackford County Solid Waste District (Auditor's office) at 765-348-1620.",
+          "sources": [
+            "in_idem_where"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "in_blackford_container"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

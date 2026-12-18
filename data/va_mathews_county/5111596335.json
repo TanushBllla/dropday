@@ -1,0 +1,486 @@
+{
+  "region": "Westville district, Mathews County, VA",
+  "town": {
+    "name": "Westville district",
+    "county": "Mathews County, VA",
+    "geoid": "5111596335",
+    "area": true
+  },
+  "fallback_contact": "Check https://vppsa.org/mathews-county-services/, call VPPSA Mathews field office / site at 804-725-2654.",
+  "sources": {
+    "va_mathews_trash": {
+      "title": "Mathews County: Trash Disposal (VPPSA transfer station and convenience center)",
+      "url": "https://www.mathewscountyva.gov/333/Trash-Disposal",
+      "last_checked": "2026-12-15"
+    },
+    "va_mathews_hours": {
+      "title": "Mathews County: Hours of Operation / Holidays",
+      "url": "https://www.mathewscountyva.gov/344/Hours-of-Operation-Holidays",
+      "last_checked": "2026-12-15"
+    },
+    "va_mathews_recycling": {
+      "title": "Mathews County: Recycling (drop-off materials)",
+      "url": "https://www.mathewscountyva.gov/339/Recycling",
+      "last_checked": "2026-12-15"
+    },
+    "va_mathews_users": {
+      "title": "Mathews County: Approved Users",
+      "url": "https://www.mathewscountyva.gov/343/Approved-Users",
+      "last_checked": "2026-12-15"
+    },
+    "va_mathews_acceptable": {
+      "title": "Mathews County: Acceptable / Unacceptable Waste",
+      "url": "https://www.mathewscountyva.gov/337/Acceptable-Unacceptable-Waste",
+      "last_checked": "2026-12-15"
+    },
+    "va_vppsa_mathews": {
+      "title": "VPPSA: Mathews County Services",
+      "url": "https://vppsa.org/mathews-county-services/",
+      "last_checked": "2026-12-15"
+    },
+    "va_vppsa_events": {
+      "title": "VPPSA: Upcoming Events (household chemical and computer recycling)",
+      "url": "https://vppsa.org/upcoming-events/",
+      "last_checked": "2026-12-15"
+    },
+    "va_vppsa_midpen_2026": {
+      "title": "VPPSA: Middle Peninsula Household Chemical Collections and Computer Recycling brochure, 2026",
+      "url": "https://vppsa.org/wp-content/uploads/2025/12/MidPen-HHC-COMP-BROCHURE-2026.pdf",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No 2027 events posted",
+      "detail": "VPPSA's 2026 Middle Peninsula brochure lists only King and Queen (Apr 18) and Essex (Aug 15) events. No Mathews event is listed and no 2027 dates are posted. Events are open to residents of all VPPSA communities, and proof of residency may be required.",
+      "source": "va_vppsa_midpen_2026"
+    },
+    {
+      "topic": "Holiday dates not listed",
+      "detail": "The county names closed holidays but not the dates, so closures are not fully checked.",
+      "source": "va_mathews_hours"
+    },
+    {
+      "topic": "State pages blocked",
+      "detail": "The Virginia DEQ website returned 403 and could not be read, so state law on electronics, mercury, paint and batteries was not checked. Those items rely on county and VPPSA pages only.",
+      "source": "va_vppsa_mathews"
+    },
+    {
+      "topic": "Limits",
+      "detail": "Tires: 12 a year per resident. Loads over a full pickup truck are not accepted. Bulky items like couches and mattresses go to the transfer station, not the convenience center. Both are at the same address.",
+      "source": "va_mathews_acceptable"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Mathews County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "va_mathews_trash"
+    }
+  ],
+  "facilities": {
+    "va_mathews_transfer": {
+      "name": "Mathews Transfer Station and Convenience Center (run by VPPSA)",
+      "address": "16284 John Clayton Memorial Highway (Route 14), Mathews, VA 23109",
+      "where": "Route 14, Mathews County. Drive-through convenience center with an attendant on site whenever it is open.",
+      "regular_hours": {
+        "Mon": [
+          [
+            "07:00",
+            "19:00"
+          ]
+        ],
+        "Tue": [
+          [
+            "09:00",
+            "19:00"
+          ]
+        ],
+        "Thu": [
+          [
+            "09:00",
+            "19:00"
+          ]
+        ],
+        "Fri": [
+          [
+            "07:00",
+            "19:00"
+          ]
+        ],
+        "Sat": [
+          [
+            "09:00",
+            "19:00"
+          ]
+        ],
+        "Sun": [
+          [
+            "09:00",
+            "19:00"
+          ]
+        ]
+      },
+      "phone": "804-725-2654",
+      "sources": [
+        "va_mathews_trash",
+        "va_mathews_hours",
+        "va_mathews_recycling",
+        "va_vppsa_mathews"
+      ],
+      "schedule_notes": [
+        "Closed Wednesdays. Hours may change for bad weather.",
+        "The county lists these holidays as closed: New Year's Day, Independence Day, Thanksgiving Day, Christmas Day. Christmas Eve (Dec 24) is a half day, 9 am to 1 pm.",
+        "The county gives holiday names but not future dates."
+      ],
+      "closures": [
+        "2026-12-25",
+        "2027-01-01"
+      ],
+      "closures_checked": false,
+      "eligibility_known": true,
+      "eligibility": [
+        "Residents, small businesses and property owners of Mathews County may use it.",
+        "Waste from outside Mathews County and commercial waste collectors are not allowed. The attendant checks eligibility."
+      ],
+      "prep": [
+        "Pull up next to the compactor. Do not back up at the convenience center.",
+        "Oil and antifreeze: 5 gallons or less per container, residents only, nothing mixed in.",
+        "Brush must be 4 feet long or shorter. Hazardous waste is not accepted.",
+        "Tires: limit of 12 a year per resident."
+      ]
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "The county's drop-off site does not list computers or TVs. VPPSA's household chemical and computer events take desktops, laptops, monitors and cell phones, but its 2026 brochure says it will not accept televisions. No 2027 event date is posted yet. Call VPPSA at 804-758-1900 or check vppsa.org/upcoming-events. Ask where to take a TV. Call VPPSA Mathews field office / site at 804-725-2654.",
+        "sources": [
+          "va_vppsa_events",
+          "va_vppsa_midpen_2026",
+          "va_mathews_recycling"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "The county's drop-off site does not list computers or TVs. VPPSA's household chemical and computer events take desktops, laptops, monitors and cell phones, but its 2026 brochure says it will not accept televisions. No 2027 event date is posted yet. Call VPPSA at 804-758-1900 or check vppsa.org/upcoming-events. Ask where to take a TV. Call VPPSA Mathews field office / site at 804-725-2654.",
+        "sources": [
+          "va_vppsa_events",
+          "va_vppsa_midpen_2026",
+          "va_mathews_recycling"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The county and VPPSA pages do not say whether plastic bags are accepted. Call the site at 804-725-2654 before you go. Call VPPSA Mathews field office / site at 804-725-2654.",
+        "sources": [
+          "va_vppsa_mathews"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "Oil-based paint is not taken at the convenience center. VPPSA takes it at its household chemical events, but no 2027 date is posted yet. Check vppsa.org/upcoming-events. Call VPPSA Mathews field office / site at 804-725-2654.",
+          "sources": [
+            "va_vppsa_midpen_2026",
+            "va_vppsa_events"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "Latex paint is not taken at the convenience center. VPPSA takes it at its household chemical events, but no 2027 date is posted yet. Check vppsa.org/upcoming-events. Call VPPSA Mathews field office / site at 804-725-2654.",
+          "sources": [
+            "va_vppsa_midpen_2026",
+            "va_vppsa_events"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. Oil-based paint is not taken at the convenience center. VPPSA takes it at its household chemical events, but no 2027 date is posted yet. Check vppsa.org/upcoming-events. Latex paint is not taken at the convenience center. VPPSA takes it at its household chemical events, but no 2027 date is posted yet. Check vppsa.org/upcoming-events. Call VPPSA Mathews field office / site at 804-725-2654.",
+          "sources": [
+            "va_vppsa_midpen_2026",
+            "va_vppsa_events"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "home",
+          "why": "No trip needed: VPPSA says to put alkaline batteries in your regular trash.",
+          "sources": [
+            "va_vppsa_midpen_2026"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "facility",
+          "facility": "va_mathews_transfer",
+          "why": "The site accepts rechargeable batteries (nickel cadmium, nickel metal hydride and lithium ion). Give them to the attendant.",
+          "sources": [
+            "va_mathews_recycling",
+            "va_vppsa_mathews"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "facility",
+          "facility": "va_mathews_transfer",
+          "why": "The site accepts lead acid batteries. Car batteries go on the wooden pallets at the site.",
+          "sources": [
+            "va_mathews_recycling",
+            "va_vppsa_mathews"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. No trip needed: VPPSA says to put alkaline batteries in your regular trash. The site accepts rechargeable batteries (nickel cadmium, nickel metal hydride and lithium ion). Give them to the attendant. The site accepts lead acid batteries. Car batteries go on the wooden pallets at the site. Call VPPSA Mathews field office / site at 804-725-2654.",
+          "sources": [
+            "va_vppsa_midpen_2026",
+            "va_mathews_recycling",
+            "va_vppsa_mathews"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "facility",
+        "facility": "va_mathews_transfer",
+        "why": "The site accepts used motor oil and antifreeze from residents in containers of 5 gallons or less. Do not mix them with anything else. Leave them with the attendant. VPPSA's chemical events do not take oil and antifreeze.",
+        "sources": [
+          "va_mathews_recycling",
+          "va_vppsa_mathews"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "Hazardous waste is not accepted at the convenience center. VPPSA runs free household chemical events for residents, but no 2027 date is posted yet. Check vppsa.org/upcoming-events. Call VPPSA Mathews field office / site at 804-725-2654.",
+        "sources": [
+          "va_mathews_acceptable",
+          "va_vppsa_midpen_2026",
+          "va_vppsa_events"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The county and VPPSA pages do not list clothing or textiles. Call 804-725-2654 to ask. Call VPPSA Mathews field office / site at 804-725-2654.",
+        "sources": [
+          "va_mathews_recycling",
+          "va_vppsa_mathews"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "facility",
+        "facility": "va_mathews_transfer",
+        "why": "VPPSA says brush may go in the trash compactors at the site if it is 4 feet long or shorter. The county does not take land-clearing debris or large stumps.",
+        "sources": [
+          "va_vppsa_mathews",
+          "va_mathews_acceptable"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "va_mathews_recycling",
+          "va_vppsa_mathews"
+        ],
+        "why": "OneTrip couldn't confirm Westville district's curbside pickup for paper and cardboard. Call VPPSA Mathews field office / site at 804-725-2654."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The county pages do not say how to dispose of empty aerosol cans. Call 804-725-2654 to ask. Call VPPSA Mathews field office / site at 804-725-2654.",
+          "sources": [
+            "va_mathews_recycling"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "Hazardous waste is not accepted at the convenience center. The VPPSA event list does not name spray paint, so ask VPPSA at 804-758-1900 before you bring it. Call VPPSA Mathews field office / site at 804-725-2654.",
+          "sources": [
+            "va_mathews_acceptable",
+            "va_vppsa_midpen_2026"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "Hazardous waste is not accepted at the convenience center. The VPPSA event list does not name aerosol cans, so ask VPPSA at 804-758-1900 before you bring them. Call VPPSA Mathews field office / site at 804-725-2654.",
+          "sources": [
+            "va_mathews_acceptable",
+            "va_vppsa_midpen_2026"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. Hazardous waste is not accepted at the convenience center. The VPPSA event list does not name spray paint, so ask VPPSA at 804-758-1900 before you bring it. Hazardous waste is not accepted at the convenience center. The VPPSA event list does not name aerosol cans, so ask VPPSA at 804-758-1900 before you bring them. Call VPPSA Mathews field office / site at 804-725-2654.",
+          "sources": [
+            "va_mathews_acceptable",
+            "va_vppsa_midpen_2026"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Westville district's policy for bottles and cans, so it won't guess. Call VPPSA Mathews field office / site at 804-725-2654.",
+        "sources": [
+          "va_vppsa_mathews"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Westville district's policy for fluorescent tubes, so it won't guess. Call VPPSA Mathews field office / site at 804-725-2654.",
+          "sources": [
+            "va_vppsa_mathews"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Westville district's policy for CFLs, so it won't guess. Call VPPSA Mathews field office / site at 804-725-2654.",
+          "sources": [
+            "va_vppsa_mathews"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Westville district's policy for LED and older-style bulbs, so it won't guess. Call VPPSA Mathews field office / site at 804-725-2654.",
+          "sources": [
+            "va_vppsa_mathews"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call VPPSA Mathews field office / site at 804-725-2654.",
+          "sources": [
+            "va_vppsa_mathews"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Westville district's policy for car tires, so it won't guess. Call VPPSA Mathews field office / site at 804-725-2654.",
+        "sources": [
+          "va_vppsa_mathews"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Westville district's policy for fridges, freezers and other cooling appliances, so it won't guess. Call VPPSA Mathews field office / site at 804-725-2654.",
+          "sources": [
+            "va_vppsa_mathews"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Westville district's policy for large appliances, so it won't guess. Call VPPSA Mathews field office / site at 804-725-2654.",
+          "sources": [
+            "va_vppsa_mathews"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Westville district's policy for scrap metal, so it won't guess. Call VPPSA Mathews field office / site at 804-725-2654.",
+          "sources": [
+            "va_vppsa_mathews"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call VPPSA Mathews field office / site at 804-725-2654.",
+          "sources": [
+            "va_vppsa_mathews"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Westville district's policy for propane tanks, so it won't guess. Call VPPSA Mathews field office / site at 804-725-2654.",
+          "sources": [
+            "va_vppsa_mathews"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Westville district sends these, so it won't guess. Never put one in the trash or recycling. Call VPPSA Mathews field office / site at 804-725-2654.",
+          "sources": [
+            "va_mathews_trash"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call VPPSA Mathews field office / site at 804-725-2654.",
+          "sources": [
+            "va_vppsa_mathews"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "va_mathews_trash"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

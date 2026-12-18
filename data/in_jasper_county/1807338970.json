@@ -1,0 +1,404 @@
+{
+  "region": "Jordan township, Jasper County, IN",
+  "town": {
+    "name": "Jordan township",
+    "county": "Jasper County, IN",
+    "geoid": "1807338970",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.nwiswd.org/, call Northwest Indiana Solid Waste District at 800-856-0980.",
+  "sources": {
+    "in_idem_swmd": {
+      "title": "IDEM: Solid Waste Management Districts",
+      "url": "https://www.in.gov/idem/recycle/solid-waste-management-districts/",
+      "last_checked": "2026-12-15"
+    },
+    "in_idem_hhw": {
+      "title": "IDEM: Household Hazardous Wastes",
+      "url": "https://www.in.gov/idem/health/household-hazardous-wastes/",
+      "last_checked": "2026-12-15"
+    },
+    "in_idem_ecycle": {
+      "title": "IDEM: Indiana E-Cycle",
+      "url": "https://www.in.gov/idem/recycle/indiana-e-cycle/",
+      "last_checked": "2026-12-15"
+    },
+    "in_idem_collectors": {
+      "title": "IDEM: Indiana Registered E-Cycle Collectors by County",
+      "url": "https://www.in.gov/dA/1de523f66c/ewaste_collectors_list.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "in_idem_where": {
+      "title": "IDEM: Where to Recycle",
+      "url": "https://www.in.gov/idem/recycle/where-to-recycle/",
+      "last_checked": "2026-12-15"
+    },
+    "in_nwiswd_jasper": {
+      "title": "NWISWD: Jasper County",
+      "url": "https://www.nwiswd.org/in-your-county/jasper-county/",
+      "last_checked": "2026-12-15"
+    },
+    "in_nwiswd_events": {
+      "title": "NWISWD: Collection Events (2026 schedule)",
+      "url": "https://www.nwiswd.org/collection-events/",
+      "last_checked": "2026-12-15"
+    },
+    "in_aiswmd_find": {
+      "title": "AISWMD: Find Your District",
+      "url": "https://www.aiswmd.org/Find-Your-District",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No 2027 event dates",
+      "detail": "The district holds one household hazardous waste event per county per year, 8am to noon. The 2026 Jasper event (September 26, Jasper County Highway Garage, 2676 W Clark St, Rensselaer) is over. Any Jasper County resident may attend an event in any of the six district counties. No 2027 dates are posted.",
+      "source": "in_nwiswd_events"
+    },
+    {
+      "topic": "No tires at events",
+      "detail": "Tires are not accepted at the collection events. Return them to a tire dealer.",
+      "source": "in_nwiswd_events"
+    },
+    {
+      "topic": "Electronics banned from trash",
+      "detail": "Indiana law bans TVs, monitors, computers, tablets, printers and similar devices from landfill trash.",
+      "source": "in_idem_ecycle"
+    },
+    {
+      "topic": "Undated district page",
+      "detail": "The district's Jasper County page is undated and its footer says 2011. Confirm hours by phone.",
+      "source": "in_nwiswd_jasper"
+    },
+    {
+      "topic": "District office",
+      "detail": "The district office is in Monticello (1017 O'Conner Blvd), not Rensselaer. The Rensselaer recycling center is the county's drop-off.",
+      "source": "in_nwiswd_jasper"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Jasper County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "in_idem_swmd"
+    }
+  ],
+  "facilities": {},
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "Indiana law bans computers, laptops, tablets, TVs, monitors, printers and similar items from landfill trash. The state's June 2026 list shows the district recycling center at 820 E Walnut St, Rensselaer, as a registered collector. The list says to call the site for what it takes. Call 800-856-0980 before you go. The district's yearly collection event also takes electronics, but no 2027 date is posted. Call Northwest Indiana Solid Waste District at 800-856-0980.",
+        "sources": [
+          "in_idem_ecycle",
+          "in_idem_collectors",
+          "in_nwiswd_events"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "Indiana law bans computers, laptops, tablets, TVs, monitors, printers and similar items from landfill trash. The state's June 2026 list shows the district recycling center at 820 E Walnut St, Rensselaer, as a registered collector. The list says to call the site for what it takes. Call 800-856-0980 before you go. The district's yearly collection event also takes electronics, but no 2027 date is posted. Call Northwest Indiana Solid Waste District at 800-856-0980.",
+        "sources": [
+          "in_idem_ecycle",
+          "in_idem_collectors",
+          "in_nwiswd_events"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "Neither the state nor the district page says where to take plastic bags. Call the district at 800-856-0980. Call Northwest Indiana Solid Waste District at 800-856-0980.",
+        "sources": [
+          "in_nwiswd_jasper"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "Oil-based paint is accepted at the district's yearly household hazardous waste event. The Northwest Indiana Solid Waste District holds one household hazardous waste event a year in each of its six counties, and any resident of Jasper County may attend any of them. The 2026 events are over and no 2027 dates are posted. Call 800-856-0980 for the next date. Call Northwest Indiana Solid Waste District at 800-856-0980.",
+          "sources": [
+            "in_nwiswd_events"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "home",
+          "why": "No trip needed: IDEM says paint can go in regular trash only when it is completely dry. Let the can dry out, and mix in cat litter to speed it up. Use up or give away good paint first.",
+          "sources": [
+            "in_idem_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. Oil-based paint is accepted at the district's yearly household hazardous waste event. The Northwest Indiana Solid Waste District holds one household hazardous waste event a year in each of its six counties, and any resident of Jasper County may attend any of them. The 2026 events are over and no 2027 dates are posted. Call 800-856-0980 for the next date. No trip needed: IDEM says paint can go in regular trash only when it is completely dry. Let the can dry out, and mix in cat litter to speed it up. Use up or give away good paint first. Call Northwest Indiana Solid Waste District at 800-856-0980.",
+          "sources": [
+            "in_nwiswd_events",
+            "in_idem_hhw"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "The state and district pages do not say how to dispose of alkaline batteries. The district's yearly event accepts batteries. The Northwest Indiana Solid Waste District holds one household hazardous waste event a year in each of its six counties, and any resident of Jasper County may attend any of them. The 2026 events are over and no 2027 dates are posted. Call 800-856-0980 for the next date. Call Northwest Indiana Solid Waste District at 800-856-0980.",
+          "sources": [
+            "in_nwiswd_events",
+            "in_idem_hhw"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "The district's yearly household hazardous waste event accepts batteries. The Northwest Indiana Solid Waste District holds one household hazardous waste event a year in each of its six counties, and any resident of Jasper County may attend any of them. The 2026 events are over and no 2027 dates are posted. Call 800-856-0980 for the next date. Call Northwest Indiana Solid Waste District at 800-856-0980.",
+          "sources": [
+            "in_nwiswd_events"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "Indiana law makes dealers take your old car battery when you buy a new one. Lead-acid batteries may not go in landfills. Take it back to the seller. Call Northwest Indiana Solid Waste District at 800-856-0980.",
+          "sources": [
+            "in_idem_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. The state and district pages do not say how to dispose of alkaline batteries. The district's yearly event accepts batteries. The Northwest Indiana Solid Waste District holds one household hazardous waste event a year in each of its six counties, and any resident of Jasper County may attend any of them. The 2026 events are over and no 2027 dates are posted. Call 800-856-0980 for the next date. The district's yearly household hazardous waste event accepts batteries. The Northwest Indiana Solid Waste District holds one household hazardous waste event a year in each of its six counties, and any resident of Jasper County may attend any of them. The 2026 events are over and no 2027 dates are posted. Call 800-856-0980 for the next date. Indiana law makes dealers take your old car battery when you buy a new one. Lead-acid batteries may not go in landfills. Take it back to the seller. Call Northwest Indiana Solid Waste District at 800-856-0980.",
+          "sources": [
+            "in_nwiswd_events",
+            "in_idem_hhw"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "IDEM says many oil-change and auto service centers take used motor oil, oil filters and antifreeze. The district's yearly event also takes them. The Northwest Indiana Solid Waste District holds one household hazardous waste event a year in each of its six counties, and any resident of Jasper County may attend any of them. The 2026 events are over and no 2027 dates are posted. Call 800-856-0980 for the next date. Call Northwest Indiana Solid Waste District at 800-856-0980.",
+        "sources": [
+          "in_idem_hhw",
+          "in_nwiswd_events"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "Cleaners, poisons, herbicides and pesticides are accepted at the district's yearly household hazardous waste event. Do not pour them down the drain or put them in the trash. The Northwest Indiana Solid Waste District holds one household hazardous waste event a year in each of its six counties, and any resident of Jasper County may attend any of them. The 2026 events are over and no 2027 dates are posted. Call 800-856-0980 for the next date. Call Northwest Indiana Solid Waste District at 800-856-0980.",
+        "sources": [
+          "in_nwiswd_events",
+          "in_idem_hhw"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "Neither the state nor the district page covers old clothes or textiles. Call the district at 800-856-0980. Call Northwest Indiana Solid Waste District at 800-856-0980.",
+        "sources": [
+          "in_nwiswd_jasper"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "The pages we checked do not say where yard waste goes in Jasper County. Call the district at 800-856-0980. Call Northwest Indiana Solid Waste District at 800-856-0980.",
+        "sources": [
+          "in_idem_swmd"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "in_nwiswd_jasper"
+        ],
+        "why": "OneTrip couldn't confirm Jordan township's curbside pickup for paper and cardboard. Call Northwest Indiana Solid Waste District at 800-856-0980."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The state and district pages do not say how to handle empty aerosol cans. Call the district at 800-856-0980. Call Northwest Indiana Solid Waste District at 800-856-0980.",
+          "sources": [
+            "in_nwiswd_jasper"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "The pages do not list spray paint by name. Oil-based paint and chemicals go to the district's yearly event. The Northwest Indiana Solid Waste District holds one household hazardous waste event a year in each of its six counties, and any resident of Jasper County may attend any of them. The 2026 events are over and no 2027 dates are posted. Call 800-856-0980 for the next date. Call Northwest Indiana Solid Waste District at 800-856-0980.",
+          "sources": [
+            "in_nwiswd_events"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "The pages do not list aerosols that are not empty. Call the district at 800-856-0980 before disposing of them. Call Northwest Indiana Solid Waste District at 800-856-0980.",
+          "sources": [
+            "in_nwiswd_events"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. The pages do not list spray paint by name. Oil-based paint and chemicals go to the district's yearly event. The Northwest Indiana Solid Waste District holds one household hazardous waste event a year in each of its six counties, and any resident of Jasper County may attend any of them. The 2026 events are over and no 2027 dates are posted. Call 800-856-0980 for the next date. The pages do not list aerosols that are not empty. Call the district at 800-856-0980 before disposing of them. Call Northwest Indiana Solid Waste District at 800-856-0980.",
+          "sources": [
+            "in_nwiswd_events"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Jordan township's policy for bottles and cans, so it won't guess. Call Northwest Indiana Solid Waste District at 800-856-0980.",
+        "sources": [
+          "in_aiswmd_find"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Jordan township's policy for fluorescent tubes, so it won't guess. Call Northwest Indiana Solid Waste District at 800-856-0980.",
+          "sources": [
+            "in_aiswmd_find"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Jordan township's policy for CFLs, so it won't guess. Call Northwest Indiana Solid Waste District at 800-856-0980.",
+          "sources": [
+            "in_aiswmd_find"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Jordan township's policy for LED and older-style bulbs, so it won't guess. Call Northwest Indiana Solid Waste District at 800-856-0980.",
+          "sources": [
+            "in_aiswmd_find"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Northwest Indiana Solid Waste District at 800-856-0980.",
+          "sources": [
+            "in_aiswmd_find"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Jordan township's policy for car tires, so it won't guess. Call Northwest Indiana Solid Waste District at 800-856-0980.",
+        "sources": [
+          "in_aiswmd_find"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Jordan township's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Northwest Indiana Solid Waste District at 800-856-0980.",
+          "sources": [
+            "in_aiswmd_find"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Jordan township's policy for large appliances, so it won't guess. Call Northwest Indiana Solid Waste District at 800-856-0980.",
+          "sources": [
+            "in_aiswmd_find"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Jordan township's policy for scrap metal, so it won't guess. Call Northwest Indiana Solid Waste District at 800-856-0980.",
+          "sources": [
+            "in_aiswmd_find"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Northwest Indiana Solid Waste District at 800-856-0980.",
+          "sources": [
+            "in_aiswmd_find"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Jordan township's policy for propane tanks, so it won't guess. Call Northwest Indiana Solid Waste District at 800-856-0980.",
+          "sources": [
+            "in_aiswmd_find"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Jordan township sends these, so it won't guess. Never put one in the trash or recycling. Call Northwest Indiana Solid Waste District at 800-856-0980.",
+          "sources": [
+            "in_idem_swmd"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Northwest Indiana Solid Waste District at 800-856-0980.",
+          "sources": [
+            "in_aiswmd_find"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "in_idem_swmd"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

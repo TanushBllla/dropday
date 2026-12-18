@@ -1,0 +1,22 @@
+{
+ "_about": "Which county sites to plan for each area, so residents aren't all sent to one site when a closer one takes the same item. Proposed by an auditor from the county's own text (data/<folder>/county.json) and challenged by a second reader on 2026-12-16. by_site keys are 'site|item'; '*' means every area; by_area puts that area's closest site first. Applied by scripts/build_county_rules.py.",
+ "by_site": {
+  "mon_recycling_industrial_park|cardboard_paper": {
+   "*": [
+    "mon_recycling_industrial_park",
+    "mon_recycling_arnettsville"
+   ]
+  }
+ },
+ "by_area": {
+  "Central district": {
+   "mon_recycling_industrial_park|cardboard_paper": "mon_recycling_industrial_park"
+  },
+  "Eastern district": {
+   "mon_recycling_industrial_park|cardboard_paper": "mon_recycling_industrial_park"
+  },
+  "Western district": {
+   "mon_recycling_industrial_park|cardboard_paper": "mon_recycling_arnettsville"
+  }
+ }
+}

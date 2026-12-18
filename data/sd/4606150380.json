@@ -1,0 +1,398 @@
+{
+  "region": "Pleasant township, Hanson County, SD",
+  "town": {
+    "name": "Pleasant township",
+    "county": "Hanson County, SD",
+    "geoid": "4606150380",
+    "area": true
+  },
+  "fallback_contact": "Check https://danr.sd.gov/Environment/WasteManagement/default.aspx, call SD DANR Waste Management Program at 605-773-3153.",
+  "sources": {
+    "sd_danr_wm": {
+      "title": "SD DANR Waste Management Program",
+      "url": "https://danr.sd.gov/Environment/WasteManagement/default.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "sd_danr_recycling": {
+      "title": "SD DANR Recycling",
+      "url": "https://danr.sd.gov/Environment/WasteManagement/Recycling/default.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "sd_danr_guide": {
+      "title": "SD DANR Recycling Guide (recycling facilities, batteries, electronics, mercury bulbs)",
+      "url": "https://danr.sd.gov/Environment/WasteManagement/Recycling/Guide.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "sd_danr_solid": {
+      "title": "SD DANR Solid Waste (landfill bans, SDCL 34A-6-67)",
+      "url": "https://danr.sd.gov/Environment/WasteManagement/SolidWaste/default.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "sd_danr_hhw": {
+      "title": "SD DANR Hazardous Waste",
+      "url": "https://danr.sd.gov/Environment/WasteManagement/HazardousWaste/default.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "sd_recycling_map": {
+      "title": "SD DANR interactive recycling facility map",
+      "url": "https://apps.sd.gov/nr57recycling/",
+      "last_checked": "2026-12-15"
+    },
+    "paintcare_states": {
+      "title": "PaintCare states page",
+      "url": "https://www.paintcare.org/states/",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No statewide drop-off sites",
+      "detail": "The state pages do not list a household hazardous waste site, e-waste site or paint site open to every resident. OneTrip cannot name a destination from state sources.",
+      "source": "sd_danr_wm"
+    },
+    {
+      "topic": "Landfill bans",
+      "detail": "State law (SDCL 34A-6-67) bans yard waste, lead-acid batteries, waste motor oil and white goods from landfills.",
+      "source": "sd_danr_solid"
+    },
+    {
+      "topic": "PaintCare",
+      "detail": "PaintCare's state list page did not show South Dakota, so no statewide paint take-back program was found.",
+      "source": "paintcare_states"
+    },
+    {
+      "topic": "Call2Recycle locator",
+      "detail": "The Call2Recycle site refused our request (403), so its battery locator was not checked. Recorded as blocked.",
+      "source": "sd_danr_guide"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from South Dakota's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "sd_danr_wm"
+    }
+  ],
+  "facilities": {},
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "The state Recycling Guide lists Best Buy, Dell, Hewlett-Packard and Staples as electronics recycling programs, and DANR has a list of electronics recyclers. Use the DANR Recycling Guide list or the state recycling map (apps.sd.gov/nr57recycling) and call your city or county solid waste office. The page does not say electronics are banned from trash. Call SD DANR Waste Management Program at 605-773-3153.",
+        "sources": [
+          "sd_danr_guide",
+          "sd_danr_hhw",
+          "sd_recycling_map"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "The state Recycling Guide lists Best Buy, Dell, Hewlett-Packard and Staples as electronics recycling programs, and DANR has a list of electronics recyclers. Use the DANR Recycling Guide list or the state recycling map (apps.sd.gov/nr57recycling) and call your city or county solid waste office. The page does not say electronics are banned from trash. Call SD DANR Waste Management Program at 605-773-3153.",
+        "sources": [
+          "sd_danr_guide",
+          "sd_danr_hhw",
+          "sd_recycling_map"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The state pages do not say where plastic bags go. Ask your city or county, or check the DANR Recycling Guide for a recycler near you. Call SD DANR Waste Management Program at 605-773-3153.",
+        "sources": [
+          "sd_danr_guide"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "The state pages do not set a statewide oil-based paint program. PaintCare's state list does not show South Dakota. Call your city or county solid waste office about household hazardous waste. Call SD DANR Waste Management Program at 605-773-3153.",
+          "sources": [
+            "paintcare_states",
+            "sd_danr_wm"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "The state pages do not say what to do with latex paint, and PaintCare's state list does not show South Dakota. Ask your city or county solid waste office before you throw it out. Call SD DANR Waste Management Program at 605-773-3153.",
+          "sources": [
+            "paintcare_states",
+            "sd_danr_wm"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. The state pages do not set a statewide oil-based paint program. PaintCare's state list does not show South Dakota. Call your city or county solid waste office about household hazardous waste. The state pages do not say what to do with latex paint, and PaintCare's state list does not show South Dakota. Ask your city or county solid waste office before you throw it out. Call SD DANR Waste Management Program at 605-773-3153.",
+          "sources": [
+            "paintcare_states",
+            "sd_danr_wm"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "The state pages do not say alkaline batteries may go in the trash. Ask your city or county, or use the DANR Recycling Guide to find a battery recycler. Call SD DANR Waste Management Program at 605-773-3153.",
+          "sources": [
+            "sd_danr_guide"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "The state pages do not give a rule for rechargeable, lithium or button batteries. DANR's Recycling Guide links a battery recycler list kept by a private group, and its Caspio list can be filtered by material. Call your city or county solid waste office before you go. Call SD DANR Waste Management Program at 605-773-3153.",
+          "sources": [
+            "sd_danr_guide",
+            "sd_recycling_map"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "South Dakota law bans lead-acid batteries from landfills. DANR says to trade in your old battery when you buy a new one, because a system is in place for battery retailers to recycle old ones. It also encourages taking them to a recycling center. Call SD DANR Waste Management Program at 605-773-3153.",
+          "sources": [
+            "sd_danr_solid",
+            "sd_danr_guide"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. The state pages do not say alkaline batteries may go in the trash. Ask your city or county, or use the DANR Recycling Guide to find a battery recycler. The state pages do not give a rule for rechargeable, lithium or button batteries. DANR's Recycling Guide links a battery recycler list kept by a private group, and its Caspio list can be filtered by material. Call your city or county solid waste office before you go. South Dakota law bans lead-acid batteries from landfills. DANR says to trade in your old battery when you buy a new one, because a system is in place for battery retailers to recycle old ones. It also encourages taking them to a recycling center. Call SD DANR Waste Management Program at 605-773-3153.",
+          "sources": [
+            "sd_danr_guide",
+            "sd_recycling_map",
+            "sd_danr_solid"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "South Dakota law bans waste motor oil from landfills. DANR's hazardous waste page links a list of antifreeze and used oil services, but it is aimed at handlers, so call your city or county or a local oil collection site first. Call SD DANR Waste Management Program at 605-773-3153.",
+        "sources": [
+          "sd_danr_solid",
+          "sd_danr_hhw"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "The state pages do not list a statewide household hazardous waste drop-off. Call your city or county solid waste office, or the DANR hazardous waste section at 605-773-3153. Call SD DANR Waste Management Program at 605-773-3153.",
+        "sources": [
+          "sd_danr_hhw",
+          "sd_danr_wm"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The state pages do not cover textiles. Check with your city or county, or look for a recycler in the DANR Recycling Guide. Call SD DANR Waste Management Program at 605-773-3153.",
+        "sources": [
+          "sd_danr_guide"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "South Dakota law (SDCL 34A-6-67) bans yard waste from landfills, so it cannot go in a landfill. Ask your city or county where to take it, such as a compost site or a transfer station. Call SD DANR Waste Management Program at 605-773-3153.",
+        "sources": [
+          "sd_danr_solid"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "sd_danr_recycling"
+        ],
+        "why": "OneTrip couldn't confirm Pleasant township's curbside pickup for paper and cardboard. Call SD DANR Waste Management Program at 605-773-3153."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The state pages do not say how to handle empty aerosol cans. Ask your city or county whether they take them in recycling. Call SD DANR Waste Management Program at 605-773-3153.",
+          "sources": [
+            "sd_danr_wm"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "The state pages do not cover spray paint cans that still have paint. Call your city or county solid waste office about household hazardous waste. Call SD DANR Waste Management Program at 605-773-3153.",
+          "sources": [
+            "sd_danr_hhw"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "The state pages do not cover aerosol cans that are not empty. Call your city or county solid waste office about household hazardous waste. Call SD DANR Waste Management Program at 605-773-3153.",
+          "sources": [
+            "sd_danr_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. The state pages do not cover spray paint cans that still have paint. Call your city or county solid waste office about household hazardous waste. The state pages do not cover aerosol cans that are not empty. Call your city or county solid waste office about household hazardous waste. Call SD DANR Waste Management Program at 605-773-3153.",
+          "sources": [
+            "sd_danr_hhw"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Pleasant township's policy for bottles and cans, so it won't guess. Call SD DANR Waste Management Program at 605-773-3153.",
+        "sources": [
+          "sd_danr_guide"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Pleasant township's policy for fluorescent tubes, so it won't guess. Call SD DANR Waste Management Program at 605-773-3153.",
+          "sources": [
+            "sd_danr_guide"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Pleasant township's policy for CFLs, so it won't guess. Call SD DANR Waste Management Program at 605-773-3153.",
+          "sources": [
+            "sd_danr_guide"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Pleasant township's policy for LED and older-style bulbs, so it won't guess. Call SD DANR Waste Management Program at 605-773-3153.",
+          "sources": [
+            "sd_danr_guide"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call SD DANR Waste Management Program at 605-773-3153.",
+          "sources": [
+            "sd_danr_guide"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Pleasant township's policy for car tires, so it won't guess. Call SD DANR Waste Management Program at 605-773-3153.",
+        "sources": [
+          "sd_danr_guide"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Pleasant township's policy for fridges, freezers and other cooling appliances, so it won't guess. Call SD DANR Waste Management Program at 605-773-3153.",
+          "sources": [
+            "sd_danr_guide"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Pleasant township's policy for large appliances, so it won't guess. Call SD DANR Waste Management Program at 605-773-3153.",
+          "sources": [
+            "sd_danr_guide"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Pleasant township's policy for scrap metal, so it won't guess. Call SD DANR Waste Management Program at 605-773-3153.",
+          "sources": [
+            "sd_danr_guide"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call SD DANR Waste Management Program at 605-773-3153.",
+          "sources": [
+            "sd_danr_guide"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Pleasant township's policy for propane tanks, so it won't guess. Call SD DANR Waste Management Program at 605-773-3153.",
+          "sources": [
+            "sd_danr_guide"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Pleasant township sends these, so it won't guess. Never put one in the trash or recycling. Call SD DANR Waste Management Program at 605-773-3153.",
+          "sources": [
+            "sd_danr_wm"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call SD DANR Waste Management Program at 605-773-3153.",
+          "sources": [
+            "sd_danr_guide"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "sd_danr_wm"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

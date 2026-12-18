@@ -1,0 +1,448 @@
+{
+  "region": "District 3 area, Vermilion Parish, LA",
+  "town": {
+    "name": "District 3 area",
+    "county": "Vermilion Parish, LA",
+    "geoid": "2211394528",
+    "area": true
+  },
+  "fallback_contact": "Check https://vppj.org/RECYCLE.html, call Vermilion Parish Solid Waste Plant at 337-898-4338.",
+  "sources": {
+    "la_vppj_recycle": {
+      "title": "Vermilion Parish Police Jury - Recycle Vermilion Parish",
+      "url": "https://vppj.org/RECYCLE.html",
+      "last_checked": "2026-12-15"
+    },
+    "la_vppj_home": {
+      "title": "Vermilion Parish Police Jury home page (links 2026 HHW flyer)",
+      "url": "https://vppj.org",
+      "last_checked": "2026-12-15"
+    },
+    "la_vppj_hhw2026": {
+      "title": "Household Hazardous Waste Collection Day flyer, Dec 12, 2026",
+      "url": "https://vppj.org/PDFforms/Notices/12-12-26%20-%20Household%20Hazardous%20Waste%20Collection%20Day%20Flyer.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "la_deq_recycling": {
+      "title": "LDEQ Recycling",
+      "url": "https://www.deq.louisiana.gov/page/recycling",
+      "last_checked": "2026-12-15"
+    },
+    "la_deq_resources": {
+      "title": "LDEQ Recycling Resources and Recyclers",
+      "url": "https://www.deq.louisiana.gov/page/recycling-resources-and-recyclers",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No hazardous waste date",
+      "detail": "The parish household hazardous waste day was Dec 12, 2026 (8 AM to 1 PM). No 2027 date is posted yet.",
+      "source": "la_vppj_hhw2026"
+    },
+    {
+      "topic": "Residents only",
+      "detail": "Hazardous waste day needs ID showing Vermilion Parish residency. No commercial waste.",
+      "source": "la_vppj_hhw2026"
+    },
+    {
+      "topic": "ZIP and hours",
+      "detail": "The recycling page gives no ZIP; 70510 is Abbeville's ZIP from the Police Jury office address. Hours page is undated and no holiday closures are listed.",
+      "source": "la_vppj_recycle"
+    },
+    {
+      "topic": "No state program found",
+      "detail": "No official statewide page found in this check for paint, e-waste or battery drop-off in Louisiana, so those items are left as verify.",
+      "source": "la_deq_recycling"
+    },
+    {
+      "topic": "Old recycling page",
+      "detail": "The parish recycling page with the Mon, Wed, Fri, Sat 8 AM to 2 PM hours is undated and its site files carry 2012 names. The 2026 flyer does not repeat these hours. Call 337-898-4338 or 337-898-4300 before you go.",
+      "source": "la_vppj_recycle"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Vermilion Parish's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "la_vppj_recycle"
+    }
+  ],
+  "facilities": {
+    "vermilion_landfill_dropoff": {
+      "name": "Vermilion Parish Landfill recycling drop-off",
+      "address": "8500 Birch Road, Abbeville, LA 70510",
+      "where": "Off Highway 696, west of U.S. Highway 167. Go to the end of Birch Road.",
+      "regular_hours": {
+        "Mon": [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ],
+        "Wed": [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ],
+        "Fri": [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ],
+        "Sat": [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ]
+      },
+      "phone": "337-898-4338",
+      "sources": [
+        "la_vppj_recycle",
+        "la_vppj_hhw2026"
+      ],
+      "schedule_notes": [
+        "Parish page lists Mon, Wed, Fri, Sat 8 AM to 2 PM. The page is undated and could be out of date; no holiday closures are listed.",
+        "Also takes tires (5 per day per resident, driver's license required, tires on rims accepted) and white goods like washers and stoves."
+      ],
+      "closures": [],
+      "closures_checked": false,
+      "eligibility_known": true,
+      "eligibility": [
+        "Parish page asks Vermilion Parish residents to bring recyclables here. Bring ID if asked."
+      ],
+      "prep": [
+        "Rinse cans, bottles and jars.",
+        "Plastic bottles only, no bags or trays.",
+        "No pizza or food-soiled cardboard.",
+        "Remove glass lids and put them in the trash."
+      ]
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "The parish recycling page and hazardous waste flyer do not list computers or TVs. The state recycling page lists the Capital Area Corporate Recycling Council for computer electronics. Call 337-898-4338 to ask the parish. Call Vermilion Parish Solid Waste Plant at 337-898-4338.",
+        "sources": [
+          "la_vppj_recycle",
+          "la_deq_resources"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "The parish recycling page and hazardous waste flyer do not list computers or TVs. The state recycling page lists the Capital Area Corporate Recycling Council for computer electronics. Call 337-898-4338 to ask the parish. Call Vermilion Parish Solid Waste Plant at 337-898-4338.",
+        "sources": [
+          "la_vppj_recycle",
+          "la_deq_resources"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The parish recycling page takes plastic bottles only. It says no plastic containers, bags or trays. The page does not say what to do with bags, so call 337-898-4338. Call Vermilion Parish Solid Waste Plant at 337-898-4338.",
+        "sources": [
+          "la_vppj_recycle"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "The parish takes oil-based paint, stains and thinners only at its household hazardous waste collection day. The 2026 day was Dec 12 and no later date is posted. Call the Solid Waste Plant at 337-898-4338 to ask about the next one. Bring ID showing you live in Vermilion Parish. Call Vermilion Parish Solid Waste Plant at 337-898-4338.",
+          "sources": [
+            "la_vppj_hhw2026",
+            "la_vppj_home"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "Latex paint is listed on the parish hazardous waste day flyer. That day was Dec 12, 2026 and no later date is posted. Call 337-898-4338. The pages found do not say if dried latex paint may go in the trash. Call Vermilion Parish Solid Waste Plant at 337-898-4338.",
+          "sources": [
+            "la_vppj_hhw2026",
+            "la_vppj_home"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. The parish takes oil-based paint, stains and thinners only at its household hazardous waste collection day. The 2026 day was Dec 12 and no later date is posted. Call the Solid Waste Plant at 337-898-4338 to ask about the next one. Bring ID showing you live in Vermilion Parish. Latex paint is listed on the parish hazardous waste day flyer. That day was Dec 12, 2026 and no later date is posted. Call 337-898-4338. The pages found do not say if dried latex paint may go in the trash. Call Vermilion Parish Solid Waste Plant at 337-898-4338.",
+          "sources": [
+            "la_vppj_hhw2026",
+            "la_vppj_home"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "Household batteries are listed on the parish hazardous waste day flyer. That day was Dec 12, 2026 and no later date is posted. Call 337-898-4338. The pages found do not give a trash rule. Call Vermilion Parish Solid Waste Plant at 337-898-4338.",
+          "sources": [
+            "la_vppj_hhw2026",
+            "la_vppj_home"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "The parish flyer lists household and automotive batteries for its hazardous waste collection day, but does not name rechargeable or lithium batteries. That day was Dec 12, 2026 and no later date is posted. Call the Solid Waste Plant at 337-898-4338. Bring ID showing you live in Vermilion Parish. Call Vermilion Parish Solid Waste Plant at 337-898-4338.",
+          "sources": [
+            "la_vppj_hhw2026",
+            "la_vppj_home"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "Automotive batteries are listed on the parish hazardous waste day flyer. That day was Dec 12, 2026 and no later date is posted. Call 337-898-4338. Call Vermilion Parish Solid Waste Plant at 337-898-4338.",
+          "sources": [
+            "la_vppj_hhw2026",
+            "la_vppj_home"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. Household batteries are listed on the parish hazardous waste day flyer. That day was Dec 12, 2026 and no later date is posted. Call 337-898-4338. The pages found do not give a trash rule. The parish flyer lists household and automotive batteries for its hazardous waste collection day, but does not name rechargeable or lithium batteries. That day was Dec 12, 2026 and no later date is posted. Call the Solid Waste Plant at 337-898-4338. Bring ID showing you live in Vermilion Parish. Automotive batteries are listed on the parish hazardous waste day flyer. That day was Dec 12, 2026 and no later date is posted. Call 337-898-4338. Call Vermilion Parish Solid Waste Plant at 337-898-4338.",
+          "sources": [
+            "la_vppj_hhw2026",
+            "la_vppj_home"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "Used oil, antifreeze and transmission fluid are taken at the parish hazardous waste day. That day was Dec 12, 2026 and no later date is posted. Call 337-898-4338. Call Vermilion Parish Solid Waste Plant at 337-898-4338.",
+        "sources": [
+          "la_vppj_hhw2026",
+          "la_vppj_home"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "Cleaners, acids, bases, bleach and pesticides are taken at the parish hazardous waste day. That day was Dec 12, 2026 and no later date is posted. Call 337-898-4338. Bring ID showing you live in Vermilion Parish. Call Vermilion Parish Solid Waste Plant at 337-898-4338.",
+        "sources": [
+          "la_vppj_hhw2026",
+          "la_vppj_home"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "No parish or state page found says where to take clothes or textiles. Call Vermilion Parish Solid Waste Plant at 337-898-4338.",
+        "sources": [
+          "la_vppj_recycle"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "The parish pages found do not list yard waste at the drop-off. The Police Jury home page has a Separating Your Debris flyer and a trash pick-up schedule. Call 337-898-4300. Call Vermilion Parish Solid Waste Plant at 337-898-4338.",
+        "sources": [
+          "la_vppj_home"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "la_vppj_recycle"
+        ],
+        "why": "OneTrip couldn't confirm District 3 area's curbside pickup for paper and cardboard. Call Vermilion Parish Solid Waste Plant at 337-898-4338."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "facility",
+          "facility": "vermilion_landfill_dropoff",
+          "why": "The parish recycling page lists empty aerosol cans with the cans it takes at the landfill drop-off on Birch Road.",
+          "sources": [
+            "la_vppj_recycle"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "Aerosols are accepted at the parish hazardous waste day. That day was Dec 12, 2026 and no later date is posted. Call 337-898-4338. Call Vermilion Parish Solid Waste Plant at 337-898-4338.",
+          "sources": [
+            "la_vppj_hhw2026",
+            "la_vppj_home"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "Aerosols are accepted at the parish hazardous waste day. That day was Dec 12, 2026 and no later date is posted. Call 337-898-4338. Call Vermilion Parish Solid Waste Plant at 337-898-4338.",
+          "sources": [
+            "la_vppj_hhw2026",
+            "la_vppj_home"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. Aerosols are accepted at the parish hazardous waste day. That day was Dec 12, 2026 and no later date is posted. Call 337-898-4338. Call Vermilion Parish Solid Waste Plant at 337-898-4338.",
+          "sources": [
+            "la_vppj_hhw2026",
+            "la_vppj_home"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find District 3 area's policy for bottles and cans, so it won't guess. Call Vermilion Parish Solid Waste Plant at 337-898-4338.",
+        "sources": [
+          "la_deq_resources"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 3 area's policy for fluorescent tubes, so it won't guess. Call Vermilion Parish Solid Waste Plant at 337-898-4338.",
+          "sources": [
+            "la_deq_resources"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 3 area's policy for CFLs, so it won't guess. Call Vermilion Parish Solid Waste Plant at 337-898-4338.",
+          "sources": [
+            "la_deq_resources"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 3 area's policy for LED and older-style bulbs, so it won't guess. Call Vermilion Parish Solid Waste Plant at 337-898-4338.",
+          "sources": [
+            "la_deq_resources"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Vermilion Parish Solid Waste Plant at 337-898-4338.",
+          "sources": [
+            "la_deq_resources"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find District 3 area's policy for car tires, so it won't guess. Call Vermilion Parish Solid Waste Plant at 337-898-4338.",
+        "sources": [
+          "la_deq_resources"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 3 area's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Vermilion Parish Solid Waste Plant at 337-898-4338.",
+          "sources": [
+            "la_deq_resources"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 3 area's policy for large appliances, so it won't guess. Call Vermilion Parish Solid Waste Plant at 337-898-4338.",
+          "sources": [
+            "la_deq_resources"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 3 area's policy for scrap metal, so it won't guess. Call Vermilion Parish Solid Waste Plant at 337-898-4338.",
+          "sources": [
+            "la_deq_resources"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Vermilion Parish Solid Waste Plant at 337-898-4338.",
+          "sources": [
+            "la_deq_resources"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 3 area's policy for propane tanks, so it won't guess. Call Vermilion Parish Solid Waste Plant at 337-898-4338.",
+          "sources": [
+            "la_deq_resources"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where District 3 area sends these, so it won't guess. Never put one in the trash or recycling. Call Vermilion Parish Solid Waste Plant at 337-898-4338.",
+          "sources": [
+            "la_vppj_recycle"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Vermilion Parish Solid Waste Plant at 337-898-4338.",
+          "sources": [
+            "la_deq_resources"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "la_vppj_recycle"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

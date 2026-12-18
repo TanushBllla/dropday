@@ -1,0 +1,305 @@
+{
+ "_about": "Lynchburg city's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Lynchburg city",
+ "state": "VA",
+ "sources": {
+  "va_lyn_hhw": {
+   "title": "2027 Household Hazardous Waste & Electronics Recycling Day (City of Lynchburg)",
+   "url": "https://www.lynchburgva.gov/629/Household-Hazardous-Waste-Electronics-Re",
+   "date": "undated web page (lists April 10, 2027 event)"
+  },
+  "va_lyn_cc": {
+   "title": "Convenience Center (City of Lynchburg)",
+   "url": "https://www.lynchburgva.gov/635/Convenience-Center",
+   "date": "undated web page"
+  },
+  "va_lyn_recycling": {
+   "title": "Recycling (City of Lynchburg)",
+   "url": "https://www.lynchburgva.gov/632/Recycling",
+   "date": "undated web page"
+  },
+  "va_lyn_dropoffs": {
+   "title": "Recycling drop-off center locations (City of Lynchburg business directory)",
+   "url": "https://www.lynchburgva.gov/BusinessDirectoryII.aspx?lngBusinessCategoryID=25",
+   "date": "undated web page"
+  },
+  "va_lyn_trash": {
+   "title": "Trash Collection Guidelines (City of Lynchburg)",
+   "url": "https://www.lynchburgva.gov/634/Trash-Collection-Guidelines",
+   "date": "undated web page"
+  },
+  "va_lyn_bulk": {
+   "title": "Bulk and Brush Collection (City of Lynchburg)",
+   "url": "https://www.lynchburgva.gov/889/Bulk-and-Brush-Collection",
+   "date": "undated web page"
+  },
+  "va_lyn_holidays": {
+   "title": "Collection Days & Holidays (City of Lynchburg)",
+   "url": "https://www.lynchburgva.gov/524/Collection-Days-Holidays",
+   "date": "2026 holiday schedule, undated web page"
+  }
+ },
+ "facilities": {
+  "va_lyn_hhw_day": {
+   "name": "Lynchburg Household Hazardous Waste & Electronics Day (Concord Turnpike Convenience Center)",
+   "address": "2525 Concord Turnpike, Lynchburg, VA 24504",
+   "where": "One-day event at the Concord Turnpike Convenience Center",
+   "phone": "434-856-2489",
+   "sources": [
+    "va_lyn_hhw"
+   ],
+   "regular_hours": {},
+   "event_dates": {
+    "2027-04-10": [
+     [
+      "08:00",
+      "12:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Saturday, April 10, 2027, 8 a.m. to noon. The page says the time is subject to change.",
+    "The 2026 event was held April 11. Only one 2027 date is posted."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Free for Lynchburg and Campbell County residents only.",
+    "Bring photo ID and the printed, filled-out Household Hazardous Waste and Electronic Recycling Verification Form (PDF on the city page)."
+   ],
+   "prep": [
+    "Bring items in non-returnable containers.",
+    "No trailers or box trucks."
+   ]
+  },
+  "va_lyn_convenience_center": {
+   "name": "Lynchburg Convenience Center",
+   "address": "2525 Concord Turnpike, Lynchburg, VA 24504",
+   "where": "City convenience center for household trash, bulk, brush and tires",
+   "phone": "434-856-2489",
+   "sources": [
+    "va_lyn_cc"
+   ],
+   "regular_hours": {
+    "Tue": [
+     [
+      "08:30",
+      "16:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "08:30",
+      "16:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "08:30",
+      "16:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "08:30",
+      "16:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:30",
+      "16:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Closed Sunday and Monday.",
+    "Closed New Year's Day, July Fourth, Thanksgiving Day and Christmas Day."
+   ],
+   "closures": [
+    "2026-12-25",
+    "2027-01-01",
+    "2027-11-25",
+    "2027-12-25"
+   ],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "Lynchburg residents with a driver's license and/or a utility bill from the past 30 days. Residents of apartment complexes may not dump here.",
+    "Pickup-truck size or smaller; trailers 12 feet or less; no box trucks."
+   ],
+   "prep": [
+    "Free up to 500 lb of trash a month. Tires cost $2 or $4 each; no rims."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "facility",
+   "facility": "va_lyn_hhw_day",
+   "why": "The city takes computers, laptops, monitors, TVs, printers and other electronics with a cord at its free collection day on April 10, 2027. The regular convenience center and the recycling drop-offs do not take electronics. I could not read the state's page, so I do not say what Virginia law requires.",
+   "sources": [
+    "va_lyn_hhw",
+    "va_lyn_recycling"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "The city's recycling drop-offs do not take plastic bags or film, and recyclables must not be bagged. The city pages do not name a bag drop-off. Call 434-856-2489 or use a store take-back bin.",
+   "sources": [
+    "va_lyn_recycling"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "The city's recycling drop-offs do not take textiles, rugs, bedding or carpet. The city pages name no textile site. Call 434-856-2489 to ask.",
+   "sources": [
+    "va_lyn_recycling"
+   ]
+  },
+  "yard_waste": {
+   "route": "home",
+   "facility": null,
+   "why": "The city picks up brush at the curb during your bulk and brush week: trimmings up to 3 inches thick and 8 feet long, no call needed. Stumps are not taken. The convenience center also takes brush from a city home.",
+   "sources": [
+    "va_lyn_bulk",
+    "va_lyn_cc"
+   ]
+  },
+  "paint_oil": {
+   "route": "facility",
+   "facility": "va_lyn_hhw_day",
+   "why": "The city takes oil-based paint at its free collection day on April 10, 2027. Lead paint is not accepted. The convenience center page says paints are not accepted there.",
+   "sources": [
+    "va_lyn_hhw",
+    "va_lyn_cc"
+   ]
+  },
+  "paint_latex": {
+   "route": "home",
+   "facility": null,
+   "why": "The city does not take latex paint. It says to dry it with cat litter or sand and put it in your regular weekly trash.",
+   "sources": [
+    "va_lyn_hhw"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "facility",
+   "facility": "va_lyn_hhw_day",
+   "why": "The city's collection day on April 10, 2027 lists \"Batteries\" without naming types, so ask before you bring alkaline ones. The city pages do not say whether alkaline batteries may go in the trash. Call 434-856-2489 to confirm.",
+   "sources": [
+    "va_lyn_hhw"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "facility",
+   "facility": "va_lyn_hhw_day",
+   "why": "The city's collection day on April 10, 2027 lists \"Batteries\" without naming types, so ask before you bring rechargeable, lithium or button cells. The city pages name no other battery drop-off. Call 434-856-2489 to confirm.",
+   "sources": [
+    "va_lyn_hhw"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "verify",
+   "facility": null,
+   "why": "The city's collection day lists batteries and auto starter but does not name lead-acid car batteries. Call 434-856-2489 to ask before you go.",
+   "sources": [
+    "va_lyn_hhw"
+   ]
+  },
+  "motor_oil": {
+   "route": "facility",
+   "facility": "va_lyn_hhw_day",
+   "why": "The city takes used motor oil at its free collection day on April 10, 2027. Bring it in non-returnable containers. The regular convenience center does not list oil.",
+   "sources": [
+    "va_lyn_hhw",
+    "va_lyn_cc"
+   ]
+  },
+  "household_chemicals": {
+   "route": "facility",
+   "facility": "va_lyn_hhw_day",
+   "why": "The city takes cleaners, solvents, pesticides, pool chemicals, antifreeze and similar products at its free collection day on April 10, 2027. The regular convenience center does not take them.",
+   "sources": [
+    "va_lyn_hhw",
+    "va_lyn_cc"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "The city pages do not say what to do with empty aerosol cans. Call 434-856-2489 to ask.",
+   "sources": [
+    "va_lyn_recycling"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "facility",
+   "facility": "va_lyn_hhw_day",
+   "why": "The city's collection day on April 10, 2027 lists aerosols and oil-based paints. Bring spray paint cans that still have contents there.",
+   "sources": [
+    "va_lyn_hhw"
+   ]
+  },
+  "aerosol_other": {
+   "route": "facility",
+   "facility": "va_lyn_hhw_day",
+   "why": "The city's collection day on April 10, 2027 lists aerosols. Bring cans that still have contents there.",
+   "sources": [
+    "va_lyn_hhw"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "verify",
+   "facility": null,
+   "why": "The city pages describe drop-off centers for flattened cardboard, newspaper and mixed paper, and do not mention curbside recycling. The five sites are 1091 Lakeside Dr, 801 Robins Rd, Kroger on Boonsboro Rd, Kroger on Timberlake Rd, and 2704 Concord Turnpike. The city lists no hours for them, so call 434-856-2489.",
+   "sources": [
+    "va_lyn_recycling",
+    "va_lyn_dropoffs",
+    "va_lyn_trash"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "Only one hazardous waste day",
+   "detail": "The only posted date is Saturday, April 10, 2027, 8 a.m. to noon, and the page says the time may change. Residents must bring photo ID and the printed verification form.",
+   "source": "va_lyn_hhw"
+  },
+  {
+   "topic": "Recycling drop-off hours not posted",
+   "detail": "The city lists five recycling drop-off sites but no hours, so none is used as a facility.",
+   "source": "va_lyn_dropoffs"
+  },
+  {
+   "topic": "Convenience center takes no hazardous items",
+   "detail": "The Concord Turnpike Convenience Center does not take paint, appliances or construction waste. Batteries, oil, electronics and textiles are not listed.",
+   "source": "va_lyn_cc"
+  },
+  {
+   "topic": "State pages not read",
+   "detail": "The Virginia DEQ site returned 403 (blocked), so no state law on bans, paint, batteries or e-waste is stated here.",
+   "source": "va_lyn_hhw"
+  },
+  {
+   "topic": "Appliances with Freon",
+   "detail": "Refrigerators, AC units and freezers go to the Region 2000 landfill, 361 Livestock Rd, Rustburg, VA 24588.",
+   "source": "va_lyn_bulk"
+  }
+ ],
+ "contact": {
+  "name": "City of Lynchburg Citizens First Information Center",
+  "phone": "434-856-2489",
+  "url": "https://www.lynchburgva.gov/recycling"
+ },
+ "directory": {
+  "title": "Recycling (City of Lynchburg)",
+  "url": "https://www.lynchburgva.gov/632/Recycling",
+  "agency": "City of Lynchburg"
+ },
+ "unverified": "Virginia DEQ pages returned 403, so state law, statewide paint, e-waste, thermostat and battery programs were not checked. Hours for the five recycling drop-off centers are not posted. Holiday closure dates for 2027 and the center phone number are not listed by the city. Latex paint, plastic bag, textile and empty aerosol rules are not stated by the city. The Region 2000 Services Authority landfill site (region2000servicesauthority.org) could not be reached, so its hours and what it takes from residents are not stated.",
+ "layer_only": true
+}

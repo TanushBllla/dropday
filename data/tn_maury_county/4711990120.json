@@ -1,0 +1,467 @@
+{
+  "region": "District 1 area, Maury County, TN",
+  "town": {
+    "name": "District 1 area",
+    "county": "Maury County, TN",
+    "geoid": "4711990120",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.maurycounty-tn.gov/317/Solid-Waste, call Maury County Solid Waste at 931-375-6401.",
+  "sources": {
+    "tn_maury_sw": {
+      "title": "Maury County Solid Waste",
+      "url": "https://www.maurycounty-tn.gov/317/Solid-Waste",
+      "last_checked": "2026-12-15"
+    },
+    "tn_maury_cc_pdf": {
+      "title": "Maury County Collection Centers map and list (PDF)",
+      "url": "https://www.maurycounty-tn.gov/DocumentCenter/View/552/Convenience-Center-Locations-PDF",
+      "last_checked": "2026-12-15"
+    },
+    "tn_tdec_hhw": {
+      "title": "TDEC Household Hazardous Waste Program",
+      "url": "https://www.tn.gov/environment/program-areas/solid-waste/materials-management/hhw-program.html",
+      "last_checked": "2026-12-15"
+    },
+    "tn_columbia_faq": {
+      "title": "City of Columbia FAQ: Maury County convenience centers (Public Works)",
+      "url": "https://columbiatn.gov/m/faq?cat=22",
+      "last_checked": "2026-12-15"
+    },
+    "district_1_area_items_1": {
+      "title": "District 1 area: Solid waste",
+      "url": "https://www.tn.gov/environment/program-areas/solid-waste.html",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No 2027 HHW date",
+      "detail": "Maury County's household hazardous waste day was Sept 19, 2026. No 2027 date is posted. Events are open to all Tennessee residents; no paint, used oil or smoke detectors.",
+      "source": "tn_maury_sw"
+    },
+    {
+      "topic": "Convenience center addresses",
+      "detail": "The county list is a map PDF with cut-off street names, no town or ZIP, and phone numbers without area codes. OneTrip lists the street only. County page names do not match the PDF streets. The PDF cuts off two street names (center 2 prints 'Carters Creek Pik', center 5 prints 'Neeley Hollow R'); Pike and Road are completed from the cut text.",
+      "source": "tn_maury_cc_pdf"
+    },
+    {
+      "topic": "Main office and transfer station",
+      "detail": "1233 Lawson White Drive, Columbia, TN 38401. Takes tires (from $5, call (931) 375-6402 first) and scrap metal free. Open Mon-Fri 7 am to 3 pm, closed 12 pm to 12:30 pm for lunch. Not listed as a facility because the county page does not list household items there.",
+      "source": "tn_maury_sw"
+    },
+    {
+      "topic": "Holidays",
+      "detail": "Closed 2026-12-24, 12-25, 12-31 and 2027-01-01.",
+      "source": "tn_maury_sw"
+    },
+    {
+      "topic": "State mobile HHW",
+      "detail": "TDEC mobile events no longer take paint, alkaline batteries or electronics. TDEC lists no Maury dates and no 2027 schedule yet.",
+      "source": "tn_tdec_hhw"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Maury County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "tn_maury_sw"
+    }
+  ],
+  "facilities": {
+    "tn_maury_cc1": {
+      "name": "Maury County Convenience Center #1 (1984 Bear Creek Pike)",
+      "address": "1984 Bear Creek Pike, Maury County, TN (town and ZIP not printed on county list)",
+      "where": "Staffed county convenience center. County page names the 9 centers: Bear Creek (412), Hwy 7, Carters Creek, Tindell Lane, Fountain Heights (Glendale), Mt Pleasant, Theta, Shouse, Hwy 31; the PDF lists them by street only, so names cannot be matched to streets.",
+      "regular_hours": {
+        "Mon": [
+          [
+            "07:30",
+            "17:00"
+          ]
+        ],
+        "Tue": [
+          [
+            "07:30",
+            "17:00"
+          ]
+        ],
+        "Wed": [
+          [
+            "07:30",
+            "17:00"
+          ]
+        ],
+        "Thu": [
+          [
+            "07:30",
+            "17:00"
+          ]
+        ],
+        "Fri": [
+          [
+            "07:30",
+            "17:00"
+          ]
+        ],
+        "Sat": [
+          [
+            "07:30",
+            "17:00"
+          ]
+        ]
+      },
+      "phone": null,
+      "sources": [
+        "tn_maury_sw",
+        "tn_maury_cc_pdf"
+      ],
+      "schedule_notes": [
+        "Monday to Saturday, 7:30 am to 5:00 pm. Same hours at all 9 centers.",
+        "Limit 2 cubic yards (a full pickup bed) per day. No business waste."
+      ],
+      "closures": [
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-31",
+        "2027-01-01"
+      ],
+      "closures_checked": true,
+      "eligibility_known": true,
+      "eligibility": [
+        "Residents of Maury County only. Proof of residency is required."
+      ],
+      "prep": [
+        "Paint: limit 5 gallons per day per household, moved into smaller containers.",
+        "Refrigerators, freezers and air conditioners must be empty."
+      ]
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "facility",
+        "facility": "tn_maury_cc1",
+        "why": "The county says all convenience centers take televisions and other electronic devices free. Other centers take it too: #2, #3, #4, #5, #6, #7, #8, #9 (see list).",
+        "sources": [
+          "tn_maury_sw"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "facility",
+        "facility": "tn_maury_cc1",
+        "why": "The county says all convenience centers take televisions and other electronic devices free. Other centers take it too: #2, #3, #4, #5, #6, #7, #8, #9 (see list).",
+        "sources": [
+          "tn_maury_sw"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The county page does not say if plastic bags are taken. Call Maury County Solid Waste at (931) 375-6401. Call Maury County Solid Waste at 931-375-6401.",
+        "sources": [
+          "tn_maury_sw"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "facility",
+          "facility": "tn_maury_cc1",
+          "why": "The county says all convenience centers take oil-based paint free, up to 5 gallons per day per household, in smaller containers. Other centers take it too: #2, #3, #4, #5, #6, #7, #8, #9 (see list).",
+          "sources": [
+            "tn_maury_sw",
+            "tn_tdec_hhw"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "home",
+          "why": "No trip needed: TDEC says latex paint can be dried out and put in regular trash. The county centers also take latex paint (5 gallons per day per household) if you prefer.",
+          "sources": [
+            "tn_tdec_hhw",
+            "tn_maury_sw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. The county says all convenience centers take oil-based paint free, up to 5 gallons per day per household, in smaller containers. Other centers take it too: #2, #3, #4, #5, #6, #7, #8, #9 (see list). No trip needed: TDEC says latex paint can be dried out and put in regular trash. The county centers also take latex paint (5 gallons per day per household) if you prefer. Call Maury County Solid Waste at 931-375-6401.",
+          "sources": [
+            "tn_maury_sw",
+            "tn_tdec_hhw"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "home",
+          "why": "No trip needed: TDEC says alkaline batteries can go in the regular trash.",
+          "sources": [
+            "tn_tdec_hhw"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "facility",
+          "facility": "tn_maury_cc1",
+          "why": "The county says all convenience centers take lithium batteries free (cell phones, laptop and power tool batteries). It does not list nickel-metal-hydride or nickel-cadmium batteries. TDEC says rechargeable batteries and cell phones can also go to Call2Recycle. Other centers take lithium too: #2, #3, #4, #5, #6, #7, #8, #9 (see list).",
+          "sources": [
+            "tn_maury_sw",
+            "tn_columbia_faq",
+            "tn_tdec_hhw"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "facility",
+          "facility": "tn_maury_cc1",
+          "why": "The county says all convenience centers take lead batteries free. Other centers take it too: #2, #3, #4, #5, #6, #7, #8, #9 (see list).",
+          "sources": [
+            "tn_maury_sw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. No trip needed: TDEC says alkaline batteries can go in the regular trash. The county says all convenience centers take lithium batteries free (cell phones, laptop and power tool batteries). It does not list nickel-metal-hydride or nickel-cadmium batteries. TDEC says rechargeable batteries and cell phones can also go to Call2Recycle. Other centers take lithium too: #2, #3, #4, #5, #6, #7, #8, #9 (see list). The county says all convenience centers take lead batteries free. Other centers take it too: #2, #3, #4, #5, #6, #7, #8, #9 (see list). Call Maury County Solid Waste at 931-375-6401.",
+          "sources": [
+            "tn_tdec_hhw",
+            "tn_maury_sw",
+            "tn_columbia_faq"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "The county's HHW events do not take used oil, and the convenience center list does not include it. Call the state used oil hotline at 800-287-9013 for a nearby site. Call Maury County Solid Waste at 931-375-6401.",
+        "sources": [
+          "tn_maury_sw",
+          "tn_tdec_hhw"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "The county holds a household hazardous waste day once a year at 1233 Lawson White Drive, Columbia. The last posted date, Sept 19, 2026, has passed and no 2027 date is posted. Call (931) 375-6401. Call Maury County Solid Waste at 931-375-6401.",
+        "sources": [
+          "tn_maury_sw",
+          "tn_tdec_hhw"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The county page does not say if clothing or textiles are taken. Call Maury County Solid Waste at (931) 375-6401. Call Maury County Solid Waste at 931-375-6401.",
+        "sources": [
+          "tn_maury_sw"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "The county page does not list yard waste. Call Maury County Solid Waste at (931) 375-6401. Call Maury County Solid Waste at 931-375-6401.",
+        "sources": [
+          "tn_maury_sw"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "tn_columbia_faq",
+          "tn_maury_sw"
+        ],
+        "why": "OneTrip couldn't confirm District 1 area's curbside pickup for paper and cardboard. Call Maury County Solid Waste at 931-375-6401."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "Neither the county nor TDEC says how to dispose of empty aerosol cans. Call Maury County Solid Waste at (931) 375-6401. Call Maury County Solid Waste at 931-375-6401.",
+          "sources": [
+            "tn_maury_sw",
+            "tn_tdec_hhw"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "TDEC says household hazardous waste events take aerosols, but paint is not accepted there and no Maury event is posted. Call (931) 375-6401. Call Maury County Solid Waste at 931-375-6401.",
+          "sources": [
+            "tn_maury_sw",
+            "tn_tdec_hhw"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "TDEC says household hazardous waste events take aerosols, but no Maury County event date for 2027 is posted. Call (931) 375-6401. Call Maury County Solid Waste at 931-375-6401.",
+          "sources": [
+            "tn_maury_sw",
+            "tn_tdec_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. TDEC says household hazardous waste events take aerosols, but paint is not accepted there and no Maury event is posted. Call (931) 375-6401. TDEC says household hazardous waste events take aerosols, but no Maury County event date for 2027 is posted. Call (931) 375-6401. Call Maury County Solid Waste at 931-375-6401.",
+          "sources": [
+            "tn_maury_sw",
+            "tn_tdec_hhw"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find District 1 area's policy for bottles and cans, so it won't guess. Call Maury County Solid Waste at 931-375-6401.",
+        "sources": [
+          "district_1_area_items_1"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 1 area's policy for fluorescent tubes, so it won't guess. Call Maury County Solid Waste at 931-375-6401.",
+          "sources": [
+            "district_1_area_items_1"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 1 area's policy for CFLs, so it won't guess. Call Maury County Solid Waste at 931-375-6401.",
+          "sources": [
+            "district_1_area_items_1"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 1 area's policy for LED and older-style bulbs, so it won't guess. Call Maury County Solid Waste at 931-375-6401.",
+          "sources": [
+            "district_1_area_items_1"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Maury County Solid Waste at 931-375-6401.",
+          "sources": [
+            "district_1_area_items_1"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find District 1 area's policy for car tires, so it won't guess. Call Maury County Solid Waste at 931-375-6401.",
+        "sources": [
+          "district_1_area_items_1"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 1 area's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Maury County Solid Waste at 931-375-6401.",
+          "sources": [
+            "district_1_area_items_1"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 1 area's policy for large appliances, so it won't guess. Call Maury County Solid Waste at 931-375-6401.",
+          "sources": [
+            "district_1_area_items_1"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 1 area's policy for scrap metal, so it won't guess. Call Maury County Solid Waste at 931-375-6401.",
+          "sources": [
+            "district_1_area_items_1"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Maury County Solid Waste at 931-375-6401.",
+          "sources": [
+            "district_1_area_items_1"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 1 area's policy for propane tanks, so it won't guess. Call Maury County Solid Waste at 931-375-6401.",
+          "sources": [
+            "district_1_area_items_1"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where District 1 area sends these, so it won't guess. Never put one in the trash or recycling. Call Maury County Solid Waste at 931-375-6401.",
+          "sources": [
+            "tn_maury_sw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Maury County Solid Waste at 931-375-6401.",
+          "sources": [
+            "district_1_area_items_1"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "tn_maury_sw"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

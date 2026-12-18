@@ -1,0 +1,92 @@
+{
+ "_about": "Which county sites to plan for each area, so residents aren't all sent to one site when a closer one takes the same item. Proposed by an auditor from the county's own text (data/<folder>/county.json) and challenged by a second reader on 2026-12-16. by_site keys are 'site|item'; '*' means every area; by_area puts that area's closest site first. Applied by scripts/build_county_rules.py.",
+ "by_site": {
+  "sumter_pinewood|battery_lead_acid": {
+   "*": [
+    "sumter_pinewood",
+    "sumter_queen_chapel",
+    "sumter_pleasant_grove",
+    "sumter_cane_savannah",
+    "sumter_rainaire",
+    "sumter_stamey",
+    "sumter_bethel_church",
+    "sumter_alligator_branch",
+    "sumter_spencer"
+   ]
+  },
+  "sumter_pinewood|motor_oil": {
+   "*": [
+    "sumter_pinewood",
+    "sumter_queen_chapel",
+    "sumter_pleasant_grove",
+    "sumter_cane_savannah",
+    "sumter_rainaire",
+    "sumter_stamey",
+    "sumter_bethel_church",
+    "sumter_alligator_branch",
+    "sumter_spencer",
+    "sumter_landfill"
+   ]
+  },
+  "sumter_pinewood|cardboard_paper": {
+   "*": [
+    "sumter_pinewood",
+    "sumter_queen_chapel",
+    "sumter_pleasant_grove",
+    "sumter_cane_savannah",
+    "sumter_rainaire",
+    "sumter_stamey",
+    "sumter_bethel_church",
+    "sumter_alligator_branch",
+    "sumter_spencer"
+   ]
+  }
+ },
+ "by_area": {
+  "Privateer area": {
+   "sumter_pinewood|battery_lead_acid": "sumter_pinewood",
+   "sumter_pinewood|motor_oil": "sumter_pinewood",
+   "sumter_pinewood|cardboard_paper": "sumter_pinewood"
+  },
+  "Rembert area": {
+   "sumter_pinewood|battery_lead_acid": "sumter_spencer",
+   "sumter_pinewood|motor_oil": "sumter_spencer",
+   "sumter_pinewood|cardboard_paper": "sumter_spencer"
+  },
+  "Shaw AFB-Horatio area": {
+   "sumter_pinewood|battery_lead_acid": "sumter_cane_savannah",
+   "sumter_pinewood|motor_oil": "sumter_cane_savannah",
+   "sumter_pinewood|cardboard_paper": "sumter_cane_savannah"
+  },
+  "Shiloh area": {
+   "sumter_pinewood|battery_lead_acid": "sumter_pleasant_grove",
+   "sumter_pinewood|motor_oil": "sumter_pleasant_grove",
+   "sumter_pinewood|cardboard_paper": "sumter_pleasant_grove"
+  },
+  "Sumter area": {
+   "sumter_pinewood|battery_lead_acid": "sumter_pinewood",
+   "sumter_pinewood|motor_oil": "sumter_pinewood",
+   "sumter_pinewood|cardboard_paper": "sumter_pinewood"
+  },
+  "Sumter North area": {
+   "sumter_pinewood|battery_lead_acid": "sumter_rainaire",
+   "sumter_pinewood|motor_oil": "sumter_rainaire",
+   "sumter_pinewood|cardboard_paper": "sumter_rainaire"
+  },
+  "Sumter Northeast area": {
+   "sumter_pinewood|battery_lead_acid": "sumter_stamey",
+   "sumter_pinewood|motor_oil": "sumter_stamey",
+   "sumter_pinewood|cardboard_paper": "sumter_stamey"
+  },
+  "Sumter Southeast area": {
+   "sumter_pinewood|battery_lead_acid": "sumter_queen_chapel",
+   "sumter_pinewood|motor_oil": "sumter_queen_chapel",
+   "sumter_pinewood|cardboard_paper": "sumter_queen_chapel"
+  },
+  "Sumter Southwest area": {
+   "sumter_pinewood|battery_lead_acid": "sumter_cane_savannah",
+   "sumter_pinewood|motor_oil": "sumter_cane_savannah",
+   "sumter_pinewood|cardboard_paper": "sumter_cane_savannah"
+  }
+ }
+}

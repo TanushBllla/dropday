@@ -1,0 +1,471 @@
+{
+  "region": "Gills Creek district, Franklin County, VA",
+  "town": {
+    "name": "Gills Creek district",
+    "county": "Franklin County, VA",
+    "geoid": "5106793703",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.franklincountyva.gov/389/Solid-Waste, call Franklin County Solid Waste at 540-489-1600.",
+  "sources": {
+    "va_fc_solidwaste": {
+      "title": "Solid Waste | Franklin County, VA",
+      "url": "https://www.franklincountyva.gov/389/Solid-Waste",
+      "last_checked": "2026-12-15"
+    },
+    "va_fc_recycling": {
+      "title": "Recycling | Franklin County, VA",
+      "url": "https://www.franklincountyva.gov/390/Recycling",
+      "last_checked": "2026-12-15"
+    },
+    "va_fc_manned": {
+      "title": "Manned Compactor Sites | Franklin County, VA",
+      "url": "https://www.franklincountyva.gov/391/Manned-Green-Box-Sites",
+      "last_checked": "2026-12-15"
+    },
+    "va_fc_rules_waste": {
+      "title": "Rules for Residential Waste (PDF)",
+      "url": "https://www.franklincountyva.gov/DocumentCenter/View/1486/Rules-For-Residential-Waste-PDF",
+      "last_checked": "2026-12-15"
+    },
+    "va_fc_rules_brush": {
+      "title": "Rules for Residential Brush (PDF)",
+      "url": "https://www.franklincountyva.gov/DocumentCenter/View/1485/Rules-For-Residential-Brush-PDF",
+      "last_checked": "2026-12-15"
+    },
+    "va_fc_faq_oil": {
+      "title": "FAQ: Will the landfill accept waste oil or gas tanks?",
+      "url": "https://www.franklincountyva.gov/FAQ.aspx?QID=129",
+      "last_checked": "2026-12-15"
+    },
+    "va_fc_sites": {
+      "title": "Franklin County recycling facility list",
+      "url": "https://www.franklincountyva.gov/BusinessDirectoryII.aspx?lngBusinessCategoryID=22",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "State site blocked",
+      "detail": "The Virginia DEQ website refused access (403), so state law on bans, paint and battery programs was not checked.",
+      "source": "va_fc_solidwaste"
+    },
+    {
+      "topic": "Household hazardous waste",
+      "detail": "No county household hazardous waste day or program was found on the county pages.",
+      "source": "va_fc_rules_waste"
+    },
+    {
+      "topic": "Staffed sites",
+      "detail": "The county has 10 manned and 25 unmanned green box sites. The page gives hours 7 am to 7 pm Mon-Fri, 8 am to 6 pm Sat, 10 am to 6 pm Sun, but does not say which sites are manned, so they are not listed as facilities. Attendants may ask for proof of residency.",
+      "source": "va_fc_manned"
+    },
+    {
+      "topic": "Landfill closure dates",
+      "detail": "The county lists closed holidays by name, not by date; 2026-12-25 and 2027-01-01 are the expected closures.",
+      "source": "va_fc_solidwaste"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Franklin County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "va_fc_solidwaste"
+    }
+  ],
+  "facilities": {
+    "va_fc_landfill": {
+      "name": "Franklin County Landfill",
+      "address": "9340 Virgil H. Goode Highway, Rocky Mount, VA 24151",
+      "where": "Route 220 South, Rocky Mount",
+      "regular_hours": {
+        "Mon": [
+          [
+            "07:30",
+            "16:00"
+          ]
+        ],
+        "Tue": [
+          [
+            "07:30",
+            "16:00"
+          ]
+        ],
+        "Wed": [
+          [
+            "07:30",
+            "16:00"
+          ]
+        ],
+        "Thu": [
+          [
+            "07:30",
+            "16:00"
+          ]
+        ],
+        "Fri": [
+          [
+            "07:30",
+            "16:00"
+          ]
+        ],
+        "Sat": [
+          [
+            "07:00",
+            "12:00"
+          ]
+        ]
+      },
+      "phone": "540-489-1600",
+      "sources": [
+        "va_fc_solidwaste",
+        "va_fc_faq_oil",
+        "va_fc_recycling",
+        "va_fc_rules_waste"
+      ],
+      "schedule_notes": [
+        "Holiday hours are 7:30 am to 3 pm.",
+        "Closed Sundays, Thanksgiving Day, Christmas Day and New Year's Day."
+      ],
+      "closures": [
+        "2026-12-25",
+        "2027-01-01"
+      ],
+      "closures_checked": false,
+      "eligibility_known": true,
+      "eligibility": [
+        "The county says the landfill is open to the public six days a week. Commercial and construction waste pay tipping fees. Waste oil is accepted from homeowners only.",
+        "The county's residents-only rule with possible proof of residency (driver's license, vehicle registration or paid county tax receipt) is posted for the green box sites; bring one of these anyway.",
+        "Cash or check only; no debit or credit cards."
+      ],
+      "prep": [
+        "Residential loads only. Commercial waste has fees.",
+        "Lead-acid batteries are not accepted."
+      ]
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "The county says TVs, computers and other electronics can be placed in the compactors at its manned sites, and computers can be recycled at Goodwill in Rocky Mount (540-463-0296) or Moneta (540-719-1503). The county page does not say which option it prefers. Call Solid Waste at 540-489-1600. Virginia state policies were not read (the state site refused access). Call Franklin County Solid Waste at 540-489-1600.",
+        "sources": [
+          "va_fc_rules_waste",
+          "va_fc_recycling"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "The county says TVs, computers and other electronics can be placed in the compactors at its manned sites, and computers can be recycled at Goodwill in Rocky Mount (540-463-0296) or Moneta (540-719-1503). The county page does not say which option it prefers. Call Solid Waste at 540-489-1600. Virginia state policies were not read (the state site refused access). Call Franklin County Solid Waste at 540-489-1600.",
+        "sources": [
+          "va_fc_rules_waste",
+          "va_fc_recycling"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The county says plastic and brown paper bags can be recycled at local food stores. The county does not name a store. Call Franklin County Solid Waste at 540-489-1600.",
+        "sources": [
+          "va_fc_recycling"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "The county says no free liquids, including paint, stain or oil, are accepted at its sites. No oil-based paint program was found on the county pages. Call 540-489-1600. Call Franklin County Solid Waste at 540-489-1600.",
+          "sources": [
+            "va_fc_rules_waste",
+            "va_fc_manned"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "The county says paint cans are accepted at its manned sites if the paint is dried up with cat litter or sawdust. No flowing liquids. The county has no curbside pickup, and its pages do not say which sites are manned, so call 540-489-1600 before you go. Call Franklin County Solid Waste at 540-489-1600.",
+          "sources": [
+            "va_fc_manned",
+            "va_fc_rules_waste"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. The county says no free liquids, including paint, stain or oil, are accepted at its sites. No oil-based paint program was found on the county pages. Call 540-489-1600. The county says paint cans are accepted at its manned sites if the paint is dried up with cat litter or sawdust. No flowing liquids. The county has no curbside pickup, and its pages do not say which sites are manned, so call 540-489-1600 before you go. Call Franklin County Solid Waste at 540-489-1600.",
+          "sources": [
+            "va_fc_rules_waste",
+            "va_fc_manned"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "The county pages do not say anything about alkaline batteries. Call 540-489-1600. Call Franklin County Solid Waste at 540-489-1600.",
+          "sources": [
+            "va_fc_solidwaste",
+            "va_fc_sites"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "The county pages do not list rechargeable, lithium or button batteries, and no household hazardous waste program was found. Call 540-489-1600 before you go. Call Franklin County Solid Waste at 540-489-1600.",
+          "sources": [
+            "va_fc_solidwaste",
+            "va_fc_sites"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "The county says lead acid batteries are not accepted at the Franklin County Landfill. The county pages do not say where to take them. Call 540-489-1600. Call Franklin County Solid Waste at 540-489-1600.",
+          "sources": [
+            "va_fc_solidwaste"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. The county pages do not say anything about alkaline batteries. Call 540-489-1600. The county pages do not list rechargeable, lithium or button batteries, and no household hazardous waste program was found. Call 540-489-1600 before you go. The county says lead acid batteries are not accepted at the Franklin County Landfill. The county pages do not say where to take them. Call 540-489-1600. Call Franklin County Solid Waste at 540-489-1600.",
+          "sources": [
+            "va_fc_solidwaste",
+            "va_fc_sites"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "facility",
+        "facility": "va_fc_landfill",
+        "why": "The county says the landfill accepts waste oil from homeowners only. The landfill has a waste oil tank. Bring proof of Franklin County residency in case you are asked.",
+        "sources": [
+          "va_fc_faq_oil",
+          "va_fc_solidwaste",
+          "va_fc_rules_waste"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "The county says no hazardous, toxic or medical waste is accepted at its sites. No household hazardous waste day was found. Call 540-489-1600. Call Franklin County Solid Waste at 540-489-1600.",
+        "sources": [
+          "va_fc_rules_waste"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The county says clothing can be recycled at Goodwill in Rocky Mount (540-463-0296) or Moneta (540-719-1503), or donated to the Family Resource Center by calling 540-483-5088. Call Franklin County Solid Waste at 540-489-1600.",
+        "sources": [
+          "va_fc_recycling"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "facility",
+        "facility": "va_fc_landfill",
+        "why": "The county says all brush should go to the Franklin County Landfill. The Hardy and Lake Watch sites have a box for small amounts of residential brush; cut it small. Whole bushes, small trees, logs and truck or trailer loads are not allowed there.",
+        "sources": [
+          "va_fc_solidwaste",
+          "va_fc_manned",
+          "va_fc_rules_brush"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "va_fc_recycling",
+          "va_fc_solidwaste"
+        ],
+        "why": "OneTrip couldn't confirm Gills Creek district's curbside pickup for paper and cardboard. Call Franklin County Solid Waste at 540-489-1600."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The county pages do not mention aerosol cans. Call 540-489-1600. Call Franklin County Solid Waste at 540-489-1600.",
+          "sources": [
+            "va_fc_solidwaste",
+            "va_fc_sites"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "The county pages do not mention spray paint cans, and hazardous waste is not accepted at county sites. Call 540-489-1600. Call Franklin County Solid Waste at 540-489-1600.",
+          "sources": [
+            "va_fc_rules_waste"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "The county pages do not mention aerosol cans, and hazardous waste is not accepted at county sites. Call 540-489-1600. Call Franklin County Solid Waste at 540-489-1600.",
+          "sources": [
+            "va_fc_rules_waste"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. The county pages do not mention spray paint cans, and hazardous waste is not accepted at county sites. Call 540-489-1600. The county pages do not mention aerosol cans, and hazardous waste is not accepted at county sites. Call 540-489-1600. Call Franklin County Solid Waste at 540-489-1600.",
+          "sources": [
+            "va_fc_rules_waste"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Gills Creek district's policy for bottles and cans, so it won't guess. Call Franklin County Solid Waste at 540-489-1600.",
+        "sources": [
+          "va_fc_sites"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Gills Creek district's policy for fluorescent tubes, so it won't guess. Call Franklin County Solid Waste at 540-489-1600.",
+          "sources": [
+            "va_fc_sites"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Gills Creek district's policy for CFLs, so it won't guess. Call Franklin County Solid Waste at 540-489-1600.",
+          "sources": [
+            "va_fc_sites"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Gills Creek district's policy for LED and older-style bulbs, so it won't guess. Call Franklin County Solid Waste at 540-489-1600.",
+          "sources": [
+            "va_fc_sites"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Franklin County Solid Waste at 540-489-1600.",
+          "sources": [
+            "va_fc_sites"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Gills Creek district's policy for car tires, so it won't guess. Call Franklin County Solid Waste at 540-489-1600.",
+        "sources": [
+          "va_fc_sites"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Gills Creek district's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Franklin County Solid Waste at 540-489-1600.",
+          "sources": [
+            "va_fc_sites"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Gills Creek district's policy for large appliances, so it won't guess. Call Franklin County Solid Waste at 540-489-1600.",
+          "sources": [
+            "va_fc_sites"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Gills Creek district's policy for scrap metal, so it won't guess. Call Franklin County Solid Waste at 540-489-1600.",
+          "sources": [
+            "va_fc_sites"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Franklin County Solid Waste at 540-489-1600.",
+          "sources": [
+            "va_fc_sites"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Gills Creek district's policy for propane tanks, so it won't guess. Call Franklin County Solid Waste at 540-489-1600.",
+          "sources": [
+            "va_fc_sites"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Gills Creek district sends these, so it won't guess. Never put one in the trash or recycling. Call Franklin County Solid Waste at 540-489-1600.",
+          "sources": [
+            "va_fc_solidwaste"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Franklin County Solid Waste at 540-489-1600.",
+          "sources": [
+            "va_fc_sites"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "va_fc_solidwaste"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

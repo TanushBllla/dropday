@@ -1,0 +1,392 @@
+{
+  "region": "Liberty township, Tipton County, IN",
+  "town": {
+    "name": "Liberty township",
+    "county": "Tipton County, IN",
+    "geoid": "1815943416",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.tiptongov.com/county/department/index.php?structureid=42, call Tipton County Solid Waste Management District at (765) 675-9006.",
+  "sources": {
+    "in_tipton_dept": {
+      "title": "Tipton County Solid Waste Management District (department page, office hours, address)",
+      "url": "https://www.tiptongov.com/county/department/index.php?structureid=42",
+      "last_checked": "2026-12-15"
+    },
+    "in_tipton_accepts": {
+      "title": "Tipton County Solid Waste: What Can Be Recycled? and household hazardous waste list",
+      "url": "https://www.tiptongov.com/egov/documents/1777324029_18643.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "in_tipton_events": {
+      "title": "Tipton County Solid Waste: Upcoming Events/Recent Events",
+      "url": "https://www.tiptongov.com/county/topic/index.php?topicid=71&structureid=42",
+      "last_checked": "2026-12-15"
+    },
+    "in_idem_ecycle": {
+      "title": "IDEM: Electronic Waste (items households may not throw away)",
+      "url": "https://www.in.gov/idem/recycle/electronic-waste/",
+      "last_checked": "2026-12-15"
+    },
+    "in_idem_hhw": {
+      "title": "IDEM: Household Hazardous Wastes",
+      "url": "https://www.in.gov/idem/health/household-hazardous-wastes/",
+      "last_checked": "2026-12-15"
+    },
+    "in_idem_where": {
+      "title": "IDEM Recycle Indiana: Where to Recycle",
+      "url": "https://www.in.gov/idem/recycle/where-to-recycle/",
+      "last_checked": "2026-12-15"
+    },
+    "in_idem_swmd": {
+      "title": "IDEM: Solid Waste Management Districts",
+      "url": "https://www.in.gov/idem/recycle/solid-waste-management-districts",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No event dates",
+      "detail": "No household hazardous waste event dates or 2027 dates are posted. The fee list says hazardous waste is taken at the district center, but no drop-off hours are posted.",
+      "source": "in_tipton_events"
+    },
+    {
+      "topic": "Fees may be old",
+      "detail": "The fee list says 'As of 9/21/21' and fees are cash only. Confirm prices when you call.",
+      "source": "in_tipton_accepts"
+    },
+    {
+      "topic": "Hours",
+      "detail": "Only office hours (Tue-Fri 8-5, Sat 8-noon) are posted. Drop-off hours are not listed, so every county drop-off item is set to verify.",
+      "source": "in_tipton_dept"
+    },
+    {
+      "topic": "Shred days and medicine",
+      "detail": "The district holds shred days in April and October (call for dates). Medicine drop boxes are at the Tipton Police Department and the Court House.",
+      "source": "in_tipton_events"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Tipton County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "in_tipton_dept"
+    }
+  ],
+  "facilities": {},
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "The county recycling center takes electronics for a fee of $5 per item (TVs are charged by weight). Indiana law bars households from throwing away TVs, computers, monitors, printers and similar devices. The county posts office hours but not drop-off hours, so call (765) 675-9006 first. Recycling center: 814 Development Dr, Tipton. Call Tipton County Solid Waste Management District at (765) 675-9006.",
+        "sources": [
+          "in_tipton_accepts",
+          "in_idem_ecycle"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "The county recycling center takes electronics for a fee of $5 per item (TVs are charged by weight). Indiana law bars households from throwing away TVs, computers, monitors, printers and similar devices. The county posts office hours but not drop-off hours, so call (765) 675-9006 first. Recycling center: 814 Development Dr, Tipton. Call Tipton County Solid Waste Management District at (765) 675-9006.",
+        "sources": [
+          "in_tipton_accepts",
+          "in_idem_ecycle"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The county list names plastic containers marked 1-7 but does not mention plastic bags or film. Call (765) 675-9006 before bringing them. Call Tipton County Solid Waste Management District at (765) 675-9006.",
+        "sources": [
+          "in_tipton_accepts"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "The county takes oil-based paint, varnish and thinner as household hazardous waste, $5 per gallon with a 1 gallon minimum. The label must be readable. The county posts office hours but not drop-off hours, so call (765) 675-9006 first. Recycling center: 814 Development Dr, Tipton. Call Tipton County Solid Waste Management District at (765) 675-9006.",
+          "sources": [
+            "in_tipton_accepts"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "home",
+          "why": "No trip needed: the county says latex paint is water-based. Take the lid off, let it dry, and put the can in your regular trash. IDEM says the same for dried paint.",
+          "sources": [
+            "in_tipton_accepts",
+            "in_idem_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. The county takes oil-based paint, varnish and thinner as household hazardous waste, $5 per gallon with a 1 gallon minimum. The label must be readable. The county posts office hours but not drop-off hours, so call (765) 675-9006 first. Recycling center: 814 Development Dr, Tipton. No trip needed: the county says latex paint is water-based. Take the lid off, let it dry, and put the can in your regular trash. IDEM says the same for dried paint. Call Tipton County Solid Waste Management District at (765) 675-9006.",
+          "sources": [
+            "in_tipton_accepts",
+            "in_idem_hhw"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "home",
+          "why": "No trip needed: the county says alkaline batteries can go in your trash.",
+          "sources": [
+            "in_tipton_accepts"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "The county recycling center accepts lithium and rechargeable batteries. Cell phones are also accepted. The county posts office hours but not drop-off hours, so call (765) 675-9006 first. Recycling center: 814 Development Dr, Tipton. Call Tipton County Solid Waste Management District at (765) 675-9006.",
+          "sources": [
+            "in_tipton_accepts"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "IDEM says car batteries may not go in a landfill and sellers must take an old one when you buy a new one. The county list does not mention them, so return it to a seller or call (765) 675-9006. Call Tipton County Solid Waste Management District at (765) 675-9006.",
+          "sources": [
+            "in_idem_hhw",
+            "in_tipton_accepts"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. No trip needed: the county says alkaline batteries can go in your trash. The county recycling center accepts lithium and rechargeable batteries. Cell phones are also accepted. The county posts office hours but not drop-off hours, so call (765) 675-9006 first. Recycling center: 814 Development Dr, Tipton. IDEM says car batteries may not go in a landfill and sellers must take an old one when you buy a new one. The county list does not mention them, so return it to a seller or call (765) 675-9006. Call Tipton County Solid Waste Management District at (765) 675-9006.",
+          "sources": [
+            "in_tipton_accepts",
+            "in_idem_hhw"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "The county takes motor oil, antifreeze and brake fluid from households, $5 per gallon with a 1 gallon minimum. IDEM says many oil-change shops also take used oil. The county posts office hours but not drop-off hours, so call (765) 675-9006 first. Recycling center: 814 Development Dr, Tipton. Call Tipton County Solid Waste Management District at (765) 675-9006.",
+        "sources": [
+          "in_tipton_accepts",
+          "in_idem_hhw"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "The county takes household cleaners, drain openers, pesticides and pool chemicals from residents at $1 per container up to 1 gallon. Containers must be labeled and no larger than 5 gallons. The county posts office hours but not drop-off hours, so call (765) 675-9006 first. Recycling center: 814 Development Dr, Tipton. Call Tipton County Solid Waste Management District at (765) 675-9006.",
+        "sources": [
+          "in_tipton_accepts"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The county says clothing and shoes are not accepted at its recycling center. The pages name no other textile drop-off, so call (765) 675-9006 to ask. Call Tipton County Solid Waste Management District at (765) 675-9006.",
+        "sources": [
+          "in_tipton_accepts"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "No county or state page we found says where Tipton County residents take yard waste. Call the district at (765) 675-9006. Call Tipton County Solid Waste Management District at (765) 675-9006.",
+        "sources": [
+          "in_tipton_dept"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "in_tipton_accepts"
+        ],
+        "why": "OneTrip couldn't confirm Liberty township's curbside pickup for paper and cardboard. Call Tipton County Solid Waste Management District at (765) 675-9006."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "Neither the county nor IDEM pages we found say how to handle empty aerosol cans. Call (765) 675-9006. Call Tipton County Solid Waste Management District at (765) 675-9006.",
+          "sources": [
+            "in_tipton_accepts"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "The county list names paint and chemicals but not spray paint cans that are not empty. Call (765) 675-9006 before bringing them. Call Tipton County Solid Waste Management District at (765) 675-9006.",
+          "sources": [
+            "in_tipton_accepts"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "The county list does not name aerosol cans that are not empty. Call (765) 675-9006 before bringing them. Call Tipton County Solid Waste Management District at (765) 675-9006.",
+          "sources": [
+            "in_tipton_accepts"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. The county list names paint and chemicals but not spray paint cans that are not empty. Call (765) 675-9006 before bringing them. The county list does not name aerosol cans that are not empty. Call (765) 675-9006 before bringing them. Call Tipton County Solid Waste Management District at (765) 675-9006.",
+          "sources": [
+            "in_tipton_accepts"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Liberty township's policy for bottles and cans, so it won't guess. Call Tipton County Solid Waste Management District at (765) 675-9006.",
+        "sources": [
+          "in_idem_where"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Liberty township's policy for fluorescent tubes, so it won't guess. Call Tipton County Solid Waste Management District at (765) 675-9006.",
+          "sources": [
+            "in_idem_where"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Liberty township's policy for CFLs, so it won't guess. Call Tipton County Solid Waste Management District at (765) 675-9006.",
+          "sources": [
+            "in_idem_where"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Liberty township's policy for LED and older-style bulbs, so it won't guess. Call Tipton County Solid Waste Management District at (765) 675-9006.",
+          "sources": [
+            "in_idem_where"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Tipton County Solid Waste Management District at (765) 675-9006.",
+          "sources": [
+            "in_idem_where"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Liberty township's policy for car tires, so it won't guess. Call Tipton County Solid Waste Management District at (765) 675-9006.",
+        "sources": [
+          "in_idem_where"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Liberty township's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Tipton County Solid Waste Management District at (765) 675-9006.",
+          "sources": [
+            "in_idem_where"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Liberty township's policy for large appliances, so it won't guess. Call Tipton County Solid Waste Management District at (765) 675-9006.",
+          "sources": [
+            "in_idem_where"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Liberty township's policy for scrap metal, so it won't guess. Call Tipton County Solid Waste Management District at (765) 675-9006.",
+          "sources": [
+            "in_idem_where"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Tipton County Solid Waste Management District at (765) 675-9006.",
+          "sources": [
+            "in_idem_where"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Liberty township's policy for propane tanks, so it won't guess. Call Tipton County Solid Waste Management District at (765) 675-9006.",
+          "sources": [
+            "in_idem_where"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Liberty township sends these, so it won't guess. Never put one in the trash or recycling. Call Tipton County Solid Waste Management District at (765) 675-9006.",
+          "sources": [
+            "in_tipton_dept"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Tipton County Solid Waste Management District at (765) 675-9006.",
+          "sources": [
+            "in_idem_where"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "in_tipton_dept"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

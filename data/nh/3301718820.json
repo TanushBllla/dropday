@@ -1,0 +1,476 @@
+{
+  "region": "Dover, Strafford County, NH",
+  "town": {
+    "name": "Dover",
+    "county": "Strafford County, NH",
+    "geoid": "3301718820"
+  },
+  "fallback_contact": "Check https://www.des.nh.gov/waste/household-hazardous-waste, call NH Department of Environmental Services (NHDES), Household Hazardous Waste program at 603-271-2047, or ask Dover at (603) 516-6073.",
+  "sources": {
+    "nh_rsa_149m": {
+      "title": "NH RSA Chapter 149-M, Solid Waste Management (NH General Court, official statute text)",
+      "url": "https://www.gencourt.state.nh.us/rsa/html/X/149-M/149-M-mrg.htm",
+      "last_checked": "2026-12-15"
+    },
+    "nh_rsa_149m_27": {
+      "title": "NH RSA 149-M:27 Disposal Prohibited",
+      "url": "https://www.gencourt.state.nh.us/rsa/html/X/149-M/149-M-27.htm",
+      "last_checked": "2026-12-15"
+    },
+    "paintcare_states": {
+      "title": "PaintCare States (PaintCare, official program site)",
+      "url": "https://www.paintcare.org/paintcare-states/",
+      "last_checked": "2026-12-15"
+    },
+    "nh_des_hhw": {
+      "title": "NH DES Household Hazardous Waste (blocked: HTTP 403, not read; URL as linked from the City of Manchester and City of Portsmouth official pages)",
+      "url": "https://www.des.nh.gov/waste/household-hazardous-waste",
+      "last_checked": "2026-12-15"
+    },
+    "portsmouth_hhw": {
+      "title": "City of Portsmouth Household Hazardous Waste Day (official city page; gives the NH DES HHW phone)",
+      "url": "https://www.portsmouthnh.gov/publicworks/solid-waste-recycling/household-hazardous-waste-day",
+      "last_checked": "2026-12-15"
+    },
+    "manchester_hhw": {
+      "title": "City of Manchester Hazardous Waste (official city page; links to the NH DES HHW page)",
+      "url": "https://www.manchesternh.gov/Departments/Trash-and-Recycling/Hazardous-Waste",
+      "last_checked": "2026-12-15"
+    },
+    "dover_town": {
+      "title": "Dover: recycling and public works",
+      "url": "https://www.dover.nh.gov/government/city-operations/community-services/waste-recycling/",
+      "last_checked": "2026-12-15"
+    },
+    "dover_source_1": {
+      "title": "Recycling Center - City of Dover, NH",
+      "url": "https://www.dover.nh.gov/government/city-operations/community-services/waste-recycling/recycling-center/index.html",
+      "last_checked": "2026-12-15"
+    },
+    "dover_items_1": {
+      "title": "Dover: Waste Management Brochure (PDF)",
+      "url": "https://www.dover.nh.gov/Assets/government/city-operations/2document/community-services/waste-recycling/Waste%20Management%20Brochure.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "dover_items_2": {
+      "title": "Dover: Recycling information (PDF)",
+      "url": "https://www.dover.nh.gov/Assets/government/city-operations/2document/community-services/waste-recycling/Talking%20Trash_REV03212023.pdf",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No statewide facility",
+      "detail": "OneTrip found no drop-off facility open to every New Hampshire resident. Towns mostly run their own transfer stations and household hazardous waste days.",
+      "source": "nh_rsa_149m"
+    },
+    {
+      "topic": "Electronics and batteries banned from the trash",
+      "detail": "State law bans electronic devices, wet-cell (car) batteries and, since July 1, 2025, lithium-ion batteries from landfills and incinerators.",
+      "source": "nh_rsa_149m_27"
+    },
+    {
+      "topic": "Mercury items banned from the trash",
+      "detail": "State law says no one may knowingly throw mercury-added products in landfills, transfer stations or incinerators; they must be kept separate for recycling or hazardous waste disposal.",
+      "source": "nh_rsa_149m"
+    },
+    {
+      "topic": "Yard waste banned from landfills",
+      "detail": "State law bans leaves and yard waste from landfills and incinerators.",
+      "source": "nh_rsa_149m_27"
+    },
+    {
+      "topic": "No PaintCare program",
+      "detail": "New Hampshire is not listed on PaintCare's list of states, so there is no PaintCare paint drop-off network here.",
+      "source": "paintcare_states"
+    },
+    {
+      "topic": "State agency site blocked",
+      "detail": "The NH DES website returned HTTP 403 to OneTrip, so its household hazardous waste collection list and recycling advice were not read.",
+      "source": "nh_des_hhw"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "Plastic policies differ between pages (food/beverage containers up to a one gallon jug vs #1, #2, #5 up to a five gallon bucket); not used for any field.",
+      "source": "dover_town"
+    }
+  ],
+  "facilities": {
+    "dover_dropoff": {
+      "name": "Dover Recycling Center",
+      "address": "265 Mast Road, Dover, NH",
+      "where": "",
+      "regular_hours": {
+        "Tue": [
+          [
+            "08:30",
+            "15:30"
+          ]
+        ],
+        "Thu": [
+          [
+            "08:30",
+            "15:30"
+          ]
+        ],
+        "Sat": [
+          [
+            "08:30",
+            "15:30"
+          ]
+        ]
+      },
+      "phone": "(603) 516-6073",
+      "sources": [
+        "dover_source_1"
+      ],
+      "schedule_notes": [
+        "Hours as published: The Recycling Center, located at 265 Mast Road, has the following hours of operation: Tuesday - 8:30 a.m. to 3:30 p.m. Thursday - 8:30 a.m. to 3:30 p.m. Saturday - 8:30 a.m. to 3:30 p.m. Sunday hours at the Recycling Center begin Nov. 1 The City of Dover Recycling Center will be open additional hours on Sundays, from 8:30 a.m. to 12:30 p.m., from Sunday, Nov. 1, 2026, through Sunday, Dec. 6, 2026",
+        "Seasonal Sunday hours (8:30 a.m. to 12:30 p.m.) ran Nov. 1 - Dec. 6, 2026 and have ended.",
+        "Construction/demolition debris scale closes 15 minutes before the recycling center closes.",
+        "Checks and credit cards only (credit card fee applies)."
+      ],
+      "closures": [],
+      "closures_checked": false,
+      "eligibility_known": true,
+      "eligibility": [
+        "Recycling Center Permits are issued annually at the City Clerk's Office.",
+        "Please bring your current vehicle registration and ID when requesting a permit.",
+        "There is no charge for a permit.",
+        "No padded bulky items (couches, mattresses, box springs, etc.) or trash are accepted at the Recycling Center.",
+        "Construction/demolition debris: residents $.10 per lb with a $5 minimum per load; no larger than one ton dump truck loads.",
+        "Fluorescent bulbs: residents only."
+      ],
+      "prep": []
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "facility",
+        "facility": "dover_dropoff",
+        "why": "Dover Recycling Center takes computers or laptops. Laptops cost $5 at the Recycling Center; CPUs, keyboards and mice are free; monitors $10.",
+        "sources": [
+          "dover_source_1",
+          "dover_town"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "facility",
+        "facility": "dover_dropoff",
+        "why": "Dover Recycling Center takes TVs or other electronics.",
+        "sources": [
+          "dover_source_1"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip could not find a statewide rule for plastic bags. Check with your town transfer station. Ask Dover at (603) 516-6073.",
+        "sources": [
+          "nh_rsa_149m"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "New Hampshire is not on PaintCare's list of states, so there is no PaintCare paint drop-off network here. Ask your town about its household hazardous waste collection day. Ask Dover at (603) 516-6073.",
+          "sources": [
+            "paintcare_states"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "New Hampshire is not on PaintCare's list of states with a paint drop-off program, and OneTrip could not read the state's own advice on latex paint. Ask your town transfer station. Ask Dover at (603) 516-6073. Only empty, air-dried latex paint cans are listed.",
+          "sources": [
+            "paintcare_states",
+            "dover_town"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. New Hampshire is not on PaintCare's list of states, so there is no PaintCare paint drop-off network here. Ask your town about its household hazardous waste collection day. New Hampshire is not on PaintCare's list of states with a paint drop-off program, and OneTrip could not read the state's own advice on latex paint. Ask your town transfer station. Ask Dover at (603) 516-6073.",
+          "sources": [
+            "paintcare_states"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "State law limits mercury in alkaline batteries sold in New Hampshire, but OneTrip could not read state advice on throwing them away. Ask your town transfer station. Ask Dover at (603) 516-6073.",
+          "sources": [
+            "nh_rsa_149m"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "facility",
+          "facility": "dover_dropoff",
+          "why": "Dover Recycling Center takes rechargeable batteries.",
+          "sources": [
+            "dover_source_1"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "facility",
+          "facility": "dover_dropoff",
+          "why": "Dover Recycling Center takes car batteries.",
+          "sources": [
+            "dover_source_1"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. State law limits mercury in alkaline batteries sold in New Hampshire, but OneTrip could not read state advice on throwing them away. Ask your town transfer station. Since July 1, 2025, New Hampshire law (RSA 149-M:27) bans lithium-ion batteries from landfills and incinerators. Ask your town transfer station or household hazardous waste day how to recycle them; OneTrip found no statewide drop-off site. New Hampshire law (RSA 149-M:27) bans wet-cell batteries, such as car batteries, from landfills and incinerators. Ask your town transfer station how it takes them. Ask Dover at (603) 516-6073.",
+          "sources": [
+            "nh_rsa_149m",
+            "nh_rsa_149m_27"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "facility",
+        "facility": "dover_dropoff",
+        "why": "Dover Recycling Center takes used motor oil. Bring oil in clear one-gallon containers labeled with your name; staff inspect it before drop-off. You may not pour it yourself.",
+        "sources": [
+          "dover_source_1",
+          "dover_town"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "In New Hampshire, towns and regions hold their own household hazardous waste collection days. OneTrip could not read the state's list (the NH DES site blocked us), so check your town for dates or call NH DES at 603-271-2047. Ask Dover at (603) 516-6073.",
+        "sources": [
+          "nh_des_hhw",
+          "portsmouth_hhw"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip could not find a statewide rule for clothing and textiles. Check with your town transfer station. Ask Dover at (603) 516-6073.",
+        "sources": [
+          "nh_rsa_149m"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "facility",
+        "facility": "dover_dropoff",
+        "why": "Dover Recycling Center takes brush or leaves.",
+        "sources": [
+          "dover_source_1"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "home",
+        "sources": [
+          "dover_town"
+        ],
+        "why": "No trip needed: Dover collects paper and cardboard at the curb. Flatten boxes, keep paper clean and dry, and never bag recyclables. Check the town's schedule for your day."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "OneTrip could not find a statewide rule for empty aerosol cans. Ask your town transfer station. Ask Dover at (603) 516-6073.",
+          "sources": [
+            "nh_rsa_149m"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "OneTrip could not find statewide advice for spray paint cans that are not empty. Ask your town about its household hazardous waste collection day. Ask Dover at (603) 516-6073.",
+          "sources": [
+            "nh_rsa_149m"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "OneTrip could not find statewide advice for aerosol cans that are not empty. Ask your town about its household hazardous waste collection day. Ask Dover at (603) 516-6073.",
+          "sources": [
+            "nh_rsa_149m"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. OneTrip could not find statewide advice for spray paint cans that are not empty. Ask your town about its household hazardous waste collection day. OneTrip could not find statewide advice for aerosol cans that are not empty. Ask your town about its household hazardous waste collection day. Ask Dover at (603) 516-6073.",
+          "sources": [
+            "nh_rsa_149m"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "home",
+        "why": "No trip needed: Dover collects bottles and cans at the curb. Glass bottles and jars and aluminum, tin and steel cans go in curbside recycling. Rinse and dry; no plastic bags. They are also taken at the Recycling Center.",
+        "sources": [
+          "dover_items_1"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "facility",
+          "facility": "dover_dropoff",
+          "why": "Dover Recycling Center takes fluorescent tubes. Fluorescent and CFL bulbs up to 4 feet long, residents only.",
+          "sources": [
+            "dover_source_1"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "facility",
+          "facility": "dover_dropoff",
+          "why": "Dover Recycling Center takes CFLs. Fluorescent and CFL bulbs up to 4 feet long, residents only.",
+          "sources": [
+            "dover_source_1"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "home",
+          "why": "No trip needed: Dover says LED and older-style bulbs go in your household trash. Incandescent bulbs should be wrapped in newspaper and placed in your trash bag. LED and halogen bulbs are not mentioned.",
+          "sources": [
+            "dover_items_2"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Ask Dover at (603) 516-6073.",
+          "sources": [
+            "dover_source_1",
+            "dover_items_2"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "facility",
+        "facility": "dover_dropoff",
+        "why": "Dover Recycling Center takes car tires. Tires and inner tubes are accepted.",
+        "sources": [
+          "dover_source_1"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "facility",
+          "facility": "dover_dropoff",
+          "why": "Dover Recycling Center takes fridges, freezers and other cooling appliances. Refrigerators, freezers, air conditioners, humidifiers and dehumidifiers: $20 disposal fee each.",
+          "sources": [
+            "dover_source_1"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "facility",
+          "facility": "dover_dropoff",
+          "why": "Dover Recycling Center takes large appliances. Washers, dryers, ovens and dishwashers go in light iron scrap metal.",
+          "sources": [
+            "dover_source_1"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "facility",
+          "facility": "dover_dropoff",
+          "why": "Dover Recycling Center takes scrap metal. Scrap metal, grills and large metal items. Oil tanks must be emptied and cut in half; cut tops off 55-gallon drums.",
+          "sources": [
+            "dover_source_1"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Ask Dover at (603) 516-6073.",
+          "sources": [
+            "dover_source_1"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "facility",
+          "facility": "dover_dropoff",
+          "why": "Dover Recycling Center takes propane tanks. $5.00 for a 20 lb tank; 1 lb tanks are free.",
+          "sources": [
+            "dover_source_1"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Dover sends these, so it won't guess. Never put one in the trash or recycling. Ask Dover at (603) 516-6073.",
+          "sources": [
+            "nh_rsa_149m"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Ask Dover at (603) 516-6073.",
+          "sources": [
+            "dover_source_1"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "nh_rsa_149m"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

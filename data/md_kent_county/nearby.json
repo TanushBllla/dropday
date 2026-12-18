@@ -1,0 +1,49 @@
+{
+ "_about": "Which county sites to plan for each area, so residents aren't all sent to one site when a closer one takes the same item. Proposed by an auditor from the county's own text (data/<folder>/county.json) and challenged by a second reader on 2026-12-15. by_site keys are 'site|item'; '*' means every area; by_area puts that area's closest site first. Applied by scripts/build_county_rules.py.",
+ "by_site": {
+  "md_kent_sharptown|motor_oil": {
+   "*": [
+    "md_kent_sharptown",
+    "md_kent_duckpuddle",
+    "md_kent_nicholson"
+   ]
+  },
+  "md_kent_sharptown|cardboard_paper": {
+   "*": [
+    "md_kent_sharptown",
+    "md_kent_duckpuddle",
+    "md_kent_nicholson"
+   ]
+  }
+ },
+ "by_area": {
+  "Massey area (District 1)": {
+   "md_kent_sharptown|motor_oil": "md_kent_duckpuddle",
+   "md_kent_sharptown|cardboard_paper": "md_kent_duckpuddle"
+  },
+  "Kennedyville area (District 2)": {
+   "md_kent_sharptown|motor_oil": "md_kent_duckpuddle",
+   "md_kent_sharptown|cardboard_paper": "md_kent_duckpuddle"
+  },
+  "Worton (Betterton) area (District 3)": {
+   "md_kent_sharptown|motor_oil": "md_kent_nicholson",
+   "md_kent_sharptown|cardboard_paper": "md_kent_nicholson"
+  },
+  "Chestertown area (District 4)": {
+   "md_kent_sharptown|motor_oil": "md_kent_nicholson",
+   "md_kent_sharptown|cardboard_paper": "md_kent_nicholson"
+  },
+  "Edesville area (District 5)": {
+   "md_kent_sharptown|motor_oil": "md_kent_sharptown",
+   "md_kent_sharptown|cardboard_paper": "md_kent_sharptown"
+  },
+  "Fairlee area (District 6)": {
+   "md_kent_sharptown|motor_oil": "md_kent_sharptown",
+   "md_kent_sharptown|cardboard_paper": "md_kent_sharptown"
+  },
+  "Pomona area (District 7)": {
+   "md_kent_sharptown|motor_oil": "md_kent_nicholson",
+   "md_kent_sharptown|cardboard_paper": "md_kent_nicholson"
+  }
+ }
+}

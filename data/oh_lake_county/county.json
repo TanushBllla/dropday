@@ -1,0 +1,333 @@
+{
+ "_about": "Lake County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Lake County",
+ "state": "OH",
+ "sources": {
+  "oh_lake_recycling": {
+   "title": "Community Recycling Options (Lake County Utilities, Solid Waste Division)",
+   "url": "https://www.lakecountyohio.gov/utilities/community-recycling-options/",
+   "date": "undated web page, 2026 content"
+  },
+  "oh_lake_swd": {
+   "title": "Solid Waste Division, Lake County Utilities",
+   "url": "https://www.lakecountyohio.gov/utilities/solid-waste-division/",
+   "date": "undated web page, current (lists phone and Saturday residents-only rule)"
+  },
+  "oh_lake_hours": {
+   "title": "Landfill Operating Hours and 2026 Holiday Closures",
+   "url": "https://www.lakecountyohio.gov/utilities/landfill-operating-hours/",
+   "date": "undated web page, lists 2026 closures and Jan 1 2027"
+  },
+  "oh_lake_uw_flyer": {
+   "title": "Universal Waste Flyer (Lake County Solid Waste District)",
+   "url": "https://wpassets.lakecountyohio.gov/wp-content/uploads/sites/28/2026/09/17135628/Universal-Waste-Flyer-Updated-8.17.26.pdf",
+   "date": "updated 8.17.26"
+  },
+  "oh_lake_latex": {
+   "title": "How do I dispose of Latex Paint? (Lake County)",
+   "url": "https://wpassets.lakecountyohio.gov/wp-content/uploads/sites/28/2026/09/17140914/Latex-Paint-Disposal.pdf",
+   "date": "2026 (uploaded Sept 2026)"
+  },
+  "oh_lake_swmd": {
+   "title": "Solid Waste Management District, Lake County Utilities",
+   "url": "https://www.lakecountyohio.gov/utilities/solid-waste-management-district/",
+   "date": "undated web page, current"
+  },
+  "oh_epa_swmd_contacts": {
+   "title": "Ohio EPA SWMD Coordinator/Director Report (2024 district reports)",
+   "url": "https://dam.assets.ohio.gov/image/upload/epa.ohio.gov/Portals/34/document/general/swmd_contacts.pdf",
+   "date": "generated Aug 11, 2025"
+  }
+ },
+ "facilities": {
+  "oh_lake_swf": {
+   "name": "Lake County Solid Waste Facility (landfill): recycling bins and e-waste",
+   "address": "2039 Blase Nemeth Rd, Painesville, OH 44077 (Painesville Township)",
+   "where": "Check in at the scale house service window as you enter; recycling bins and the e-waste building are on site.",
+   "phone": "(440) 350-2644",
+   "sources": [
+    "oh_lake_recycling",
+    "oh_lake_swd",
+    "oh_lake_hours"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "07:00",
+      "15:30"
+     ]
+    ],
+    "Tue": [
+     [
+      "07:00",
+      "15:30"
+     ]
+    ],
+    "Wed": [
+     [
+      "07:00",
+      "15:30"
+     ]
+    ],
+    "Thu": [
+     [
+      "07:00",
+      "15:30"
+     ]
+    ],
+    "Fri": [
+     [
+      "07:00",
+      "15:30"
+     ]
+    ],
+    "Sat": [
+     [
+      "09:00",
+      "13:00"
+     ]
+    ],
+    "Sun": []
+   },
+   "schedule_notes": [
+    "E-waste is accepted during all landfill operating hours: Mon-Fri 7:00 am-3:30 pm, Sat 9:00 am-1:00 pm.",
+    "Saturdays are for Lake County residents with cars and pickups only. All vehicles must be tarped.",
+    "Open on some holidays (MLK Day, Presidents' Day, Juneteenth, Columbus Day, Veterans Day) per the county list for 2026."
+   ],
+   "closures": [
+    "2026-12-25",
+    "2027-01-01"
+   ],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "Recycling bins are free for Lake County residents only.",
+    "E-waste is free except TVs and monitors."
+   ],
+   "prep": [
+    "Rinse cans, jars, bottles and food containers.",
+    "TV or monitor 27 inches or smaller: $5 each. Larger, projection or console TVs: $10 each.",
+    "Bring a tarp for the load."
+   ]
+  },
+  "oh_lake_swf_uw": {
+   "name": "Lake County Solid Waste Facility: Saturday universal waste drop-off",
+   "address": "2039 Blase Nemeth Rd, Painesville, OH 44077 (Painesville Township)",
+   "where": "Check in at the scale house service window; universal waste goes to the same building as Saturday e-waste.",
+   "phone": "(440) 350-2644",
+   "sources": [
+    "oh_lake_uw_flyer",
+    "oh_lake_recycling",
+    "oh_lake_hours"
+   ],
+   "regular_hours": {
+    "Mon": [],
+    "Tue": [],
+    "Wed": [],
+    "Thu": [],
+    "Fri": [],
+    "Sat": [
+     [
+      "09:00",
+      "13:00"
+     ]
+    ],
+    "Sun": []
+   },
+   "schedule_notes": [
+    "Universal waste is accepted only on Saturdays, 9:00 am-1:00 pm.",
+    "The landfill is closed on some holidays; see closures."
+   ],
+   "closures": [
+    "2026-12-25",
+    "2027-01-01"
+   ],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "Lake County residents only. No businesses."
+   ],
+   "prep": [
+    "Bring items in original containers.",
+    "Free; no latex paint, propane or acetylene tanks, fire extinguishers or gasoline."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "facility",
+   "facility": "oh_lake_swf",
+   "why": "The county takes all residential electronics (computers, laptops, tablets, phones, printers) free at the landfill e-waste drop-off during landfill hours. TVs and monitors cost $5 (27 inches or smaller) or $10 (larger).",
+   "sources": [
+    "oh_lake_recycling"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county says plastic bags and garbage bags do not go in the landfill recycling bins. Only orange Hefty ReNew bags may go in the bins at the landfill. The county page names no drop-off for other plastic bags, so check with your hauler or town.",
+   "sources": [
+    "oh_lake_recycling"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages checked do not say where to take clothes or textiles. Ask your town or hauler, or call the county Solid Waste Division at (440) 350-2644.",
+   "sources": [
+    "oh_lake_recycling"
+   ]
+  },
+  "yard_waste": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county landfill does not accept brush, branches, leaves, grass or stumps. Yard waste is handled by each town or hauler, so check your community's page.",
+   "sources": [
+    "oh_lake_swd",
+    "oh_lake_recycling"
+   ]
+  },
+  "paint_oil": {
+   "route": "facility",
+   "facility": "oh_lake_swf_uw",
+   "why": "Oil-based paint, stains, solvents, paint thinner and stripper are free for Lake County residents at the Saturday universal waste drop-off. Other places that take it: none listed on the pages checked.",
+   "sources": [
+    "oh_lake_uw_flyer",
+    "oh_lake_recycling"
+   ]
+  },
+  "paint_latex": {
+   "route": "home",
+   "facility": null,
+   "why": "The county says latex paint is not hazardous once solid. Dry it with paint hardener or kitty litter, leave the lid off, then put it in the regular trash. Liquid paint cannot go in the trash. The landfill does not take latex paint.",
+   "sources": [
+    "oh_lake_latex",
+    "oh_lake_uw_flyer"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "facility",
+   "facility": "oh_lake_swf_uw",
+   "why": "The county recycling page says alkaline batteries are accepted on Saturdays with the universal waste. The flyer lists only lithium-ion and lead-acid, so call (440) 350-2644 to confirm before you go.",
+   "sources": [
+    "oh_lake_uw_flyer",
+    "oh_lake_recycling"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "facility",
+   "facility": "oh_lake_swf_uw",
+   "why": "Lithium-ion and NiCad batteries are accepted free on Saturdays, 9 am to 1 pm, for Lake County residents. Button cells are not named on the page.",
+   "sources": [
+    "oh_lake_uw_flyer",
+    "oh_lake_recycling"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "facility",
+   "facility": "oh_lake_swf_uw",
+   "why": "Lead-acid and automotive batteries are accepted free on Saturdays, 9 am to 1 pm, for Lake County residents.",
+   "sources": [
+    "oh_lake_uw_flyer",
+    "oh_lake_recycling"
+   ]
+  },
+  "motor_oil": {
+   "route": "facility",
+   "facility": "oh_lake_swf_uw",
+   "why": "Motor oil, brake oil, transmission fluid and gear grease are accepted free on Saturdays, 9 am to 1 pm, for Lake County residents. Antifreeze is accepted too.",
+   "sources": [
+    "oh_lake_uw_flyer",
+    "oh_lake_recycling"
+   ]
+  },
+  "household_chemicals": {
+   "route": "facility",
+   "facility": "oh_lake_swf_uw",
+   "why": "Household cleaners, pool chemicals, pesticides, fertilizer, solvents and fluorescent bulbs are accepted free on Saturdays for Lake County residents. Propane, acetylene, fire extinguishers, gasoline and smoke alarms are not.",
+   "sources": [
+    "oh_lake_uw_flyer",
+    "oh_lake_recycling"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "facility",
+   "facility": "oh_lake_swf_uw",
+   "why": "The county lists aerosol cans (spray paint, hairspray, foam, cleaners, pesticides) for the Saturday drop-off. The page does not say separately how to handle empty cans, so bring them here or ask your hauler.",
+   "sources": [
+    "oh_lake_uw_flyer",
+    "oh_lake_recycling"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "facility",
+   "facility": "oh_lake_swf_uw",
+   "why": "Spray paint cans are accepted free on Saturdays, 9 am to 1 pm, for Lake County residents.",
+   "sources": [
+    "oh_lake_uw_flyer",
+    "oh_lake_recycling"
+   ]
+  },
+  "aerosol_other": {
+   "route": "facility",
+   "facility": "oh_lake_swf_uw",
+   "why": "Aerosol cans such as hairspray, foam, WD-40, cleaners and pesticides are accepted free on Saturdays, 9 am to 1 pm, for Lake County residents.",
+   "sources": [
+    "oh_lake_uw_flyer",
+    "oh_lake_recycling"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "facility",
+   "facility": "oh_lake_swf",
+   "why": "Flattened cardboard, paper, cartons, cans, bottles and jars go in the free recycling bins at the landfill for Lake County residents. Curbside rules differ by town and hauler, so check your community's page.",
+   "sources": [
+    "oh_lake_recycling"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "No 2027 event dates posted",
+   "detail": "The 2026 Lake County Fairgrounds household hazardous waste events (May 30 and Sept 12) are over. No 2027 dates were posted on the pages checked. The Saturday universal waste drop-off at the landfill runs all year.",
+   "source": "oh_lake_recycling"
+  },
+  {
+   "topic": "Saturday-only items",
+   "detail": "Hazardous items (paint, oil, batteries, chemicals, aerosols) are taken only on Saturdays 9 am-1 pm at the landfill. The landfill does not take them on weekdays.",
+   "source": "oh_lake_swd"
+  },
+  {
+   "topic": "Alkaline batteries",
+   "detail": "The recycling page lists alkaline batteries for Saturdays, but the universal waste flyer does not. Call to confirm.",
+   "source": "oh_lake_recycling"
+  },
+  {
+   "topic": "Holiday closures",
+   "detail": "Closed Dec 25, 2026 and Jan 1, 2027 for residents.",
+   "source": "oh_lake_hours"
+  },
+  {
+   "topic": "Ohio state law",
+   "detail": "Ohio EPA pages could not be opened, so no state trash ban for electronics or mercury bulbs is claimed here. The landfill itself does not accept yard waste or liquid hazardous waste.",
+   "source": "oh_lake_swd"
+  },
+  {
+   "topic": "Pharmaceuticals",
+   "detail": "Medicine drop-off boxes are at several police departments, not at the landfill.",
+   "source": "oh_lake_swmd"
+  }
+ ],
+ "contact": {
+  "name": "Lake County Solid Waste Division (landfill office)",
+  "phone": "(440) 350-2644",
+  "url": "https://www.lakecountyohio.gov/utilities/solid-waste-division/"
+ },
+ "directory": {
+  "title": "Ohio EPA Solid Waste Management District contacts and web addresses",
+  "url": "https://dam.assets.ohio.gov/image/upload/epa.ohio.gov/Portals/34/document/general/swmd_contacts.pdf",
+  "agency": "Ohio EPA"
+ },
+ "unverified": "Ohio EPA pages (household hazardous waste, landfill rules, district map) returned 404 and the lakecountyohio.gov special collections page gave no 2027 dates. State-law trash bans, textile drop-offs and plastic bag drop-offs were not verified. The 2024 county recycling options PDF was not used because it is old.",
+ "layer_only": true
+}

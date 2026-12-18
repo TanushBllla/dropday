@@ -1,0 +1,911 @@
+{
+ "_about": "Hawaii County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Hawaii County",
+ "state": "HI",
+ "sources": {
+  "hi_dem_facilities": {
+   "title": "County of Hawai‘i DEM Solid Waste Division: County Solid Waste Facilities (hours, rules)",
+   "url": "https://www.hawaiizerowaste.org/facilities-2/",
+   "date": "undated web page (cites Admin Rules revised 2026-10-23; Glenwood 2026 notice)"
+  },
+  "hi_dem_dropoff": {
+   "title": "County of Hawai‘i DEM: Drop-Off Recycling Program",
+   "url": "https://www.hawaiizerowaste.org/recycle/drop-off/",
+   "date": "undated web page"
+  },
+  "hi_dem_greenwaste": {
+   "title": "County of Hawai‘i DEM: Greenwaste & Food Recycling",
+   "url": "https://www.hawaiizerowaste.org/recycle/greenwaste-recycling/",
+   "date": "undated web page (mentions March 2026 rule)"
+  },
+  "hi_dem_electronics": {
+   "title": "County of Hawai‘i DEM: Computers, Electronics & Printer Cartridges",
+   "url": "https://www.hawaiizerowaste.org/recycle/electronics/",
+   "date": "undated web page (items list effective July 1, 2025)"
+  },
+  "hi_dem_hhw": {
+   "title": "County of Hawai‘i DEM: Household Hazardous Waste (options, 2027 event schedule)",
+   "url": "https://www.hawaiizerowaste.org/recycle/household-hazardous-waste/",
+   "date": "undated web page (lists events Feb-Mar 2027)"
+  },
+  "hi_dem_paint": {
+   "title": "County of Hawai‘i DEM: Paint",
+   "url": "https://www.hawaiizerowaste.org/recycle/paint/",
+   "date": "undated web page"
+  },
+  "hi_dem_oil": {
+   "title": "County of Hawai‘i DEM: Motor Oil (DIY used motor oil sites)",
+   "url": "https://www.hawaiizerowaste.org/recycle/motor-oil/",
+   "date": "undated web page"
+  },
+  "hi_dem_reuse": {
+   "title": "County of Hawai‘i DEM: Reuse (County Reuse Centers)",
+   "url": "https://www.hawaiizerowaste.org/reuse-2/",
+   "date": "undated web page"
+  },
+  "hi_dem_bags": {
+   "title": "County of Hawai‘i DEM: Plastic Bag Reduction Ordinance",
+   "url": "https://www.hawaiizerowaste.org/reuse-2/county-of-hawaii-plastic-bag-reduction-ordinance-2/",
+   "date": "undated web page"
+  },
+  "hi_dem_christmas": {
+   "title": "County of Hawai‘i DEM: Holiday Closures of Recycling & Transfer Stations - Christmas 2026 (and New Year's Day 2027 notice)",
+   "url": "https://www.hawaiizerowaste.org/events/holiday-closures-of-solid-waste-division-recycling-transfer-stations-landfill-and-sort-station-christmas-2026/",
+   "date": "2026 (event page)"
+  },
+  "hi_dem_contact": {
+   "title": "County of Hawai‘i DEM: Contact Us (no county curbside service)",
+   "url": "https://www.hawaiizerowaste.org/info/contact-us/",
+   "date": "undated web page"
+  },
+  "hi_dem_faq": {
+   "title": "County of Hawai‘i DEM: Frequently Asked Questions",
+   "url": "https://www.hawaiizerowaste.org/info/frequently-asked-questions/",
+   "date": "undated web page"
+  },
+  "hi_dem_home": {
+   "title": "County of Hawai‘i DEM Solid Waste Division home page (events calendar)",
+   "url": "https://www.hawaiizerowaste.org/",
+   "date": "viewed 2026-12-15"
+  },
+  "hi_doh_ewaste": {
+   "title": "Hawai‘i Dept. of Health: E-waste Collection Locations (Electronic Device Recycling and Recovery Law)",
+   "url": "https://health.hawaii.gov/ewaste/e-waste-collection-locations/",
+   "date": "undated web page (copyright 2026)"
+  },
+  "hi_doh_lithium": {
+   "title": "Hawai‘i Dept. of Health: Lithium-ion Battery Disposal Information Sheet for Residents",
+   "url": "https://health.hawaii.gov/heer/files/2025/11/FINAL_Residents-Lithium-Ion-Info-Sheet.pdf",
+   "date": "Updated September 25, 2025"
+  },
+  "hi_doh_fluor": {
+   "title": "Hawai‘i Dept. of Health: Fluorescent Lamp Recycling and Disposal",
+   "url": "https://health.hawaii.gov/shwb/files/2025/05/Fluorescent-2.pdf",
+   "date": "2025"
+  },
+  "hi_doh_leadacid": {
+   "title": "Hawai‘i Dept. of Health: Guidance for Waste Lead Acid Batteries",
+   "url": "https://health.hawaii.gov/shwb/files/2013/04/LeadAcidBattFAQ2013.pdf",
+   "date": "2013 (business guidance; used only for the state rule that waste lead-acid batteries may not be disposed)"
+  },
+  "hi_doh_shwb": {
+   "title": "Hawai‘i Dept. of Health Solid & Hazardous Waste Branch",
+   "url": "https://health.hawaii.gov/shwb/",
+   "date": "undated web page"
+  },
+  "hi_dem_hi5": {
+   "title": "County of Hawai‘i DEM: HI-5 Beverage Container Redemption (Mr. K's hours)",
+   "url": "https://www.hawaiizerowaste.org/recycle/hi5/",
+   "date": "undated web page"
+  },
+  "hi_dem_mrks_newyear": {
+   "title": "County of Hawai‘i DEM calendar: Mr. K's Recycle & Redemption Center Holiday Closure - New Year's Day",
+   "url": "https://www.hawaiizerowaste.org/events/mr-ks-recycle-redemption-center-holiday-closure-new-years-day/?mc_id=1480",
+   "date": "event page for January 1, 2027"
+  }
+ },
+ "facilities": {
+  "hi_hawi_ts": {
+   "name": "Hāwī (Ka‘auhuhu) Recycling & Transfer Station",
+   "address": "55-3595 Kaʻauhuhu Road, Hāwī, HI 96719",
+   "where": "North Kohala",
+   "phone": "(808) 961-8270 (Solid Waste Division office; most stations have no phone)",
+   "sources": [
+    "hi_dem_facilities",
+    "hi_dem_dropoff",
+    "hi_dem_christmas"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Sun": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "County stations are closed on New Year's Day, Thanksgiving and Christmas Day, and may close for emergencies or special events. Check the home page notices.",
+    "Rubbish hours are 6:00 a.m. to 6:00 p.m. daily. Drop-off recycling bins (cardboard, glass) run 8:00 a.m. to 4:00 p.m. daily.",
+    "The County Facilities page says drop-off recycling and greenwaste bins also close on Memorial Day, Independence Day and Labor Day (the Drop-Off page lists only New Year's, Thanksgiving and Christmas). OneTrip treats those days as closed. Independence Day 2027 is a Sunday; the County does not say if a Monday is also closed."
+   ],
+   "closures": [
+    "2026-12-25",
+    "2027-01-01",
+    "2027-05-31",
+    "2027-07-04",
+    "2027-09-06",
+    "2027-11-25",
+    "2027-12-25"
+   ],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "Households only. Businesses, farms, agencies and non-profits may not use County transfer stations."
+   ],
+   "prep": [
+    "Flatten cardboard. Keep it clean and dry. Do not put recyclables in plastic bags."
+   ]
+  },
+  "hi_hilo_reuse": {
+   "name": "Hilo Reuse Center (at the Hilo Recycling & Transfer Station)",
+   "address": "Hoʻolaulima Rd. (before the transfer station, makai side), Hilo, HI 96720",
+   "where": "Hilo",
+   "phone": "(808) 498-7916 (Transfer Station Thrift Store, LLC)",
+   "sources": [
+    "hi_dem_reuse",
+    "hi_dem_paint",
+    "hi_dem_christmas"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Sun": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Open daily except New Year's Day, Thanksgiving and Christmas Day. Run by a store operator, not county staff."
+   ],
+   "closures": [
+    "2026-12-25",
+    "2027-01-01",
+    "2027-11-25",
+    "2027-12-25"
+   ],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "Households only for usable latex paint. The page lists clothing and accessories, school and craft supplies, toys, books and more as accepted for reuse."
+   ],
+   "prep": [
+    "Bring items in good, reusable condition."
+   ]
+  },
+  "hi_kealakehe_ts": {
+   "name": "Kealakehe (Kailua-Kona) Recycling & Transfer Station",
+   "address": "74-626 Hale Māka‘i Place, Kailua-Kona, HI 96740",
+   "where": "Kailua-Kona",
+   "phone": "(808) 961-8270 (Solid Waste Division office; most stations have no phone)",
+   "sources": [
+    "hi_dem_greenwaste",
+    "hi_dem_facilities",
+    "hi_dem_christmas"
+   ],
+   "regular_hours": {
+    "Sun": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "County stations are closed on New Year's Day, Thanksgiving and Christmas Day, and may close for emergencies or special events. Check the home page notices.",
+    "Greenwaste bin hours: Sunday, Wednesday, Friday and Saturday, 8:00 a.m. to 4:00 p.m. Rubbish is open daily 6:00 a.m. to 6:00 p.m.",
+    "The County Facilities page says drop-off recycling and greenwaste bins also close on Memorial Day, Independence Day and Labor Day (the Drop-Off page lists only New Year's, Thanksgiving and Christmas). OneTrip treats those days as closed. Independence Day 2027 is a Sunday; the County does not say if a Monday is also closed."
+   ],
+   "closures": [
+    "2026-12-25",
+    "2027-01-01",
+    "2027-05-31",
+    "2027-07-04",
+    "2027-09-06",
+    "2027-11-25",
+    "2027-12-25"
+   ],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "Households only. Businesses, farms, agencies and non-profits may not use County transfer stations."
+   ],
+   "prep": [
+    "Households only. Greenwaste pieces up to 3 ft long and 1 ft across. One load per day, 5 cubic yards or less. Cars, SUVs, vans and pickups only; trailers are sent to the organics facilities."
+   ]
+  },
+  "hi_mrks_hilo": {
+   "name": "Mr. K's Recycle & Redemption Center, Hilo",
+   "address": "815 Kinoʻole St., Hilo, HI 96720",
+   "where": "Hilo",
+   "phone": "(808) 969-1222",
+   "sources": [
+    "hi_dem_electronics",
+    "hi_doh_ewaste",
+    "hi_dem_hhw",
+    "hi_dem_home",
+    "hi_dem_mrks_newyear",
+    "hi_dem_hi5"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "10:00",
+      "15:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "10:00",
+      "15:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "10:00",
+      "15:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "10:00",
+      "15:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "10:00",
+      "15:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "10:00",
+      "15:00"
+     ]
+    ],
+    "Sun": [
+     [
+      "10:00",
+      "15:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Private company listed by the County and the state Department of Health as a free electronics drop-off. Electronics hours are 10 a.m. to 3 p.m. daily (the HI-5 counter keeps longer hours). Closed on its holidays; the County calendar lists Christmas Day 2026 and New Year's Day 2027.",
+    "The County page says to call first for batteries."
+   ],
+   "closures": [
+    "2026-12-25",
+    "2027-01-01"
+   ],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Households welcome daily, no appointment. Businesses, agencies and non-profits must book a weekday appointment."
+   ],
+   "prep": [
+    "Free electronics drop-off for covered items (computers, laptops, tablets, TVs, printers, more). Lead-acid batteries pay scrap value."
+   ]
+  },
+  "hi_mrks_kona": {
+   "name": "Mr. K's Recycle & Redemption Center, Kona",
+   "address": "73-5631 Kauhola Street, Kailua-Kona, HI 96740",
+   "where": "Kailua-Kona (mauka of Home Depot)",
+   "phone": "(808) 969-1222",
+   "sources": [
+    "hi_dem_electronics",
+    "hi_doh_ewaste",
+    "hi_dem_hhw",
+    "hi_dem_mrks_newyear",
+    "hi_dem_hi5"
+   ],
+   "regular_hours": {
+    "Sun": [
+     [
+      "10:00",
+      "15:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "10:00",
+      "15:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "10:00",
+      "15:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "10:00",
+      "15:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "County and state pages disagree on one day: the County electronics page and the state Health Department e-waste page say Sun, Tue, Wed, Thu, Sat; the County HI-5 page says Sun, Mon, Tue, Thu, Sat. Hours here are the days all pages agree on (Sun, Tue, Thu, Sat). Call to confirm.",
+    "The state page says the Kona site is closed on State holidays."
+   ],
+   "closures": [
+    "2026-12-25",
+    "2027-01-01"
+   ],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Households welcome. Businesses, agencies and non-profits by appointment only."
+   ],
+   "prep": []
+  },
+  "hi_oreilly_kona": {
+   "name": "O'Reilly Auto Parts (DIY used motor oil site), Kailua-Kona",
+   "address": "74-5586 Palani Rd., Kailua-Kona, HI 96740",
+   "where": "Kailua-Kona",
+   "phone": "(808) 326-2211",
+   "sources": [
+    "hi_dem_oil"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "07:00",
+      "22:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "07:00",
+      "22:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "07:00",
+      "22:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "07:00",
+      "22:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "07:00",
+      "22:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "07:00",
+      "22:00"
+     ]
+    ],
+    "Sun": [
+     [
+      "07:30",
+      "21:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Private store on the County's DIY used oil list. The County says to call first to check it is accepting oil."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Household do-it-yourself oil changers only, up to 4 gallons. No businesses, farms or agencies."
+   ],
+   "prep": [
+    "Use a container with a lid and pourable spout. No buckets or pails. Do not use bleach, antifreeze or pesticide bottles. Do not mix oil with anything. Do not leave oil unattended."
+   ]
+  },
+  "hi_hhw_hilo": {
+   "name": "Household hazardous waste event, Hilo (Afook-Chinen Civic Auditorium parking lot)",
+   "address": "Afook-Chinen Civic Auditorium parking lot, Hoʻolulu Park, 323 Manono St. (enter from Pi‘ilani St. only), Hilo, HI 96720",
+   "where": "Hilo",
+   "phone": "County HazMat Disposal Infoline (808) 961-8554",
+   "sources": [
+    "hi_dem_hhw",
+    "hi_doh_lithium"
+   ],
+   "regular_hours": {},
+   "event_dates": {
+    "2027-02-06": [
+     [
+      "07:30",
+      "14:30"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "One-day County household hazardous waste collection. The County calls this schedule tentative and says it will post any change on its page first. Calling the office will not get more information."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Residential households only, self-hauled, normal household amounts. No businesses, farms, agencies or non-profits."
+   ],
+   "prep": [
+    "Pack items in labeled, spill-proof containers, ideally the originals. Do not mix products. Put them in the trunk or truck bed. Stay in your car. Containers are not returned. Tape terminals of lithium and rechargeable batteries or bag each one. Limit 10 gallons of automotive fluids, no container over 5 gallons."
+   ]
+  },
+  "hi_hhw_kona": {
+   "name": "Household hazardous waste event, Kailua-Kona (West Hawai‘i Civic Center parking lot)",
+   "address": "West Hawai‘i Civic Center parking lot, 74-5044 Ane Keohokālole Hwy (enter from Ane Keohokālole Hwy only), Kailua-Kona, HI 96740",
+   "where": "Kailua-Kona",
+   "phone": "County HazMat Disposal Infoline (808) 961-8554",
+   "sources": [
+    "hi_dem_hhw",
+    "hi_doh_lithium"
+   ],
+   "regular_hours": {},
+   "event_dates": {
+    "2027-02-13": [
+     [
+      "07:30",
+      "14:30"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "One-day County household hazardous waste collection. The County calls this schedule tentative and says it will post any change on its page first. Calling the office will not get more information."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Residential households only, self-hauled, normal household amounts. No businesses, farms, agencies or non-profits."
+   ],
+   "prep": [
+    "Pack items in labeled, spill-proof containers, ideally the originals. Do not mix products. Put them in the trunk or truck bed. Stay in your car. Containers are not returned. Tape terminals of lithium and rechargeable batteries or bag each one. Limit 10 gallons of automotive fluids, no container over 5 gallons."
+   ]
+  },
+  "hi_hhw_waimea": {
+   "name": "Household hazardous waste event, Waimea (Waimea District Park parking lot)",
+   "address": "Waimea District Park parking lot, 67-1315 Ala ‘Ōhi‘a Road, Waimea, HI 96743",
+   "where": "Waimea",
+   "phone": "County HazMat Disposal Infoline (808) 961-8554",
+   "sources": [
+    "hi_dem_hhw",
+    "hi_doh_lithium"
+   ],
+   "regular_hours": {},
+   "event_dates": {
+    "2027-03-06": [
+     [
+      "08:30",
+      "15:30"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "One-day County household hazardous waste collection. The County calls this schedule tentative and says it will post any change on its page first. Calling the office will not get more information."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Residential households only, self-hauled, normal household amounts. No businesses, farms, agencies or non-profits."
+   ],
+   "prep": [
+    "Pack items in labeled, spill-proof containers, ideally the originals. Do not mix products. Put them in the trunk or truck bed. Stay in your car. Containers are not returned. Tape terminals of lithium and rechargeable batteries or bag each one. Limit 10 gallons of automotive fluids, no container over 5 gallons."
+   ]
+  },
+  "hi_hhw_pahoa": {
+   "name": "Household hazardous waste event, Puna (Pāhoa Recycling & Transfer Station)",
+   "address": "15-1870 Cemetery Road, Pāhoa, HI 96778",
+   "where": "Pāhoa",
+   "phone": "County HazMat Disposal Infoline (808) 961-8554",
+   "sources": [
+    "hi_dem_hhw",
+    "hi_doh_lithium"
+   ],
+   "regular_hours": {},
+   "event_dates": {
+    "2027-03-07": [
+     [
+      "08:30",
+      "15:30"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "One-day County household hazardous waste collection. The County calls this schedule tentative and says it will post any change on its page first. Calling the office will not get more information."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Residential households only, self-hauled, normal household amounts. No businesses, farms, agencies or non-profits."
+   ],
+   "prep": [
+    "Pack items in labeled, spill-proof containers, ideally the originals. Do not mix products. Put them in the trunk or truck bed. Stay in your car. Containers are not returned. Tape terminals of lithium and rechargeable batteries or bag each one. Limit 10 gallons of automotive fluids, no container over 5 gallons."
+   ]
+  },
+  "hi_kealakehe_reuse": {
+   "name": "Kealakehe Reuse Center (at the Kealakehe Recycling & Transfer Station)",
+   "address": "74-625 Hale Māka‘i Place, Kailua-Kona, HI 96740",
+   "where": "Kailua-Kona",
+   "phone": "(808) 747-9373 (Transfer Station Thrift Store, LLC)",
+   "sources": [
+    "hi_dem_reuse"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Sun": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Open daily except New Year's Day, Thanksgiving, Christmas Day and the day of the Ironman World Championship (the County does not post the 2027 date). Run by a store operator, not county staff."
+   ],
+   "closures": [
+    "2026-12-25",
+    "2027-01-01",
+    "2027-11-25",
+    "2027-12-25"
+   ],
+   "closures_checked": true,
+   "eligibility_known": false,
+   "eligibility": [],
+   "prep": [
+    "Bring clothing and other items in good, reusable condition."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "facility",
+   "facility": "hi_mrks_hilo",
+   "why": "Mr. K's in Hilo takes computers, laptops and tablets, and TVs with screens over 9 inches, free. This is the state e-waste recycling program, paid for by manufacturers. The County does not take e-waste at its transfer stations. Mr. K's Kona and Office Depot or OfficeMax stores (Hilo and Kona) also take it. Mr. K's also holds monthly pop-up events in Waikoloa, Na‘alehu and Waimea.",
+   "sources": [
+    "hi_dem_electronics",
+    "hi_doh_ewaste",
+    "hi_dem_facilities"
+   ]
+  },
+  "plastic_bags": {
+   "route": "home",
+   "facility": null,
+   "why": "The County drop-off bins do not take any plastics, including plastic bags. The County page does not name another place for used bags, so put them in your regular trash and knot them so they do not blow away. Stores in the County may not hand out single-use plastic carryout bags.",
+   "sources": [
+    "hi_dem_dropoff",
+    "hi_dem_bags"
+   ]
+  },
+  "textiles": {
+   "route": "facility",
+   "facility": "hi_kealakehe_reuse",
+   "why": "The County Reuse Centers take clothing and accessories for reuse. The first listed is the Kealakehe Reuse Center in Kailua-Kona, open daily 8 a.m. to 4 p.m. Others: Keauhou, Waimea, Wai‘ōhinu, Hilo (daily 8 a.m. to 4 p.m.) and Kea‘au. Only items still good enough to reuse; the page does not say worn-out textiles are accepted.",
+   "sources": [
+    "hi_dem_reuse"
+   ]
+  },
+  "yard_waste": {
+   "route": "facility",
+   "facility": "hi_kealakehe_ts",
+   "why": "Households can drop off yard waste free at the Kealakehe transfer station on Sun, Wed, Fri and Sat, 8 a.m. to 4 p.m. Pieces must be 3 feet or shorter and 1 foot across, one load a day. Other sites take it too: Keʻei, Kea‘au, Pāhoa, Waimea, Volcano, Waiʻōhinu stations and the East and West Hawai‘i Organics Facilities (open to households, free). Check the County invasive-species notes first (coconut rhinoceros beetle rule in parts of West Hawai‘i, ‘ōhi‘a).",
+   "sources": [
+    "hi_dem_greenwaste",
+    "hi_dem_facilities"
+   ]
+  },
+  "paint_oil": {
+   "route": "facility",
+   "facility": "hi_hhw_hilo",
+   "why": "Oil-based paint, varnish and stains are hazardous and may not go in the landfill. Households can bring a limited amount to a County household hazardous waste event. The next one posted is in Hilo on Feb 6, 2027. Others: Kona Feb 13, Waimea Mar 6 and Pāhoa Mar 7, 2027. Businesses may not use the events.",
+   "sources": [
+    "hi_dem_paint",
+    "hi_dem_hhw"
+   ]
+  },
+  "paint_latex": {
+   "route": "home",
+   "facility": null,
+   "why": "The state does not treat latex (water-based) paint as hazardous. If it is still good, donate it to a County Reuse Center (Hilo, Kea‘au, Waimea) or a Habitat ReStore. If it is not usable, dry it out completely or mix it with kitty litter first, then put it in your regular trash. Empty cans are trash. Hawai‘i County has no curbside pickup, so a private hauler or your own trip is needed for regular trash.",
+   "sources": [
+    "hi_dem_paint",
+    "hi_dem_hhw"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "facility",
+   "facility": "hi_mrks_hilo",
+   "why": "The County lists Mr. K's in Hilo (call first, 808-969-1222) for alkaline battery recycling. County household hazardous waste events also take alkaline batteries. The County page does not say alkaline batteries may go in the trash.",
+   "sources": [
+    "hi_dem_hhw"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "facility",
+   "facility": "hi_hhw_hilo",
+   "why": "The state Health Department says not to throw lithium-ion batteries in the trash. Tape the terminals and bag each battery. The County's household hazardous waste event takes NiCad, NiMH and lithium batteries up to 11 lb. The next posted one is in Hilo on Feb 6, 2027 (Kona Feb 13, Waimea Mar 6, Pāhoa Mar 7). Home Depot in Hilo and Kona also takes small rechargeable batteries free, and Battery Bill's in Hilo takes them for a fee. County transfer stations do not take lithium batteries.",
+   "sources": [
+    "hi_dem_hhw",
+    "hi_doh_lithium",
+    "hi_dem_facilities"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "facility",
+   "facility": "hi_mrks_hilo",
+   "why": "Mr. K's in Hilo takes car, solar and UPS lead-acid batteries and pays you scrap value (call 808-969-1222 first for the rate). State Health Department guidance (2013) says waste lead-acid batteries may not be disposed of. Other sites: Mr. K's Kona, O'Reilly Auto Parts (Hilo and Kona), Interstate Batteries (Hilo), Big Island Scrap Metal (Kea‘au, Kona), Napa (Waimea), DALECO (Kona). County transfer stations do not take them.",
+   "sources": [
+    "hi_dem_hhw",
+    "hi_doh_leadacid",
+    "hi_dem_facilities"
+   ]
+  },
+  "motor_oil": {
+   "route": "facility",
+   "facility": "hi_oreilly_kona",
+   "why": "Households that change their own oil can take up to 4 gallons to a County-listed DIY site. The first one listed is O'Reilly in Kailua-Kona (call first). Others: Kealakehe High School, Cartow Kohala and Waimea, Joaquin Auto Workz in Pa‘auilo, and South Point U-Cart in Ocean View. There is no site listed in Hilo. County household hazardous waste events also take used oil (10 gallon limit).",
+   "sources": [
+    "hi_dem_oil",
+    "hi_dem_hhw"
+   ]
+  },
+  "household_chemicals": {
+   "route": "facility",
+   "facility": "hi_hhw_hilo",
+   "why": "The County takes hazardous household products like drain cleaner, pool chemicals, bleach, pesticides and herbicides at its household hazardous waste events. The next posted is in Hilo on Feb 6, 2027 (Kona Feb 13, Waimea Mar 6, Pāhoa Mar 7). Detergents, soaps and household, glass or window cleaners are not accepted. Households only.",
+   "sources": [
+    "hi_dem_hhw"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "The County drop-off recycling bins do not take spray cans, empty or full, and the County pages do not say where empty ones go. Call the County Recycling office at (808) 961-8942 before you go.",
+   "sources": [
+    "hi_dem_dropoff",
+    "hi_dem_contact"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "facility",
+   "facility": "hi_hhw_hilo",
+   "why": "The County takes toxic aerosol canisters and oil-based paints at household hazardous waste events. The page does not name spray paint, so call (808) 961-8554 to confirm. Next posted event: Hilo, Feb 6, 2027 (Kona Feb 13, Waimea Mar 6, Pāhoa Mar 7).",
+   "sources": [
+    "hi_dem_hhw"
+   ]
+  },
+  "aerosol_other": {
+   "route": "facility",
+   "facility": "hi_hhw_hilo",
+   "why": "The County takes toxic aerosol canisters at household hazardous waste events. The page does not say which other sprays count as toxic, so call (808) 961-8554 to confirm. Next posted event: Hilo, Feb 6, 2027 (Kona Feb 13, Waimea Mar 6, Pāhoa Mar 7).",
+   "sources": [
+    "hi_dem_hhw"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "facility",
+   "facility": "hi_hawi_ts",
+   "why": "Hawai‘i County has no curbside recycling. Drop clean, flattened corrugated cardboard and brown paper bags in the bin at a County transfer station (8 a.m. to 4 p.m. on the station's open days). The first listed is Hāwī; most stations have it, including Hilo and Kealakehe. The County does not take office paper, newspaper, junk mail, cereal-box paperboard or cartons. Put those in your regular trash.",
+   "sources": [
+    "hi_dem_dropoff",
+    "hi_dem_faq",
+    "hi_dem_contact"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "No curbside service",
+   "detail": "Hawai‘i County runs no curbside trash or recycling. Households haul their own to a County Recycling & Transfer Station (free, households only) or hire a private hauler.",
+   "source": "hi_dem_contact"
+  },
+  {
+   "topic": "Household hazardous waste events",
+   "detail": "Four one-day events are posted for 2027: Hilo Feb 6, Kailua-Kona Feb 13, Waimea Mar 6, Pāhoa Mar 7. The County calls the schedule tentative. There is no year-round County household hazardous waste site.",
+   "source": "hi_dem_hhw"
+  },
+  {
+   "topic": "Holiday closures",
+   "detail": "County stations, landfill and sort station are closed Dec 25, 2026 and Jan 1, 2027. Mr. K's is closed Dec 25, 2026 and Jan 1, 2027.",
+   "source": "hi_dem_christmas"
+  },
+  {
+   "topic": "Glenwood station",
+   "detail": "Glenwood Recycling & Transfer Station drop-off recycling was listed as closed for construction Aug 8 to Oct 27, 2026. The page still shows this; confirm before going.",
+   "source": "hi_dem_facilities"
+  },
+  {
+   "topic": "Pāhoa Reuse Center",
+   "detail": "Closed due to fire damage per the County Reuse page.",
+   "source": "hi_dem_reuse"
+  },
+  {
+   "topic": "Wai‘ōhinu schedule",
+   "detail": "Wai‘ōhinu greenwaste runs a temporary Hurricane Lala recovery schedule (Mon, Wed, Thu, Sat) until further notice.",
+   "source": "hi_dem_facilities"
+  },
+  {
+   "topic": "Mr. K's monthly pop-ups",
+   "detail": "Mr. K's holds free electronics and battery events monthly (Waikoloa 1st Saturday, Na‘alehu 2nd Friday, Waimea last Sunday). Only Waimea Dec 27, 2026 is on the County calendar after today; no 2027 dates are posted.",
+   "source": "hi_dem_electronics"
+  },
+  {
+   "topic": "Retail programs not treated as facilities",
+   "detail": "Home Depot (CFLs and small rechargeable batteries), Office Depot/OfficeMax (electronics) and CVS or Safeway medication kiosks are store programs. Ask the store.",
+   "source": "hi_dem_hhw"
+  },
+  {
+   "topic": "Fluorescent bulbs",
+   "detail": "The state Health Department sends Big Island households to the County household hazardous waste events or Home Depot CFL drop boxes. Unbroken fluorescent bulbs are accepted at the events.",
+   "source": "hi_doh_fluor"
+  },
+  {
+   "topic": "County website blocks automated tools",
+   "detail": "The County's www.hawaiicounty.gov and dem.hawaiicounty.gov pages returned 403 (blocked). Facts come from the County's Zero Waste site hawaiizerowaste.org (the County DEM Solid Waste Division site).",
+   "source": "hi_dem_home"
+  },
+  {
+   "topic": "More holiday closures for recycling",
+   "detail": "The County Facilities page says drop-off recycling, greenwaste and scrap metal also close on Memorial Day, Independence Day and Labor Day, while rubbish stays open. The Drop-Off page lists only three holidays. Plan around all six.",
+   "source": "hi_dem_facilities"
+  },
+  {
+   "topic": "Ironman closures in Kona",
+   "detail": "Kealakehe Reuse Center closes for the Ironman World Championship, and County facilities may close for special events like Ironman. The 2027 date is not posted on the County site.",
+   "source": "hi_dem_reuse"
+  }
+ ],
+ "contact": {
+  "name": "Hawai‘i Dept. of Health, Solid & Hazardous Waste Branch (state); County Solid Waste recycling info line (808) 961-8942",
+  "phone": "(808) 586-4226",
+  "url": "https://health.hawaii.gov/shwb/"
+ },
+ "directory": {
+  "title": "County of Hawai‘i Solid Waste Facilities (hours and locations for all 21 transfer stations)",
+  "url": "https://www.hawaiizerowaste.org/facilities-2/",
+  "agency": "County of Hawai‘i Department of Environmental Management, Solid Waste Division"
+ },
+ "unverified": "ZIP codes for Hāwī (96719), Waimea (96743) and Pāhoa (96778) were not printed on the County or state pages; Hilo 96720 and Kailua-Kona 96740 appear on the state e-waste page. The Hilo Reuse Center has no street number on the County page. HHW event street addresses come from the state Health Department lithium battery sheet (Sept 2025). West and East Hawai‘i Organics Facility street addresses were not found, so yard waste is routed to Kealakehe station. Mr. K's Kona Wednesday/Monday hours conflict between County pages. Plastic bags, empty aerosols and alkaline-battery trash rules are not answered by a county or state page found. www.hawaiicounty.gov and dem.hawaiicounty.gov were blocked (403). No state law ban on e-waste in trash was confirmed on a state page. The 2027 Ironman date (Kealakehe Reuse Center closure) is not posted.",
+ "layer_only": true
+}

@@ -1,0 +1,375 @@
+{
+  "region": "District 1 area, St. Martin Parish, LA",
+  "town": {
+    "name": "District 1 area",
+    "county": "St. Martin Parish, LA",
+    "geoid": "2209994123",
+    "area": true
+  },
+  "fallback_contact": "Check https://deq.louisiana.gov/page/recycling, call LDEQ Waste Permits Division (customer service line) at 225-219-3070.",
+  "sources": {
+    "la_smp_waste": {
+      "title": "St. Martin Parish Government: Waste & Recycling",
+      "url": "https://www.stmartinparish.net/government_services/waste___recycling.php",
+      "last_checked": "2026-12-15"
+    },
+    "la_ldeq_recycling": {
+      "title": "LDEQ: Recycling",
+      "url": "https://deq.louisiana.gov/page/recycling",
+      "last_checked": "2026-12-15"
+    },
+    "la_ldeq_resources": {
+      "title": "LDEQ: Recycling Resources and Recyclers",
+      "url": "https://deq.louisiana.gov/page/recycling-resources-and-recyclers",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No hours posted",
+      "detail": "The parish lists four recycling drop-off sites but posts no days or hours, so none are used as trip stops.",
+      "source": "la_smp_waste"
+    },
+    {
+      "topic": "No household hazardous waste program found",
+      "detail": "The parish page names no household hazardous waste, electronics, battery, paint or oil site or event. LDEQ pages found list collection days only for other parishes.",
+      "source": "la_ldeq_resources"
+    },
+    {
+      "topic": "No curbside recycling",
+      "detail": "The parish says there is no curbside recycling. Curbside pickup is once a week for trash and twice a month for bulk items.",
+      "source": "la_smp_waste"
+    },
+    {
+      "topic": "Pickup schedule",
+      "detail": "The parish page links to Waste Connections for your pickup day.",
+      "source": "la_smp_waste"
+    },
+    {
+      "topic": "Holidays",
+      "detail": "The parish honors New Year's, Thanksgiving and Christmas. If one falls on a weekday, all trash routes run one day behind.",
+      "source": "la_smp_waste"
+    },
+    {
+      "topic": "Parish phone",
+      "detail": "The parish page lists 337-394-2200 for St. Martin Parish Government. Use it to ask about drop-off hours and hazardous items.",
+      "source": "la_smp_waste"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from St. Martin Parish's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "la_smp_waste"
+    }
+  ],
+  "facilities": {},
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "The parish says electronics, radios, computers and TVs may not go in the curbside trash, and it does not accept them at its recycling drop-offs. The parish page names no electronics drop-off. Call the parish at 337-394-2200 to ask where to take them. Call LDEQ Waste Permits Division (customer service line) at 225-219-3070.",
+        "sources": [
+          "la_smp_waste"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "The parish says electronics, radios, computers and TVs may not go in the curbside trash, and it does not accept them at its recycling drop-offs. The parish page names no electronics drop-off. Call the parish at 337-394-2200 to ask where to take them. Call LDEQ Waste Permits Division (customer service line) at 225-219-3070.",
+        "sources": [
+          "la_smp_waste"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "home",
+        "why": "No trip needed: the parish says grocery bags are not accepted at its recycling drop-offs. Plastic bags are not on the banned trash list, so put them in the bagged curbside trash.",
+        "sources": [
+          "la_smp_waste"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "The parish says hazardous waste of any kind, and liquid waste of any kind, may not go in the curbside trash. The parish page lists no household hazardous waste site or event. Call the parish before you go. Do not put oil-based paint in the trash. Call LDEQ Waste Permits Division (customer service line) at 225-219-3070.",
+          "sources": [
+            "la_smp_waste"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "The parish says hazardous waste of any kind, and liquid waste of any kind, may not go in the curbside trash. The parish page lists no household hazardous waste site or event. Call the parish before you go. The page does not say whether dried latex paint may go in the trash. Call LDEQ Waste Permits Division (customer service line) at 225-219-3070.",
+          "sources": [
+            "la_smp_waste"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. The parish says hazardous waste of any kind, and liquid waste of any kind, may not go in the curbside trash. The parish page lists no household hazardous waste site or event. Call the parish before you go. Do not put oil-based paint in the trash. The parish says hazardous waste of any kind, and liquid waste of any kind, may not go in the curbside trash. The parish page lists no household hazardous waste site or event. Call the parish before you go. The page does not say whether dried latex paint may go in the trash. Call LDEQ Waste Permits Division (customer service line) at 225-219-3070.",
+          "sources": [
+            "la_smp_waste"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "The parish lists batteries as not allowed in the curbside trash and does not say which kinds. Call the parish to ask where to take them. Call LDEQ Waste Permits Division (customer service line) at 225-219-3070.",
+          "sources": [
+            "la_smp_waste"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "The parish lists batteries as not allowed in the curbside trash. Rechargeable and lithium batteries should not go there. The parish page names no battery drop-off. Call the parish to ask. Call LDEQ Waste Permits Division (customer service line) at 225-219-3070.",
+          "sources": [
+            "la_smp_waste"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "The parish says items containing lead may not go in the curbside trash. The parish page names no car battery drop-off. Call the parish to ask. Call LDEQ Waste Permits Division (customer service line) at 225-219-3070.",
+          "sources": [
+            "la_smp_waste"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. The parish lists batteries as not allowed in the curbside trash and does not say which kinds. Call the parish to ask where to take them. The parish lists batteries as not allowed in the curbside trash. Rechargeable and lithium batteries should not go there. The parish page names no battery drop-off. Call the parish to ask. The parish says items containing lead may not go in the curbside trash. The parish page names no car battery drop-off. Call the parish to ask. Call LDEQ Waste Permits Division (customer service line) at 225-219-3070.",
+          "sources": [
+            "la_smp_waste"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "The parish says hazardous waste of any kind, and liquid waste of any kind, may not go in the curbside trash. The parish page lists no household hazardous waste site or event. Call the parish before you go. Do not pour oil in the trash. Call LDEQ Waste Permits Division (customer service line) at 225-219-3070.",
+        "sources": [
+          "la_smp_waste"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "The parish says hazardous waste of any kind, and liquid waste of any kind, may not go in the curbside trash. The parish page lists no household hazardous waste site or event. Call the parish before you go. Call LDEQ Waste Permits Division (customer service line) at 225-219-3070.",
+        "sources": [
+          "la_smp_waste"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The parish page does not mention clothing or textiles. Call the parish to ask what to do with them. Call LDEQ Waste Permits Division (customer service line) at 225-219-3070.",
+        "sources": [
+          "la_smp_waste"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "home",
+        "why": "No trip needed: yard waste may go in your curbside cart if it is no more than half the trash. The parish also picks up loose brush and limbs in its bulk pickup, twice a month, up to 50 pounds or 3 cubic yards. Tree trunks must be under 2 feet across.",
+        "sources": [
+          "la_smp_waste"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "la_smp_waste"
+        ],
+        "why": "OneTrip couldn't confirm District 1 area's curbside pickup for paper and cardboard. Call LDEQ Waste Permits Division (customer service line) at 225-219-3070."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The parish says empty aerosol cans are accepted with steel and tin at its recycling drop-offs. The parish page posts no hours for them, so OneTrip cannot confirm a time. Sites: Stephensville Park, South Barn, Grand Bois Substation, Paul Angelle Park. Call the parish to ask about hours. Call LDEQ Waste Permits Division (customer service line) at 225-219-3070.",
+          "sources": [
+            "la_smp_waste"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "The parish accepts only EMPTY aerosol cans for recycling, and it bars hazardous waste from the trash. Cans with paint left in them need a hazardous waste option. The parish page names none. Call the parish. Call LDEQ Waste Permits Division (customer service line) at 225-219-3070.",
+          "sources": [
+            "la_smp_waste"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "The parish accepts only EMPTY aerosol cans for recycling, and it bars hazardous waste from the trash. Cans with contents left need a hazardous waste option. The parish page names none. Call the parish. Call LDEQ Waste Permits Division (customer service line) at 225-219-3070.",
+          "sources": [
+            "la_smp_waste"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. The parish accepts only EMPTY aerosol cans for recycling, and it bars hazardous waste from the trash. Cans with paint left in them need a hazardous waste option. The parish page names none. Call the parish. The parish accepts only EMPTY aerosol cans for recycling, and it bars hazardous waste from the trash. Cans with contents left need a hazardous waste option. The parish page names none. Call the parish. Call LDEQ Waste Permits Division (customer service line) at 225-219-3070.",
+          "sources": [
+            "la_smp_waste"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find District 1 area's policy for bottles and cans, so it won't guess. Call LDEQ Waste Permits Division (customer service line) at 225-219-3070.",
+        "sources": [
+          "la_ldeq_resources"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 1 area's policy for fluorescent tubes, so it won't guess. Call LDEQ Waste Permits Division (customer service line) at 225-219-3070.",
+          "sources": [
+            "la_ldeq_resources"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 1 area's policy for CFLs, so it won't guess. Call LDEQ Waste Permits Division (customer service line) at 225-219-3070.",
+          "sources": [
+            "la_ldeq_resources"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 1 area's policy for LED and older-style bulbs, so it won't guess. Call LDEQ Waste Permits Division (customer service line) at 225-219-3070.",
+          "sources": [
+            "la_ldeq_resources"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call LDEQ Waste Permits Division (customer service line) at 225-219-3070.",
+          "sources": [
+            "la_ldeq_resources"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find District 1 area's policy for car tires, so it won't guess. Call LDEQ Waste Permits Division (customer service line) at 225-219-3070.",
+        "sources": [
+          "la_ldeq_resources"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 1 area's policy for fridges, freezers and other cooling appliances, so it won't guess. Call LDEQ Waste Permits Division (customer service line) at 225-219-3070.",
+          "sources": [
+            "la_ldeq_resources"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 1 area's policy for large appliances, so it won't guess. Call LDEQ Waste Permits Division (customer service line) at 225-219-3070.",
+          "sources": [
+            "la_ldeq_resources"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 1 area's policy for scrap metal, so it won't guess. Call LDEQ Waste Permits Division (customer service line) at 225-219-3070.",
+          "sources": [
+            "la_ldeq_resources"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call LDEQ Waste Permits Division (customer service line) at 225-219-3070.",
+          "sources": [
+            "la_ldeq_resources"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 1 area's policy for propane tanks, so it won't guess. Call LDEQ Waste Permits Division (customer service line) at 225-219-3070.",
+          "sources": [
+            "la_ldeq_resources"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where District 1 area sends these, so it won't guess. Never put one in the trash or recycling. Call LDEQ Waste Permits Division (customer service line) at 225-219-3070.",
+          "sources": [
+            "la_smp_waste"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call LDEQ Waste Permits Division (customer service line) at 225-219-3070.",
+          "sources": [
+            "la_ldeq_resources"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "la_smp_waste"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

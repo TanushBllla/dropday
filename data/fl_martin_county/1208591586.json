@@ -1,0 +1,471 @@
+{
+  "region": "Indiantown area, Martin County, FL",
+  "town": {
+    "name": "Indiantown area",
+    "county": "Martin County, FL",
+    "geoid": "1208591586",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.martin.fl.us/HHWaste, call Martin County Household Hazardous Waste Disposal Center at (772) 221-1416.",
+  "sources": {
+    "fl_martin_hhw": {
+      "title": "Household Hazardous Waste & HazMobile (Martin County)",
+      "url": "https://www.martin.fl.us/HHWaste",
+      "last_checked": "2026-12-15"
+    },
+    "fl_martin_recycling": {
+      "title": "Garbage, Recycling and Yard Waste (Martin County)",
+      "url": "https://www.martin.fl.us/Recycling",
+      "last_checked": "2026-12-15"
+    },
+    "fl_martin_transfer": {
+      "title": "Solid Waste Transfer & Recycling Facility (Martin County)",
+      "url": "https://www.martin.fl.us/TransferFacility",
+      "last_checked": "2026-12-15"
+    },
+    "fl_martin_bulk": {
+      "title": "Bulk Waste (Martin County)",
+      "url": "https://www.martin.fl.us/BulkWaste",
+      "last_checked": "2026-12-15"
+    },
+    "fl_dep_battery": {
+      "title": "Battery Fact Sheet, 2024 version (FL DEP)",
+      "url": "https://floridadep.gov/sites/default/files/Battery_Fact_Sheet_2024ver.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "fl_dep_hhw_contacts": {
+      "title": "Household Hazardous Waste (FL DEP), with county HHW contact list",
+      "url": "https://floridadep.gov/waste/permitting-compliance-assistance/content/household-hazardous-waste",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No 2027 dates",
+      "detail": "The HazMobile page gives monthly patterns (for example 2nd Wednesday in Stuart) but no dated 2027 calendar, so none are listed as events.",
+      "source": "fl_martin_hhw"
+    },
+    {
+      "topic": "Holiday closures",
+      "detail": "Both Palm City sites close on legal holidays; the county does not list the dates on these pages. Call first around holidays.",
+      "source": "fl_martin_hhw"
+    },
+    {
+      "topic": "Residents only",
+      "detail": "The hazardous waste center needs waste from a Martin County home. No business waste.",
+      "source": "fl_martin_hhw"
+    },
+    {
+      "topic": "Electronics and batteries",
+      "detail": "The Florida DEP pages read did not state a household electronics trash ban, so none is claimed. Martin County says electronics and batteries must not go in the recycling cart.",
+      "source": "fl_martin_recycling"
+    },
+    {
+      "topic": "Cities",
+      "detail": "Cities in the county (such as Stuart) may run their own pickup and take-back programs.",
+      "source": "fl_martin_recycling"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Martin County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "fl_martin_hhw"
+    }
+  ],
+  "facilities": {
+    "fl_martin_hhw_center": {
+      "name": "Martin County Household Hazardous Waste Disposal Center",
+      "address": "9155 Busch Street, Palm City, FL 34990",
+      "where": "Palm City, on Busch Street near the county Solid Waste Transfer & Recycling Facility (9101 SW Busch St).",
+      "regular_hours": {
+        "Mon": [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        "Tue": [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        "Wed": [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        "Thu": [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        "Fri": [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        "Sat": [
+          [
+            "08:00",
+            "12:00"
+          ]
+        ]
+      },
+      "phone": "(772) 221-1416",
+      "sources": [
+        "fl_martin_hhw"
+      ],
+      "schedule_notes": [
+        "Closed Sundays and legal holidays. The page does not list which holiday dates.",
+        "Limit 100 pounds or 20 gallons per visit. Free.",
+        "The county's HazMobile takes household batteries, paint, oil, aerosols, cleaners and fluorescent bulbs (up to 100 lbs per vehicle) but NOT electronics, TVs or auto/marine batteries. It runs 8:30 a.m.-1:30 p.m. at fire stations: 1st Wed Hobe Sound (12155 SE Federal Hwy), 2nd Wed Stuart (800 MLK Jr. Blvd), 3rd Wed Jensen Beach (2710 NE Savannah Rd), 4th Wed Port Salerno (4725 SE Dixie Hwy), 5th Wed Sewall's Point (Town Commons Park), 2nd Fri Tequesta (18405 SE County Line Rd), 4th Fri Indiantown (16550 SW Warfield Blvd). The page gives no dated 2027 calendar."
+      ],
+      "closures": [],
+      "closures_checked": false,
+      "eligibility_known": true,
+      "eligibility": [
+        "Waste must come from a Martin County home.",
+        "No business waste. Small businesses call Martin County Solid Waste at (772) 288-5700."
+      ],
+      "prep": [
+        "Not accepted: batteries over 24 inches long, drums, explosives, medications, needles and sharps, oxygen or welding tanks, propane tanks over 30 inches tall, radioactive or biological material, tires."
+      ]
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "facility",
+        "facility": "fl_martin_hhw_center",
+        "why": "The county hazardous waste center accepts electronics (TVs, computers, laptops, phones, printers), free, from Martin County homes. The county says electronics must not go in the recycling cart. The HazMobile does not take electronics.",
+        "sources": [
+          "fl_martin_hhw"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "facility",
+        "facility": "fl_martin_hhw_center",
+        "why": "The county hazardous waste center accepts electronics (TVs, computers, laptops, phones, printers), free, from Martin County homes. The county says electronics must not go in the recycling cart. The HazMobile does not take electronics.",
+        "sources": [
+          "fl_martin_hhw"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "Martin County says plastic bags must not go in the recycling cart. It says plastic bags can be taken back to your local grocery store. OneTrip cannot pick a store for you. Call Martin County Household Hazardous Waste Disposal Center at (772) 221-1416.",
+        "sources": [
+          "fl_martin_recycling"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "facility",
+          "facility": "fl_martin_hhw_center",
+          "why": "The hazardous waste center accepts paints and paint strippers, free, from Martin County homes (up to 100 lbs or 20 gal). The HazMobile also takes paints.",
+          "sources": [
+            "fl_martin_hhw"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "facility",
+          "facility": "fl_martin_hhw_center",
+          "why": "The hazardous waste center and the HazMobile accept paints, free, from Martin County homes. The county page does not say whether dried latex paint may go in the trash.",
+          "sources": [
+            "fl_martin_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "facility",
+          "facility": "fl_martin_hhw_center",
+          "why": "The hazardous waste center accepts paints and paint strippers, free, from Martin County homes (up to 100 lbs or 20 gal). The HazMobile also takes paints.",
+          "sources": [
+            "fl_martin_hhw"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "facility",
+          "facility": "fl_martin_hhw_center",
+          "why": "Florida DEP says state law allows alkaline batteries in the trash. But Martin County lists batteries as household hazardous waste, says not to put them in the curbside bin, and takes household batteries free at the hazardous waste center and HazMobile.",
+          "sources": [
+            "fl_dep_battery",
+            "fl_martin_hhw",
+            "fl_martin_recycling"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "facility",
+          "facility": "fl_martin_hhw_center",
+          "why": "Florida DEP says rechargeable batteries (lithium-ion, NiCd, NiMH, button) are recyclable and homeowners can use their county hazardous waste program. Martin County takes household batteries free, and the county says to keep batteries out of the recycling cart. Call2Recycle store drop-offs also exist.",
+          "sources": [
+            "fl_dep_battery",
+            "fl_martin_hhw"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "facility",
+          "facility": "fl_martin_hhw_center",
+          "why": "Martin County's hazardous waste center accepts automotive and marine batteries (not over 24 inches long). The HazMobile does not. Florida DEP says stores that sell them must take them back as trade-ins.",
+          "sources": [
+            "fl_martin_hhw",
+            "fl_dep_battery"
+          ]
+        },
+        "Not sure": {
+          "type": "facility",
+          "facility": "fl_martin_hhw_center",
+          "why": "Florida DEP says state law allows alkaline batteries in the trash. But Martin County lists batteries as household hazardous waste, says not to put them in the curbside bin, and takes household batteries free at the hazardous waste center and HazMobile.",
+          "sources": [
+            "fl_dep_battery",
+            "fl_martin_hhw",
+            "fl_martin_recycling"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "facility",
+        "facility": "fl_martin_hhw_center",
+        "why": "The hazardous waste center and the HazMobile accept used motor oil, free, from Martin County homes.",
+        "sources": [
+          "fl_martin_hhw"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "facility",
+        "facility": "fl_martin_hhw_center",
+        "why": "The center accepts cleaners and acids, pesticides, herbicides, fertilizers, pool chemicals, polishes and similar, free, from Martin County homes. The county says cleaners must not go in the recycling cart.",
+        "sources": [
+          "fl_martin_hhw",
+          "fl_martin_recycling"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "Martin County says clothing and fabrics cannot go in the recycling cart. The county pages do not list a textile drop-off. Check with a local charity or call county Utilities and Solid Waste at (772) 221-1434. Call Martin County Household Hazardous Waste Disposal Center at (772) 221-1416.",
+        "sources": [
+          "fl_martin_recycling"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "home",
+        "why": "No trip needed: martin County says residential yard waste is collected curbside every Wednesday (up to 10 cubic yards a week, branches under 5 inches wide and 6 feet long, no plastic bags). Residents of a city should check with their city. The transfer facility also takes yard waste for a fee.",
+        "sources": [
+          "fl_martin_recycling",
+          "fl_martin_transfer"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "fl_martin_recycling"
+        ],
+        "why": "OneTrip couldn't confirm Indiantown area's curbside pickup for paper and cardboard. Call Martin County Household Hazardous Waste Disposal Center at (772) 221-1416."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "facility",
+          "facility": "fl_martin_hhw_center",
+          "why": "The county page lists aerosol cans as accepted at the hazardous waste center and HazMobile, and says aerosol cans must not go in the recycling cart.",
+          "sources": [
+            "fl_martin_hhw"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "facility",
+          "facility": "fl_martin_hhw_center",
+          "why": "Aerosol cans and paints are accepted at the hazardous waste center, free, from Martin County homes. They must not go in the recycling cart.",
+          "sources": [
+            "fl_martin_hhw"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "facility",
+          "facility": "fl_martin_hhw_center",
+          "why": "Aerosol cans are accepted at the hazardous waste center, free, from Martin County homes.",
+          "sources": [
+            "fl_martin_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "facility",
+          "facility": "fl_martin_hhw_center",
+          "why": "Aerosol cans and paints are accepted at the hazardous waste center, free, from Martin County homes. They must not go in the recycling cart.",
+          "sources": [
+            "fl_martin_hhw"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Indiantown area's policy for bottles and cans, so it won't guess. Call Martin County Household Hazardous Waste Disposal Center at (772) 221-1416.",
+        "sources": [
+          "fl_dep_hhw_contacts"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Indiantown area's policy for fluorescent tubes, so it won't guess. Call Martin County Household Hazardous Waste Disposal Center at (772) 221-1416.",
+          "sources": [
+            "fl_dep_hhw_contacts"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Indiantown area's policy for CFLs, so it won't guess. Call Martin County Household Hazardous Waste Disposal Center at (772) 221-1416.",
+          "sources": [
+            "fl_dep_hhw_contacts"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Indiantown area's policy for LED and older-style bulbs, so it won't guess. Call Martin County Household Hazardous Waste Disposal Center at (772) 221-1416.",
+          "sources": [
+            "fl_dep_hhw_contacts"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Martin County Household Hazardous Waste Disposal Center at (772) 221-1416.",
+          "sources": [
+            "fl_dep_hhw_contacts"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Indiantown area's policy for car tires, so it won't guess. Call Martin County Household Hazardous Waste Disposal Center at (772) 221-1416.",
+        "sources": [
+          "fl_dep_hhw_contacts"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Indiantown area's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Martin County Household Hazardous Waste Disposal Center at (772) 221-1416.",
+          "sources": [
+            "fl_dep_hhw_contacts"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Indiantown area's policy for large appliances, so it won't guess. Call Martin County Household Hazardous Waste Disposal Center at (772) 221-1416.",
+          "sources": [
+            "fl_dep_hhw_contacts"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Indiantown area's policy for scrap metal, so it won't guess. Call Martin County Household Hazardous Waste Disposal Center at (772) 221-1416.",
+          "sources": [
+            "fl_dep_hhw_contacts"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Martin County Household Hazardous Waste Disposal Center at (772) 221-1416.",
+          "sources": [
+            "fl_dep_hhw_contacts"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Indiantown area's policy for propane tanks, so it won't guess. Call Martin County Household Hazardous Waste Disposal Center at (772) 221-1416.",
+          "sources": [
+            "fl_dep_hhw_contacts"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Indiantown area sends these, so it won't guess. Never put one in the trash or recycling. Call Martin County Household Hazardous Waste Disposal Center at (772) 221-1416.",
+          "sources": [
+            "fl_martin_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Martin County Household Hazardous Waste Disposal Center at (772) 221-1416.",
+          "sources": [
+            "fl_dep_hhw_contacts"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "fl_martin_hhw"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

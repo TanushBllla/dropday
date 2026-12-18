@@ -1,0 +1,105 @@
+{
+ "_about": "Which county sites to plan for each area, so residents aren't all sent to one site when a closer one takes the same item. Proposed by an auditor from the county's own text (data/<folder>/county.json) and challenged by a second reader on 2026-12-16. by_site keys are 'site|item'; '*' means every area; by_area puts that area's closest site first. Applied by scripts/build_county_rules.py.",
+ "by_site": {
+  "bk_oakley|electronics": {
+   "*": [
+    "bk_oakley",
+    "bk_charity",
+    "bk_poplar",
+    "bk_pineville",
+    "bk_savanna",
+    "bk_alligator",
+    "bk_gravel",
+    "bk_ranger",
+    "bk_shuler",
+    "bk_luken"
+   ]
+  },
+  "bk_oakley|battery_lead_acid": {
+   "*": [
+    "bk_oakley",
+    "bk_charity",
+    "bk_poplar",
+    "bk_pineville",
+    "bk_savanna",
+    "bk_alligator",
+    "bk_gravel",
+    "bk_ranger",
+    "bk_shuler",
+    "bk_luken"
+   ]
+  },
+  "bk_oakley|motor_oil": {
+   "*": [
+    "bk_oakley",
+    "bk_charity",
+    "bk_poplar",
+    "bk_pineville",
+    "bk_savanna",
+    "bk_alligator",
+    "bk_gravel",
+    "bk_ranger",
+    "bk_shuler",
+    "bk_luken"
+   ]
+  },
+  "bk_oakley|cardboard_paper": {
+   "*": [
+    "bk_oakley",
+    "bk_charity",
+    "bk_poplar",
+    "bk_pineville",
+    "bk_savanna",
+    "bk_alligator",
+    "bk_gravel",
+    "bk_ranger",
+    "bk_shuler",
+    "bk_luken"
+   ]
+  }
+ },
+ "by_area": {
+  "Bonneau area": {
+   "bk_oakley|electronics": "bk_gravel",
+   "bk_oakley|battery_lead_acid": "bk_gravel",
+   "bk_oakley|motor_oil": "bk_gravel",
+   "bk_oakley|cardboard_paper": "bk_gravel"
+  },
+  "Cordesville area": {
+   "bk_oakley|electronics": "bk_alligator",
+   "bk_oakley|battery_lead_acid": "bk_alligator",
+   "bk_oakley|motor_oil": "bk_alligator",
+   "bk_oakley|cardboard_paper": "bk_alligator"
+  },
+  "Cross area": {
+   "bk_oakley|electronics": "bk_ranger",
+   "bk_oakley|battery_lead_acid": "bk_ranger",
+   "bk_oakley|motor_oil": "bk_ranger",
+   "bk_oakley|cardboard_paper": "bk_ranger"
+  },
+  "Goose Creek-Hanahan area": {
+   "bk_oakley|electronics": "bk_luken",
+   "bk_oakley|battery_lead_acid": "bk_luken",
+   "bk_oakley|motor_oil": "bk_luken",
+   "bk_oakley|cardboard_paper": "bk_luken"
+  },
+  "Moncks Corner area": {
+   "bk_oakley|electronics": "bk_oakley",
+   "bk_oakley|battery_lead_acid": "bk_oakley",
+   "bk_oakley|motor_oil": "bk_oakley",
+   "bk_oakley|cardboard_paper": "bk_oakley"
+  },
+  "St. Stephen area": {
+   "bk_oakley|electronics": "bk_pineville",
+   "bk_oakley|battery_lead_acid": "bk_pineville",
+   "bk_oakley|motor_oil": "bk_pineville",
+   "bk_oakley|cardboard_paper": "bk_pineville"
+  },
+  "Wando area": {
+   "bk_oakley|electronics": "bk_charity",
+   "bk_oakley|battery_lead_acid": "bk_charity",
+   "bk_oakley|motor_oil": "bk_charity",
+   "bk_oakley|cardboard_paper": "bk_charity"
+  }
+ }
+}

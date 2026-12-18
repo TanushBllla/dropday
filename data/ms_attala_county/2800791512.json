@@ -1,0 +1,410 @@
+{
+  "region": "District 3 area, Attala County, MS",
+  "town": {
+    "name": "District 3 area",
+    "county": "Attala County, MS",
+    "geoid": "2800791512",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.mdeq.ms.gov/land/waste-division/solid-waste-management-programs/recycling/, call MDEQ State Recycling Coordinator (Waste Division) at 601-961-5739.",
+  "sources": {
+    "ms_mdeq_facilities": {
+      "title": "MDEQ Active Solid Waste Facility Listing (November 2026; also lists local government waste tire collection sites)",
+      "url": "https://www.mdeq.ms.gov/wp-content/uploads/2026/11/Active-Solid-Waste-Facility-Listing-Nov-2026.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "ms_mdeq_hhw": {
+      "title": "MDEQ Household Hazardous Waste",
+      "url": "https://www.mdeq.ms.gov/household-hazardous-waste/",
+      "last_checked": "2026-12-15"
+    },
+    "ms_mdeq_ewaste": {
+      "title": "MDEQ Electronic Waste",
+      "url": "https://www.mdeq.ms.gov/land/waste-division/solid-waste-management-programs/electronic-waste/",
+      "last_checked": "2026-12-15"
+    },
+    "ms_mdeq_ewaste_local": {
+      "title": "MDEQ E-Waste Local Government Collection Programs",
+      "url": "https://www.mdeq.ms.gov/land/waste-division/solid-waste-management-programs/electronic-waste/local-government-collection-programs/",
+      "last_checked": "2026-12-15"
+    },
+    "ms_mdeq_ewaste_retail": {
+      "title": "MDEQ E-Waste Retailer Take-Back Programs",
+      "url": "https://www.mdeq.ms.gov/land/waste-division/solid-waste-management-programs/electronic-waste/retailer-take-back-programs/",
+      "last_checked": "2026-12-15"
+    },
+    "ms_mdeq_recdir_attala": {
+      "title": "MDEQ Recycling Directory: Attala County",
+      "url": "https://www.mdeq.ms.gov/land/waste-division/solid-waste-management-programs/recycling/recycling-directory/attala-county/",
+      "last_checked": "2026-12-15"
+    },
+    "ms_mdeq_recycling": {
+      "title": "MDEQ Recycling and Waste Reduction Programs",
+      "url": "https://www.mdeq.ms.gov/land/waste-division/solid-waste-management-programs/recycling/",
+      "last_checked": "2026-12-15"
+    },
+    "ms_mdeq_tires": {
+      "title": "MDEQ Waste Tire Management Program",
+      "url": "https://www.mdeq.ms.gov/land/waste-division/solid-waste-management-programs/waste-tire-management-program/",
+      "last_checked": "2026-12-15"
+    },
+    "attala_county_site": {
+      "title": "Attala County, Mississippi (county website)",
+      "url": "https://www.attalacounty.net",
+      "last_checked": "2026-12-15"
+    },
+    "district_3_area_items_1": {
+      "title": "District 3 area: Recycling directory",
+      "url": "https://www.mdeq.ms.gov/land/waste-division/solid-waste-management-programs/recycling/recycling-directory/",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "County site blocked",
+      "detail": "attalacounty.net returned 403 for its Solid Waste Department, Departments and other pages, so county hours, convenience sites and fees could not be read. The home page loaded.",
+      "source": "attala_county_site"
+    },
+    {
+      "topic": "No hours or eligibility",
+      "detail": "The three Kosciusko sites come only from MDEQ's November 2026 facility list, which gives owner and phone but no hours or who may use them. They are not routed for any item.",
+      "source": "ms_mdeq_facilities"
+    },
+    {
+      "topic": "No recycling program listed",
+      "detail": "MDEQ's recycling directory says community recycling programs are not currently available in Attala County.",
+      "source": "ms_mdeq_recdir_attala"
+    },
+    {
+      "topic": "No event dates",
+      "detail": "No household hazardous waste or electronics event dates for Attala County were found.",
+      "source": "ms_mdeq_hhw"
+    },
+    {
+      "topic": "No state e-waste or paint program found",
+      "detail": "The MDEQ pages checked describe e-waste as an information program with retailer take-back lists. They show no statewide drop-off sites or trash ban, and no statewide paint stewardship program was found.",
+      "source": "ms_mdeq_ewaste"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Attala County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "ms_mdeq_facilities"
+    }
+  ],
+  "facilities": {},
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "MDEQ says that if your area has no local electronics program, you should ask your local solid waste coordinator, board of supervisors or city officials. MDEQ's list of local programs shows none in Attala County. MDEQ lists Best Buy, Staples and Office Depot as take-back stores (fees apply at some). OneTrip can't pick a store for you. Call the Attala County Board of Supervisors or the Kosciusko mayor's office (662-289-1226). The county's own solid waste page could not be opened (blocked). Call MDEQ State Recycling Coordinator (Waste Division) at 601-961-5739.",
+        "sources": [
+          "ms_mdeq_ewaste",
+          "ms_mdeq_ewaste_local",
+          "ms_mdeq_ewaste_retail"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "MDEQ says that if your area has no local electronics program, you should ask your local solid waste coordinator, board of supervisors or city officials. MDEQ's list of local programs shows none in Attala County. MDEQ lists Best Buy, Staples and Office Depot as take-back stores (fees apply at some). OneTrip can't pick a store for you. Call the Attala County Board of Supervisors or the Kosciusko mayor's office (662-289-1226). The county's own solid waste page could not be opened (blocked). Call MDEQ State Recycling Coordinator (Waste Division) at 601-961-5739.",
+        "sources": [
+          "ms_mdeq_ewaste",
+          "ms_mdeq_ewaste_local",
+          "ms_mdeq_ewaste_retail"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The state pages checked do not say where plastic bags can be recycled in Attala County. MDEQ lists no community recycling program in Attala County. Check with the county or the city. Call MDEQ State Recycling Coordinator (Waste Division) at 601-961-5739.",
+        "sources": [
+          "ms_mdeq_recdir_attala"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "MDEQ says to use up paint, give it away, or take it to a household hazardous waste event or permanent site if one exists nearby. MDEQ lists no such event or site for Attala County. If none of that works, MDEQ says latex or oil-based paint can be mixed with oil dry, sawdust or kitty litter, bagged and put in the garbage. Call the county first. Call MDEQ State Recycling Coordinator (Waste Division) at 601-961-5739.",
+          "sources": [
+            "ms_mdeq_hhw"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "home",
+          "why": "No trip needed: MDEQ says to use up latex paint first. If you can't, let it dry out in the open can (or mix it with kitty litter or sawdust), then put the can in the garbage.",
+          "sources": [
+            "ms_mdeq_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. MDEQ says to use up paint, give it away, or take it to a household hazardous waste event or permanent site if one exists nearby. MDEQ lists no such event or site for Attala County. If none of that works, MDEQ says latex or oil-based paint can be mixed with oil dry, sawdust or kitty litter, bagged and put in the garbage. Call the county first. No trip needed: MDEQ says to use up latex paint first. If you can't, let it dry out in the open can (or mix it with kitty litter or sawdust), then put the can in the garbage. Call MDEQ State Recycling Coordinator (Waste Division) at 601-961-5739.",
+          "sources": [
+            "ms_mdeq_hhw"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "The state pages checked do not say whether alkaline batteries can go in the trash in Mississippi. Ask the county. Call MDEQ State Recycling Coordinator (Waste Division) at 601-961-5739.",
+          "sources": [
+            "ms_mdeq_hhw"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "MDEQ's pages checked name no Attala County drop-off for rechargeable or lithium batteries. Retail stores often take them, but OneTrip can't pick a store for you. Ask the county. Call MDEQ State Recycling Coordinator (Waste Division) at 601-961-5739.",
+          "sources": [
+            "ms_mdeq_recdir_attala"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "MDEQ's pages checked do not cover car batteries for Attala County. Auto parts stores commonly take them, but the state pages do not say so. Ask the county. Call MDEQ State Recycling Coordinator (Waste Division) at 601-961-5739.",
+          "sources": [
+            "ms_mdeq_recdir_attala"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. The state pages checked do not say whether alkaline batteries can go in the trash in Mississippi. Ask the county. MDEQ's pages checked name no Attala County drop-off for rechargeable or lithium batteries. Retail stores often take them, but OneTrip can't pick a store for you. Ask the county. MDEQ's pages checked do not cover car batteries for Attala County. Auto parts stores commonly take them, but the state pages do not say so. Ask the county. Call MDEQ State Recycling Coordinator (Waste Division) at 601-961-5739.",
+          "sources": [
+            "ms_mdeq_hhw",
+            "ms_mdeq_recdir_attala"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "MDEQ's pages checked do not list a used motor oil drop-off in Attala County. Ask the county or a local auto shop. Call MDEQ State Recycling Coordinator (Waste Division) at 601-961-5739.",
+        "sources": [
+          "ms_mdeq_hhw"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "MDEQ says pesticides and other household chemicals should go to a household hazardous waste event or permanent site if one is held nearby. MDEQ lists none for Attala County. Call the county. Call MDEQ State Recycling Coordinator (Waste Division) at 601-961-5739.",
+        "sources": [
+          "ms_mdeq_hhw"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The state pages checked do not cover used clothing or textiles. Ask the county or a local charity. Call MDEQ State Recycling Coordinator (Waste Division) at 601-961-5739.",
+        "sources": [
+          "ms_mdeq_recdir_attala"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "MDEQ's pages checked do not say how Attala County handles yard waste. The City of Kosciusko Class II rubbish site is listed by MDEQ, but its hours and who may use it are not posted. Call 662-289-1226. Call MDEQ State Recycling Coordinator (Waste Division) at 601-961-5739.",
+        "sources": [
+          "ms_mdeq_facilities"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "ms_mdeq_recdir_attala"
+        ],
+        "why": "OneTrip couldn't confirm District 3 area's curbside pickup for paper and cardboard. Call MDEQ State Recycling Coordinator (Waste Division) at 601-961-5739."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The state pages checked do not say how to handle empty aerosol cans. Ask the county. Call MDEQ State Recycling Coordinator (Waste Division) at 601-961-5739.",
+          "sources": [
+            "ms_mdeq_hhw"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "Spray paint that is not empty is household hazardous waste. MDEQ lists no collection event or site for Attala County. Call the county. Call MDEQ State Recycling Coordinator (Waste Division) at 601-961-5739.",
+          "sources": [
+            "ms_mdeq_hhw"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "Cans that are not empty may be hazardous. The state pages checked do not give an Attala County drop-off. Call the county. Call MDEQ State Recycling Coordinator (Waste Division) at 601-961-5739.",
+          "sources": [
+            "ms_mdeq_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. Spray paint that is not empty is household hazardous waste. MDEQ lists no collection event or site for Attala County. Call the county. Cans that are not empty may be hazardous. The state pages checked do not give an Attala County drop-off. Call the county. Call MDEQ State Recycling Coordinator (Waste Division) at 601-961-5739.",
+          "sources": [
+            "ms_mdeq_hhw"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find District 3 area's policy for bottles and cans, so it won't guess. Call MDEQ State Recycling Coordinator (Waste Division) at 601-961-5739.",
+        "sources": [
+          "district_3_area_items_1"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 3 area's policy for fluorescent tubes, so it won't guess. Call MDEQ State Recycling Coordinator (Waste Division) at 601-961-5739.",
+          "sources": [
+            "district_3_area_items_1"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 3 area's policy for CFLs, so it won't guess. Call MDEQ State Recycling Coordinator (Waste Division) at 601-961-5739.",
+          "sources": [
+            "district_3_area_items_1"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 3 area's policy for LED and older-style bulbs, so it won't guess. Call MDEQ State Recycling Coordinator (Waste Division) at 601-961-5739.",
+          "sources": [
+            "district_3_area_items_1"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call MDEQ State Recycling Coordinator (Waste Division) at 601-961-5739.",
+          "sources": [
+            "district_3_area_items_1"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find District 3 area's policy for car tires, so it won't guess. Call MDEQ State Recycling Coordinator (Waste Division) at 601-961-5739.",
+        "sources": [
+          "district_3_area_items_1"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 3 area's policy for fridges, freezers and other cooling appliances, so it won't guess. Call MDEQ State Recycling Coordinator (Waste Division) at 601-961-5739.",
+          "sources": [
+            "district_3_area_items_1"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 3 area's policy for large appliances, so it won't guess. Call MDEQ State Recycling Coordinator (Waste Division) at 601-961-5739.",
+          "sources": [
+            "district_3_area_items_1"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 3 area's policy for scrap metal, so it won't guess. Call MDEQ State Recycling Coordinator (Waste Division) at 601-961-5739.",
+          "sources": [
+            "district_3_area_items_1"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call MDEQ State Recycling Coordinator (Waste Division) at 601-961-5739.",
+          "sources": [
+            "district_3_area_items_1"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 3 area's policy for propane tanks, so it won't guess. Call MDEQ State Recycling Coordinator (Waste Division) at 601-961-5739.",
+          "sources": [
+            "district_3_area_items_1"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where District 3 area sends these, so it won't guess. Never put one in the trash or recycling. Call MDEQ State Recycling Coordinator (Waste Division) at 601-961-5739.",
+          "sources": [
+            "ms_mdeq_facilities"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call MDEQ State Recycling Coordinator (Waste Division) at 601-961-5739.",
+          "sources": [
+            "district_3_area_items_1"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "ms_mdeq_facilities"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

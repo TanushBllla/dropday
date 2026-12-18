@@ -1,0 +1,521 @@
+{
+  "region": "Woodington township, Lenoir County, NC",
+  "town": {
+    "name": "Woodington township",
+    "county": "Lenoir County, NC",
+    "geoid": "3710794096",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.deq.nc.gov/about/divisions/environmental-assistance-and-customer-service/recycling-and-materials-management, call NC DEQ Recycling and Materials Management (Matt James, general assistance) at 919-707-8142.",
+  "sources": {
+    "nc_lenoir_sw": {
+      "title": "Solid Waste Department - Lenoir County, North Carolina",
+      "url": "https://www.lenoircountync.gov/solid-waste",
+      "last_checked": "2026-12-15"
+    },
+    "nc_lenoir_cs": {
+      "title": "Convenience Sites - Lenoir County, North Carolina",
+      "url": "https://lenoircountync.gov/solid-waste-department/convenience-sites/",
+      "last_checked": "2026-12-15"
+    },
+    "nc_lenoir_hol": {
+      "title": "Lenoir County Holidays",
+      "url": "https://lenoircountync.gov/government/lenoir-county-holidays/",
+      "last_checked": "2026-12-15"
+    },
+    "nc_deq_elec": {
+      "title": "Electronics Management | NC DEQ",
+      "url": "https://www.deq.nc.gov/about/divisions/waste-management/solid-waste-section/special-wastes-and-alternative-handling/electronics-management",
+      "last_checked": "2026-12-15"
+    },
+    "nc_gs_309_10": {
+      "title": "G.S. 130A-309.10 (landfill disposal bans)",
+      "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_130A/GS_130A-309.10.html",
+      "last_checked": "2026-12-15"
+    },
+    "nc_deq_lead": {
+      "title": "Lead Acid Batteries | NC DEQ",
+      "url": "https://www.deq.nc.gov/about/divisions/waste-management/solid-waste-section/special-wastes-and-alternative-handling/lead-acid-batteries",
+      "last_checked": "2026-12-15"
+    },
+    "nc_deq_batt": {
+      "title": "Never place rechargeable batteries in trash or recycling carts | NC DEQ",
+      "url": "https://www.deq.nc.gov/batteries",
+      "last_checked": "2026-12-15"
+    },
+    "nc_deq_hhw": {
+      "title": "Household Hazardous Waste | NC DEQ",
+      "url": "https://www.deq.nc.gov/about/divisions/waste-management/solid-waste-section/household-hazardous-waste",
+      "last_checked": "2026-12-15"
+    },
+    "nc_deq_hhw_perm": {
+      "title": "Permanent Household Hazardous Waste Collection Facilities | NC DEQ",
+      "url": "https://www.deq.nc.gov/about/divisions/waste-management/hhw/permanent-collection-facilities",
+      "last_checked": "2026-12-15"
+    },
+    "nc_deq_hhw_temp": {
+      "title": "Temporary Household Hazardous Waste (HHW) Collection Events",
+      "url": "https://edocs.deq.nc.gov/WasteManagement/0/edoc/1261223/Temp_HHW_Collection_Events.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "nc_deq_lg": {
+      "title": "Local Solid Waste Programs | NC DEQ",
+      "url": "https://www.deq.nc.gov/recycling/lgcontacts",
+      "last_checked": "2026-12-15"
+    },
+    "nc_deq_rmm": {
+      "title": "Recycling and Materials Management | NC DEQ",
+      "url": "https://www.deq.nc.gov/about/divisions/environmental-assistance-and-customer-service/recycling-and-materials-management",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "Who may use convenience sites",
+      "detail": "The 9 convenience sites are only for residents who pay the $90 county solid waste fee with their taxes. City residents must go directly to the landfill. OneTrip routes items to the landfill because every county resident may use it.",
+      "source": "nc_lenoir_sw"
+    },
+    {
+      "topic": "Fees not posted",
+      "detail": "The county has a Material Rates Sheet and an Accepted Materials List, both hosted on a SharePoint viewer that could not be read here. Fees for electronics, tires or yard debris at the landfill are unknown. Call 252-566-4194.",
+      "source": "nc_lenoir_sw"
+    },
+    {
+      "topic": "No household hazardous waste site",
+      "detail": "Lenoir County is not on the state's list of permanent HHW facilities, and the state's temporary event list (dated 2026-11-16) has no Lenoir event. Pitt County runs a permanent site, but this layer does not assume Lenoir residents may use it.",
+      "source": "nc_deq_hhw_perm"
+    },
+    {
+      "topic": "Holiday closures",
+      "detail": "The county lists 2026 and 2027 county holidays (for example Dec 23-25, 2026), but no page says whether the landfill or convenience sites close on them. Closures are not listed here.",
+      "source": "nc_lenoir_hol"
+    },
+    {
+      "topic": "Fluorescent bulbs",
+      "detail": "Convenience sites accept fluorescent bulbs; see the attendant and do not break them. They are not a OneTrip item, so no route is set.",
+      "source": "nc_lenoir_cs"
+    },
+    {
+      "topic": "Recycling is mandatory",
+      "detail": "The county says recycling is mandatory in Lenoir County. Dumping banned or prohibited material can be fined up to $400.",
+      "source": "nc_lenoir_sw"
+    },
+    {
+      "topic": "State landfill bans",
+      "detail": "NC bans these from landfills: used oil, oil filters, yard trash (except approved landfills), white goods, antifreeze, aluminum cans, whole tires, lead-acid batteries, recyclable rigid plastic bottles, pallets, oyster shells, computers, TVs, and lithium-ion batteries (effective Dec 1, 2026).",
+      "source": "nc_gs_309_10"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Lenoir County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "nc_lenoir_sw"
+    }
+  ],
+  "facilities": {
+    "lenoir_landfill": {
+      "name": "Lenoir County Landfill and Transfer Station (Solid Waste Department)",
+      "address": "2949 Hodges Farm Road, La Grange, NC 28551",
+      "where": "County landfill; designated areas on site for electronics, lead-acid batteries, used motor oil and oil filters, appliances, metals, scrap tires, pallets, and land clearing / yard debris.",
+      "regular_hours": {
+        "Mon": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "Tue": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "Wed": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "Thu": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "Fri": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "Sat": [
+          [
+            "08:00",
+            "12:00"
+          ]
+        ]
+      },
+      "phone": "252-566-4194",
+      "sources": [
+        "nc_lenoir_sw"
+      ],
+      "schedule_notes": [
+        "Monday to Friday 8:00 AM to 4:00 PM, Saturday 8:00 AM to 12:00 PM, per the county page.",
+        "The county page does not say whether the landfill closes on holidays. Call before a holiday trip."
+      ],
+      "closures": [],
+      "closures_checked": false,
+      "eligibility_known": true,
+      "eligibility": [
+        "Lenoir County residents only. The county cannot accept out-of-county waste.",
+        "City residents (who do not pay the county solid waste fee) must come directly to the landfill instead of a convenience site.",
+        "No commercial waste at the convenience sites; businesses go straight to the landfill."
+      ],
+      "prep": [
+        "Bring proof you live in Lenoir County if asked.",
+        "Fees may apply at the landfill. The county posts a Material Rates Sheet; call 252-566-4194 to ask about your items.",
+        "Children under 12 and pets must stay in the vehicle with the engine off."
+      ]
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "facility",
+        "facility": "lenoir_landfill",
+        "why": "North Carolina law bans computers, TVs and monitors from landfills. The county landfill lists electronics as a material it takes in a designated area. Call 252-566-4194 to ask about any fee.",
+        "sources": [
+          "nc_lenoir_sw",
+          "nc_deq_elec",
+          "nc_gs_309_10"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "facility",
+        "facility": "lenoir_landfill",
+        "why": "North Carolina law bans computers, TVs and monitors from landfills. The county landfill lists electronics as a material it takes in a designated area. Call 252-566-4194 to ask about any fee.",
+        "sources": [
+          "nc_lenoir_sw",
+          "nc_deq_elec",
+          "nc_gs_309_10"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The county page lists only #1 and #2 plastic bottles as plastics. It does not mention plastic bags. Ask the Solid Waste Department at 252-566-4194. Call NC DEQ Recycling and Materials Management (Matt James, general assistance) at 919-707-8142.",
+        "sources": [
+          "nc_lenoir_cs"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "Neither the county nor the state page lists oil-based paint. The county says hazardous wastes are not accepted. The state says to use it up or bring it to an HHW site, and Lenoir County has no HHW site listed. Call 252-566-4194. Call NC DEQ Recycling and Materials Management (Matt James, general assistance) at 919-707-8142.",
+          "sources": [
+            "nc_lenoir_sw",
+            "nc_deq_hhw",
+            "nc_deq_hhw_perm"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "The state HHW page says to let paint air dry and mix it with litter. It does not say outright that dried latex paint can go in the trash. The county lists no paint program. Call 252-566-4194 to confirm. Call NC DEQ Recycling and Materials Management (Matt James, general assistance) at 919-707-8142.",
+          "sources": [
+            "nc_deq_hhw",
+            "nc_lenoir_sw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. Neither the county nor the state page lists oil-based paint. The county says hazardous wastes are not accepted. The state says to use it up or bring it to an HHW site, and Lenoir County has no HHW site listed. Call 252-566-4194. The state HHW page says to let paint air dry and mix it with litter. It does not say outright that dried latex paint can go in the trash. The county lists no paint program. Call 252-566-4194 to confirm. Call NC DEQ Recycling and Materials Management (Matt James, general assistance) at 919-707-8142.",
+          "sources": [
+            "nc_lenoir_sw",
+            "nc_deq_hhw",
+            "nc_deq_hhw_perm"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "Neither the county nor the state page says how to dispose of alkaline batteries. Call 252-566-4194. Call NC DEQ Recycling and Materials Management (Matt James, general assistance) at 919-707-8142.",
+          "sources": [
+            "nc_lenoir_sw",
+            "nc_deq_batt"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "Rechargeable and lithium-ion batteries are banned from NC landfills (from Dec 1, 2026) and must not go in trash or recycling carts. The state says to use a store drop-off from The Battery Network's locator map, or a local government drop-off. Lenoir County lists no battery drop-off, so OneTrip cannot pick a store for you. Call NC DEQ Recycling and Materials Management (Matt James, general assistance) at 919-707-8142.",
+          "sources": [
+            "nc_deq_batt",
+            "nc_gs_309_10",
+            "nc_lenoir_sw"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "facility",
+          "facility": "lenoir_landfill",
+          "why": "NC law bans lead-acid (car) batteries from landfills. The county landfill takes them in a designated area. Stores that sell them must also take one back when you buy a new one. The convenience site list does not include lead-acid batteries.",
+          "sources": [
+            "nc_lenoir_sw",
+            "nc_deq_lead",
+            "nc_gs_309_10"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. Neither the county nor the state page says how to dispose of alkaline batteries. Call 252-566-4194. Rechargeable and lithium-ion batteries are banned from NC landfills (from Dec 1, 2026) and must not go in trash or recycling carts. The state says to use a store drop-off from The Battery Network's locator map, or a local government drop-off. Lenoir County lists no battery drop-off, so OneTrip cannot pick a store for you. NC law bans lead-acid (car) batteries from landfills. The county landfill takes them in a designated area. Stores that sell them must also take one back when you buy a new one. The convenience site list does not include lead-acid batteries. Call NC DEQ Recycling and Materials Management (Matt James, general assistance) at 919-707-8142.",
+          "sources": [
+            "nc_lenoir_sw",
+            "nc_deq_batt",
+            "nc_gs_309_10",
+            "nc_deq_lead"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "facility",
+        "facility": "lenoir_landfill",
+        "why": "State law bans used oil and oil filters from landfills. The county landfill takes used motor oil and filters. The 9 convenience sites (Dobbs Farm, Fairgrounds, Loftin's Crossroads, Deep Run, Hodges Farm Road, Wallace Family Road, Nobles Mill, Strabane, Hugo Crossroads) also take it, but only for residents who pay the county solid waste fee. Cooking oil and antifreeze are not accepted.",
+        "sources": [
+          "nc_lenoir_sw",
+          "nc_lenoir_cs",
+          "nc_gs_309_10"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "The county does not accept hazardous wastes, herbicides, poisons or antifreeze. Lenoir County is not on the state's permanent HHW list and no Lenoir event is posted. The state says to bring chemicals to an HHW site, so call 252-566-4194 for options. Call NC DEQ Recycling and Materials Management (Matt James, general assistance) at 919-707-8142.",
+        "sources": [
+          "nc_lenoir_sw",
+          "nc_deq_hhw",
+          "nc_deq_hhw_perm",
+          "nc_deq_hhw_temp"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "home",
+        "why": "No trip needed: the county landfill page lists clothing as an example of household trash, so old clothes can go in your regular trash. The county does not post a textile donation or recycling program.",
+        "sources": [
+          "nc_lenoir_sw"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "facility",
+        "facility": "lenoir_landfill",
+        "why": "The county landfill has a land clearing area for stumps, trees, limbs, leaves, brush and grass clippings. State law bans yard trash from regular trash landfills. Ask about any fee at 252-566-4194.",
+        "sources": [
+          "nc_lenoir_sw",
+          "nc_gs_309_10"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "nc_lenoir_sw",
+          "nc_lenoir_cs"
+        ],
+        "why": "OneTrip couldn't confirm Woodington township's curbside pickup for paper and cardboard. Call NC DEQ Recycling and Materials Management (Matt James, general assistance) at 919-707-8142."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "Neither the county nor the state page says how to handle empty aerosol cans. Ask 252-566-4194. Call NC DEQ Recycling and Materials Management (Matt James, general assistance) at 919-707-8142.",
+          "sources": [
+            "nc_lenoir_sw"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "Not-empty spray paint is a hazardous waste, which the county does not accept. No Lenoir HHW site is listed. Call 252-566-4194. Call NC DEQ Recycling and Materials Management (Matt James, general assistance) at 919-707-8142.",
+          "sources": [
+            "nc_lenoir_sw",
+            "nc_deq_hhw_perm"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "Neither the county nor the state page says how to handle aerosol cans that are not empty. The county does not accept hazardous wastes. Call 252-566-4194. Call NC DEQ Recycling and Materials Management (Matt James, general assistance) at 919-707-8142.",
+          "sources": [
+            "nc_lenoir_sw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. Not-empty spray paint is a hazardous waste, which the county does not accept. No Lenoir HHW site is listed. Call 252-566-4194. Neither the county nor the state page says how to handle aerosol cans that are not empty. The county does not accept hazardous wastes. Call 252-566-4194. Call NC DEQ Recycling and Materials Management (Matt James, general assistance) at 919-707-8142.",
+          "sources": [
+            "nc_lenoir_sw",
+            "nc_deq_hhw_perm"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Woodington township's policy for bottles and cans, so it won't guess. Call NC DEQ Recycling and Materials Management (Matt James, general assistance) at 919-707-8142.",
+        "sources": [
+          "nc_deq_lg"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Woodington township's policy for fluorescent tubes, so it won't guess. Call NC DEQ Recycling and Materials Management (Matt James, general assistance) at 919-707-8142.",
+          "sources": [
+            "nc_deq_lg"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Woodington township's policy for CFLs, so it won't guess. Call NC DEQ Recycling and Materials Management (Matt James, general assistance) at 919-707-8142.",
+          "sources": [
+            "nc_deq_lg"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Woodington township's policy for LED and older-style bulbs, so it won't guess. Call NC DEQ Recycling and Materials Management (Matt James, general assistance) at 919-707-8142.",
+          "sources": [
+            "nc_deq_lg"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call NC DEQ Recycling and Materials Management (Matt James, general assistance) at 919-707-8142.",
+          "sources": [
+            "nc_deq_lg"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Woodington township's policy for car tires, so it won't guess. Call NC DEQ Recycling and Materials Management (Matt James, general assistance) at 919-707-8142.",
+        "sources": [
+          "nc_deq_lg"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Woodington township's policy for fridges, freezers and other cooling appliances, so it won't guess. Call NC DEQ Recycling and Materials Management (Matt James, general assistance) at 919-707-8142.",
+          "sources": [
+            "nc_deq_lg"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Woodington township's policy for large appliances, so it won't guess. Call NC DEQ Recycling and Materials Management (Matt James, general assistance) at 919-707-8142.",
+          "sources": [
+            "nc_deq_lg"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Woodington township's policy for scrap metal, so it won't guess. Call NC DEQ Recycling and Materials Management (Matt James, general assistance) at 919-707-8142.",
+          "sources": [
+            "nc_deq_lg"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call NC DEQ Recycling and Materials Management (Matt James, general assistance) at 919-707-8142.",
+          "sources": [
+            "nc_deq_lg"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Woodington township's policy for propane tanks, so it won't guess. Call NC DEQ Recycling and Materials Management (Matt James, general assistance) at 919-707-8142.",
+          "sources": [
+            "nc_deq_lg"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Woodington township sends these, so it won't guess. Never put one in the trash or recycling. Call NC DEQ Recycling and Materials Management (Matt James, general assistance) at 919-707-8142.",
+          "sources": [
+            "nc_lenoir_sw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call NC DEQ Recycling and Materials Management (Matt James, general assistance) at 919-707-8142.",
+          "sources": [
+            "nc_deq_lg"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "nc_lenoir_sw"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

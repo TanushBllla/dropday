@@ -1,0 +1,251 @@
+{
+ "_about": "Macon County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Macon County",
+ "state": "TN",
+ "sources": {
+  "tn_macon_sw_page": {
+   "title": "Macon County Solid Waste Management",
+   "url": "https://www.maconcountytn.gov/visitors/departments/solid_waste_management.php",
+   "date": "undated web page"
+  },
+  "tn_macon_sw_hours": {
+   "title": "Macon County Solid Waste hours and procedures (July 2025 revised)",
+   "url": "https://cms2.revize.com/revize/maconcountytn/Documents/Visitors/Solid%20Waste%20Hours%20%20Procedures%20July%202025%20Revised.pdf",
+   "date": "July 2025 revised"
+  },
+  "tn_tdec_bopae": {
+   "title": "TDEC Household Batteries, Oil, Paint, Antifreeze, and Electronics (BOPAE) in Tennessee",
+   "url": "https://www.tn.gov/environment/program-areas/solid-waste/materials-management/bopae.html",
+   "date": "undated web page"
+  },
+  "tn_tdec_hhw": {
+   "title": "TDEC Tennessee Household Hazardous Waste Program (HHW)",
+   "url": "https://www.tn.gov/environment/program-areas/solid-waste/materials-management/hhw-program.html",
+   "date": "undated web page (read 2026-12-16; the 2026 mobile schedule PDF could not be opened)"
+  }
+ },
+ "facilities": {
+  "tn_macon_transfer_station": {
+   "name": "Macon County Transfer Station (Solid Waste)",
+   "address": "1319 Heady Ridge Road, Red Boiling Springs, TN 37150",
+   "where": "On Heady Ridge Road, about one mile from the Macon Bank & Trust office in Red Boiling Springs. Weigh in at the scale, then unload.",
+   "phone": "615-699-3707",
+   "sources": [
+    "tn_macon_sw_page",
+    "tn_macon_sw_hours"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "08:00",
+      "15:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "09:00",
+      "16:30"
+     ]
+    ],
+    "Wed": [
+     [
+      "08:00",
+      "15:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "09:00",
+      "16:30"
+     ]
+    ],
+    "Fri": [
+     [
+      "08:00",
+      "14:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Also open the 2nd Saturday of each month, 8:00 am to 12:00 noon.",
+    "Closed holidays; the county does not list the dates.",
+    "The county site lists only this one staffed site. It also has seven unstaffed red recycling-bin sites, with no addresses posted."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Macon County residents and businesses only. No other areas."
+   ],
+   "prep": [
+    "Pay by cash or check on a local bank. No debit or credit cards.",
+    "Fees: trash $100 per ton, minimum $7. Mattresses $20 each. Tires $135 per ton.",
+    "Bag household trash. Sort electronics, appliances, metal and tires apart from furniture and building materials.",
+    "Tell the attendant before unloading if you have paint, antifreeze, fluorescent bulbs, car batteries or rechargeable batteries.",
+    "Cover your load."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "facility",
+   "facility": "tn_macon_transfer_station",
+   "why": "The county asks you to sort electronics apart from other waste at the Transfer Station. Fees are charged by weight, and the county does not list a separate electronics fee. Call 615-699-3707 to confirm before you haul a large load.",
+   "sources": [
+    "tn_macon_sw_hours",
+    "tn_tdec_bopae"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county's page and hours sheet do not say whether plastic bags can be recycled. Its red bins take plastic #1 and #2 bottles and jugs, paper, cans and cardboard. Call 615-699-3707.",
+   "sources": [
+    "tn_macon_sw_hours"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county does not list textiles. Call 615-699-3707 or ask a local charity.",
+   "sources": [
+    "tn_macon_sw_hours"
+   ]
+  },
+  "yard_waste": {
+   "route": "verify",
+   "facility": null,
+   "why": "The Transfer Station does not accept brush, leaves or other yard waste. The county does not say where to take it. Call 615-699-3707.",
+   "sources": [
+    "tn_macon_sw_hours"
+   ]
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county says paint cannot go in the regular trash and to tell the attendant, but it does not say the Transfer Station takes oil-based paint. The state says oil-based paint cannot go in the trash. Call 615-699-3707 before you go.",
+   "sources": [
+    "tn_macon_sw_hours",
+    "tn_tdec_bopae"
+   ]
+  },
+  "paint_latex": {
+   "route": "home",
+   "facility": null,
+   "why": "The state says latex paint is not hazardous. Wet latex paint is illegal in landfills. Dry it out fully and it may go in the regular trash.",
+   "sources": [
+    "tn_tdec_bopae"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "home",
+   "facility": null,
+   "why": "The state says alkaline batteries may be discarded in the regular trash.",
+   "sources": [
+    "tn_tdec_bopae"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "facility",
+   "facility": "tn_macon_transfer_station",
+   "why": "The county says rechargeable batteries cannot go in the regular trash. Tell the attendant at the Transfer Station. The state says lithium batteries must be recycled and kept out of household trash and recycling bins.",
+   "sources": [
+    "tn_macon_sw_hours",
+    "tn_tdec_bopae"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "facility",
+   "facility": "tn_macon_transfer_station",
+   "why": "The county says car batteries cannot go in the regular trash. Tell the attendant at the Transfer Station.",
+   "sources": [
+    "tn_macon_sw_hours",
+    "tn_tdec_bopae"
+   ]
+  },
+  "motor_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "The Transfer Station does not accept auto fluids except antifreeze. The state says used-oil collection centers take up to 5 gallons a day from do-it-yourselfers, but the county lists none. Call 615-699-3707.",
+   "sources": [
+    "tn_macon_sw_hours",
+    "tn_tdec_bopae"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "The Transfer Station does not accept hazardous waste. The state runs household hazardous waste collection days in some counties, and its page lists no Macon County event or 2027 schedule. Call 615-699-3707.",
+   "sources": [
+    "tn_macon_sw_hours",
+    "tn_tdec_hhw"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county and state pages do not say how to dispose of empty aerosol cans. Call 615-699-3707.",
+   "sources": [
+    "tn_macon_sw_hours"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county says paint cannot go in the regular trash, but it does not list spray paint cans. Ask the Transfer Station attendant at 615-699-3707 before you go.",
+   "sources": [
+    "tn_macon_sw_hours"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "The Transfer Station does not accept hazardous waste, and the county does not list other aerosols. Call 615-699-3707.",
+   "sources": [
+    "tn_macon_sw_hours"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county lists no curbside pickup. It has seven red recycling-bin sites that take paper and cardboard, open 24 hours every day, and its page gives no addresses. Call 615-699-3707 to find the closest one.",
+   "sources": [
+    "tn_macon_sw_hours"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "No 2027 household hazardous waste date",
+   "detail": "The state HHW page lists no Macon County event and no 2027 schedule. The 2026 schedule is in a PDF that could not be opened. State mobile events take household chemicals, aerosols, antifreeze and fluorescent bulbs, but not paint, electronics or alkaline batteries. Check again in early 2027.",
+   "source": "tn_tdec_hhw"
+  },
+  {
+   "topic": "Recycling bin sites not listed",
+   "detail": "The county says it has seven public red recycling-bin sites open 24 hours a day, but no addresses are posted.",
+   "source": "tn_macon_sw_hours"
+  },
+  {
+   "topic": "Residents only, cash or check",
+   "detail": "The Transfer Station takes Macon County residents and businesses only. It takes cash or a local-bank check, not cards.",
+   "source": "tn_macon_sw_hours"
+  },
+  {
+   "topic": "Holiday closure dates not posted",
+   "detail": "The hours sheet says closed holidays but gives no dates.",
+   "source": "tn_macon_sw_hours"
+  }
+ ],
+ "contact": {
+  "name": "Macon County Solid Waste",
+  "phone": "615-699-3707",
+  "url": "https://www.maconcountytn.gov/visitors/departments/solid_waste_management.php"
+ },
+ "directory": {
+  "title": "TDEC Household Batteries, Oil, Paint, Antifreeze, and Electronics in Tennessee",
+  "url": "https://www.tn.gov/environment/program-areas/solid-waste/materials-management/bopae.html",
+  "agency": "Tennessee Department of Environment and Conservation (TDEC)"
+ },
+ "unverified": "tn.gov returned 403 for the BOPAE page when the checker tried; the state-law statements (alkaline and dried latex paint in trash, used-oil centers, lithium batteries) come from the researcher's reading and were not re-confirmed. The HHW program page was read. The 2026 mobile schedule PDF was not opened. The county brochure (2019) was not read. Not checked: fluorescent bulb rules, thermostat programs, whether the Transfer Station takes oil-based paint or fluorescent bulbs.",
+ "layer_only": true
+}

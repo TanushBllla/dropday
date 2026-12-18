@@ -1,0 +1,450 @@
+{
+  "region": "Elkhart township, Elkhart County, IN",
+  "town": {
+    "name": "Elkhart township",
+    "county": "Elkhart County, IN",
+    "geoid": "1803920746",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.in.gov/idem/recycle/solid-waste-management-districts, call Elkhart County Landfill (county solid waste contact) at 574-522-2581.",
+  "sources": {
+    "in_idem_ecycle": {
+      "title": "IDEM Indiana E-Cycle (e-waste law, disposal ban list)",
+      "url": "https://www.in.gov/idem/recycle/indiana-e-cycle/",
+      "last_checked": "2026-12-15"
+    },
+    "in_idem_mmp": {
+      "title": "Indiana Materials Management Plan 2026-2046 (IDEM)",
+      "url": "https://www.in.gov/idem/recycle/files/mmp_plan_final_20260530.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "in_idem_hhw": {
+      "title": "IDEM Household Hazardous Wastes",
+      "url": "https://www.in.gov/idem/health/household-hazardous-wastes/",
+      "last_checked": "2026-12-15"
+    },
+    "in_idem_swmd": {
+      "title": "IDEM Solid Waste Management Districts",
+      "url": "https://www.in.gov/idem/recycle/solid-waste-management-districts",
+      "last_checked": "2026-12-15"
+    },
+    "in_idem_where": {
+      "title": "IDEM Recycle Indiana: Where to Recycle",
+      "url": "https://www.in.gov/idem/recycle/where-to-recycle",
+      "last_checked": "2026-12-15"
+    },
+    "in_idem_hhwtips": {
+      "title": "IDEM Recycle Indiana: Managing Household Hazardous Waste",
+      "url": "https://www.in.gov/idem/recycle/resources/managing-household-hazardous-waste",
+      "last_checked": "2026-12-15"
+    },
+    "in_goshen_hhw": {
+      "title": "City of Goshen: Household Hazardous Waste (states the Elkhart County Landfill's monthly drop-off day for all county residents)",
+      "url": "https://goshen.in.gov/living/trash-and-recycling/household-hazardous-waste/",
+      "last_checked": "2026-12-15"
+    },
+    "in_goshen_trash": {
+      "title": "City of Goshen: Trash and Recycling",
+      "url": "https://goshen.in.gov/trash",
+      "last_checked": "2026-12-15"
+    },
+    "in_goshen_dump": {
+      "title": "City of Goshen: Illegal Dumping Prompts Indefinite Closure of Goshen Recycling Center (says it was the only public recycling drop-off in the county)",
+      "url": "https://goshen.in.gov/goshen-recycling-center-illegal-dumping/",
+      "last_checked": "2026-12-15"
+    },
+    "in_wakarusa": {
+      "title": "Town of Wakarusa: Trash and Recycling (HHW drop-off, items not accepted)",
+      "url": "https://townofwakarusa.com/?p=2365",
+      "last_checked": "2026-12-15"
+    },
+    "in_bristol_cleanup": {
+      "title": "Town of Bristol: Spring/Fall Clean-up Guidelines (lists items accepted at county HHW day and e-waste at landfill)",
+      "url": "https://bristol.in.gov/wp-content/uploads/2025/09/Spring-and-fall-clean.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "in_trailcreek_hhw": {
+      "title": "Town of Trail Creek: Hazardous Waste Info (Elkhart County HHW day location and hours)",
+      "url": "https://www.in.gov/towns/trailcreek/files/HazardousWasteInfo.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "in_idem_landfill_fs": {
+      "title": "IDEM fact sheet: Elkhart County Landfill Major Modification (landfill address)",
+      "url": "https://www.in.gov/idem/files/factsheet_olq_permits_elkhart_co_landfill.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "in_elkco_blocked": {
+      "title": "Elkhart County website (elkhartcounty.com, landfill and recycling pages) - blocked, could not be read",
+      "url": "https://elkhartcounty.com/",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "County website blocked",
+      "detail": "elkhartcounty.com returned HTTP 403 to every request, so the landfill's own pages could not be read. Facts come from IDEM and from Goshen, Wakarusa and Bristol pages that repeat the county's program. Confirm by phone at 574-522-2581.",
+      "source": "in_elkco_blocked"
+    },
+    {
+      "topic": "No 2027 event dates posted",
+      "detail": "The monthly hazardous waste day is described as the first Saturday of each month, but no list of 2027 dates was found, so trips to it are not routed as facility trips.",
+      "source": "in_goshen_hhw"
+    },
+    {
+      "topic": "County recycling drop-offs closed",
+      "detail": "Goshen says it closed its own recycling drop-off center indefinitely after illegal dumping, and that it was the only public recycling drop-off in the county. Goshen lists Tri-Power Recycling in Elkhart for cardboard and paper. No county-run recycling drop-off was found.",
+      "source": "in_goshen_dump"
+    },
+    {
+      "topic": "Conflicting car battery guidance",
+      "detail": "One flyer lists car batteries at the hazardous waste day. Another says they are not accepted.",
+      "source": "in_wakarusa"
+    },
+    {
+      "topic": "Electronics law",
+      "detail": "Indiana bans TVs, monitors, computers, laptops, tablets and other listed electronics from the household trash.",
+      "source": "in_idem_ecycle"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Elkhart County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "in_idem_ecycle"
+    }
+  ],
+  "facilities": {},
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "Indiana law bans televisions, computers, laptops, monitors and tablets from the trash. IDEM says to use the Indiana E-Cycle list of registered collectors by county. A town flyer says the Elkhart County Landfill takes electronics for $10 per unit, and the monthly hazardous waste day does not take them. Call the landfill at 574-522-2581 for hours. Call Elkhart County Landfill (county solid waste contact) at 574-522-2581.",
+        "sources": [
+          "in_idem_ecycle",
+          "in_bristol_cleanup",
+          "in_goshen_hhw",
+          "in_wakarusa"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "Indiana law bans televisions, computers, laptops, monitors and tablets from the trash. IDEM says to use the Indiana E-Cycle list of registered collectors by county. A town flyer says the Elkhart County Landfill takes electronics for $10 per unit, and the monthly hazardous waste day does not take them. Call the landfill at 574-522-2581 for hours. Call Elkhart County Landfill (county solid waste contact) at 574-522-2581.",
+        "sources": [
+          "in_idem_ecycle",
+          "in_bristol_cleanup",
+          "in_goshen_hhw",
+          "in_wakarusa"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "Goshen's curbside recycling program lists plastic bags as not recyclable. We found no official county drop-off for bags. Check with your trash hauler or your town. Call Elkhart County Landfill (county solid waste contact) at 574-522-2581.",
+        "sources": [
+          "in_goshen_trash"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "The county's monthly hazardous waste day takes oil-based paint, paint thinner and stripper from county residents. The Elkhart County Landfill runs this drop-off for all county residents on the first Saturday of each month, 8 a.m. to 3 p.m. Specific dates for 2027 could not be confirmed, so call 574-522-2581 before you go. Call Elkhart County Landfill (county solid waste contact) at 574-522-2581.",
+          "sources": [
+            "in_goshen_hhw",
+            "in_bristol_cleanup"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "home",
+          "why": "No trip needed: elkhart County guidance repeated by local towns says to dry latex paint with kitty litter, sawdust or shredded newspaper and put it in the trash.",
+          "sources": [
+            "in_bristol_cleanup",
+            "in_wakarusa"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. The county's monthly hazardous waste day takes oil-based paint, paint thinner and stripper from county residents. The Elkhart County Landfill runs this drop-off for all county residents on the first Saturday of each month, 8 a.m. to 3 p.m. Specific dates for 2027 could not be confirmed, so call 574-522-2581 before you go. No trip needed: elkhart County guidance repeated by local towns says to dry latex paint with kitty litter, sawdust or shredded newspaper and put it in the trash. Call Elkhart County Landfill (county solid waste contact) at 574-522-2581.",
+          "sources": [
+            "in_goshen_hhw",
+            "in_bristol_cleanup",
+            "in_wakarusa"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "home",
+          "why": "No trip needed: the Wakarusa town page, passing on the county hazardous waste day policies, says alkaline batteries go in the trash. The monthly hazardous waste day does not take them.",
+          "sources": [
+            "in_wakarusa"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "The county's monthly hazardous waste day takes rechargeable and lithium batteries from county residents. The Elkhart County Landfill runs this drop-off for all county residents on the first Saturday of each month, 8 a.m. to 3 p.m. Specific dates for 2027 could not be confirmed, so call 574-522-2581 before you go. Call Elkhart County Landfill (county solid waste contact) at 574-522-2581.",
+          "sources": [
+            "in_goshen_hhw",
+            "in_bristol_cleanup",
+            "in_wakarusa"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "Indiana law bans lead-acid batteries from landfills. Bristol's flyer lists car batteries at the county hazardous waste day and says the landfill takes them. Wakarusa's page says to use a store that sells batteries or a scrap dealer. Call 574-522-2581 to check before you drive. Call Elkhart County Landfill (county solid waste contact) at 574-522-2581.",
+          "sources": [
+            "in_idem_mmp",
+            "in_bristol_cleanup",
+            "in_wakarusa"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. No trip needed: the Wakarusa town page, passing on the county hazardous waste day policies, says alkaline batteries go in the trash. The monthly hazardous waste day does not take them. The county's monthly hazardous waste day takes rechargeable and lithium batteries from county residents. The Elkhart County Landfill runs this drop-off for all county residents on the first Saturday of each month, 8 a.m. to 3 p.m. Specific dates for 2027 could not be confirmed, so call 574-522-2581 before you go. Indiana law bans lead-acid batteries from landfills. Bristol's flyer lists car batteries at the county hazardous waste day and says the landfill takes them. Wakarusa's page says to use a store that sells batteries or a scrap dealer. Call 574-522-2581 to check before you drive. Call Elkhart County Landfill (county solid waste contact) at 574-522-2581.",
+          "sources": [
+            "in_wakarusa",
+            "in_goshen_hhw",
+            "in_bristol_cleanup",
+            "in_idem_mmp"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "The county's monthly hazardous waste day takes used motor oil, antifreeze and other car fluids from county residents. The Elkhart County Landfill runs this drop-off for all county residents on the first Saturday of each month, 8 a.m. to 3 p.m. Specific dates for 2027 could not be confirmed, so call 574-522-2581 before you go. Call Elkhart County Landfill (county solid waste contact) at 574-522-2581.",
+        "sources": [
+          "in_goshen_hhw",
+          "in_bristol_cleanup"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "The county's monthly hazardous waste day takes household cleaners, pesticides, pool chemicals, solvents and similar products, plus CFL bulbs and mercury from county residents. Medications and sharps in a puncture-proof container are also listed. The Elkhart County Landfill runs this drop-off for all county residents on the first Saturday of each month, 8 a.m. to 3 p.m. Specific dates for 2027 could not be confirmed, so call 574-522-2581 before you go. Call Elkhart County Landfill (county solid waste contact) at 574-522-2581.",
+        "sources": [
+          "in_goshen_hhw",
+          "in_bristol_cleanup"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "No Indiana or Elkhart County official page we could read lists a textile drop-off. Ask your town or the Elkhart County Landfill at 574-522-2581. Call Elkhart County Landfill (county solid waste contact) at 574-522-2581.",
+        "sources": [
+          "in_idem_where"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "Indiana law bans yard waste from landfills, so it can't go in the regular trash. Goshen says yard waste isn't collected at the curb but seasonal programs exist. Check with your town. Call Elkhart County Landfill (county solid waste contact) at 574-522-2581.",
+        "sources": [
+          "in_idem_mmp",
+          "in_goshen_trash"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "in_idem_mmp",
+          "in_goshen_trash"
+        ],
+        "why": "OneTrip couldn't confirm Elkhart township's curbside pickup for paper and cardboard. Call Elkhart County Landfill (county solid waste contact) at 574-522-2581."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "home",
+          "why": "No trip needed: local town pages passing on Elkhart County guidance say empty aerosol cans can go in the trash.",
+          "sources": [
+            "in_bristol_cleanup",
+            "in_wakarusa"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "The county's monthly hazardous waste day lists aerosol paints that still have paint in them. The Elkhart County Landfill runs this drop-off for all county residents on the first Saturday of each month, 8 a.m. to 3 p.m. Specific dates for 2027 could not be confirmed, so call 574-522-2581 before you go. Call Elkhart County Landfill (county solid waste contact) at 574-522-2581.",
+          "sources": [
+            "in_goshen_hhw",
+            "in_bristol_cleanup"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "The county's hazardous waste day lists aerosol paints, but the pages we found do not name other aerosols that still have contents. Call the Elkhart County Landfill at 574-522-2581 before you go. Call Elkhart County Landfill (county solid waste contact) at 574-522-2581.",
+          "sources": [
+            "in_bristol_cleanup",
+            "in_goshen_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. The county's monthly hazardous waste day lists aerosol paints that still have paint in them. The Elkhart County Landfill runs this drop-off for all county residents on the first Saturday of each month, 8 a.m. to 3 p.m. Specific dates for 2027 could not be confirmed, so call 574-522-2581 before you go. The county's hazardous waste day lists aerosol paints, but the pages we found do not name other aerosols that still have contents. Call the Elkhart County Landfill at 574-522-2581 before you go. Call Elkhart County Landfill (county solid waste contact) at 574-522-2581.",
+          "sources": [
+            "in_goshen_hhw",
+            "in_bristol_cleanup"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Elkhart township's policy for bottles and cans, so it won't guess. Call Elkhart County Landfill (county solid waste contact) at 574-522-2581.",
+        "sources": [
+          "in_idem_swmd"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Elkhart township's policy for fluorescent tubes, so it won't guess. Call Elkhart County Landfill (county solid waste contact) at 574-522-2581.",
+          "sources": [
+            "in_idem_swmd"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Elkhart township's policy for CFLs, so it won't guess. Call Elkhart County Landfill (county solid waste contact) at 574-522-2581.",
+          "sources": [
+            "in_idem_swmd"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Elkhart township's policy for LED and older-style bulbs, so it won't guess. Call Elkhart County Landfill (county solid waste contact) at 574-522-2581.",
+          "sources": [
+            "in_idem_swmd"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Elkhart County Landfill (county solid waste contact) at 574-522-2581.",
+          "sources": [
+            "in_idem_swmd"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Elkhart township's policy for car tires, so it won't guess. Call Elkhart County Landfill (county solid waste contact) at 574-522-2581.",
+        "sources": [
+          "in_idem_swmd"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Elkhart township's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Elkhart County Landfill (county solid waste contact) at 574-522-2581.",
+          "sources": [
+            "in_idem_swmd"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Elkhart township's policy for large appliances, so it won't guess. Call Elkhart County Landfill (county solid waste contact) at 574-522-2581.",
+          "sources": [
+            "in_idem_swmd"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Elkhart township's policy for scrap metal, so it won't guess. Call Elkhart County Landfill (county solid waste contact) at 574-522-2581.",
+          "sources": [
+            "in_idem_swmd"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Elkhart County Landfill (county solid waste contact) at 574-522-2581.",
+          "sources": [
+            "in_idem_swmd"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Elkhart township's policy for propane tanks, so it won't guess. Call Elkhart County Landfill (county solid waste contact) at 574-522-2581.",
+          "sources": [
+            "in_idem_swmd"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Elkhart township sends these, so it won't guess. Never put one in the trash or recycling. Call Elkhart County Landfill (county solid waste contact) at 574-522-2581.",
+          "sources": [
+            "in_idem_ecycle"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Elkhart County Landfill (county solid waste contact) at 574-522-2581.",
+          "sources": [
+            "in_idem_swmd"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "in_idem_ecycle"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

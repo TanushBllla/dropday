@@ -1,0 +1,239 @@
+{
+ "_about": "Fulton County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Fulton County",
+ "state": "IN",
+ "sources": {
+  "in_idem_ewaste": {
+   "title": "IDEM Recycle Indiana: Electronic Waste",
+   "url": "https://www.in.gov/idem/recycle/electronic-waste",
+   "date": "undated web page (copyright 2026)"
+  },
+  "in_idem_ecycle": {
+   "title": "IDEM Recycle Indiana: Indiana E-Cycle",
+   "url": "https://www.in.gov/idem/recycle/indiana-e-cycle",
+   "date": "undated web page (copyright 2026)"
+  },
+  "in_idem_ecycle_list": {
+   "title": "Indiana Registered E-Cycle Collectors by County (source of the district phone and address)",
+   "url": "https://www.in.gov/dA/1de523f66c/ewaste_collectors_list.pdf?language_id=1",
+   "date": "up to date as of June 2026"
+  },
+  "in_idem_hhw": {
+   "title": "IDEM: Household Hazardous Wastes",
+   "url": "https://www.in.gov/idem/health/household-hazardous-wastes",
+   "date": "undated web page"
+  },
+  "in_idem_swmd": {
+   "title": "IDEM: Solid Waste Management Districts",
+   "url": "https://www.in.gov/idem/recycle/solid-waste-management-districts",
+   "date": "undated web page (copyright 2026)"
+  }
+ },
+ "facilities": {
+  "in_fulton_swd": {
+   "name": "Fulton County Solid Waste District",
+   "address": "1452 North Wentzel Street, Rochester, IN 46975",
+   "where": "District office and recycling site",
+   "phone": "574-223-4939",
+   "sources": [
+    "in_idem_ecycle_list"
+   ],
+   "regular_hours": {},
+   "schedule_notes": [
+    "Hours not confirmed: the district website (fultoncountyrecycling.com) did not open. Call first."
+   ],
+   "closures_checked": false,
+   "eligibility_known": false,
+   "eligibility": [],
+   "prep": [
+    "Call to confirm hours and what is accepted."
+   ]
+  },
+  "in_goodwill_rochester": {
+   "name": "Goodwill Industries of Michiana (e-cycle collector)",
+   "address": "200 Rouch Place Drive, Rochester, IN 46975",
+   "where": "Goodwill store",
+   "phone": "574-223-5088",
+   "sources": [
+    "in_idem_ecycle_list"
+   ],
+   "regular_hours": {},
+   "schedule_notes": [
+    "IDEM says some collectors limit what electronics they take. Call for hours and accepted items."
+   ],
+   "closures_checked": false,
+   "eligibility_known": false,
+   "eligibility": [],
+   "prep": []
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "verify",
+   "facility": null,
+   "why": "Indiana law bans households from throwing out TVs, computers, laptops, monitors and printers in the trash. IDEM lists the Fulton County Solid Waste District, 1452 North Wentzel Street in Rochester, and Goodwill at 200 Rouch Place Drive as registered collectors. IDEM says to call first for hours and what each site takes.",
+   "sources": [
+    "in_idem_ewaste",
+    "in_idem_ecycle",
+    "in_idem_ecycle_list"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "The Indiana pages we checked do not say where to take plastic bags. Ask the Fulton County Solid Waste District at 574-223-4939.",
+   "sources": [
+    "in_idem_swmd",
+    "in_idem_ecycle_list"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "The Indiana pages we checked do not cover textiles. Goodwill at 200 Rouch Place Drive in Rochester is a registered e-cycle collector, but no official page we read lists clothing drop-off or hours. Call first.",
+   "sources": [
+    "in_idem_ecycle_list"
+   ]
+  },
+  "yard_waste": {
+   "route": "verify",
+   "facility": null,
+   "why": "The Indiana pages we checked do not give Fulton County yard waste rules. Ask the county solid waste district at 574-223-4939.",
+   "sources": [
+    "in_idem_swmd",
+    "in_idem_ecycle_list"
+   ]
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "IDEM says paint may go in the trash only once it is fully dry, and that usable paint can be given away. For liquid paint, ask the Fulton County Solid Waste District at 574-223-4939 about household hazardous waste days.",
+   "sources": [
+    "in_idem_hhw",
+    "in_idem_swmd",
+    "in_idem_ecycle_list"
+   ]
+  },
+  "paint_latex": {
+   "route": "verify",
+   "facility": null,
+   "why": "IDEM says paint may go in the trash only once it is fully dry. Mix in cat litter or another bulking agent to dry it. Do not put liquid paint in the trash.",
+   "sources": [
+    "in_idem_hhw"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "verify",
+   "facility": null,
+   "why": "IDEM's household hazardous waste page does not address alkaline batteries. Ask the Fulton County Solid Waste District at 574-223-4939.",
+   "sources": [
+    "in_idem_hhw",
+    "in_idem_swmd",
+    "in_idem_ecycle_list"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "verify",
+   "facility": null,
+   "why": "IDEM's page does not list a drop-off for rechargeable batteries. Call2Recycle is a retail program with many stores, so OneTrip cannot pick one for you. Ask the Fulton County Solid Waste District at 574-223-4939.",
+   "sources": [
+    "in_idem_hhw",
+    "in_idem_ewaste",
+    "in_idem_ecycle_list"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "verify",
+   "facility": null,
+   "why": "Indiana law says spent lead-acid batteries may not go in landfills. Sellers must take back an old battery when you buy a new one.",
+   "sources": [
+    "in_idem_hhw"
+   ]
+  },
+  "motor_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "IDEM says many oil change and auto service centers take used motor oil. Household hazardous waste collections also take it. Ask the Fulton County Solid Waste District at 574-223-4939 for dates.",
+   "sources": [
+    "in_idem_hhw",
+    "in_idem_swmd",
+    "in_idem_ecycle_list"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "IDEM says household hazardous waste should not go out with regular trash. Contact your local solid waste management district for collection programs. We could not confirm Fulton County dates or hours. Call 574-223-4939.",
+   "sources": [
+    "in_idem_hhw",
+    "in_idem_ecycle_list"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "The Indiana pages we checked do not address empty aerosol cans. Ask the Fulton County Solid Waste District at 574-223-4939.",
+   "sources": [
+    "in_idem_swmd",
+    "in_idem_ecycle_list"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "IDEM does not address aerosol spray paint. Treat it as household hazardous waste and ask the Fulton County Solid Waste District at 574-223-4939.",
+   "sources": [
+    "in_idem_hhw",
+    "in_idem_swmd",
+    "in_idem_ecycle_list"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "IDEM does not address aerosol cans. Ask the Fulton County Solid Waste District at 574-223-4939.",
+   "sources": [
+    "in_idem_swmd",
+    "in_idem_ecycle_list"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "verify",
+   "facility": null,
+   "why": "The Indiana pages we checked do not say what Fulton County takes curbside. Ask the Fulton County Solid Waste District at 574-223-4939.",
+   "sources": [
+    "in_idem_swmd",
+    "in_idem_ecycle_list"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "District website unreachable",
+   "detail": "The Fulton County Solid Waste District site (fultoncountyrecycling.com) did not load, so hours, event dates, tire days and accepted items are unconfirmed. No facility has verified hours, so every item is route verify.",
+   "source": "in_idem_ecycle_list"
+  },
+  {
+   "topic": "State e-waste ban",
+   "detail": "Households may not throw away TVs, computers, monitors, printers and similar devices in the trash.",
+   "source": "in_idem_ewaste"
+  },
+  {
+   "topic": "No 2027 event dates",
+   "detail": "No household hazardous waste or electronics event dates were found.",
+   "source": "in_idem_swmd"
+  }
+ ],
+ "contact": {
+  "name": "Fulton County Solid Waste District",
+  "phone": "574-223-4939",
+  "url": "https://www.in.gov/idem/recycle/solid-waste-management-districts"
+ },
+ "directory": {
+  "title": "IDEM: Solid Waste Management Districts (find your district)",
+  "url": "https://www.in.gov/idem/recycle/solid-waste-management-districts",
+  "agency": "Indiana Department of Environmental Management"
+ },
+ "unverified": "Fulton County district website, hours, HHW/Tox-Away and tire day dates, curbside rules, textiles, bags and yard waste were not confirmed; district site did not load. Statewide product-stewardship (paint, thermostats) pages were not checked. Web search budget ran out. Checker 2026-12-16: fultoncountyrecycling.com still did not open; fultoncountyindiana.org is a for-sale domain, not an official site. No newer official page found.",
+ "layer_only": true
+}

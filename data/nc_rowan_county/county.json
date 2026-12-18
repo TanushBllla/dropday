@@ -1,0 +1,766 @@
+{
+ "_about": "Rowan County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Rowan County",
+ "state": "NC",
+ "sources": {
+  "rc_hours": {
+   "title": "Rowan County: Landfill and Convenience Center facility list (hours are on each facility page)",
+   "url": "https://www.rowancountync.gov/524/Landfill-Recycling-Sites",
+   "date": "undated web page"
+  },
+  "rc_recycling": {
+   "title": "Rowan County Environmental Management: Recycling (accepted items)",
+   "url": "https://www.rowancountync.gov/533/Recycling",
+   "date": "undated web page"
+  },
+  "rc_battery": {
+   "title": "Rowan County: Safe Battery Disposal",
+   "url": "https://www.rowancountync.gov/2125/Safe-Battery-Disposal",
+   "date": "undated web page (mentions the Dec 1, 2026 state ban)"
+  },
+  "rc_pricing": {
+   "title": "Rowan County: Waste Disposal Pricing",
+   "url": "https://www.rowancountync.gov/530/Waste-Disposal-Pricing",
+   "date": "undated web page"
+  },
+  "rc_holiday": {
+   "title": "Rowan County Environmental Management Holiday Schedule 2025-2026 (PDF)",
+   "url": "https://www.rowancountync.gov/DocumentCenter/View/54942/Environmental-Management-Holiday-Schedule-PDF",
+   "date": "2025-2026 schedule (lists closures through Dec 28, 2026)"
+  },
+  "rc_guide": {
+   "title": "Rowan County Recycling How-To Guide (PDF brochure)",
+   "url": "https://www.rowancountync.gov/DocumentCenter/View/14334/Recycling-Brochure-PDF",
+   "date": "undated PDF"
+  },
+  "rc_em": {
+   "title": "Rowan County Environmental Management",
+   "url": "https://www.rowancountync.gov/512/Environmental-Management",
+   "date": "undated web page"
+  },
+  "rc_campbell": {
+   "title": "Rowan County facility page: Campbell Road Convenience Center (North)",
+   "url": "https://www.rowancountync.gov/Facilities/Facility/Details/Campbell-Road-Convenience-Center-North-31",
+   "date": "undated web page"
+  },
+  "rc_dunns": {
+   "title": "Rowan County facility page: Dunn's Mountain Road Convenience Center (Central)",
+   "url": "https://www.rowancountync.gov/Facilities/Facility/Details/Dunns-Mountain-Road-Convenience-Center-C-29",
+   "date": "undated web page"
+  },
+  "rc_rockgrove": {
+   "title": "Rowan County facility page: Rock Grove Convenience Center (South)",
+   "url": "https://www.rowancountync.gov/Facilities/Facility/Details/x-27",
+   "date": "undated web page"
+  },
+  "rc_providence": {
+   "title": "Rowan County facility page: Providence Church Road Convenience Center (High Rock Lake)",
+   "url": "https://www.rowancountync.gov/Facilities/Facility/Details/x-30",
+   "date": "undated web page"
+  },
+  "rc_goodnight": {
+   "title": "Rowan County facility page: Goodnight Road Convenience Center (West)",
+   "url": "https://www.rowancountync.gov/Facilities/Facility/Details/x-32",
+   "date": "undated web page"
+  },
+  "rc_stokes": {
+   "title": "Rowan County facility page: Stokes Ferry Road Convenience Center (East)",
+   "url": "https://www.rowancountync.gov/Facilities/Facility/Details/x-33",
+   "date": "undated web page"
+  },
+  "rc_rpc": {
+   "title": "Rowan County facility page: Recycling Processing Center",
+   "url": "https://www.rowancountync.gov/Facilities/Facility/Details/x-34",
+   "date": "undated web page"
+  },
+  "rc_landfill": {
+   "title": "Rowan County facility page: Landfill",
+   "url": "https://www.rowancountync.gov/Facilities/Facility/Details/Rowan-County-Landfill-26",
+   "date": "undated web page"
+  },
+  "nc_banned": {
+   "title": "NC DEQ: Items Banned from Disposal in Landfills",
+   "url": "https://www.deq.nc.gov/about/divisions/waste-management/solid-waste-section/compliance-and-monitoring/items-banned-disposal-landfills",
+   "date": "undated web page"
+  },
+  "nc_electronics": {
+   "title": "NC DEQ: Electronics Management",
+   "url": "https://www.deq.nc.gov/about/divisions/waste-management/solid-waste-section/special-wastes-and-alternative-handling/electronics-management",
+   "date": "undated web page"
+  },
+  "nc_hhw": {
+   "title": "NC DEQ: Household Hazardous Waste",
+   "url": "https://www.deq.nc.gov/about/divisions/waste-management/solid-waste-section/special-wastes-and-alternative-handling/household-hazardous-waste",
+   "date": "undated web page"
+  },
+  "nc_lead": {
+   "title": "NC DEQ: Lead Acid Batteries",
+   "url": "https://www.deq.nc.gov/about/divisions/waste-management/solid-waste-section/special-wastes-and-alternative-handling/lead-acid-batteries",
+   "date": "undated web page"
+  },
+  "nc_lithium": {
+   "title": "NC DEQ: Lithium-Ion Batteries (batterysafe.nc.gov redirects here)",
+   "url": "https://www.deq.nc.gov/batteries",
+   "date": "undated web page"
+  },
+  "nc_lgcontacts": {
+   "title": "NC DEQ: Local Solid Waste Programs (find your town or county)",
+   "url": "https://www.deq.nc.gov/recycling/lgcontacts",
+   "date": "undated web page"
+  }
+ },
+ "facilities": {
+  "campbell_road": {
+   "name": "Campbell Road Convenience Center (North)",
+   "address": "665 Campbell Road, Woodleaf, NC 27054",
+   "where": "Staffed county drop-off site in the north of the county.",
+   "phone": "704-278-3006",
+   "sources": [
+    "rc_campbell",
+    "rc_hours",
+    "rc_recycling",
+    "rc_holiday"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Open Monday to Saturday, 7 a.m. to 7 p.m. Closed Sunday.",
+    "The recycling brochure lists 789 Campbell Road, which is the landfill's address. We use the facility page address."
+   ],
+   "closures": [
+    "2026-12-24",
+    "2026-12-25"
+   ],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "The county says convenience centers are for general public use. Commercial loads and construction material should go to the landfill."
+   ],
+   "prep": [
+    "Sort recyclables before you arrive and do not put them in bags.",
+    "Cover your load.",
+    "Recycling is free. Household trash costs a fee by weight."
+   ]
+  },
+  "rock_grove": {
+   "name": "Rock Grove Convenience Center (South)",
+   "address": "205 Rock Grove Church Road, Rockwell, NC 28138",
+   "where": "Staffed county drop-off site in the south of the county.",
+   "phone": "980-643-2017",
+   "sources": [
+    "rc_rockgrove",
+    "rc_hours",
+    "rc_recycling",
+    "rc_holiday"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Open Monday to Saturday, 7 a.m. to 7 p.m. Closed Sunday.",
+    "The recycling brochure lists 255 Rock Grove Church Road. We use the facility page address."
+   ],
+   "closures": [
+    "2026-12-24",
+    "2026-12-25"
+   ],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "The county says convenience centers are for general public use. Commercial loads and construction material should go to the landfill."
+   ],
+   "prep": [
+    "Sort recyclables before you arrive and do not put them in bags.",
+    "Cover your load.",
+    "Recycling is free. Household trash costs a fee by weight."
+   ]
+  },
+  "goodnight_road": {
+   "name": "Goodnight Road Convenience Center (West)",
+   "address": "3282 Goodnight Road, Salisbury, NC 28147",
+   "where": "Staffed county drop-off site in the west of the county.",
+   "phone": "704-637-2115",
+   "sources": [
+    "rc_goodnight",
+    "rc_hours",
+    "rc_recycling",
+    "rc_holiday"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Open Monday, Friday and Saturday only, 7 a.m. to 7 p.m. Closed Tuesday, Wednesday, Thursday and Sunday."
+   ],
+   "closures": [
+    "2026-12-24",
+    "2026-12-25"
+   ],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "The county says convenience centers are for general public use. Commercial loads and construction material should go to the landfill."
+   ],
+   "prep": [
+    "Sort recyclables before you arrive and do not put them in bags.",
+    "Cover your load.",
+    "Recycling is free. Household trash costs a fee by weight."
+   ]
+  },
+  "dunns_mountain": {
+   "name": "Dunn's Mountain Road Convenience Center (Central)",
+   "address": "1735 Dunn's Mountain Road, Salisbury, NC 28146",
+   "where": "Staffed county drop-off site in the middle of the county.",
+   "phone": "704-637-7399",
+   "sources": [
+    "rc_dunns",
+    "rc_hours",
+    "rc_recycling",
+    "rc_holiday"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Open Monday, Friday and Saturday only, 7 a.m. to 7 p.m. Closed Tuesday, Wednesday, Thursday and Sunday."
+   ],
+   "closures": [
+    "2026-12-24",
+    "2026-12-25"
+   ],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "The county says convenience centers are for general public use. Commercial loads and construction material should go to the landfill."
+   ],
+   "prep": [
+    "Sort recyclables before you arrive and do not put them in bags.",
+    "Cover your load.",
+    "Recycling is free. Household trash costs a fee by weight."
+   ]
+  },
+  "providence_road": {
+   "name": "Providence Church Road Convenience Center (High Rock Lake)",
+   "address": "1985 Providence Church Road, Salisbury, NC 28146",
+   "where": "Staffed county drop-off site near High Rock Lake.",
+   "phone": "704-636-1798",
+   "sources": [
+    "rc_providence",
+    "rc_hours",
+    "rc_recycling",
+    "rc_holiday"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Open Monday, Friday and Saturday only, 7 a.m. to 7 p.m. Closed Tuesday, Wednesday, Thursday and Sunday."
+   ],
+   "closures": [
+    "2026-12-24",
+    "2026-12-25"
+   ],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "The county says convenience centers are for general public use. Commercial loads and construction material should go to the landfill."
+   ],
+   "prep": [
+    "Sort recyclables before you arrive and do not put them in bags.",
+    "Cover your load.",
+    "Recycling is free. Household trash costs a fee by weight."
+   ]
+  },
+  "stokes_ferry": {
+   "name": "Stokes Ferry Road Convenience Center (East)",
+   "address": "8835 Stokes Ferry Road, Salisbury, NC 28146",
+   "where": "Staffed county drop-off site in the east of the county.",
+   "phone": "704-680-2961",
+   "sources": [
+    "rc_stokes",
+    "rc_hours",
+    "rc_recycling",
+    "rc_holiday"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Open Monday, Friday and Saturday only, 7 a.m. to 7 p.m. Closed Tuesday, Wednesday, Thursday and Sunday."
+   ],
+   "closures": [
+    "2026-12-24",
+    "2026-12-25"
+   ],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "The county says convenience centers are for general public use. Commercial loads and construction material should go to the landfill."
+   ],
+   "prep": [
+    "Sort recyclables before you arrive and do not put them in bags.",
+    "Cover your load.",
+    "Recycling is free. Household trash costs a fee by weight."
+   ]
+  },
+  "recycling_processing_center": {
+   "name": "Recycling Processing Center",
+   "address": "1102 N Long Street Extension, East Spencer (Salisbury), NC 28144",
+   "where": "County recycling plant. It does not take household trash.",
+   "phone": "704-216-8589",
+   "sources": [
+    "rc_rpc",
+    "rc_hours",
+    "rc_recycling",
+    "rc_guide",
+    "rc_holiday"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "07:00",
+      "15:30"
+     ]
+    ],
+    "Tue": [
+     [
+      "07:00",
+      "15:30"
+     ]
+    ],
+    "Wed": [
+     [
+      "07:00",
+      "15:30"
+     ]
+    ],
+    "Thu": [
+     [
+      "07:00",
+      "15:30"
+     ]
+    ],
+    "Fri": [
+     [
+      "07:00",
+      "15:30"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Open Monday to Friday, 7 a.m. to 3:30 p.m. Closed Saturday and Sunday.",
+    "The county main office line is 704-216-8589, the same as the facility page. The 2025-26 brochure lists 704-216-8965.",
+    "Only place that takes televisions. Also takes fire extinguishers and propane or helium tanks (household amounts). Does not take cooking oil."
+   ],
+   "closures": [
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-28"
+   ],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "The county battery page lists the Recycling Processing Center as a collection location for Rowan County residents. No residency limit is stated for other items."
+   ],
+   "prep": [
+    "Sort recyclables before you arrive.",
+    "Take the hard drive out of computers or destroy it (county recommendation)."
+   ]
+  },
+  "landfill": {
+   "name": "Rowan County Landfill",
+   "address": "789 Campbell Road, Woodleaf, NC 27054",
+   "where": "County landfill. Best for large or commercial loads. Not a recycling site for most items.",
+   "phone": "704-278-2211",
+   "sources": [
+    "rc_landfill",
+    "rc_hours",
+    "rc_pricing",
+    "rc_battery",
+    "rc_holiday"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "07:30",
+      "16:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "07:30",
+      "16:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "07:30",
+      "16:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "07:30",
+      "16:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "07:30",
+      "16:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:00",
+      "14:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Open Monday to Friday 7:30 a.m. to 4 p.m. and Saturday 8 a.m. to 2 p.m. Closed Sunday.",
+    "Commercial vehicles are not accepted after 3:45 p.m.",
+    "Takes tires: 5 per household at no charge, but call first for approval. Tires on rims or large quantities may cost extra. Does not take hazardous waste, medical waste, liquids or car batteries."
+   ],
+   "closures": [
+    "2026-12-25"
+   ],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "The landfill takes waste from Rowan County residents and businesses. Large out-of-county loads need director approval."
+   ],
+   "prep": [
+    "Disposal is charged per ton. Check the pricing page."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "facility",
+   "facility": "recycling_processing_center",
+   "why": "North Carolina law bans TVs, computers, monitors, printers and scanners from landfills. The county says the Recycling Processing Center takes all types of electronics, including TVs. The six convenience centers and the landfill take electronics except TVs. Take the hard drive out or destroy it.",
+   "sources": [
+    "rc_recycling",
+    "rc_guide",
+    "nc_banned",
+    "nc_electronics"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county says do not put plastic bags in recycling. No county or state page we read says where to drop them off. Call Environmental Management at 704-216-8589.",
+   "sources": [
+    "rc_guide",
+    "rc_recycling"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "No county or state page we read says where to take clothes and textiles. Call Environmental Management at 704-216-8589.",
+   "sources": [
+    "rc_recycling"
+   ]
+  },
+  "yard_waste": {
+   "route": "verify",
+   "facility": null,
+   "why": "North Carolina bans yard waste from most landfills. The county pages we read do not say where residents take it. Call Environmental Management at 704-216-8589.",
+   "sources": [
+    "nc_banned",
+    "rc_guide"
+   ]
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county takes household paint only at its Annual Special Waste Day. No date is posted. Call 704-216-8589 for the date and how to prepare. Do not bring paint to the convenience centers.",
+   "sources": [
+    "rc_recycling",
+    "rc_guide"
+   ]
+  },
+  "paint_latex": {
+   "route": "home",
+   "facility": null,
+   "why": "NC DEQ's household hazardous waste chart says to let paint air dry and mix it with litter. It lists latex as the paint to buy. The county takes liquid paint only at its Annual Special Waste Day, which has no posted date.",
+   "sources": [
+    "nc_hhw",
+    "rc_recycling"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county's battery page says never put batteries in the trash and that all types may go to any county site. Its recycling list says no disposable batteries. The pages disagree, so call 704-216-8589 before you go.",
+   "sources": [
+    "rc_battery",
+    "rc_recycling"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "facility",
+   "facility": "campbell_road",
+   "why": "The county takes all battery types at every convenience center, the Recycling Processing Center and the landfill. State law bans lithium-ion batteries from landfills (the county says since December 1, 2026). Do not tape batteries. Keep types apart. The county's recycling list says 'no disposable batteries', so for button or other non-rechargeable cells call 704-216-8589 first. Rock Grove is also open Monday to Saturday.",
+   "sources": [
+    "rc_battery",
+    "nc_lithium"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "facility",
+   "facility": "campbell_road",
+   "why": "The county takes car and truck batteries at all its locations except the landfill. State law bans lead-acid batteries from landfills. Rock Grove is also open Monday to Saturday. The others are open Mon, Fri and Sat.",
+   "sources": [
+    "rc_recycling",
+    "rc_guide",
+    "nc_lead",
+    "nc_banned"
+   ]
+  },
+  "motor_oil": {
+   "route": "facility",
+   "facility": "campbell_road",
+   "why": "Campbell Road takes motor oil, gear oil and antifreeze, limit 5 gallons per visit. Rock Grove (also Monday to Saturday) and Goodnight Road (Mon, Fri, Sat) take it too. Used oil is banned from landfills by state law.",
+   "sources": [
+    "rc_recycling",
+    "nc_banned"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county has no regular household hazardous waste site. It lists hazardous waste and liquid waste as not accepted. It holds an Annual Special Waste Day with no posted date. Call 704-216-8589.",
+   "sources": [
+    "rc_guide",
+    "rc_recycling",
+    "nc_hhw"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "No county or state page we read covers aerosol cans. Call Environmental Management at 704-216-8589.",
+   "sources": [
+    "rc_recycling"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "No county or state page we read covers aerosol cans. Call 704-216-8589 and ask about the Annual Special Waste Day.",
+   "sources": [
+    "rc_recycling",
+    "nc_hhw"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "No county or state page we read covers aerosol cans. Call 704-216-8589 and ask about the Annual Special Waste Day.",
+   "sources": [
+    "rc_recycling",
+    "nc_hhw"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "facility",
+   "facility": "campbell_road",
+   "why": "The county takes flattened cardboard and clean paper free at all its sites. Sort them before you arrive. Do not bag them. Some towns have their own curbside service. OneTrip does not plan that. Rock Grove is also open Monday to Saturday.",
+   "sources": [
+    "rc_recycling",
+    "rc_guide"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "Annual Special Waste Day has no posted date",
+   "detail": "The county takes paint, mercury thermometers and other hard-to-dispose items once a year. No 2027 date was found. Call 704-216-8589.",
+   "source": "rc_recycling"
+  },
+  {
+   "topic": "No 2027 closure dates",
+   "detail": "The holiday PDF lists closures only through Dec 28, 2026. Check it for New Year's Day 2027 and later. Convenience centers close Dec 24 and 25. The Recycling Processing Center closes Dec 24, 25 and 28. The landfill closes Dec 25.",
+   "source": "rc_holiday"
+  },
+  {
+   "topic": "Pages disagree on batteries",
+   "detail": "The battery page says all battery types are accepted. The recycling list says no disposable batteries.",
+   "source": "rc_battery"
+  },
+  {
+   "topic": "Address differences",
+   "detail": "The brochure lists different street numbers for Campbell Road and Rock Grove than the facility pages. We used the facility pages.",
+   "source": "rc_guide"
+  },
+  {
+   "topic": "Limited days",
+   "detail": "Dunn's Mountain, Goodnight, Providence and Stokes Ferry sites are open Mon, Fri and Sat only.",
+   "source": "rc_hours"
+  },
+  {
+   "topic": "Towns run their own curbside",
+   "detail": "OneTrip does not plan a town's own curbside service.",
+   "source": "rc_em"
+  },
+  {
+   "topic": "Recycling Processing Center phone",
+   "detail": "The facility page says 704-216-8589. The brochure says 704-216-8965. We use the facility page.",
+   "source": "rc_rpc"
+  }
+ ],
+ "contact": {
+  "name": "Rowan County Environmental Management",
+  "phone": "704-216-8589",
+  "url": "https://www.rowancountync.gov/512/Environmental-Management"
+ },
+ "directory": {
+  "title": "Local Solid Waste Programs (find your town or county)",
+  "url": "https://www.deq.nc.gov/recycling/lgcontacts",
+  "agency": "NC DEQ Division of Environmental Assistance and Customer Service"
+ },
+ "unverified": "No Annual Special Waste Day date, no 2027 closures, no town curbside rules. Whether alkaline batteries may go in the trash was not found. The county says never trash batteries but its recycling list says no disposable batteries. Recheck 2026-12-16: no newer county page or special-waste event page was found. The Rock Grove, Providence, Goodnight, Stokes Ferry and Recycling Processing Center facility URLs are numeric-ID links.",
+ "layer_only": true
+}

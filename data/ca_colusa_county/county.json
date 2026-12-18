@@ -1,0 +1,247 @@
+{
+ "_about": "Colusa County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Colusa County",
+ "state": "CA",
+ "sources": {
+  "ca_colusa_solidwaste": {
+   "title": "Solid Waste | Colusa County, CA (Public Works)",
+   "url": "https://countyofcolusaca.gov/146/Solid-Waste",
+   "date": "undated web page"
+  },
+  "ca_recology_maxwell": {
+   "title": "Maxwell Transfer Station | Recology Butte Colusa Counties (franchise hauler for the county)",
+   "url": "https://www.recology.com/recology-butte-colusa/williams/maxwell-transfer-station/",
+   "date": "undated web page"
+  },
+  "ca_recology_county": {
+   "title": "County of Colusa | Recology Butte Colusa Counties",
+   "url": "https://www.recology.com/recology-butte-colusa/county-of-colusa/",
+   "date": "undated web page"
+  }
+ },
+ "facilities": {
+  "maxwell_ts": {
+   "name": "Maxwell Transfer Station",
+   "address": "3852 County Road 99W, Maxwell, CA 95955",
+   "where": "Just south of Maxwell on Old Highway 99.",
+   "phone": "(530) 438-2622",
+   "sources": [
+    "ca_colusa_solidwaste",
+    "ca_recology_maxwell"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "08:30",
+      "15:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "08:30",
+      "15:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "08:30",
+      "15:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "08:30",
+      "15:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "08:30",
+      "15:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Also open the 1st and 3rd Saturdays of each month, 9:00 AM to 2:00 PM (not all-year weekly, so not in regular hours).",
+    "You must weigh in before and after disposal.",
+    "County holidays open to the public: MLK Day, Lincoln Day, Presidents Day, Cesar Chavez Day, Columbus Day, Veterans Day and the day after Thanksgiving. Closed on New Year's Day, Memorial Day, July 4, Labor Day, Thanksgiving and Christmas."
+   ],
+   "closures": [
+    "2026-12-25",
+    "2027-01-01"
+   ],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Open to the public at the public disposal and recycling area (Recology page). You pay by weight for trash, green waste and recyclables."
+   ],
+   "prep": [
+    "Fees apply to garbage, green waste and recyclables.",
+    "Not accepted: hazardous waste, tires, compressed gas cylinders, treated wood, medical waste, dead animals, vehicles.",
+    "Free items: used motor oil and filters, appliances (white goods), e-waste, fluorescent tubes and household batteries."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "facility",
+   "facility": "maxwell_ts",
+   "why": "The county says the Maxwell Transfer Station takes e-waste (TVs, computers, monitors) free of charge. Recology says e-waste must stay out of your trash and recycling carts.",
+   "sources": [
+    "ca_colusa_solidwaste",
+    "ca_recology_maxwell",
+    "ca_recology_county"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county solid waste page does not list this item. Call the Maxwell Transfer Station at (530) 438-2622 or Recology Butte Colusa Counties before you go.",
+   "sources": [
+    "ca_colusa_solidwaste"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county solid waste page does not list this item. Call the Maxwell Transfer Station at (530) 438-2622 or Recology Butte Colusa Counties before you go.",
+   "sources": [
+    "ca_colusa_solidwaste"
+   ]
+  },
+  "yard_waste": {
+   "route": "facility",
+   "facility": "maxwell_ts",
+   "why": "The county says the Maxwell Transfer Station takes green waste (grass clippings, tree limbs) for a fee. You weigh in before and after.",
+   "sources": [
+    "ca_colusa_solidwaste",
+    "ca_recology_maxwell"
+   ]
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county says the Maxwell Transfer Station does NOT take hazardous waste (flammables, solvents, acids, paint, antifreeze). No page we could read lists a household hazardous waste program, so call (530) 438-2622 or Recology before you go.",
+   "sources": [
+    "ca_colusa_solidwaste"
+   ]
+  },
+  "paint_latex": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county says the Maxwell Transfer Station does NOT take paint. No county or Recology page we could read says where to take it, so call (530) 438-2622 or Recology before you go.",
+   "sources": [
+    "ca_colusa_solidwaste"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "facility",
+   "facility": "maxwell_ts",
+   "why": "The county says the Maxwell Transfer Station takes household batteries free of charge. Recology says consumer batteries are banned from regular trash.",
+   "sources": [
+    "ca_colusa_solidwaste",
+    "ca_recology_county"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "facility",
+   "facility": "maxwell_ts",
+   "why": "The county says the Maxwell Transfer Station takes household batteries free of charge. Recology says consumer batteries are banned from regular trash. Neither page names types, so ask about lithium and button batteries.",
+   "sources": [
+    "ca_colusa_solidwaste",
+    "ca_recology_county"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county solid waste page does not list this item. Call the Maxwell Transfer Station at (530) 438-2622 or Recology Butte Colusa Counties before you go.",
+   "sources": [
+    "ca_colusa_solidwaste"
+   ]
+  },
+  "motor_oil": {
+   "route": "facility",
+   "facility": "maxwell_ts",
+   "why": "The county says the Maxwell Transfer Station takes used motor oil and filters free of charge. The county also links a used oil recycling centers map.",
+   "sources": [
+    "ca_colusa_solidwaste",
+    "ca_recology_maxwell"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county says the Maxwell Transfer Station does NOT take hazardous waste (flammables, solvents, acids, paint, antifreeze). No page we could read lists a household hazardous waste program, so call (530) 438-2622 or Recology before you go.",
+   "sources": [
+    "ca_colusa_solidwaste"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county solid waste page does not list this item. Call the Maxwell Transfer Station at (530) 438-2622 or Recology Butte Colusa Counties before you go.",
+   "sources": [
+    "ca_colusa_solidwaste"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county says the Maxwell Transfer Station does NOT take paint, flammables or compressed gas cylinders. Ask Recology about hazardous waste drop-off.",
+   "sources": [
+    "ca_colusa_solidwaste"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county says the Maxwell Transfer Station does NOT take flammables or compressed gas cylinders. Ask Recology about hazardous waste drop-off.",
+   "sources": [
+    "ca_colusa_solidwaste"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county says the Maxwell Transfer Station takes recyclables (scrap metal, cardboard, plastic) for a fee. Curbside rules in the unincorporated area come from Recology, whose page we could not read.",
+   "sources": [
+    "ca_colusa_solidwaste"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "Holiday closures",
+   "detail": "Closed New Year's Day, Memorial Day, July 4, Labor Day, Thanksgiving and Christmas. The county lists holidays by name only, so only Dec 25 and Jan 1 are entered as dates.",
+   "source": "ca_colusa_solidwaste"
+  },
+  {
+   "topic": "Household hazardous waste",
+   "detail": "No county or Recology page we could read lists a household hazardous waste program or event. The transfer station refuses paint, solvents and flammables.",
+   "source": "ca_recology_county"
+  },
+  {
+   "topic": "Unread sources",
+   "detail": "calrecycle.ca.gov, dtsc.ca.gov and recology.com blocked automated downloads (403). Some Recology pages were read through a page reader, but the Recology hazardous waste page, CalRecycle trash-ban page and PaintCare were not read.",
+   "source": "ca_colusa_solidwaste"
+  },
+  {
+   "topic": "Saturday hours",
+   "detail": "The station is also open the 1st and 3rd Saturdays, 9 AM to 2 PM. Not in weekly hours because it is not every week.",
+   "source": "ca_colusa_solidwaste"
+  }
+ ],
+ "contact": {
+  "name": "Maxwell Transfer Station (Colusa County Public Works)",
+  "phone": "(530) 438-2622",
+  "url": "https://countyofcolusaca.gov/146/Solid-Waste"
+ },
+ "directory": {
+  "title": "CalRecycle: find recycling and hazardous waste near you (Earth911 locator)",
+  "url": "https://calrecycle.ca.gov/",
+  "agency": "CalRecycle"
+ },
+ "unverified": "Not verified: any household hazardous waste program or schedule, PaintCare sites, whether dried latex paint may go in the trash, CalRecycle trash-ban pages (blocked). Directory URL is the CalRecycle home page, not a checked locator page.",
+ "layer_only": true
+}

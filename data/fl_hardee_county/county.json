@@ -1,0 +1,307 @@
+{
+ "_about": "Hardee County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Hardee County",
+ "state": "FL",
+ "sources": {
+  "fl_hardee_landfill": {
+   "title": "Hardee County Landfill (Solid Waste) page",
+   "url": "https://www.hardeecountyfl.gov/departments/landfill",
+   "date": "undated web page; fees effective Oct 1, 2025; holiday list for 2026"
+  },
+  "fl_hardee_hhw_event": {
+   "title": "Household Hazardous Waste Collection Day (Jan 17, 2026)",
+   "url": "https://www.hardeecountyfl.gov/?p=4124",
+   "date": "Jan 17, 2026 event page"
+  },
+  "fl_hardee_bulk": {
+   "title": "Bulk Waste Collection flyer",
+   "url": "https://hardee-bocc.s3.amazonaws.com/uploads/2026/03/18095514/BULK-WASTE-COLLECTION.pdf",
+   "date": "Flyer linked from the county landfill page (uploaded March 2026; undated)"
+  },
+  "fl_dep_hhw": {
+   "title": "FDEP Household Hazardous Waste",
+   "url": "https://floridadep.gov/waste/hazardous-waste-permitting/content/household-hazardous-waste",
+   "date": "undated web page"
+  },
+  "fl_dep_battery": {
+   "title": "FDEP Battery Main Page",
+   "url": "https://floridadep.gov/waste/permitting-compliance-assistance/content/battery-main-page",
+   "date": "undated web page"
+  },
+  "fl_dep_battery_guide": {
+   "title": "FDEP Battery Fact Sheet",
+   "url": "https://floridadep.gov/sites/default/files/Battery%20Fact%20Sheet-2024%20ver.pdf",
+   "date": "2024"
+  },
+  "fl_dep_electronics": {
+   "title": "FDEP Electronics Waste",
+   "url": "https://floridadep.gov/waste/permitting-compliance-assistance/content/electronics-waste",
+   "date": "undated web page"
+  },
+  "fl_dep_mercury": {
+   "title": "FDEP Consumers/Residential Mercury",
+   "url": "https://floridadep.gov/waste/permitting-compliance-assistance/content/consumersresidential-mercury",
+   "date": "undated web page"
+  },
+  "fl_dep_hhw_contacts": {
+   "title": "FDEP HHW County Contact List",
+   "url": "https://floridadep.gov/sites/default/files/HHW_County_Contact_List_Oct2026.pdf",
+   "date": "Oct 2026"
+  }
+ },
+ "facilities": {
+  "fl_hardee_landfill": {
+   "name": "Hardee County Landfill (Solid Waste recycling drop-off)",
+   "address": "685 Airport Rd, Wauchula, FL 33873",
+   "where": "Main landfill facility; the recycling drop-off is here and this is also where household hazardous waste days are held.",
+   "phone": "(863) 773-5089",
+   "sources": [
+    "fl_hardee_landfill",
+    "fl_hardee_hhw_event"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "07:30",
+      "17:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "07:30",
+      "17:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "07:30",
+      "17:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "07:30",
+      "17:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "07:30",
+      "17:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "07:30",
+      "12:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Arrive 30 minutes before closing so the crew has time to unload and cover.",
+    "Hardee County has no curbside recycling pickup at this time; the landfill drop-off is the recycling option."
+   ],
+   "closures": [
+    "2026-12-25"
+   ],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "The county says any resident may drop off recyclables during normal business hours.",
+    "Garbage and yard waste are free for households that pay the special assessment; others pay $64 per ton.",
+    "Recyclables and scrap metal are free."
+   ],
+   "prep": [
+    "Used oil: up to 15 gallons per household.",
+    "Bring recyclables loose or sorted; the county lists plastic bottles, cardboard, batteries, used oil, aluminum and metal."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county landfill page does not list computers or TVs, and county bulk pickup does not take electronics. Florida DEP strongly recommends recycling them (Florida has no specific electronics law) and lists Earth911 to find a recycler. Call the landfill at (863) 773-5089 to ask.",
+   "sources": [
+    "fl_hardee_bulk",
+    "fl_dep_electronics",
+    "fl_hardee_landfill"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "No Hardee County page says anything about plastic bags. Call the landfill at (863) 773-5089.",
+   "sources": [
+    "fl_hardee_landfill"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "No Hardee County or Florida DEP page says where to take used clothing. Call the landfill at (863) 773-5089.",
+   "sources": [
+    "fl_hardee_landfill"
+   ]
+  },
+  "yard_waste": {
+   "route": "facility",
+   "facility": "fl_hardee_landfill",
+   "why": "The county landfill takes wood and yard waste. It is free for households that pay the special assessment and $64 per ton for others. Unincorporated residents can also request weekly bulk pickup, but that list does not include bagged yard debris.",
+   "sources": [
+    "fl_hardee_landfill",
+    "fl_hardee_bulk"
+   ]
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county's collection-day page does not list which items it takes, so call (863) 773-5089 to confirm oil-based paint. Hardee County's household hazardous waste program is run on collection days at the landfill (up to 60 pounds per home, free). No 2027 date is posted yet; the last posted day was Jan 17, 2026. Call (863) 773-5089 for the next date. Florida DEP says every county has a household hazardous waste program.",
+   "sources": [
+    "fl_hardee_hhw_event",
+    "fl_hardee_landfill",
+    "fl_dep_hhw"
+   ]
+  },
+  "paint_latex": {
+   "route": "verify",
+   "facility": null,
+   "why": "No official page says latex paint may go in the trash, and the county does not list paint by name. Hardee County's household hazardous waste program is run on collection days at the landfill (up to 60 pounds per home, free). No 2027 date is posted yet; the last posted day was Jan 17, 2026. Call (863) 773-5089 for the next date. Call to confirm latex paint is accepted.",
+   "sources": [
+    "fl_hardee_hhw_event",
+    "fl_hardee_landfill",
+    "fl_dep_hhw"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "home",
+   "facility": null,
+   "why": "Florida DEP says alkaline batteries (AA, AAA, C, D, 9-volt) may legally go in the household trash.",
+   "sources": [
+    "fl_dep_battery_guide"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "verify",
+   "facility": null,
+   "why": "Florida law bans putting nickel-cadmium and small sealed lead-acid rechargeable batteries in the trash. The county landfill lists 'batteries' at its recycling drop-off without naming types, so call (863) 773-5089 to confirm lithium and button cells, or use a hazardous waste day. Many stores take rechargeables back (Call2Recycle locator: https://www.call2recycle.org/locator/).",
+   "sources": [
+    "fl_dep_battery",
+    "fl_dep_battery_guide",
+    "fl_hardee_landfill"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "verify",
+   "facility": null,
+   "why": "The landfill lists 'batteries' at its recycling drop-off without naming types; call (863) 773-5089 to confirm car batteries. Florida DEP says retailers must take back wet-cell lead-acid batteries when you buy a new one.",
+   "sources": [
+    "fl_hardee_landfill",
+    "fl_dep_battery_guide"
+   ]
+  },
+  "motor_oil": {
+   "route": "facility",
+   "facility": "fl_hardee_landfill",
+   "why": "The county landfill recycles used oil, up to 15 gallons per household.",
+   "sources": [
+    "fl_hardee_landfill"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "Hardee County's household hazardous waste program is run on collection days at the landfill (up to 60 pounds per home, free). No 2027 date is posted yet; the last posted day was Jan 17, 2026. Call (863) 773-5089 for the next date.",
+   "sources": [
+    "fl_hardee_hhw_event",
+    "fl_hardee_landfill",
+    "fl_dep_hhw"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "No Hardee County page says how to handle empty aerosol cans. Call the landfill at (863) 773-5089.",
+   "sources": [
+    "fl_hardee_landfill"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county's household hazardous waste day takes household hazardous waste, but its page does not list spray paint by name. Hardee County's household hazardous waste program is run on collection days at the landfill (up to 60 pounds per home, free). No 2027 date is posted yet; the last posted day was Jan 17, 2026. Call (863) 773-5089 for the next date.",
+   "sources": [
+    "fl_hardee_hhw_event",
+    "fl_hardee_landfill",
+    "fl_dep_hhw"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county's household hazardous waste day takes household hazardous waste, but its page does not list aerosols by name. Hardee County's household hazardous waste program is run on collection days at the landfill (up to 60 pounds per home, free). No 2027 date is posted yet; the last posted day was Jan 17, 2026. Call (863) 773-5089 for the next date.",
+   "sources": [
+    "fl_hardee_hhw_event",
+    "fl_hardee_landfill",
+    "fl_dep_hhw"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "facility",
+   "facility": "fl_hardee_landfill",
+   "why": "Hardee County has no curbside recycling pickup at this time. The landfill drop-off takes cardboard (and lists plastic bottles, aluminum and metal) at no charge. Paper is not listed.",
+   "sources": [
+    "fl_hardee_landfill"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "No 2027 HHW date posted",
+   "detail": "The last posted household hazardous waste day was Jan 17, 2026 at the landfill (8 am to noon, up to 60 lb per home, free). No later date was found.",
+   "source": "fl_hardee_hhw_event"
+  },
+  {
+   "topic": "Household hazardous waste is event-only",
+   "detail": "No permanent hours for hazardous waste were found, so hazardous items are not routed to a facility.",
+   "source": "fl_hardee_landfill"
+  },
+  {
+   "topic": "Sharps program",
+   "detail": "The county lists a Household Sharps Collection Program but the page gives no details. Call (863) 773-5089.",
+   "source": "fl_hardee_landfill"
+  },
+  {
+   "topic": "Fluorescent bulbs",
+   "detail": "Florida DEP says fluorescent lamps contain mercury and should be taken to a county household hazardous waste center or lamp recycler. Hardee's next collection day is not posted.",
+   "source": "fl_dep_mercury"
+  },
+  {
+   "topic": "Bulk pickup",
+   "detail": "Unincorporated residents can request weekly bulk pickup from Public Works at 863-773-6430. It excludes electronics, paint, batteries, oil, tires and refrigerant appliances.",
+   "source": "fl_hardee_bulk"
+  },
+  {
+   "topic": "Holiday list",
+   "detail": "The landfill holiday list is labeled 2026 but has errors (New Year's Day 'Wednesday, January 1, 2026'). Only Dec 25, 2026 was used. Jan 1, 2027 closure not confirmed.",
+   "source": "fl_hardee_landfill"
+  },
+  {
+   "topic": "HHW program contact",
+   "detail": "Florida DEP's Oct 2026 contact list names William Smith, 863-444-4594, for Hardee County's household hazardous waste program (Hardee also hosts Glades County's). The county page lists a 'Household Hazardous Waste Collection Program' document that could not be found.",
+   "source": "fl_dep_hhw_contacts"
+  }
+ ],
+ "contact": {
+  "name": "Hardee County Solid Waste (Landfill)",
+  "phone": "(863) 773-5089",
+  "url": "https://www.hardeecountyfl.gov/departments/landfill"
+ },
+ "directory": {
+  "title": "Household Hazardous Waste (Florida DEP)",
+  "url": "https://floridadep.gov/waste/hazardous-waste-permitting/content/household-hazardous-waste",
+  "agency": "Florida Department of Environmental Protection"
+ },
+ "unverified": "Not found: 2027 HHW dates, which battery types the landfill takes, electronics, textiles, plastic bags, empty aerosols, latex paint trash rule. City of Wauchula, Bowling Green and Zolfo Springs services not checked. Convenience centers: none found on the county pages. The county's HHW program document (linked on the landfill page) was not found, so the accepted item list for collection days is unknown.",
+ "layer_only": true
+}

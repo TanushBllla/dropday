@@ -1,0 +1,441 @@
+{
+  "region": "Piedmont area, Calhoun County, AL",
+  "town": {
+    "name": "Piedmont area",
+    "county": "Calhoun County, AL",
+    "geoid": "0101592556",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.calhouncounty.org/recycle/index.html, call Calhoun County Recycling Office at 256-237-8339.",
+  "sources": {
+    "al_calhoun_landfill": {
+      "title": "Calhoun County Landfill and Transfer Station",
+      "url": "https://www.calhouncounty.org/landfill/index.html",
+      "last_checked": "2026-12-15"
+    },
+    "al_calhoun_recycle": {
+      "title": "Calhoun County Recycling Office",
+      "url": "https://www.calhouncounty.org/recycle/index.html",
+      "last_checked": "2026-12-15"
+    },
+    "al_adem_recycling": {
+      "title": "ADEM Recycling Program",
+      "url": "https://adem.alabama.gov/programs/land/recycling.cnt",
+      "last_checked": "2026-12-15"
+    },
+    "al_calhoun_enviro": {
+      "title": "Calhoun County Environmental and Enforcement Office",
+      "url": "https://www.calhouncounty.org/enviro/index.html",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "Drop-off centers",
+      "detail": "The county's recycling page (copyright 2021) lists drop-off sites (Downtown Anniston, Saks East and West, Pleasant Valley, Alexandria, Jacksonville, plus Heflin and Pell City) but posts no hours or accepted items, so they are not used as facilities.",
+      "source": "al_calhoun_recycle"
+    },
+    {
+      "topic": "Anniston city",
+      "detail": "The City of Anniston runs its own recycling program with different drop-off locations.",
+      "source": "al_calhoun_recycle"
+    },
+    {
+      "topic": "Landfill closures",
+      "detail": "Holiday closures are only described as major holidays; no dates for 2027 posted.",
+      "source": "al_calhoun_landfill"
+    },
+    {
+      "topic": "State law",
+      "detail": "The ADEM recycling page found does not list state bans or drop-off sites for any item here.",
+      "source": "al_adem_recycling"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Calhoun County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "al_calhoun_landfill"
+    }
+  ],
+  "facilities": {
+    "al_calhoun_landfill": {
+      "name": "Calhoun County Landfill and Transfer Station",
+      "address": "3625 Morrisville Road, Anniston, AL 36201",
+      "where": "End of Morrisville Road, off Highway 109 (Bynum Leatherwood Road). Stop at the scale house first.",
+      "regular_hours": {
+        "Mon": [
+          [
+            "07:00",
+            "16:00"
+          ]
+        ],
+        "Tue": [
+          [
+            "07:00",
+            "16:00"
+          ]
+        ],
+        "Wed": [
+          [
+            "07:00",
+            "16:00"
+          ]
+        ],
+        "Thu": [
+          [
+            "07:00",
+            "16:00"
+          ]
+        ],
+        "Fri": [
+          [
+            "07:00",
+            "16:00"
+          ]
+        ],
+        "Sat": [
+          [
+            "07:00",
+            "11:30"
+          ]
+        ]
+      },
+      "phone": "256-236-2411",
+      "sources": [
+        "al_calhoun_landfill"
+      ],
+      "schedule_notes": [
+        "Closed Sundays and major holidays.",
+        "Free days for Calhoun County families: Jan 16, Apr 17, Jul 17, Oct 16, 2027 (hours not posted).",
+        "The landfill page still carries an old 'Closed September 5-7 for Labor Day' line; no 2027 closure dates are posted."
+      ],
+      "closures": [],
+      "closures_checked": false,
+      "eligibility_known": true,
+      "eligibility": [
+        "The page lists no residency requirement for regular days, which are fee-based. Free days are for Calhoun County families."
+      ],
+      "prep": [
+        "Separate tires, paint, antifreeze, oil, metal and brush to unload quickly.",
+        "Car or pickup loads of up to 6 bags (even with the truck bed) cost a $10 minimum; loads over the bed cost $12. Cash, check with ID, or card (3% fee, $1.50 minimum)."
+      ]
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "facility",
+        "facility": "al_calhoun_landfill",
+        "why": "The county transfer station takes electronics such as TVs and computers. Garbage-type loads are charged a fee. The page does not say it is recycling; it says these items go to the transfer station. Call the landfill at 256-236-2411 to confirm.",
+        "sources": [
+          "al_calhoun_landfill"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "facility",
+        "facility": "al_calhoun_landfill",
+        "why": "The county transfer station takes electronics such as TVs and computers. Garbage-type loads are charged a fee. The page does not say it is recycling; it says these items go to the transfer station. Call the landfill at 256-236-2411 to confirm.",
+        "sources": [
+          "al_calhoun_landfill"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The county pages do not say where to take plastic bags. Call the Recycling Office at 256-237-8339. Call Calhoun County Recycling Office at 256-237-8339.",
+        "sources": [
+          "al_calhoun_recycle"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "facility",
+          "facility": "al_calhoun_landfill",
+          "why": "The landfill has a recycling area for paint. The page does not say which paint types it takes. Call the landfill at 256-236-2411 to confirm.",
+          "sources": [
+            "al_calhoun_landfill"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "facility",
+          "facility": "al_calhoun_landfill",
+          "why": "The landfill has a recycling area for paint. The page does not say which paint types it takes, or if dried latex can go in the trash. Call the landfill at 256-236-2411 to confirm.",
+          "sources": [
+            "al_calhoun_landfill"
+          ]
+        },
+        "Not sure": {
+          "type": "facility",
+          "facility": "al_calhoun_landfill",
+          "why": "The landfill has a recycling area for paint. The page does not say which paint types it takes. Call the landfill at 256-236-2411 to confirm.",
+          "sources": [
+            "al_calhoun_landfill"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "The county pages do not say how to dispose of alkaline batteries. Call the Recycling Office at 256-237-8339. Call Calhoun County Recycling Office at 256-237-8339.",
+          "sources": [
+            "al_calhoun_recycle"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "The county pages do not list rechargeable, lithium or button batteries. Call the Recycling Office at 256-237-8339. Call Calhoun County Recycling Office at 256-237-8339.",
+          "sources": [
+            "al_calhoun_recycle"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "The landfill lists car batteries as a recycle area on its free days (next: January 16, 2027). It does not list them for regular days. Call 256-236-2411 first. Call Calhoun County Recycling Office at 256-237-8339.",
+          "sources": [
+            "al_calhoun_landfill"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. The county pages do not say how to dispose of alkaline batteries. Call the Recycling Office at 256-237-8339. The county pages do not list rechargeable, lithium or button batteries. Call the Recycling Office at 256-237-8339. The landfill lists car batteries as a recycle area on its free days (next: January 16, 2027). It does not list them for regular days. Call 256-236-2411 first. Call Calhoun County Recycling Office at 256-237-8339.",
+          "sources": [
+            "al_calhoun_recycle",
+            "al_calhoun_landfill"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "facility",
+        "facility": "al_calhoun_landfill",
+        "why": "The landfill has an oil recycling area, and its free day page lists used motor oil. Call the landfill at 256-236-2411 to confirm.",
+        "sources": [
+          "al_calhoun_landfill"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "No Calhoun County household hazardous waste program or collection day was found on the official pages. Call the Recycling Office at 256-237-8339. Call Calhoun County Recycling Office at 256-237-8339.",
+        "sources": [
+          "al_calhoun_recycle"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The county pages do not say where to take old clothing or textiles. Call the Recycling Office at 256-237-8339. Call Calhoun County Recycling Office at 256-237-8339.",
+        "sources": [
+          "al_calhoun_recycle"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "facility",
+        "facility": "al_calhoun_landfill",
+        "why": "The landfill has a brush area where brush is chipped for mulch. Mixed brush loads are charged by weight, and yard waste is free on the posted free days.",
+        "sources": [
+          "al_calhoun_landfill"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "al_calhoun_recycle"
+        ],
+        "why": "OneTrip couldn't confirm Piedmont area's curbside pickup for paper and cardboard. Call Calhoun County Recycling Office at 256-237-8339."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The official pages do not say. Call the Recycling Office at 256-237-8339. Call Calhoun County Recycling Office at 256-237-8339.",
+          "sources": [
+            "al_calhoun_recycle"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "The official pages do not say. Call the Recycling Office at 256-237-8339. Call Calhoun County Recycling Office at 256-237-8339.",
+          "sources": [
+            "al_calhoun_recycle"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "The official pages do not say. Call the Recycling Office at 256-237-8339. Call Calhoun County Recycling Office at 256-237-8339.",
+          "sources": [
+            "al_calhoun_recycle"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. The official pages do not say. Call the Recycling Office at 256-237-8339. Call Calhoun County Recycling Office at 256-237-8339.",
+          "sources": [
+            "al_calhoun_recycle"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Piedmont area's policy for bottles and cans, so it won't guess. Call Calhoun County Recycling Office at 256-237-8339.",
+        "sources": [
+          "al_adem_recycling"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Piedmont area's policy for fluorescent tubes, so it won't guess. Call Calhoun County Recycling Office at 256-237-8339.",
+          "sources": [
+            "al_adem_recycling"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Piedmont area's policy for CFLs, so it won't guess. Call Calhoun County Recycling Office at 256-237-8339.",
+          "sources": [
+            "al_adem_recycling"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Piedmont area's policy for LED and older-style bulbs, so it won't guess. Call Calhoun County Recycling Office at 256-237-8339.",
+          "sources": [
+            "al_adem_recycling"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Calhoun County Recycling Office at 256-237-8339.",
+          "sources": [
+            "al_adem_recycling"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Piedmont area's policy for car tires, so it won't guess. Call Calhoun County Recycling Office at 256-237-8339.",
+        "sources": [
+          "al_adem_recycling"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Piedmont area's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Calhoun County Recycling Office at 256-237-8339.",
+          "sources": [
+            "al_adem_recycling"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Piedmont area's policy for large appliances, so it won't guess. Call Calhoun County Recycling Office at 256-237-8339.",
+          "sources": [
+            "al_adem_recycling"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Piedmont area's policy for scrap metal, so it won't guess. Call Calhoun County Recycling Office at 256-237-8339.",
+          "sources": [
+            "al_adem_recycling"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Calhoun County Recycling Office at 256-237-8339.",
+          "sources": [
+            "al_adem_recycling"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Piedmont area's policy for propane tanks, so it won't guess. Call Calhoun County Recycling Office at 256-237-8339.",
+          "sources": [
+            "al_adem_recycling"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Piedmont area sends these, so it won't guess. Never put one in the trash or recycling. Call Calhoun County Recycling Office at 256-237-8339.",
+          "sources": [
+            "al_calhoun_landfill"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Calhoun County Recycling Office at 256-237-8339.",
+          "sources": [
+            "al_adem_recycling"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "al_calhoun_landfill"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

@@ -1,0 +1,292 @@
+{
+ "_about": "Graham County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Graham County",
+ "state": "NC",
+ "sources": {
+  "nc_gr_sanitation": {
+   "title": "Graham County Sanitation & Maintenance",
+   "url": "https://grahamcounty.org/sanitation.html",
+   "date": "undated web page (recycling info marked updated 2015)"
+  },
+  "nc_gr_ordinance": {
+   "title": "Graham County Solid Waste Ordinance (filed Aug 21, 2026)",
+   "url": "https://grahamcounty.org/docs/2026%20Solid%20Waste%20Ordinance.pdf",
+   "date": "2026-08-21"
+  },
+  "nc_deq_bans": {
+   "title": "NC DEQ North Carolina Landfill Disposal Bans",
+   "url": "https://deq.nc.gov/conservation/recycling/banned-materials",
+   "date": "undated web page (lists lithium-ion ban effective 2026-12-01)"
+  },
+  "nc_deq_batteries": {
+   "title": "NC DEQ Lithium-Ion Batteries",
+   "url": "https://www.deq.nc.gov/batteries",
+   "date": "undated web page"
+  },
+  "nc_deq_hhw": {
+   "title": "NC DEQ Household Hazardous Waste (special recyclables)",
+   "url": "https://www.deq.nc.gov/about/divisions/environmental-assistance-and-customer-service/recycling-and-materials-management/recycle-right/special-recyclables/household-hazardous-waste",
+   "date": "undated web page"
+  },
+  "nc_deq_recycleright": {
+   "title": "NC DEQ Recycle Right",
+   "url": "https://www.deq.nc.gov/about/divisions/environmental-assistance-and-customer-service/recycling-and-materials-management/recycle-right",
+   "date": "undated web page"
+  }
+ },
+ "facilities": {
+  "graham_transfer_station": {
+   "name": "Graham County Transfer Station (Main Disposal Center)",
+   "address": "400 Snowbird Road, Robbinsville, NC 28771",
+   "where": "County main disposal center and recycling drop-off",
+   "phone": "(828) 479-7960",
+   "sources": [
+    "nc_gr_sanitation",
+    "nc_gr_ordinance"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "07:30",
+      "16:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "07:30",
+      "16:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "07:30",
+      "16:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "07:30",
+      "16:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "07:30",
+      "16:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "07:00",
+      "15:30"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "The county page lists appliances, tires, metal and construction waste Mon-Fri 7:30am-4:00pm or Sat 7:00am-3:30pm. Household waste may be dropped any time (the county page does not say which site; the six green boxes are the unstaffed sites).",
+    "The county page says recycling can happen any day, and that on Wednesdays the Transfer Station stops taking garbage at noon to load recycling.",
+    "The 2026 ordinance says the Transfer Station is open during business hours set by the county commissioners and is kept locked at other times. Hours shown are the posted weekday and Saturday hours; Sunday hours are not posted, so no Sunday hours are listed."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Open to full-time and part-time residents, renters and vacationers (county page).",
+    "The ordinance asks for a county access card, or a valid NC driver's license with a Graham County property address.",
+    "Residential use only for used motor oil. Business waste pays a tipping fee."
+   ],
+   "prep": [
+    "Flatten cardboard; keep it clean and dry.",
+    "Remove tires from rims.",
+    "Bring your access card or NC driver's license."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "facility",
+   "facility": "graham_transfer_station",
+   "why": "The county ordinance says electronics, televisions, copiers, printers, stereos and computer equipment go to the Transfer Station, under the direction of staff. North Carolina bans computer equipment and TVs from landfills. The county page does not list a fee for them.",
+   "sources": [
+    "nc_gr_ordinance",
+    "nc_deq_bans"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county recycling list names only bottles and jugs (#2 plastic), not bags or film. Call the sanitation office at (828) 479-7960 before bringing bags.",
+   "sources": [
+    "nc_gr_ordinance"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages do not list clothing or textiles. Call the sanitation office at (828) 479-7960.",
+   "sources": [
+    "nc_gr_sanitation",
+    "nc_gr_ordinance"
+   ]
+  },
+  "yard_waste": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county page says brush is not accepted at its disposal center, and the ordinance bars yard waste and brush from the transfer cell. North Carolina bans yard trash from landfills. Call (828) 479-7960 to ask where to take it.",
+   "sources": [
+    "nc_gr_sanitation",
+    "nc_gr_ordinance",
+    "nc_deq_bans"
+   ]
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages do not list paint. North Carolina's pages point to your local government for household hazardous waste. Call (828) 479-7960.",
+   "sources": [
+    "nc_gr_sanitation",
+    "nc_deq_hhw"
+   ]
+  },
+  "paint_latex": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county and state pages checked do not say how to dispose of latex paint. Call (828) 479-7960 before putting it in the trash.",
+   "sources": [
+    "nc_gr_sanitation",
+    "nc_deq_hhw"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages do not list alkaline batteries. North Carolina's battery page does not cover them either. Call (828) 479-7960.",
+   "sources": [
+    "nc_gr_sanitation",
+    "nc_deq_batteries"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "verify",
+   "facility": null,
+   "why": "North Carolina bans lithium-ion batteries from landfills as of Dec 1, 2026. Never put them in trash or recycling. The county pages list no battery drop-off. Ask the sanitation office at (828) 479-7960, or use a participating store through The Battery Network locator on the state page.",
+   "sources": [
+    "nc_deq_batteries",
+    "nc_deq_bans",
+    "nc_gr_sanitation"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "verify",
+   "facility": null,
+   "why": "North Carolina bans lead-acid batteries from landfills, and the county ordinance bars them from the transfer cell. The county pages do not say where to drop them off. Call (828) 479-7960.",
+   "sources": [
+    "nc_deq_bans",
+    "nc_gr_ordinance"
+   ]
+  },
+  "motor_oil": {
+   "route": "facility",
+   "facility": "graham_transfer_station",
+   "why": "The county ordinance says used motor oil goes into tanks or drums at the Transfer Station and convenience centers, for residents only (no business oil). North Carolina bans used oil from landfills. The county web page does not list oil or give oil hours, so call (828) 479-7960 to confirm before you go.",
+   "sources": [
+    "nc_gr_ordinance",
+    "nc_deq_bans"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages list no household hazardous waste program. Hazardous waste is barred from the transfer cell. Call (828) 479-7960 to ask about collection events.",
+   "sources": [
+    "nc_gr_sanitation",
+    "nc_gr_ordinance",
+    "nc_deq_hhw"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages do not say what to do with empty aerosol cans. Call (828) 479-7960.",
+   "sources": [
+    "nc_gr_sanitation"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages do not list spray paint or other aerosols with product in them. Call (828) 479-7960.",
+   "sources": [
+    "nc_gr_sanitation",
+    "nc_deq_hhw"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages do not list aerosol cans with product in them. Call (828) 479-7960.",
+   "sources": [
+    "nc_gr_sanitation",
+    "nc_deq_hhw"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "facility",
+   "facility": "graham_transfer_station",
+   "why": "The county ordinance lists corrugated cardboard as recyclable at the Transfer Station and convenience centers. Flatten it and keep it clean and dry. The ordinance does not list office paper or newspaper. No curbside pickup is described.",
+   "sources": [
+    "nc_gr_ordinance",
+    "nc_gr_sanitation"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "Scanned ordinance",
+   "detail": "The 2026 ordinance is a scanned PDF. Facts from it were read by eye from page images.",
+   "source": "nc_gr_ordinance"
+  },
+  {
+   "topic": "Hours wording",
+   "detail": "The county page says appliances, tires, metal and construction waste are accepted Mon-Fri 7:30am-4pm 'or' Sat 7am-3:30pm. We read this as both. Confirm by phone.",
+   "source": "nc_gr_sanitation"
+  },
+  {
+   "topic": "No holiday closures posted",
+   "detail": "Neither county page lists holiday closure dates. Call (828) 479-7960 before a holiday trip.",
+   "source": "nc_gr_sanitation"
+  },
+  {
+   "topic": "Green boxes",
+   "detail": "Six green box sites (Gladdens Creek, East Buffalo, Snowbird Community, Sweetwater, Johnson Gap, Bear Creek) take household waste only, so they are not used for any item here.",
+   "source": "nc_gr_sanitation"
+  },
+  {
+   "topic": "Lithium-ion batteries",
+   "detail": "North Carolina's landfill ban on lithium-ion batteries took effect Dec 1, 2026.",
+   "source": "nc_deq_bans"
+  },
+  {
+   "topic": "Page age",
+   "detail": "The county's recycling information is marked updated 2015. Convenience center locations are not listed on the county pages.",
+   "source": "nc_gr_sanitation"
+  },
+  {
+   "topic": "Station locked after hours",
+   "detail": "The 2026 ordinance (section 700.05) says the Transfer Station is locked outside business hours. Use the posted staffed hours above for any trip.",
+   "source": "nc_gr_ordinance"
+  }
+ ],
+ "contact": {
+  "name": "Graham County Sanitation office (county); NC DEQ battery and recycling staff: Matt James",
+  "phone": "(828) 479-7960",
+  "url": "https://grahamcounty.org/sanitation.html"
+ },
+ "directory": {
+  "title": "NC Recycle Right (links to NC recycling map and local program contacts)",
+  "url": "https://www.deq.nc.gov/about/divisions/environmental-assistance-and-customer-service/recycling-and-materials-management/recycle-right",
+  "agency": "NC DEQ Division of Environmental Assistance and Customer Service"
+ },
+ "unverified": "No household hazardous waste, paint, aerosol, battery, textile or yard waste program was found on county pages. Convenience center sites were not listed. State phone for general DEQ battery help: 919-707-8142. The county's other convenience centers (the page says six disposal centers) are not listed by name or hours, so none are used.",
+ "layer_only": true
+}

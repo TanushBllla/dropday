@@ -1,0 +1,257 @@
+{
+ "_about": "Cumberland County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Cumberland County",
+ "state": "KY",
+ "sources": {
+  "ky_cumberland_recycling": {
+   "title": "Cumberland County Solid Waste & Recycling",
+   "url": "https://cumberlandcounty.ky.gov/deptsagen/Pages/Recycling.aspx",
+   "date": "undated web page (copyright 2025)"
+  },
+  "ky_eec_swc_list": {
+   "title": "Kentucky Solid Waste Coordinators list",
+   "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Documents/Solid%20Waste%20Coordinators.pdf",
+   "date": "updated 2026-04-02"
+  },
+  "ky_eec_escrap": {
+   "title": "Kentucky EEC Electronic Waste",
+   "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Pages/electronics-recycling.aspx",
+   "date": "undated web page (copyright 2022)"
+  },
+  "ky_eec_escrap_laws": {
+   "title": "Kentucky EEC E-scrap Laws",
+   "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Pages/e-scrap-laws.aspx",
+   "date": "undated web page"
+  },
+  "ky_eec_recycling": {
+   "title": "Kentucky EEC Recycling, Composting, HHW",
+   "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Pages/default.aspx",
+   "date": "undated web page (2026 grant news)"
+  },
+  "ky_eec_facilities": {
+   "title": "Kentucky Recycling Facilities By County",
+   "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/Documents/RecyclingFacilities.pdf",
+   "date": "2020-09-04"
+  }
+ },
+ "facilities": {
+  "ky_cumberland_recycle_center": {
+   "name": "Cumberland County Recycle Center",
+   "address": "1805 South Main Street, Burkesville, KY 42717",
+   "where": "County recycling drop-off in Burkesville",
+   "phone": "(270) 864-3444",
+   "sources": [
+    "ky_cumberland_recycling",
+    "ky_eec_facilities"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "07:00",
+      "15:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "07:00",
+      "11:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "07:00",
+      "11:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "07:00",
+      "15:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Hours are printed in Central time.",
+    "The county also lists after-hours drop-off trailers at Cumberland County High/Middle School, Cumberland County Elementary School, Houchen's Shopping Center and Riverside IGA Shopping Center. Accepted items at the trailers are not listed.",
+    "The page says to call 270-406-2707 to sign up for recycling pickup service."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": false,
+   "eligibility": [
+    "The page says the program is free and includes pickup. It says services can go to schools, factories, stores and government offices and encourages the whole community to recycle. It does not say who may use the drop-off center."
+   ],
+   "prep": [
+    "Rinse cans and bottles.",
+    "Take lids off plastic bottles.",
+    "Put shredded paper in its own bag.",
+    "Flatten cardboard."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "facility",
+   "facility": "ky_cumberland_recycle_center",
+   "why": "The county recycle center takes computers and accessories. The page does not list TVs, so call first about a TV. Kentucky does not ban household electronics from the trash, but the state urges recycling.",
+   "sources": [
+    "ky_cumberland_recycling",
+    "ky_eec_escrap_laws"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county center takes only plastic bottles marked #1 and #2. Bags are not listed. Call (270) 864-3444.",
+   "sources": [
+    "ky_cumberland_recycling"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county page does not list clothing or textiles. Call the county solid waste office at (270) 864-3444.",
+   "sources": [
+    "ky_cumberland_recycling"
+   ]
+  },
+  "yard_waste": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county page does not say anything about yard waste. Call (270) 864-3444.",
+   "sources": [
+    "ky_cumberland_recycling"
+   ]
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county says it does not take paint. Kentucky has no state paint program on the pages checked. Call (270) 864-3444 about hazardous waste events.",
+   "sources": [
+    "ky_cumberland_recycling",
+    "ky_eec_recycling"
+   ]
+  },
+  "paint_latex": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county says it does not take paint. The state pages checked do not say how to dispose of latex paint. Call (270) 864-3444.",
+   "sources": [
+    "ky_cumberland_recycling",
+    "ky_eec_recycling"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county lists only vehicle and equipment batteries. The state pages checked do not say about alkaline batteries. Call (270) 864-3444.",
+   "sources": [
+    "ky_cumberland_recycling"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county page lists only vehicle and equipment batteries, not rechargeable ones. Call (270) 864-3444.",
+   "sources": [
+    "ky_cumberland_recycling"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "facility",
+   "facility": "ky_cumberland_recycle_center",
+   "why": "The county recycle center takes vehicle and equipment batteries.",
+   "sources": [
+    "ky_cumberland_recycling"
+   ]
+  },
+  "motor_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county page does not list motor oil. Call (270) 864-3444.",
+   "sources": [
+    "ky_cumberland_recycling"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "No Cumberland County hazardous waste site or event was found. The state only gives grants to local governments for these events. Call (270) 864-3444.",
+   "sources": [
+    "ky_eec_recycling",
+    "ky_cumberland_recycling"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county center takes empty metal cans, but the page does not name aerosol cans. Call (270) 864-3444 before you go.",
+   "sources": [
+    "ky_cumberland_recycling"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county does not take paint and does not list aerosols with contents. Call (270) 864-3444.",
+   "sources": [
+    "ky_cumberland_recycling"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county page does not list aerosol cans with contents. Call (270) 864-3444.",
+   "sources": [
+    "ky_cumberland_recycling"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "facility",
+   "facility": "ky_cumberland_recycle_center",
+   "why": "The county center takes flattened cardboard, newspaper, magazines, office paper and junk mail. It does not take boxes that are white inside. The page says the program includes pickup; call 270-406-2707 to sign up.",
+   "sources": [
+    "ky_cumberland_recycling"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "No event dates",
+   "detail": "No hazardous waste or electronics event dates for Cumberland County were found.",
+   "source": "ky_eec_recycling"
+  },
+  {
+   "topic": "Eligibility",
+   "detail": "The county page does not say who may use the recycle center.",
+   "source": "ky_cumberland_recycling"
+  },
+  {
+   "topic": "Holiday closures",
+   "detail": "The county page lists no closure dates. Call before a holiday week.",
+   "source": "ky_cumberland_recycling"
+  },
+  {
+   "topic": "Old facility list",
+   "detail": "The state facility directory entry for the county is dated 2020. The county page is the current source.",
+   "source": "ky_eec_facilities"
+  },
+  {
+   "topic": "Recycling pickup",
+   "detail": "The county page says its recycling program is free and includes pickup. Call 270-406-2707 to sign up. It gives no pickup days.",
+   "source": "ky_cumberland_recycling"
+  }
+ ],
+ "contact": {
+  "name": "Cumberland County Solid Waste Coordinator (state list updated 2026-04-02)",
+  "phone": "270-864-3444",
+  "url": "https://cumberlandcounty.ky.gov/deptsagen/Pages/Recycling.aspx"
+ },
+ "directory": {
+  "title": "Kentucky Solid Waste Coordinators (county contacts)",
+  "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Documents/Solid%20Waste%20Coordinators.pdf",
+  "agency": "Kentucky Energy and Environment Cabinet, Division of Waste Management"
+ },
+ "unverified": "Not found: mercury or thermostat programs, motor oil, paint, HHW events, textiles, yard waste, TV acceptance, eligibility, closure dates. The state Kentucky EEC pages did not give a statewide paint, battery or HHW site list. Several pages are undated.",
+ "layer_only": true
+}

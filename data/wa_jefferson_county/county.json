@@ -1,0 +1,635 @@
+{
+ "_about": "Jefferson County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Jefferson County",
+ "state": "WA",
+ "sources": {
+  "wa_jeff_facilities": {
+   "title": "Facilities & Hours | Jefferson County Solid Waste",
+   "url": "https://jeffersoncountysolidwaste.com/facilities-hours/",
+   "date": "undated web page (2026 holiday list)"
+  },
+  "wa_jeff_hhw": {
+   "title": "Hazardous Waste | Jefferson County Solid Waste",
+   "url": "https://jeffersoncountysolidwaste.com/hazardous-waste/",
+   "date": "undated web page (lists 2026 events)"
+  },
+  "wa_jeff_az": {
+   "title": "A-Z Disposal Info | Jefferson County Solid Waste",
+   "url": "https://jeffersoncountysolidwaste.com/a-z-disposal-info/",
+   "date": "undated web page"
+  },
+  "wa_jeff_recycling": {
+   "title": "Recycling | Jefferson County Solid Waste",
+   "url": "https://jeffersoncountysolidwaste.com/recycling/",
+   "date": "undated web page (mentions April 1, 2026 changes)"
+  },
+  "wa_jeff_flyer": {
+   "title": "What to Recycle in Jefferson County, WA (2026 flyer)",
+   "url": "https://jeffersoncountysolidwaste.com/wp-content/uploads/2026/04/2026-Recycling-flyer.pdf",
+   "date": "2026-04"
+  },
+  "wa_jeff_ewaste": {
+   "title": "Electronics Recycling | Jefferson County Solid Waste",
+   "url": "https://jeffersoncountysolidwaste.com/electronics-recycling/",
+   "date": "undated web page"
+  },
+  "wa_jeff_yard": {
+   "title": "Yard Waste/Compost | Jefferson County Solid Waste",
+   "url": "https://jeffersoncountysolidwaste.com/yard-waste-compost/",
+   "date": "undated web page"
+  },
+  "wa_jeff_whocall": {
+   "title": "Who Do I Call? | Jefferson County Solid Waste",
+   "url": "https://jeffersoncountysolidwaste.com/who-do-i-call/",
+   "date": "undated web page"
+  },
+  "wa_kitsap_hhw": {
+   "title": "Household Hazardous Waste Collection Facilities | Kitsap County Public Works",
+   "url": "https://www.kitsapgov.com/pw/Pages/HHWFacility.aspx",
+   "date": "undated web page"
+  },
+  "wa_ecy_programs": {
+   "title": "Our recycling programs | Washington Department of Ecology",
+   "url": "https://ecology.wa.gov/waste-toxics/reducing-recycling-waste/our-recycling-programs",
+   "date": "undated web page"
+  },
+  "wa_ecy_ecycle": {
+   "title": "Electronics recycling: E-Cycle Washington | Ecology",
+   "url": "https://ecology.wa.gov/waste-toxics/reducing-recycling-waste/our-recycling-programs/electronics-e-cycle",
+   "date": "undated web page"
+  },
+  "wa_ecy_paint": {
+   "title": "Paint recycling: PaintCare | Ecology",
+   "url": "https://ecology.wa.gov/waste-toxics/reducing-recycling-waste/our-recycling-programs/paint-stewardship",
+   "date": "undated web page"
+  },
+  "wa_ecy_battery": {
+   "title": "Battery stewardship program | Ecology",
+   "url": "https://ecology.wa.gov/waste-toxics/reducing-recycling-waste/our-recycling-programs/battery-stewardship",
+   "date": "undated web page (mentions Dec. 14, 2026)"
+  },
+  "wa_ecy_lights": {
+   "title": "Mercury lights: LightRecycle | Ecology",
+   "url": "https://ecology.wa.gov/waste-toxics/reducing-recycling-waste/our-recycling-programs/mercury-lights",
+   "date": "undated web page"
+  }
+ },
+ "facilities": {
+  "jefferson_transfer_station": {
+   "name": "Jefferson County Transfer Station (garbage, recycling, yard waste)",
+   "address": "325 County Landfill Rd, Port Townsend, WA 98368",
+   "where": "Outside Port Townsend. The City of Port Townsend compost facility is on the same property.",
+   "phone": "360-385-9160",
+   "sources": [
+    "wa_jeff_facilities",
+    "wa_jeff_az",
+    "wa_jeff_yard"
+   ],
+   "regular_hours": {
+    "Tue": [
+     [
+      "08:30",
+      "16:30"
+     ]
+    ],
+    "Wed": [
+     [
+      "08:30",
+      "16:30"
+     ]
+    ],
+    "Thu": [
+     [
+      "08:30",
+      "16:30"
+     ]
+    ],
+    "Fri": [
+     [
+      "08:30",
+      "16:30"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:30",
+      "17:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Closed Sunday and Monday.",
+    "Fees by weight, minimum $20. Cash, check, or Visa/Mastercard/Discover.",
+    "You must be able to unload by yourself.",
+    "The 2026 recycling flyer prints the address as 301 County Landfill Rd; the facilities page says 325.",
+    "The facilities page puts the City of Port Townsend compost facility at 603 County Landfill Rd, below the transfer station; the yard waste page says 325. Yard waste drop-off is during Transfer Station hours."
+   ],
+   "closures": [
+    "2026-12-25"
+   ],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "Open to the public; the county pages do not limit it by town. Fees apply. The county recycling flyer is for unincorporated county residents; Port Townsend city residents have mandatory curbside service and their own flyer."
+   ],
+   "prep": [
+    "Lead-acid batteries and yard waste cost extra. Tell the scale attendant what you have."
+   ]
+  },
+  "jefferson_ts_environmental_center": {
+   "name": "Transfer Station Environmental Center (batteries, used oil, antifreeze, fluorescent lights)",
+   "address": "325 County Landfill Rd, Port Townsend, WA 98368",
+   "where": "In the recycling area at the Transfer Station.",
+   "phone": "360-385-9160",
+   "sources": [
+    "wa_jeff_hhw",
+    "wa_jeff_az",
+    "wa_jeff_recycling"
+   ],
+   "regular_hours": {
+    "Tue": [
+     [
+      "09:00",
+      "16:30"
+     ]
+    ],
+    "Wed": [
+     [
+      "09:00",
+      "16:30"
+     ]
+    ],
+    "Thu": [
+     [
+      "09:00",
+      "16:30"
+     ]
+    ],
+    "Fri": [
+     [
+      "09:00",
+      "16:30"
+     ]
+    ],
+    "Sat": [
+     [
+      "09:00",
+      "16:30"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Hours are the battery drop-off hours the county posts on its hazardous waste page. Used oil is also taken during Transfer Station hours.",
+    "Rechargeable, lithium and button batteries are free."
+   ],
+   "closures": [
+    "2026-12-25"
+   ],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "Open to the public; the county pages do not limit it by town."
+   ],
+   "prep": [
+    "Motor oil: up to 5 gallons per day per customer, used and unmixed. Oil mixed with water, gas or solvents is not accepted here.",
+    "Fluorescent tubes and CFLs: up to 10 per day."
+   ]
+  },
+  "jefferson_quilcene_drop_box": {
+   "name": "Quilcene Drop Box",
+   "address": "295312 Highway 101, Quilcene, WA 98376",
+   "where": "Household garbage and recycling only. No yard waste or construction materials.",
+   "phone": "360-385-9160",
+   "sources": [
+    "wa_jeff_facilities"
+   ],
+   "regular_hours": {
+    "Thu": [
+     [
+      "08:30",
+      "12:00"
+     ],
+     [
+      "12:30",
+      "16:30"
+     ]
+    ],
+    "Fri": [
+     [
+      "08:30",
+      "12:00"
+     ],
+     [
+      "12:30",
+      "16:30"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:30",
+      "12:00"
+     ],
+     [
+      "12:30",
+      "17:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Cash or check only. No cards.",
+    "Minimum charge $10 on the facilities page (the recycling page says $20 for up to two 32-gallon cans)."
+   ],
+   "closures": [
+    "2026-12-25"
+   ],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "Open to the public; the county pages do not limit it by town."
+   ],
+   "prep": [
+    "You must be able to unload by yourself."
+   ]
+  },
+  "jefferson_quilcene_environmental_center": {
+   "name": "Quilcene Drop Box Environmental Center (batteries, used oil, antifreeze, fluorescent lights)",
+   "address": "295312 Highway 101, Quilcene, WA 98376",
+   "where": "Recycling area at the Quilcene Drop Box.",
+   "phone": "360-385-9160",
+   "sources": [
+    "wa_jeff_hhw",
+    "wa_jeff_facilities"
+   ],
+   "regular_hours": {
+    "Thu": [
+     [
+      "09:00",
+      "12:00"
+     ],
+     [
+      "12:30",
+      "16:30"
+     ]
+    ],
+    "Sat": [
+     [
+      "09:00",
+      "12:00"
+     ],
+     [
+      "12:30",
+      "16:30"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "The hazardous waste page lists battery hours Tue/Thu/Sat 9:00-4:30, but the facilities page says the Drop Box is open only Thu/Fri/Sat. Only the days both pages agree on are listed.",
+    "Closed 12:00-12:30."
+   ],
+   "closures": [
+    "2026-12-25"
+   ],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "Open to the public; the county pages do not limit it by town."
+   ],
+   "prep": []
+  },
+  "kitsap_north_hhw": {
+   "name": "North Kitsap Household Hazardous Waste Collection Facility",
+   "address": "23300 Arness Creek Road NE, Poulsbo, WA 98370",
+   "where": "Kitsap County facility that serves Jefferson County residents.",
+   "phone": "360-337-5777",
+   "sources": [
+    "wa_kitsap_hhw",
+    "wa_jeff_hhw"
+   ],
+   "regular_hours": {
+    "Tue": [
+     [
+      "10:00",
+      "12:00"
+     ],
+     [
+      "12:30",
+      "16:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "10:00",
+      "12:00"
+     ],
+     [
+      "12:30",
+      "16:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "10:00",
+      "12:00"
+     ],
+     [
+      "12:30",
+      "16:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Closed Sunday, Monday, Thursday and Friday.",
+    "Phone is Kitsap1 (questions and appointments). Closure updates: 360-674-7065.",
+    "Weather can change hours."
+   ],
+   "closures": [
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-01"
+   ],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "Free for Jefferson County residents through an agreement between the two counties.",
+    "No appointment for up to 50 containers or 50 gallons, containers 5 gallons or smaller. Businesses must use the Small Quantity Generator program."
+   ],
+   "prep": [
+    "Free appointment needed for loads over 50 containers or 50 gallons, containers over 5 gallons, or unknown or dangerous chemicals.",
+    "Empty containers are not accepted. Load limits count container size, not what is left inside."
+   ]
+  },
+  "kitsap_south_hhw": {
+   "name": "South Kitsap Household Hazardous Waste Collection Facility",
+   "address": "5551 SW Imperial Way, Bremerton, WA 98312",
+   "where": "Kitsap County facility that serves Jefferson County residents.",
+   "phone": "360-337-5777",
+   "sources": [
+    "wa_kitsap_hhw"
+   ],
+   "regular_hours": {
+    "Thu": [
+     [
+      "10:00",
+      "12:00"
+     ],
+     [
+      "12:30",
+      "16:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "10:00",
+      "12:00"
+     ],
+     [
+      "12:30",
+      "16:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "10:00",
+      "12:00"
+     ],
+     [
+      "12:30",
+      "16:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Closed Sunday through Wednesday.",
+    "Phone is Kitsap1 (questions and appointments). Closure updates: 360-674-7065."
+   ],
+   "closures": [
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-01"
+   ],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "Kitsap says its free HHW service is for residents of Kitsap, Mason and Jefferson counties."
+   ],
+   "prep": [
+    "Same appointment rules as the North Kitsap facility."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "verify",
+   "facility": null,
+   "why": "Washington's E-Cycle program takes computers, laptops, monitors, TVs, tablets and e-readers for free, but the county Transfer Station no longer accepts them. The county says Goodwill (602 Howard St, Port Townsend) accepts them if you say it is for E-Cycle Washington; call first because no hours are posted. Find sites at 1-800-RECYCLE (1-800-732-9253) or the E-Cycle locator on Ecology's page.",
+   "sources": [
+    "wa_jeff_az",
+    "wa_jeff_ewaste",
+    "wa_ecy_ecycle"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county says to recycle plastic bags and wraps at local grocers, not in the recycling bin. Call 360-385-9160 to ask which store.",
+   "sources": [
+    "wa_jeff_recycling",
+    "wa_jeff_flyer"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county lists donation spots such as Goodwill (602 Howard St, Port Townsend, 360-385-6600) and Habitat for Humanity. No hours are posted by the county, so call first.",
+   "sources": [
+    "wa_jeff_recycling"
+   ]
+  },
+  "yard_waste": {
+   "route": "facility",
+   "facility": "jefferson_transfer_station",
+   "why": "The City of Port Townsend compost facility on the Transfer Station property takes leaves, grass, brush and limbs up to 8 feet long and 10 inches thick, any time the Transfer Station is open. It costs $48 per ton with a $20 minimum. No noxious weeds. The Quilcene Drop Box does not take yard waste.",
+   "sources": [
+    "wa_jeff_yard",
+    "wa_jeff_facilities"
+   ]
+  },
+  "paint_oil": {
+   "route": "facility",
+   "facility": "kitsap_north_hhw",
+   "why": "Oil-based paint, stain and varnish go to a hazardous waste site. North Kitsap HHW (Poulsbo, Tue/Wed/Sat) takes them free from Jefferson residents. Mallory Paint Store, 315 Decatur St, Port Townsend (360-379-8025), also takes house paint through PaintCare, up to 10 gallons a visit; call for hours. Same rules apply at South Kitsap HHW in Bremerton (Thu-Sat).",
+   "sources": [
+    "wa_jeff_hhw",
+    "wa_kitsap_hhw",
+    "wa_ecy_paint"
+   ]
+  },
+  "paint_latex": {
+   "route": "home",
+   "facility": null,
+   "why": "The county says latex paint can go in the trash once it is thickened. Mix it with kitty litter or sawdust until oatmeal-like, wait an hour, and leave the lid off. If you want it recycled, Mallory Paint Store (315 Decatur St, Port Townsend, 360-379-8025) takes it through PaintCare.",
+   "sources": [
+    "wa_jeff_hhw",
+    "wa_ecy_paint"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "home",
+   "facility": null,
+   "why": "The county says alkaline batteries are not recyclable and can go in the trash. Tape the ends or put each in plastic if they are not fully used up.",
+   "sources": [
+    "wa_jeff_hhw",
+    "wa_jeff_az"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "facility",
+   "facility": "jefferson_ts_environmental_center",
+   "why": "Rechargeable, lithium and button batteries are free at the Environmental Centers at the Transfer Station (Tue-Sat) and the Quilcene Drop Box. Never put them in the trash. They are also taken at the Kitsap HHW sites.",
+   "sources": [
+    "wa_jeff_hhw",
+    "wa_jeff_az",
+    "wa_kitsap_hhw"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "facility",
+   "facility": "jefferson_transfer_station",
+   "why": "Car and wet-cell lead-acid batteries go on the tipping floor at the Transfer Station; standard fees apply. Peninsula Auto Wrecking, 4711 S Discovery Rd, Port Townsend, takes car-size batteries, usually free; no hours posted. Kitsap HHW also accepts them.",
+   "sources": [
+    "wa_jeff_hhw",
+    "wa_jeff_az"
+   ]
+  },
+  "motor_oil": {
+   "route": "facility",
+   "facility": "jefferson_ts_environmental_center",
+   "why": "Used, unmixed motor oil is free at the Transfer Station or Quilcene Drop Box, up to 5 gallons a day per customer. Oil mixed with water, gas or solvents must go to a hazardous waste site such as North Kitsap HHW. Drain oil filters for 24 hours, then put them in the trash.",
+   "sources": [
+    "wa_jeff_az",
+    "wa_jeff_hhw"
+   ]
+  },
+  "household_chemicals": {
+   "route": "facility",
+   "facility": "kitsap_north_hhw",
+   "why": "The county no longer has a hazardous waste facility. Jefferson residents may use Kitsap's facilities for free, up to 50 containers or 50 gallons without an appointment. Call 360-385-9160 about county collection events; none are posted for 2027 yet. Same rules apply at South Kitsap HHW in Bremerton (Thu-Sat).",
+   "sources": [
+    "wa_jeff_hhw",
+    "wa_kitsap_hhw"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "home",
+   "facility": null,
+   "why": "The county says empty aerosol cans are trash.",
+   "sources": [
+    "wa_jeff_az"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "facility",
+   "facility": "kitsap_north_hhw",
+   "why": "Cans that are not empty are hazardous waste. Kitsap's facility takes them. PaintCare does not take aerosols. Same rules apply at South Kitsap HHW in Bremerton (Thu-Sat).",
+   "sources": [
+    "wa_jeff_az",
+    "wa_kitsap_hhw",
+    "wa_ecy_paint"
+   ]
+  },
+  "aerosol_other": {
+   "route": "facility",
+   "facility": "kitsap_north_hhw",
+   "why": "Cans that are not empty are hazardous waste. Kitsap's facility takes them. Same rules apply at South Kitsap HHW in Bremerton (Thu-Sat).",
+   "sources": [
+    "wa_jeff_az",
+    "wa_kitsap_hhw"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "verify",
+   "facility": null,
+   "why": "Clean flattened cardboard and mixed paper go in the curbside recycling cart if you have service (Waste Connections, 360-385-6612; Port Townsend city service is mandatory). Without curbside, self-haul recycling to the Transfer Station for a fee (see the flyer). Keep items loose; shredded paper goes in a paper bag.",
+   "sources": [
+    "wa_jeff_flyer",
+    "wa_jeff_recycling"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "No 2027 hazardous waste event dates",
+   "detail": "The county's four 2026 collection events (Apr 11, May 9, Jun 6, Sep 12) are over, and no 2027 dates are posted. Sign up for notices on the county page. Meanwhile use the Kitsap County facilities.",
+   "source": "wa_jeff_hhw"
+  },
+  {
+   "topic": "No county hazardous waste facility",
+   "detail": "Jefferson County closed its moderate risk waste facility. Residents may use Kitsap County's two HHW sites free.",
+   "source": "wa_jeff_hhw"
+  },
+  {
+   "topic": "Electronics not taken at county sites",
+   "detail": "The Transfer Station no longer accepts E-Cycle electronics. Printers and keyboards are not E-Cycle items; Best Buy and Staples take some.",
+   "source": "wa_jeff_az"
+  },
+  {
+   "topic": "Recycling is now fee-based",
+   "detail": "Since April 1, 2026 the unstaffed recycling drop boxes (Kala Point, Port Hadlock, Port Ludlow) are closed. Recycling at the Transfer Station and Quilcene is combined with garbage fees ($20 for up to 220 lbs).",
+   "source": "wa_jeff_recycling"
+  },
+  {
+   "topic": "Facility replacement",
+   "detail": "The county is planning to move the Transfer Station. Check the county home page for alerts.",
+   "source": "wa_jeff_facilities"
+  },
+  {
+   "topic": "Hours conflict at Quilcene",
+   "detail": "The county's hazardous waste page lists Quilcene battery hours on Tue/Thu/Sat, but the facilities page says the Drop Box is open Thu/Fri/Sat. Only agreed days are used.",
+   "source": "wa_jeff_hhw"
+  },
+  {
+   "topic": "State battery program not started",
+   "detail": "Washington's battery stewardship collection sites start for portable batteries July 1, 2027. Until then use the county Environmental Centers.",
+   "source": "wa_ecy_battery"
+  },
+  {
+   "topic": "Kitsap closures",
+   "detail": "Kitsap HHW sites close Dec 24 through Jan 1, July 4 and Thanksgiving weekend. 2027 dates for July 4 and Thanksgiving are not listed as dates.",
+   "source": "wa_kitsap_hhw"
+  },
+  {
+   "topic": "Mercury lights",
+   "detail": "The county takes up to 10 fluorescent tubes or CFLs a day at the Environmental Centers; do not put them in glass recycling. LED, incandescent and halogen bulbs go in the trash. Ecology's LightRecycle program also lists sites at 1-800-RECYCLE.",
+   "source": "wa_jeff_az"
+  },
+  {
+   "topic": "Holiday dates for 2027",
+   "detail": "The county lists only 2026 holiday closures; Transfer Station and Quilcene are closed on Juneteenth, July 4, Veterans Day, Thanksgiving Thu/Fri and Christmas.",
+   "source": "wa_jeff_facilities"
+  }
+ ],
+ "contact": {
+  "name": "Jefferson County Public Works Solid Waste (state line: Washington Recycles 1-800-RECYCLE, 1-800-732-9253)",
+  "phone": "360-385-9160",
+  "url": "https://jeffersoncountysolidwaste.com/"
+ },
+ "directory": {
+  "title": "How to recycle | Washington Department of Ecology",
+  "url": "https://ecology.wa.gov/waste-toxics/reducing-recycling-waste/how-to-recycle",
+  "agency": "Washington Department of Ecology"
+ },
+ "unverified": "Not checked: Goodwill and Mallory Paint Store hours, Peninsula Auto Wrecking hours, E-Cycle and LightRecycle site lists, Port Townsend city curbside rules, whether state law bans covered electronics or mercury lights from the trash (the Ecology pages read did not say), 2027 holiday dates, Kitsap July 4 and Thanksgiving 2027 dates. The Ecology how-to-recycle page URL was taken from Ecology's own menu and not opened. A stale Indiana Jefferson County brochure in the dl folder was ignored. Kitsap's page does not say whether paint or fuel containers are returned; that note on the county page applies to Jefferson collection events only. Whether Port Townsend city residents may self-haul at the Transfer Station is not stated on county pages.",
+ "layer_only": true
+}

@@ -1,0 +1,128 @@
+{
+ "_about": "Which county sites to plan for each area, so residents aren't all sent to one site when a closer one takes the same item. Proposed by an auditor from the county's own text (data/<folder>/county.json) and challenged by a second reader on 2026-12-16. by_site keys are 'site|item'; '*' means every area; by_area puts that area's closest site first. Applied by scripts/build_county_rules.py.",
+ "by_site": {
+  "airport|electronics": {
+   "*": [
+    "airport",
+    "bethune",
+    "elgin",
+    "hwy97",
+    "lugoff",
+    "mtpisgah",
+    "northcentral",
+    "parklane",
+    "springdale",
+    "wateree",
+    "landfill"
+   ]
+  },
+  "airport|yard_waste": {
+   "*": [
+    "airport",
+    "bethune",
+    "elgin",
+    "hwy97",
+    "lugoff",
+    "mtpisgah",
+    "northcentral",
+    "parklane",
+    "springdale",
+    "wateree",
+    "landfill"
+   ]
+  },
+  "airport|battery_lead_acid": {
+   "*": [
+    "airport",
+    "bethune",
+    "elgin",
+    "hwy97",
+    "lugoff",
+    "mtpisgah",
+    "northcentral",
+    "parklane",
+    "springdale",
+    "wateree"
+   ]
+  },
+  "airport|motor_oil": {
+   "*": [
+    "airport",
+    "bethune",
+    "elgin",
+    "hwy97",
+    "lugoff",
+    "mtpisgah",
+    "northcentral",
+    "parklane",
+    "springdale",
+    "wateree"
+   ]
+  },
+  "airport|cardboard_paper": {
+   "*": [
+    "airport",
+    "bethune",
+    "elgin",
+    "hwy97",
+    "lugoff",
+    "mtpisgah",
+    "northcentral",
+    "parklane",
+    "springdale",
+    "wateree"
+   ]
+  }
+ },
+ "by_area": {
+  "Bethune area": {
+   "airport|electronics": "bethune",
+   "airport|yard_waste": "bethune",
+   "airport|battery_lead_acid": "bethune",
+   "airport|motor_oil": "bethune",
+   "airport|cardboard_paper": "bethune"
+  },
+  "Elgin area": {
+   "airport|electronics": "elgin",
+   "airport|yard_waste": "elgin",
+   "airport|battery_lead_acid": "elgin",
+   "airport|motor_oil": "elgin",
+   "airport|cardboard_paper": "elgin"
+  },
+  "Mount Pisgah area": {
+   "airport|electronics": "mtpisgah",
+   "airport|yard_waste": "mtpisgah",
+   "airport|battery_lead_acid": "mtpisgah",
+   "airport|motor_oil": "mtpisgah",
+   "airport|cardboard_paper": "mtpisgah"
+  },
+  "Westville area": {
+   "airport|electronics": "northcentral",
+   "airport|yard_waste": "northcentral",
+   "airport|battery_lead_acid": "northcentral",
+   "airport|motor_oil": "northcentral",
+   "airport|cardboard_paper": "northcentral"
+  },
+  "Boykin area": {
+   "airport|electronics": "springdale",
+   "airport|yard_waste": "springdale",
+   "airport|battery_lead_acid": "springdale",
+   "airport|motor_oil": "springdale",
+   "airport|cardboard_paper": "springdale"
+  },
+  "Camden area": {
+   "airport|electronics": "airport",
+   "airport|yard_waste": "airport",
+   "airport|battery_lead_acid": "airport",
+   "airport|motor_oil": "airport",
+   "airport|cardboard_paper": "airport"
+  },
+  "Camden Northeast area": {
+   "airport|electronics": "airport",
+   "airport|yard_waste": "airport",
+   "airport|battery_lead_acid": "airport",
+   "airport|motor_oil": "airport",
+   "airport|cardboard_paper": "airport"
+  }
+ }
+}

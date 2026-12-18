@@ -1,0 +1,274 @@
+{
+ "_about": "Harrisonburg city's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Harrisonburg city",
+ "state": "VA",
+ "sources": {
+  "va_hb_recycling": {
+   "title": "Recycling Center & Mobile Unit - City of Harrisonburg Public Works",
+   "url": "https://www.harrisonburgva.gov/recycling",
+   "date": "undated web page (current in Dec 2026)"
+  },
+  "va_hb_trash": {
+   "title": "Trash and Recycling (incl. Hazardous Waste Services, bulk and yard debris) - City of Harrisonburg",
+   "url": "https://www.harrisonburgva.gov/trash-recycling",
+   "date": "undated web page (lists 2026 dates)"
+  },
+  "va_hb_holidays": {
+   "title": "City Holidays - City of Harrisonburg",
+   "url": "https://www.harrisonburgva.gov/city-holidays",
+   "date": "undated web page (lists Dec 2026 to Dec 2027 closures)"
+  },
+  "va_deq": {
+   "title": "Virginia DEQ (site refused automated access, 403; not used for facts)",
+   "url": "https://www.deq.virginia.gov/",
+   "date": "blocked"
+  }
+ },
+ "facilities": {
+  "hb_recycling_center": {
+   "name": "Harrisonburg Recycling Convenience Center",
+   "address": "2055 Beery Road, Harrisonburg, VA 22801",
+   "where": "City recycling drop-off. Mobile recycling unit stops are listed on the city page.",
+   "phone": "540-434-5928",
+   "sources": [
+    "va_hb_recycling",
+    "va_hb_holidays"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:00",
+      "12:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Mon-Fri 8am-4pm, Sat 8am-noon. Closed on city holidays.",
+    "Mobile Recycling Unit (8am-noon, weather permitting; closes early if full) takes only the presorted recyclables, not bulk, yard debris or scrap metal: Mon Lucy Simms Center, 620 Simms Ave; Tue Westover Park, 305 S Dogwood Dr; Wed Park View Mennonite Church, 1600 College Ave; Thu W. Gay St. parking lot by Waterman Elementary; Sat Farmer's Market, 345 S Main St.",
+    "On Wed 2027-11-24 the center and mobile unit close at noon."
+   ],
+   "closures": [
+    "2026-12-24",
+    "2026-12-25",
+    "2027-01-01",
+    "2027-01-18",
+    "2027-02-15",
+    "2027-03-26",
+    "2027-05-31",
+    "2027-06-18",
+    "2027-07-05",
+    "2027-09-06",
+    "2027-10-11",
+    "2027-11-02",
+    "2027-11-11",
+    "2027-11-25",
+    "2027-11-26",
+    "2027-11-27",
+    "2027-12-23",
+    "2027-12-24"
+   ],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "Recycling services are available to Harrisonburg City residents."
+   ],
+   "prep": [
+    "Presort recyclables and put them in the marked bins; an attendant helps.",
+    "Put electronics in the metal recycling bin.",
+    "Leaves go in biodegradable bags.",
+    "Compost bins (food scraps, BPI-certified compostable items) are also at the center.",
+    "Christmas trees (no lights or decorations) may be dropped off during open hours."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "facility",
+   "facility": "hb_recycling_center",
+   "why": "The city says all electronics, such as TVs, radios and computers, are accepted at the Recycling Convenience Center during open hours. Put them in the metal recycling bin. The city page does not say whether Virginia law applies.",
+   "sources": [
+    "va_hb_recycling"
+   ]
+  },
+  "plastic_bags": {
+   "route": "facility",
+   "facility": "hb_recycling_center",
+   "why": "The Recycling Convenience Center has a marked bin for plastic bags. Presort them and drop them off during open hours.",
+   "sources": [
+    "va_hb_recycling"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "The city pages do not list clothing or textiles. Call Public Works at 540-434-5928 to ask.",
+   "sources": [
+    "va_hb_recycling",
+    "va_hb_trash"
+   ]
+  },
+  "yard_waste": {
+   "route": "facility",
+   "facility": "hb_recycling_center",
+   "why": "The center takes leaves in biodegradable bags, brush and shrub trimmings, and bagged grass clippings during open hours. Or reserve a pickup on your regular trash day through the city's ReCollect page, by noon the business day before (up to 10 yard debris items; bundles 4 feet or less).",
+   "sources": [
+    "va_hb_recycling",
+    "va_hb_trash"
+   ]
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "Oil-based paint is taken only at the twice-yearly Household Hazardous Waste Day, not at the recycling center. The city's hazardous waste day is held twice a year at the Rockingham County Landfill (813 Greendale Road) for Harrisonburg and Rockingham residents. The only 2026 date listed was Oct 10, 2026, and no 2027 date is posted. Call 540-434-5928 or 540-564-3008.",
+   "sources": [
+    "va_hb_trash"
+   ]
+  },
+  "paint_latex": {
+   "route": "home",
+   "facility": null,
+   "why": "The city says latex paint must be completely dried out and can then go out with bulk collection (reserve it through ReCollect). It is not accepted at hazardous waste day.",
+   "sources": [
+    "va_hb_trash"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "facility",
+   "facility": "hb_recycling_center",
+   "why": "The Recycling Convenience Center takes household batteries (AA, AAA, 9V, etc.) in a marked bin.",
+   "sources": [
+    "va_hb_recycling"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "verify",
+   "facility": null,
+   "why": "The city lists NiMH, Li-ion and NiCd batteries only for hazardous waste day. The city's hazardous waste day is held twice a year at the Rockingham County Landfill (813 Greendale Road) for Harrisonburg and Rockingham residents. The only 2026 date listed was Oct 10, 2026, and no 2027 date is posted. Call 540-434-5928 or 540-564-3008.",
+   "sources": [
+    "va_hb_trash"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "verify",
+   "facility": null,
+   "why": "The city lists lead acid batteries only for hazardous waste day. The city's hazardous waste day is held twice a year at the Rockingham County Landfill (813 Greendale Road) for Harrisonburg and Rockingham residents. The only 2026 date listed was Oct 10, 2026, and no 2027 date is posted. Call 540-434-5928 or 540-564-3008.",
+   "sources": [
+    "va_hb_trash"
+   ]
+  },
+  "motor_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "The city lists motor oil only for hazardous waste day. The city's hazardous waste day is held twice a year at the Rockingham County Landfill (813 Greendale Road) for Harrisonburg and Rockingham residents. The only 2026 date listed was Oct 10, 2026, and no 2027 date is posted. Call 540-434-5928 or 540-564-3008.",
+   "sources": [
+    "va_hb_trash"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "Cleaners, solvents, pesticides, herbicides and antifreeze are taken only at hazardous waste day (5 units per household, containers 5 gallons or smaller, original labeled containers). The city's hazardous waste day is held twice a year at the Rockingham County Landfill (813 Greendale Road) for Harrisonburg and Rockingham residents. The only 2026 date listed was Oct 10, 2026, and no 2027 date is posted. Call 540-434-5928 or 540-564-3008.",
+   "sources": [
+    "va_hb_trash"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "The city pages do not say anything about aerosol cans. Call Public Works at 540-434-5928.",
+   "sources": [
+    "va_hb_recycling",
+    "va_hb_trash"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "Spray paint is not listed by name. The city only lists oil-based paint and solvents for hazardous waste day. Call 540-434-5928 first.",
+   "sources": [
+    "va_hb_trash"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "The city pages do not list aerosol products. Call Public Works at 540-434-5928 before bringing them.",
+   "sources": [
+    "va_hb_recycling",
+    "va_hb_trash"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "facility",
+   "facility": "hb_recycling_center",
+   "why": "Cardboard, office paper, newspaper, magazines and junk mail go in marked bins at the Recycling Convenience Center. The mobile unit also takes them. Residents with city trash service can reserve a free curbside cardboard pickup on a Friday, by Thursday noon.",
+   "sources": [
+    "va_hb_recycling"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "No 2027 hazardous waste day posted",
+   "detail": "City page lists only Oct 10, 2026 (8am-noon, Rockingham County Landfill, 813 Greendale Road). Next date unknown.",
+   "source": "va_hb_trash"
+  },
+  {
+   "topic": "State agency pages blocked",
+   "detail": "Virginia DEQ refused automated access (403), so state law on electronics, bulbs and batteries was not checked.",
+   "source": "va_deq"
+  },
+  {
+   "topic": "Holiday closures",
+   "detail": "Center and mobile unit close on city holidays, including Dec 24-25, 2026 and Jan 1, 2027.",
+   "source": "va_hb_holidays"
+  },
+  {
+   "topic": "Mercury bulbs and fluorescent lights",
+   "detail": "Fluorescent lights are listed for hazardous waste day only.",
+   "source": "va_hb_trash"
+  }
+ ],
+ "contact": {
+  "name": "Harrisonburg Public Works",
+  "phone": "540-434-5928",
+  "url": "https://www.harrisonburgva.gov/trash-recycling"
+ },
+ "directory": {
+  "title": "Trash and Recycling - City of Harrisonburg",
+  "url": "https://www.harrisonburgva.gov/trash-recycling",
+  "agency": "City of Harrisonburg Public Works"
+ },
+ "unverified": "Virginia DEQ and statewide programs (e-waste, paint, mercury) not checked because DEQ returned 403. Textiles and aerosols not covered on city pages. Rockingham County Landfill has no regular hours verified for city residents. Mobile unit hours are 8am-noon only; its stops were not checked against any other source. Rockingham County HHW page found no 2027 date.",
+ "layer_only": true
+}

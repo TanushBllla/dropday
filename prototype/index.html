@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OneTrip: drop-off trip planner for New Jersey households (prototype)</title>
+<meta name="description" content="Prototype page for OneTrip, a drop-off trip planner for New Jersey households. Same pile of stuff, two NJ towns, two different plans.">
+<script>
+  // Hide-then-reveal only happens when JS runs and motion is allowed.
+  (function (d) {
+    d.documentElement.classList.add('js');
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) d.documentElement.classList.add('m-enter');
+  })(document);
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..800&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 16 16%22%3E%3Crect width=%2216%22 height=%2216%22 rx=%223%22 fill=%22%231A5F38%22/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-badge" viewBox="0 0 24 24"><path d="M12 2.5l2.4 1.8 3-.1.9 2.9 2.4 1.8-.9 2.9.9 2.9-2.4 1.8-.9 2.9-3-.1L12 21.5l-2.4-1.8-3 .1-.9-2.9-2.4-1.8.9-2.9-.9-2.9 2.4-1.8.9-2.9 3 .1z" fill="currentColor" opacity=".28"/><path d="M8 12.2l2.7 2.7L16.2 9.4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 3.5L2.5 20h19z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M12 10v4.5M12 17.2v.3" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+  <symbol id="i-minus" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 12h8" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-6.5-6.1-6.5-11a6.5 6.5 0 0113 0c0 4.9-6.5 11-6.5 11z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="10" r="2.3" fill="currentColor"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-chev" viewBox="0 0 26 26"><path d="M10 8l-5 5 5 5M16 8l5 5-5 5" fill="none" stroke="#14181F" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+
+<a class="skip" href="#demo">Skip to the example trip</a>
+
+<header class="nav">
+  <nav class="wrap" aria-label="OneTrip prototype">
+    <a class="brand" href="#top"><span class="mark" aria-hidden="true"></span>OneTrip</a>
+    <div class="nav-links">
+      <a class="tlink" href="#demo">Example trip</a>
+      <a class="tlink" href="#split">Two towns</a>
+      <a class="tlink" href="#sources">Sources</a>
+    </div>
+    <a class="btn btn-primary" href="#demo">Plan the example trip</a>
+  </nav>
+</header>
+
+<main>
+  <!-- 1 HERO -->
+  <section class="hero" id="top" data-enter>
+    <div class="wrap grid">
+      <div class="hero-text">
+        <p class="eyebrow" data-e>OneTrip · drop-off trip planner for New Jersey households</p>
+        <h1 id="h1">Same pile of stuff.<br> <em>Two NJ towns.</em> Two different plans.</h1>
+        <p class="lede" data-e>List what's piling up, confirm what each thing is, and get one trip: the stops, the hours and what to bring, each linked to the official page it came from.</p>
+        <p class="fact" data-e><span class="stamp stamp-ok"><svg><use href="#i-badge"/></svg>Verified</span><span><span class="tnum" data-bind="verified_towns">93</span> towns with verified rules</span></p>
+        <div class="ctas" data-e>
+          <a class="btn btn-primary" href="#demo">Plan the example trip<svg class="arr" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn-secondary" href="#split">Compare two towns</a>
+        </div>
+      </div>
+    </div>
+    <figure class="hero-art" id="hero-art" style="margin:0">
+      <figcaption class="sr-only">Illustration: scattered items converging into one route with 2 stops</figcaption>
+      <canvas id="hero-canvas" aria-hidden="true"></canvas>
+      <details class="art-ctl" id="art-ctl" hidden>
+        <summary>Art · seed <span class="tnum" id="art-seed-label">1219</span></summary>
+        <div class="art-panel">
+          <label for="art-seed">Seed</label>
+          <input id="art-seed" type="number" value="1219" min="1" max="999999">
+          <div class="row"><button type="button" data-art="prev">Prev</button><button type="button" data-art="next">Next</button><button type="button" data-art="rand">Random</button></div>
+          <label for="art-density">Density <span class="tnum" id="art-density-v">1.0</span></label>
+          <input id="art-density" type="range" min="0.4" max="1.6" step="0.1" value="1">
+          <label for="art-speed">Speed <span class="tnum" id="art-speed-v">1.0</span></label>
+          <input id="art-speed" type="range" min="0.3" max="2" step="0.1" value="1">
+          <label for="art-town">Town rules</label>
+          <select id="art-town"><option value="0">Chesterfield Township</option><option value="1">Old Bridge Township</option></select>
+          <div class="row"><button type="button" data-art="reset">Reset</button><button type="button" class="go" data-art="png">Download PNG</button></div>
+        </div>
+      </details>
+    </figure>
+  </section>
+
+  <!-- 2 DEMO -->
+  <section id="demo" aria-labelledby="demo-h">
+    <div class="wrap grid">
+      <div class="col-text">
+        <span class="sect">§01 Example trip</span>
+        <h2 id="demo-h">Three things, one pile.</h2>
+        <p class="lede">A dead Chromebook, the plastic bags from groceries and half a can of paint. OneTrip suggests what each is; you confirm it.</p>
+        <ol class="how" aria-label="How OneTrip works" id="how">
+          <li data-step="1"><span class="num">01</span>List or snap your junk</li>
+          <li data-step="2"><span class="num">02</span>Confirm what each item is</li>
+          <li data-step="3"><span class="num">03</span>Pick your town and day</li>
+          <li data-step="4"><span class="num">04</span>Get stops, hours, what to bring</li>
+        </ol>
+        <p class="demo-note">In this prototype the item types are the app's confirmed example and the photo model is not running. The plans are the app's real output for both towns.</p>
+      </div>
+      <div class="col-vis">
+        <div class="frame" id="demo-frame">
+          <div class="frame-step">
+            <h3><span class="num">01</span>Your pile, as typed</h3>
+            <ul class="pile" id="pile">
+              <li>a dead Chromebook</li><li>the plastic bags my groceries came in</li><li>half a can of paint</li>
+            </ul>
+          </div>
+          <div class="frame-step">
+            <div class="step-h"><h3><span class="num">02</span>Confirm each item</h3><button type="button" class="tlink linkbtn" id="confirm-all">Confirm all three</button></div>
+            <div class="items" id="items">
+              <div class="item"><p><b>a dead Chromebook</b><br><span class="sugg">Suggested: <b>Laptop or Chromebook</b></span></p><button type="button" aria-pressed="false">Confirm item<span class="sr-only">: a dead Chromebook as Laptop or Chromebook</span></button></div>
+              <div class="item"><p><b>the plastic bags my groceries came in</b><br><span class="sugg">Suggested: <b>Plastic bags</b></span></p><button type="button" aria-pressed="false">Confirm item<span class="sr-only">: the plastic bags my groceries came in as Plastic bags</span></button></div>
+              <div class="item"><p><b>half a can of paint</b><br><span class="sugg">Suggested: <b>Paint (oil-based)</b></span></p><button type="button" aria-pressed="false">Confirm item<span class="sr-only">: half a can of paint as Paint (oil-based)</span></button></div>
+            </div>
+          </div>
+          <div class="frame-step">
+            <h3><span class="num">03</span>Town and day</h3>
+            <div class="toggle" id="town-toggle" role="group" aria-label="Town">
+              <button type="button" aria-pressed="true" data-town="0">Chesterfield Township</button>
+              <button type="button" aria-pressed="false" data-town="1">Old Bridge Township</button>
+            </div>
+            <div class="plan-row">
+              <button type="button" class="btn btn-primary" id="plan-btn"><span>Plan <span data-bind="dayShort">Sat, Dec 19</span></span><svg class="arr" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+              <p class="status" id="demo-status" role="status" aria-live="polite"></p>
+            </div>
+          </div>
+          <div class="frame-step">
+            <h3><span class="num">04</span>Your trip</h3>
+            <p class="out-hint" id="out-hint" hidden>Confirm the three items, pick a town, then plan.</p>
+            <div class="out" id="demo-out" aria-live="polite">
+              <!-- No-JS copy: the Chesterfield plan -->
+              <div class="sign"><p class="where">Chesterfield Township · Sat, Dec 19, 2026</p><h4>Your trip for Sat, Dec 19: 2 stops</h4></div>
+              <ol class="stops" style="margin-top:20px">
+                <li class="stop"><span class="stop-mark">01</span><div><h4>Burlington County Household Hazardous Waste Facility</h4><span class="visit-time">Sat, Dec 19: 7:00 AM–12:00 PM</span><p class="bring-h">Bring: half a can of paint</p></div></li>
+                <li class="stop"><span class="stop-mark">02</span><div><h4>Chesterfield Township Recycling Drop-off Site</h4><span class="visit-time">Sat, Dec 19: 8:00 AM–3:00 PM</span><p class="bring-h">Bring: a dead Chromebook, the plastic bags my groceries came in</p></div></li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3 SPLIT: the three.js moment -->
+  <section id="split" aria-labelledby="hook">
+    <div class="split-sticky">
+      <div class="wrap">
+        <span class="sect">§02 Two towns</span>
+        <h2 class="hook" id="hook" data-reveal>One Saturday. <em>Same three things.</em> Watch the pile split.</h2>
+        <div class="split-grid">
+          <article class="lane" id="lane-0" aria-label="Chesterfield Township plan summary">
+            <p class="lane-town">Chesterfield Township<small>Burlington County</small></p>
+            <p class="lane-big">2 stops</p>
+            <p class="lane-sum">3 of 3 placed</p>
+            <ul>
+              <li class="l-ok"><svg aria-hidden="true"><use href="#i-check"/></svg><span><b>01 Burlington County Household Hazardous Waste Facility</b><span class="visit-time">7:00 AM–12:00 PM</span>half a can of paint</span></li>
+              <li class="l-ok"><svg aria-hidden="true"><use href="#i-check"/></svg><span><b>02 Chesterfield Township Recycling Drop-off Site</b><span class="visit-time">8:00 AM–3:00 PM</span>a dead Chromebook, the plastic bags my groceries came in</span></li>
+            </ul>
+          </article>
+          <div class="stage brk" id="stage">
+            <svg class="still" viewBox="0 0 600 450" aria-hidden="true">
+              <g fill="none" stroke-width="2.5" stroke-linecap="round">
+                <path d="M300 250 C 240 230 180 190 130 150" stroke="#1A5F38"/>
+                <path d="M300 250 C 240 270 180 300 130 320" stroke="#1A5F38"/>
+                <path d="M300 250 C 360 230 420 190 470 140" stroke="#1A5F38"/>
+                <path d="M300 250 C 360 250 420 245 470 250" stroke="#B8461F" stroke-dasharray="7 6"/>
+                <path d="M300 250 C 360 280 420 330 470 360" stroke="#7A8290" stroke-dasharray="2 6"/>
+              </g>
+              <rect x="276" y="226" width="48" height="48" rx="8" fill="#DCD6C8"/>
+              <g font-family="Archivo, sans-serif" font-weight="800" font-size="15" fill="#fff" text-anchor="middle">
+                <rect x="104" y="124" width="52" height="52" rx="8" fill="#1A5F38"/><text x="130" y="156">01</text>
+                <rect x="104" y="294" width="52" height="52" rx="8" fill="#1A5F38"/><text x="130" y="326">02</text>
+                <rect x="444" y="114" width="52" height="52" rx="8" fill="#1A5F38"/><text x="470" y="146">01</text>
+              </g>
+              <circle cx="470" cy="250" r="24" fill="#FCE4DE" stroke="#B8461F" stroke-width="3"/>
+              <path d="M470 238v14M470 258v1" stroke="#8A2E0C" stroke-width="3" stroke-linecap="round"/>
+              <circle cx="470" cy="360" r="24" fill="#ECE9E2" stroke="#7A8290" stroke-width="2.5" stroke-dasharray="5 4"/>
+              <path d="M460 360h20" stroke="#3D424B" stroke-width="3" stroke-linecap="round"/>
+            </svg>
+            <canvas id="scene" aria-hidden="true"></canvas>
+            <div class="stage-tags" id="stage-tags" aria-hidden="true"></div>
+          </div>
+          <article class="lane" id="lane-1" aria-label="Old Bridge Township plan summary">
+            <p class="lane-town">Old Bridge Township<small>Middlesex County</small></p>
+            <p class="lane-big">1 stop</p>
+            <p class="lane-sum">1 placed, 1 check first, 1 not this day</p>
+            <ul>
+              <li class="l-ok"><svg aria-hidden="true"><use href="#i-check"/></svg><span><b>01 Old Bridge Township Recycling Center</b><span class="visit-time">8:00 AM–12:00 PM</span>a dead Chromebook</span></li>
+              <li class="l-ask"><svg aria-hidden="true"><use href="#i-alert"/></svg><span>the plastic bags my groceries came in<br><span class="stamp stamp-ask">Check first</span></span></li>
+              <li class="l-off"><svg aria-hidden="true"><use href="#i-minus"/></svg><span>half a can of paint<br><span class="stamp stamp-off">Not this day</span></span></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 BOTH PLANS IN FULL -->
+  <section id="plans" class="plans" aria-labelledby="pl-h">
+    <div class="wrap">
+      <span class="sect">§03 Both plans</span>
+      <h2 id="pl-h">Both plans in full.</h2>
+      <p class="never">OneTrip never guesses a destination or an opening time.</p>
+      <div class="plans-grid">
+        <div class="list-card" id="plan-0">
+          <h3 class="plan-town">Chesterfield Township<small>Your trip for Sat, Dec 19: 2 stops</small></h3>
+          <ol class="stops">
+            <li class="stop"><span class="stop-mark">01</span><div><h4>Burlington County Household Hazardous Waste Facility</h4><span class="visit-time">Sat, Dec 19: 7:00 AM–12:00 PM</span><p class="bring-h">Bring: <span style="font-weight:400">half a can of paint</span></p><a class="dir" href="https://www.google.com/maps/dir/?api=1&amp;destination=22000+Burlington-Columbus+Rd%2C+Florence%2C+NJ+08518" rel="noopener" target="_blank">Get directions</a></div></li>
+            <li class="stop"><span class="stop-mark">02</span><div><h4>Chesterfield Township Recycling Drop-off Site</h4><span class="visit-time">Sat, Dec 19: 8:00 AM–3:00 PM</span><p class="bring-h">Bring: <span style="font-weight:400">a dead Chromebook, the plastic bags my groceries came in</span></p><a class="dir" href="https://www.google.com/maps/dir/?api=1&amp;destination=300+Bordentown-Chesterfield+Rd%2C+Chesterfield%2C+NJ+08515" rel="noopener" target="_blank">Get directions</a></div></li>
+          </ol>
+          <details class="fold"><summary>Official sources</summary><ul><li><a href="https://www.burlingtoncountynj.gov/346/Hazardous-Waste" target="_blank" rel="noopener">burlingtoncountynj.gov</a></li><li><a href="https://www.burlingtoncountynj.gov/DocumentCenter/View/6825" target="_blank" rel="noopener">burlingtoncountynj.gov</a></li><li><a href="https://www.burlingtoncountynj.gov/DocumentCenter/View/6913/Chesterfield_2026-27?bidId=" target="_blank" rel="noopener">burlingtoncountynj.gov</a></li></ul></details>
+        </div>
+        <div class="list-card" id="plan-1">
+          <h3 class="plan-town">Old Bridge Township<small>Your trip for Sat, Dec 19: 1 stop</small></h3>
+          <ol class="stops">
+            <li class="stop"><span class="stop-mark">01</span><div><h4>Old Bridge Township Recycling Center</h4><span class="visit-time">Sat, Dec 19: 8:00 AM–12:00 PM</span><p class="bring-h">Bring: <span style="font-weight:400">a dead Chromebook</span></p><a class="dir" href="https://www.google.com/maps/dir/?api=1&amp;destination=1+Old+Bridge+Plaza%2C+Old+Bridge%2C+NJ+08857" rel="noopener" target="_blank">Get directions</a></div></li>
+          </ol>
+          <div class="check-cards">
+            <div class="ask"><span class="stamp stamp-ask">Check first</span><h4>the plastic bags my groceries came in</h4><p>Old Bridge's recycling center lists reusable cloth bags, not plastic bags, and Middlesex says plastic bags and film don't belong in recycling bins. OneTrip has no verified drop-off for plastic bags in Old Bridge.</p></div>
+            <div class="ask off"><span class="stamp stamp-off">Not this day</span><h4>half a can of paint</h4><p>Old Bridge Township Recycling Center accepts paint only on its 2nd-Saturday paint days. No confirmed date found in the next two months.</p></div>
+          </div>
+          <details class="fold"><summary>Official sources</summary><ul><li><a href="https://www.middlesexcountynj.gov/home/showpublisheddocument/9707/639063985251330000" target="_blank" rel="noopener">middlesexcountynj.gov</a></li><li><a href="https://www.middlesexcountynj.gov/recycle" target="_blank" rel="noopener">middlesexcountynj.gov</a></li><li><a href="https://www.oldbridge.com/page/recycling-center" target="_blank" rel="noopener">oldbridge.com</a></li></ul></details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6 TOWNS (the one ink band) -->
+  <section id="towns" class="band" aria-labelledby="tw-h">
+    <div class="wrap grid">
+      <div class="col-text">
+        <span class="sect">§04 Coverage</span>
+        <h2 id="tw-h"><span data-bind="verified_towns">93</span> towns with verified rules.</h2>
+        <p class="big93" aria-hidden="true" data-bind="verified_towns">93</p>
+        <p class="big93-l">verified towns</p>
+        <ul class="areas" id="areas" aria-label="Verified areas">
+          <li><span>Burlington County</span><small>35 towns</small></li>
+          <li><span>Ocean County</span><small>all 33 towns</small></li>
+          <li><span>Sussex County</span><small>all 24 towns</small></li>
+          <li><span>Old Bridge Township</span><small>Middlesex County</small></li>
+        </ul>
+      </div>
+      <div class="col-vis count-art">
+        <canvas id="count-canvas" aria-hidden="true"></canvas>
+        <p class="sr-only">Illustration: one square per verified town, gathered into four groups.</p>
+        <div class="count-legend" id="count-legend" aria-hidden="true"></div>
+        <p class="count-key" aria-hidden="true">One square is one verified town.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7 BEFORE / AFTER -->
+  <section id="before-after" aria-labelledby="ba-h">
+    <div class="wrap grid">
+      <div class="col-text" style="grid-column: 1 / span 4">
+        <span class="sect">§05 One Saturday</span>
+        <h2 id="ba-h">From an overflowing bin to one Saturday trip.</h2>
+      </div>
+      <div style="grid-column: 5 / -1" class="ba-col">
+        <figure class="ba brk" id="ba">
+          <div class="ba-in">
+            <img src="before.jpg" alt="Before: an overflowing trash bin at the curb, a laptop and plastic bags stuffed in it, and a paint can spilled on the street." width="1280" height="720" loading="lazy">
+            <img class="after" src="after.jpg" alt="After: the bin closed, a laptop and plastic bags sorted into a large box and the paint can in a small box." width="1280" height="720" loading="lazy">
+          </div>
+          <span class="stamp tagb l">Before</span><span class="stamp stamp-ok tagb r">After</span>
+          <span class="divider"></span>
+          <label class="sr-only" for="ba-range">Compare before and after</label>
+          <input id="ba-range" type="range" min="0" max="100" value="35">
+          <span class="handle" aria-hidden="true"><svg><use href="#i-chev"/></svg></span>
+        </figure>
+        <ol class="ba-cap" id="ba-cap" aria-label="Where each box goes in Chesterfield Township">
+          <li><b>Large box</b> → 02 Chesterfield Township Recycling Drop-off Site<span>a dead Chromebook, the plastic bags my groceries came in</span></li>
+          <li><b>Small box</b> → 01 Burlington County Household Hazardous Waste Facility<span>half a can of paint</span></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- 8 CLOSING -->
+<img class="town-pic" src="town.jpg" alt="" width="1536" height="864" loading="lazy">
+<footer class="closing" id="sources">
+  <div class="wrap">
+    <h2>Check before you go.</h2>
+    <p class="note" id="note">Exported from OneTrip's own rules engine (app.make_plan) on 2026-12-14 for Sat, Dec 19, 2026. Rules and hours can change; check official sources.</p>
+    <div class="ctas"><a class="btn btn-primary" href="#demo">Plan the example trip<svg class="arr" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+    <div class="src-cols" id="src-cols"><div><h3>Official sources: Chesterfield Township</h3><ul><li><a href="https://www.burlingtoncountynj.gov/346/Hazardous-Waste" target="_blank" rel="noopener">burlingtoncountynj.gov</a></li><li><a href="https://www.burlingtoncountynj.gov/DocumentCenter/View/6825" target="_blank" rel="noopener">burlingtoncountynj.gov</a></li><li><a href="https://www.burlingtoncountynj.gov/DocumentCenter/View/6913/Chesterfield_2026-27?bidId=" target="_blank" rel="noopener">burlingtoncountynj.gov</a></li></ul></div><div><h3>Official sources: Old Bridge Township</h3><ul><li><a href="https://www.middlesexcountynj.gov/home/showpublisheddocument/9707/639063985251330000" target="_blank" rel="noopener">middlesexcountynj.gov</a></li><li><a href="https://www.middlesexcountynj.gov/recycle" target="_blank" rel="noopener">middlesexcountynj.gov</a></li><li><a href="https://www.oldbridge.com/page/recycling-center" target="_blank" rel="noopener">oldbridge.com</a></li></ul></div></div>
+    <div class="credit">
+      <p>This page is a prototype. The real OneTrip app runs locally in Gradio.</p>
+      <p>The pictures on this page are illustrations made with AI, not real places. Built for Arbiter Hacks V1 with Python, scikit-learn and Gradio.</p>
+    </div>
+  </div>
+</footer>
+
+<script type="application/json" id="data">{"pile": ["a dead Chromebook", "the plastic bags my groceries came in", "half a can of paint"], "confirmed": ["Laptop or Chromebook", "Plastic bags", "Paint (oil-based)"], "day": "Sat, Dec 19, 2026", "towns": [{"town": "Chesterfield Township", "county": "Burlington County", "headline": "Your trip for Sat, Dec 19: 2 stops", "stops": [{"name": "Burlington County Household Hazardous Waste Facility", "time": "Sat, Dec 19: 7:00 AM–12:00 PM", "bring": ["half a can of paint"]}, {"name": "Chesterfield Township Recycling Drop-off Site", "time": "Sat, Dec 19: 8:00 AM–3:00 PM", "bring": ["a dead Chromebook", "the plastic bags my groceries came in"]}], "check_first": [], "sources": ["https://www.burlingtoncountynj.gov/346/Hazardous-Waste", "https://www.burlingtoncountynj.gov/DocumentCenter/View/6825", "https://www.burlingtoncountynj.gov/DocumentCenter/View/6913/Chesterfield_2026-27?bidId=", "https://www.google.com/maps/dir/?api=1&destination=22000+Burlington-Columbus+Rd%2C+Florence%2C+NJ+08518", "https://www.google.com/maps/dir/?api=1&destination=300+Bordentown-Chesterfield+Rd%2C+Chesterfield%2C+NJ+08515"], "not_today": []}, {"town": "Old Bridge Township", "county": "Middlesex County", "headline": "Your trip for Sat, Dec 19: 1 stop", "stops": [{"name": "Old Bridge Township Recycling Center", "time": "Sat, Dec 19: 8:00 AM–12:00 PM", "bring": ["a dead Chromebook"]}], "check_first": [{"item": "the plastic bags my groceries came in", "why": "Old Bridge's recycling center lists reusable cloth bags, not plastic bags, and Middlesex says plastic bags and film don't belong in recycling bins. OneTrip has no verified drop-off for plastic bags in Old Bridge."}], "sources": ["https://www.google.com/maps/dir/?api=1&destination=1+Old+Bridge+Plaza%2C+Old+Bridge%2C+NJ+08857", "https://www.middlesexcountynj.gov/home/showpublisheddocument/9707/639063985251330000", "https://www.middlesexcountynj.gov/recycle", "https://www.oldbridge.com/page/recycling-center"], "not_today": [{"item": "half a can of paint", "why": "Old Bridge Township Recycling Center accepts paint only on its 2nd-Saturday paint days. No confirmed date found in the next two months."}]}], "verified_towns": 93, "areas": [{"name": "Burlington County", "detail": "35 towns"}, {"name": "Ocean County", "detail": "all 33 towns"}, {"name": "Sussex County", "detail": "all 24 towns"}, {"name": "Old Bridge Township", "detail": "Middlesex County"}], "note": "Exported from OneTrip's own rules engine (app.make_plan) on 2026-12-14 for Sat, Dec 19, 2026. Rules and hours can change; check official sources."}</script>
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="hero-art.js"></script>
+<script src="count-art.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

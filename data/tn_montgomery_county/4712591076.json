@@ -1,0 +1,587 @@
+{
+  "region": "District 6 area, Montgomery County, TN",
+  "town": {
+    "name": "District 6 area",
+    "county": "Montgomery County, TN",
+    "geoid": "4712591076",
+    "area": true
+  },
+  "fallback_contact": "Check https://montgomerytn.gov/bi-county, call Bi-County Solid Waste Management (local); TDEC household hazardous waste contact: Kelsey Davis 615-532-0079 at 931-648-5751.",
+  "sources": {
+    "tn_bicounty_home": {
+      "title": "Bi-County Solid Waste Management: Welcome (holiday schedule, fees, transfer station notice)",
+      "url": "https://montgomerytn.gov/bi-county",
+      "last_checked": "2026-12-15"
+    },
+    "tn_bicounty_locations": {
+      "title": "Bi-County: Convenience/Recycling Center Locations and Hours",
+      "url": "https://montgomerytn.gov/bi-county/locations",
+      "last_checked": "2026-12-15"
+    },
+    "tn_bicounty_faq": {
+      "title": "Bi-County: Accepted Items FAQs",
+      "url": "https://montgomerytn.gov/bi-county/faq",
+      "last_checked": "2026-12-15"
+    },
+    "tn_bicounty_recycle": {
+      "title": "Bi-County: Recyclable Items",
+      "url": "https://montgomerytn.gov/bi-county/recycle",
+      "last_checked": "2026-12-15"
+    },
+    "tn_bicounty_services": {
+      "title": "Bi-County: Operations and Services",
+      "url": "https://montgomerytn.gov/bi-county/services",
+      "last_checked": "2026-12-15"
+    },
+    "tn_bicounty_hhw": {
+      "title": "Bi-County: Hazardous Waste Collection Events",
+      "url": "https://montgomerytn.gov/bi-county/hazardous-waste-collection-events",
+      "last_checked": "2026-12-15"
+    },
+    "tn_bicounty_userfee": {
+      "title": "Bi-County: User Fee FAQ",
+      "url": "https://montgomerytn.gov/bi-county/user-fee-faq",
+      "last_checked": "2026-12-15"
+    },
+    "tn_tdec_hhw": {
+      "title": "TDEC Household Hazardous Waste Program",
+      "url": "https://www.tn.gov/environment/program-areas/solid-waste/materials-management/hhw-program.html",
+      "last_checked": "2026-12-15"
+    },
+    "tn_tdec_2026_events": {
+      "title": "TDEC 2026 Household Hazardous Waste Mobile Collection Schedule (PDF)",
+      "url": "https://www.tn.gov/content/dam/tn/environment/solid-waste/documents/materials-management/remediated/mm-hhw-collections/2026-hhw-events.pdf",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "Transfer station closed",
+      "detail": "The Transfer Station pit at 1230 Highway Drive, Clarksville is closed until further notice (mechanical issues) as of 2026-12-11. The Highway Drive Convenience Center is normally closed Thursdays.",
+      "source": "tn_bicounty_home"
+    },
+    {
+      "topic": "Holiday closures",
+      "detail": "All Bi-County operations closed Dec 24 and 25, 2026 and Jan 1, 2027. Landfills open regular hours Dec 31. Whether convenience centers are open Dec 31 is not stated.",
+      "source": "tn_bicounty_home"
+    },
+    {
+      "topic": "No hazardous waste event dates",
+      "detail": "No 2027 household hazardous waste event date is posted on the Bi-County page. The TDEC 2026 schedule PDF shows one Montgomery County event, 2026-09-26 at Veterans Plaza in Clarksville, which has passed. TDEC says the spring schedule is posted by February.",
+      "source": "tn_tdec_2026_events"
+    },
+    {
+      "topic": "User fee",
+      "detail": "Households are billed $15 per quarter ($5 a month) by Bi-County. Loads over 500 lb and mattresses/freon appliances ($10 each, main landfill only) cost extra.",
+      "source": "tn_bicounty_userfee"
+    },
+    {
+      "topic": "Landfill-only items",
+      "detail": "E-waste, latex paint, cooking oil, antifreeze, rechargeable batteries and freon appliances go to the main landfill at 3212 Dover Road when the scales are open, not to convenience centers.",
+      "source": "tn_bicounty_recycle"
+    },
+    {
+      "topic": "Recycling limits",
+      "detail": "Plastics: only bottles with a neck marked #1 or #2. No plastic bags, tubs, glass mirrors/window glass. Glass food and beverage containers accepted.",
+      "source": "tn_bicounty_recycle"
+    },
+    {
+      "topic": "State law pages not read",
+      "detail": "State electronics, paint, mercury and battery law pages were not checked. The TDEC HHW page says electronics and paint are no longer taken at mobile events (contact the local solid waste department) and alkaline batteries may go in the trash. TDEC's 2010 paint guidance is too old to rely on.",
+      "source": "tn_tdec_hhw"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Montgomery County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "tn_bicounty_home"
+    }
+  ],
+  "facilities": {
+    "main_landfill": {
+      "name": "Bi-County Main Landfill (scale house)",
+      "address": "3212 Dover Road, Woodlawn, TN 37191",
+      "where": "Main landfill off Dover Road (Hwy 79). Takes items the convenience centers do not.",
+      "regular_hours": {
+        "Mon": [
+          [
+            "05:30",
+            "16:00"
+          ]
+        ],
+        "Tue": [
+          [
+            "05:30",
+            "16:00"
+          ]
+        ],
+        "Wed": [
+          [
+            "05:30",
+            "16:00"
+          ]
+        ],
+        "Thu": [
+          [
+            "05:30",
+            "16:00"
+          ]
+        ],
+        "Fri": [
+          [
+            "05:30",
+            "16:00"
+          ]
+        ],
+        "Sat": [
+          [
+            "07:00",
+            "16:00"
+          ]
+        ]
+      },
+      "phone": "931-648-5751",
+      "sources": [
+        "tn_bicounty_locations",
+        "tn_bicounty_recycle",
+        "tn_bicounty_services",
+        "tn_bicounty_hhw",
+        "tn_bicounty_home"
+      ],
+      "schedule_notes": [
+        "Recycling items listed only for this site are taken when the scales are open.",
+        "Bi-County says all operations are closed Dec 24 and 25, 2026 and Jan 1, 2027. It says landfills are open regular hours Dec 31.",
+        "Mattresses, box springs and freon appliances are $10 each and only accepted here."
+      ],
+      "closures": [
+        "2026-12-24",
+        "2026-12-25",
+        "2027-01-01"
+      ],
+      "closures_checked": false,
+      "eligibility_known": true,
+      "eligibility": [
+        "Run by Bi-County Solid Waste Management for Montgomery County and Stewart County residents. The county's page says residents can drop off household trash and recyclables at the centers at no added cost beyond the $5 monthly household user fee. Out-of-county use is not addressed."
+      ],
+      "prep": []
+    },
+    "woodlawn_cc": {
+      "name": "Woodlawn Convenience Center",
+      "address": "3210 Dover Road, Woodlawn, TN 37191",
+      "where": "Entrance is at the corner of Dover Road/Hwy 79 and 101st Airborne Division Road, next to the main landfill.",
+      "regular_hours": {
+        "Mon": [
+          [
+            "07:00",
+            "18:00"
+          ]
+        ],
+        "Tue": [
+          [
+            "07:00",
+            "18:00"
+          ]
+        ],
+        "Wed": [
+          [
+            "07:00",
+            "18:00"
+          ]
+        ],
+        "Thu": [
+          [
+            "07:00",
+            "18:00"
+          ]
+        ],
+        "Fri": [
+          [
+            "07:00",
+            "18:00"
+          ]
+        ],
+        "Sat": [
+          [
+            "07:00",
+            "18:00"
+          ]
+        ],
+        "Sun": [
+          [
+            "07:00",
+            "18:00"
+          ]
+        ]
+      },
+      "phone": "931-648-5751",
+      "sources": [
+        "tn_bicounty_locations",
+        "tn_bicounty_faq",
+        "tn_bicounty_home"
+      ],
+      "schedule_notes": [
+        "Bi-County says all operations are closed Dec 24 and 25, 2026 and Jan 1, 2027. It says landfills are open regular hours Dec 31.",
+        "Open 7 days a week."
+      ],
+      "closures": [
+        "2026-12-24",
+        "2026-12-25",
+        "2027-01-01"
+      ],
+      "closures_checked": false,
+      "eligibility_known": true,
+      "eligibility": [
+        "Run by Bi-County Solid Waste Management for Montgomery County and Stewart County residents. The county's page says residents can drop off household trash and recyclables at the centers at no added cost beyond the $5 monthly household user fee. Out-of-county use is not addressed."
+      ],
+      "prep": [
+        "Ask the attendant where to put batteries."
+      ]
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "facility",
+        "facility": "main_landfill",
+        "why": "Bi-County takes electronic waste, including old computers and TVs, at the main landfill on Dover Road when the scales are open (Mon-Fri 5:30 am-4 pm, Sat 7 am-4 pm). The convenience centers do not take it. The Tennessee state page told us nothing about an electronics trash ban.",
+        "sources": [
+          "tn_bicounty_recycle",
+          "tn_bicounty_hhw",
+          "tn_bicounty_services",
+          "tn_bicounty_locations"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "facility",
+        "facility": "main_landfill",
+        "why": "Bi-County takes electronic waste, including old computers and TVs, at the main landfill on Dover Road when the scales are open (Mon-Fri 5:30 am-4 pm, Sat 7 am-4 pm). The convenience centers do not take it. The Tennessee state page told us nothing about an electronics trash ban.",
+        "sources": [
+          "tn_bicounty_recycle",
+          "tn_bicounty_hhw",
+          "tn_bicounty_services",
+          "tn_bicounty_locations"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "Bi-County says plastic bags are NOT accepted in its recycling. The page does not say what to do with them otherwise. Call Bi-County at 931-648-5751. Call Bi-County Solid Waste Management (local); TDEC household hazardous waste contact: Kelsey Davis 615-532-0079 at 931-648-5751.",
+        "sources": [
+          "tn_bicounty_recycle"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "Bi-County only lists latex paint. The state says its household hazardous waste events do not take paint. Call Bi-County at 931-648-5751 about oil-based paint. Call Bi-County Solid Waste Management (local); TDEC household hazardous waste contact: Kelsey Davis 615-532-0079 at 931-648-5751.",
+          "sources": [
+            "tn_bicounty_services",
+            "tn_tdec_hhw"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "facility",
+          "facility": "main_landfill",
+          "why": "Bi-County accepts latex paint at the main landfill on Dover Road when the scales are open. It is used as landfill cover.",
+          "sources": [
+            "tn_bicounty_services",
+            "tn_bicounty_recycle",
+            "tn_bicounty_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. Bi-County only lists latex paint. The state says its household hazardous waste events do not take paint. Call Bi-County at 931-648-5751 about oil-based paint. Bi-County accepts latex paint at the main landfill on Dover Road when the scales are open. It is used as landfill cover. Call Bi-County Solid Waste Management (local); TDEC household hazardous waste contact: Kelsey Davis 615-532-0079 at 931-648-5751.",
+          "sources": [
+            "tn_bicounty_services",
+            "tn_tdec_hhw",
+            "tn_bicounty_recycle",
+            "tn_bicounty_hhw"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "home",
+          "why": "No trip needed: bi-County says alkaline batteries can go in the garbage. The state also says alkaline batteries may go in the trash.",
+          "sources": [
+            "tn_bicounty_services",
+            "tn_tdec_hhw"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "facility",
+          "facility": "main_landfill",
+          "why": "Bi-County says rechargeable batteries are collected at the landfill on Dover Road. The county page does not say whether lithium or button cells are included, so ask if unsure at 931-648-5751.",
+          "sources": [
+            "tn_bicounty_services",
+            "tn_bicounty_hhw"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "facility",
+          "facility": "woodlawn_cc",
+          "why": "Car (lead-acid) batteries can go to the battery area at any convenience center or the transfer station. Ask the attendant. Other centers are Bo Peep, Fredonia, Ferry Road, Sango, Southside, Arcata/St. Bethlehem and Barge Point; most are closed Tue and Thu, Woodlawn is open daily.",
+          "sources": [
+            "tn_bicounty_faq",
+            "tn_bicounty_recycle"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. No trip needed: bi-County says alkaline batteries can go in the garbage. The state also says alkaline batteries may go in the trash. Bi-County says rechargeable batteries are collected at the landfill on Dover Road. The county page does not say whether lithium or button cells are included, so ask if unsure at 931-648-5751. Car (lead-acid) batteries can go to the battery area at any convenience center or the transfer station. Ask the attendant. Other centers are Bo Peep, Fredonia, Ferry Road, Sango, Southside, Arcata/St. Bethlehem and Barge Point; most are closed Tue and Thu, Woodlawn is open daily. Call Bi-County Solid Waste Management (local); TDEC household hazardous waste contact: Kelsey Davis 615-532-0079 at 931-648-5751.",
+          "sources": [
+            "tn_bicounty_services",
+            "tn_tdec_hhw",
+            "tn_bicounty_hhw",
+            "tn_bicounty_faq",
+            "tn_bicounty_recycle"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "facility",
+        "facility": "woodlawn_cc",
+        "why": "Used motor oil can be taken to any Bi-County convenience center. Woodlawn is open daily 7 am-6 pm. The others (Bo Peep, Fredonia, Ferry Road, Sango, Southside, Arcata/St. Bethlehem, Barge Point) are closed Tue and Thu.",
+        "sources": [
+          "tn_bicounty_faq",
+          "tn_bicounty_recycle"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "Bi-County holds household hazardous waste collection events (up to 100 lb per household), but no 2027 date is posted. The state's mobile collections are open to any Tennessee household; its 2026 schedule listed one Montgomery County event on 2026-09-26 at Veterans Plaza, 350 Pageant Lane, Clarksville, which has passed. The state posts the spring schedule by February. Call Bi-County at 931-648-5751. Call Bi-County Solid Waste Management (local); TDEC household hazardous waste contact: Kelsey Davis 615-532-0079 at 931-648-5751.",
+        "sources": [
+          "tn_bicounty_hhw",
+          "tn_tdec_hhw",
+          "tn_tdec_2026_events"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "No Bi-County or state page we could read says whether textiles are accepted. Call Bi-County at 931-648-5751. Call Bi-County Solid Waste Management (local); TDEC household hazardous waste contact: Kelsey Davis 615-532-0079 at 931-648-5751.",
+        "sources": [
+          "tn_bicounty_home"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "facility",
+        "facility": "main_landfill",
+        "why": "Convenience centers do not take limbs or brush. Bring them to the main landfill on Dover Road to be ground into mulch. The first 500 lb a day is covered by the user fee. The Highway Drive transfer station also takes limbs up to 4 ft long and 3 in thick, but it is closed until further notice.",
+        "sources": [
+          "tn_bicounty_faq",
+          "tn_bicounty_home",
+          "tn_bicounty_locations"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "tn_bicounty_recycle"
+        ],
+        "why": "OneTrip couldn't confirm District 6 area's curbside pickup for paper and cardboard. Call Bi-County Solid Waste Management (local); TDEC household hazardous waste contact: Kelsey Davis 615-532-0079 at 931-648-5751."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "No page we could read says what to do with empty aerosol cans. Call Bi-County at 931-648-5751. The state says empty containers are not taken at its hazardous waste events. Call Bi-County Solid Waste Management (local); TDEC household hazardous waste contact: Kelsey Davis 615-532-0079 at 931-648-5751.",
+          "sources": [
+            "tn_tdec_hhw"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "Aerosols are accepted at hazardous waste events (Bi-County and state), but the only 2026 Montgomery County event (2026-09-26) has passed and no 2027 date is posted. Call 931-648-5751. Call Bi-County Solid Waste Management (local); TDEC household hazardous waste contact: Kelsey Davis 615-532-0079 at 931-648-5751.",
+          "sources": [
+            "tn_bicounty_hhw",
+            "tn_tdec_hhw",
+            "tn_tdec_2026_events"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "Aerosols and compressed gas are accepted at hazardous waste events (Bi-County and state), but the only 2026 Montgomery County event (2026-09-26) has passed and no 2027 date is posted. Call 931-648-5751. Call Bi-County Solid Waste Management (local); TDEC household hazardous waste contact: Kelsey Davis 615-532-0079 at 931-648-5751.",
+          "sources": [
+            "tn_bicounty_hhw",
+            "tn_tdec_hhw",
+            "tn_tdec_2026_events"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. Aerosols are accepted at hazardous waste events (Bi-County and state), but the only 2026 Montgomery County event (2026-09-26) has passed and no 2027 date is posted. Call 931-648-5751. Aerosols and compressed gas are accepted at hazardous waste events (Bi-County and state), but the only 2026 Montgomery County event (2026-09-26) has passed and no 2027 date is posted. Call 931-648-5751. Call Bi-County Solid Waste Management (local); TDEC household hazardous waste contact: Kelsey Davis 615-532-0079 at 931-648-5751.",
+          "sources": [
+            "tn_bicounty_hhw",
+            "tn_tdec_hhw",
+            "tn_tdec_2026_events"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find District 6 area's policy for bottles and cans, so it won't guess. Call Bi-County Solid Waste Management (local); TDEC household hazardous waste contact: Kelsey Davis 615-532-0079 at 931-648-5751.",
+        "sources": [
+          "tn_tdec_hhw"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 6 area's policy for fluorescent tubes, so it won't guess. Call Bi-County Solid Waste Management (local); TDEC household hazardous waste contact: Kelsey Davis 615-532-0079 at 931-648-5751.",
+          "sources": [
+            "tn_tdec_hhw"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 6 area's policy for CFLs, so it won't guess. Call Bi-County Solid Waste Management (local); TDEC household hazardous waste contact: Kelsey Davis 615-532-0079 at 931-648-5751.",
+          "sources": [
+            "tn_tdec_hhw"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 6 area's policy for LED and older-style bulbs, so it won't guess. Call Bi-County Solid Waste Management (local); TDEC household hazardous waste contact: Kelsey Davis 615-532-0079 at 931-648-5751.",
+          "sources": [
+            "tn_tdec_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Bi-County Solid Waste Management (local); TDEC household hazardous waste contact: Kelsey Davis 615-532-0079 at 931-648-5751.",
+          "sources": [
+            "tn_tdec_hhw"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find District 6 area's policy for car tires, so it won't guess. Call Bi-County Solid Waste Management (local); TDEC household hazardous waste contact: Kelsey Davis 615-532-0079 at 931-648-5751.",
+        "sources": [
+          "tn_tdec_hhw"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 6 area's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Bi-County Solid Waste Management (local); TDEC household hazardous waste contact: Kelsey Davis 615-532-0079 at 931-648-5751.",
+          "sources": [
+            "tn_tdec_hhw"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 6 area's policy for large appliances, so it won't guess. Call Bi-County Solid Waste Management (local); TDEC household hazardous waste contact: Kelsey Davis 615-532-0079 at 931-648-5751.",
+          "sources": [
+            "tn_tdec_hhw"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 6 area's policy for scrap metal, so it won't guess. Call Bi-County Solid Waste Management (local); TDEC household hazardous waste contact: Kelsey Davis 615-532-0079 at 931-648-5751.",
+          "sources": [
+            "tn_tdec_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Bi-County Solid Waste Management (local); TDEC household hazardous waste contact: Kelsey Davis 615-532-0079 at 931-648-5751.",
+          "sources": [
+            "tn_tdec_hhw"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 6 area's policy for propane tanks, so it won't guess. Call Bi-County Solid Waste Management (local); TDEC household hazardous waste contact: Kelsey Davis 615-532-0079 at 931-648-5751.",
+          "sources": [
+            "tn_tdec_hhw"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where District 6 area sends these, so it won't guess. Never put one in the trash or recycling. Call Bi-County Solid Waste Management (local); TDEC household hazardous waste contact: Kelsey Davis 615-532-0079 at 931-648-5751.",
+          "sources": [
+            "tn_bicounty_home"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Bi-County Solid Waste Management (local); TDEC household hazardous waste contact: Kelsey Davis 615-532-0079 at 931-648-5751.",
+          "sources": [
+            "tn_tdec_hhw"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "tn_bicounty_home"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

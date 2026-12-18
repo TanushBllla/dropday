@@ -1,0 +1,523 @@
+{
+  "region": "Salem, Salem city, VA",
+  "town": {
+    "name": "Salem",
+    "county": "Salem city, VA",
+    "geoid": "5177595547",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.rvra.net/, call Roanoke Valley Resource Authority at 540-857-5050.",
+  "sources": {
+    "va_salem_recycling": {
+      "title": "City of Salem: Recycling",
+      "url": "https://www.salemva.gov/416/Recycling",
+      "last_checked": "2026-12-15"
+    },
+    "va_salem_hhw": {
+      "title": "City of Salem: Household Hazardous Waste",
+      "url": "https://www.salemva.gov/399/Household-Hazardous-Waste",
+      "last_checked": "2026-12-15"
+    },
+    "va_salem_bulk": {
+      "title": "City of Salem: Bulk Collection Policy",
+      "url": "https://www.salemva.gov/395/Bulk-Collection-Policy",
+      "last_checked": "2026-12-15"
+    },
+    "va_salem_leaf": {
+      "title": "City of Salem: Leaf Collection Policy",
+      "url": "https://www.salemva.gov/400/Leaf-Collection-Policy",
+      "last_checked": "2026-12-15"
+    },
+    "va_salem_sanitation": {
+      "title": "City of Salem: Sanitation Division",
+      "url": "https://www.salemva.gov/405/Sanitation-Division",
+      "last_checked": "2026-12-15"
+    },
+    "va_rvra_residential": {
+      "title": "RVRA: Residential Disposal",
+      "url": "https://www.rvra.net/140/Residential-Disposal",
+      "last_checked": "2026-12-15"
+    },
+    "va_rvra_hhw": {
+      "title": "RVRA: Household Hazardous Waste",
+      "url": "https://www.rvra.net/35/Household-Hazardous-Waste",
+      "last_checked": "2026-12-15"
+    },
+    "va_rvra_recycling": {
+      "title": "RVRA: Recycling",
+      "url": "https://www.rvra.net/100/Recycling",
+      "last_checked": "2026-12-15"
+    },
+    "va_rvra_facilities": {
+      "title": "RVRA: Facilities",
+      "url": "https://www.rvra.net/8/Facilities",
+      "last_checked": "2026-12-15"
+    },
+    "va_rvra_holidays": {
+      "title": "RVRA Holiday Hours 2026 (full list of state-holiday closures)",
+      "url": "https://www.rvra.net/CivicAlerts.aspx?AID=98",
+      "last_checked": "2026-12-15"
+    },
+    "va_rvra_christmas": {
+      "title": "RVRA Christmas Hours",
+      "url": "https://www.rvra.net/CivicAlerts.aspx?AID=125",
+      "last_checked": "2026-12-15"
+    },
+    "va_rvra_hhw_event": {
+      "title": "RVRA calendar: HHW Collection Event Dec 19 2026",
+      "url": "https://www.rvra.net/Calendar.aspx?EID=622",
+      "last_checked": "2026-12-15"
+    },
+    "va_rvra_battery": {
+      "title": "RVRA: Proper Battery Disposal Can Prevent Fires",
+      "url": "https://www.rvra.net/CivicAlerts.aspx?AID=112",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "Appointment only",
+      "detail": "RVRA monthly hazardous waste events (third Saturday) need registration and allow no walk-ins. Only the Dec 19, 2026 event is posted; no 2027 dates yet.",
+      "source": "va_rvra_hhw_event"
+    },
+    {
+      "topic": "Holiday hours",
+      "detail": "RVRA stations and landfill are closed Dec 24 and 25, 2026. 2027 holiday dates were not posted yet.",
+      "source": "va_rvra_christmas"
+    },
+    {
+      "topic": "Trip limit",
+      "detail": "Salem residents get 12 free transfer station trips per calendar year across both stations.",
+      "source": "va_salem_hhw"
+    },
+    {
+      "topic": "State law",
+      "detail": "Virginia DEQ pages refused access (403), so state policies on electronics, paint, batteries and mercury were not read. Items are marked verify where only the state could answer.",
+      "source": "va_rvra_residential"
+    },
+    {
+      "topic": "Conflicting address",
+      "detail": "Salem's page gives Tinker Creek as 1029 Hollins Road; RVRA's own pages say 1020 Hollins Road NE. RVRA's was used.",
+      "source": "va_rvra_facilities"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Salem city's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "va_salem_recycling"
+    }
+  ],
+  "facilities": {
+    "va_tinker_creek": {
+      "name": "RVRA Tinker Creek Transfer Station and recycling center",
+      "address": "1020 Hollins Road NE, Roanoke, VA 24012",
+      "where": "Permanent recycling drop-off and transfer station run by the Roanoke Valley Resource Authority.",
+      "regular_hours": {
+        "Mon": [
+          [
+            "07:30",
+            "17:00"
+          ]
+        ],
+        "Tue": [
+          [
+            "07:30",
+            "17:00"
+          ]
+        ],
+        "Wed": [
+          [
+            "07:30",
+            "17:00"
+          ]
+        ],
+        "Thu": [
+          [
+            "07:30",
+            "17:00"
+          ]
+        ],
+        "Fri": [
+          [
+            "07:30",
+            "17:00"
+          ]
+        ],
+        "Sat": [
+          [
+            "08:00",
+            "13:00"
+          ]
+        ]
+      },
+      "phone": "540-857-5050",
+      "sources": [
+        "va_rvra_residential",
+        "va_rvra_recycling",
+        "va_rvra_facilities",
+        "va_rvra_holidays",
+        "va_rvra_christmas"
+      ],
+      "schedule_notes": [
+        "Open Monday to Friday 7:30 a.m. to 5 p.m. and Saturday 8 a.m. to 1 p.m.",
+        "Closed Dec 24 and 25, 2026. RVRA's 2026 holiday list shows no other closures after Dec 15; 2027 dates were not posted yet."
+      ],
+      "closures": [
+        "2026-12-24",
+        "2026-12-25"
+      ],
+      "closures_checked": true,
+      "eligibility_known": true,
+      "eligibility": [
+        "Residents of the City of Roanoke, City of Salem, Roanoke County and Town of Vinton. Salem city residents pay nothing, but Salem's page says household drop-offs count toward 12 free trips per calendar year across both RVRA stations."
+      ],
+      "prep": [
+        "Bring proof of residence (ID or utility bill) if asked.",
+        "Limit 5 gallons of liquid per visit, all liquids combined.",
+        "Cover your load or pay a $25 fee. Leave out commercial items."
+      ]
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "No RVRA or Salem page lists a regular drop-off for computers or TVs. RVRA says Clean Valley Council holds e-waste collection events every other month (see cleanvalley.org) and lists Urban Reblok'd for e-waste. Call RVRA at 540-857-5050 before you go. The state's policies on electronics could not be read (DEQ site refused access). Call Roanoke Valley Resource Authority at 540-857-5050.",
+        "sources": [
+          "va_rvra_recycling",
+          "va_rvra_battery"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "No RVRA or Salem page lists a regular drop-off for computers or TVs. RVRA says Clean Valley Council holds e-waste collection events every other month (see cleanvalley.org) and lists Urban Reblok'd for e-waste. Call RVRA at 540-857-5050 before you go. The state's policies on electronics could not be read (DEQ site refused access). Call Roanoke Valley Resource Authority at 540-857-5050.",
+        "sources": [
+          "va_rvra_recycling",
+          "va_rvra_battery"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "Salem says keep plastic bags out of the recycling bins. Take empty bags to a Walmart, Kroger or Food Lion store. OneTrip cannot pick a store for you. Call Roanoke Valley Resource Authority at 540-857-5050.",
+        "sources": [
+          "va_salem_recycling"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "Oil-based and enamel paint is taken only at RVRA's monthly hazardous waste event. RVRA's monthly hazardous waste day is the third Saturday (next: Dec 19, 2026, 10 a.m. to 2 p.m., Tinker Creek). It is appointment only with no walk-ins, so book at rvra.net or call 540-857-5050 first. Register no later than noon on the Friday before the event (for Dec 19, that is noon Fri Dec 18). Call Roanoke Valley Resource Authority at 540-857-5050.",
+          "sources": [
+            "va_rvra_hhw",
+            "va_rvra_hhw_event"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "facility",
+          "facility": "va_tinker_creek",
+          "why": "RVRA's Tinker Creek site takes latex paint (up to 5 gallons per visit, no commercial) during normal hours. Salem's own page names Tinker Creek for this.",
+          "sources": [
+            "va_rvra_residential",
+            "va_rvra_recycling",
+            "va_salem_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. Oil-based and enamel paint is taken only at RVRA's monthly hazardous waste event. RVRA's monthly hazardous waste day is the third Saturday (next: Dec 19, 2026, 10 a.m. to 2 p.m., Tinker Creek). It is appointment only with no walk-ins, so book at rvra.net or call 540-857-5050 first. Register no later than noon on the Friday before the event (for Dec 19, that is noon Fri Dec 18). RVRA's Tinker Creek site takes latex paint (up to 5 gallons per visit, no commercial) during normal hours. Salem's own page names Tinker Creek for this. Call Roanoke Valley Resource Authority at 540-857-5050.",
+          "sources": [
+            "va_rvra_hhw",
+            "va_rvra_hhw_event",
+            "va_rvra_residential",
+            "va_rvra_recycling",
+            "va_salem_hhw"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "RVRA takes alkaline batteries only at its monthly hazardous waste event. RVRA's monthly hazardous waste day is the third Saturday (next: Dec 19, 2026, 10 a.m. to 2 p.m., Tinker Creek). It is appointment only with no walk-ins, so book at rvra.net or call 540-857-5050 first. Register no later than noon on the Friday before the event (for Dec 19, that is noon Fri Dec 18). The state's rule on alkaline batteries in the trash could not be read. Call Roanoke Valley Resource Authority at 540-857-5050.",
+          "sources": [
+            "va_rvra_residential",
+            "va_rvra_hhw"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "Never put lithium or rechargeable batteries in the trash or curbside recycling. RVRA takes them at its monthly event (RVRA's monthly hazardous waste day is the third Saturday (next: Dec 19, 2026, 10 a.m. to 2 p.m., Tinker Creek). It is appointment only with no walk-ins, so book at rvra.net or call 540-857-5050 first. Register no later than noon on the Friday before the event (for Dec 19, that is noon Fri Dec 18).) and also lists Batteries Plus (4801 Valley View Blvd NW, Roanoke), and Lowe's and Home Depot bins. Locator: call2recycle.org. Call Roanoke Valley Resource Authority at 540-857-5050.",
+          "sources": [
+            "va_rvra_residential",
+            "va_rvra_battery"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "facility",
+          "facility": "va_tinker_creek",
+          "why": "Tinker Creek takes lead acid car batteries during normal hours. RVRA's residential disposal page lists the same item at the Salem Transfer Station (1271 Indiana St), which also works for Salem residents.",
+          "sources": [
+            "va_rvra_residential",
+            "va_rvra_recycling",
+            "va_salem_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. RVRA takes alkaline batteries only at its monthly hazardous waste event. RVRA's monthly hazardous waste day is the third Saturday (next: Dec 19, 2026, 10 a.m. to 2 p.m., Tinker Creek). It is appointment only with no walk-ins, so book at rvra.net or call 540-857-5050 first. Register no later than noon on the Friday before the event (for Dec 19, that is noon Fri Dec 18). The state's rule on alkaline batteries in the trash could not be read. Never put lithium or rechargeable batteries in the trash or curbside recycling. RVRA takes them at its monthly event (RVRA's monthly hazardous waste day is the third Saturday (next: Dec 19, 2026, 10 a.m. to 2 p.m., Tinker Creek). It is appointment only with no walk-ins, so book at rvra.net or call 540-857-5050 first. Register no later than noon on the Friday before the event (for Dec 19, that is noon Fri Dec 18).) and also lists Batteries Plus (4801 Valley View Blvd NW, Roanoke), and Lowe's and Home Depot bins. Locator: call2recycle.org. Tinker Creek takes lead acid car batteries during normal hours. RVRA's residential disposal page lists the same item at the Salem Transfer Station (1271 Indiana St), which also works for Salem residents. Call Roanoke Valley Resource Authority at 540-857-5050.",
+          "sources": [
+            "va_rvra_residential",
+            "va_rvra_hhw",
+            "va_rvra_battery",
+            "va_rvra_recycling",
+            "va_salem_hhw"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "facility",
+        "facility": "va_tinker_creek",
+        "why": "Tinker Creek takes used motor oil (up to 5 gallons per visit, no commercial) during normal hours. Used antifreeze is also taken.",
+        "sources": [
+          "va_rvra_residential",
+          "va_rvra_recycling",
+          "va_salem_hhw"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "Cleaners, pesticides, pool chemicals and similar items are taken only at RVRA's monthly event (75 pounds of solids and 5 gallons of liquid). RVRA's monthly hazardous waste day is the third Saturday (next: Dec 19, 2026, 10 a.m. to 2 p.m., Tinker Creek). It is appointment only with no walk-ins, so book at rvra.net or call 540-857-5050 first. Register no later than noon on the Friday before the event (for Dec 19, that is noon Fri Dec 18). Call Roanoke Valley Resource Authority at 540-857-5050.",
+        "sources": [
+          "va_rvra_hhw",
+          "va_rvra_hhw_event"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "No Salem or RVRA page covers old clothes or textiles. Ask the Salem Street and General Maintenance office at 540-375-3039. Call Roanoke Valley Resource Authority at 540-857-5050.",
+        "sources": [
+          "va_salem_sanitation"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "home",
+        "why": "No trip needed: salem crews pick up normal brush and tree trimmings at the street on your collection day. Loose leaves go at the curb through Dec 31, 2026, then by request on Fridays until Mar 5, 2027 (call 540-375-3039). Large loads can go to the Salem Transfer Station (12 free trips a year).",
+        "sources": [
+          "va_salem_bulk",
+          "va_salem_leaf",
+          "va_rvra_residential"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "va_salem_recycling",
+          "va_rvra_recycling"
+        ],
+        "why": "OneTrip couldn't confirm Salem's curbside pickup for paper and cardboard. Call Roanoke Valley Resource Authority at 540-857-5050."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "facility",
+          "facility": "va_tinker_creek",
+          "why": "Tinker Creek's recycling center lists spray cans as accepted during normal hours.",
+          "sources": [
+            "va_rvra_recycling"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "facility",
+          "facility": "va_tinker_creek",
+          "why": "Tinker Creek takes aerosol paint cans during normal hours.",
+          "sources": [
+            "va_rvra_residential",
+            "va_salem_hhw"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "Other aerosol cans with contents are listed for RVRA's monthly hazardous waste event. RVRA's monthly hazardous waste day is the third Saturday (next: Dec 19, 2026, 10 a.m. to 2 p.m., Tinker Creek). It is appointment only with no walk-ins, so book at rvra.net or call 540-857-5050 first. Register no later than noon on the Friday before the event (for Dec 19, that is noon Fri Dec 18). Call Roanoke Valley Resource Authority at 540-857-5050.",
+          "sources": [
+            "va_rvra_hhw",
+            "va_rvra_hhw_event"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. Tinker Creek takes aerosol paint cans during normal hours. Other aerosol cans with contents are listed for RVRA's monthly hazardous waste event. RVRA's monthly hazardous waste day is the third Saturday (next: Dec 19, 2026, 10 a.m. to 2 p.m., Tinker Creek). It is appointment only with no walk-ins, so book at rvra.net or call 540-857-5050 first. Register no later than noon on the Friday before the event (for Dec 19, that is noon Fri Dec 18). Call Roanoke Valley Resource Authority at 540-857-5050.",
+          "sources": [
+            "va_rvra_residential",
+            "va_salem_hhw",
+            "va_rvra_hhw",
+            "va_rvra_hhw_event"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Salem's policy for bottles and cans, so it won't guess. Call Roanoke Valley Resource Authority at 540-857-5050.",
+        "sources": [
+          "va_rvra_recycling"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Salem's policy for fluorescent tubes, so it won't guess. Call Roanoke Valley Resource Authority at 540-857-5050.",
+          "sources": [
+            "va_rvra_recycling"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Salem's policy for CFLs, so it won't guess. Call Roanoke Valley Resource Authority at 540-857-5050.",
+          "sources": [
+            "va_rvra_recycling"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Salem's policy for LED and older-style bulbs, so it won't guess. Call Roanoke Valley Resource Authority at 540-857-5050.",
+          "sources": [
+            "va_rvra_recycling"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Roanoke Valley Resource Authority at 540-857-5050.",
+          "sources": [
+            "va_rvra_recycling"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Salem's policy for car tires, so it won't guess. Call Roanoke Valley Resource Authority at 540-857-5050.",
+        "sources": [
+          "va_rvra_recycling"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Salem's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Roanoke Valley Resource Authority at 540-857-5050.",
+          "sources": [
+            "va_rvra_recycling"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Salem's policy for large appliances, so it won't guess. Call Roanoke Valley Resource Authority at 540-857-5050.",
+          "sources": [
+            "va_rvra_recycling"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Salem's policy for scrap metal, so it won't guess. Call Roanoke Valley Resource Authority at 540-857-5050.",
+          "sources": [
+            "va_rvra_recycling"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Roanoke Valley Resource Authority at 540-857-5050.",
+          "sources": [
+            "va_rvra_recycling"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Salem's policy for propane tanks, so it won't guess. Call Roanoke Valley Resource Authority at 540-857-5050.",
+          "sources": [
+            "va_rvra_recycling"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Salem sends these, so it won't guess. Never put one in the trash or recycling. Call Roanoke Valley Resource Authority at 540-857-5050.",
+          "sources": [
+            "va_salem_recycling"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Roanoke Valley Resource Authority at 540-857-5050.",
+          "sources": [
+            "va_rvra_recycling"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "va_salem_recycling"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

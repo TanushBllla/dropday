@@ -1,0 +1,643 @@
+{
+ "_about": "Greene County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Greene County",
+ "state": "NC",
+ "sources": {
+  "nc_greene_pw": {
+   "title": "Greene County Public Works (solid waste and convenience centers)",
+   "url": "https://greenecountync.gov/departments/public-works/",
+   "date": "undated web page (fetched 2026-12-16)"
+  },
+  "nc_greene_thanksgiving": {
+   "title": "Thanksgiving Holiday Closures and Trash Site Schedule",
+   "url": "https://greenecountync.gov/thanksgiving-holiday-closures-and-trash-site-schedule/",
+   "date": "2026-11-24"
+  },
+  "nc_greene_holidays": {
+   "title": "Greene County Holidays",
+   "url": "https://greenecountync.gov/government/county-holidays/",
+   "date": "undated web page (list of holidays is empty)"
+  },
+  "nc_greene_xmas2025": {
+   "title": "Greene County Christmas and New Year Holiday Closures and Trash Site Schedule (last year)",
+   "url": "https://greenecountync.gov/greene-county-christmas-and-new-year-holiday-closures-and-trash-site-schedule/",
+   "date": "2025-12-11"
+  },
+  "nc_deq_electronics": {
+   "title": "NC DEQ Electronics Management (computer and TV disposal ban)",
+   "url": "https://www.deq.nc.gov/about/divisions/waste-management/solid-waste-section/special-wastes-and-alternative-handling/electronics-management",
+   "date": "undated web page"
+  },
+  "nc_deq_elec_households": {
+   "title": "NC DEQ Recycling Opportunities for North Carolina Households (electronics)",
+   "url": "https://www.deq.nc.gov/about/divisions/environmental-assistance-and-customer-service/recycling-and-materials-management/recycle-right/special-recyclables/electronics/households",
+   "date": "undated web page"
+  },
+  "nc_deq_hhw": {
+   "title": "NC DEQ Household Hazardous Waste",
+   "url": "https://www.deq.nc.gov/about/divisions/waste-management/solid-waste-section/special-wastes-and-alternative-handling/household-hazardous-waste",
+   "date": "undated web page"
+  },
+  "nc_deq_hhw_perm": {
+   "title": "NC DEQ Permanent HHW Collection Facilities list",
+   "url": "https://www.deq.nc.gov/about/divisions/waste-management/hhw/permanent-collection-facilities",
+   "date": "undated web page"
+  },
+  "nc_deq_hhw_events": {
+   "title": "NC DEQ Temporary HHW Collection Events",
+   "url": "https://edocs.deq.nc.gov/WasteManagement/0/edoc/1261223/Temp_HHW_Collection_Events.pdf",
+   "date": "2026-11-16"
+  },
+  "nc_deq_leadacid": {
+   "title": "NC DEQ Lead Acid Batteries",
+   "url": "https://www.deq.nc.gov/about/divisions/waste-management/solid-waste-section/special-wastes-and-alternative-handling/lead-acid-batteries",
+   "date": "undated web page"
+  },
+  "nc_deq_batteries": {
+   "title": "NC DEQ Lithium-Ion Batteries (batterysafe.nc.gov)",
+   "url": "https://www.deq.nc.gov/batteries",
+   "date": "undated web page"
+  },
+  "nc_deq_li_press": {
+   "title": "NC DEQ press release: Lithium-ion batteries banned from disposal",
+   "url": "https://www.deq.nc.gov/news/press-releases/2026/12/01/lithium-ion-batteries-banned-disposal-skip-bin-turn-your-batteries",
+   "date": "2026-12-01"
+  },
+  "nc_deq_fluor": {
+   "title": "NC DEQ Fluorescent Lights and Mercury Thermostats",
+   "url": "https://www.deq.nc.gov/about/divisions/environmental-assistance-and-customer-service/recycling-and-materials-management/recycle-right/special-recyclables/fluorescent-lights-and-mercury-thermostats",
+   "date": "undated web page"
+  },
+  "nc_deq_lgcontacts": {
+   "title": "NC DEQ Local Solid Waste Programs (find your community)",
+   "url": "https://www.deq.nc.gov/recycling/lgcontacts",
+   "date": "undated web page"
+  },
+  "nc_deq_staff": {
+   "title": "NC DEQ Recycling and Materials Management staff",
+   "url": "https://www.deq.nc.gov/about/divisions/environmental-assistance-and-customer-service/recycling-and-materials-management/deacs-recycling-staff",
+   "date": "undated web page"
+  }
+ },
+ "facilities": {
+  "nc_greene_site1": {
+   "name": "Greene County Convenience Center Site #1 (State Road 1103)",
+   "address": "140 Jesse Hill Road, Snow Hill, NC 28580",
+   "where": "County trash and recycling convenience center",
+   "phone": "252-620-7865",
+   "sources": [
+    "nc_greene_pw",
+    "nc_greene_thanksgiving"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "08:00",
+      "18:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "08:00",
+      "18:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "08:00",
+      "18:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "08:00",
+      "18:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:00",
+      "18:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Open 8:00am to 6:00pm Monday, Tuesday, Thursday, Friday and Saturday. Closed Wednesday and Sunday.",
+    "The county page does not list which items each site takes. Call Public Works at 252-747-5720 before you go."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "The county page says the sites serve county residents."
+   ],
+   "prep": []
+  },
+  "nc_greene_site2": {
+   "name": "Greene County Convenience Center Site #2 (State Road 1142)",
+   "address": "375 Guthrie Turner Road, Snow Hill, NC 28580",
+   "where": "County trash and recycling convenience center",
+   "phone": "252-620-7864",
+   "sources": [
+    "nc_greene_pw",
+    "nc_greene_thanksgiving"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "08:00",
+      "18:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "08:00",
+      "18:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "08:00",
+      "18:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "08:00",
+      "18:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:00",
+      "18:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Open 8:00am to 6:00pm Monday, Tuesday, Thursday, Friday and Saturday. Closed Wednesday and Sunday.",
+    "The county page does not list which items each site takes. Call Public Works at 252-747-5720 before you go."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "The county page says the sites serve county residents."
+   ],
+   "prep": []
+  },
+  "nc_greene_site3": {
+   "name": "Greene County Convenience Center Site #3 (State Road 1216)",
+   "address": "640 Shingleton Road, Snow Hill, NC 28580",
+   "where": "County trash and recycling convenience center",
+   "phone": "252-620-7870",
+   "sources": [
+    "nc_greene_pw",
+    "nc_greene_thanksgiving"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "08:00",
+      "18:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "08:00",
+      "18:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "08:00",
+      "18:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "08:00",
+      "18:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:00",
+      "18:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Open 8:00am to 6:00pm Monday, Tuesday, Thursday, Friday and Saturday. Closed Wednesday and Sunday.",
+    "The county page does not list which items each site takes. Call Public Works at 252-747-5720 before you go."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "The county page says the sites serve county residents."
+   ],
+   "prep": []
+  },
+  "nc_greene_site4": {
+   "name": "Greene County Convenience Center Site #4 (State Road 1229)",
+   "address": "3250 Speights Bridge Road, Walstonburg, NC 27888",
+   "where": "County trash and recycling convenience center",
+   "phone": "252-620-7863",
+   "sources": [
+    "nc_greene_pw",
+    "nc_greene_thanksgiving"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "08:00",
+      "18:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "08:00",
+      "18:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "08:00",
+      "18:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "08:00",
+      "18:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:00",
+      "18:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Open 8:00am to 6:00pm Monday, Tuesday, Thursday, Friday and Saturday. Closed Wednesday and Sunday.",
+    "The county page does not list which items each site takes. Call Public Works at 252-747-5720 before you go."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "The county page says the sites serve county residents."
+   ],
+   "prep": []
+  },
+  "nc_greene_site5": {
+   "name": "Greene County Convenience Center Site #5 (State Road 1323)",
+   "address": "3125 Taylor Road, Snow Hill, NC 28580",
+   "where": "County trash and recycling convenience center",
+   "phone": "252-620-7862",
+   "sources": [
+    "nc_greene_pw",
+    "nc_greene_thanksgiving"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "08:00",
+      "18:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "08:00",
+      "18:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "08:00",
+      "18:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "08:00",
+      "18:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:00",
+      "18:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Open 8:00am to 6:00pm Monday, Tuesday, Thursday, Friday and Saturday. Closed Wednesday and Sunday.",
+    "The county page does not list which items each site takes. Call Public Works at 252-747-5720 before you go."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "The county page says the sites serve county residents."
+   ],
+   "prep": []
+  },
+  "nc_greene_site6": {
+   "name": "Greene County Convenience Center Site #6 (State Road 1404)",
+   "address": "1000 Church Hill Road, Hookerton, NC 28538",
+   "where": "County trash and recycling convenience center",
+   "phone": "252-620-7861",
+   "sources": [
+    "nc_greene_pw",
+    "nc_greene_thanksgiving"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "08:00",
+      "18:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "08:00",
+      "18:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "08:00",
+      "18:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "08:00",
+      "18:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:00",
+      "18:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Open 8:00am to 6:00pm Monday, Tuesday, Thursday, Friday and Saturday. Closed Wednesday and Sunday.",
+    "The county page does not list which items each site takes. Call Public Works at 252-747-5720 before you go."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "The county page says the sites serve county residents."
+   ],
+   "prep": []
+  },
+  "nc_greene_landfill": {
+   "name": "Greene County Landfill (construction and demolition debris)",
+   "address": "105 Landfill Road, Walstonburg, NC 27888",
+   "where": "County construction and demolition debris landfill, next to Public Works",
+   "phone": "252-747-5720",
+   "sources": [
+    "nc_greene_pw"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "08:00",
+      "16:30"
+     ]
+    ],
+    "Tue": [
+     [
+      "08:00",
+      "16:30"
+     ]
+    ],
+    "Wed": [
+     [
+      "08:00",
+      "16:30"
+     ]
+    ],
+    "Thu": [
+     [
+      "08:00",
+      "16:30"
+     ]
+    ],
+    "Fri": [
+     [
+      "08:00",
+      "16:30"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:00",
+      "12:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Monday to Friday 8:00am to 4:30pm, Saturday 8:00am to 12:00pm.",
+    "This is a construction and demolition debris landfill. The county page does not list household items it takes, and the phone number is the Public Works main line."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": false,
+   "eligibility": [
+    "The county page does not say who may use it or whether fees apply."
+   ],
+   "prep": []
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "verify",
+   "facility": null,
+   "why": "North Carolina bans computers, TVs, monitors, printers and scanners from landfills (keyboards and mice are not covered). The state says most counties offer drop-off, but the Greene County page does not list electronics. Call Greene County Public Works at 252-747-5720 to ask whether the convenience centers take it.",
+   "sources": [
+    "nc_deq_electronics",
+    "nc_deq_elec_households",
+    "nc_greene_pw"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "The Greene County page does not say whether the convenience centers take plastic bags. Call Greene County Public Works at 252-747-5720 to ask whether the convenience centers take it.",
+   "sources": [
+    "nc_greene_pw"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "The Greene County page does not say whether the convenience centers take clothing or textiles. Call Greene County Public Works at 252-747-5720 to ask whether the convenience centers take it.",
+   "sources": [
+    "nc_greene_pw"
+   ]
+  },
+  "yard_waste": {
+   "route": "verify",
+   "facility": null,
+   "why": "The Greene County page does not say whether the convenience centers take yard waste. Call Greene County Public Works at 252-747-5720 to ask whether the convenience centers take it.",
+   "sources": [
+    "nc_greene_pw"
+   ]
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "The Greene County page does not list oil-based paint. NC DEQ says household hazardous waste can be dropped at a county HHW center, and Greene County is not on the state list of permanent HHW facilities. Call Public Works at 252-747-5720 or check the state HHW pages.",
+   "sources": [
+    "nc_deq_hhw",
+    "nc_deq_hhw_perm",
+    "nc_greene_pw"
+   ]
+  },
+  "paint_latex": {
+   "route": "verify",
+   "facility": null,
+   "why": "The state's household hazardous waste page lists paint as flammable and says to let it air dry and mix it with litter, but it does not say whether that applies to latex paint at Greene County sites. The Greene County page does not list paint. Call Public Works at 252-747-5720 before you put it in the trash.",
+   "sources": [
+    "nc_greene_pw",
+    "nc_deq_hhw"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "verify",
+   "facility": null,
+   "why": "No official page I could read says whether alkaline batteries may go in the trash or a county drop-off. Call Greene County Public Works at 252-747-5720 to ask whether the convenience centers take it.",
+   "sources": [
+    "nc_greene_pw"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "verify",
+   "facility": null,
+   "why": "Since December 1, 2026, lithium-ion batteries are banned from landfills in North Carolina. Do not put them in the trash or recycling. The state says to use a store drop-off (locator at batterysafe.nc.gov) or ask your county whether it has a drop-off. The Greene County page does not list batteries.",
+   "sources": [
+    "nc_deq_li_press",
+    "nc_deq_batteries",
+    "nc_greene_pw"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "verify",
+   "facility": null,
+   "why": "North Carolina law bans lead-acid batteries from landfills and requires battery sellers to take them back when you buy a new one. The Greene County page does not list them at its sites. Take it to a battery seller, or call Greene County Public Works at 252-747-5720 to ask whether the convenience centers take it.",
+   "sources": [
+    "nc_deq_leadacid",
+    "nc_greene_pw"
+   ]
+  },
+  "motor_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "NC DEQ says many HHW centers and many auto parts stores accept used oil. Greene County has no HHW center on the state list and its page does not list used oil. Ask an auto parts store or call Public Works at 252-747-5720.",
+   "sources": [
+    "nc_deq_hhw",
+    "nc_deq_hhw_perm",
+    "nc_greene_pw"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "Greene County is not on the state list of permanent household hazardous waste facilities, and the state's temporary event list dated 2026-11-16 shows no Greene County event. Call Public Works at 252-747-5720 to ask about chemical drop-off.",
+   "sources": [
+    "nc_deq_hhw",
+    "nc_deq_hhw_perm",
+    "nc_deq_hhw_events",
+    "nc_greene_pw"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "The Greene County page does not say whether empty aerosol cans are accepted. Call Greene County Public Works at 252-747-5720 to ask whether the convenience centers take it.",
+   "sources": [
+    "nc_greene_pw"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "Spray paint with product left is household hazardous waste. Greene County has no HHW center on the state list. Call Public Works at 252-747-5720.",
+   "sources": [
+    "nc_deq_hhw",
+    "nc_deq_hhw_perm",
+    "nc_greene_pw"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "Aerosol cans with product left may be household hazardous waste. Greene County has no HHW center on the state list. Call Public Works at 252-747-5720.",
+   "sources": [
+    "nc_deq_hhw",
+    "nc_deq_hhw_perm",
+    "nc_greene_pw"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "verify",
+   "facility": null,
+   "why": "The Greene County page says the county runs recycling at its convenience centers but does not list which paper or cardboard it takes. Call Greene County Public Works at 252-747-5720 to ask whether the convenience centers take it.",
+   "sources": [
+    "nc_greene_pw"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "Item lists missing",
+   "detail": "The Greene County page gives site addresses and hours but does not list which items each convenience center accepts. Every item is routed to verify for that reason.",
+   "source": "nc_greene_pw"
+  },
+  {
+   "topic": "No Christmas/New Year 2026 closure dates posted",
+   "detail": "As of 2026-12-16 the county has not posted its 2026-27 holiday closures. Last year it closed the sites on Dec 25 and Jan 1 and the landfill on Dec 24, 25, 26 and Jan 1. The county holiday page is empty. Do not treat last year's dates as 2026 dates.",
+   "source": "nc_greene_xmas2025"
+  },
+  {
+   "topic": "No household hazardous waste program found",
+   "detail": "Greene County is not on NC DEQ's permanent HHW facility list and no Greene event is on the 2026-11-16 temporary event list. Pitt County has a permanent HHW facility but its rules for out-of-county residents were not checked.",
+   "source": "nc_deq_hhw_perm"
+  },
+  {
+   "topic": "Closed Wednesdays and Sundays",
+   "detail": "Convenience centers are closed Wednesday and Sunday. Thanksgiving 2026 was a closure (Nov 26).",
+   "source": "nc_greene_thanksgiving"
+  },
+  {
+   "topic": "State bans",
+   "detail": "NC bans computers and TVs (since July 2011), lead-acid batteries and, from 2026-12-01, lithium-ion batteries from landfill disposal.",
+   "source": "nc_deq_li_press"
+  },
+  {
+   "topic": "Mercury bulbs and thermostats",
+   "detail": "NC strongly encourages households to recycle fluorescent bulbs and mercury thermostats; the Thermostat Recycling Corporation has a zip code locator. The state page does not give a household trash ban.",
+   "source": "nc_deq_fluor"
+  }
+ ],
+ "contact": {
+  "name": "NC DEQ Recycling and Materials Management Section (Matt James, general assistance)",
+  "phone": "919-707-8142",
+  "url": "https://www.deq.nc.gov/about/divisions/environmental-assistance-and-customer-service/recycling-and-materials-management/recycle-right"
+ },
+ "directory": {
+  "title": "Local Solid Waste Programs: find your community's webpage and contacts",
+  "url": "https://www.deq.nc.gov/recycling/lgcontacts",
+  "agency": "NC DEQ Division of Environmental Assistance and Customer Service"
+ },
+ "unverified": "The county site lists no accepted items, so no item is confirmed at any facility. Not checked: fees, any county recycling or battery page, PaintCare-type paint programs (none found), and whether Pitt County HHW accepts Greene residents. The state HHW page only gives general paint advice (air dry, mix with litter) without naming latex rules. No state page for alkaline batteries, yard waste ban or curbside paper was read. Closure dates for Christmas 2026 are not posted.",
+ "layer_only": true
+}

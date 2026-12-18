@@ -1,0 +1,501 @@
+{
+  "region": "Sharon, Hillsborough County, NH",
+  "town": {
+    "name": "Sharon",
+    "county": "Hillsborough County, NH",
+    "geoid": "3301168820"
+  },
+  "fallback_contact": "Check https://www.des.nh.gov/waste/household-hazardous-waste, call NH Department of Environmental Services (NHDES), Household Hazardous Waste program at 603-271-2047.",
+  "sources": {
+    "nh_rsa_149m": {
+      "title": "NH RSA Chapter 149-M, Solid Waste Management (NH General Court, official statute text)",
+      "url": "https://www.gencourt.state.nh.us/rsa/html/X/149-M/149-M-mrg.htm",
+      "last_checked": "2026-12-15"
+    },
+    "nh_rsa_149m_27": {
+      "title": "NH RSA 149-M:27 Disposal Prohibited",
+      "url": "https://www.gencourt.state.nh.us/rsa/html/X/149-M/149-M-27.htm",
+      "last_checked": "2026-12-15"
+    },
+    "paintcare_states": {
+      "title": "PaintCare States (PaintCare, official program site)",
+      "url": "https://www.paintcare.org/paintcare-states/",
+      "last_checked": "2026-12-15"
+    },
+    "nh_des_hhw": {
+      "title": "NH DES Household Hazardous Waste (blocked: HTTP 403, not read; URL as linked from the City of Manchester and City of Portsmouth official pages)",
+      "url": "https://www.des.nh.gov/waste/household-hazardous-waste",
+      "last_checked": "2026-12-15"
+    },
+    "portsmouth_hhw": {
+      "title": "City of Portsmouth Household Hazardous Waste Day (official city page; gives the NH DES HHW phone)",
+      "url": "https://www.portsmouthnh.gov/publicworks/solid-waste-recycling/household-hazardous-waste-day",
+      "last_checked": "2026-12-15"
+    },
+    "manchester_hhw": {
+      "title": "City of Manchester Hazardous Waste (official city page; links to the NH DES HHW page)",
+      "url": "https://www.manchesternh.gov/Departments/Trash-and-Recycling/Hazardous-Waste",
+      "last_checked": "2026-12-15"
+    },
+    "sharon_town": {
+      "title": "Sharon: recycling and public works",
+      "url": "https://sharonnh.gov/faq/resource-guide/",
+      "last_checked": "2026-12-15"
+    },
+    "sharon_source_1": {
+      "title": "Recycling Center - Peterborough, NH (and Sharon Resource Guide)",
+      "url": "https://www.peterboroughnh.gov/departments/public_works/recycling_center.php",
+      "last_checked": "2026-12-15"
+    },
+    "sharon_items_1": {
+      "title": "Sharon: Recycling information (PDF)",
+      "url": "https://www.peterboroughnh.gov/Recycling%20Brochure_2026.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "sharon_items_2": {
+      "title": "Sharon: Disposal prices",
+      "url": "https://www.peterboroughnh.gov/departments/public_works/disposal_prices_.php",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No statewide facility",
+      "detail": "OneTrip found no drop-off facility open to every New Hampshire resident. Towns mostly run their own transfer stations and household hazardous waste days.",
+      "source": "nh_rsa_149m"
+    },
+    {
+      "topic": "Electronics and batteries banned from the trash",
+      "detail": "State law bans electronic devices, wet-cell (car) batteries and, since July 1, 2025, lithium-ion batteries from landfills and incinerators.",
+      "source": "nh_rsa_149m_27"
+    },
+    {
+      "topic": "Mercury items banned from the trash",
+      "detail": "State law says no one may knowingly throw mercury-added products in landfills, transfer stations or incinerators; they must be kept separate for recycling or hazardous waste disposal.",
+      "source": "nh_rsa_149m"
+    },
+    {
+      "topic": "Yard waste banned from landfills",
+      "detail": "State law bans leaves and yard waste from landfills and incinerators.",
+      "source": "nh_rsa_149m_27"
+    },
+    {
+      "topic": "No PaintCare program",
+      "detail": "New Hampshire is not listed on PaintCare's list of states, so there is no PaintCare paint drop-off network here.",
+      "source": "paintcare_states"
+    },
+    {
+      "topic": "State agency site blocked",
+      "detail": "The NH DES website returned HTTP 403 to OneTrip, so its household hazardous waste collection list and recycling advice were not read.",
+      "source": "nh_des_hhw"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "Sharon's own resource guide (undated) and Peterborough's page give the same hours; Peterborough's current page is used as the source.",
+      "source": "sharon_town"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "Accepted items now come from Peterborough's 2026 Recycling Brochure, which the first pass missed.",
+      "source": "sharon_town"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "The 2026 brochure says trash bags are sold at the Recycling Center, but the web page says they are not; where to buy bags is left out.",
+      "source": "sharon_town"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "Latex paint left unknown: the brochure refuses oil-based paints but does not mention latex paint.",
+      "source": "sharon_town"
+    }
+  ],
+  "facilities": {
+    "sharon_dropoff": {
+      "name": "Peterborough Recycling Center",
+      "address": "Scott Mitchell Road, Peterborough, NH 03458",
+      "where": "Peterborough Recycling Center (shared with Sharon)",
+      "regular_hours": {
+        "Tue": [
+          [
+            "08:00",
+            "17:45"
+          ]
+        ],
+        "Wed": [
+          [
+            "08:00",
+            "17:45"
+          ]
+        ],
+        "Fri": [
+          [
+            "08:00",
+            "17:45"
+          ]
+        ],
+        "Sat": [
+          [
+            "08:00",
+            "17:45"
+          ]
+        ]
+      },
+      "phone": "(603) 924-8095",
+      "sources": [
+        "sharon_source_1"
+      ],
+      "schedule_notes": [
+        "Hours as published: Hours: 8:00 a.m. to 5:45 p.m. Tuesday, Wednesday, Friday, and Saturday (Closed Sunday, Monday, Thursday) | 2026 brochure: OPEN 8:00am-5:45pm TUESDAY WEDNESDAY FRIDAY SATURDAY; CLOSED SUNDAY MONDAY THURSDAY HOLIDAYS"
+      ],
+      "closures": [
+        "2026-12-25",
+        "2027-01-01",
+        "2027-11-25",
+        "2027-12-25"
+      ],
+      "closures_checked": false,
+      "eligibility_known": true,
+      "eligibility": [
+        "Permits are required to use the Recycling Center. Permits are available for a $5.00 annual fee, and may be issued to residents of both Peterborough and Sharon.",
+        "The 2026 brochure says the permit is $5 per vehicle per year and must be visibly displayed.",
+        "Non-recyclable waste must go in Peterborough pay-as-you-throw bags (15 gallon $11.50, 33 gallon $23.00 per roll of 10).",
+        "Cash and checks are the only accepted form of payment."
+      ],
+      "prep": []
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "facility",
+        "facility": "sharon_dropoff",
+        "why": "Peterborough Recycling Center takes computers or laptops. Laptops cost $7.00 at the Peterborough Recycling Center.",
+        "sources": [
+          "sharon_source_1",
+          "sharon_town"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "facility",
+        "facility": "sharon_dropoff",
+        "why": "Peterborough Recycling Center takes TVs or other electronics.",
+        "sources": [
+          "sharon_source_1"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip could not find a statewide rule for plastic bags. Check with your town transfer station. Ask Sharon, or call NH Department of Environmental Services (NHDES), Household Hazardous Waste program at 603-271-2047.",
+        "sources": [
+          "nh_rsa_149m"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "New Hampshire is not on PaintCare's list of states, so there is no PaintCare paint drop-off network here. Ask your town about its household hazardous waste collection day. Ask Sharon, or call NH Department of Environmental Services (NHDES), Household Hazardous Waste program at 603-271-2047.",
+          "sources": [
+            "paintcare_states"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "New Hampshire is not on PaintCare's list of states with a paint drop-off program, and OneTrip could not read the state's own advice on latex paint. Ask your town transfer station. Ask Sharon, or call NH Department of Environmental Services (NHDES), Household Hazardous Waste program at 603-271-2047.",
+          "sources": [
+            "paintcare_states"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. New Hampshire is not on PaintCare's list of states, so there is no PaintCare paint drop-off network here. Ask your town about its household hazardous waste collection day. New Hampshire is not on PaintCare's list of states with a paint drop-off program, and OneTrip could not read the state's own advice on latex paint. Ask your town transfer station. Ask Sharon, or call NH Department of Environmental Services (NHDES), Household Hazardous Waste program at 603-271-2047.",
+          "sources": [
+            "paintcare_states"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "State law limits mercury in alkaline batteries sold in New Hampshire, but OneTrip could not read state advice on throwing them away. Ask your town transfer station. Ask Sharon, or call NH Department of Environmental Services (NHDES), Household Hazardous Waste program at 603-271-2047.",
+          "sources": [
+            "nh_rsa_149m"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "facility",
+          "facility": "sharon_dropoff",
+          "why": "Peterborough Recycling Center takes rechargeable batteries.",
+          "sources": [
+            "sharon_source_1"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "facility",
+          "facility": "sharon_dropoff",
+          "why": "Peterborough Recycling Center takes car batteries.",
+          "sources": [
+            "sharon_source_1"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. State law limits mercury in alkaline batteries sold in New Hampshire, but OneTrip could not read state advice on throwing them away. Ask your town transfer station. Since July 1, 2025, New Hampshire law (RSA 149-M:27) bans lithium-ion batteries from landfills and incinerators. Ask your town transfer station or household hazardous waste day how to recycle them; OneTrip found no statewide drop-off site. New Hampshire law (RSA 149-M:27) bans wet-cell batteries, such as car batteries, from landfills and incinerators. Ask your town transfer station how it takes them. Ask Sharon, or call NH Department of Environmental Services (NHDES), Household Hazardous Waste program at 603-271-2047.",
+          "sources": [
+            "nh_rsa_149m",
+            "nh_rsa_149m_27"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "facility",
+        "facility": "sharon_dropoff",
+        "why": "Peterborough Recycling Center takes used motor oil.",
+        "sources": [
+          "sharon_source_1"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "In New Hampshire, towns and regions hold their own household hazardous waste collection days. OneTrip could not read the state's list (the NH DES site blocked us), so check your town for dates or call NH DES at 603-271-2047. Ask Sharon, or call NH Department of Environmental Services (NHDES), Household Hazardous Waste program at 603-271-2047.",
+        "sources": [
+          "nh_des_hhw",
+          "portsmouth_hhw"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "facility",
+        "facility": "sharon_dropoff",
+        "why": "Peterborough Recycling Center takes clothes or textiles. Clothing, shoes, bedding, curtains and rags must be bagged and put in the clothing boxes; no wet or dirty textiles.",
+        "sources": [
+          "sharon_source_1",
+          "sharon_town"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "facility",
+        "facility": "sharon_dropoff",
+        "why": "Peterborough Recycling Center takes brush and leaves. Brush 22 inches or less in diameter, no stumps. Leaves, pine needles, grass and garden waste must be out of plastic bags.",
+        "sources": [
+          "sharon_source_1",
+          "sharon_town"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "sharon_town",
+          "nh_rsa_149m"
+        ],
+        "why": "OneTrip couldn't confirm Sharon's curbside pickup for paper and cardboard. Ask Sharon, or call NH Department of Environmental Services (NHDES), Household Hazardous Waste program at 603-271-2047."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "OneTrip could not find a statewide rule for empty aerosol cans. Ask your town transfer station. Ask Sharon, or call NH Department of Environmental Services (NHDES), Household Hazardous Waste program at 603-271-2047.",
+          "sources": [
+            "nh_rsa_149m"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "OneTrip could not find statewide advice for spray paint cans that are not empty. Ask your town about its household hazardous waste collection day. Ask Sharon, or call NH Department of Environmental Services (NHDES), Household Hazardous Waste program at 603-271-2047.",
+          "sources": [
+            "nh_rsa_149m"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "OneTrip could not find statewide advice for aerosol cans that are not empty. Ask your town about its household hazardous waste collection day. Ask Sharon, or call NH Department of Environmental Services (NHDES), Household Hazardous Waste program at 603-271-2047.",
+          "sources": [
+            "nh_rsa_149m"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. OneTrip could not find statewide advice for spray paint cans that are not empty. Ask your town about its household hazardous waste collection day. OneTrip could not find statewide advice for aerosol cans that are not empty. Ask your town about its household hazardous waste collection day. Ask Sharon, or call NH Department of Environmental Services (NHDES), Household Hazardous Waste program at 603-271-2047.",
+          "sources": [
+            "nh_rsa_149m"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "facility",
+        "facility": "sharon_dropoff",
+        "why": "Peterborough Recycling Center takes bottles and cans. All colors of glass jars and bottles, aluminum beverage cans and empty steel food cans. Rinse clean and remove lids.",
+        "sources": [
+          "sharon_items_1"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "facility",
+          "facility": "sharon_dropoff",
+          "why": "Peterborough Recycling Center takes fluorescent tubes. Fluorescent bulbs and CFLs are accepted; remove them from boxes and hand broken bulbs to an attendant.",
+          "sources": [
+            "sharon_items_1"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "facility",
+          "facility": "sharon_dropoff",
+          "why": "Peterborough Recycling Center takes CFLs. Fluorescent bulbs and CFLs are accepted; remove them from boxes and hand broken bulbs to an attendant.",
+          "sources": [
+            "sharon_items_1"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "facility",
+          "facility": "sharon_dropoff",
+          "why": "Peterborough Recycling Center takes LED and older-style bulbs. Halogens and all other light bulbs are accepted; remove them from boxes.",
+          "sources": [
+            "sharon_items_1"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Ask Sharon, or call NH Department of Environmental Services (NHDES), Household Hazardous Waste program at 603-271-2047.",
+          "sources": [
+            "sharon_items_1"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "facility",
+        "facility": "sharon_dropoff",
+        "why": "Peterborough Recycling Center takes car tires. 4 tires per year per registered vehicle, removed from rims. See the attendant about more tires.",
+        "sources": [
+          "sharon_items_1"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "facility",
+          "facility": "sharon_dropoff",
+          "why": "Peterborough Recycling Center takes fridges, freezers and other cooling appliances. Refrigerators, freezers, dehumidifiers and air conditioners cost $15.00.",
+          "sources": [
+            "sharon_items_2"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "facility",
+          "facility": "sharon_dropoff",
+          "why": "Peterborough Recycling Center takes large appliances. Washers, dryers, stoves and dishwashers cost $7.00 at the Peterborough Recycling Center.",
+          "sources": [
+            "sharon_items_2"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "facility",
+          "facility": "sharon_dropoff",
+          "why": "Peterborough Recycling Center takes scrap metal. All large and small pieces of metal. Drain all fluids from engines; no propane tanks or sealed containers.",
+          "sources": [
+            "sharon_items_1"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Ask Sharon, or call NH Department of Environmental Services (NHDES), Household Hazardous Waste program at 603-271-2047.",
+          "sources": [
+            "sharon_items_2",
+            "sharon_items_1"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "facility",
+          "facility": "sharon_dropoff",
+          "why": "Peterborough Recycling Center takes propane tanks. 20 lb propane tanks cost $2.00; see the attendant.",
+          "sources": [
+            "sharon_items_1"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Sharon sends these, so it won't guess. Never put one in the trash or recycling. Ask Sharon, or call NH Department of Environmental Services (NHDES), Household Hazardous Waste program at 603-271-2047.",
+          "sources": [
+            "nh_rsa_149m"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Ask Sharon, or call NH Department of Environmental Services (NHDES), Household Hazardous Waste program at 603-271-2047.",
+          "sources": [
+            "sharon_items_1"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "nh_rsa_149m"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

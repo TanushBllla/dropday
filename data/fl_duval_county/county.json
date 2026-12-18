@@ -1,0 +1,310 @@
+{
+ "_about": "Duval County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Duval County",
+ "state": "FL",
+ "sources": {
+  "fl_coj_hhw": {
+   "title": "City of Jacksonville Solid Waste: Household Hazardous Wastes (HHW)",
+   "url": "https://www.coj.net/departments/administrative-services/solid-waste/disposal-operations/household-hazardous-wastes-(hhw)",
+   "date": "undated web page (retrieved 2026-12-16)"
+  },
+  "fl_coj_mobile": {
+   "title": "City of Jacksonville: HHW Mobile Collection Events",
+   "url": "https://www.coj.net/departments/administrative-services/solid-waste/disposal-operations/hhw-mobile-collection-events",
+   "date": "undated web page (retrieved 2026-12-16); last listed date Oct 10, 2026"
+  },
+  "fl_coj_ewaste": {
+   "title": "City of Jacksonville: Electronic Wastes",
+   "url": "https://www.coj.net/departments/administrative-services/solid-waste/recycling/electronic-wastes",
+   "date": "undated web page (retrieved 2026-12-16)"
+  },
+  "fl_coj_oil": {
+   "title": "City of Jacksonville: Used Oil",
+   "url": "https://www.coj.net/departments/administrative-services/solid-waste/recycling/used-oil",
+   "date": "undated web page (retrieved 2026-12-16)"
+  },
+  "fl_coj_curbside": {
+   "title": "City of Jacksonville: Curbside Recycling Do's and Don'ts",
+   "url": "https://www.coj.net/departments/administrative-services/solid-waste/recycling/curbside-recycling",
+   "date": "undated web page (retrieved 2026-12-16)"
+  },
+  "fl_coj_yard": {
+   "title": "City of Jacksonville: Yard Waste",
+   "url": "https://www.coj.net/departments/administrative-services/solid-waste/yard-waste",
+   "date": "undated web page (retrieved 2026-12-16)"
+  },
+  "fl_coj_holiday": {
+   "title": "City of Jacksonville: Holiday Solid Waste Service Schedule",
+   "url": "https://www.coj.net/departments/administrative-services/solid-waste/holiday-schedules",
+   "date": "2026 (Thanksgiving and Christmas 2026 shown)"
+  },
+  "fl_dep_battery": {
+   "title": "Florida DEP: Battery Main Page",
+   "url": "https://floridadep.gov/waste/permitting-compliance-assistance/content/battery-main-page",
+   "date": "undated web page (retrieved 2026-12-16)"
+  },
+  "fl_dep_battery_sheet": {
+   "title": "Florida DEP: Battery Fact Sheet 2024",
+   "url": "https://floridadep.gov/sites/default/files/Battery_Fact_Sheet_2024ver.pdf",
+   "date": "2024"
+  },
+  "fl_dep_takecharge": {
+   "title": "Florida DEP: Take Charge Florida (battery recycling)",
+   "url": "https://floridadep.gov/waste/waste-reduction/content/take-charge-florida",
+   "date": "2024-06-27"
+  },
+  "fl_dep_ewaste": {
+   "title": "Florida DEP: Electronics Waste",
+   "url": "https://floridadep.gov/waste/permitting-compliance-assistance/content/electronics-waste",
+   "date": "undated web page (retrieved 2026-12-16)"
+  },
+  "fl_dep_hhw": {
+   "title": "Florida DEP: Household Hazardous Waste",
+   "url": "https://floridadep.gov/waste/hazardous-waste-permitting/content/household-hazardous-waste",
+   "date": "undated web page (retrieved 2026-12-16)"
+  },
+  "fl_dep_mercury": {
+   "title": "Florida DEP: Mercury Main Page",
+   "url": "https://floridadep.gov/waste/permitting-compliance-assistance/content/mercury-main-page",
+   "date": "undated web page (retrieved 2026-12-16)"
+  },
+  "fl_dep_recycling": {
+   "title": "Florida DEP: Waste Reduction (county recycling coordinators list)",
+   "url": "https://floridadep.gov/waste/waste-reduction",
+   "date": "undated web page (retrieved 2026-12-16)"
+  },
+  "fl_coj_appliances": {
+   "title": "City of Jacksonville: Used Appliances",
+   "url": "https://www.coj.net/departments/administrative-services/solid-waste/recycling/used-appliances",
+   "date": "undated web page (retrieved 2026-12-16)"
+  }
+ },
+ "facilities": {
+  "fl_duval_hhw": {
+   "name": "Jacksonville Household Hazardous Waste Facility",
+   "address": "2675 Commonwealth Avenue, Jacksonville, FL 32254",
+   "where": "City of Jacksonville HHW drop-off. Takes household hazardous waste, large electronics and appliances.",
+   "phone": "(904) 387-8847",
+   "sources": [
+    "fl_coj_hhw",
+    "fl_coj_ewaste"
+   ],
+   "regular_hours": {
+    "Tue": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Open Tuesday to Saturday, 8 AM to 5 PM. Closed Sunday and Monday.",
+    "The city page does not list holiday closure dates. Call before you go on a holiday week."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Free for Duval County residents. Businesses are not accepted for e-waste.",
+    "Limit of 27 gallons of paint and 27 gallons of motor oil in a 30 day period per resident.",
+    "Limit of 3 TVs or CRTs per customer."
+   ],
+   "prep": [
+    "Keep items in original containers if you can.",
+    "Do not mix chemicals."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "facility",
+   "facility": "fl_duval_hhw",
+   "why": "The Jacksonville HHW Facility takes TVs, computer monitors, CPUs, printers and other electronics from Duval residents (limit of 3 TVs or CRTs). Florida DEP says the state has no specific e-waste law, but the city says electronics put out with garbage go to the landfill and are not recycled. The city page does not name laptops, so call first. Flat panel TVs can also be picked up at the curb if you schedule it at (904) 630-2489. Mobile collection events also take e-waste, but no 2027 dates are posted yet.",
+   "sources": [
+    "fl_coj_hhw",
+    "fl_coj_ewaste",
+    "fl_dep_ewaste",
+    "fl_coj_appliances"
+   ]
+  },
+  "plastic_bags": {
+   "route": "home",
+   "facility": null,
+   "why": "Jacksonville does not take plastic grocery or garbage bags in the curbside recycling cart. Do not bag recyclables either. The city page does not list a drop-off for bags.",
+   "sources": [
+    "fl_coj_curbside"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "The city pages we read do not say where to take clothes or textiles. Try the city Waste Wizard or call (904) 630-2489.",
+   "sources": [
+    "fl_coj_curbside"
+   ]
+  },
+  "yard_waste": {
+   "route": "home",
+   "facility": null,
+   "why": "Jacksonville collects yard waste weekly at the curb, set out apart from garbage by 6 AM. Do not use the city carts. Bags must be sealed and weigh under 40 pounds.",
+   "sources": [
+    "fl_coj_yard"
+   ]
+  },
+  "paint_oil": {
+   "route": "facility",
+   "facility": "fl_duval_hhw",
+   "why": "The Jacksonville HHW Facility lists this. It takes paint, varnish, stains, thinners and strippers from Duval residents, up to 27 gallons per 30 days. Free for residents.",
+   "sources": [
+    "fl_coj_hhw"
+   ]
+  },
+  "paint_latex": {
+   "route": "facility",
+   "facility": "fl_duval_hhw",
+   "why": "The Jacksonville HHW Facility lists this. It takes paint from Duval residents, up to 27 gallons per 30 days. Free for residents. The city page does not say dried latex paint may go in the trash.",
+   "sources": [
+    "fl_coj_hhw"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "home",
+   "facility": null,
+   "why": "Florida DEP says alkaline batteries (AA, AAA, C, D, 9-volt) can be thrown in the trash under state law. Do not put them in the recycling cart. If you prefer, the HHW facility is another option.",
+   "sources": [
+    "fl_dep_battery_sheet",
+    "fl_coj_curbside"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "facility",
+   "facility": "fl_duval_hhw",
+   "why": "The Jacksonville HHW Facility lists car batteries and rechargeable batteries. Florida law bans nickel-cadmium and small sealed lead-acid rechargeable batteries from the trash. Florida DEP says to put tape over the terminals of lithium batteries. Stores in the Call2Recycle program also take rechargeables: https://www.call2recycle.org/locator/",
+   "sources": [
+    "fl_coj_hhw",
+    "fl_dep_battery",
+    "fl_dep_battery_sheet",
+    "fl_dep_takecharge"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "facility",
+   "facility": "fl_duval_hhw",
+   "why": "The Jacksonville HHW Facility lists this. It takes car batteries. Florida DEP also says retailers must take back wet-cell lead-acid batteries when you buy a new one.",
+   "sources": [
+    "fl_coj_hhw",
+    "fl_dep_battery_sheet"
+   ]
+  },
+  "motor_oil": {
+   "route": "facility",
+   "facility": "fl_duval_hhw",
+   "why": "The city says used oil is banned from landfills. Duval residents can drop up to 27 gallons per 30 days at the HHW Facility. Many oil retailers also take up to 5 gallons per trip.",
+   "sources": [
+    "fl_coj_oil",
+    "fl_coj_hhw"
+   ]
+  },
+  "household_chemicals": {
+   "route": "facility",
+   "facility": "fl_duval_hhw",
+   "why": "The Jacksonville HHW Facility lists this. It takes pesticides, pool chemicals, cleaners, drain cleaners, fuels, antifreeze and fertilizer. Hazardous waste in household trash is against Jacksonville city code.",
+   "sources": [
+    "fl_coj_hhw"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "facility",
+   "facility": "fl_duval_hhw",
+   "why": "Jacksonville does not take aerosol cans in the curbside recycling cart. The HHW Facility lists aerosol cans.",
+   "sources": [
+    "fl_coj_curbside",
+    "fl_coj_hhw"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "facility",
+   "facility": "fl_duval_hhw",
+   "why": "The Jacksonville HHW Facility lists this. It lists aerosol cans and paint products. Do not put them in the trash or recycling cart.",
+   "sources": [
+    "fl_coj_hhw",
+    "fl_coj_curbside"
+   ]
+  },
+  "aerosol_other": {
+   "route": "facility",
+   "facility": "fl_duval_hhw",
+   "why": "The Jacksonville HHW Facility lists this. It lists aerosol cans. Do not put them in the trash or recycling cart.",
+   "sources": [
+    "fl_coj_hhw",
+    "fl_coj_curbside"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "home",
+   "facility": null,
+   "why": "Jacksonville takes clean, dry paper and corrugated cardboard in the yellow-lid recycling cart every other week. Cardboard must be flat and cut to 2 by 3 feet or smaller. Shredded paper is not accepted.",
+   "sources": [
+    "fl_coj_curbside"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "No 2027 mobile events posted",
+   "detail": "The city mobile HHW and e-waste events page lists dates only through Oct 10, 2026. Check it for 2027 dates.",
+   "source": "fl_coj_mobile"
+  },
+  {
+   "topic": "Mercury bulbs and thermostats",
+   "detail": "Florida DEP says mercury-containing devices such as thermometers and thermostats may not go to any landfill, including from homes. Household fluorescent bulbs are exempt from the state lamp rules, but the HHW Facility lists thermometers, thermostats and fluorescent or CFL bulbs, so take them there.",
+   "source": "fl_dep_mercury"
+  },
+  {
+   "topic": "Holiday closures",
+   "detail": "The city does not publish holiday closure dates for the HHW Facility. Call (904) 387-8847.",
+   "source": "fl_coj_hhw"
+  },
+  {
+   "topic": "Garbage and recycling holidays",
+   "detail": "Curbside collection only moves for Thanksgiving and Christmas. Friday Dec 25, 2026 pickup moves to Saturday Dec 26.",
+   "source": "fl_coj_holiday"
+  }
+ ],
+ "contact": {
+  "name": "City of Jacksonville Solid Waste Division",
+  "phone": "(904) 630-2489",
+  "url": "https://www.coj.net/departments/administrative-services/solid-waste"
+ },
+ "directory": {
+  "title": "Florida DEP Waste Reduction: county recycling coordinators and household hazardous waste",
+  "url": "https://floridadep.gov/waste/hazardous-waste-permitting/content/household-hazardous-waste",
+  "agency": "Florida Department of Environmental Protection"
+ },
+ "unverified": "Textiles not covered by sources. Waste Wizard (JavaScript app) was not read. Whether latex paint can go in the trash is not stated by Duval or the state. Curbside rules in Jacksonville Beach, Atlantic Beach, Neptune Beach and Baldwin were not checked. The HHW Facility page lists no holiday closures and no proof-of-residency rule.",
+ "layer_only": true
+}

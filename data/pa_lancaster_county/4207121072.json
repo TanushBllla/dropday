@@ -1,0 +1,615 @@
+{
+  "region": "East Earl township, Lancaster County, PA",
+  "town": {
+    "name": "East Earl township",
+    "county": "Lancaster County, PA",
+    "geoid": "4207121072",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.pa.gov/agencies/dep/programs-and-services/waste-programs/recycling-in-pennsylvania, call PA DEP Recycling Hotline at 1-800-346-4242.",
+  "sources": {
+    "pa_lcswma_hhw": {
+      "title": "LCSWMA Household Hazardous Waste Facility",
+      "url": "https://lcswma.org/locations/household-hazardous-waste-facility/",
+      "last_checked": "2026-12-15"
+    },
+    "pa_lcswma_locations": {
+      "title": "LCSWMA Locations & Hours (with upcoming holiday hours)",
+      "url": "https://lcswma.org/locations/",
+      "last_checked": "2026-12-15"
+    },
+    "pa_lcswma_frey": {
+      "title": "LCSWMA Frey Farm Landfill",
+      "url": "https://lcswma.org/locations/frey-farm-landfill/",
+      "last_checked": "2026-12-15"
+    },
+    "pa_lcswma_recycling": {
+      "title": "LCSWMA Recycling in Lancaster (the Big 4)",
+      "url": "https://lcswma.org/services/residential/recycling/",
+      "last_checked": "2026-12-15"
+    },
+    "pa_lcswma_faq": {
+      "title": "LCSWMA Frequently Asked Questions",
+      "url": "https://lcswma.org/frequently-asked-questions/",
+      "last_checked": "2026-12-15"
+    },
+    "pa_lcswma_checklist": {
+      "title": "LCSWMA Resident Disposal Checklist (PDF)",
+      "url": "https://lcswma.org/wp-content/uploads/2026/01/Resident-Disposal-Checklist-.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "pa_lcswma_rates": {
+      "title": "LCSWMA Residential Disposal Rates",
+      "url": "https://lcswma.org/services/residential/residential-disposal-rates/",
+      "last_checked": "2026-12-15"
+    },
+    "pa_lcswma_batteries": {
+      "title": "Safe Battery Disposal (LCSWMA)",
+      "url": "https://safebatterydisposal.com/",
+      "last_checked": "2026-12-15"
+    },
+    "pa_dep_electronics": {
+      "title": "PA DEP Electronics",
+      "url": "https://www.pa.gov/agencies/dep/residents/recycling-and-disposal/electronics",
+      "last_checked": "2026-12-15"
+    },
+    "pa_dep_hhw": {
+      "title": "PA DEP Household Hazardous Waste",
+      "url": "https://www.pa.gov/agencies/dep/residents/recycling-and-disposal/household-hazardous-waste",
+      "last_checked": "2026-12-15"
+    },
+    "pa_dep_motoroil": {
+      "title": "PA DEP Motor Oil",
+      "url": "https://www.pa.gov/agencies/dep/residents/recycling-and-disposal/motor-oil",
+      "last_checked": "2026-12-15"
+    },
+    "pa_dep_coordinators": {
+      "title": "PA DEP County Recycling Coordinators",
+      "url": "https://www.pa.gov/agencies/dep/programs-and-services/waste-programs/recycling-in-pennsylvania/public-recycling-resources/county-recycling-coordinators",
+      "last_checked": "2026-12-15"
+    },
+    "pa_dep_recycling": {
+      "title": "PA DEP Recycling in Pennsylvania",
+      "url": "https://www.pa.gov/agencies/dep/programs-and-services/waste-programs/recycling-in-pennsylvania",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No event calendar",
+      "detail": "Lancaster County's HHW service is a permanent drive-thru site, not one-day events. No 2027 event dates are needed.",
+      "source": "pa_lcswma_hhw"
+    },
+    {
+      "topic": "Holiday hours",
+      "detail": "HHW is closed Dec 25, 2026 and Jan 1, 2027. Extended hours Sat Dec 26 and Sat Jan 2, 6:30 AM-12:30 PM.",
+      "source": "pa_lcswma_locations"
+    },
+    {
+      "topic": "Lancaster County residents only",
+      "detail": "The HHW Facility serves Lancaster County residents only and no businesses. Dauphin County residents are told to use the Dauphin County Recycling Center.",
+      "source": "pa_lcswma_hhw"
+    },
+    {
+      "topic": "Fees at other LCSWMA sites",
+      "detail": "LCSWMA's rate page lists TVs and household cleaners as accepted for a fee at the Transfer Station Complex and other sites, while its checklist says they must go to the HHW Facility. OneTrip routes them to the free HHW Facility only.",
+      "source": "pa_lcswma_rates"
+    },
+    {
+      "topic": "Card payment",
+      "detail": "LCSWMA sites accept credit or debit cards only, no cash or checks.",
+      "source": "pa_lcswma_rates"
+    },
+    {
+      "topic": "Curbside",
+      "detail": "LCSWMA does not run curbside trash or recycling. Private haulers and municipalities do, so check your township.",
+      "source": "pa_lcswma_recycling"
+    },
+    {
+      "topic": "Not at HHW",
+      "detail": "Light bulbs (incandescent, LED), empty paint cans, small appliances, microwaves, household tools, medical waste and electric vehicle batteries are not accepted at the HHW Facility.",
+      "source": "pa_lcswma_hhw"
+    },
+    {
+      "topic": "Mercury items",
+      "detail": "The HHW Facility takes mercury items such as fluorescent bulbs, ballasts, thermometers and thermostats, up to 30 per month.",
+      "source": "pa_lcswma_hhw"
+    },
+    {
+      "topic": "Frey Farm eligibility",
+      "detail": "Frey Farm's page says Lancaster and select counties' waste only. Call if you live outside Lancaster County.",
+      "source": "pa_lcswma_frey"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Lancaster County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "pa_lcswma_hhw"
+    }
+  ],
+  "facilities": {
+    "lcswma_hhw": {
+      "name": "LCSWMA Household Hazardous Waste Facility (drive-thru)",
+      "address": "1299 Harrisburg Pike, Lancaster, PA 17603",
+      "where": "Same campus as the LCSWMA Transfer Station Complex and Main Office, Lancaster.",
+      "regular_hours": {
+        "Mon": [
+          [
+            "07:00",
+            "16:00"
+          ]
+        ],
+        "Tue": [
+          [
+            "07:00",
+            "16:00"
+          ]
+        ],
+        "Wed": [
+          [
+            "07:00",
+            "16:00"
+          ]
+        ],
+        "Thu": [
+          [
+            "07:00",
+            "16:00"
+          ]
+        ],
+        "Fri": [
+          [
+            "07:00",
+            "16:00"
+          ]
+        ],
+        "Sat": [
+          [
+            "07:00",
+            "11:00"
+          ]
+        ]
+      },
+      "phone": "(717) 397-9968",
+      "sources": [
+        "pa_lcswma_hhw",
+        "pa_lcswma_locations",
+        "pa_lcswma_batteries"
+      ],
+      "schedule_notes": [
+        "Mon-Fri 7 AM-4 PM, Sat 7 AM-11 AM.",
+        "Extended holiday hours: Sat Dec 26, 2026 and Sat Jan 2, 2027, 6:30 AM-12:30 PM.",
+        "Hours can change for large projects and holidays, so call ahead."
+      ],
+      "closures": [
+        "2026-12-25",
+        "2027-01-01"
+      ],
+      "closures_checked": true,
+      "eligibility_known": true,
+      "eligibility": [
+        "Lancaster County residents only. Call if you live outside the county.",
+        "Households only. Businesses are not accepted."
+      ],
+      "prep": [
+        "Free for Lancaster County residents.",
+        "Electronics: limit of 10 items per day per customer. Wipe your data first, LCSWMA does not.",
+        "Automotive fluids: no container larger than 5 gallons. Propane tanks 20 lbs or less.",
+        "Mercury items (fluorescent bulbs, thermostats, thermometers): up to 30 per month.",
+        "Not accepted: electric vehicle batteries, empty paint cans, incandescent and LED bulbs, medical waste, appliances, microwaves, small kitchen appliances, household tools, lawn tools."
+      ],
+      "event_dates": {
+        "2026-12-26": [
+          [
+            "06:30",
+            "12:30"
+          ]
+        ],
+        "2027-01-02": [
+          [
+            "06:30",
+            "12:30"
+          ]
+        ]
+      }
+    },
+    "lcswma_frey_farm": {
+      "name": "LCSWMA Frey Farm Landfill (yard waste drop-off)",
+      "address": "3049 River Road, Conestoga, PA 17516",
+      "where": "Landfill scale house, Conestoga (southern Lancaster County).",
+      "regular_hours": {
+        "Mon": [
+          [
+            "07:00",
+            "15:30"
+          ]
+        ],
+        "Tue": [
+          [
+            "07:00",
+            "15:30"
+          ]
+        ],
+        "Wed": [
+          [
+            "07:00",
+            "15:30"
+          ]
+        ],
+        "Thu": [
+          [
+            "07:00",
+            "15:30"
+          ]
+        ],
+        "Fri": [
+          [
+            "07:00",
+            "15:30"
+          ]
+        ]
+      },
+      "phone": "(717) 397-9968",
+      "sources": [
+        "pa_lcswma_frey",
+        "pa_lcswma_locations",
+        "pa_lcswma_rates",
+        "pa_lcswma_checklist"
+      ],
+      "schedule_notes": [
+        "Mon-Fri 7 AM-3:30 PM. Also open the 2nd and 4th Saturday of each month, 7 AM-11 AM.",
+        "Card only (credit or debit), no cash or checks. Tarp open loads.",
+        "Yard waste fee: $30 per ton, $15 minimum (rates page)."
+      ],
+      "closures": [
+        "2026-12-25",
+        "2027-01-01"
+      ],
+      "closures_checked": true,
+      "eligibility_known": true,
+      "eligibility": [
+        "The Frey Farm page says Lancaster and select counties' waste only. Call if you live outside Lancaster County.",
+        "Yard waste must be non-commercially hauled."
+      ],
+      "prep": [
+        "Yard waste: leaves, grass clippings, shrubbery, tree branches and stumps under 12 inches across.",
+        "Yard waste is only accepted at Frey Farm Landfill, not at the other LCSWMA sites."
+      ]
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "facility",
+        "facility": "lcswma_hhw",
+        "why": "LCSWMA takes desktop computers, laptops, monitors and televisions for free from Lancaster County residents at its drive-thru HHW Facility. Limit 10 items per day per customer. Pennsylvania's Covered Device Recycling Act requires manufacturers to offer recycling for TVs, computers and monitors.",
+        "sources": [
+          "pa_lcswma_hhw",
+          "pa_lcswma_checklist",
+          "pa_dep_electronics"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "facility",
+        "facility": "lcswma_hhw",
+        "why": "LCSWMA takes desktop computers, laptops, monitors and televisions for free from Lancaster County residents at its drive-thru HHW Facility. Limit 10 items per day per customer. Pennsylvania's Covered Device Recycling Act requires manufacturers to offer recycling for TVs, computers and monitors.",
+        "sources": [
+          "pa_lcswma_hhw",
+          "pa_lcswma_checklist",
+          "pa_dep_electronics"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "home",
+        "why": "No trip needed: LCSWMA says bags are not in the Big 4 (cardboard, bottles and jugs with necks, metal cans, glass jars and bottles). Anything else goes in the regular trash. Retail bag drop-offs were not checked.",
+        "sources": [
+          "pa_lcswma_recycling"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "facility",
+          "facility": "lcswma_hhw",
+          "why": "LCSWMA takes liquid paint, stains, thinners and turpentine for free from Lancaster County residents. Dried-out or empty cans go in the regular trash.",
+          "sources": [
+            "pa_lcswma_hhw"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "facility",
+          "facility": "lcswma_hhw",
+          "why": "Liquid latex paint can go to the HHW Facility for free. If the paint is dried up in the can, or the can is empty, put it in the regular trash.",
+          "sources": [
+            "pa_lcswma_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "facility",
+          "facility": "lcswma_hhw",
+          "why": "LCSWMA takes liquid paint, stains, thinners and turpentine for free from Lancaster County residents. Dried-out or empty cans go in the regular trash.",
+          "sources": [
+            "pa_lcswma_hhw"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "facility",
+          "facility": "lcswma_hhw",
+          "why": "LCSWMA says do not put batteries in the trash. Lancaster County residents can bring them to the HHW Facility for free. Alkaline cells are not a fire risk, but LCSWMA still takes them.",
+          "sources": [
+            "pa_lcswma_batteries",
+            "pa_lcswma_hhw"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "facility",
+          "facility": "lcswma_hhw",
+          "why": "Rechargeable and lithium batteries and cell phones go to the HHW Facility for free, never in trash or recycling. Some retailers such as Home Depot, Lowes and Staples also take rechargeables. Electric vehicle batteries are not accepted at the HHW Facility. For e-bike batteries, contact the retailer or manufacturer, or call LCSWMA.",
+          "sources": [
+            "pa_lcswma_batteries",
+            "pa_lcswma_hhw"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "facility",
+          "facility": "lcswma_hhw",
+          "why": "The HHW Facility takes batteries including automotive ones, for free from Lancaster County residents.",
+          "sources": [
+            "pa_lcswma_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "facility",
+          "facility": "lcswma_hhw",
+          "why": "LCSWMA says do not put batteries in the trash. Lancaster County residents can bring them to the HHW Facility for free. Alkaline cells are not a fire risk, but LCSWMA still takes them.",
+          "sources": [
+            "pa_lcswma_batteries",
+            "pa_lcswma_hhw"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "facility",
+        "facility": "lcswma_hhw",
+        "why": "The HHW Facility takes automotive fluids for free from Lancaster County residents, in containers of 5 gallons or less. Call (717) 397-9968 to confirm used motor oil. PA DEP also points to RecycleSearch and your county recycling coordinator.",
+        "sources": [
+          "pa_lcswma_hhw",
+          "pa_dep_motoroil"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "facility",
+        "facility": "lcswma_hhw",
+        "why": "Household cleaners, pool chemicals, lawn and garden chemicals, adhesives and fuel are accepted for free at the HHW Facility. PA DEP urges residents to use HHW collections instead of the trash.",
+        "sources": [
+          "pa_lcswma_hhw",
+          "pa_dep_hhw"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "LCSWMA's recycling and HHW pages do not list clothing or textiles. Call LCSWMA at (717) 397-9968 or ask your county recycling coordinator. Call PA DEP Recycling Hotline at 1-800-346-4242.",
+        "sources": [
+          "pa_lcswma_recycling",
+          "pa_lcswma_hhw",
+          "pa_dep_coordinators"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "facility",
+        "facility": "lcswma_frey_farm",
+        "why": "Frey Farm Landfill takes leaves, grass clippings, shrubbery and tree branches under 12 inches across from residents who haul it themselves. LCSWMA's rate page lists $30 per ton, $15 minimum. LCSWMA says yard waste is only accepted there.",
+        "sources": [
+          "pa_lcswma_frey",
+          "pa_lcswma_rates",
+          "pa_lcswma_checklist"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "pa_lcswma_recycling",
+          "pa_lcswma_faq"
+        ],
+        "why": "OneTrip couldn't confirm East Earl township's curbside pickup for paper and cardboard. Call PA DEP Recycling Hotline at 1-800-346-4242."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "LCSWMA's HHW list does not mention aerosol cans. Call LCSWMA at (717) 397-9968 before you go. Call PA DEP Recycling Hotline at 1-800-346-4242.",
+          "sources": [
+            "pa_lcswma_hhw"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "LCSWMA lists liquid paint but does not name spray paint cans. Call (717) 397-9968 to ask if the HHW Facility takes them. Call PA DEP Recycling Hotline at 1-800-346-4242.",
+          "sources": [
+            "pa_lcswma_hhw"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "LCSWMA's HHW list does not name other aerosol products. Call (717) 397-9968 before you go. Call PA DEP Recycling Hotline at 1-800-346-4242.",
+          "sources": [
+            "pa_lcswma_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. LCSWMA lists liquid paint but does not name spray paint cans. Call (717) 397-9968 to ask if the HHW Facility takes them. LCSWMA's HHW list does not name other aerosol products. Call (717) 397-9968 before you go. Call PA DEP Recycling Hotline at 1-800-346-4242.",
+          "sources": [
+            "pa_lcswma_hhw"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find East Earl township's policy for bottles and cans, so it won't guess. Call PA DEP Recycling Hotline at 1-800-346-4242.",
+        "sources": [
+          "pa_dep_coordinators"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find East Earl township's policy for fluorescent tubes, so it won't guess. Call PA DEP Recycling Hotline at 1-800-346-4242.",
+          "sources": [
+            "pa_dep_coordinators"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find East Earl township's policy for CFLs, so it won't guess. Call PA DEP Recycling Hotline at 1-800-346-4242.",
+          "sources": [
+            "pa_dep_coordinators"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find East Earl township's policy for LED and older-style bulbs, so it won't guess. Call PA DEP Recycling Hotline at 1-800-346-4242.",
+          "sources": [
+            "pa_dep_coordinators"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call PA DEP Recycling Hotline at 1-800-346-4242.",
+          "sources": [
+            "pa_dep_coordinators"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find East Earl township's policy for car tires, so it won't guess. Call PA DEP Recycling Hotline at 1-800-346-4242.",
+        "sources": [
+          "pa_dep_coordinators"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find East Earl township's policy for fridges, freezers and other cooling appliances, so it won't guess. Call PA DEP Recycling Hotline at 1-800-346-4242.",
+          "sources": [
+            "pa_dep_coordinators"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find East Earl township's policy for large appliances, so it won't guess. Call PA DEP Recycling Hotline at 1-800-346-4242.",
+          "sources": [
+            "pa_dep_coordinators"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find East Earl township's policy for scrap metal, so it won't guess. Call PA DEP Recycling Hotline at 1-800-346-4242.",
+          "sources": [
+            "pa_dep_coordinators"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call PA DEP Recycling Hotline at 1-800-346-4242.",
+          "sources": [
+            "pa_dep_coordinators"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find East Earl township's policy for propane tanks, so it won't guess. Call PA DEP Recycling Hotline at 1-800-346-4242.",
+          "sources": [
+            "pa_dep_coordinators"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where East Earl township sends these, so it won't guess. Never put one in the trash or recycling. Call PA DEP Recycling Hotline at 1-800-346-4242.",
+          "sources": [
+            "pa_lcswma_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call PA DEP Recycling Hotline at 1-800-346-4242.",
+          "sources": [
+            "pa_dep_coordinators"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "pa_lcswma_hhw"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

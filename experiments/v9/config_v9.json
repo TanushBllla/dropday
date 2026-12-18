@@ -1,0 +1,56 @@
+{
+  "name": "v9",
+  "settings": {
+    "word_ngrams": [
+      1,
+      2
+    ],
+    "char_ngrams": [
+      2,
+      4
+    ],
+    "char_weight": 1.0,
+    "C": 10,
+    "features": "hybrid",
+    "embedding": "minishlab/potion-base-8M",
+    "extra_training": [
+      {
+        "path": "data/train_v9.csv",
+        "weight_supported": 1.0,
+        "weight_not_supported": 1.0
+      },
+      {
+        "path": "data/external/toronto_v9_train.csv",
+        "weight_supported": 1.0,
+        "weight_not_supported": 0.05
+      }
+    ]
+  },
+  "policy": {
+    "min_score": 0.8,
+    "min_margin": 0.0,
+    "pair_margin": 0.75,
+    "ambiguous_terms": true,
+    "extra_pairs": [
+      [
+        "battery",
+        "electronics"
+      ],
+      [
+        "battery",
+        "laptop"
+      ]
+    ],
+    "unsupported_margin": 0.0,
+    "split_multi": true,
+    "split_guard": true,
+    "aerosol_check": true,
+    "extra_terms": true
+  },
+  "chosen_on": "grouped 5-fold CV on data/train.csv + 1,809 labeled Toronto Waste Wizard rows, seeds [42, 43, 44] (results/v8_selection.md)",
+  "validation": {
+    "train_csv_top_choice_accuracy": 0.9138
+  },
+  "status": "SHIPPED 2026-11-21 by the project owner's decision, although it failed gate checks G1 and G4 narrowly (results/v8_report.md). v3 is kept in baseline/v3-2026-11-09 for rollback.",
+  "date": "2026-11-09"
+}

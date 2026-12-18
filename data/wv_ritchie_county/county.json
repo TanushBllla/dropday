@@ -1,0 +1,281 @@
+{
+ "_about": "Ritchie County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Ritchie County",
+ "state": "WV",
+ "sources": {
+  "wv_dep_recycling_directory": {
+   "title": "WVDEP West Virginia Materials Recycling Directory (PDF)",
+   "url": "https://apps.dep.wv.gov/Documents/REAP/Recycling/WV%20Recycling%20Directory.pdf",
+   "date": "Revised 2023"
+  },
+  "wv_dep_reap_recycling": {
+   "title": "WVDEP REAP: Recycling and Waste Reduction",
+   "url": "https://dep.wv.gov/environmental-advocate/reap/recycling/Pages/default.aspx",
+   "date": "undated web page"
+  },
+  "wv_dep_reap_ced": {
+   "title": "WVDEP REAP: Covered Electronic Devices (CED) Program",
+   "url": "https://dep.wv.gov/environmental-advocate/reap/cedprogram/Pages/default.aspx",
+   "date": "undated web page"
+  },
+  "wv_dep_reap_home": {
+   "title": "WVDEP REAP home page (recycling, e-waste, landfill free days)",
+   "url": "https://dep.wv.gov/environmental-advocate/reap/Pages/default.aspx",
+   "date": "undated web page"
+  },
+  "wv_swmb_swa_contacts": {
+   "title": "WV Solid Waste Management Board: SWA Contacts (Ritchie County SWA)",
+   "url": "https://swmb.wv.gov/swa-contacts",
+   "date": "undated web page (site shows 2026 copyright)"
+  },
+  "wv_tagis_recycle_map": {
+   "title": "WVDEP interactive recycling map (search by ZIP and material)",
+   "url": "https://tagis.dep.wv.gov/recycle/",
+   "date": "undated web page"
+  },
+  "wv_ritchie_county_site": {
+   "title": "Ritchie County official site, Other County Government Agencies (lists no solid waste authority)",
+   "url": "https://ritchiecounty.wv.gov/countygovernmentagencies/Pages/othercountygovernmentagencies.aspx",
+   "date": "undated web page"
+  },
+  "wv_tagis_recycle_data": {
+   "title": "WVDEP interactive recycling map data feed (Ritchie County Recycling Center record: hours, materials)",
+   "url": "https://tagis.dep.wv.gov/tagisapi/recycle/all",
+   "date": "undated web page (read 2026-12-16)"
+  }
+ },
+ "facilities": {
+  "wv_ritchie_county_recycling_center": {
+   "name": "Ritchie County Recycling Center (Ritchie County Solid Waste Authority)",
+   "address": "358 South Main St. (Route 16), Ellenboro, WV 26346",
+   "where": "Ellenboro, on Route 16. Mailing address is P.O. Box 161, Ellenboro, WV 26346.",
+   "phone": "304-869-3571",
+   "sources": [
+    "wv_tagis_recycle_data",
+    "wv_tagis_recycle_map",
+    "wv_dep_recycling_directory",
+    "wv_swmb_swa_contacts"
+   ],
+   "regular_hours": {
+    "Thu": [
+     [
+      "09:00",
+      "15:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "13:00",
+      "18:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "09:00",
+      "13:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "The state recycling map lists hours Thursday 9 am to 3 pm, Friday 1 pm to 6 pm, Saturday 9 am to 1 pm. The 2023 state directory gives no hours.",
+    "Electronics are taken only on the 1st Saturday of each month, 9 am to noon. Call for which types.",
+    "No holiday closures or seasonal changes are posted. The state says to call ahead to confirm current information."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": false,
+   "eligibility": [
+    "The state map and directory do not say who may use it. It is run by the Ritchie County Solid Waste Authority. Call to confirm it is open to you."
+   ],
+   "prep": [
+    "Call 304-869-3571 first; the state says to call ahead to confirm.",
+    "The state map lists: aluminum and steel cans, automotive items, car batteries, scrap metal, corrugated cardboard, mixed paper, paperboard, brown, clear and green glass, plastics #1, #2, #4 and #5, plastic bags and film, and electronics (call for types).",
+    "It does not list paint, household chemicals, motor oil or tires."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "verify",
+   "facility": null,
+   "why": "The Ritchie County Recycling Center in Ellenboro takes electronics only on the 1st Saturday of each month, 9 am to noon; call 304-869-3571 for which types. The state also points to Staples or Best Buy and to free maker takeback for screens 4 inches or larger.",
+   "sources": [
+    "wv_tagis_recycle_data",
+    "wv_dep_reap_recycling",
+    "wv_dep_reap_ced"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "The state map lists plastic bags and film at the Ritchie County Recycling Center in Ellenboro (Thu 9-3, Fri 1-6, Sat 9-1). It does not say who may use it, so call 304-869-3571 first. The state also says grocery or department stores take bags.",
+   "sources": [
+    "wv_tagis_recycle_data",
+    "wv_dep_reap_recycling"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "The state pages checked do not cover used clothing or textiles. Ask the Ritchie County SWA at 304-869-3571.",
+   "sources": [
+    "wv_dep_reap_recycling"
+   ]
+  },
+  "yard_waste": {
+   "route": "verify",
+   "facility": null,
+   "why": "The state pages checked do not say how to dispose of yard waste in Ritchie County. Ask the Ritchie County SWA at 304-869-3571.",
+   "sources": [
+    "wv_dep_reap_recycling",
+    "wv_swmb_swa_contacts"
+   ]
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "No official page found lists a Ritchie County drop-off for oil-based paint. Call the Ritchie County SWA at 304-869-3571 or REAP at 1-800-322-5530.",
+   "sources": [
+    "wv_dep_reap_recycling"
+   ]
+  },
+  "paint_latex": {
+   "route": "verify",
+   "facility": null,
+   "why": "No official page found says how to dispose of latex paint in Ritchie County. Call the Ritchie County SWA at 304-869-3571 or REAP at 1-800-322-5530.",
+   "sources": [
+    "wv_dep_reap_recycling"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "verify",
+   "facility": null,
+   "why": "The state points to the EPA household battery page and does not give a Ritchie County rule. Ask the Ritchie County SWA at 304-869-3571.",
+   "sources": [
+    "wv_dep_reap_recycling"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "verify",
+   "facility": null,
+   "why": "The state links to EPA pages on lithium-ion and household batteries but names no Ritchie County drop-off. Check the state recycling map or call REAP at 1-800-322-5530.",
+   "sources": [
+    "wv_dep_reap_recycling",
+    "wv_tagis_recycle_map"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "verify",
+   "facility": null,
+   "why": "The state map and directory list car batteries at the Ritchie County Recycling Center, 358 South Main St., Ellenboro (Thu 9-3, Fri 1-6, Sat 9-1). It does not say who may use it, so call 304-869-3571 first.",
+   "sources": [
+    "wv_tagis_recycle_data",
+    "wv_dep_recycling_directory"
+   ]
+  },
+  "motor_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "The state says to take used motor oil to local auto shops or parts stores and to confirm with the location first. It names none in Ritchie County.",
+   "sources": [
+    "wv_dep_reap_recycling"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "The state recycling pages checked do not mention household hazardous waste or a Ritchie County collection. Call the Ritchie County SWA at 304-869-3571.",
+   "sources": [
+    "wv_dep_reap_recycling",
+    "wv_dep_reap_home"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "No official page found covers empty aerosol cans in Ritchie County. Ask the Ritchie County SWA at 304-869-3571.",
+   "sources": [
+    "wv_dep_reap_recycling"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "No official page found covers cans that still hold spray paint. Do not guess. Ask the Ritchie County SWA at 304-869-3571.",
+   "sources": [
+    "wv_dep_reap_recycling"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "No official page found covers cans that still hold product. Ask the Ritchie County SWA at 304-869-3571.",
+   "sources": [
+    "wv_dep_reap_recycling"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "verify",
+   "facility": null,
+   "why": "No official page found describes curbside paper pickup in Ritchie County. The state map lists cardboard, mixed paper and paperboard at the Ritchie County Recycling Center in Ellenboro (Thu 9-3, Fri 1-6, Sat 9-1); call 304-869-3571 to confirm you may use it.",
+   "sources": [
+    "wv_tagis_recycle_data",
+    "wv_dep_recycling_directory"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "Who may use the recycling center",
+   "detail": "The state recycling map posts hours for the Ritchie County Recycling Center (Thu 9-3, Fri 1-6, Sat 9-1) but does not say who may use it. Items stay verify until that is confirmed; call 304-869-3571.",
+   "source": "wv_tagis_recycle_data"
+  },
+  {
+   "topic": "Official county pages are thin",
+   "detail": "The Ritchie County site lists no solid waste authority. The county SWA contact comes from the state Solid Waste Management Board. The recycling center's own page is a Facebook group, which is not an official source and was not used.",
+   "source": "wv_ritchie_county_site"
+  },
+  {
+   "topic": "Landfill free days",
+   "detail": "DEP says most public landfills have free days when residents can bring rubbish without paying. Check with your local Solid Waste Authority for dates. No Ritchie County dates found.",
+   "source": "wv_dep_reap_home"
+  },
+  {
+   "topic": "E-waste law",
+   "detail": "The 2010 statewide landfill ban on covered electronics was removed in 2016. County or regional solid waste authorities may ban them where recycling is available. Whether Ritchie has done so was not found.",
+   "source": "wv_dep_reap_ced"
+  },
+  {
+   "topic": "Directory age",
+   "detail": "The state recycling directory was revised in 2023. It says to call to confirm hours, address and materials.",
+   "source": "wv_dep_recycling_directory"
+  },
+  {
+   "topic": "No 2027 event dates",
+   "detail": "No one-day collection events for Ritchie County were found.",
+   "source": "wv_dep_reap_recycling"
+  },
+  {
+   "topic": "Sources disagree",
+   "detail": "The 2023 state directory lists only cans, automotive items, car batteries and scrap metal with no hours. The state map lists more materials and hours. Call before you go.",
+   "source": "wv_dep_recycling_directory"
+  },
+  {
+   "topic": "Electronics day",
+   "detail": "Electronics are taken at the Ritchie County Recycling Center only on the 1st Saturday of each month, 9 am to noon.",
+   "source": "wv_tagis_recycle_data"
+  }
+ ],
+ "contact": {
+  "name": "WVDEP REAP (Recycling and Litter Programs)",
+  "phone": "1-800-322-5530",
+  "url": "https://dep.wv.gov/environmental-advocate/reap/recycling/Pages/default.aspx"
+ },
+ "directory": {
+  "title": "WV Materials Recycling Directory and interactive recycling map",
+  "url": "https://tagis.dep.wv.gov/recycle/",
+  "agency": "West Virginia Department of Environmental Protection (REAP)"
+ },
+ "unverified": "Not found: any official Ritchie County SWA website; who may use the recycling center; holiday closures; household hazardous waste, paint, textile, yard waste and aerosol rules; PaintCare-type or mercury thermostat programs; whether Ritchie bans electronics from landfills. Hours and materials for the recycling center come only from the undated state map data.",
+ "layer_only": true
+}

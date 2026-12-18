@@ -1,0 +1,376 @@
+{
+  "region": "District 2 area, Claiborne County, MS",
+  "town": {
+    "name": "District 2 area",
+    "county": "Claiborne County, MS",
+    "geoid": "2802190837",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.mdeq.ms.gov/land/waste-division/, call MDEQ Waste Division (solid waste and recycling) at 601-961-5171.",
+  "sources": {
+    "ms_mdeq_facilities": {
+      "title": "MDEQ Active Solid Waste Facility Listing, Aug 2026",
+      "url": "https://www.mdeq.ms.gov/wp-content/uploads/2026/08/Active-Solid-Waste-Facility-Listing-Aug-2026.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "ms_mdeq_hhw_guide": {
+      "title": "MDEQ Consumer's Guide to Household Hazardous Waste",
+      "url": "https://www.mdeq.ms.gov/wp-content/uploads/2017/06/HHWGuide.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "ms_mdeq_ewaste_local": {
+      "title": "MDEQ Electronic Waste: Local Government Collection Programs",
+      "url": "https://www.mdeq.ms.gov/land/waste-division/solid-waste-management-programs/electronic-waste/local-government-collection-programs/",
+      "last_checked": "2026-12-15"
+    },
+    "ms_mdeq_computer_recycling": {
+      "title": "MDEQ Computer Recycling Guidance",
+      "url": "https://www.mdeq.ms.gov/land/waste-division/solid-waste-management-programs/recycling/faqs/computers-and-electronics/electronics/",
+      "last_checked": "2026-12-15"
+    },
+    "claiborne_site": {
+      "title": "Claiborne County, Mississippi official website (maintenance notice)",
+      "url": "https://claibornecountyms.gov/",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "County website down",
+      "detail": "The county site (claibornecountyms.gov) returns 503 service unavailable. No official county page on hours or recycling could be read.",
+      "source": "claiborne_site"
+    },
+    {
+      "topic": "No hazardous waste or e-waste program found",
+      "detail": "No Claiborne County household hazardous waste event, electronics drop-off or recycling program was found on an official page. No 2027 event dates are posted.",
+      "source": "ms_mdeq_ewaste_local"
+    },
+    {
+      "topic": "State pages are old",
+      "detail": "MDEQ's household hazardous waste guide is undated and was posted in 2017. Store take-back offers in it may have changed.",
+      "source": "ms_mdeq_hhw_guide"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Claiborne County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "ms_mdeq_facilities"
+    }
+  ],
+  "facilities": {},
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "MDEQ lists no Claiborne County electronics drop-off. It says to ask your county solid waste coordinator or board of supervisors. The county website was down on 2026-12-16, so call the county rubbish site at 601-437-3410 before you go. Call MDEQ Waste Division (solid waste and recycling) at 601-961-5171.",
+        "sources": [
+          "ms_mdeq_ewaste_local",
+          "ms_mdeq_computer_recycling",
+          "claiborne_site"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "MDEQ lists no Claiborne County electronics drop-off. It says to ask your county solid waste coordinator or board of supervisors. The county website was down on 2026-12-16, so call the county rubbish site at 601-437-3410 before you go. Call MDEQ Waste Division (solid waste and recycling) at 601-961-5171.",
+        "sources": [
+          "ms_mdeq_ewaste_local",
+          "ms_mdeq_computer_recycling",
+          "claiborne_site"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The Mississippi pages we checked do not say where to take plastic bags. Ask the county before you go. Call MDEQ Waste Division (solid waste and recycling) at 601-961-5171.",
+        "sources": [
+          "ms_mdeq_hhw_guide"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "MDEQ says to take oil-based paint to a household hazardous waste event if your area has one. As a last resort it says to mix it with kitty litter, let it dry fully, and put it in the trash. No Claiborne County event was found. Call MDEQ Waste Division (solid waste and recycling) at 601-961-5171.",
+          "sources": [
+            "ms_mdeq_hhw_guide"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "home",
+          "why": "No trip needed: MDEQ's guide says that as a very last option you can let latex paint dry out in a covered dry place for a week or two, or mix it with kitty litter and let it dry. Then the dry can can go in your regular trash. Usable paint can be donated.",
+          "sources": [
+            "ms_mdeq_hhw_guide"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. MDEQ says to take oil-based paint to a household hazardous waste event if your area has one. As a last resort it says to mix it with kitty litter, let it dry fully, and put it in the trash. No Claiborne County event was found. No trip needed: MDEQ's guide says that as a very last option you can let latex paint dry out in a covered dry place for a week or two, or mix it with kitty litter and let it dry. Then the dry can can go in your regular trash. Usable paint can be donated. Call MDEQ Waste Division (solid waste and recycling) at 601-961-5171.",
+          "sources": [
+            "ms_mdeq_hhw_guide"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "home",
+          "why": "No trip needed: MDEQ says ordinary alkaline batteries are almost impossible to recycle and should go in the household trash.",
+          "sources": [
+            "ms_mdeq_hhw_guide"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "MDEQ says rechargeable, lithium and button batteries can be recycled. Call 1-800-8-BATTERY to find the nearest drop-off site. OneTrip cannot pick a store for you. Call MDEQ Waste Division (solid waste and recycling) at 601-961-5171.",
+          "sources": [
+            "ms_mdeq_hhw_guide"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "Mississippi law bans car batteries from landfills. A retailer that sells you a battery must take your old one back. A repair shop or recycler may also take it. Call MDEQ Waste Division (solid waste and recycling) at 601-961-5171.",
+          "sources": [
+            "ms_mdeq_hhw_guide"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. No trip needed: MDEQ says ordinary alkaline batteries are almost impossible to recycle and should go in the household trash. MDEQ says rechargeable, lithium and button batteries can be recycled. Call 1-800-8-BATTERY to find the nearest drop-off site. OneTrip cannot pick a store for you. Mississippi law bans car batteries from landfills. A retailer that sells you a battery must take your old one back. A repair shop or recycler may also take it. Call MDEQ Waste Division (solid waste and recycling) at 601-961-5171.",
+          "sources": [
+            "ms_mdeq_hhw_guide"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "MDEQ says never dump used oil or put it in the trash. It says Advance Auto Parts, AutoZone and Walmart Tire and Lube take up to 3 gallons from the public. That guide is undated, so call the store first. Call MDEQ Waste Division (solid waste and recycling) at 601-961-5171.",
+        "sources": [
+          "ms_mdeq_hhw_guide"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "MDEQ says to take household chemicals to a household hazardous waste event if your area has one. No Claiborne County event was found. Call MDEQ at 601-961-5171 (number from MDEQ's undated guide) or the county rubbish site at 601-437-3410. Call MDEQ Waste Division (solid waste and recycling) at 601-961-5171.",
+        "sources": [
+          "ms_mdeq_hhw_guide",
+          "claiborne_site"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The Mississippi pages we checked do not say where to take old clothes or fabric. Donation is the usual route; ask the county. Call MDEQ Waste Division (solid waste and recycling) at 601-961-5171.",
+        "sources": [
+          "ms_mdeq_hhw_guide"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "Claiborne County's own website is down for maintenance, so its rubbish site hours and accepted items could not be checked. The county runs a Class I rubbish site at 1119 Romola Rd, Port Gibson. Call 601-437-3410 to ask if it takes yard waste and when it is open. Call MDEQ Waste Division (solid waste and recycling) at 601-961-5171.",
+        "sources": [
+          "ms_mdeq_facilities",
+          "claiborne_site"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "ms_mdeq_hhw_guide"
+        ],
+        "why": "OneTrip couldn't confirm District 2 area's curbside pickup for paper and cardboard. Call MDEQ Waste Division (solid waste and recycling) at 601-961-5171."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "home",
+          "why": "No trip needed: MDEQ says an empty aerosol can may be recycled with steel cans or at a scrap yard, or put in the household trash.",
+          "sources": [
+            "ms_mdeq_hhw_guide"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "MDEQ says to use up the can or give it away, or take it to a household hazardous waste event if one is held. No Claiborne County event was found. Call MDEQ Waste Division (solid waste and recycling) at 601-961-5171.",
+          "sources": [
+            "ms_mdeq_hhw_guide"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "MDEQ says to use up the can or give it away, or take it to a household hazardous waste event if one is held. No Claiborne County event was found. Call MDEQ Waste Division (solid waste and recycling) at 601-961-5171.",
+          "sources": [
+            "ms_mdeq_hhw_guide"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. MDEQ says to use up the can or give it away, or take it to a household hazardous waste event if one is held. No Claiborne County event was found. Call MDEQ Waste Division (solid waste and recycling) at 601-961-5171.",
+          "sources": [
+            "ms_mdeq_hhw_guide"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find District 2 area's policy for bottles and cans, so it won't guess. Call MDEQ Waste Division (solid waste and recycling) at 601-961-5171.",
+        "sources": [
+          "ms_mdeq_facilities"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 2 area's policy for fluorescent tubes, so it won't guess. Call MDEQ Waste Division (solid waste and recycling) at 601-961-5171.",
+          "sources": [
+            "ms_mdeq_facilities"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 2 area's policy for CFLs, so it won't guess. Call MDEQ Waste Division (solid waste and recycling) at 601-961-5171.",
+          "sources": [
+            "ms_mdeq_facilities"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 2 area's policy for LED and older-style bulbs, so it won't guess. Call MDEQ Waste Division (solid waste and recycling) at 601-961-5171.",
+          "sources": [
+            "ms_mdeq_facilities"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call MDEQ Waste Division (solid waste and recycling) at 601-961-5171.",
+          "sources": [
+            "ms_mdeq_facilities"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find District 2 area's policy for car tires, so it won't guess. Call MDEQ Waste Division (solid waste and recycling) at 601-961-5171.",
+        "sources": [
+          "ms_mdeq_facilities"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 2 area's policy for fridges, freezers and other cooling appliances, so it won't guess. Call MDEQ Waste Division (solid waste and recycling) at 601-961-5171.",
+          "sources": [
+            "ms_mdeq_facilities"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 2 area's policy for large appliances, so it won't guess. Call MDEQ Waste Division (solid waste and recycling) at 601-961-5171.",
+          "sources": [
+            "ms_mdeq_facilities"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 2 area's policy for scrap metal, so it won't guess. Call MDEQ Waste Division (solid waste and recycling) at 601-961-5171.",
+          "sources": [
+            "ms_mdeq_facilities"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call MDEQ Waste Division (solid waste and recycling) at 601-961-5171.",
+          "sources": [
+            "ms_mdeq_facilities"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 2 area's policy for propane tanks, so it won't guess. Call MDEQ Waste Division (solid waste and recycling) at 601-961-5171.",
+          "sources": [
+            "ms_mdeq_facilities"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where District 2 area sends these, so it won't guess. Never put one in the trash or recycling. Call MDEQ Waste Division (solid waste and recycling) at 601-961-5171.",
+          "sources": [
+            "ms_mdeq_facilities"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call MDEQ Waste Division (solid waste and recycling) at 601-961-5171.",
+          "sources": [
+            "ms_mdeq_facilities"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "ms_mdeq_facilities"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

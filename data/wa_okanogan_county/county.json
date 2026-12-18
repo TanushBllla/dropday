@@ -1,0 +1,614 @@
+{
+ "_about": "Okanogan County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Okanogan County",
+ "state": "WA",
+ "sources": {
+  "wa_ok_swpage": {
+   "title": "Okanogan County Public Works: Solid Waste & Recycle (hours, holiday notice)",
+   "url": "https://www.okanogancounty.org/520/Solid-Waste-Recycle",
+   "date": "undated web page, viewed 2026-12-16"
+  },
+  "wa_ok_mrw": {
+   "title": "Okanogan County: Moderate Risk Waste",
+   "url": "https://www.okanogancounty.org/532/Moderate-Risk-Waste",
+   "date": "undated web page, viewed 2026-12-16"
+  },
+  "wa_ok_recycling": {
+   "title": "Okanogan County: Recycling (drop-off locations)",
+   "url": "https://www.okanogancounty.org/530/Recycling",
+   "date": "undated web page, viewed 2026-12-16"
+  },
+  "wa_ok_rates": {
+   "title": "Okanogan County Central Landfill & Transfer Stations: Rates and Hours of Operation (PDF)",
+   "url": "https://www.okanogancounty.org/DocumentCenter/View/5269/SW-RATES-AND-HOURS-PDF",
+   "date": "undated PDF"
+  },
+  "wa_ok_holidays": {
+   "title": "Okanogan County Solid Waste 2026 Holiday Closures (PDF)",
+   "url": "https://www.okanogancounty.org/DocumentCenter/View/5171/2026-Holiday-Closures",
+   "date": "2026"
+  },
+  "wa_ok_hhw_central": {
+   "title": "Central Landfill Household Hazardous Waste flyer (PDF)",
+   "url": "https://www.okanogancounty.org/DocumentCenter/View/8946/CENTRAL-HOUSEHOLD-HAZARDOUS-WASTE-FLIER-102026pdf",
+   "date": "undated flyer (file name says 10/2026)"
+  },
+  "wa_ok_hhw_twisp": {
+   "title": "Twisp Household Hazardous Waste flyer (PDF)",
+   "url": "https://www.okanogancounty.org/DocumentCenter/View/8943/TWISP-HOUSEHOLD-HAZARDOUS-WASTEpdf",
+   "date": "undated flyer"
+  },
+  "wa_ok_recyclables": {
+   "title": "Okanogan County Recycle Center: Acceptable Recycling Items (PDF)",
+   "url": "https://www.okanogancounty.org/DocumentCenter/View/1449/Acceptable-Recycling-Items-PDF",
+   "date": "undated PDF"
+  },
+  "wa_ok_yard": {
+   "title": "Okanogan County Yard Waste at Central Landfill (PDF)",
+   "url": "https://www.okanogancounty.org/DocumentCenter/View/1440/Central-Landfill-Yard-Debris-PDF",
+   "date": "undated PDF (program started March 21, 2024)"
+  },
+  "wa_ecy_ecycle": {
+   "title": "Ecology: E-Cycle Washington",
+   "url": "https://ecology.wa.gov/waste-toxics/reducing-recycling-waste/our-recycling-programs/electronics-e-cycle",
+   "date": "undated web page, viewed 2026-12-16"
+  },
+  "wa_ecy_paint": {
+   "title": "Ecology: Paint stewardship (PaintCare)",
+   "url": "https://ecology.wa.gov/waste-toxics/reducing-recycling-waste/our-recycling-programs/paint-stewardship",
+   "date": "undated web page, viewed 2026-12-16 (mentions 2025 annual report)"
+  },
+  "wa_ecy_battery": {
+   "title": "Ecology: Battery stewardship",
+   "url": "https://ecology.wa.gov/waste-toxics/reducing-recycling-waste/our-recycling-programs/battery-stewardship",
+   "date": "updated after Dec. 14, 2026"
+  },
+  "wa_ecy_lights": {
+   "title": "Ecology: Mercury lights (LightRecycle)",
+   "url": "https://ecology.wa.gov/waste-toxics/reducing-recycling-waste/our-recycling-programs/mercury-lights",
+   "date": "undated web page, viewed 2026-12-16"
+  },
+  "wa_1800recycle": {
+   "title": "1-800-RECYCLE hotline and online database (Ecology)",
+   "url": "https://1800recycle.wa.gov/",
+   "date": "undated web page, viewed 2026-12-16"
+  }
+ },
+ "facilities": {
+  "central_landfill": {
+   "name": "Okanogan County Central Landfill (garbage, yard waste, motor oil)",
+   "address": "241 B&O North Road, Okanogan, WA 98840",
+   "where": "Main county landfill, 241 B&O North Road, Okanogan.",
+   "phone": "509-422-2602",
+   "sources": [
+    "wa_ok_swpage",
+    "wa_ok_rates",
+    "wa_ok_yard",
+    "wa_ok_recyclables"
+   ],
+   "regular_hours": {
+    "Tue": [
+     [
+      "09:00",
+      "16:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "09:00",
+      "16:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "09:00",
+      "16:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "09:00",
+      "16:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "09:00",
+      "16:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Open 9 am to 4 pm Tuesday to Saturday all year; Tuesday to Friday it stays open to 5 pm June 1 to August 31. The landfill cell closes at 3:30 pm. Closed Sunday and Monday."
+   ],
+   "closures": [
+    "2026-12-25",
+    "2026-12-26",
+    "2027-01-01"
+   ],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "County facility. Garbage is charged by weight; household yard waste is free."
+   ],
+   "prep": [
+    "Yard waste: weigh in and out on the scale, secure the load, no plastic bags.",
+    "Motor oil: clean used oil, up to 15 gallons per day."
+   ]
+  },
+  "central_recycling": {
+   "name": "Okanogan County Recycle Center (Central Landfill)",
+   "address": "241 B&O North Road, Okanogan, WA 98840",
+   "where": "Recycling center at the Central Landfill.",
+   "phone": "509-422-2602",
+   "sources": [
+    "wa_ok_recycling",
+    "wa_ok_rates",
+    "wa_ok_recyclables"
+   ],
+   "regular_hours": {
+    "Tue": [
+     [
+      "09:00",
+      "15:30"
+     ]
+    ],
+    "Wed": [
+     [
+      "09:00",
+      "15:30"
+     ]
+    ],
+    "Thu": [
+     [
+      "09:00",
+      "15:30"
+     ]
+    ],
+    "Fri": [
+     [
+      "09:00",
+      "15:30"
+     ]
+    ],
+    "Sat": [
+     [
+      "09:00",
+      "15:30"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Tuesday to Saturday 9 am to 3:30 pm on the Recycling page and the rates sheet. The Solid Waste page lists a light recycle facility Tuesday to Friday, but the rates sheet says light recycling is Saturday only 10 am to 3 pm. Call to confirm."
+   ],
+   "closures": [
+    "2026-12-25",
+    "2026-12-26",
+    "2027-01-01"
+   ],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "County facility."
+   ],
+   "prep": [
+    "Recyclables must be clean and separated. Cardboard must be corrugated, dry and flat."
+   ]
+  },
+  "central_hhw": {
+   "name": "Okanogan County Central Landfill Household Hazardous Waste Facility",
+   "address": "241 B&O North Road, Okanogan, WA 98840",
+   "where": "Household hazardous waste facility at the Central Landfill.",
+   "phone": "509-422-2602",
+   "sources": [
+    "wa_ok_hhw_central",
+    "wa_ok_mrw",
+    "wa_ok_rates",
+    "wa_ok_recyclables"
+   ],
+   "regular_hours": {
+    "Sat": [
+     [
+      "10:00",
+      "15:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Saturdays only, 10 am to 3 pm, except holidays and when it is below 20 degrees F."
+   ],
+   "closures": [
+    "2026-12-26"
+   ],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "Okanogan County residents only; not for businesses. Small quantity generators should call for help.",
+    "Free."
+   ],
+   "prep": [
+    "Limit 15 containers or 15 gallons per visit. No containers over 5 gallons, no unlabeled or leaking containers.",
+    "Carry in cardboard boxes. Do not mix products.",
+    "Do not bring agricultural, commercial, radioactive or medical waste, explosives (fertilizer counts), unknown cylinders or poisonous gases."
+   ]
+  },
+  "twisp_transfer": {
+   "name": "Twisp Transfer Station",
+   "address": "12 Twisp Airport Road, Twisp, WA 98856",
+   "where": "Transfer station at the Twisp airport.",
+   "phone": "509-997-2025",
+   "sources": [
+    "wa_ok_swpage",
+    "wa_ok_rates"
+   ],
+   "regular_hours": {
+    "Tue": [
+     [
+      "10:00",
+      "16:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "10:00",
+      "16:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "09:00",
+      "16:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Sept 1 to May 31: Tuesday, Thursday 10 am to 4 pm and Saturday 9 am to 4 pm. June 1 to Aug 31 it is also open Wednesday and Friday 10 am to 4 pm."
+   ],
+   "closures": [
+    "2026-12-25",
+    "2026-12-26",
+    "2027-01-01"
+   ],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "County facility."
+   ],
+   "prep": [
+    "Motor oil: up to 15 gallons per day."
+   ]
+  },
+  "twisp_hhw": {
+   "name": "Twisp Household Hazardous Waste (Twisp Transfer Station)",
+   "address": "12 Twisp Airport Road, Twisp, WA 98856",
+   "where": "Moderate risk waste facility at the Twisp Transfer Station.",
+   "phone": "509-997-2025",
+   "sources": [
+    "wa_ok_hhw_twisp",
+    "wa_ok_mrw"
+   ],
+   "regular_hours": {},
+   "event_dates": {
+    "2027-01-14": [
+     [
+      "12:00",
+      "15:00"
+     ]
+    ],
+    "2027-02-11": [
+     [
+      "12:00",
+      "15:00"
+     ]
+    ],
+    "2027-03-11": [
+     [
+      "12:00",
+      "15:00"
+     ]
+    ],
+    "2027-04-08": [
+     [
+      "12:00",
+      "15:00"
+     ]
+    ],
+    "2027-05-13": [
+     [
+      "12:00",
+      "15:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Sept 1 to May 31: 2nd Thursday of the month, 12 to 3 pm. June 1 to Aug 31: 2nd and 4th Thursdays. Not open on holidays or below 20 degrees F. Dates listed are the 2nd Thursdays through May 2027, worked out from the posted rule; the county has not posted individual dates.",
+    "Dates are worked out from the county rule, not posted individually. Closed on holidays and, Sept to May, below 20 degrees F, so call 509-997-2025 or 509-422-2602 first."
+   ],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Okanogan County residents only; not for businesses. Small quantity generators should call for help.",
+    "Free."
+   ],
+   "prep": [
+    "Limit 15 containers or 15 gallons per visit. No containers over 5 gallons, no unlabeled or leaking containers.",
+    "Carry in cardboard boxes. Do not mix products."
+   ]
+  },
+  "bridgeport_transfer": {
+   "name": "Bridgeport Bar Transfer Station",
+   "address": "25 Perkins Road, Bridgeport, WA 98813",
+   "where": "Transfer station near Bridgeport.",
+   "phone": "509-686-4242",
+   "sources": [
+    "wa_ok_swpage",
+    "wa_ok_rates"
+   ],
+   "regular_hours": {
+    "Tue": [
+     [
+      "10:00",
+      "16:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "10:00",
+      "16:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "09:00",
+      "16:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "The rates sheet lists the address as Brewster; the county page says Bridgeport. Takes cash or check only."
+   ],
+   "closures": [
+    "2026-12-25",
+    "2026-12-26",
+    "2027-01-01"
+   ],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "County facility."
+   ],
+   "prep": [
+    "Motor oil: up to 15 gallons per day."
+   ]
+  },
+  "ellisforde_transfer": {
+   "name": "Ellisforde Transfer Station",
+   "address": "65 Swanson Mill Road, Oroville, WA 98844",
+   "where": "Transfer station and light recycle site near Oroville and Tonasket.",
+   "phone": "509-476-3910",
+   "sources": [
+    "wa_ok_swpage",
+    "wa_ok_rates"
+   ],
+   "regular_hours": {
+    "Tue": [
+     [
+      "09:00",
+      "16:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "09:00",
+      "16:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "09:00",
+      "16:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "09:00",
+      "16:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "09:00",
+      "14:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Light recycle facility is open the 1st and 3rd Thursday of the month, 10 am to 2 pm; the county does not say what it takes."
+   ],
+   "closures": [
+    "2026-12-25",
+    "2026-12-26",
+    "2027-01-01"
+   ],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "County facility."
+   ],
+   "prep": [
+    "Motor oil: up to 15 gallons per day."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "verify",
+   "facility": null,
+   "why": "Washington's free E-Cycle program takes TVs, computers, laptops, monitors, tablets and e-readers. No Okanogan County site lists electronics, so find a collector with the E-Cycle locator or call 1-800-RECYCLE (1-800-732-9253) and call ahead.",
+   "sources": [
+    "wa_ecy_ecycle",
+    "wa_1800recycle"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county recycling list takes plastic jugs, not bags, and Ecology does not say where to take them. Call 509-422-2602 to ask.",
+   "sources": [
+    "wa_ok_recyclables"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "Neither the county nor Ecology pages list textiles. Call 1-800-RECYCLE or 509-422-2602.",
+   "sources": [
+    "wa_1800recycle"
+   ]
+  },
+  "yard_waste": {
+   "route": "facility",
+   "facility": "central_landfill",
+   "why": "The Central Landfill takes household yard waste at no cost: branches, leaves, grass, plants. No plastic bags, dirt or rocks, and the load must be weighed in and out.",
+   "sources": [
+    "wa_ok_yard"
+   ]
+  },
+  "paint_oil": {
+   "route": "facility",
+   "facility": "central_hhw",
+   "why": "The county household hazardous waste site takes unwanted paints and solvents free on Saturdays, 10 am to 3 pm. Limit 15 containers or gallons. Twisp (2nd Thursday, noon to 3 pm) also takes household hazardous waste.",
+   "sources": [
+    "wa_ok_hhw_central",
+    "wa_ok_hhw_twisp"
+   ]
+  },
+  "paint_latex": {
+   "route": "facility",
+   "facility": "central_hhw",
+   "why": "The county household hazardous waste site takes unwanted paints free on Saturdays, 10 am to 3 pm. PaintCare also takes house paint at retail drop-offs; use the locator at the Ecology paint page and call ahead. The pages do not say dried latex paint may go in the trash.",
+   "sources": [
+    "wa_ok_hhw_central",
+    "wa_ecy_paint"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "facility",
+   "facility": "central_hhw",
+   "why": "The county household hazardous waste site lists batteries (Saturdays, 10 am to 3 pm), free. Washington's battery stewardship drop-off network does not start until July 1, 2027.",
+   "sources": [
+    "wa_ok_hhw_central",
+    "wa_ecy_battery"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "facility",
+   "facility": "central_hhw",
+   "why": "The county recycling list says the Central Landfill hazardous waste site takes unbroken rechargeable batteries on Saturdays, 10 am to 3 pm. Washington's battery stewardship drop-offs start July 1, 2027.",
+   "sources": [
+    "wa_ok_recyclables",
+    "wa_ecy_battery"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "facility",
+   "facility": "central_hhw",
+   "why": "The county recycling list says the Central Landfill hazardous waste site takes unbroken automotive and household rechargeable batteries on Saturdays, 10 am to 3 pm, free. Washington's battery stewardship program does not cover vehicle (wet cell) batteries. Call 509-422-2602 if unsure.",
+   "sources": [
+    "wa_ok_recyclables",
+    "wa_ecy_battery"
+   ]
+  },
+  "motor_oil": {
+   "route": "facility",
+   "facility": "central_landfill",
+   "why": "Clean used motor oil is accepted at all county sites, up to 15 gallons per day. Other sites: Twisp, Bridgeport and Ellisforde transfer stations.",
+   "sources": [
+    "wa_ok_recyclables",
+    "wa_ok_rates"
+   ]
+  },
+  "household_chemicals": {
+   "route": "facility",
+   "facility": "central_hhw",
+   "why": "The county household hazardous waste site takes cleaners, pesticides, antifreeze, solvents and pool supplies free on Saturdays, 10 am to 3 pm. Label must say poison, caustic, flammable, etc. Twisp (2nd Thursday, noon to 3 pm) also takes household hazardous waste.",
+   "sources": [
+    "wa_ok_hhw_central",
+    "wa_ok_hhw_twisp"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages do not mention aerosol cans. Call 509-422-2602 to ask.",
+   "sources": [
+    "wa_ok_swpage"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages do not list spray paint cans, and PaintCare does not take aerosols. Call 509-422-2602 before going.",
+   "sources": [
+    "wa_ecy_paint",
+    "wa_ok_hhw_central"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages do not list aerosol cans. Call 509-422-2602 before going.",
+   "sources": [
+    "wa_ok_hhw_central"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "facility",
+   "facility": "central_recycling",
+   "why": "The Okanogan County Recycle Center takes corrugated cardboard (dry, flat), newsprint, office paper, magazines and cereal boxes, Tuesday to Saturday, 9 am to 3:30 pm. Unstaffed drop-off bins are also in Conconully, Okanogan, Omak, Oroville (Ellisforde), and Pateros. The pages do not mention curbside pickup.",
+   "sources": [
+    "wa_ok_recyclables",
+    "wa_ok_recycling"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "Hours differ between county pages",
+   "detail": "The Solid Waste page lists a Central light recycle facility Tuesday to Friday, but the rates sheet says Saturday only, 10 am to 3 pm. Call 509-422-2602.",
+   "source": "wa_ok_swpage"
+  },
+  {
+   "topic": "Closed Dec 25-26, 2026 and Jan 1, 2027",
+   "detail": "All county solid waste sites are closed Sunday and Monday and on holidays. No 2027 holiday list beyond Jan 1 is posted yet.",
+   "source": "wa_ok_holidays"
+  },
+  {
+   "topic": "Twisp hazardous waste dates",
+   "detail": "Posted as a monthly rule only (2nd Thursday), with no individual dates, and it closes below 20 degrees F.",
+   "source": "wa_ok_hhw_twisp"
+  },
+  {
+   "topic": "Washington battery program",
+   "detail": "Statewide battery drop-offs start July 1, 2027 (portable batteries). Ecology conditionally approved the plan Dec. 14, 2026.",
+   "source": "wa_ecy_battery"
+  },
+  {
+   "topic": "Electronics, paint, lights are retail programs",
+   "detail": "E-Cycle, PaintCare and LightRecycle use store and local drop-off locators, not one county site.",
+   "source": "wa_ecy_ecycle"
+  }
+ ],
+ "contact": {
+  "name": "Okanogan County Solid Waste (Central Landfill); statewide: 1-800-RECYCLE",
+  "phone": "509-422-2602 (county); 1-800-732-9253 (state)",
+  "url": "https://www.okanogancounty.org/520/Solid-Waste-Recycle"
+ },
+ "directory": {
+  "title": "1-800-RECYCLE: Washington recycling hotline and online database",
+  "url": "https://1800recycle.wa.gov/",
+  "agency": "Washington State Department of Ecology"
+ },
+ "unverified": "Only county pages, county PDFs and Ecology pages were read. The E-Cycle and PaintCare locators were not opened, and no Okanogan County electronics collector was confirmed. Facility eligibility for non-hazardous transfer station use is not stated on county pages (assumed open to county users). Mercury bulbs, thermostats and any state trash ban on electronics were not confirmed on the pages read. Dates for Twisp hazardous waste were computed from the posted rule. Lead-acid routing relies on one phrase ('automotive rechargeable batteries') in the county recycling list.",
+ "layer_only": true
+}

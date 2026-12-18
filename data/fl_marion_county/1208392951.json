@@ -1,0 +1,369 @@
+{
+  "region": "Reddick-McIntosh area, Marion County, FL",
+  "town": {
+    "name": "Reddick-McIntosh area",
+    "county": "Marion County, FL",
+    "geoid": "1208392951",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.marionfl.org/agencies-departments/departments-facilities-offices/solid-waste, call Marion County Solid Waste (phone appears on several county pages per a search summary, not read directly); state: Florida DEP 850-245-8707 at 352-671-8465.",
+  "sources": {
+    "fl_dep_hhw": {
+      "title": "Household Hazardous Waste (Florida DEP)",
+      "url": "https://floridadep.gov/waste/permitting-compliance-assistance/content/household-hazardous-waste",
+      "last_checked": "2026-12-15"
+    },
+    "fl_dep_battery": {
+      "title": "Battery Recycling and Disposal (Florida DEP guide)",
+      "url": "https://floridadep.gov/sites/default/files/Battery%20Recycling%20and%20Disposal-web.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "fl_marion_solidwaste": {
+      "title": "Marion County Solid Waste pages (marionfl.org and utilities.marionfl.org both returned 403 to automated access)",
+      "url": "https://www.marionfl.org/agencies-departments/departments-facilities-offices/solid-waste/hours-locations",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "County pages blocked",
+      "detail": "marionfl.org and utilities.marionfl.org returned 403 to automated requests, so no Marion County facility, hours or eligibility could be confirmed. No facilities are listed.",
+      "source": "fl_marion_solidwaste"
+    },
+    {
+      "topic": "Leads to check by hand",
+      "detail": "A web search summary of the county pages suggested recycling centers (Baseline, Dunnellon, Forest Corner, Fort McCoy, Martel, Newton, Weirsdale) take electronics and some household hazardous waste, but this was not read from the page and is not confirmed.",
+      "source": "fl_marion_solidwaste"
+    },
+    {
+      "topic": "Phone and lead details unconfirmed",
+      "detail": "A search summary of county pages gave 352-671-8465 (Mon-Fri 8-5, 5601 SE 66th St, Ocala), 18 recycling centers, and 2026 holiday hours posted, but OneTrip could not read the pages. None of it is used as a facility, hours or closure.",
+      "source": "fl_marion_solidwaste"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Marion County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "fl_dep_hhw"
+    }
+  ],
+  "facilities": {},
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "Marion County's own solid waste pages refused automated access, so OneTrip could not read the current sites and hours. Call Marion County Solid Waste at 352-671-8465 or check the county site before you go. Call Marion County Solid Waste (phone appears on several county pages per a search summary, not read directly); state: Florida DEP 850-245-8707 at 352-671-8465.",
+        "sources": [
+          "fl_marion_solidwaste"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "Marion County's own solid waste pages refused automated access, so OneTrip could not read the current sites and hours. Call Marion County Solid Waste at 352-671-8465 or check the county site before you go. Call Marion County Solid Waste (phone appears on several county pages per a search summary, not read directly); state: Florida DEP 850-245-8707 at 352-671-8465.",
+        "sources": [
+          "fl_marion_solidwaste"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "Marion County's own solid waste pages refused automated access, so OneTrip could not read the current sites and hours. Call Marion County Solid Waste at 352-671-8465 or check the county site before you go. Call Marion County Solid Waste (phone appears on several county pages per a search summary, not read directly); state: Florida DEP 850-245-8707 at 352-671-8465.",
+        "sources": [
+          "fl_marion_solidwaste"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "Florida DEP lists paint, pool chemicals, cleaners and pesticides as household hazardous waste and says not to put them in the trash or pour them out; take them to your county household hazardous waste program. OneTrip could not confirm Marion County's site or hours; call 352-671-8465. Call Marion County Solid Waste (phone appears on several county pages per a search summary, not read directly); state: Florida DEP 850-245-8707 at 352-671-8465.",
+          "sources": [
+            "fl_dep_hhw",
+            "fl_marion_solidwaste"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "Florida DEP lists paint, pool chemicals, cleaners and pesticides as household hazardous waste and says not to put them in the trash or pour them out; take them to your county household hazardous waste program. OneTrip could not confirm Marion County's site or hours; call 352-671-8465. Call Marion County Solid Waste (phone appears on several county pages per a search summary, not read directly); state: Florida DEP 850-245-8707 at 352-671-8465.",
+          "sources": [
+            "fl_dep_hhw",
+            "fl_marion_solidwaste"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. Florida DEP lists paint, pool chemicals, cleaners and pesticides as household hazardous waste and says not to put them in the trash or pour them out; take them to your county household hazardous waste program. OneTrip could not confirm Marion County's site or hours; call 352-671-8465. Call Marion County Solid Waste (phone appears on several county pages per a search summary, not read directly); state: Florida DEP 850-245-8707 at 352-671-8465.",
+          "sources": [
+            "fl_dep_hhw",
+            "fl_marion_solidwaste"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "home",
+          "why": "No trip needed: florida DEP's battery guide (printed 02/16) says alkaline batteries can be disposed of in the trash.",
+          "sources": [
+            "fl_dep_battery"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "Florida DEP says rechargeable, lithium-ion, NiMH, NiCd and button batteries should be recycled, not trashed. Take them to a county household hazardous waste site or a retailer found at call2recycle.org. OneTrip could not confirm a Marion County site; call 352-671-8465. Call Marion County Solid Waste (phone appears on several county pages per a search summary, not read directly); state: Florida DEP 850-245-8707 at 352-671-8465.",
+          "sources": [
+            "fl_dep_battery",
+            "fl_dep_hhw"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "Florida DEP's battery guide lists wet-cell lead acid batteries as a type to recycle, not trash. OneTrip could not confirm a Marion County drop-off; call 352-671-8465. Call Marion County Solid Waste (phone appears on several county pages per a search summary, not read directly); state: Florida DEP 850-245-8707 at 352-671-8465.",
+          "sources": [
+            "fl_dep_battery"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. No trip needed: florida DEP's battery guide (printed 02/16) says alkaline batteries can be disposed of in the trash. Florida DEP says rechargeable, lithium-ion, NiMH, NiCd and button batteries should be recycled, not trashed. Take them to a county household hazardous waste site or a retailer found at call2recycle.org. OneTrip could not confirm a Marion County site; call 352-671-8465. Florida DEP's battery guide lists wet-cell lead acid batteries as a type to recycle, not trash. OneTrip could not confirm a Marion County drop-off; call 352-671-8465. Call Marion County Solid Waste (phone appears on several county pages per a search summary, not read directly); state: Florida DEP 850-245-8707 at 352-671-8465.",
+          "sources": [
+            "fl_dep_battery",
+            "fl_dep_hhw"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "Marion County's own solid waste pages refused automated access, so OneTrip could not read the current sites and hours. Call Marion County Solid Waste at 352-671-8465 or check the county site before you go. Call Marion County Solid Waste (phone appears on several county pages per a search summary, not read directly); state: Florida DEP 850-245-8707 at 352-671-8465.",
+        "sources": [
+          "fl_marion_solidwaste"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "Florida DEP lists paint, pool chemicals, cleaners and pesticides as household hazardous waste and says not to put them in the trash or pour them out; take them to your county household hazardous waste program. OneTrip could not confirm Marion County's site or hours; call 352-671-8465. Call Marion County Solid Waste (phone appears on several county pages per a search summary, not read directly); state: Florida DEP 850-245-8707 at 352-671-8465.",
+        "sources": [
+          "fl_dep_hhw",
+          "fl_marion_solidwaste"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "Marion County's own solid waste pages refused automated access, so OneTrip could not read the current sites and hours. Call Marion County Solid Waste at 352-671-8465 or check the county site before you go. Call Marion County Solid Waste (phone appears on several county pages per a search summary, not read directly); state: Florida DEP 850-245-8707 at 352-671-8465.",
+        "sources": [
+          "fl_marion_solidwaste"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "Marion County's own solid waste pages refused automated access, so OneTrip could not read the current sites and hours. Call Marion County Solid Waste at 352-671-8465 or check the county site before you go. Call Marion County Solid Waste (phone appears on several county pages per a search summary, not read directly); state: Florida DEP 850-245-8707 at 352-671-8465.",
+        "sources": [
+          "fl_marion_solidwaste"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "fl_marion_solidwaste"
+        ],
+        "why": "OneTrip couldn't confirm Reddick-McIntosh area's curbside pickup for paper and cardboard. Call Marion County Solid Waste (phone appears on several county pages per a search summary, not read directly); state: Florida DEP 850-245-8707 at 352-671-8465."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "Marion County's own solid waste pages refused automated access, so OneTrip could not read the current sites and hours. Call Marion County Solid Waste at 352-671-8465 or check the county site before you go. Call Marion County Solid Waste (phone appears on several county pages per a search summary, not read directly); state: Florida DEP 850-245-8707 at 352-671-8465.",
+          "sources": [
+            "fl_marion_solidwaste"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "Florida DEP does not say how to handle aerosol cans; it says every county runs a household hazardous waste program. Marion County's own solid waste pages refused automated access (403), so OneTrip could not read the current sites and hours. Call Marion County Solid Waste at 352-671-8465 before you go. Call Marion County Solid Waste (phone appears on several county pages per a search summary, not read directly); state: Florida DEP 850-245-8707 at 352-671-8465.",
+          "sources": [
+            "fl_dep_hhw",
+            "fl_marion_solidwaste"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "Florida DEP does not say how to handle aerosol cans; it says every county runs a household hazardous waste program. Marion County's own solid waste pages refused automated access (403), so OneTrip could not read the current sites and hours. Call Marion County Solid Waste at 352-671-8465 before you go. Call Marion County Solid Waste (phone appears on several county pages per a search summary, not read directly); state: Florida DEP 850-245-8707 at 352-671-8465.",
+          "sources": [
+            "fl_dep_hhw",
+            "fl_marion_solidwaste"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. Florida DEP does not say how to handle aerosol cans; it says every county runs a household hazardous waste program. Marion County's own solid waste pages refused automated access (403), so OneTrip could not read the current sites and hours. Call Marion County Solid Waste at 352-671-8465 before you go. Call Marion County Solid Waste (phone appears on several county pages per a search summary, not read directly); state: Florida DEP 850-245-8707 at 352-671-8465.",
+          "sources": [
+            "fl_dep_hhw",
+            "fl_marion_solidwaste"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Reddick-McIntosh area's policy for bottles and cans, so it won't guess. Call Marion County Solid Waste (phone appears on several county pages per a search summary, not read directly); state: Florida DEP 850-245-8707 at 352-671-8465.",
+        "sources": [
+          "fl_dep_hhw"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Reddick-McIntosh area's policy for fluorescent tubes, so it won't guess. Call Marion County Solid Waste (phone appears on several county pages per a search summary, not read directly); state: Florida DEP 850-245-8707 at 352-671-8465.",
+          "sources": [
+            "fl_dep_hhw"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Reddick-McIntosh area's policy for CFLs, so it won't guess. Call Marion County Solid Waste (phone appears on several county pages per a search summary, not read directly); state: Florida DEP 850-245-8707 at 352-671-8465.",
+          "sources": [
+            "fl_dep_hhw"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Reddick-McIntosh area's policy for LED and older-style bulbs, so it won't guess. Call Marion County Solid Waste (phone appears on several county pages per a search summary, not read directly); state: Florida DEP 850-245-8707 at 352-671-8465.",
+          "sources": [
+            "fl_dep_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Marion County Solid Waste (phone appears on several county pages per a search summary, not read directly); state: Florida DEP 850-245-8707 at 352-671-8465.",
+          "sources": [
+            "fl_dep_hhw"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Reddick-McIntosh area's policy for car tires, so it won't guess. Call Marion County Solid Waste (phone appears on several county pages per a search summary, not read directly); state: Florida DEP 850-245-8707 at 352-671-8465.",
+        "sources": [
+          "fl_dep_hhw"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Reddick-McIntosh area's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Marion County Solid Waste (phone appears on several county pages per a search summary, not read directly); state: Florida DEP 850-245-8707 at 352-671-8465.",
+          "sources": [
+            "fl_dep_hhw"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Reddick-McIntosh area's policy for large appliances, so it won't guess. Call Marion County Solid Waste (phone appears on several county pages per a search summary, not read directly); state: Florida DEP 850-245-8707 at 352-671-8465.",
+          "sources": [
+            "fl_dep_hhw"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Reddick-McIntosh area's policy for scrap metal, so it won't guess. Call Marion County Solid Waste (phone appears on several county pages per a search summary, not read directly); state: Florida DEP 850-245-8707 at 352-671-8465.",
+          "sources": [
+            "fl_dep_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Marion County Solid Waste (phone appears on several county pages per a search summary, not read directly); state: Florida DEP 850-245-8707 at 352-671-8465.",
+          "sources": [
+            "fl_dep_hhw"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Reddick-McIntosh area's policy for propane tanks, so it won't guess. Call Marion County Solid Waste (phone appears on several county pages per a search summary, not read directly); state: Florida DEP 850-245-8707 at 352-671-8465.",
+          "sources": [
+            "fl_dep_hhw"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Reddick-McIntosh area sends these, so it won't guess. Never put one in the trash or recycling. Call Marion County Solid Waste (phone appears on several county pages per a search summary, not read directly); state: Florida DEP 850-245-8707 at 352-671-8465.",
+          "sources": [
+            "fl_dep_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Marion County Solid Waste (phone appears on several county pages per a search summary, not read directly); state: Florida DEP 850-245-8707 at 352-671-8465.",
+          "sources": [
+            "fl_dep_hhw"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "fl_dep_hhw"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

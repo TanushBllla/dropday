@@ -1,0 +1,301 @@
+{
+ "_about": "Elk County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Elk County",
+ "state": "PA",
+ "sources": {
+  "pa_elk_center": {
+   "title": "Elk County Community Recycling Center (county main page)",
+   "url": "https://countyofelkpa.gov/elk-county-offices/elk-county-community-recycling-center/",
+   "date": "undated web page (footer 2026)"
+  },
+  "pa_elk_office": {
+   "title": "Recycling / Solid Waste Office",
+   "url": "https://countyofelkpa.gov/elk-county-offices/elk-county-community-recycling-center/recycling-solid-waste-office/",
+   "date": "undated web page (footer 2026)"
+  },
+  "pa_elk_electronics": {
+   "title": "Electronics Recycling, Elk County",
+   "url": "https://countyofelkpa.gov/?p=4848",
+   "date": "undated web page"
+  },
+  "pa_elk_lamps_batteries": {
+   "title": "Fluorescent Lamp and Battery Recycling",
+   "url": "https://countyofelkpa.gov/?p=4812",
+   "date": "undated web page"
+  },
+  "pa_elk_oilpaint": {
+   "title": "Oil-based Paint & Pesticide Collection",
+   "url": "https://countyofelkpa.gov/elk-county-offices/elk-county-community-recycling-center/oil-based-paint-pesticide-collection/",
+   "date": "undated web page"
+  },
+  "pa_elk_hhw": {
+   "title": "Hazardous Household Waste Collection (Annual 2025: TBD)",
+   "url": "https://countyofelkpa.gov/elk-county-offices/elk-county-community-recycling-center/hazardous-household-waste-collection/",
+   "date": "undated web page, heading says 2025 TBD"
+  },
+  "pa_elk_motoroil": {
+   "title": "Motor Oil Recycling",
+   "url": "https://countyofelkpa.gov/elk-county-offices/elk-county-community-recycling-center/motor-oil-recycling/",
+   "date": "undated web page"
+  },
+  "pa_elk_plastic": {
+   "title": "Plastic Recycling",
+   "url": "https://countyofelkpa.gov/elk-county-offices/elk-county-community-recycling-center/plastic-recycling/",
+   "date": "undated web page"
+  },
+  "pa_elk_curbside": {
+   "title": "Curbside Recycling Programs",
+   "url": "https://countyofelkpa.gov/elk-county-offices/elk-county-community-recycling-center/curbside-recycling-programs/",
+   "date": "undated web page"
+  },
+  "pa_dep_electronics": {
+   "title": "PA DEP Electronics Collection Programs",
+   "url": "https://pa.gov/agencies/dep/programs-and-services/waste-programs/recycling-in-pennsylvania/electronics-recycling/electronics-collection-programs",
+   "date": "undated web page (footer 2026)"
+  },
+  "pa_dep_hhw": {
+   "title": "PA DEP Household Hazardous Waste",
+   "url": "https://www.pa.gov/agencies/dep/residents/recycling-and-disposal/household-hazardous-waste",
+   "date": "undated web page (footer 2026)"
+  },
+  "pa_dep_contacts": {
+   "title": "PA DEP Recycling Program Contacts",
+   "url": "https://www.pa.gov/agencies/dep/programs-and-services/waste-programs/recycling-in-pennsylvania/program-contacts",
+   "date": "undated web page (footer 2026)"
+  }
+ },
+ "facilities": {
+  "pa_elk_recycling_center": {
+   "name": "Elk County Community Recycling Center",
+   "address": "850 Washington Street, Saint Marys, PA 15857",
+   "where": "County recycling center in St. Marys; bring items during open hours and do not leave anything outside when closed.",
+   "phone": "814-834-4886",
+   "sources": [
+    "pa_elk_center",
+    "pa_elk_office",
+    "pa_elk_electronics",
+    "pa_elk_lamps_batteries",
+    "pa_elk_oilpaint",
+    "pa_dep_electronics"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "10:00",
+      "14:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "12:00",
+      "19:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "10:00",
+      "14:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Closed on all major holidays and weekends, per the county page.",
+    "The county's main and electronics pages say Wednesday 12 pm to 7 pm; the lamp and battery page says 12 pm to 8 pm. OneTrip uses the earlier 7 pm.",
+    "The Recycling Office (814-776-5373) is a separate phone line, open Mon-Fri 8:30 am to 4:00 pm."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Open to Elk County residents; the county pages do not state a residency check for most items. The state electronics list says residents only.",
+    "Electronics: residential only, free, optional donations. No business electronics.",
+    "Air conditioners: older county booklet (2017) says proof of Elk County residency is needed.",
+    "Businesses may bring paper and lamps/batteries using a separate form or fee."
+   ],
+   "prep": [
+    "Electronics: no vacuum cleaners, coffee makers or other high-plastic household appliances.",
+    "Lamps: do not tape together; keep from breaking. The county does not accept incandescent or LED bulbs.",
+    "Batteries: bring only the battery, not the tool or appliance.",
+    "Plastics: rinse; no ice cream tubs, buckets, toys or motor oil bottles."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "facility",
+   "facility": "pa_elk_recycling_center",
+   "why": "The county takes computers, laptops, TVs and other household electronics for free from residents Monday, Wednesday and Friday. Pennsylvania law (Act 108 of 2010) bars covered electronics from municipal waste facilities, so do not put them in the trash.",
+   "sources": [
+    "pa_elk_electronics",
+    "pa_dep_electronics"
+   ]
+  },
+  "plastic_bags": {
+   "route": "facility",
+   "facility": "pa_elk_recycling_center",
+   "why": "The county center page lists #2 and #4 film plastic such as grocery bags, shrink wrap and bubble wrap. The separate Plastic Recycling page does not mention film, so call 814-834-4886 if unsure.",
+   "sources": [
+    "pa_elk_center",
+    "pa_elk_plastic"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages do not list textiles. Call the Recycling Office at 814-776-5373 to ask where clothes and fabric can go.",
+   "sources": [
+    "pa_elk_center"
+   ]
+  },
+  "yard_waste": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages do not cover yard waste. Ask your township or borough, or the Recycling Office at 814-776-5373.",
+   "sources": [
+    "pa_elk_center"
+   ]
+  },
+  "paint_oil": {
+   "route": "facility",
+   "facility": "pa_elk_recycling_center",
+   "why": "The county takes oil-based paint, stains, varnish and sealers during normal business hours at the recycling center.",
+   "sources": [
+    "pa_elk_oilpaint"
+   ]
+  },
+  "paint_latex": {
+   "route": "home",
+   "facility": null,
+   "why": "The county says it does not accept latex paint. Leave the can open to dry, or mix it with sawdust or cat litter, then put it in the regular trash.",
+   "sources": [
+    "pa_elk_hhw",
+    "pa_dep_hhw"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "facility",
+   "facility": "pa_elk_recycling_center",
+   "why": "The county center accepts alkaline and other household batteries during open hours. The county pages do not say alkaline may go in the trash.",
+   "sources": [
+    "pa_elk_lamps_batteries"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "facility",
+   "facility": "pa_elk_recycling_center",
+   "why": "The county center accepts NiCd, lithium, lithium ion and button cell batteries. Bring only the battery, not the device.",
+   "sources": [
+    "pa_elk_lamps_batteries"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "facility",
+   "facility": "pa_elk_recycling_center",
+   "why": "The county center lists lead-acid, car, tractor and motorcycle batteries as accepted during open hours. The one-day hazardous waste event does not take car batteries.",
+   "sources": [
+    "pa_elk_lamps_batteries",
+    "pa_elk_hhw"
+   ]
+  },
+  "motor_oil": {
+   "route": "facility",
+   "facility": "pa_elk_recycling_center",
+   "why": "The county center page lists used motor oil (no mixes) and used cooking oil (no solids) as accepted during open hours. The separate Motor Oil page is less clear, so call 814-834-4886 first. Other places listed: Auto Zone and NAPA, plus garages in St. Marys, Weedville, Ridgway and Johnsonburg (no hours given).",
+   "sources": [
+    "pa_elk_center",
+    "pa_elk_motoroil"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "Household chemicals are taken only at the county's one-day hazardous waste event, held once a year. The page lists 2025 as TBD and gives no new date, so call 814-776-5373 for the next one.",
+   "sources": [
+    "pa_elk_hhw",
+    "pa_dep_hhw"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages do not say what to do with empty aerosol cans. Ask the Recycling Office at 814-776-5373.",
+   "sources": [
+    "pa_elk_center"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "facility",
+   "facility": "pa_elk_recycling_center",
+   "why": "The county's oil-based paint collection lists spray paint as accepted during normal business hours at the recycling center.",
+   "sources": [
+    "pa_elk_oilpaint"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages do not list other aerosol products. Call the Recycling Office at 814-776-5373 before you go.",
+   "sources": [
+    "pa_elk_center"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "facility",
+   "facility": "pa_elk_recycling_center",
+   "why": "The county center takes corrugated cardboard, paperboard, newspaper, magazines, office paper and shredded paper (bagged separately). Curbside is run only by the City of St. Marys, which lists newsprint, glass and aluminum, not cardboard. Some townships (Fox, Jay, Jones, Ridgway) have paper drop-offs for their own residents only.",
+   "sources": [
+    "pa_elk_center",
+    "pa_elk_curbside"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "No hazardous waste event date",
+   "detail": "The one-day household hazardous waste collection page still reads 'Annual 2025: TBD' and gives no 2027 date. The county holds one per year, 9 am to 12 pm at the recycling center when scheduled.",
+   "source": "pa_elk_hhw"
+  },
+  {
+   "topic": "Conflicting Wednesday closing time",
+   "detail": "Most county pages say Wednesday closes at 7 pm; the lamp and battery page says 8 pm.",
+   "source": "pa_elk_lamps_batteries"
+  },
+  {
+   "topic": "Holiday closures not listed",
+   "detail": "The county says it closes on major holidays but gives no dates. Call 814-834-4886 before a holiday week.",
+   "source": "pa_elk_center"
+  },
+  {
+   "topic": "Township drop-off sites",
+   "detail": "Jones, Jay, Fox, Horton townships and Ridgway have paper, glass, can and plastic bottle drop-offs. Most say residents only, so they are not planned as county facilities.",
+   "source": "pa_elk_center"
+  },
+  {
+   "topic": "Old booklet",
+   "detail": "The county 'Where to Take Items' booklet is from August 2017 and was used as a lead only.",
+   "source": "pa_elk_center"
+  },
+  {
+   "topic": "Source reading",
+   "detail": "County pages were read as page-text summaries, not saved raw copies; re-checked 2026-12-16 and values matched. Pages are undated apart from a 2026 footer.",
+   "source": "pa_elk_center"
+  },
+  {
+   "topic": "Motor oil wording",
+   "detail": "The county center page lists used motor oil as accepted; the Motor Oil page lists only businesses. Call before going.",
+   "source": "pa_elk_center"
+  }
+ ],
+ "contact": {
+  "name": "Elk County Recycling/Solid Waste Office",
+  "phone": "814-776-5373",
+  "url": "https://countyofelkpa.gov/elk-county-offices/elk-county-community-recycling-center/recycling-solid-waste-office/"
+ },
+ "directory": {
+  "title": "PA DEP Household Hazardous Waste and recycling programs",
+  "url": "https://www.pa.gov/agencies/dep/residents/recycling-and-disposal/household-hazardous-waste",
+  "agency": "PA Department of Environmental Protection"
+ },
+ "unverified": "Not checked: PA statewide battery and paint programs (no PaintCare in PA), the DEP county coordinator list, exact current Wednesday closing time, holiday dates, medicine and tire pages. County pages are undated; none showed 2027 dates. PA DEP HHW hotline 800-346-4242 and Northwest Region office 814-332-6945 not used as the contact.",
+ "layer_only": true
+}

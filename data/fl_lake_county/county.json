@@ -1,0 +1,267 @@
+{
+ "_about": "Lake County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Lake County",
+ "state": "FL",
+ "sources": {
+  "fl_lake_fees": {
+   "title": "Lake County FY 2026 Adopted Fee Schedule (Solid Waste section)",
+   "url": "https://cdn.lakecountyfl.gov/media/4htn5tit/_fy-2026-fee-schedule-adopted-1.pdf",
+   "date": "FY 2026 (adopted); fiscal year ended 2026-09-30"
+  },
+  "fl_lake_ladylake": {
+   "title": "Trash Collection | Town of Lady Lake (Lake County Solid Waste Drop Off Center)",
+   "url": "https://www.ladylakefl.gov/384/Trash-Collection",
+   "date": "undated web page; hours given as 'New Hours as of May 2025'"
+  },
+  "fl_dep_hhw": {
+   "title": "Household Hazardous Waste | Florida DEP",
+   "url": "https://floridadep.gov/waste/permitting-compliance-assistance/content/household-hazardous-waste",
+   "date": "undated web page"
+  },
+  "fl_dep_hhw_contacts": {
+   "title": "Florida Household Hazardous Waste Collection and Management Contacts",
+   "url": "https://floridadep.gov/sites/default/files/HHW_County_Contact_List_Oct2026.pdf",
+   "date": "October 2026"
+  },
+  "fl_leesburg_garbage": {
+   "title": "Garbage | City of Leesburg (names the Lake County Central Facility for hazardous waste)",
+   "url": "https://leesburgflorida.gov/services/garbage/",
+   "date": "undated web page"
+  }
+ },
+ "facilities": {
+  "fl_lake_ladylake_dropoff": {
+   "name": "Lake County Solid Waste Drop Off Center (Lady Lake)",
+   "address": "1200 Jackson St., Lady Lake, FL (ZIP not listed in the source)",
+   "where": "Off Rolling Acres Road, east side, about a quarter mile south of County Road 466.",
+   "phone": "(352) 343-3776",
+   "sources": [
+    "fl_lake_ladylake",
+    "fl_lake_fees"
+   ],
+   "regular_hours": {
+    "Wed": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Hours come from the Town of Lady Lake page ('New Hours as of May 2025'). The county's own page could not be read, so confirm before you go.",
+    "The county fee schedule says the residential convenience centers (Astor, Lady Lake, Log House, Paisley, Pine Lakes) take household hazardous waste up to 10 gallons per household per day at no charge. The Town of Lady Lake page says this site accepts household hazardous waste but does not list which kinds."
+   ],
+   "closures": [],
+   "eligibility_known": true,
+   "eligibility": [
+    "Open to all Lake County residents. Proof of residency is required.",
+    "Not for businesses."
+   ],
+   "prep": [
+    "Bring proof of Lake County residency.",
+    "Electronics: 4 free per household per year at the drop-off centers. Extra items go to the county Central Facility in Tavares at the business rate (fee schedule).",
+    "Not accepted: construction debris, mattresses, yard waste over 4 feet long or 6 inches thick."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "facility",
+   "facility": "fl_lake_ladylake_dropoff",
+   "why": "The county's residential drop-off centers take electronics (TVs, computers). Residents get 4 free items per household per year; extra items go to the Central Facility in Tavares at the business rate. Other sites: Astor, Log House, Paisley and Pine Lakes centers, whose hours were not found.",
+   "sources": [
+    "fl_lake_ladylake",
+    "fl_lake_fees"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "No county or state page read says what to do with plastic bags. Call Lake County Solid Waste at (352) 343-3776 before you go. The county's drop-off recycling list names bottles, cans, glass, paper and cardboard, not bags.",
+   "sources": [
+    "fl_lake_fees"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "No page read says whether Lake County recycles clothing or fabric. Call (352) 343-3776.",
+   "sources": [
+    "fl_lake_fees"
+   ]
+  },
+  "yard_waste": {
+   "route": "facility",
+   "facility": "fl_lake_ladylake_dropoff",
+   "why": "Residents may drop yard waste (grass, leaves, palm fronds, branches under 6 inches thick and 4 feet long) free, up to 4 cubic yards per household per day. Other sites: Astor, Log House, Paisley and Pine Lakes convenience centers, whose hours were not found.",
+   "sources": [
+    "fl_lake_fees",
+    "fl_lake_ladylake"
+   ]
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county's fee schedule lists oil-based (flammable) paint as accepted at its Central Solid Waste Facility in Tavares, 20 gallons free per household per year, but the hours were not readable. The City of Leesburg's undated page lists the Central Facility at 13130 County Landfill Road, Tavares, Monday to Saturday 8 am to 5 pm. Call (352) 343-3776 to confirm before you go.",
+   "sources": [
+    "fl_lake_fees",
+    "fl_lake_ladylake",
+    "fl_leesburg_garbage"
+   ]
+  },
+  "paint_latex": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county lists latex (non-flammable) paint as accepted free, 50 gallons per household per year, at the Central Facility in Tavares only. The county's hours were not readable. The Town of Lady Lake says (for its own curbside service) to dry small amounts of latex paint and put them in household trash. The City of Leesburg's undated page lists the Central Facility at 13130 County Landfill Road, Tavares, Monday to Saturday 8 am to 5 pm. Call (352) 343-3776 to confirm before you go.",
+   "sources": [
+    "fl_lake_fees",
+    "fl_lake_ladylake",
+    "fl_leesburg_garbage"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county lists all batteries (rechargeable, non-rechargeable, car) as free for residents at its Central Facility in Tavares. The City of Leesburg's undated page lists the Central Facility at 13130 County Landfill Road, Tavares, Monday to Saturday 8 am to 5 pm. Call (352) 343-3776 to confirm before you go.",
+   "sources": [
+    "fl_lake_fees",
+    "fl_lake_ladylake",
+    "fl_leesburg_garbage"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county lists rechargeable and other batteries as free for residents at its Central Facility in Tavares. Florida DEP points to Call2Recycle (1-877-2RECYCLE) for rechargeable batteries and phones. The City of Leesburg's undated page lists the Central Facility at 13130 County Landfill Road, Tavares, Monday to Saturday 8 am to 5 pm. Call (352) 343-3776 to confirm before you go.",
+   "sources": [
+    "fl_lake_fees",
+    "fl_lake_ladylake",
+    "fl_leesburg_garbage"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county lists car batteries as free for residents at its Central Facility in Tavares. The City of Leesburg's undated page lists the Central Facility at 13130 County Landfill Road, Tavares, Monday to Saturday 8 am to 5 pm. Call (352) 343-3776 to confirm before you go.",
+   "sources": [
+    "fl_lake_fees",
+    "fl_lake_ladylake",
+    "fl_leesburg_garbage"
+   ]
+  },
+  "motor_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county takes used motor oil (4-cycle) free, 60 gallons per household per year, at its Central Facility in Tavares. The City of Leesburg's undated page lists the Central Facility at 13130 County Landfill Road, Tavares, Monday to Saturday 8 am to 5 pm. Call (352) 343-3776 to confirm before you go.",
+   "sources": [
+    "fl_lake_fees",
+    "fl_lake_ladylake",
+    "fl_leesburg_garbage"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county's fee schedule lists cleaners, pesticides, pool chemicals and solvents as free for residents (20 gallons per household per year) at the Central Facility in Tavares. The Lady Lake drop-off center is says it takes household hazardous waste, up to 10 gallons per day, but its page does not name chemicals. Call (352) 343-3776 first.",
+   "sources": [
+    "fl_lake_fees",
+    "fl_lake_ladylake",
+    "fl_leesburg_garbage"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county lists aerosols as free for residents at the Central Facility in Tavares. It does not say what to do with empty cans. The City of Leesburg's undated page lists the Central Facility at 13130 County Landfill Road, Tavares, Monday to Saturday 8 am to 5 pm. Call (352) 343-3776 to confirm before you go.",
+   "sources": [
+    "fl_lake_fees",
+    "fl_lake_ladylake",
+    "fl_leesburg_garbage"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county lists aerosols as free for residents at the Central Facility in Tavares. The City of Leesburg's undated page lists the Central Facility at 13130 County Landfill Road, Tavares, Monday to Saturday 8 am to 5 pm. Call (352) 343-3776 to confirm before you go.",
+   "sources": [
+    "fl_lake_fees",
+    "fl_lake_ladylake",
+    "fl_leesburg_garbage"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county lists aerosols as free for residents at the Central Facility in Tavares. The City of Leesburg's undated page lists the Central Facility at 13130 County Landfill Road, Tavares, Monday to Saturday 8 am to 5 pm. Call (352) 343-3776 to confirm before you go.",
+   "sources": [
+    "fl_lake_fees",
+    "fl_lake_ladylake",
+    "fl_leesburg_garbage"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "facility",
+   "facility": "fl_lake_ladylake_dropoff",
+   "why": "The county's drop-off centers take newspaper, cardboard, office paper and junk mail free. This page does not cover curbside rules, which depend on your hauler or city. Other sites: Astor, Log House, Paisley and Pine Lakes convenience centers.",
+   "sources": [
+    "fl_lake_fees",
+    "fl_lake_ladylake"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "County website blocked",
+   "detail": "Lake County's own pages (lakecountyfl.gov) refused access (403), so the hazardous waste page, mobile unit schedule and convenience center list could not be read. Facts here come from the county's published FY 2026 fee schedule PDF and the Town of Lady Lake's page.",
+   "source": "fl_lake_fees"
+  },
+  {
+   "topic": "Fee schedule year",
+   "detail": "The fee schedule read is for FY 2026, which ended 2026-09-30. Limits and fees may have changed for FY 2027.",
+   "source": "fl_lake_fees"
+  },
+  {
+   "topic": "Other convenience centers",
+   "detail": "The fee schedule names five residential convenience centers: Astor, Lady Lake, Log House, Paisley and Pine Lakes. Only Lady Lake's address and hours were found.",
+   "source": "fl_lake_fees"
+  },
+  {
+   "topic": "Central Solid Waste Facility",
+   "detail": "The county's Central Solid Waste Facility (Central Facilities Landfill, 13130 County Landfill Road, Tavares, FL 32778, 352-343-3776) takes the full household hazardous waste list, latex paint and electronics. The City of Leesburg's undated page lists it as open Monday through Saturday 8 am to 5 pm. That is a city page, not the county's, so it is not used as a facility with regular hours. Call first.",
+   "source": "fl_leesburg_garbage"
+  },
+  {
+   "topic": "Mobile hazardous waste unit",
+   "detail": "No mobile unit schedule could be read from an official source, so none is listed. Ask Lake County Solid Waste at (352) 343-3776.",
+   "source": "fl_lake_ladylake"
+  },
+  {
+   "topic": "Holiday closures",
+   "detail": "No closure dates were found for any site.",
+   "source": "fl_lake_ladylake"
+  },
+  {
+   "topic": "State law",
+   "detail": "Florida DEP says the state does not regulate household hazardous waste and that every county runs a program. The DEP page does not ban electronics or mercury items from household trash.",
+   "source": "fl_dep_hhw"
+  }
+ ],
+ "contact": {
+  "name": "Lake County Solid Waste (household hazardous waste contact listed by Florida DEP: Johnny Taylor, 352-253-1684)",
+  "phone": "(352) 343-3776",
+  "url": "https://www.lakecountyfl.gov/trash-recycling"
+ },
+ "directory": {
+  "title": "Household Hazardous Waste | Florida DEP (every county has a program; see county contact list)",
+  "url": "https://floridadep.gov/waste/permitting-compliance-assistance/content/household-hazardous-waste",
+  "agency": "Florida Department of Environmental Protection"
+ },
+ "unverified": "Lake County's own web pages were blocked (403). Not confirmed: Central Facility hours from a county source (only a city page gives them),  other four convenience centers' addresses and hours, 2027 mobile unit dates, holiday closures, current (FY 2027) fees, curbside recycling rules, and state law on electronics, mercury and batteries.",
+ "layer_only": true
+}

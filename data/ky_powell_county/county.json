@@ -1,0 +1,278 @@
+{
+ "_about": "Powell County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Powell County",
+ "state": "KY",
+ "sources": {
+  "ky_powell_solidwaste": {
+   "title": "Powell County Solid Waste Department",
+   "url": "https://powellcountyky.gov/department/solid-waste/",
+   "date": "undated web page (files uploaded 2026/10)"
+  },
+  "ky_powell_recycling": {
+   "title": "Powell County Recycling Department",
+   "url": "https://powellcountyky.gov/department/recycling/",
+   "date": "undated web page (files uploaded 2026/10)"
+  },
+  "ky_eec_swc_list": {
+   "title": "Kentucky Solid Waste Coordinators list (PDF)",
+   "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/Documents/Solid%20Waste%20Coordinators.pdf",
+   "date": "Updated 12-11-26 as printed"
+  },
+  "ky_eec_escrap_laws": {
+   "title": "Kentucky e-scrap laws",
+   "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Pages/e-scrap-laws.aspx",
+   "date": "undated web page"
+  },
+  "ky_eec_electronics": {
+   "title": "Kentucky Electronics Recycling",
+   "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Pages/electronics-recycling.aspx",
+   "date": "undated web page (c) 2022"
+  },
+  "ky_eec_batteries": {
+   "title": "Household Batteries fact sheet (KY Division of Waste Management)",
+   "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/Fact%20Sheets/Fact_sheet_Batteries.pdf",
+   "date": "April 2017"
+  },
+  "ky_eec_paint": {
+   "title": "Paint disposal fact sheet (KY Division of Waste Management)",
+   "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/Fact%20Sheets/Paintdisposalfactsheet.pdf",
+   "date": "April 2017"
+  },
+  "ky_eec_usedoil": {
+   "title": "Disposal of antifreeze and used oil fact sheet",
+   "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Documents/Disposal%20of%20antifreeze%20and%20used%20oil.pdf",
+   "date": "January 2017"
+  },
+  "ky_eec_recfacilities": {
+   "title": "Kentucky Recycling Facilities By County (PDF)",
+   "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Documents/RecyclingFacilities.pdf",
+   "date": "July 11, 2025 as printed"
+  },
+  "ky_eec_rla": {
+   "title": "Recycling and Local Assistance Branch",
+   "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/Pages/default.aspx",
+   "date": "undated web page"
+  }
+ },
+ "facilities": {
+  "ky_powell_transfer_station": {
+   "name": "Powell County Transfer Station and Recycling Center",
+   "address": "182 Transfer Station Rd, Clay City, KY 40312",
+   "where": "Powell County Solid Waste Department transfer station. The county recycling center (electronics, other metals, batteries) is here.",
+   "phone": "606-663-6410",
+   "sources": [
+    "ky_powell_solidwaste",
+    "ky_powell_recycling"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:00",
+      "14:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Mon, Fri 8:00-4:00 and Sat 8:00-2:00 are listed on both county pages (Solid Waste and Recycling). Recycling items (electronics, batteries) are handled by the Recycling Department, so only these days are kept.",
+    "The county Solid Waste page also lists Tue 8:00-4:00 and Wed and Thu 10:00-2:00, but the Recycling page does not, so those days are not confirmed for recycling drop-off. Call before going on those days.",
+    "Closed Sunday (not listed).",
+    "The older state recycling directory (July 2025) lists a Powell County Transfer Station at 2479 Stanton Road, Stanton, 7:30 AM to 5:00 PM. The county pages are newer and give the Clay City address, so call to confirm before you go."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": false,
+   "eligibility": [],
+   "prep": [
+    "The county does not accept building materials.",
+    "Glass is not recycled at this time.",
+    "The county posts a fee list (image, Oct 2026) that charges for items such as computers $5, monitors $3, TVs and microwaves $3-$5 (by size). Bring cash or ask first.",
+    "Loose cans and plastic should be bagged if possible."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "facility",
+   "facility": "ky_powell_transfer_station",
+   "why": "The Powell County recycling center at the transfer station lists electronics. The county fee list charges for them (for example computer $5, monitor $3, TV $3-$5). The state e-scrap page covers business waste and says nothing about household electronics, and the county pages do not say who may use the site. Call 606-663-6410 to confirm.",
+   "sources": [
+    "ky_powell_recycling",
+    "ky_eec_escrap_laws"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages do not mention plastic bags. The recycling trailers list only cardboard, steel and aluminum cans, and #1 and #2 plastic. Call 606-663-6410.",
+   "sources": [
+    "ky_powell_recycling"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "Neither the county nor the state pages list clothing or textiles. Call the county solid waste coordinator at 606-663-6410.",
+   "sources": [
+    "ky_powell_recycling",
+    "ky_eec_swc_list"
+   ]
+  },
+  "yard_waste": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages do not say whether yard waste is taken. Call the solid waste coordinator at 606-663-6410.",
+   "sources": [
+    "ky_powell_solidwaste"
+   ]
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "The state says oil-based paint should not be left to dry out because the fumes are toxic and flammable. Ask your county solid waste coordinator how to hand it in: 606-663-6410.",
+   "sources": [
+    "ky_eec_paint"
+   ]
+  },
+  "paint_latex": {
+   "route": "home",
+   "facility": null,
+   "why": "The state says to mix small amounts of latex paint with a thickener such as cat litter or sand and let it dry outside. Once solid, the open can may go out with the garbage. Do not pour it down a drain. The county fee list also shows a charge for gallon cans of paint, so call 606-663-6410 if you want to hand cans in.",
+   "sources": [
+    "ky_eec_paint"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "home",
+   "facility": null,
+   "why": "The state says households may put dry-cell batteries, including alkaline, in the garbage. Businesses must follow a stricter rule.",
+   "sources": [
+    "ky_eec_batteries"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county recycling center lists 'batteries' without saying which kinds. The state says some stores take button cells and your coordinator can advise on others. Call 606-663-6410 before you go.",
+   "sources": [
+    "ky_powell_recycling",
+    "ky_eec_batteries"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county recycling center lists 'batteries' without saying which kinds. The state says to hand a car battery back to the store when you buy a new one. Call 606-663-6410 to ask if the center takes car batteries.",
+   "sources": [
+    "ky_powell_recycling",
+    "ky_eec_batteries"
+   ]
+  },
+  "motor_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "The state says it is illegal to dump used oil, and not to put it in the garbage or on the ground. The county pages do not list used oil. The July 2025 state directory lists Jimmy's Marathon, 6001 Winchester Rd, Clay City (606-663-9411) as a used oil drop-off, but gives no hours or terms. Call first.",
+   "sources": [
+    "ky_eec_usedoil",
+    "ky_eec_recfacilities"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "Neither the county nor the state pages list a household hazardous waste collection for Powell County. Call the solid waste coordinator at 606-663-6410.",
+   "sources": [
+    "ky_powell_solidwaste",
+    "ky_eec_rla"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "Neither the county nor the state pages mention empty aerosol cans. The recycling trailers take steel and aluminum cans only. Call 606-663-6410.",
+   "sources": [
+    "ky_powell_recycling"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "No official Powell County or state page covers spray paint cans that are not empty. Call the solid waste coordinator at 606-663-6410.",
+   "sources": [
+    "ky_powell_solidwaste"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "No official Powell County or state page covers aerosol cans that are not empty. Call the solid waste coordinator at 606-663-6410.",
+   "sources": [
+    "ky_powell_solidwaste"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county has public recycling trailers that take broken-down cardboard, but their locations are not listed online. Garbage pickup is contracted to Rumpke (1-877-786-7537); the pages do not say whether curbside recycling is included. The state pages say nothing about curbside paper.",
+   "sources": [
+    "ky_powell_recycling",
+    "ky_powell_solidwaste"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "Conflicting hours and address",
+   "detail": "County Solid Waste page: Mon, Tue, Fri 8-4, Wed and Thu 10-2, Sat 8-2 at 182 Transfer Station Rd, Clay City. County Recycling page lists only Mon, Fri 8-4 and Sat 8-2. OneTrip uses only the days on both pages. The July 2025 state directory lists a Stanton address with 7:30-5:00. Call 606-663-6410 to confirm.",
+   "source": "ky_powell_solidwaste"
+  },
+  {
+   "topic": "Recycling trailer locations unknown",
+   "detail": "The county says it has public recycling trailers for cardboard, steel and aluminum cans and #1 and #2 plastic, but does not list where they are.",
+   "source": "ky_powell_recycling"
+  },
+  {
+   "topic": "Eligibility and fees not posted",
+   "detail": "The county pages do not say who may use the transfer station. A county fee list image (Oct 2026) shows charges for items such as computers, monitors, TVs, mattresses, tires and paint cans. Call for current fees.",
+   "source": "ky_powell_solidwaste"
+  },
+  {
+   "topic": "No holiday closure dates",
+   "detail": "No closure dates are listed for the transfer station. The Fiscal Court office is closed on state holidays.",
+   "source": "ky_powell_solidwaste"
+  },
+  {
+   "topic": "No glass or building materials",
+   "detail": "The county says it does not recycle glass at this time and does not accept building materials.",
+   "source": "ky_powell_recycling"
+  },
+  {
+   "topic": "No state paint or battery program found",
+   "detail": "No statewide paint, thermostat or battery drop-off program for Kentucky was found on the official pages read. Only the state fact sheets (April 2017) were found.",
+   "source": "ky_eec_paint"
+  }
+ ],
+ "contact": {
+  "name": "Powell County Solid Waste Coordinator (Tim Snowden)",
+  "phone": "606-663-6410",
+  "url": "https://powellcountyky.gov/department/solid-waste/"
+ },
+ "directory": {
+  "title": "Kentucky Solid Waste Coordinators list and Recycling Facilities by County",
+  "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Pages/default.aspx",
+  "agency": "Kentucky Energy and Environment Cabinet, Division of Waste Management"
+ },
+ "unverified": "Not checked: the dumpster agreement PDF and Rumpke rate image on the county pages; whether the center takes rechargeable, lithium or car batteries; used oil, textiles, yard waste, household chemicals and aerosols at the county site; eligibility; holiday closures; locations of recycling trailers; any 2027 HHW or electronics events. No newer county page or statewide stewardship site was found. State fact sheets are dated 2017.",
+ "layer_only": true
+}

@@ -1,0 +1,340 @@
+{
+ "_about": "Sumner County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Sumner County",
+ "state": "TN",
+ "sources": {
+  "rasco_hours": {
+   "title": "Resource Authority in Sumner County: Hours of Operation",
+   "url": "https://www.resourceauthorityinsumner.org/hours",
+   "date": "undated web page (copyright 2025)"
+  },
+  "rasco_recycling": {
+   "title": "Resource Authority in Sumner County: Recycling",
+   "url": "https://www.resourceauthorityinsumner.org/disposal-recycling",
+   "date": "undated web page (copyright 2025; page says $70 per ton, the PDF says $73)"
+  },
+  "rasco_waste": {
+   "title": "Resource Authority in Sumner County: Waste Disposal",
+   "url": "https://www.resourceauthorityinsumner.org/waste-disposal",
+   "date": "undated web page (rates 2025-2026)"
+  },
+  "rasco_guidelines": {
+   "title": "RASCO Waste Disposal Guidelines (acceptable and unacceptable items)",
+   "url": "https://www.resourceauthorityinsumner.org/s/Acceptable_Unaaceptable-Items_cnd-zgeb.pdf",
+   "date": "09-24.25 (as printed)"
+  },
+  "rasco_about": {
+   "title": "Resource Authority in Sumner County: About",
+   "url": "https://www.resourceauthorityinsumner.org/about-rascotn",
+   "date": "undated web page (copyright 2025)"
+  },
+  "tn_hhw": {
+   "title": "TDEC Tennessee Household Hazardous Waste Program",
+   "url": "https://www.tn.gov/environment/program-areas/solid-waste/materials-management/hhw-program.html",
+   "date": "web page, last updated 2026-12-15 as shown"
+  },
+  "tn_hhw_2026": {
+   "title": "TDEC 2026 Household Hazardous Waste Mobile Collection Schedule (PDF)",
+   "url": "https://www.tn.gov/content/dam/tn/environment/solid-waste/documents/materials-management/remediated/mm-hhw-collections/2026-hhw-events.pdf",
+   "date": "1/5/2026 (as printed)"
+  }
+ },
+ "facilities": {
+  "rasco_recycle_center": {
+   "name": "Resource Authority in Sumner County, Recycle Convenience Center",
+   "address": "625 Rappahannock Wire Road, Gallatin, TN 37066",
+   "where": "Drive through the scales to reach the recycling center.",
+   "phone": "(615) 452-1114",
+   "sources": [
+    "rasco_recycling",
+    "rasco_hours"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "06:00",
+      "16:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "06:00",
+      "16:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "06:00",
+      "16:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "06:00",
+      "16:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "06:00",
+      "16:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "06:00",
+      "14:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Hours are the Authority's posted hours for the whole site. Closed Sunday."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Show a Tennessee driver's license with a Sumner County address.",
+    "No commercial vehicles, and no commercial recycling waste."
+   ],
+   "prep": [
+    "Sort materials before you arrive.",
+    "You unload your own materials.",
+    "Used motor oil and antifreeze: 5 gallons per visit; seal empty containers shut."
+   ]
+  },
+  "rasco_transfer_station": {
+   "name": "Resource Authority in Sumner County, Transfer Station (trash, brush pile, batteries, electronics, paint)",
+   "address": "625 Rappahannock Wire Road, Gallatin, TN 37066",
+   "where": "Same site as the recycle center. A spotter helps with batteries, electronics and paint.",
+   "phone": "(615) 452-1114",
+   "sources": [
+    "rasco_guidelines",
+    "rasco_hours",
+    "rasco_waste"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "06:00",
+      "16:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "06:00",
+      "16:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "06:00",
+      "16:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "06:00",
+      "16:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "06:00",
+      "16:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "06:00",
+      "14:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Open to commercial and residential customers. Closed Sunday."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Fees are charged by weight: $73 per ton for trash, bulk, batteries, electronics and paint (Authority PDF dated 09-24.25; its recycling web page says $70 per ton for batteries and electronics); $45 per ton for brush and yard waste (rates 2025-2026)."
+   ],
+   "prep": [
+    "Latex paint must be dried out before you bring it. Oil-based paint can be brought any time.",
+    "No rims or tractor tires for tires."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "facility",
+   "facility": "rasco_transfer_station",
+   "why": "The Resource Authority takes electronics at its transfer station, and a spotter helps you. It charges by weight (about $73 per ton). TDEC says its mobile events no longer take electronics and to ask your local solid waste office.",
+   "sources": [
+    "rasco_guidelines",
+    "rasco_recycling",
+    "tn_hhw"
+   ]
+  },
+  "plastic_bags": {
+   "route": "home",
+   "facility": null,
+   "why": "The Resource Authority says plastic bags of any kind are not recyclable. Put them in the regular trash.",
+   "sources": [
+    "rasco_guidelines",
+    "rasco_recycling"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages do not list clothing or textiles. Call the Resource Authority at (615) 452-1114 before you go.",
+   "sources": [
+    "rasco_guidelines"
+   ]
+  },
+  "yard_waste": {
+   "route": "facility",
+   "facility": "rasco_transfer_station",
+   "why": "The Resource Authority has a brush pile for limbs, grass, leaves and untreated wood. It charges $45 per ton. No dirt, rocks or mulch bags.",
+   "sources": [
+    "rasco_guidelines"
+   ]
+  },
+  "paint_oil": {
+   "route": "facility",
+   "facility": "rasco_transfer_station",
+   "why": "The Resource Authority says oil-based paint can be brought any time to its transfer station. A spotter helps. It is charged by weight (about $73 per ton).",
+   "sources": [
+    "rasco_guidelines"
+   ]
+  },
+  "paint_latex": {
+   "route": "home",
+   "facility": null,
+   "why": "TDEC says to dry latex paint (kitty litter, sawdust or shredded paper) and put it in the regular trash. The Resource Authority also takes dried latex paint at its transfer station for a weight fee.",
+   "sources": [
+    "tn_hhw",
+    "rasco_guidelines"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "home",
+   "facility": null,
+   "why": "TDEC says alkaline batteries sold after May 1996 have no mercury and may go in the regular trash.",
+   "sources": [
+    "tn_hhw"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "verify",
+   "facility": null,
+   "why": "TDEC says rechargeable batteries should be recycled and points to the Call2Recycle drop-off locator (many store sites). The Resource Authority accepts used batteries by weight but its page does not name rechargeables. Call (615) 452-1114.",
+   "sources": [
+    "tn_hhw",
+    "rasco_guidelines",
+    "rasco_recycling"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "facility",
+   "facility": "rasco_transfer_station",
+   "why": "The Resource Authority takes used batteries, including car batteries, at its transfer station for a weight fee (about $73 per ton). A spotter helps.",
+   "sources": [
+    "rasco_guidelines",
+    "rasco_recycling"
+   ]
+  },
+  "motor_oil": {
+   "route": "facility",
+   "facility": "rasco_recycle_center",
+   "why": "The Resource Authority recycle center takes used motor oil at no charge, up to 5 gallons per visit. You need a Tennessee license with a Sumner County address.",
+   "sources": [
+    "rasco_recycling",
+    "rasco_guidelines"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "The Resource Authority does not accept hazardous waste at its site. TDEC's 2026 schedule had one Sumner event, Oct 17, 2026, which has passed. No 2027 date is posted yet. Call (615) 452-1114.",
+   "sources": [
+    "rasco_waste",
+    "tn_hhw",
+    "tn_hhw_2026"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "No county or state page says what to do with empty aerosol cans. Call the Resource Authority at (615) 452-1114.",
+   "sources": [
+    "rasco_guidelines"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "TDEC mobile events accept aerosols, but the only 2026 Sumner event (Oct 17) has passed and no 2027 date is posted. The Resource Authority takes no hazardous waste. Call (615) 452-1114.",
+   "sources": [
+    "tn_hhw",
+    "tn_hhw_2026",
+    "rasco_waste"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "TDEC mobile events accept aerosols, but the only 2026 Sumner event (Oct 17) has passed and no 2027 date is posted. The Resource Authority takes no hazardous waste. Call (615) 452-1114.",
+   "sources": [
+    "tn_hhw",
+    "tn_hhw_2026",
+    "rasco_waste"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "facility",
+   "facility": "rasco_recycle_center",
+   "why": "The Resource Authority recycle center takes cardboard, newspaper, magazines and mixed office paper at no charge. You need a Tennessee license with a Sumner County address. The pages say nothing about curbside paper.",
+   "sources": [
+    "rasco_recycling",
+    "rasco_guidelines"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "No 2027 HHW dates",
+   "detail": "TDEC's 2026 schedule lists one Sumner County mobile hazardous waste event, Oct 17, 2026 (8:00-1:00, Moss Wright Park, Goodlettsville). It has passed and no 2027 date is posted. The Authority says residents may also use neighboring counties' events.",
+   "source": "tn_hhw_2026"
+  },
+  {
+   "topic": "Only one county site",
+   "detail": "The Authority runs one Gallatin site for the county. No separate county convenience centers were found on its pages.",
+   "source": "rasco_about"
+  },
+  {
+   "topic": "Holiday closures",
+   "detail": "The Resource Authority posts weekly hours but no holiday closure dates. Call (615) 452-1114 before holiday trips.",
+   "source": "rasco_hours"
+  },
+  {
+   "topic": "Fees and ID",
+   "detail": "Recycling is free but needs a Sumner County driver's license. Trash, batteries, electronics, paint and brush are charged by weight.",
+   "source": "rasco_guidelines"
+  }
+ ],
+ "contact": {
+  "name": "Resource Authority in Sumner County",
+  "phone": "(615) 452-1114",
+  "url": "https://www.resourceauthorityinsumner.org/"
+ },
+ "directory": {
+  "title": "Tennessee Household Hazardous Waste Program (TDEC)",
+  "url": "https://www.tn.gov/environment/program-areas/solid-waste/materials-management/hhw-program.html",
+  "agency": "Tennessee Department of Environment and Conservation"
+ },
+ "unverified": "2027 Sumner HHW event dates (none posted), holiday closures, textile and empty-aerosol options, and whether the transfer station asks residents for ID. PaintCare/Call2Recycle locators not used. Sources fetched from the Authority's own site and TDEC.",
+ "layer_only": true
+}

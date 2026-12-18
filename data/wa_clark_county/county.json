@@ -1,0 +1,650 @@
+{
+ "_about": "Clark County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Clark County",
+ "state": "WA",
+ "sources": {
+  "wa_clark_hhw": {
+   "title": "Clark County: Household hazardous waste",
+   "url": "https://clark.wa.gov/public-works/household-hazardous-waste",
+   "date": "undated web page, current as of 2026-12-16"
+  },
+  "wa_clark_curbside": {
+   "title": "Clark County: Residential recycling and garbage services",
+   "url": "https://clark.wa.gov/public-works/residential-recycling-and-garbage-services",
+   "date": "undated web page, current as of 2026-12-16"
+  },
+  "wa_clark_recyclingaz": {
+   "title": "Clark County: Recycling A-Z and RecycleRight",
+   "url": "https://clark.wa.gov/public-works/recycling-z",
+   "date": "undated web page, current as of 2026-12-16"
+  },
+  "wa_clark_gis_ts": {
+   "title": "Clark County GIS: Self-haul transfer stations layer (hours, phones)",
+   "url": "https://gis.clark.wa.gov/arcgisfed/rest/services/Hosted/TransferStations/FeatureServer/0",
+   "date": "undated web page, queried 2026-12-16"
+  },
+  "wa_crc_hhw": {
+   "title": "Columbia Resource Company: Household hazardous waste",
+   "url": "https://www.columbiaresourcecompany.com/household-hazardous-waste",
+   "date": "undated web page, current as of 2026-12-16"
+  },
+  "wa_crc_ewaste": {
+   "title": "Columbia Resource Company: E-Waste",
+   "url": "https://www.columbiaresourcecompany.com/electronic-waste",
+   "date": "undated web page, current as of 2026-12-16"
+  },
+  "wa_crc_central": {
+   "title": "Columbia Resource Company: Central Transfer and Recycling",
+   "url": "https://www.columbiaresourcecompany.com/central-transfer-and-recycling",
+   "date": "undated web page, current as of 2026-12-16"
+  },
+  "wa_crc_westvan": {
+   "title": "Columbia Resource Company: West Vancouver Material Recovery",
+   "url": "https://www.columbiaresourcecompany.com/west-vancouver-material-recovery",
+   "date": "undated web page, current as of 2026-12-16"
+  },
+  "wa_crc_washougal": {
+   "title": "Columbia Resource Company: Washougal Transfer Station",
+   "url": "https://www.columbiaresourcecompany.com/washougal-transfer-station",
+   "date": "undated web page, current as of 2026-12-16"
+  },
+  "wa_ecology_ecycle": {
+   "title": "Washington Ecology: E-Cycle Washington",
+   "url": "https://ecology.wa.gov/waste-toxics/reducing-recycling-waste/our-recycling-programs/electronics-e-cycle",
+   "date": "undated web page, current as of 2026-12-16"
+  },
+  "wa_ecology_paint": {
+   "title": "Washington Ecology: Paint stewardship (PaintCare)",
+   "url": "https://ecology.wa.gov/waste-toxics/reducing-recycling-waste/our-recycling-programs/paint-stewardship",
+   "date": "undated web page, current as of 2026-12-16"
+  },
+  "wa_clark_yard": {
+   "title": "Clark County: Residential yard debris and organics services",
+   "url": "https://clark.wa.gov/public-works/residential-yard-debris-and-organics-services",
+   "date": "undated web page, current as of 2026-12-16"
+  },
+  "wa_clark_selfhaul": {
+   "title": "Clark County: Self-haul options",
+   "url": "https://clark.wa.gov/public-works/self-haul-options",
+   "date": "undated web page, current as of 2026-12-16"
+  }
+ },
+ "facilities": {
+  "wa_clark_central_hhw": {
+   "name": "Central Transfer and Recycling: household hazardous waste drop-off",
+   "address": "11034 NE 117th Avenue, Vancouver, WA 98662",
+   "where": "Household hazardous waste area at the Central Transfer and Recycling Center",
+   "phone": "360-256-8482",
+   "sources": [
+    "wa_clark_hhw",
+    "wa_clark_gis_ts",
+    "wa_crc_hhw",
+    "wa_crc_central"
+   ],
+   "regular_hours": {
+    "Fri": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Sun": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Household hazardous waste is taken Friday to Sunday, 8 am to 4 pm only. Lead-acid vehicle batteries, motor oil, antifreeze and mercury lights are taken at all station hours.",
+    "Closes at 2:00 p.m. on Christmas Eve (Dec 24) and New Year's Eve (Dec 31), per Columbia Resource Company.",
+    "Call before you drive."
+   ],
+   "closures": [
+    "2026-12-25",
+    "2027-01-01",
+    "2027-11-25"
+   ],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "Household hazardous waste is free for Clark County residents (including its cities). Business waste is not accepted."
+   ],
+   "prep": [
+    "Fill out a short form (name, address, signature that the waste is not from a business).",
+    "Limit: 25 gallons or 200 pounds per visit (county page). Containers should be under 5 gallons. Secure and cover your load.",
+    "Containers you bring are not returned.",
+    "Bag battery ends or tape them. Keep chemicals upright with lids on."
+   ]
+  },
+  "wa_clark_westvan_hhw": {
+   "name": "West Van Materials Recovery Center: household hazardous waste drop-off",
+   "address": "6601 NW Old Lower River Road, Vancouver, WA 98660",
+   "where": "Household hazardous waste area at the West Vancouver Material Recovery Center",
+   "phone": "360-737-1727",
+   "sources": [
+    "wa_clark_hhw",
+    "wa_clark_gis_ts",
+    "wa_crc_hhw",
+    "wa_crc_westvan"
+   ],
+   "regular_hours": {
+    "Fri": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Household hazardous waste is taken Friday and Saturday, 8 am to 4 pm only.",
+    "Closes at 2:00 p.m. on Christmas Eve (Dec 24) and New Year's Eve (Dec 31), per Columbia Resource Company.",
+    "Call before you drive.",
+    "The West Van page does not list New Year's Day. Other stations are closed that day, so 2027-01-01 is shown as closed until confirmed."
+   ],
+   "closures": [
+    "2026-12-25",
+    "2027-01-01"
+   ],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Household hazardous waste is free for Clark County residents (including its cities). Business waste is not accepted."
+   ],
+   "prep": [
+    "Fill out a short form (name, address, signature that the waste is not from a business).",
+    "Limit: 25 gallons or 200 pounds per visit (county page). Containers should be under 5 gallons. Secure and cover your load.",
+    "Containers you bring are not returned.",
+    "Bag battery ends or tape them. Keep chemicals upright with lids on."
+   ]
+  },
+  "wa_clark_washougal_hhw": {
+   "name": "Washougal Transfer Station: household hazardous waste drop-off",
+   "address": "4020 S. Grant Street, Washougal, WA 98671",
+   "where": "Household hazardous waste area at the Washougal Transfer Station",
+   "phone": "360-835-2500",
+   "sources": [
+    "wa_clark_hhw",
+    "wa_clark_gis_ts",
+    "wa_crc_hhw",
+    "wa_crc_washougal"
+   ],
+   "regular_hours": {},
+   "schedule_notes": [
+    "Household hazardous waste is taken only on the first and third Saturday of each month, 8 am to 4 pm.",
+    "The dates listed follow that posted rule through March 2027; they are not a posted event calendar. Check the county page for later dates and call before you drive."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Household hazardous waste is free for Clark County residents (including its cities). Business waste is not accepted."
+   ],
+   "prep": [
+    "Fill out a short form (name, address, signature that the waste is not from a business).",
+    "Limit: 25 gallons or 200 pounds per visit (county page). Containers should be under 5 gallons. Secure and cover your load.",
+    "Containers you bring are not returned.",
+    "Bag battery ends or tape them. Keep chemicals upright with lids on."
+   ],
+   "event_dates": {
+    "2026-12-19": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "2027-01-02": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "2027-01-16": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "2027-02-06": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "2027-02-20": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "2027-03-06": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "2027-03-20": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ]
+   }
+  },
+  "wa_clark_central_transfer": {
+   "name": "Central Transfer and Recycling Center",
+   "address": "11034 NE 117th Avenue, Vancouver, WA 98662",
+   "where": "Self-haul transfer station and e-waste drop-off",
+   "phone": "360-256-8482",
+   "sources": [
+    "wa_clark_gis_ts",
+    "wa_crc_central",
+    "wa_crc_ewaste",
+    "wa_clark_hhw",
+    "wa_clark_selfhaul"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "06:00",
+      "18:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "06:00",
+      "18:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "06:00",
+      "18:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "06:00",
+      "18:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "06:00",
+      "18:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Sun": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Takes electronics (E-Cycle), lead-acid vehicle batteries, motor oil and antifreeze at these hours. Other household hazardous waste only during the hazardous waste hours.",
+    "Closes at 2:00 p.m. on Christmas Eve (Dec 24) and New Year's Eve (Dec 31), per Columbia Resource Company.",
+    "Call before you drive."
+   ],
+   "closures": [
+    "2026-12-25",
+    "2027-01-01",
+    "2027-11-25"
+   ],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "Self-haul is open to the public at posted station hours; garbage has fees. The station page does not state a fee or a residents-only rule for electronics, so call to confirm.",
+    "Household hazardous waste, when taken, is free for Clark County residents only."
+   ],
+   "prep": [
+    "Secure and cover your load. Call before you drive."
+   ]
+  },
+  "wa_clark_westvan_transfer": {
+   "name": "West Van Materials Recovery Center",
+   "address": "6601 NW Old Lower River Road, Vancouver, WA 98660",
+   "where": "Self-haul transfer station and e-waste drop-off",
+   "phone": "360-737-1727",
+   "sources": [
+    "wa_clark_gis_ts",
+    "wa_crc_westvan",
+    "wa_crc_ewaste",
+    "wa_clark_hhw",
+    "wa_clark_selfhaul"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "06:00",
+      "18:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "06:00",
+      "18:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "06:00",
+      "18:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "06:00",
+      "18:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "06:00",
+      "18:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Takes electronics at these hours; the page does not give set electronics counter hours, so call first.",
+    "Hours are the county's posted station hours. Christmas Eve: closes at 2 pm.",
+    "The station page lists New Year's Eve as a full-day closure, while the company banner says it closes at 2 pm. The page does not list New Year's Day. Dec 31 and Jan 1 are shown as closed until you confirm by phone.",
+    "Call before you drive."
+   ],
+   "closures": [
+    "2026-12-25",
+    "2026-12-31",
+    "2027-01-01"
+   ],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Self-haul is open to the public at posted station hours; garbage has fees. The station page does not state a fee or a residents-only rule for electronics, so call to confirm.",
+    "Household hazardous waste, when taken, is free for Clark County residents only."
+   ],
+   "prep": [
+    "Secure and cover your load. Call before you drive."
+   ]
+  },
+  "wa_clark_washougal_transfer": {
+   "name": "Washougal Transfer Station",
+   "address": "4020 S. Grant Street, Washougal, WA 98671",
+   "where": "Self-haul transfer station and e-waste drop-off",
+   "phone": "360-835-2500",
+   "sources": [
+    "wa_clark_gis_ts",
+    "wa_crc_washougal",
+    "wa_crc_ewaste",
+    "wa_clark_selfhaul"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "07:00",
+      "17:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "07:00",
+      "17:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "07:00",
+      "17:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "07:00",
+      "17:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "07:00",
+      "17:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Hours shown are the recycling hours (Mon-Fri 7 am to 5 pm, Sat 8 am to 4 pm). Garbage is taken only Wed and Fri 7 am to 5 pm and Sat 8 am to 4 pm. The page does not give electronics counter hours, so call first.",
+    "The station's own holiday list says it is open normal hours on Dec 24 and Dec 31, but the company banner says all Clark County stations close at 2 pm those days. Plan to arrive before 2 pm.",
+    "The station's list also shows July 4 closed; the observed date for 2027 is not stated, so it is not listed here. Call before you drive."
+   ],
+   "closures": [
+    "2026-12-25",
+    "2027-01-01",
+    "2027-05-31",
+    "2027-09-06",
+    "2027-11-25"
+   ],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Self-haul is open to the public at posted station hours; garbage has fees. The station page does not state a fee or a residents-only rule for electronics, so call to confirm.",
+    "Household hazardous waste, when taken, is free for Clark County residents only."
+   ],
+   "prep": [
+    "Secure and cover your load. Call before you drive."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "facility",
+   "facility": "wa_clark_central_transfer",
+   "why": "Washington law bans computers, monitors, TVs, laptops and e-readers from the trash. Columbia Resource Company says its Central, West Van and Washougal stations take TVs, computer towers and monitors. Ecology says E-Cycle WA is free and some places reject broken-tube TVs. The stations do not post electronics counter hours or a fee, so call before you drive.",
+   "sources": [
+    "wa_crc_ewaste",
+    "wa_ecology_ecycle",
+    "wa_clark_selfhaul"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county says plastic bags and wrap do not go in the blue recycling cart. The county pages do not name a drop-off place, so look it up in the Recycling A-Z directory or call 564-397-7352.",
+   "sources": [
+    "wa_clark_curbside",
+    "wa_clark_recyclingaz"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages do not list a textile drop-off. Look the item up in the Recycling A-Z directory or the RecycleRight app, or call 564-397-7352.",
+   "sources": [
+    "wa_clark_recyclingaz"
+   ]
+  },
+  "yard_waste": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county says curbside yard debris and food waste service depends on your address and is a subscription with Waste Connections. Its fall leaf coupon (leaves only, Clark County residents) ends Dec 31 and uses private drop-off yards. For other yard waste, ask Waste Connections or call 564-397-7352.",
+   "sources": [
+    "wa_clark_yard",
+    "wa_clark_recyclingaz"
+   ]
+  },
+  "paint_oil": {
+   "route": "facility",
+   "facility": "wa_clark_central_hhw",
+   "why": "The county accepts oil-based paint, stains, inks, solvents and thinners as household hazardous waste. PaintCare also takes paint at retail drop-off sites; use the locator at paintcare.org (site hours vary, call first). Free for Clark County residents, 8 am to 4 pm Fri-Sun at Central. Also at West Van (Fri-Sat) and Washougal (1st and 3rd Saturday).",
+   "sources": [
+    "wa_clark_hhw",
+    "wa_crc_hhw",
+    "wa_ecology_paint"
+   ]
+  },
+  "paint_latex": {
+   "route": "facility",
+   "facility": "wa_clark_central_hhw",
+   "why": "Paints, stains and primers are accepted as household hazardous waste. PaintCare also takes paint at retail drop-off sites; use the locator at paintcare.org (site hours vary, call first). The county pages do not say latex paint can go in the trash. Free for Clark County residents, 8 am to 4 pm Fri-Sun at Central. Also at West Van (Fri-Sat) and Washougal (1st and 3rd Saturday).",
+   "sources": [
+    "wa_clark_hhw",
+    "wa_crc_hhw",
+    "wa_ecology_paint"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "home",
+   "facility": null,
+   "why": "Tape the ends, put alkaline batteries in a sealed clear bag and set it ON TOP of your recycling cart lid, not inside. No trip needed if you have curbside recycling; apartment residents should ask their property manager.",
+   "sources": [
+    "wa_clark_curbside"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "facility",
+   "facility": "wa_clark_central_hhw",
+   "why": "Lithium-ion, button and other rechargeable batteries are accepted at the household hazardous waste drop-off. Bag them or tape the ends. The county says do not set lithium-ion batteries out at the curb. Also at West Van (Fri-Sat) and Washougal (1st and 3rd Saturday).",
+   "sources": [
+    "wa_clark_hhw",
+    "wa_clark_curbside"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "facility",
+   "facility": "wa_clark_central_transfer",
+   "why": "Vehicle lead-acid batteries are taken at all transfer station hours, not only hazardous waste hours (county page). Also at West Van and Washougal.",
+   "sources": [
+    "wa_clark_hhw",
+    "wa_crc_hhw"
+   ]
+  },
+  "motor_oil": {
+   "route": "home",
+   "facility": null,
+   "why": "Put motor oil in a sealed, clearly marked 1-gallon container and set it next to your recycling bins for curbside pickup. Apartment residents ask their property manager. You can also take it to any transfer station at any station hour.",
+   "sources": [
+    "wa_clark_curbside",
+    "wa_clark_hhw"
+   ]
+  },
+  "household_chemicals": {
+   "route": "facility",
+   "facility": "wa_clark_central_hhw",
+   "why": "Cleaners, bleach, solvents, pesticides, fertilizer and similar products are accepted. Free for Clark County residents, 8 am to 4 pm Fri-Sun at Central. Also at West Van (Fri-Sat) and Washougal (1st and 3rd Saturday).",
+   "sources": [
+    "wa_clark_hhw",
+    "wa_crc_hhw"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "home",
+   "facility": null,
+   "why": "Empty aerosol cans from non-hazardous products go in the blue recycling cart.",
+   "sources": [
+    "wa_clark_curbside"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "facility",
+   "facility": "wa_clark_central_hhw",
+   "why": "Aerosols that are not empty, including spray paint, are accepted. Free for Clark County residents, 8 am to 4 pm Fri-Sun at Central. Also at West Van (Fri-Sat) and Washougal (1st and 3rd Saturday).",
+   "sources": [
+    "wa_clark_hhw",
+    "wa_crc_hhw"
+   ]
+  },
+  "aerosol_other": {
+   "route": "facility",
+   "facility": "wa_clark_central_hhw",
+   "why": "Aerosols that are not empty are accepted. Free for Clark County residents, 8 am to 4 pm Fri-Sun at Central. Also at West Van (Fri-Sat) and Washougal (1st and 3rd Saturday).",
+   "sources": [
+    "wa_clark_hhw",
+    "wa_crc_hhw"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "home",
+   "facility": null,
+   "why": "Cardboard, paperboard and paper go loose in the blue cart, clean and dry. Not accepted: food-soiled paper, napkins, paper towels, shredded paper, fridge boxes.",
+   "sources": [
+    "wa_clark_curbside"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "Hazardous waste hours",
+   "detail": "Household hazardous waste is accepted only on set days: Central Fri-Sun, West Van Fri-Sat, Washougal 1st and 3rd Saturday, all 8 am to 4 pm. Call before you drive.",
+   "source": "wa_crc_hhw"
+  },
+  {
+   "topic": "Holiday hours",
+   "detail": "Central and Washougal list Dec 25 and Jan 1 closed; the company banner says all stations close at 2 pm on Dec 24 and Dec 31. West Van's page conflicts on New Year's Eve (listed as closed) and does not list Jan 1; call West Van.",
+   "source": "wa_crc_central"
+  },
+  {
+   "topic": "Washougal dates",
+   "detail": "Washougal hazardous waste dates through March 2027 follow the posted first-and-third-Saturday rule. No 2027 event calendar is posted.",
+   "source": "wa_crc_washougal"
+  },
+  {
+   "topic": "Battery store sites",
+   "detail": "The county lists 11 store and community battery drop-off sites (limit 10 batteries per day). Hours vary, so OneTrip does not route to them; call first.",
+   "source": "wa_clark_hhw"
+  },
+  {
+   "topic": "Electronics law",
+   "detail": "Electronic waste is prohibited from the trash in Washington (E-Cycle Washington, 2010).",
+   "source": "wa_crc_ewaste"
+  },
+  {
+   "topic": "Hazardous waste weight limit",
+   "detail": "County says 25 gallons or 200 pounds per visit; Columbia Resource Company says 220 pounds and containers under 5 gallons. Stay under the lower numbers.",
+   "source": "wa_clark_hhw"
+  },
+  {
+   "topic": "Electronics hours",
+   "detail": "Station pages say they take TVs and computers but give no separate electronics hours or fee. Call first.",
+   "source": "wa_crc_ewaste"
+  }
+ ],
+ "contact": {
+  "name": "Clark County Solid Waste and Recycling Division",
+  "phone": "564-397-7352",
+  "url": "https://clark.wa.gov/public-works/recycling-z"
+ },
+ "directory": {
+  "title": "Recycling A-Z and RecycleRight",
+  "url": "https://clark.wa.gov/public-works/recycling-z",
+  "agency": "Clark County Public Works"
+ },
+ "unverified": "Not checked: Recycling A-Z directory contents (JavaScript app), textile and plastic bag drop-offs, PaintCare retail sites, whether E-Cycle at each station has set counter hours or any fee, Ecology's mercury thermostat and battery pages, wcnorthwest.com (blocked 403). Washougal and West Van electronics hours are assumed to match station hours. Station hours come from the county GIS layer and the Columbia Resource Company pages.",
+ "layer_only": true
+}

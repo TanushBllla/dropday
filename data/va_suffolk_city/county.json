@@ -1,0 +1,316 @@
+{
+ "_about": "Suffolk city's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Suffolk city",
+ "state": "VA",
+ "sources": {
+  "va_suffolk_hhw": {
+   "title": "Household Hazardous Waste & Alternative Disposal Options (City of Suffolk)",
+   "url": "https://www.suffolkva.us/1688/Household-Hazardous-Waste-Alternative-Di",
+   "date": "undated web page"
+  },
+  "va_suffolk_faq": {
+   "title": "Refuse Frequently Asked Questions (City of Suffolk)",
+   "url": "https://www.suffolkva.us/1573/Frequently-Asked-Questions",
+   "date": "undated web page"
+  },
+  "va_suffolk_sort": {
+   "title": "SPSA SORT (City of Suffolk)",
+   "url": "https://www.suffolkva.us/1687/SPSA-SORT",
+   "date": "undated web page, says change begins July 1, 2026"
+  },
+  "va_suffolk_special": {
+   "title": "Special Pick-Up (City of Suffolk)",
+   "url": "https://www.suffolkva.us/393/Special-Pick-Up",
+   "date": "undated web page"
+  },
+  "va_suffolk_drive": {
+   "title": "Recycling Drive (City of Suffolk Public Works)",
+   "url": "https://www.suffolkva.us/339/Recycling-Drive",
+   "date": "undated web page, lists April 10, 2027 event"
+  },
+  "va_spsa_guidelines": {
+   "title": "SPSA Suffolk Residential Guidelines brochure",
+   "url": "https://www.suffolkva.us/DocumentCenter/View/8869",
+   "date": "undated PDF"
+  },
+  "va_suffolk_refuse": {
+   "title": "Refuse (City of Suffolk Public Works)",
+   "url": "https://www.suffolkva.us/384/Refuse",
+   "date": "undated web page, holiday list through Jan 1, 2027"
+  }
+ },
+ "facilities": {
+  "va_spsa_regional_landfill": {
+   "name": "SPSA Regional Landfill (Suffolk Transfer Station)",
+   "address": "1 Bob Foeller Drive, Suffolk, VA 23434",
+   "where": "Southeastern Public Service Authority (SPSA) landfill. Take household hazardous waste, e-waste, recycling, bulk items and tires here.",
+   "phone": "757-961-3683",
+   "sources": [
+    "va_suffolk_hhw",
+    "va_suffolk_faq",
+    "va_spsa_guidelines"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:00",
+      "12:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "The brochure lists household hazardous waste and e-waste at the same hours: Monday to Friday 8:00 a.m. to 4:00 p.m. and Saturday 8:00 a.m. to noon.",
+    "Closed Sundays (no Sunday hours listed).",
+    "The tire shredder is open Monday to Friday 8:00 a.m. to 4:00 p.m."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Residents of SPSA member communities, which includes Suffolk. Bring a driver's license or utility bill as proof of residence.",
+    "Use a private vehicle with no business logo or trade equipment.",
+    "Free for up to 12 visits per fiscal year. Recycling drop-off is unlimited and does not count toward the 12.",
+    "Household hazardous waste and e-waste visits are limited to 75 pounds of solid waste and 5 gallons of liquid. E-waste is limited to 5 items."
+   ],
+   "prep": [
+    "Bring ID.",
+    "Keep items in their original containers where you can.",
+    "SPSA does not take old medicine, medical waste, or appliances containing CFC."
+   ]
+  },
+  "va_suffolk_recycling_drive": {
+   "name": "City of Suffolk Recycling Drive and Tire Amnesty Day",
+   "address": "Public Works Operations, 800 Carolina Road, Suffolk, VA 23434",
+   "where": "One-day city event at Public Works Operations.",
+   "phone": "757-514-7604",
+   "sources": [
+    "va_suffolk_drive"
+   ],
+   "regular_hours": {},
+   "event_dates": {
+    "2027-04-10": [
+     [
+      "09:00",
+      "12:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "The city says recycling drives are held throughout the year. Only the April 10, 2027 date is posted."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": false,
+   "eligibility": [
+    "Suffolk ID is required for tires. The page does not say who else may use the drive; household hazardous waste needs ID."
+   ],
+   "prep": [
+    "Flat-screen TVs must be 42 inches or less. Tube TVs are not accepted.",
+    "Tires must be 22 inches or less with no rims."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "facility",
+   "facility": "va_spsa_regional_landfill",
+   "why": "SPSA takes e-waste at its Regional Landfill (limit 5 items per visit, ID required). The city's Recycling Drive on April 10, 2027 also takes computers and flat-screen TVs 42 inches or less, and the city page lists Goodwill and Best Buy. The city says tube TVs are not taken at the drive and can go out with regular trash. Virginia state law on electronics in the trash was not checked because the state agency site refused access.",
+   "sources": [
+    "va_spsa_guidelines",
+    "va_suffolk_hhw",
+    "va_suffolk_drive"
+   ]
+  },
+  "plastic_bags": {
+   "route": "facility",
+   "facility": "va_spsa_regional_landfill",
+   "why": "The SPSA Regional Landfill takes grocery bags and other plastic film at its free, unlimited recycling drop-off. The city also lists grocery stores, Lowe's and the Suffolk Public Library.",
+   "sources": [
+    "va_suffolk_hhw"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "The city lists Goodwill stores in Suffolk and the CHKD Thrift Store for clothing, but gives no hours. The city's Recycling Drive on April 10, 2027 also takes gently used clothing and shoes. Call the store first.",
+   "sources": [
+    "va_suffolk_hhw",
+    "va_suffolk_drive"
+   ]
+  },
+  "yard_waste": {
+   "route": "home",
+   "facility": null,
+   "why": "The city's free Special Pick-Up takes yard waste curbside, up to 12 pickups per year (July 1 to June 30). Tree limbs must be under 6 feet long and no more than 24 inches across. Set it out no earlier than 24 hours before your collection day. The SPSA landfill also takes yard waste.",
+   "sources": [
+    "va_suffolk_special",
+    "va_spsa_guidelines"
+   ]
+  },
+  "paint_oil": {
+   "route": "facility",
+   "facility": "va_spsa_regional_landfill",
+   "why": "The city says paint may be taken to the SPSA Regional Landfill. Call 757-961-3683 to confirm oil-based paint is accepted. There is a limit of 5 gallons of liquid per visit.",
+   "sources": [
+    "va_suffolk_faq",
+    "va_spsa_guidelines"
+   ]
+  },
+  "paint_latex": {
+   "route": "facility",
+   "facility": "va_spsa_regional_landfill",
+   "why": "The city says paint may be taken to the SPSA Regional Landfill. Call 757-961-3683 to confirm what paint is accepted. There is a limit of 5 gallons of liquid per visit. The sources checked do not say if dried latex paint may go in the trash.",
+   "sources": [
+    "va_suffolk_faq",
+    "va_spsa_guidelines"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "facility",
+   "facility": "va_spsa_regional_landfill",
+   "why": "The city says to take batteries to the Suffolk Public Library or to SPSA household hazardous waste at the Regional Landfill. The Recycling Drive on April 10, 2027 also takes batteries.",
+   "sources": [
+    "va_suffolk_hhw",
+    "va_suffolk_drive"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "facility",
+   "facility": "va_spsa_regional_landfill",
+   "why": "The city says to take batteries to SPSA household hazardous waste at the Regional Landfill or the Suffolk Public Library. Lowe's takes drill and power tool batteries. The Recycling Drive on April 10, 2027 also takes batteries and cordless tools.",
+   "sources": [
+    "va_suffolk_hhw",
+    "va_suffolk_drive"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "verify",
+   "facility": null,
+   "why": "The sources checked do not mention car batteries. Call SPSA at 757-961-3683 to ask if the Regional Landfill takes them.",
+   "sources": [
+    "va_suffolk_hhw"
+   ]
+  },
+  "motor_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "The sources checked do not list used motor oil. Call SPSA at 757-961-3683 to ask if the Regional Landfill takes it.",
+   "sources": [
+    "va_suffolk_hhw"
+   ]
+  },
+  "household_chemicals": {
+   "route": "facility",
+   "facility": "va_spsa_regional_landfill",
+   "why": "The city says residents can take household hazardous waste to the SPSA Regional Landfill, free up to 12 visits a year with ID. Limit is 75 pounds of solid waste and 5 gallons of liquid per visit. The Recycling Drive on April 10, 2027 also takes household hazardous waste. SPSA's full accepted-items list could not be opened, so call 757-961-3683 for a specific product.",
+   "sources": [
+    "va_suffolk_hhw",
+    "va_spsa_guidelines",
+    "va_suffolk_drive"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "The sources checked do not say how to dispose of empty aerosol cans. Call the city Refuse office at 757-514-7630.",
+   "sources": [
+    "va_suffolk_refuse"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "The sources checked do not list spray paint cans. Call SPSA at 757-961-3683 before you go.",
+   "sources": [
+    "va_suffolk_hhw"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "The sources checked do not list other aerosol cans that are not empty. Call SPSA at 757-961-3683 before you go.",
+   "sources": [
+    "va_suffolk_hhw"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "home",
+   "facility": null,
+   "why": "Since July 1, 2026, Suffolk (SPSA SORT) lets you put trash and recyclables together in either the green or blue can. SPSA sorts them at a regional facility. Clean cardboard and paper may also be dropped at the SPSA Regional Landfill.",
+   "sources": [
+    "va_suffolk_sort",
+    "va_suffolk_faq",
+    "va_suffolk_hhw"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "SPSA site blocked",
+   "detail": "The SPSA sites (spsava.gov, spsa.com) and Virginia DEQ site refused access (403, blocked), so SPSA's full household hazardous waste list and Virginia state law pages were not checked. The city's Waste Wizard page had no readable content.",
+   "source": "va_spsa_guidelines"
+  },
+  {
+   "topic": "Visit limit",
+   "detail": "Free landfill visits are limited to 12 per fiscal year. Hazardous waste and e-waste are limited to 75 pounds solid, 5 gallons liquid, and 5 e-waste items per visit.",
+   "source": "va_spsa_guidelines"
+  },
+  {
+   "topic": "Recycling drive",
+   "detail": "The only posted city Recycling Drive is April 10, 2027, 9:00 a.m. to noon, at 800 Carolina Road.",
+   "source": "va_suffolk_drive"
+  },
+  {
+   "topic": "Holiday closures",
+   "detail": "SPSA landfill holiday closure dates were not found. Call 757-961-3683 before a holiday. City curbside has no trash collection Dec. 25, 2026 and Jan. 1, 2027.",
+   "source": "va_suffolk_refuse"
+  },
+  {
+   "topic": "Curbside change",
+   "detail": "Starting July 1, 2026, trash and recyclables may go together in either can.",
+   "source": "va_suffolk_sort"
+  }
+ ],
+ "contact": {
+  "name": "SPSA Regional Landfill (Suffolk)",
+  "phone": "757-961-3683",
+  "url": "https://www.suffolkva.us/1688/Household-Hazardous-Waste-Alternative-Di"
+ },
+ "directory": {
+  "title": "Household Hazardous Waste & Alternative Disposal Options",
+  "url": "https://www.suffolkva.us/1688/Household-Hazardous-Waste-Alternative-Di",
+  "agency": "City of Suffolk Public Works"
+ },
+ "unverified": "SPSA's full accepted-items list (spsava.gov) and Virginia DEQ pages returned 403 and were not read. Not verified: Virginia state laws on electronics, mercury, batteries and paint; statewide paint, e-waste, thermostat programs; SPSA holiday closures; whether oil, lead-acid batteries and aerosols are accepted. Rechecked 2026-12-16: spsa.com also returned 403; city Waste Wizard page loads with no content.",
+ "layer_only": true
+}

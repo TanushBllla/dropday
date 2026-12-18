@@ -1,0 +1,479 @@
+{
+  "region": "Clark township, Perry County, IN",
+  "town": {
+    "name": "Clark township",
+    "county": "Perry County, IN",
+    "geoid": "1812312808",
+    "area": true
+  },
+  "fallback_contact": "Check https://perrycounty.in.gov/solid-waste/, call Perry County Solid Waste (Cannelton) at 812-547-0407.",
+  "sources": {
+    "in_perry_solidwaste": {
+      "title": "Perry County Solid Waste (county government page)",
+      "url": "https://perrycounty.in.gov/solid-waste/",
+      "last_checked": "2026-12-15"
+    },
+    "in_perry_tags": {
+      "title": "Perry County Recycling Management Department: Trash Tag Pricing",
+      "url": "https://perrycounty.in.gov/wp-content/uploads/2025/12/Trash-Tag-Pricing-12012025.jpg",
+      "last_checked": "2026-12-15"
+    },
+    "in_perry_dissolution": {
+      "title": "Plan for Dissolution of the Perry County Solid Waste District",
+      "url": "https://perrycounty.in.gov/wp-content/uploads/2024/12/Solid-Waste-Plan-for-DissolutionA-1.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "in_idem_ewaste": {
+      "title": "IDEM Recycle Indiana: Electronic Waste",
+      "url": "https://www.in.gov/idem/recycle/electronic-waste",
+      "last_checked": "2026-12-15"
+    },
+    "in_idem_hhw": {
+      "title": "IDEM: Household Hazardous Wastes",
+      "url": "https://www.in.gov/idem/health/household-hazardous-wastes",
+      "last_checked": "2026-12-15"
+    },
+    "in_idem_swmd": {
+      "title": "IDEM Recycle Indiana: Solid Waste Management Districts",
+      "url": "https://www.in.gov/idem/recycle/solid-waste-management-districts/",
+      "last_checked": "2026-12-15"
+    },
+    "in_idem_where": {
+      "title": "IDEM Recycle Indiana: Where to Recycle",
+      "url": "https://www.in.gov/idem/recycle/where-to-recycle",
+      "last_checked": "2026-12-15"
+    },
+    "in_idem_contact": {
+      "title": "IDEM Recycle Indiana: Contact",
+      "url": "https://www.in.gov/idem/recycle/contact",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "Solid waste district dissolved",
+      "detail": "The Perry County Solid Waste District ended on 2025-01-01. Perry County Solid Waste, a county department, now runs the services. The county page is the current source.",
+      "source": "in_perry_dissolution"
+    },
+    {
+      "topic": "Item lists are broad",
+      "detail": "The county page lists service categories only (electronics, batteries and lightbulbs, oil and antifreeze, chemical and hazardous material drop-off). It gives no item limits, fees or hazardous waste days, so call before a trip.",
+      "source": "in_perry_solidwaste"
+    },
+    {
+      "topic": "Trash tags",
+      "detail": "Trash and large items at Cannelton and Branchville need orange tags at $1.50 each, sold only at local stores. Some large items cost 5 to 20 tags.",
+      "source": "in_perry_tags"
+    },
+    {
+      "topic": "No event dates",
+      "detail": "No household hazardous waste event dates were posted on the county page.",
+      "source": "in_perry_solidwaste"
+    },
+    {
+      "topic": "Holiday closures",
+      "detail": "The county does not list holiday closure dates. Call before going on a holiday week.",
+      "source": "in_perry_solidwaste"
+    },
+    {
+      "topic": "Contact discrepancy",
+      "detail": "The page header says county offices are open Monday to Friday 8am to 4pm. Recycling center hours differ and are listed per site.",
+      "source": "in_perry_solidwaste"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Perry County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "in_perry_solidwaste"
+    }
+  ],
+  "facilities": {
+    "in_perry_cannelton": {
+      "name": "Perry County Recycling Center (Cannelton)",
+      "address": "508 N. 2nd St., Cannelton, IN 47520",
+      "where": "Primary county recycling and drop-off center",
+      "regular_hours": {
+        "Mon": [
+          [
+            "09:00",
+            "16:30"
+          ]
+        ],
+        "Tue": [
+          [
+            "09:00",
+            "16:30"
+          ]
+        ],
+        "Wed": [
+          [
+            "09:00",
+            "16:30"
+          ]
+        ],
+        "Thu": [
+          [
+            "09:00",
+            "16:30"
+          ]
+        ],
+        "Fri": [
+          [
+            "09:00",
+            "16:30"
+          ]
+        ],
+        "Sat": [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ]
+      },
+      "phone": "812-547-0407",
+      "sources": [
+        "in_perry_solidwaste"
+      ],
+      "schedule_notes": [
+        "Hours listed in Central time (CST).",
+        "Trash drop-off here needs an orange county trash tag on each bag. Tags are sold only at local stores, not on site."
+      ],
+      "closures": [],
+      "closures_checked": false,
+      "eligibility_known": false,
+      "eligibility": [
+        "The county page does not say whether non-residents may use this site."
+      ],
+      "prep": [
+        "Call 812-547-0407 before bringing chemicals or hazardous materials. The page lists the service but gives no details."
+      ]
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "facility",
+        "facility": "in_perry_cannelton",
+        "why": "Indiana law bans households from throwing away TVs, computer monitors, computers, laptops and tablets. Perry County lists electronics among the items its recycling centers take. The Derby site is recycling only and the page does not say it takes electronics. Branchville is also a county drop-off site, but the page does not say it takes electronics. Call first to confirm.",
+        "sources": [
+          "in_idem_ewaste",
+          "in_perry_solidwaste"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "facility",
+        "facility": "in_perry_cannelton",
+        "why": "Indiana law bans households from throwing away TVs, computer monitors, computers, laptops and tablets. Perry County lists electronics among the items its recycling centers take. The Derby site is recycling only and the page does not say it takes electronics. Branchville is also a county drop-off site, but the page does not say it takes electronics. Call first to confirm.",
+        "sources": [
+          "in_idem_ewaste",
+          "in_perry_solidwaste"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "Perry County lists plastics, glass and metals for recycling but does not mention plastic bags. Call 812-547-0407 to ask. Call Perry County Solid Waste (Cannelton) at 812-547-0407.",
+        "sources": [
+          "in_perry_solidwaste"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "The county lists a chemical and hazardous material drop-off but does not say which items or days. Call 812-547-0407 before bringing oil-based paint. Do not pour it down a drain or put it in the trash. Call Perry County Solid Waste (Cannelton) at 812-547-0407.",
+          "sources": [
+            "in_perry_solidwaste",
+            "in_idem_hhw"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "home",
+          "why": "No trip needed: IDEM says paint can go in regular garbage only when it is completely dry. Let it dry out, and you can add cat litter to speed this up. Do not put liquid paint in the trash. Usable paint can be given away. Indiana has no statewide paint program with a site list that we found.",
+          "sources": [
+            "in_idem_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. The county lists a chemical and hazardous material drop-off but does not say which items or days. Call 812-547-0407 before bringing oil-based paint. Do not pour it down a drain or put it in the trash. No trip needed: IDEM says paint can go in regular garbage only when it is completely dry. Let it dry out, and you can add cat litter to speed this up. Do not put liquid paint in the trash. Usable paint can be given away. Indiana has no statewide paint program with a site list that we found. Call Perry County Solid Waste (Cannelton) at 812-547-0407.",
+          "sources": [
+            "in_perry_solidwaste",
+            "in_idem_hhw"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "facility",
+          "facility": "in_perry_cannelton",
+          "why": "The county lists batteries among the items its recycling centers take. The page does not say which battery types. The state does not say alkaline batteries may go in the trash. Call to confirm.",
+          "sources": [
+            "in_perry_solidwaste",
+            "in_idem_hhw"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "facility",
+          "facility": "in_perry_cannelton",
+          "why": "The county lists batteries among the items its recycling centers take. The page does not say which battery types. Call to confirm for lithium and button cells.",
+          "sources": [
+            "in_perry_solidwaste"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "Indiana law says old car batteries cannot go in a landfill, and sellers must take one back when you buy a new one. The county lists batteries but does not say whether car batteries are taken. Call 812-547-0407. Call Perry County Solid Waste (Cannelton) at 812-547-0407.",
+          "sources": [
+            "in_idem_hhw",
+            "in_perry_solidwaste"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. The county lists batteries among the items its recycling centers take. The page does not say which battery types. The state does not say alkaline batteries may go in the trash. Call to confirm. The county lists batteries among the items its recycling centers take. The page does not say which battery types. Call to confirm for lithium and button cells. Indiana law says old car batteries cannot go in a landfill, and sellers must take one back when you buy a new one. The county lists batteries but does not say whether car batteries are taken. Call 812-547-0407. Call Perry County Solid Waste (Cannelton) at 812-547-0407.",
+          "sources": [
+            "in_perry_solidwaste",
+            "in_idem_hhw"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "facility",
+        "facility": "in_perry_cannelton",
+        "why": "The county lists used oil and antifreeze as accepted items. The Branchville site is also a county drop-off, but the page does not say what it takes. Many oil change shops also take used oil, per IDEM.",
+        "sources": [
+          "in_perry_solidwaste",
+          "in_idem_hhw"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "The county lists a chemical and hazardous material drop-off but gives no days, items or limits. Call 812-547-0407 to ask before you go. Do not pour chemicals down a drain or put them in the trash. Call Perry County Solid Waste (Cannelton) at 812-547-0407.",
+        "sources": [
+          "in_perry_solidwaste",
+          "in_idem_hhw"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "Neither Perry County nor the state pages we found mention textiles. Call 812-547-0407 to ask. Call Perry County Solid Waste (Cannelton) at 812-547-0407.",
+        "sources": [
+          "in_perry_solidwaste"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "The county page does not list yard waste. Indiana law bans open burning of solid waste. Ask the county solid waste office at 812-547-0407 about yard waste. Call Perry County Solid Waste (Cannelton) at 812-547-0407.",
+        "sources": [
+          "in_perry_solidwaste",
+          "in_idem_hhw"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "in_perry_solidwaste"
+        ],
+        "why": "OneTrip couldn't confirm Clark township's curbside pickup for paper and cardboard. Call Perry County Solid Waste (Cannelton) at 812-547-0407."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "No Perry County or state page we found says what to do with empty aerosol cans. Call 812-547-0407 to ask. Call Perry County Solid Waste (Cannelton) at 812-547-0407.",
+          "sources": [
+            "in_perry_solidwaste"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "Cans that are not empty are household hazardous waste. The county lists a chemical and hazardous material drop-off with no details. Call 812-547-0407 to ask. Call Perry County Solid Waste (Cannelton) at 812-547-0407.",
+          "sources": [
+            "in_perry_solidwaste",
+            "in_idem_hhw"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "Cans that are not empty are household hazardous waste. The county lists a chemical and hazardous material drop-off with no details. Call 812-547-0407 to ask. Call Perry County Solid Waste (Cannelton) at 812-547-0407.",
+          "sources": [
+            "in_perry_solidwaste",
+            "in_idem_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. Cans that are not empty are household hazardous waste. The county lists a chemical and hazardous material drop-off with no details. Call 812-547-0407 to ask. Call Perry County Solid Waste (Cannelton) at 812-547-0407.",
+          "sources": [
+            "in_perry_solidwaste",
+            "in_idem_hhw"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Clark township's policy for bottles and cans, so it won't guess. Call Perry County Solid Waste (Cannelton) at 812-547-0407.",
+        "sources": [
+          "in_idem_swmd"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Clark township's policy for fluorescent tubes, so it won't guess. Call Perry County Solid Waste (Cannelton) at 812-547-0407.",
+          "sources": [
+            "in_idem_swmd"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Clark township's policy for CFLs, so it won't guess. Call Perry County Solid Waste (Cannelton) at 812-547-0407.",
+          "sources": [
+            "in_idem_swmd"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Clark township's policy for LED and older-style bulbs, so it won't guess. Call Perry County Solid Waste (Cannelton) at 812-547-0407.",
+          "sources": [
+            "in_idem_swmd"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Perry County Solid Waste (Cannelton) at 812-547-0407.",
+          "sources": [
+            "in_idem_swmd"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Clark township's policy for car tires, so it won't guess. Call Perry County Solid Waste (Cannelton) at 812-547-0407.",
+        "sources": [
+          "in_idem_swmd"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Clark township's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Perry County Solid Waste (Cannelton) at 812-547-0407.",
+          "sources": [
+            "in_idem_swmd"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Clark township's policy for large appliances, so it won't guess. Call Perry County Solid Waste (Cannelton) at 812-547-0407.",
+          "sources": [
+            "in_idem_swmd"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Clark township's policy for scrap metal, so it won't guess. Call Perry County Solid Waste (Cannelton) at 812-547-0407.",
+          "sources": [
+            "in_idem_swmd"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Perry County Solid Waste (Cannelton) at 812-547-0407.",
+          "sources": [
+            "in_idem_swmd"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Clark township's policy for propane tanks, so it won't guess. Call Perry County Solid Waste (Cannelton) at 812-547-0407.",
+          "sources": [
+            "in_idem_swmd"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Clark township sends these, so it won't guess. Never put one in the trash or recycling. Call Perry County Solid Waste (Cannelton) at 812-547-0407.",
+          "sources": [
+            "in_perry_solidwaste"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Perry County Solid Waste (Cannelton) at 812-547-0407.",
+          "sources": [
+            "in_idem_swmd"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "in_perry_solidwaste"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

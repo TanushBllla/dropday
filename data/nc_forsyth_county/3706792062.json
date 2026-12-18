@@ -1,0 +1,583 @@
+{
+  "region": "Middle Fork II township, Forsyth County, NC",
+  "town": {
+    "name": "Middle Fork II township",
+    "county": "Forsyth County, NC",
+    "geoid": "3706792062",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.forsyth.cc/EAP/recycling.aspx, call Forsyth County Environmental Assistance and Protection at 336-703-2440.",
+  "sources": {
+    "nc_forsyth_recycling": {
+      "title": "Recycling in Forsyth County (Forsyth County Environmental Assistance and Protection)",
+      "url": "https://www.forsyth.cc/EAP/recycling.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "nc_ws_3rc": {
+      "title": "3RC EnviroStation - Household Hazardous Waste (City of Winston-Salem)",
+      "url": "https://www.cityofws.org/1158/3RC-EnviroStation---Household-Hazardous-",
+      "last_checked": "2026-12-15"
+    },
+    "nc_ws_3rc_items": {
+      "title": "3RC EnviroStation Accepted and Not Accepted Items",
+      "url": "https://www.cityofws.org/1160/Accepted-Not-Accepted-Items",
+      "last_checked": "2026-12-15"
+    },
+    "nc_ws_3rc_closures": {
+      "title": "3RC EnviroStation Holiday Closures",
+      "url": "https://www.cityofws.org/1172/3RC-EnviroStation-Holiday-Closures",
+      "last_checked": "2026-12-15"
+    },
+    "nc_ws_landfill": {
+      "title": "Landfill Information: Hanes Mill Road, Overdale and Forum 52 hours and holidays (City of Winston-Salem)",
+      "url": "https://www.cityofws.org/1259/Landfill-Information",
+      "last_checked": "2026-12-15"
+    },
+    "nc_ws_yard": {
+      "title": "Yard Waste Facilities (City of Winston-Salem)",
+      "url": "https://www.cityofws.org/1271/Yard-Waste-Facilities",
+      "last_checked": "2026-12-15"
+    },
+    "nc_deq_batteries": {
+      "title": "Lithium-Ion Batteries (NC DEQ)",
+      "url": "https://www.deq.nc.gov/batteries",
+      "last_checked": "2026-12-15"
+    },
+    "nc_deq_lgcontacts": {
+      "title": "Local Solid Waste Programs (NC DEQ)",
+      "url": "https://www.deq.nc.gov/recycling/lgcontacts",
+      "last_checked": "2026-12-15"
+    },
+    "nc_forsyth_solid_waste": {
+      "title": "Solid Waste (Forsyth County Environmental Assistance and Protection)",
+      "url": "https://www.forsyth.cc/eap/solid_waste.aspx",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "3RC residency proof",
+      "detail": "3RC EnviroStation is for Forsyth County residents only; bring a driver's license. TV limit is two per household per year.",
+      "source": "nc_ws_3rc"
+    },
+    {
+      "topic": "Holiday closures",
+      "detail": "3RC is closed Dec 24-26 and Dec 31, 2026, and Jan 1-2, 2027. Hanes Mill closes Dec 25 and Jan 1; Overdale and Forum 52 close Dec 24-25 and Dec 28.",
+      "source": "nc_ws_landfill"
+    },
+    {
+      "topic": "County page not dated",
+      "detail": "The county recycling page is undated and still shows an old weather closure notice; the hours match the city landfill page for Hanes Mill, but Kernersville and Pfafftown hours come only from the county page.",
+      "source": "nc_forsyth_recycling"
+    },
+    {
+      "topic": "Cities run their own curbside",
+      "detail": "Winston-Salem, Kernersville, Clemmons, Lewisville, Tobaccoville and others have their own curbside recycling; OneTrip uses county sites only.",
+      "source": "nc_forsyth_recycling"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Forsyth County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "nc_forsyth_recycling"
+    }
+  ],
+  "facilities": {
+    "nc_forsyth_3rc": {
+      "name": "3RC EnviroStation (household hazardous waste and electronics)",
+      "address": "1401 S. Martin Luther King Jr. Drive, Winston-Salem, NC 27107",
+      "where": "Winston-Salem/Forsyth County household hazardous waste and e-waste drop-off",
+      "regular_hours": {
+        "Wed": [
+          [
+            "09:00",
+            "15:00"
+          ]
+        ],
+        "Thu": [
+          [
+            "09:00",
+            "15:00"
+          ]
+        ],
+        "Fri": [
+          [
+            "09:00",
+            "15:00"
+          ]
+        ],
+        "Sat": [
+          [
+            "09:00",
+            "15:00"
+          ]
+        ]
+      },
+      "phone": "336-784-4300",
+      "sources": [
+        "nc_ws_3rc",
+        "nc_ws_3rc_items",
+        "nc_ws_3rc_closures",
+        "nc_forsyth_solid_waste"
+      ],
+      "schedule_notes": [
+        "Closed Sunday through Tuesday, on holidays and on select holiday weekends.",
+        "The page lists New Year's Day weekend (Sat Jan 2, 2027) by date and the other closures by rule; the 2026-27 closure dates here are worked out from those policies (Christmas Day 2026 is a Friday, so Sat Dec 26 is also closed). Closed Good Friday and the Saturday before Easter, the Saturday before Memorial Day and Labor Day, Memorial Day, Labor Day, Thanksgiving with the Friday and Saturday after, Christmas Eve and Christmas Day. July 4, 2027 is a Sunday, so no extra closure."
+      ],
+      "closures": [
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-31",
+        "2027-01-01",
+        "2027-01-02",
+        "2027-03-26",
+        "2027-03-27",
+        "2027-05-29",
+        "2027-05-31",
+        "2027-09-04",
+        "2027-09-06",
+        "2027-11-25",
+        "2027-11-26",
+        "2027-11-27",
+        "2027-12-24",
+        "2027-12-25"
+      ],
+      "closures_checked": true,
+      "eligibility_known": true,
+      "eligibility": [
+        "Free for Forsyth County residents only. Bring a driver's license as proof of residency.",
+        "Household waste only, in containers of 5 gallons or less. Limit of two televisions per household each year."
+      ],
+      "prep": [
+        "Keep items in original containers if you can. Do not mix products.",
+        "Pack containers upright in a cardboard box lined with newspaper. Cushion fluorescent bulbs.",
+        "Call 336-784-4300 first for anything not on the accepted list."
+      ]
+    },
+    "nc_forsyth_overdale": {
+      "name": "Overdale Yard Waste Facility",
+      "address": "4010 Old Milwaukee Lane, Winston-Salem, NC 27107",
+      "where": "Yard waste drop-off run by a city/county utilities contractor",
+      "regular_hours": {
+        "Mon": [
+          [
+            "07:00",
+            "16:30"
+          ]
+        ],
+        "Tue": [
+          [
+            "07:00",
+            "16:30"
+          ]
+        ],
+        "Wed": [
+          [
+            "07:00",
+            "16:30"
+          ]
+        ],
+        "Thu": [
+          [
+            "07:00",
+            "16:30"
+          ]
+        ],
+        "Fri": [
+          [
+            "07:00",
+            "16:30"
+          ]
+        ],
+        "Sat": [
+          [
+            "08:00",
+            "12:00"
+          ]
+        ]
+      },
+      "phone": "336-727-8000",
+      "sources": [
+        "nc_ws_yard",
+        "nc_ws_landfill"
+      ],
+      "schedule_notes": [
+        "Fees may apply; see the FY27 solid waste rates PDF linked from the city's yard waste page."
+      ],
+      "closures": [
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-28",
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-18",
+        "2027-03-26",
+        "2027-03-27",
+        "2027-05-31",
+        "2027-06-18",
+        "2027-06-19",
+        "2027-07-05",
+        "2027-09-06",
+        "2027-11-11",
+        "2027-11-25",
+        "2027-11-26"
+      ],
+      "closures_checked": true,
+      "eligibility_known": true,
+      "eligibility": [
+        "Open to the general public."
+      ],
+      "prep": [
+        "Leaves, grass, limbs, brush and untreated wood only."
+      ]
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "facility",
+        "facility": "nc_forsyth_3rc",
+        "why": "The 3RC EnviroStation takes computers, laptops, monitors and TVs free from Forsyth County residents. North Carolina law bans electronics from landfills. Limit of two TVs per household each year. Bring a driver's license.",
+        "sources": [
+          "nc_ws_3rc",
+          "nc_ws_3rc_items",
+          "nc_forsyth_solid_waste"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "facility",
+        "facility": "nc_forsyth_3rc",
+        "why": "The 3RC EnviroStation takes computers, laptops, monitors and TVs free from Forsyth County residents. North Carolina law bans electronics from landfills. Limit of two TVs per household each year. Bring a driver's license.",
+        "sources": [
+          "nc_ws_3rc",
+          "nc_ws_3rc_items",
+          "nc_forsyth_solid_waste"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The county recycling centers say no plastic bags of any type. The official pages do not name a bag drop-off, so check with the county at 336-703-2440. Call Forsyth County Environmental Assistance and Protection at 336-703-2440.",
+        "sources": [
+          "nc_forsyth_recycling"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "facility",
+          "facility": "nc_forsyth_3rc",
+          "why": "The 3RC EnviroStation takes oil-based paint, thinner and stain free from Forsyth County residents, in containers of 5 gallons or less. County recycling centers do not take paint cans.",
+          "sources": [
+            "nc_ws_3rc",
+            "nc_ws_3rc_items",
+            "nc_forsyth_recycling"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "facility",
+          "facility": "nc_forsyth_3rc",
+          "why": "The 3RC EnviroStation takes latex paint free from Forsyth County residents, in containers of 5 gallons or less. County recycling centers do not take paint cans.",
+          "sources": [
+            "nc_ws_3rc",
+            "nc_ws_3rc_items",
+            "nc_forsyth_recycling"
+          ]
+        },
+        "Not sure": {
+          "type": "facility",
+          "facility": "nc_forsyth_3rc",
+          "why": "The 3RC EnviroStation takes oil-based paint, thinner and stain free from Forsyth County residents, in containers of 5 gallons or less. County recycling centers do not take paint cans.",
+          "sources": [
+            "nc_ws_3rc",
+            "nc_ws_3rc_items",
+            "nc_forsyth_recycling"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "home",
+          "why": "No trip needed: the 3RC EnviroStation says alkaline batteries go in the regular trash.",
+          "sources": [
+            "nc_ws_3rc_items"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "facility",
+          "facility": "nc_forsyth_3rc",
+          "why": "The 3RC EnviroStation takes rechargeable batteries free from Forsyth County residents. North Carolina bans lithium-ion batteries from landfills and recycling bins. Stores that take them are listed at the DEQ battery page. Button cells are not named on the 3RC list, so call 336-784-4300.",
+          "sources": [
+            "nc_ws_3rc",
+            "nc_ws_3rc_items",
+            "nc_deq_batteries"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "The 3RC EnviroStation does not accept auto batteries. The county says North Carolina law bans lead acid batteries from landfills. The pages checked do not name a county drop-off, so call the county at 336-703-2440. Call Forsyth County Environmental Assistance and Protection at 336-703-2440.",
+          "sources": [
+            "nc_ws_3rc_items",
+            "nc_forsyth_solid_waste"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. No trip needed: the 3RC EnviroStation says alkaline batteries go in the regular trash. The 3RC EnviroStation takes rechargeable batteries free from Forsyth County residents. North Carolina bans lithium-ion batteries from landfills and recycling bins. Stores that take them are listed at the DEQ battery page. Button cells are not named on the 3RC list, so call 336-784-4300. The 3RC EnviroStation does not accept auto batteries. The county says North Carolina law bans lead acid batteries from landfills. The pages checked do not name a county drop-off, so call the county at 336-703-2440. Call Forsyth County Environmental Assistance and Protection at 336-703-2440.",
+          "sources": [
+            "nc_ws_3rc_items",
+            "nc_ws_3rc",
+            "nc_deq_batteries",
+            "nc_forsyth_solid_waste"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "facility",
+        "facility": "nc_forsyth_3rc",
+        "why": "The 3RC EnviroStation takes used motor oil and oil filters free from Forsyth County residents, in containers of 5 gallons or less. North Carolina law bans used motor oil and oil filters from landfills.",
+        "sources": [
+          "nc_ws_3rc",
+          "nc_ws_3rc_items",
+          "nc_forsyth_solid_waste"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "facility",
+        "facility": "nc_forsyth_3rc",
+        "why": "The 3RC EnviroStation takes cleaners, pesticides, pool chemicals, solvents, antifreeze and fluorescent bulbs free from Forsyth County residents. North Carolina law bans antifreeze from landfills.",
+        "sources": [
+          "nc_ws_3rc",
+          "nc_ws_3rc_items",
+          "nc_forsyth_solid_waste"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The county and city pages checked do not list clothing or textile drop-off. Ask the county at 336-703-2440. Call Forsyth County Environmental Assistance and Protection at 336-703-2440.",
+        "sources": [
+          "nc_forsyth_recycling"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "facility",
+        "facility": "nc_forsyth_overdale",
+        "why": "North Carolina law bans yard waste from landfills. Overdale takes leaves, grass, limbs and brush from the public. Forum 52 in Rural Hall (Mon-Fri) also takes it. Fees may apply.",
+        "sources": [
+          "nc_ws_yard",
+          "nc_ws_landfill"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "nc_forsyth_recycling"
+        ],
+        "why": "OneTrip couldn't confirm Middle Fork II township's curbside pickup for paper and cardboard. Call Forsyth County Environmental Assistance and Protection at 336-703-2440."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "home",
+          "why": "No trip needed: the 3RC EnviroStation says empty containers go in the regular trash. County recycling centers do not take pesticide, antifreeze or motor oil containers.",
+          "sources": [
+            "nc_ws_3rc_items",
+            "nc_forsyth_recycling"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "facility",
+          "facility": "nc_forsyth_3rc",
+          "why": "The 3RC EnviroStation takes spray paint that still has product in it, free from Forsyth County residents.",
+          "sources": [
+            "nc_ws_3rc",
+            "nc_ws_3rc_items"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "facility",
+          "facility": "nc_forsyth_3rc",
+          "why": "The 3RC EnviroStation lists aerosols as accepted from Forsyth County residents. Propane and butane tanks are not accepted.",
+          "sources": [
+            "nc_ws_3rc",
+            "nc_ws_3rc_items"
+          ]
+        },
+        "Not sure": {
+          "type": "facility",
+          "facility": "nc_forsyth_3rc",
+          "why": "The 3RC EnviroStation takes spray paint that still has product in it, free from Forsyth County residents.",
+          "sources": [
+            "nc_ws_3rc",
+            "nc_ws_3rc_items"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Middle Fork II township's policy for bottles and cans, so it won't guess. Call Forsyth County Environmental Assistance and Protection at 336-703-2440.",
+        "sources": [
+          "nc_deq_lgcontacts"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Middle Fork II township's policy for fluorescent tubes, so it won't guess. Call Forsyth County Environmental Assistance and Protection at 336-703-2440.",
+          "sources": [
+            "nc_deq_lgcontacts"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Middle Fork II township's policy for CFLs, so it won't guess. Call Forsyth County Environmental Assistance and Protection at 336-703-2440.",
+          "sources": [
+            "nc_deq_lgcontacts"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Middle Fork II township's policy for LED and older-style bulbs, so it won't guess. Call Forsyth County Environmental Assistance and Protection at 336-703-2440.",
+          "sources": [
+            "nc_deq_lgcontacts"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Forsyth County Environmental Assistance and Protection at 336-703-2440.",
+          "sources": [
+            "nc_deq_lgcontacts"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Middle Fork II township's policy for car tires, so it won't guess. Call Forsyth County Environmental Assistance and Protection at 336-703-2440.",
+        "sources": [
+          "nc_deq_lgcontacts"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Middle Fork II township's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Forsyth County Environmental Assistance and Protection at 336-703-2440.",
+          "sources": [
+            "nc_deq_lgcontacts"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Middle Fork II township's policy for large appliances, so it won't guess. Call Forsyth County Environmental Assistance and Protection at 336-703-2440.",
+          "sources": [
+            "nc_deq_lgcontacts"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Middle Fork II township's policy for scrap metal, so it won't guess. Call Forsyth County Environmental Assistance and Protection at 336-703-2440.",
+          "sources": [
+            "nc_deq_lgcontacts"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Forsyth County Environmental Assistance and Protection at 336-703-2440.",
+          "sources": [
+            "nc_deq_lgcontacts"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Middle Fork II township's policy for propane tanks, so it won't guess. Call Forsyth County Environmental Assistance and Protection at 336-703-2440.",
+          "sources": [
+            "nc_deq_lgcontacts"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Middle Fork II township sends these, so it won't guess. Never put one in the trash or recycling. Call Forsyth County Environmental Assistance and Protection at 336-703-2440.",
+          "sources": [
+            "nc_forsyth_recycling"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Forsyth County Environmental Assistance and Protection at 336-703-2440.",
+          "sources": [
+            "nc_deq_lgcontacts"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "nc_forsyth_recycling"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

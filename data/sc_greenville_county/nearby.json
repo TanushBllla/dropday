@@ -1,0 +1,141 @@
+{
+ "_about": "Which county sites to plan for each area, so residents aren't all sent to one site when a closer one takes the same item. Proposed by an auditor from the county's own text (data/<folder>/county.json) and challenged by a second reader on 2026-12-16. by_site keys are 'site|item'; '*' means every area; by_area puts that area's closest site first. Applied by scripts/build_county_rules.py.",
+ "by_site": {
+  "sc_gv_blackberry|electronics": {
+   "*": [
+    "sc_gv_blackberry",
+    "sc_gv_enoree",
+    "sc_gv_oneal",
+    "sc_gv_simpsonville",
+    "sc_gv_twin"
+   ]
+  },
+  "sc_gv_blackberry|battery_lead_acid": {
+   "*": [
+    "sc_gv_blackberry",
+    "sc_gv_enoree",
+    "sc_gv_oneal",
+    "sc_gv_simpsonville",
+    "sc_gv_piedmont",
+    "sc_gv_echovalley",
+    "sc_gv_twin"
+   ]
+  },
+  "sc_gv_blackberry|motor_oil": {
+   "*": [
+    "sc_gv_blackberry",
+    "sc_gv_enoree",
+    "sc_gv_oneal",
+    "sc_gv_simpsonville",
+    "sc_gv_piedmont",
+    "sc_gv_echovalley",
+    "sc_gv_twin"
+   ]
+  },
+  "sc_gv_blackberry|aerosol_empty": {
+   "*": [
+    "sc_gv_blackberry",
+    "sc_gv_enoree",
+    "sc_gv_oneal",
+    "sc_gv_simpsonville",
+    "sc_gv_piedmont",
+    "sc_gv_echovalley",
+    "sc_gv_twin"
+   ]
+  },
+  "sc_gv_blackberry|cardboard_paper": {
+   "*": [
+    "sc_gv_blackberry",
+    "sc_gv_enoree",
+    "sc_gv_oneal",
+    "sc_gv_simpsonville",
+    "sc_gv_piedmont",
+    "sc_gv_echovalley",
+    "sc_gv_twin",
+    "sc_gv_conestee",
+    "sc_gv_blueridge",
+    "sc_gv_trailblazer",
+    "sc_gv_mcalister"
+   ]
+  }
+ },
+ "by_area": {
+  "Fountain Inn area": {
+   "sc_gv_blackberry|electronics": "sc_gv_simpsonville",
+   "sc_gv_blackberry|battery_lead_acid": "sc_gv_simpsonville",
+   "sc_gv_blackberry|motor_oil": "sc_gv_simpsonville",
+   "sc_gv_blackberry|aerosol_empty": "sc_gv_simpsonville",
+   "sc_gv_blackberry|cardboard_paper": "sc_gv_simpsonville"
+  },
+  "Greenville area": {
+   "sc_gv_blackberry|electronics": "sc_gv_blackberry",
+   "sc_gv_blackberry|battery_lead_acid": "sc_gv_blackberry",
+   "sc_gv_blackberry|motor_oil": "sc_gv_blackberry",
+   "sc_gv_blackberry|aerosol_empty": "sc_gv_blackberry",
+   "sc_gv_blackberry|cardboard_paper": "sc_gv_mcalister"
+  },
+  "Greer area": {
+   "sc_gv_blackberry|electronics": "sc_gv_enoree",
+   "sc_gv_blackberry|battery_lead_acid": "sc_gv_enoree",
+   "sc_gv_blackberry|motor_oil": "sc_gv_enoree",
+   "sc_gv_blackberry|aerosol_empty": "sc_gv_enoree",
+   "sc_gv_blackberry|cardboard_paper": "sc_gv_enoree"
+  },
+  "Highland area": {
+   "sc_gv_blackberry|electronics": "sc_gv_oneal",
+   "sc_gv_blackberry|battery_lead_acid": "sc_gv_oneal",
+   "sc_gv_blackberry|motor_oil": "sc_gv_oneal",
+   "sc_gv_blackberry|aerosol_empty": "sc_gv_oneal",
+   "sc_gv_blackberry|cardboard_paper": "sc_gv_oneal"
+  },
+  "Piedmont area": {
+   "sc_gv_blackberry|electronics": "sc_gv_blackberry",
+   "sc_gv_blackberry|battery_lead_acid": "sc_gv_piedmont",
+   "sc_gv_blackberry|motor_oil": "sc_gv_piedmont",
+   "sc_gv_blackberry|aerosol_empty": "sc_gv_piedmont",
+   "sc_gv_blackberry|cardboard_paper": "sc_gv_piedmont"
+  },
+  "Simpsonville area": {
+   "sc_gv_blackberry|electronics": "sc_gv_simpsonville",
+   "sc_gv_blackberry|battery_lead_acid": "sc_gv_simpsonville",
+   "sc_gv_blackberry|motor_oil": "sc_gv_simpsonville",
+   "sc_gv_blackberry|aerosol_empty": "sc_gv_simpsonville",
+   "sc_gv_blackberry|cardboard_paper": "sc_gv_simpsonville"
+  },
+  "Slater-Marietta area": {
+   "sc_gv_blackberry|electronics": "sc_gv_blackberry",
+   "sc_gv_blackberry|battery_lead_acid": "sc_gv_echovalley",
+   "sc_gv_blackberry|motor_oil": "sc_gv_echovalley",
+   "sc_gv_blackberry|aerosol_empty": "sc_gv_echovalley",
+   "sc_gv_blackberry|cardboard_paper": "sc_gv_echovalley"
+  },
+  "Taylors area": {
+   "sc_gv_blackberry|electronics": "sc_gv_enoree",
+   "sc_gv_blackberry|battery_lead_acid": "sc_gv_enoree",
+   "sc_gv_blackberry|motor_oil": "sc_gv_enoree",
+   "sc_gv_blackberry|aerosol_empty": "sc_gv_enoree",
+   "sc_gv_blackberry|cardboard_paper": "sc_gv_blueridge"
+  },
+  "Tigerville area": {
+   "sc_gv_blackberry|electronics": "sc_gv_oneal",
+   "sc_gv_blackberry|battery_lead_acid": "sc_gv_echovalley",
+   "sc_gv_blackberry|motor_oil": "sc_gv_echovalley",
+   "sc_gv_blackberry|aerosol_empty": "sc_gv_echovalley",
+   "sc_gv_blackberry|cardboard_paper": "sc_gv_echovalley"
+  },
+  "Travelers Rest area": {
+   "sc_gv_blackberry|electronics": "sc_gv_blackberry",
+   "sc_gv_blackberry|battery_lead_acid": "sc_gv_echovalley",
+   "sc_gv_blackberry|motor_oil": "sc_gv_echovalley",
+   "sc_gv_blackberry|aerosol_empty": "sc_gv_echovalley",
+   "sc_gv_blackberry|cardboard_paper": "sc_gv_trailblazer"
+  },
+  "Woodville area": {
+   "sc_gv_blackberry|electronics": "sc_gv_twin",
+   "sc_gv_blackberry|battery_lead_acid": "sc_gv_twin",
+   "sc_gv_blackberry|motor_oil": "sc_gv_twin",
+   "sc_gv_blackberry|aerosol_empty": "sc_gv_twin",
+   "sc_gv_blackberry|cardboard_paper": "sc_gv_twin"
+  }
+ }
+}

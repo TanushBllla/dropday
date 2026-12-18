@@ -1,0 +1,291 @@
+{
+ "_about": "Mathews County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Mathews County",
+ "state": "VA",
+ "sources": {
+  "va_mathews_trash": {
+   "title": "Mathews County: Trash Disposal (VPPSA transfer station and convenience center)",
+   "url": "https://www.mathewscountyva.gov/333/Trash-Disposal",
+   "date": "undated web page"
+  },
+  "va_mathews_hours": {
+   "title": "Mathews County: Hours of Operation / Holidays",
+   "url": "https://www.mathewscountyva.gov/344/Hours-of-Operation-Holidays",
+   "date": "undated web page"
+  },
+  "va_mathews_recycling": {
+   "title": "Mathews County: Recycling (drop-off materials)",
+   "url": "https://www.mathewscountyva.gov/339/Recycling",
+   "date": "undated web page"
+  },
+  "va_mathews_users": {
+   "title": "Mathews County: Approved Users",
+   "url": "https://www.mathewscountyva.gov/343/Approved-Users",
+   "date": "undated web page"
+  },
+  "va_mathews_acceptable": {
+   "title": "Mathews County: Acceptable / Unacceptable Waste",
+   "url": "https://www.mathewscountyva.gov/337/Acceptable-Unacceptable-Waste",
+   "date": "undated web page"
+  },
+  "va_vppsa_mathews": {
+   "title": "VPPSA: Mathews County Services",
+   "url": "https://vppsa.org/mathews-county-services/",
+   "date": "undated web page"
+  },
+  "va_vppsa_events": {
+   "title": "VPPSA: Upcoming Events (household chemical and computer recycling)",
+   "url": "https://vppsa.org/upcoming-events/",
+   "date": "undated web page"
+  },
+  "va_vppsa_midpen_2026": {
+   "title": "VPPSA: Middle Peninsula Household Chemical Collections and Computer Recycling brochure, 2026",
+   "url": "https://vppsa.org/wp-content/uploads/2025/12/MidPen-HHC-COMP-BROCHURE-2026.pdf",
+   "date": "2026 (brochure posted Dec 2025)"
+  }
+ },
+ "facilities": {
+  "va_mathews_transfer": {
+   "name": "Mathews Transfer Station and Convenience Center (run by VPPSA)",
+   "address": "16284 John Clayton Memorial Highway (Route 14), Mathews, VA 23109",
+   "where": "Route 14, Mathews County. Drive-through convenience center with an attendant on site whenever it is open.",
+   "phone": "804-725-2654",
+   "sources": [
+    "va_mathews_trash",
+    "va_mathews_hours",
+    "va_mathews_recycling",
+    "va_vppsa_mathews"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "09:00",
+      "19:00"
+     ]
+    ],
+    "Wed": [],
+    "Thu": [
+     [
+      "09:00",
+      "19:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "07:00",
+      "19:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "09:00",
+      "19:00"
+     ]
+    ],
+    "Sun": [
+     [
+      "09:00",
+      "19:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Closed Wednesdays. Hours may change for bad weather.",
+    "The county lists these holidays as closed: New Year's Day, Independence Day, Thanksgiving Day, Christmas Day. Christmas Eve (Dec 24) is a half day, 9 am to 1 pm.",
+    "The county gives holiday names but not future dates."
+   ],
+   "closures": [
+    "2026-12-25",
+    "2027-01-01"
+   ],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Residents, small businesses and property owners of Mathews County may use it.",
+    "Waste from outside Mathews County and commercial waste collectors are not allowed. The attendant checks eligibility."
+   ],
+   "prep": [
+    "Pull up next to the compactor. Do not back up at the convenience center.",
+    "Oil and antifreeze: 5 gallons or less per container, residents only, nothing mixed in.",
+    "Brush must be 4 feet long or shorter. Hazardous waste is not accepted.",
+    "Tires: limit of 12 a year per resident."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county's drop-off site does not list computers or TVs. VPPSA's household chemical and computer events take desktops, laptops, monitors and cell phones, but its 2026 brochure says it will not accept televisions. No 2027 event date is posted yet. Call VPPSA at 804-758-1900 or check vppsa.org/upcoming-events. Ask where to take a TV.",
+   "sources": [
+    "va_vppsa_events",
+    "va_vppsa_midpen_2026",
+    "va_mathews_recycling"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county and VPPSA pages do not say whether plastic bags are accepted. Call the site at 804-725-2654 before you go.",
+   "sources": [
+    "va_vppsa_mathews"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county and VPPSA pages do not list clothing or textiles. Call 804-725-2654 to ask.",
+   "sources": [
+    "va_mathews_recycling",
+    "va_vppsa_mathews"
+   ]
+  },
+  "yard_waste": {
+   "route": "facility",
+   "facility": "va_mathews_transfer",
+   "why": "VPPSA says brush may go in the trash compactors at the site if it is 4 feet long or shorter. The county does not take land-clearing debris or large stumps.",
+   "sources": [
+    "va_vppsa_mathews",
+    "va_mathews_acceptable"
+   ]
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "Oil-based paint is not taken at the convenience center. VPPSA takes it at its household chemical events, but no 2027 date is posted yet. Check vppsa.org/upcoming-events.",
+   "sources": [
+    "va_vppsa_midpen_2026",
+    "va_vppsa_events"
+   ]
+  },
+  "paint_latex": {
+   "route": "verify",
+   "facility": null,
+   "why": "Latex paint is not taken at the convenience center. VPPSA takes it at its household chemical events, but no 2027 date is posted yet. Check vppsa.org/upcoming-events.",
+   "sources": [
+    "va_vppsa_midpen_2026",
+    "va_vppsa_events"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "home",
+   "facility": null,
+   "why": "VPPSA says to put alkaline batteries in your regular trash.",
+   "sources": [
+    "va_vppsa_midpen_2026"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "facility",
+   "facility": "va_mathews_transfer",
+   "why": "The site accepts rechargeable batteries (nickel cadmium, nickel metal hydride and lithium ion). Give them to the attendant.",
+   "sources": [
+    "va_mathews_recycling",
+    "va_vppsa_mathews"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "facility",
+   "facility": "va_mathews_transfer",
+   "why": "The site accepts lead acid batteries. Car batteries go on the wooden pallets at the site.",
+   "sources": [
+    "va_mathews_recycling",
+    "va_vppsa_mathews"
+   ]
+  },
+  "motor_oil": {
+   "route": "facility",
+   "facility": "va_mathews_transfer",
+   "why": "The site accepts used motor oil and antifreeze from residents in containers of 5 gallons or less. Do not mix them with anything else. Leave them with the attendant. VPPSA's chemical events do not take oil and antifreeze.",
+   "sources": [
+    "va_mathews_recycling",
+    "va_vppsa_mathews"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "Hazardous waste is not accepted at the convenience center. VPPSA runs free household chemical events for residents, but no 2027 date is posted yet. Check vppsa.org/upcoming-events.",
+   "sources": [
+    "va_mathews_acceptable",
+    "va_vppsa_midpen_2026",
+    "va_vppsa_events"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages do not say how to dispose of empty aerosol cans. Call 804-725-2654 to ask.",
+   "sources": [
+    "va_mathews_recycling"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "Hazardous waste is not accepted at the convenience center. The VPPSA event list does not name spray paint, so ask VPPSA at 804-758-1900 before you bring it.",
+   "sources": [
+    "va_mathews_acceptable",
+    "va_vppsa_midpen_2026"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "Hazardous waste is not accepted at the convenience center. The VPPSA event list does not name aerosol cans, so ask VPPSA at 804-758-1900 before you bring them.",
+   "sources": [
+    "va_mathews_acceptable",
+    "va_vppsa_midpen_2026"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "facility",
+   "facility": "va_mathews_transfer",
+   "why": "Mathews has no curbside recycling. The site has containers for corrugated cardboard and for mixed paper. Cardboard and mixed paper go in separate containers.",
+   "sources": [
+    "va_mathews_recycling",
+    "va_vppsa_mathews"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "No 2027 events posted",
+   "detail": "VPPSA's 2026 Middle Peninsula brochure lists only King and Queen (Apr 18) and Essex (Aug 15) events. No Mathews event is listed and no 2027 dates are posted. Events are open to residents of all VPPSA communities, and proof of residency may be required.",
+   "source": "va_vppsa_midpen_2026"
+  },
+  {
+   "topic": "Holiday dates not listed",
+   "detail": "The county names closed holidays but not the dates, so closures are not fully checked.",
+   "source": "va_mathews_hours"
+  },
+  {
+   "topic": "State pages blocked",
+   "detail": "The Virginia DEQ website returned 403 and could not be read, so state law on electronics, mercury, paint and batteries was not checked. Those items rely on county and VPPSA pages only.",
+   "source": "va_vppsa_mathews"
+  },
+  {
+   "topic": "Limits",
+   "detail": "Tires: 12 a year per resident. Loads over a full pickup truck are not accepted. Bulky items like couches and mattresses go to the transfer station, not the convenience center. Both are at the same address.",
+   "source": "va_mathews_acceptable"
+  }
+ ],
+ "contact": {
+  "name": "VPPSA Mathews field office / site",
+  "phone": "804-725-2654",
+  "url": "https://vppsa.org/mathews-county-services/"
+ },
+ "directory": {
+  "title": "VPPSA: Mathews County Services",
+  "url": "https://vppsa.org/mathews-county-services/",
+  "agency": "Virginia Peninsulas Public Service Authority"
+ },
+ "unverified": "Virginia DEQ and statewide programs (e-waste, paint, mercury, batteries, statewide HHW) were not read: DEQ returned 403 and web search was unavailable. State bans on trash disposal of electronics or mercury bulbs are not stated. No 2027 household chemical event dates are posted for Mathews. Holiday closure dates are not listed.",
+ "layer_only": true
+}

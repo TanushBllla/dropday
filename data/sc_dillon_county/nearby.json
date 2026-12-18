@@ -1,0 +1,62 @@
+{
+ "_about": "Which county sites to plan for each area, so residents aren't all sent to one site when a closer one takes the same item. Proposed by an auditor from the county's own text (data/<folder>/county.json) and challenged by a second reader on 2026-12-16. by_site keys are 'site|item'; '*' means every area; by_area puts that area's closest site first. Applied by scripts/build_county_rules.py.",
+ "by_site": {
+  "site_fork|battery_lead_acid": {
+   "*": [
+    "site_fork",
+    "site_bingham",
+    "site_riverdale",
+    "site_floydale",
+    "site_hamer301",
+    "site_newtown",
+    "site_kemper",
+    "site_latta",
+    "site_oakgrove",
+    "site_littlerock",
+    "site_s301",
+    "site_n57",
+    "s1st",
+    "landfill"
+   ]
+  },
+  "site_fork|motor_oil": {
+   "*": [
+    "site_fork",
+    "site_bingham",
+    "site_riverdale",
+    "site_floydale",
+    "site_hamer301",
+    "site_newtown",
+    "site_kemper",
+    "site_latta",
+    "site_oakgrove",
+    "site_littlerock",
+    "site_s301",
+    "site_n57",
+    "landfill"
+   ]
+  }
+ },
+ "by_area": {
+  "Dillon area": {
+   "site_fork|battery_lead_acid": "site_s301",
+   "site_fork|motor_oil": "site_s301"
+  },
+  "Hamer area": {
+   "site_fork|battery_lead_acid": "site_hamer301",
+   "site_fork|motor_oil": "site_hamer301"
+  },
+  "Lake View area": {
+   "site_fork|battery_lead_acid": "site_kemper",
+   "site_fork|motor_oil": "site_kemper"
+  },
+  "Latta area": {
+   "site_fork|battery_lead_acid": "site_latta",
+   "site_fork|motor_oil": "site_latta"
+  },
+  "Little Rock area": {
+   "site_fork|battery_lead_acid": "site_n57",
+   "site_fork|motor_oil": "site_n57"
+  }
+ }
+}

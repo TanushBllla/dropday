@@ -1,0 +1,431 @@
+{
+  "region": "Dry Fork district, Tucker County, WV",
+  "town": {
+    "name": "Dry Fork district",
+    "county": "Tucker County, WV",
+    "geoid": "5409390948",
+    "area": true
+  },
+  "fallback_contact": "Check https://tuckercountycommission.com/solid-waste-authority, call Tucker County Solid Waste Authority at 304-259-4867.",
+  "sources": {
+    "wv_tucker_swa": {
+      "title": "Tucker County Solid Waste Authority (Tucker County Commission site)",
+      "url": "https://tuckercountycommission.com/solid-waste-authority",
+      "last_checked": "2026-12-15"
+    },
+    "wv_tucker_freeday": {
+      "title": "Tucker County Landfill Free Day Schedule 2026",
+      "url": "https://tuckercountycommission.com/s/FREE-DAY-Schedule-2026.docx",
+      "last_checked": "2026-12-15"
+    },
+    "wv_swmb_contacts": {
+      "title": "WV Solid Waste Management Board: SWA Contacts",
+      "url": "https://swmb.wv.gov/swa-contacts",
+      "last_checked": "2026-12-15"
+    },
+    "wv_swmb_mandatory": {
+      "title": "WV Solid Waste Management Board: Mandatory Disposal",
+      "url": "https://swmb.wv.gov/mandatory-disposal",
+      "last_checked": "2026-12-15"
+    },
+    "wv_dep_recycling": {
+      "title": "WVDEP REAP: Recycling and Waste Reduction",
+      "url": "https://dep.wv.gov/environmental-advocate/reap/recycling/Pages/default.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "wv_dep_directory": {
+      "title": "WV Materials Recycling Directory (WVDEP)",
+      "url": "https://apps.dep.wv.gov/Documents/REAP/Recycling/WV%20Recycling%20Directory.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "wv_dep_ced": {
+      "title": "WVDEP REAP: Covered Electronic Devices Manufacturer and Retailer Compliance Information",
+      "url": "https://dep.wv.gov/environmental-advocate/reap/cedprogram/Pages/default.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "wv_code_22_15a_22": {
+      "title": "WV Code 22-15A-22, Prohibition on the disposal of certain items",
+      "url": "https://code.wvlegislature.gov/22-15A-22/",
+      "last_checked": "2026-12-15"
+    },
+    "wv_dep_reap": {
+      "title": "WVDEP REAP program page",
+      "url": "https://dep.wv.gov/environmental-advocate/reap/Pages/default.aspx",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No recycling drop-off found",
+      "detail": "The Tucker County Solid Waste Authority page lists only the landfill. No county recycling drop-off, household hazardous waste day, or e-waste event was found. Tucker County was not among the 2026 state e-waste grant counties.",
+      "source": "wv_tucker_swa"
+    },
+    {
+      "topic": "No 2027 free days posted",
+      "detail": "Only the 2026 free day schedule is posted. Free day is the first Thursday of each month.",
+      "source": "wv_tucker_freeday"
+    },
+    {
+      "topic": "Private drop-off lead",
+      "detail": "The 2023 state directory lists Sunrise Sanitation, a private company, with a drop-off at the Hendricks post office (it says both across the road from and behind it; 51 East Ave., Thomas, WV 26292, 301-389-5697). No hours or item list for that site are given, and the directory says to call first.",
+      "source": "wv_dep_directory"
+    },
+    {
+      "topic": "Landfill bans",
+      "detail": "State law bans lead-acid batteries, tires and yard waste from landfills. It bans electronics only where the county authority finds a cost-effective recycling option.",
+      "source": "wv_code_22_15a_22"
+    },
+    {
+      "topic": "Trash law",
+      "detail": "State law requires households to dispose of garbage legally at least every 30 days. Burning or burying trash is illegal.",
+      "source": "wv_swmb_mandatory"
+    },
+    {
+      "topic": "Census areas",
+      "detail": "Tucker County areas have no government of their own, so one county layer serves all.",
+      "source": "wv_swmb_contacts"
+    },
+    {
+      "topic": "Landfill item rules",
+      "detail": "The landfill takes TVs and computer monitors free. It takes no chemicals, batteries, or liquids (oil, paint, gas). Paint cans must be empty or dried with lids off.",
+      "source": "wv_tucker_freeday"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Tucker County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "wv_tucker_swa"
+    }
+  ],
+  "facilities": {},
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "The Tucker County Landfill's 2026 schedule says it takes computer monitors and TVs at no charge; call 304-259-4867 to ask about computers and laptops. West Virginia also has makers of TVs and computers offer free takeback, often by mail; the state lists the brands. Call Tucker County Solid Waste Authority at 304-259-4867.",
+        "sources": [
+          "wv_dep_ced",
+          "wv_dep_recycling",
+          "wv_code_22_15a_22",
+          "wv_tucker_swa"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "The Tucker County Landfill's 2026 schedule says it takes computer monitors and TVs at no charge; call 304-259-4867 to ask about computers and laptops. West Virginia also has makers of TVs and computers offer free takeback, often by mail; the state lists the brands. Call Tucker County Solid Waste Authority at 304-259-4867.",
+        "sources": [
+          "wv_dep_ced",
+          "wv_dep_recycling",
+          "wv_code_22_15a_22",
+          "wv_tucker_swa"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The state pages we checked do not say where to take plastic bags in Tucker County. Call the Tucker County Solid Waste Authority at 304-259-4867. Call Tucker County Solid Waste Authority at 304-259-4867.",
+        "sources": [
+          "wv_tucker_swa",
+          "wv_swmb_contacts"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "The Tucker County Landfill does not take liquid paint; cans must be empty or dried out with lids removed. No county drop-off for oil-based paint was found, so call the Tucker County Solid Waste Authority at 304-259-4867. Call Tucker County Solid Waste Authority at 304-259-4867.",
+          "sources": [
+            "wv_tucker_freeday",
+            "wv_tucker_swa"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "home",
+          "why": "No trip needed: the Tucker County Landfill takes paint cans only if they are empty or the paint is dried out, with lids removed. Let leftover latex paint dry out fully, take off the lid, and put it in your trash.",
+          "sources": [
+            "wv_tucker_freeday"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. The Tucker County Landfill does not take liquid paint; cans must be empty or dried out with lids removed. No county drop-off for oil-based paint was found, so call the Tucker County Solid Waste Authority at 304-259-4867. No trip needed: the Tucker County Landfill takes paint cans only if they are empty or the paint is dried out, with lids removed. Let leftover latex paint dry out fully, take off the lid, and put it in your trash. Call Tucker County Solid Waste Authority at 304-259-4867.",
+          "sources": [
+            "wv_tucker_freeday",
+            "wv_tucker_swa"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "The Tucker County Landfill says it takes no batteries, and the state pages do not say where alkaline batteries should go. Ask the Tucker County Solid Waste Authority at 304-259-4867. Call Tucker County Solid Waste Authority at 304-259-4867.",
+          "sources": [
+            "wv_tucker_freeday",
+            "wv_tucker_swa"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "The Tucker County Landfill takes no batteries, and no drop-off for rechargeable, lithium or button batteries was found in Tucker County. Call the Tucker County Solid Waste Authority at 304-259-4867. Call Tucker County Solid Waste Authority at 304-259-4867.",
+          "sources": [
+            "wv_tucker_freeday",
+            "wv_tucker_swa"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "West Virginia law bans lead-acid batteries from landfills, and the Tucker County Landfill takes no batteries. No county drop-off was found; call the Tucker County Solid Waste Authority at 304-259-4867. Call Tucker County Solid Waste Authority at 304-259-4867.",
+          "sources": [
+            "wv_code_22_15a_22",
+            "wv_tucker_freeday",
+            "wv_tucker_swa"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. The Tucker County Landfill says it takes no batteries, and the state pages do not say where alkaline batteries should go. Ask the Tucker County Solid Waste Authority at 304-259-4867. The Tucker County Landfill takes no batteries, and no drop-off for rechargeable, lithium or button batteries was found in Tucker County. Call the Tucker County Solid Waste Authority at 304-259-4867. West Virginia law bans lead-acid batteries from landfills, and the Tucker County Landfill takes no batteries. No county drop-off was found; call the Tucker County Solid Waste Authority at 304-259-4867. Call Tucker County Solid Waste Authority at 304-259-4867.",
+          "sources": [
+            "wv_tucker_freeday",
+            "wv_tucker_swa",
+            "wv_code_22_15a_22"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "The Tucker County Landfill does not take oil. The state recycling directory says service centers across West Virginia take used motor oil from do-it-yourselfers at no cost in resealable containers; call ahead to find one. Call Tucker County Solid Waste Authority at 304-259-4867.",
+        "sources": [
+          "wv_tucker_freeday",
+          "wv_dep_directory"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "The Tucker County Landfill does not take chemicals, and no household hazardous waste program or event was found in Tucker County. Call the Tucker County Solid Waste Authority at 304-259-4867 or the state REAP office at 1-800-322-5530. Call Tucker County Solid Waste Authority at 304-259-4867.",
+        "sources": [
+          "wv_tucker_freeday",
+          "wv_tucker_swa",
+          "wv_dep_reap"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "No county textile drop-off was found. The state recycling directory says to bring clean, dry clothes and textiles to thrift shops such as Goodwill or The Salvation Army. Call Tucker County Solid Waste Authority at 304-259-4867.",
+        "sources": [
+          "wv_dep_directory",
+          "wv_tucker_swa"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "home",
+        "why": "No trip needed: state law bans yard waste from landfills. Compost it on your own land (or a neighbor's with consent) or burn it where burning is allowed; the landfill is a last resort for small amounts, and charges the debris rate of $53.30 per ton.",
+        "sources": [
+          "wv_code_22_15a_22",
+          "wv_tucker_freeday"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "wv_dep_directory",
+          "wv_swmb_mandatory"
+        ],
+        "why": "OneTrip couldn't confirm Dry Fork district's curbside pickup for paper and cardboard. Call Tucker County Solid Waste Authority at 304-259-4867."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The state pages we checked do not say how to handle empty aerosol cans. Ask the Tucker County Solid Waste Authority at 304-259-4867. Call Tucker County Solid Waste Authority at 304-259-4867.",
+          "sources": [
+            "wv_tucker_swa"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "The pages we checked do not say how to dispose of cans that still hold spray paint. Call the Tucker County Solid Waste Authority at 304-259-4867. Call Tucker County Solid Waste Authority at 304-259-4867.",
+          "sources": [
+            "wv_tucker_swa"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "The pages we checked do not say how to dispose of cans that still hold product. Call the Tucker County Solid Waste Authority at 304-259-4867. Call Tucker County Solid Waste Authority at 304-259-4867.",
+          "sources": [
+            "wv_tucker_swa"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. The pages we checked do not say how to dispose of cans that still hold spray paint. Call the Tucker County Solid Waste Authority at 304-259-4867. The pages we checked do not say how to dispose of cans that still hold product. Call the Tucker County Solid Waste Authority at 304-259-4867. Call Tucker County Solid Waste Authority at 304-259-4867.",
+          "sources": [
+            "wv_tucker_swa"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Dry Fork district's policy for bottles and cans, so it won't guess. Call Tucker County Solid Waste Authority at 304-259-4867.",
+        "sources": [
+          "wv_dep_recycling"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Dry Fork district's policy for fluorescent tubes, so it won't guess. Call Tucker County Solid Waste Authority at 304-259-4867.",
+          "sources": [
+            "wv_dep_recycling"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Dry Fork district's policy for CFLs, so it won't guess. Call Tucker County Solid Waste Authority at 304-259-4867.",
+          "sources": [
+            "wv_dep_recycling"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Dry Fork district's policy for LED and older-style bulbs, so it won't guess. Call Tucker County Solid Waste Authority at 304-259-4867.",
+          "sources": [
+            "wv_dep_recycling"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Tucker County Solid Waste Authority at 304-259-4867.",
+          "sources": [
+            "wv_dep_recycling"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Dry Fork district's policy for car tires, so it won't guess. Call Tucker County Solid Waste Authority at 304-259-4867.",
+        "sources": [
+          "wv_dep_recycling"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Dry Fork district's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Tucker County Solid Waste Authority at 304-259-4867.",
+          "sources": [
+            "wv_dep_recycling"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Dry Fork district's policy for large appliances, so it won't guess. Call Tucker County Solid Waste Authority at 304-259-4867.",
+          "sources": [
+            "wv_dep_recycling"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Dry Fork district's policy for scrap metal, so it won't guess. Call Tucker County Solid Waste Authority at 304-259-4867.",
+          "sources": [
+            "wv_dep_recycling"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Tucker County Solid Waste Authority at 304-259-4867.",
+          "sources": [
+            "wv_dep_recycling"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Dry Fork district's policy for propane tanks, so it won't guess. Call Tucker County Solid Waste Authority at 304-259-4867.",
+          "sources": [
+            "wv_dep_recycling"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Dry Fork district sends these, so it won't guess. Never put one in the trash or recycling. Call Tucker County Solid Waste Authority at 304-259-4867.",
+          "sources": [
+            "wv_tucker_swa"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Tucker County Solid Waste Authority at 304-259-4867.",
+          "sources": [
+            "wv_dep_recycling"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "wv_tucker_swa"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

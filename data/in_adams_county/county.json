@@ -1,0 +1,322 @@
+{
+ "_about": "Adams County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Adams County",
+ "state": "IN",
+ "sources": {
+  "in_idem_swmd": {
+   "title": "IDEM: Solid Waste Management Districts",
+   "url": "https://www.in.gov/idem/recycle/solid-waste-management-districts",
+   "date": "undated web page"
+  },
+  "in_idem_hhw": {
+   "title": "IDEM: Household Hazardous Wastes",
+   "url": "https://www.in.gov/idem/health/household-hazardous-wastes",
+   "date": "undated web page"
+  },
+  "in_idem_ecycle": {
+   "title": "IDEM: Indiana E-Cycle",
+   "url": "https://www.in.gov/idem/recycle/indiana-e-cycle/",
+   "date": "undated web page"
+  },
+  "in_idem_wheretorecycle": {
+   "title": "IDEM: Where to Recycle",
+   "url": "https://www.in.gov/idem/recycle/where-to-recycle/index",
+   "date": "undated web page"
+  },
+  "in_hhwtf_adams": {
+   "title": "Indiana HHW Task Force: Find Your District, Adams County SWMD",
+   "url": "https://www.indianahhw.org/find-your-district/organization/Adams+County+SWMD/",
+   "date": "blocked (403 on 2026-12-16); lead only, not a source"
+  },
+  "in_decatur_curbside_2025": {
+   "title": "City of Decatur: 2025 Curbside Recycling flyer",
+   "url": "https://cityofdecatur.in.gov/Documents/Decatur Curbside Collection 2025.pdf",
+   "date": "2025 (superseded by the 2026 card)"
+  },
+  "in_decatur_card_2026": {
+   "title": "City of Decatur: 2026 Decatur Curbside Recycling card",
+   "url": "https://cityofdecatur.in.gov/documents/2026recyclecard.pdf",
+   "date": "2026"
+  },
+  "in_decatur_sanitation": {
+   "title": "City of Decatur: Sanitation Department",
+   "url": "https://cityofdecatur.in.gov/services/sanitation-department/12",
+   "date": "undated web page (copyright 2014-2026)"
+  },
+  "in_acswmd_home": {
+   "title": "Adams County Solid Waste Management District: Home (hours and 2026 closing dates)",
+   "url": "http://www.adamscountyswmd.com/home.html",
+   "date": "undated web page (lists 2026 days closed)"
+  },
+  "in_acswmd_rates": {
+   "title": "Adams County SWMD: Collection & Rates Info",
+   "url": "http://www.adamscountyswmd.com/collectionratesinfo.html",
+   "date": "rates effective January 1, 2026"
+  },
+  "in_acswmd_recycle": {
+   "title": "Adams County SWMD: Recycle Info",
+   "url": "http://www.adamscountyswmd.com/recycleinfo.html",
+   "date": "undated web page"
+  },
+  "in_acswmd_contact": {
+   "title": "Adams County SWMD: Contact & Meetings",
+   "url": "http://www.adamscountyswmd.com/contactmeetings.html",
+   "date": "undated web page (2026 board meeting dates)"
+  }
+ },
+ "facilities": {
+  "adams_swmd_office": {
+   "name": "Adams County Solid Waste Management District Transfer Station",
+   "address": "3775 N 200 E, Decatur, IN 46733",
+   "where": "District transfer station and office. Sign in at the office, unload, and check out before closing.",
+   "phone": "260-724-9971",
+   "sources": [
+    "in_acswmd_home",
+    "in_acswmd_rates",
+    "in_acswmd_recycle",
+    "in_acswmd_contact"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "08:00",
+      "15:50"
+     ]
+    ],
+    "Tue": [
+     [
+      "08:00",
+      "15:50"
+     ]
+    ],
+    "Wed": [
+     [
+      "08:00",
+      "15:50"
+     ]
+    ],
+    "Thu": [
+     [
+      "08:00",
+      "15:50"
+     ]
+    ],
+    "Fri": [
+     [
+      "08:00",
+      "15:50"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Open Monday to Friday 8 am to 4 pm. The gate closes at 3:50 pm.",
+    "Saturday hours are 8 am to noon (gate closes 11:45 am), but the district closes some Saturdays on a winter schedule and on holiday weekends, so Saturdays are not listed as regular hours.",
+    "Closed every Sunday.",
+    "TVs and computer monitors are taken Monday to Friday only, not on Saturdays.",
+    "Allow plenty of time to sign in, unload and check out before closing."
+   ],
+   "closures": [
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-31"
+   ],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Public county transfer station. Household trash loads are charged by weight (for example $8.50 for 0 to 99 pounds).",
+    "Household paint, chemicals, used oil and antifreeze are free, but you must check in with the office first."
+   ],
+   "prep": [
+    "Bring TVs and monitors by themselves or at the front or back of your load so they can be weighed separately.",
+    "Check in at the office before unloading paint, chemicals, oil or antifreeze."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "facility",
+   "facility": "adams_swmd_office",
+   "why": "Indiana law bans TVs, monitors, computers and laptops from household trash. The Adams County district takes computers, LCD TVs and monitors and other electronics free; old tube (CRT) TVs and monitors cost $0.30 per pound and are taken Monday to Friday only.",
+   "sources": [
+    "in_acswmd_rates",
+    "in_idem_ecycle"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "The district's pages do not mention plastic bags. Decatur's curbside recycling says no plastic bags of any kind. Ask the district at 260-724-9971.",
+   "sources": [
+    "in_decatur_card_2026",
+    "in_acswmd_recycle"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "Neither the state nor the district pages cover clothing or textile drop-off. Ask the district at 260-724-9971.",
+   "sources": [
+    "in_idem_wheretorecycle",
+    "in_acswmd_recycle"
+   ]
+  },
+  "yard_waste": {
+   "route": "verify",
+   "facility": null,
+   "why": "IDEM says the district is the county authority on yard waste, but the district's pages do not list a yard waste drop-off. In the City of Decatur, the compost site behind the Riverside Center (407 E. Jackson St.) is open 24/7 and is part of the city trash fee for city residents.",
+   "sources": [
+    "in_idem_wheretorecycle",
+    "in_decatur_card_2026",
+    "in_decatur_sanitation"
+   ]
+  },
+  "paint_oil": {
+   "route": "facility",
+   "facility": "adams_swmd_office",
+   "why": "The district takes household paint free at its transfer station. Check in with the office before you unload.",
+   "sources": [
+    "in_acswmd_rates",
+    "in_idem_hhw"
+   ]
+  },
+  "paint_latex": {
+   "route": "home",
+   "facility": null,
+   "why": "IDEM says paint may go in regular garbage once it is completely dry; cheap clay cat litter speeds drying. The district also takes household paint free at its transfer station if you check in at the office.",
+   "sources": [
+    "in_idem_hhw",
+    "in_acswmd_rates"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "home",
+   "facility": null,
+   "why": "The Adams County district says all non-rechargeable household batteries are trash.",
+   "sources": [
+    "in_acswmd_rates"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "facility",
+   "facility": "adams_swmd_office",
+   "why": "The district takes rechargeable batteries of any size free, and its recycling page also lists button batteries. Keep them out of the trash.",
+   "sources": [
+    "in_acswmd_rates",
+    "in_acswmd_recycle"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "verify",
+   "facility": null,
+   "why": "Indiana bars lead-acid car batteries from landfills, and sellers must take an old battery when you buy a new one. The district's pages do not list them; ask at 260-724-9971.",
+   "sources": [
+    "in_idem_hhw",
+    "in_acswmd_rates"
+   ]
+  },
+  "motor_oil": {
+   "route": "facility",
+   "facility": "adams_swmd_office",
+   "why": "The district takes used oil, oil filters and antifreeze from households free, only at the transfer station (not the remote recycling sites). Check in with the office first.",
+   "sources": [
+    "in_acswmd_rates",
+    "in_acswmd_recycle"
+   ]
+  },
+  "household_chemicals": {
+   "route": "facility",
+   "facility": "adams_swmd_office",
+   "why": "The district takes household chemicals free at its transfer station. Check in with the office before you unload.",
+   "sources": [
+    "in_acswmd_rates",
+    "in_idem_hhw"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "The district's pages do not mention aerosol cans, and Decatur's curbside recycling says no aerosol cans. Ask the district at 260-724-9971.",
+   "sources": [
+    "in_decatur_card_2026",
+    "in_acswmd_recycle"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "Spray paint that is not empty is household hazardous waste. The district takes paint and chemicals free, but its page does not say whether that includes spray cans; call 260-724-9971 first.",
+   "sources": [
+    "in_idem_hhw",
+    "in_acswmd_rates"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "The district's pages do not mention aerosol cans. Ask the district at 260-724-9971 how to dispose of cans that are not empty.",
+   "sources": [
+    "in_idem_hhw",
+    "in_acswmd_rates"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "facility",
+   "facility": "adams_swmd_office",
+   "why": "The district recycles paper and cardboard at its transfer station; keep cardboard separate from paper. Inside Decatur, city curbside carts take paper and flattened cardboard, but not pizza boxes.",
+   "sources": [
+    "in_acswmd_recycle",
+    "in_decatur_card_2026"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "District website",
+   "detail": "The district site works at http://www.adamscountyswmd.com but its https version fails a certificate check.",
+   "source": "in_acswmd_home"
+  },
+  {
+   "topic": "State e-waste ban",
+   "detail": "Indiana households may not put TVs, monitors, computers, laptops and other listed electronics in trash headed to a landfill or incinerator.",
+   "source": "in_idem_ecycle"
+  },
+  {
+   "topic": "2027 closures not posted",
+   "detail": "The district lists its 2026 closing days (remaining: Dec 24, 25, 26 and 31). Its 2027 list was not posted yet; call 260-724-9971 near holidays.",
+   "source": "in_acswmd_home"
+  },
+  {
+   "topic": "Saturday hours vary",
+   "detail": "The transfer station is open Saturdays 8 am to noon, but closes some winter Saturdays and holiday weekends. Call before a Saturday trip.",
+   "source": "in_acswmd_home"
+  },
+  {
+   "topic": "Remote recycling sites",
+   "detail": "The district lists recycling drop-offs in Decatur (E. Bellmont Rd., Thursdays), Berne (US 27 South, Mondays 9 am to 5:30 pm) and Monroe (Adams Central, 3rd Tuesday 1 to 5 pm). Its Decatur address and hours (1209 E. Bellmont, 9 am to 5 pm) differ from Decatur's 2026 card (1217 E. Bellmont, 8 am to 4 pm), so call 260-724-9971 to confirm.",
+   "source": "in_acswmd_recycle"
+  },
+  {
+   "topic": "Decatur-only services",
+   "detail": "Decatur's 2026 card lists 24/7 recycling bins at Decatur Public Works, 809 W. Elm St. These are city services and may not serve all county residents.",
+   "source": "in_decatur_card_2026"
+  },
+  {
+   "topic": "No event dates",
+   "detail": "No hazardous waste or electronics event dates are posted; the district takes these items at its transfer station during regular hours.",
+   "source": "in_acswmd_rates"
+  }
+ ],
+ "contact": {
+  "name": "Adams County Solid Waste Management District",
+  "phone": "260-724-9971",
+  "url": "http://www.adamscountyswmd.com"
+ },
+ "directory": {
+  "title": "IDEM: Solid Waste Management Districts (links to the AISWMD Find Your District tool and district map)",
+  "url": "https://www.in.gov/idem/recycle/solid-waste-management-districts",
+  "agency": "Indiana Department of Environmental Management"
+ },
+ "unverified": "The district does not say whether its paint and chemical drop-off takes aerosol spray paint, and does not mention plastic bags, textiles, aerosols, yard waste or lead-acid batteries. Its 2027 closing dates are not posted. The Indiana HHW Task Force listing returned 403. The IDEM Indiana E-Cycle county collector PDF was not read. No statewide paint stewardship program was found for Indiana.",
+ "layer_only": true
+}

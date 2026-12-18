@@ -1,0 +1,369 @@
+{
+  "region": "Rock Creek township, Butler County, KS",
+  "town": {
+    "name": "Rock Creek township",
+    "county": "Butler County, KS",
+    "geoid": "2001560475",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.kdhe.ks.gov/1897/Hazardous-Waste-Programs.",
+  "sources": {
+    "ks_paintcare_states": {
+      "title": "PaintCare: states with paint stewardship programs",
+      "url": "https://www.paintcare.org/states/",
+      "last_checked": "2026-12-15"
+    },
+    "ks_kdhe_hhw_contacts": {
+      "title": "Kansas Household Hazardous Waste Program Contact List (KDHE)",
+      "url": "https://www.kdhe.ks.gov/DocumentCenter/View/51175/Kansas-Household-Hazardous-Waste-Program-Contacts-",
+      "last_checked": "2026-12-15"
+    },
+    "ks_kdhe_hazwaste": {
+      "title": "KDHE Hazardous Waste Programs",
+      "url": "https://www.kdhe.ks.gov/1897/Hazardous-Waste-Programs",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "KDHE blocked",
+      "detail": "All kdhe.ks.gov pages and PDFs returned 403 (Cloudflare) to curl and WebFetch. No KDHE page was read. Not bypassed.",
+      "source": "ks_kdhe_hhw_contacts"
+    },
+    {
+      "topic": "No paint program",
+      "detail": "PaintCare's state menu does not list Kansas.",
+      "source": "ks_paintcare_states"
+    },
+    {
+      "topic": "Call2Recycle",
+      "detail": "call2recycle.org returned 403; not read.",
+      "source": "ks_kdhe_hhw_contacts"
+    },
+    {
+      "topic": "No statewide facility",
+      "detail": "No site open to every Kansas resident was confirmed. HHW is run by counties.",
+      "source": "ks_kdhe_hhw_contacts"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Kansas's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "ks_paintcare_states"
+    }
+  ],
+  "facilities": {},
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "We could not confirm a Kansas rule or statewide program for TVs and computers, because KDHE blocked our access. Call your county solid waste or HHW contact from the KDHE contact list before you drive. Check the state's recycling page.",
+        "sources": [
+          "ks_kdhe_hhw_contacts"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "We could not confirm a Kansas rule or statewide program for TVs and computers, because KDHE blocked our access. Call your county solid waste or HHW contact from the KDHE contact list before you drive. Check the state's recycling page.",
+        "sources": [
+          "ks_kdhe_hhw_contacts"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "We could not confirm a statewide rule. Ask your town or county, or the store, where bags are taken. Check the state's recycling page.",
+        "sources": [
+          "ks_kdhe_hhw_contacts"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "Kansas is not on PaintCare's list of paint stewardship states, so there is no statewide paint drop-off network. Ask your county HHW contact from the KDHE contact list. Check the state's recycling page.",
+          "sources": [
+            "ks_paintcare_states",
+            "ks_kdhe_hhw_contacts"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "Kansas is not on PaintCare's list of paint stewardship states. We could not confirm a statewide rule on drying latex paint for trash. Ask your county HHW or trash hauler. Check the state's recycling page.",
+          "sources": [
+            "ks_paintcare_states",
+            "ks_kdhe_hhw_contacts"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. Kansas is not on PaintCare's list of paint stewardship states, so there is no statewide paint drop-off network. Ask your county HHW contact from the KDHE contact list. Kansas is not on PaintCare's list of paint stewardship states. We could not confirm a statewide rule on drying latex paint for trash. Ask your county HHW or trash hauler. Check the state's recycling page.",
+          "sources": [
+            "ks_paintcare_states",
+            "ks_kdhe_hhw_contacts"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "We could not confirm a statewide rule. Ask your county HHW contact whether alkaline batteries may go in the trash. Check the state's recycling page.",
+          "sources": [
+            "ks_kdhe_hhw_contacts"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "We could not confirm a statewide program. Call2Recycle runs a national drop-off locator, but its site blocked us, so we cannot say which sites are near you. Ask your county HHW contact too. Check the state's recycling page.",
+          "sources": [
+            "ks_kdhe_hhw_contacts"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "Kansas has no statewide rule this tool could confirm, because the state agency site (KDHE) blocked our access. Ask your county household hazardous waste contact. KDHE lists county contacts in its Household Hazardous Waste Program Contact List. Check the state's recycling page.",
+          "sources": [
+            "ks_kdhe_hhw_contacts"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. We could not confirm a statewide rule. Ask your county HHW contact whether alkaline batteries may go in the trash. We could not confirm a statewide program. Call2Recycle runs a national drop-off locator, but its site blocked us, so we cannot say which sites are near you. Ask your county HHW contact too. Kansas has no statewide rule this tool could confirm, because the state agency site (KDHE) blocked our access. Ask your county household hazardous waste contact. KDHE lists county contacts in its Household Hazardous Waste Program Contact List. Check the state's recycling page.",
+          "sources": [
+            "ks_kdhe_hhw_contacts"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "We could not confirm a statewide used-oil program. Ask your county HHW contact from the KDHE contact list. Check the state's recycling page.",
+        "sources": [
+          "ks_kdhe_hhw_contacts"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "Kansas has no statewide rule this tool could confirm, because the state agency site (KDHE) blocked our access. Ask your county household hazardous waste contact. KDHE lists county contacts in its Household Hazardous Waste Program Contact List. Check the state's recycling page.",
+        "sources": [
+          "ks_kdhe_hhw_contacts",
+          "ks_kdhe_hazwaste"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "We could not confirm a statewide rule. Ask your town or county solid waste office. Check the state's recycling page.",
+        "sources": [
+          "ks_kdhe_hhw_contacts"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "We could not confirm a statewide rule. Ask your town or county solid waste office what they take. Check the state's recycling page.",
+        "sources": [
+          "ks_kdhe_hhw_contacts"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "ks_kdhe_hhw_contacts"
+        ],
+        "why": "OneTrip couldn't confirm Rock Creek township's curbside pickup for paper and cardboard. Check the state's recycling page."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "We could not confirm a statewide rule on empty cans. Ask your town or county recycling office. Check the state's recycling page.",
+          "sources": [
+            "ks_kdhe_hhw_contacts"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "Kansas has no statewide rule this tool could confirm, because the state agency site (KDHE) blocked our access. Ask your county household hazardous waste contact. KDHE lists county contacts in its Household Hazardous Waste Program Contact List. Check the state's recycling page.",
+          "sources": [
+            "ks_kdhe_hhw_contacts"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "Kansas has no statewide rule this tool could confirm, because the state agency site (KDHE) blocked our access. Ask your county household hazardous waste contact. KDHE lists county contacts in its Household Hazardous Waste Program Contact List. Check the state's recycling page.",
+          "sources": [
+            "ks_kdhe_hhw_contacts"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. Kansas has no statewide rule this tool could confirm, because the state agency site (KDHE) blocked our access. Ask your county household hazardous waste contact. KDHE lists county contacts in its Household Hazardous Waste Program Contact List. Check the state's recycling page.",
+          "sources": [
+            "ks_kdhe_hhw_contacts"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Rock Creek township's policy for bottles and cans, so it won't guess. Check the state's recycling page.",
+        "sources": [
+          "ks_kdhe_hhw_contacts"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Rock Creek township's policy for fluorescent tubes, so it won't guess. Check the state's recycling page.",
+          "sources": [
+            "ks_kdhe_hhw_contacts"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Rock Creek township's policy for CFLs, so it won't guess. Check the state's recycling page.",
+          "sources": [
+            "ks_kdhe_hhw_contacts"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Rock Creek township's policy for LED and older-style bulbs, so it won't guess. Check the state's recycling page.",
+          "sources": [
+            "ks_kdhe_hhw_contacts"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Check the state's recycling page.",
+          "sources": [
+            "ks_kdhe_hhw_contacts"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Rock Creek township's policy for car tires, so it won't guess. Check the state's recycling page.",
+        "sources": [
+          "ks_kdhe_hhw_contacts"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Rock Creek township's policy for fridges, freezers and other cooling appliances, so it won't guess. Check the state's recycling page.",
+          "sources": [
+            "ks_kdhe_hhw_contacts"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Rock Creek township's policy for large appliances, so it won't guess. Check the state's recycling page.",
+          "sources": [
+            "ks_kdhe_hhw_contacts"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Rock Creek township's policy for scrap metal, so it won't guess. Check the state's recycling page.",
+          "sources": [
+            "ks_kdhe_hhw_contacts"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Check the state's recycling page.",
+          "sources": [
+            "ks_kdhe_hhw_contacts"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Rock Creek township's policy for propane tanks, so it won't guess. Check the state's recycling page.",
+          "sources": [
+            "ks_kdhe_hhw_contacts"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Rock Creek township sends these, so it won't guess. Never put one in the trash or recycling. Check the state's recycling page.",
+          "sources": [
+            "ks_paintcare_states"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Check the state's recycling page.",
+          "sources": [
+            "ks_kdhe_hhw_contacts"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "ks_paintcare_states"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

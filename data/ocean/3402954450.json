@@ -71,6 +71,26 @@
       "title": "Public Works (Borough of Ocean Gate), plus 2026 Trash and Recycling Calendar",
       "url": "https://oceangatenjgov.com/public-works",
       "last_checked": "2026-12-14"
+    },
+    "ocean_bulbs": {
+      "title": "Ocean County: Fluorescent & LED bulbs",
+      "url": "https://www.co.ocean.nj.us/OC/SolidWaste/frmRegContentSW.aspx?ID=7badfeef-21cb-4e0c-a414-f1d61f8ad1e7",
+      "last_checked": "2026-12-15"
+    },
+    "ocean_metal": {
+      "title": "Ocean County: Scrap metal",
+      "url": "https://www.co.ocean.nj.us/OC/SolidWaste/frmRegContentSW.aspx?ID=2ed1e609-ab74-4d52-a89a-2d45d622af44",
+      "last_checked": "2026-12-15"
+    },
+    "ocean_propane": {
+      "title": "Ocean County: Propane tanks",
+      "url": "https://www.co.ocean.nj.us/OC/SolidWaste/frmRegContentSW.aspx?ID=a08f62e6-6751-45c5-9518-a4d3888c58a4",
+      "last_checked": "2026-12-15"
+    },
+    "ocean_gate_borough_items_1": {
+      "title": "Ocean Gate Borough: Recycling information (PDF)",
+      "url": "https://img1.wsimg.com/blobby/go/3f5a6a60-f81d-45b2-bd17-4c05c6850268/downloads/doc033790.pdf",
+      "last_checked": "2026-12-15"
     }
   },
   "facilities": {
@@ -300,7 +320,7 @@
         "sources": [
           "ocean_bags"
         ],
-        "why": "Ocean County says plastic bags and film aren't accepted in curbside recycling, and its recycling centers don't list them. Many grocery and big box stores take them back (the county names Stop & Shop). OneTrip has no verified drop-off with hours for them. Ask Ocean Gate Borough public works: 732-269-3166."
+        "why": "Ocean County says plastic bags and film aren't accepted in curbside recycling, and its recycling centers don't list them. Many grocery and big box stores take them back (the county names Stop & Shop). OneTrip has no confirmed drop-off with hours for them. Ask Ocean Gate Borough public works: 732-269-3166."
       }
     },
     "paint": {
@@ -474,6 +494,125 @@
         }
       }
     },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "home",
+        "why": "No trip needed: Ocean Gate Borough collects bottles and cans at the curb. You can also bring them to the Recycling Center at 60 E Arverne Ave.",
+        "sources": [
+          "ocean_gate_borough_source_1"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "facility",
+          "facility": "county_special",
+          "why": "The county's recycling center takes up to 5 tubes, CFLs or LED bulbs a day, free. No broken ones.",
+          "sources": [
+            "ocean_bulbs"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "facility",
+          "facility": "county_special",
+          "why": "The county's recycling center takes up to 5 tubes, CFLs or LED bulbs a day, free. No broken ones.",
+          "sources": [
+            "ocean_bulbs"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "facility",
+          "facility": "county_special",
+          "why": "The county's recycling center takes LED bulbs, up to 5 a day, free. Its list doesn't mention old-style or halogen bulbs, so call first about those.",
+          "sources": [
+            "ocean_bulbs"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Ask Ocean Gate Borough public works: 732-269-3166.",
+          "sources": [
+            "ocean_bulbs"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "home",
+        "why": "No trip needed: Ocean Gate Borough picks up car tires at the curb if you arrange it first. Get a permit from the borough Finance Office first.",
+        "sources": [
+          "ocean_gate_borough_items_1"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "home",
+          "why": "No trip needed: Ocean Gate Borough picks up fridges, freezers and other cooling appliances at the curb if you arrange it first. Fridges and air conditioners. Get a permit from the borough Finance Office first.",
+          "sources": [
+            "ocean_gate_borough_items_1"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "home",
+          "why": "No trip needed: Ocean Gate Borough picks up large appliances at the curb if you arrange it first. Washers, dryers and stoves. Get a permit from the borough Finance Office first.",
+          "sources": [
+            "ocean_gate_borough_items_1"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Ocean Gate Borough's policy for scrap metal, so it won't guess. The county says to take scrap metal to a private scrap yard, and to call the yard first. Ask Ocean Gate Borough public works: 732-269-3166.",
+          "sources": [
+            "ocean_metal"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Ask Ocean Gate Borough public works: 732-269-3166.",
+          "sources": [
+            "ocean_gate_borough_items_1",
+            "ocean_metal"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Ocean Gate Borough's policy for propane tanks, so it won't guess. The county's centers don't list propane tanks. If your town doesn't take them, it says to ask a propane dealer or swap the tank at a store. Ask Ocean Gate Borough public works: 732-269-3166.",
+          "sources": [
+            "ocean_propane"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Ocean Gate Borough sends these, so it won't guess. Never put one in the trash or recycling. Ask Ocean Gate Borough public works: 732-269-3166.",
+          "sources": [
+            "ocean_guide_2026"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Ask Ocean Gate Borough public works: 732-269-3166.",
+          "sources": [
+            "ocean_propane"
+          ]
+        }
+      }
+    },
     "not_supported": {
       "label": "Something else (not listed)",
       "route": {
@@ -481,7 +620,7 @@
         "sources": [
           "ocean_guide_2026"
         ],
-        "why": "OneTrip doesn't have a verified rule for this item yet, so it won't guess."
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
       }
     }
   },

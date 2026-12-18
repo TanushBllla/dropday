@@ -1,0 +1,417 @@
+{
+  "region": "Las Vegas area, Clark County, NV",
+  "town": {
+    "name": "Las Vegas area",
+    "county": "Clark County, NV",
+    "geoid": "3200394504",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.southernnevadahealthdistrict.org/permits-and-regulations/solid-waste-compliance/household-hazardous-waste-management/, call Southern Nevada Health District, Solid Waste & Compliance at 702-759-0600.",
+  "sources": {
+    "nv_snhd_hhw": {
+      "title": "Household Hazardous Waste Management (Southern Nevada Health District)",
+      "url": "https://www.southernnevadahealthdistrict.org/permits-and-regulations/solid-waste-compliance/household-hazardous-waste-management/",
+      "last_checked": "2026-12-15"
+    },
+    "nv_ndep_where": {
+      "title": "Where Can I Recycle & Take My Waste? (NDEP, Nevada Recycles)",
+      "url": "https://ndep.nv.gov/nevada-recycles/recycle/where-can-i-recycle",
+      "last_checked": "2026-12-15"
+    },
+    "nv_ndep_what": {
+      "title": "What Can I Recycle? (NDEP, Nevada Recycles)",
+      "url": "https://ndep.nv.gov/nevada-recycles/recycle/what-can-i-recycle",
+      "last_checked": "2026-12-15"
+    },
+    "nv_republic_hhw_cal": {
+      "title": "2024 Household Hazardous Waste Calendar (Republic Services, Southern Nevada)",
+      "url": "https://www.republicservices.com/cms/documents/municipality/Nevada/HHW-Calendar-2024.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "nv_bc_landfill": {
+      "title": "Boulder City Landfill (City of Boulder City)",
+      "url": "https://www.bcnv.org/290/Landfill",
+      "last_checked": "2026-12-15"
+    },
+    "nv_bc_faq": {
+      "title": "Frequently Asked Questions, Landfill (City of Boulder City)",
+      "url": "https://www.bcnv.org/FAQ.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "nv_bc_recycling": {
+      "title": "Recycling (City of Boulder City)",
+      "url": "https://www.bcnv.org/291/Recycling",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No county-run site",
+      "detail": "Clark County has no single county household hazardous waste or electronics drop-off. Republic Services runs two hazardous waste sites; Boulder City and Mesquite run their own landfill drop-offs for their residents.",
+      "source": "nv_ndep_where"
+    },
+    {
+      "topic": "Republic hazardous waste dates",
+      "detail": "Only a 2024 calendar was found. It said Wednesday to Saturday, 9am to 1pm, rotating between North Las Vegas and Henderson. No 2026 or 2027 dates were found.",
+      "source": "nv_republic_hhw_cal"
+    },
+    {
+      "topic": "Laughlin",
+      "detail": "The Health District lists a Republic Services household hazardous waste site on Needles Hwy, 1.2 miles south of Hwy 163, in Laughlin. No hours or dates were found, so it is not listed as a facility.",
+      "source": "nv_snhd_hhw"
+    },
+    {
+      "topic": "Mesquite",
+      "detail": "Mesquite residents can take household hazardous waste to the City of Mesquite Landfill, 3200 Mesquite Heights Rd. Hours were not read, so it is not listed as a facility.",
+      "source": "nv_ndep_where"
+    },
+    {
+      "topic": "Rural convenience centers",
+      "detail": "NDEP says rural Clark County has convenience centers: Searchlight 3 days a week, Moapa, Mt Charleston and Sandy Valley once a month. Hours were not found.",
+      "source": "nv_ndep_where"
+    },
+    {
+      "topic": "Electronics",
+      "detail": "No state law banning electronics from the trash was found on the pages read.",
+      "source": "nv_snhd_hhw"
+    },
+    {
+      "topic": "Boulder City residents only",
+      "detail": "The Boulder City landfill takes household hazardous waste only from Boulder City residents. Its hours for hazardous waste are not posted.",
+      "source": "nv_bc_faq"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Clark County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "nv_snhd_hhw"
+    }
+  ],
+  "facilities": {},
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "Southern Nevada Health District lists private recyclers (for example Advanced Technology Recycling, Blind Center of Nevada, Nevada State Recycle, Staples) for computers and TVs and says to call first about fees. The state page says no CRT TVs at the Blind Center. No county site is listed. Boulder City residents can drop off some electronics at their city landfill, but the city says it does not take monitors or TVs. Call Southern Nevada Health District, Solid Waste & Compliance at 702-759-0600.",
+        "sources": [
+          "nv_snhd_hhw"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "Southern Nevada Health District lists private recyclers (for example Advanced Technology Recycling, Blind Center of Nevada, Nevada State Recycle, Staples) for computers and TVs and says to call first about fees. The state page says no CRT TVs at the Blind Center. No county site is listed. Boulder City residents can drop off some electronics at their city landfill, but the city says it does not take monitors or TVs. Call Southern Nevada Health District, Solid Waste & Compliance at 702-759-0600.",
+        "sources": [
+          "nv_snhd_hhw"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The state recycling page says to take plastic bags to your local grocery store. Do not put them in the curbside bin. Call Southern Nevada Health District, Solid Waste & Compliance at 702-759-0600.",
+        "sources": [
+          "nv_ndep_what"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "Southern Nevada Health District says household hazardous waste must not go in the trash or recycling bin. Republic Services runs a drop-off in North Las Vegas and Henderson on a rotating Wednesday to Saturday schedule, but no current calendar was found. Call Republic Services before you go. Boulder City and Mesquite residents have their own city landfill sites. Call Southern Nevada Health District, Solid Waste & Compliance at 702-759-0600.",
+          "sources": [
+            "nv_snhd_hhw",
+            "nv_republic_hhw_cal",
+            "nv_ndep_where"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "home",
+          "why": "No trip needed: southern Nevada Health District says to dry latex paint with kitty litter or by leaving the lid off, then put it in your regular trash can.",
+          "sources": [
+            "nv_snhd_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. Southern Nevada Health District says household hazardous waste must not go in the trash or recycling bin. Republic Services runs a drop-off in North Las Vegas and Henderson on a rotating Wednesday to Saturday schedule, but no current calendar was found. Call Republic Services before you go. Boulder City and Mesquite residents have their own city landfill sites. No trip needed: southern Nevada Health District says to dry latex paint with kitty litter or by leaving the lid off, then put it in your regular trash can. Call Southern Nevada Health District, Solid Waste & Compliance at 702-759-0600.",
+          "sources": [
+            "nv_snhd_hhw",
+            "nv_republic_hhw_cal",
+            "nv_ndep_where"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "home",
+          "why": "No trip needed: southern Nevada Health District says single-use alkaline batteries may go in your regular trash in small amounts. Do not put them in the curbside recycling bin. Recycling services exist, but call first, since not all stores take them.",
+          "sources": [
+            "nv_snhd_hhw"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "Southern Nevada Health District says rechargeable and lithium batteries need recycling. It lists stores such as Best Buy, Home Depot, Lowe's and Staples and the Call2Recycle locator (https://www.call2recycle.org/locator/). It is a store program with many sites, so OneTrip cannot pick one. Call Southern Nevada Health District, Solid Waste & Compliance at 702-759-0600.",
+          "sources": [
+            "nv_snhd_hhw"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "Southern Nevada Health District says to take car batteries to an auto parts store or a recycler such as Advance Auto Parts, Interstate Battery or Firestone. Many will pay or give credit. Call first. Boulder City residents can also use their city landfill during business hours. Call Southern Nevada Health District, Solid Waste & Compliance at 702-759-0600.",
+          "sources": [
+            "nv_snhd_hhw",
+            "nv_bc_recycling"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. No trip needed: southern Nevada Health District says single-use alkaline batteries may go in your regular trash in small amounts. Do not put them in the curbside recycling bin. Recycling services exist, but call first, since not all stores take them. Southern Nevada Health District says rechargeable and lithium batteries need recycling. It lists stores such as Best Buy, Home Depot, Lowe's and Staples and the Call2Recycle locator (https://www.call2recycle.org/locator/). It is a store program with many sites, so OneTrip cannot pick one. Southern Nevada Health District says to take car batteries to an auto parts store or a recycler such as Advance Auto Parts, Interstate Battery or Firestone. Many will pay or give credit. Call first. Boulder City residents can also use their city landfill during business hours. Call Southern Nevada Health District, Solid Waste & Compliance at 702-759-0600.",
+          "sources": [
+            "nv_snhd_hhw",
+            "nv_bc_recycling"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "Southern Nevada Health District says to check your local auto parts store or a Walmart with an auto service department. Call first, since not all take oil filters. The Republic hazardous waste drop-off also took oil and gasoline (5 gallon limit) per its 2024 calendar. Call Southern Nevada Health District, Solid Waste & Compliance at 702-759-0600.",
+        "sources": [
+          "nv_snhd_hhw",
+          "nv_republic_hhw_cal"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "Southern Nevada Health District says household hazardous waste must not go in the trash or recycling bin. Republic Services runs a drop-off in North Las Vegas and Henderson on a rotating Wednesday to Saturday schedule, but no current calendar was found. Call Republic Services before you go. Boulder City and Mesquite residents have their own city landfill sites. Call Southern Nevada Health District, Solid Waste & Compliance at 702-759-0600.",
+        "sources": [
+          "nv_snhd_hhw",
+          "nv_republic_hhw_cal",
+          "nv_ndep_where"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The state recycling page says to donate clothing or put it in the trash. It lists no county drop-off. Call Southern Nevada Health District, Solid Waste & Compliance at 702-759-0600.",
+        "sources": [
+          "nv_ndep_what"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "The state says yard waste can be composted or go in the trash. The Health District says to bundle it for bulk trash pickup day in Las Vegas, Henderson, Laughlin and North Las Vegas, or call about drop-off fees. Boulder City and Mesquite residents can use their city landfills. Call Southern Nevada Health District, Solid Waste & Compliance at 702-759-0600.",
+        "sources": [
+          "nv_ndep_what",
+          "nv_snhd_hhw"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "nv_ndep_where",
+          "nv_ndep_what"
+        ],
+        "why": "OneTrip couldn't confirm Las Vegas area's curbside pickup for paper and cardboard. Call Southern Nevada Health District, Solid Waste & Compliance at 702-759-0600."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The sources do not say whether empty aerosol cans may go in curbside recycling. Ask Republic Services or your trash hauler. Call Southern Nevada Health District, Solid Waste & Compliance at 702-759-0600.",
+          "sources": [
+            "nv_snhd_hhw"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "Southern Nevada Health District says never puncture aerosol cans. It lists only the Boulder City and Mesquite landfills, for their own residents, as drop-off for indoor aerosol cans. Republic's 2024 calendar accepted aerosol cans, but no current calendar was found, so call Republic Services first. Call Southern Nevada Health District, Solid Waste & Compliance at 702-759-0600.",
+          "sources": [
+            "nv_snhd_hhw",
+            "nv_republic_hhw_cal",
+            "nv_ndep_where"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "Southern Nevada Health District says never puncture aerosol cans. It lists only the Boulder City and Mesquite landfills, for their own residents, as drop-off for indoor aerosol cans. Republic's 2024 calendar accepted aerosol cans, but no current calendar was found, so call Republic Services first. Call Southern Nevada Health District, Solid Waste & Compliance at 702-759-0600.",
+          "sources": [
+            "nv_snhd_hhw",
+            "nv_republic_hhw_cal",
+            "nv_ndep_where"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. Southern Nevada Health District says never puncture aerosol cans. It lists only the Boulder City and Mesquite landfills, for their own residents, as drop-off for indoor aerosol cans. Republic's 2024 calendar accepted aerosol cans, but no current calendar was found, so call Republic Services first. Call Southern Nevada Health District, Solid Waste & Compliance at 702-759-0600.",
+          "sources": [
+            "nv_snhd_hhw",
+            "nv_republic_hhw_cal",
+            "nv_ndep_where"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Las Vegas area's policy for bottles and cans, so it won't guess. Call Southern Nevada Health District, Solid Waste & Compliance at 702-759-0600.",
+        "sources": [
+          "nv_ndep_where"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Las Vegas area's policy for fluorescent tubes, so it won't guess. Call Southern Nevada Health District, Solid Waste & Compliance at 702-759-0600.",
+          "sources": [
+            "nv_ndep_where"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Las Vegas area's policy for CFLs, so it won't guess. Call Southern Nevada Health District, Solid Waste & Compliance at 702-759-0600.",
+          "sources": [
+            "nv_ndep_where"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Las Vegas area's policy for LED and older-style bulbs, so it won't guess. Call Southern Nevada Health District, Solid Waste & Compliance at 702-759-0600.",
+          "sources": [
+            "nv_ndep_where"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Southern Nevada Health District, Solid Waste & Compliance at 702-759-0600.",
+          "sources": [
+            "nv_ndep_where"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Las Vegas area's policy for car tires, so it won't guess. Call Southern Nevada Health District, Solid Waste & Compliance at 702-759-0600.",
+        "sources": [
+          "nv_ndep_where"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Las Vegas area's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Southern Nevada Health District, Solid Waste & Compliance at 702-759-0600.",
+          "sources": [
+            "nv_ndep_where"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Las Vegas area's policy for large appliances, so it won't guess. Call Southern Nevada Health District, Solid Waste & Compliance at 702-759-0600.",
+          "sources": [
+            "nv_ndep_where"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Las Vegas area's policy for scrap metal, so it won't guess. Call Southern Nevada Health District, Solid Waste & Compliance at 702-759-0600.",
+          "sources": [
+            "nv_ndep_where"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Southern Nevada Health District, Solid Waste & Compliance at 702-759-0600.",
+          "sources": [
+            "nv_ndep_where"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Las Vegas area's policy for propane tanks, so it won't guess. Call Southern Nevada Health District, Solid Waste & Compliance at 702-759-0600.",
+          "sources": [
+            "nv_ndep_where"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Las Vegas area sends these, so it won't guess. Never put one in the trash or recycling. Call Southern Nevada Health District, Solid Waste & Compliance at 702-759-0600.",
+          "sources": [
+            "nv_snhd_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Southern Nevada Health District, Solid Waste & Compliance at 702-759-0600.",
+          "sources": [
+            "nv_ndep_where"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "nv_snhd_hhw"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

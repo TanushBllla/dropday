@@ -1,0 +1,351 @@
+{
+ "_about": "Richmond city's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Richmond city",
+ "state": "VA",
+ "sources": {
+  "va_rva_trash": {
+   "title": "City of Richmond Public Works: Trash Collection (ERRCC, Southside Transfer Station, appliances)",
+   "url": "https://www.rva.gov/public-works/trash-collection",
+   "date": "undated web page"
+  },
+  "va_rva_bulk": {
+   "title": "City of Richmond Public Works: Bulk and Brush",
+   "url": "https://www.rva.gov/public-works/bulk-and-brush",
+   "date": "undated web page"
+  },
+  "va_rva_flyer": {
+   "title": "Richmond DPW Clean City Commission flyer: How to Properly Dispose Household Batteries, Paint, Hazardous Waste and Tires",
+   "url": "https://www.rva.gov/sites/default/files/2021-07/DPW%20-%20CCC%20Recycling%20Flyer%20-%20How%20to%20Properly%20Dispose%20Various%20Items%20-%20UPDATED%207-28-21.pdf",
+   "date": "updated 7-28-21"
+  },
+  "va_cvwma_richmond": {
+   "title": "CVWMA: City of Richmond (curbside, drop-off, electronics, city sites)",
+   "url": "https://cvwma.com/cvwma-locations/richmond/",
+   "date": "undated web page (lists Jan 9, 2027 event)"
+  },
+  "va_cvwma_elec": {
+   "title": "CVWMA: Electronics Recycling",
+   "url": "https://cvwma.com/programs/electronics-recycling/",
+   "date": "undated web page"
+  },
+  "va_cvwma_hhw": {
+   "title": "CVWMA: Household Hazardous Waste",
+   "url": "https://cvwma.com/programs/household-hazardous-waste/",
+   "date": "undated web page"
+  },
+  "va_code_ewaste": {
+   "title": "Code of Virginia Title 10.1 Ch. 14 Art. 3.6, Computer Recovery and Recycling Act",
+   "url": "https://law.lis.virginia.gov/vacodefull/title10.1/chapter14/article3.6/",
+   "date": "viewed 2026-12-16 (statute, 2008 c. 541)"
+  },
+  "va_cleanearth": {
+   "title": "Clean Earth: Richmond, Virginia Electronics Recycling Facility",
+   "url": "https://www.cleanearthinc.com/locations/richmond-virginia",
+   "date": "undated web page (checked 2026-12-16)"
+  }
+ },
+ "facilities": {
+  "va_richmond_errcc": {
+   "name": "East Richmond Road Convenience Center (ERRCC)",
+   "address": "3800 East Richmond Road, Richmond, VA 23223",
+   "where": "City-run drop-off for household hazardous waste, oil, paint, car batteries, tires, brush, yard waste, small appliances and recycling.",
+   "phone": "(804) 646-4706",
+   "sources": [
+    "va_rva_trash",
+    "va_rva_flyer",
+    "va_cvwma_richmond"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "07:00",
+      "15:30"
+     ]
+    ],
+    "Tue": [
+     [
+      "07:00",
+      "15:30"
+     ]
+    ],
+    "Wed": [
+     [
+      "07:00",
+      "15:30"
+     ]
+    ],
+    "Thu": [
+     [
+      "07:00",
+      "15:30"
+     ]
+    ],
+    "Fri": [
+     [
+      "07:00",
+      "15:30"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:30",
+      "14:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Closed Sundays and holidays. Holiday closure dates are not listed on the city page.",
+    "Staff help unload."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "City of Richmond residents only. Staff verify ID with a driver's license, utility bill or vehicle registration.",
+    "No commercial or contractor waste, and nothing from people living outside the city."
+   ],
+   "prep": [
+    "Bring proof of city residency.",
+    "Paint limit is 20 gallons per month per household.",
+    "Not accepted: acetone, fire extinguishers, asbestos, road flares, herbicides, pesticides, explosives, or shock-sensitive, radioactive or infectious material."
+   ]
+  },
+  "va_richmond_southside": {
+   "name": "Southside Transfer Station",
+   "address": "3520 N. Hopkins Road, Richmond, VA (ZIP not printed on source)",
+   "where": "City transfer station for bulk items, brush, appliances and recycling drop-off.",
+   "phone": "(804) 232-8488",
+   "sources": [
+    "va_rva_trash",
+    "va_cvwma_richmond"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "07:00",
+      "16:30"
+     ]
+    ],
+    "Tue": [
+     [
+      "07:00",
+      "16:30"
+     ]
+    ],
+    "Wed": [
+     [
+      "07:00",
+      "16:30"
+     ]
+    ],
+    "Thu": [
+     [
+      "07:00",
+      "16:30"
+     ]
+    ],
+    "Fri": [
+     [
+      "07:00",
+      "16:30"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:30",
+      "14:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Closed Sundays and holidays.",
+    "The city page says weekdays open 6:30 a.m.; CVWMA says 7 a.m. Hours here use the later time."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "City residents only (per CVWMA). No commercial or contractor debris."
+   ],
+   "prep": [
+    "Tires without rims, limit of four."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "verify",
+   "facility": null,
+   "why": "Do not put electronics in curbside or drop-off recycling. CVWMA says to use reputable recyclers or special events. Securis holds a fee-based event the first Saturday of each month at 8419 Glazebrook Ave., Henrico. Virginia's Computer Recovery and Recycling Act requires computer makers to offer a no-charge way to return their equipment, such as by mail, so ask the maker. The ERRCC page does not list electronics.",
+   "sources": [
+    "va_cvwma_richmond",
+    "va_cvwma_elec",
+    "va_code_ewaste"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "Richmond curbside and drop-off recycling do not take plastic bags or bagged recyclables. The city pages name no bag drop-off site, so check CVWMA's Recycling Wizard.",
+   "sources": [
+    "va_cvwma_richmond"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "The city and CVWMA pages checked do not list textiles. Use the CVWMA Recycling Wizard or call the city at 311.",
+   "sources": [
+    "va_cvwma_richmond"
+   ]
+  },
+  "yard_waste": {
+   "route": "facility",
+   "facility": "va_richmond_errcc",
+   "why": "The city says grass clippings and leaves can be composted or taken to the East Richmond Road Convenience Center. Brush also gets picked up every other week with bulk and brush. The Southside Transfer Station takes brush and yard waste too.",
+   "sources": [
+    "va_cvwma_richmond",
+    "va_rva_trash",
+    "va_rva_bulk"
+   ]
+  },
+  "paint_oil": {
+   "route": "facility",
+   "facility": "va_richmond_errcc",
+   "why": "The ERRCC takes paints (limit 20 gallons a month per household), stains, varnish, shellac, lacquer, thinners and solvents. City residents only, with ID.",
+   "sources": [
+    "va_rva_trash",
+    "va_rva_flyer"
+   ]
+  },
+  "paint_latex": {
+   "route": "facility",
+   "facility": "va_richmond_errcc",
+   "why": "The ERRCC lists paints (limit 20 gallons a month per household) and does not say latex is different. City residents only, with ID. No state page checked says dried latex can go in the trash.",
+   "sources": [
+    "va_rva_trash",
+    "va_rva_flyer"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "verify",
+   "facility": null,
+   "why": "The ERRCC takes car (lead acid) batteries only. A July 2021 city flyer listed a paid Friday drop-off for household batteries at Clean Earth, 3301 Rosedale Ave., but Clean Earth's own page now says residential electronics drop-offs are suspended and does not list a battery drop-off, so it is not confirmed. Never put batteries in recycling. Ask the city at (804) 646-8325 or use the CVWMA Recycling Wizard.",
+   "sources": [
+    "va_rva_flyer",
+    "va_cvwma_richmond",
+    "va_cleanearth"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "verify",
+   "facility": null,
+   "why": "The ERRCC takes car (lead acid) batteries only. A July 2021 city flyer listed a paid Friday drop-off for household batteries at Clean Earth, 3301 Rosedale Ave., but Clean Earth's own page now says residential electronics drop-offs are suspended and does not list a battery drop-off, so it is not confirmed. Never put batteries in recycling. Ask the city at (804) 646-8325 or use the CVWMA Recycling Wizard.",
+   "sources": [
+    "va_rva_flyer",
+    "va_cvwma_richmond",
+    "va_cleanearth"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "facility",
+   "facility": "va_richmond_errcc",
+   "why": "The ERRCC takes car (lead acid) batteries. City residents only, with ID.",
+   "sources": [
+    "va_rva_trash",
+    "va_rva_flyer"
+   ]
+  },
+  "motor_oil": {
+   "route": "facility",
+   "facility": "va_richmond_errcc",
+   "why": "The ERRCC takes motor oil, transmission fluid, antifreeze and other car fluids. City residents only, with ID.",
+   "sources": [
+    "va_rva_trash",
+    "va_rva_flyer"
+   ]
+  },
+  "household_chemicals": {
+   "route": "facility",
+   "facility": "va_richmond_errcc",
+   "why": "The ERRCC takes solvents, fuels, kerosene, mineral spirits, paint thinner and similar products. It does not take pesticides, herbicides, acetone or fire extinguishers. City residents only, with ID.",
+   "sources": [
+    "va_rva_trash",
+    "va_rva_flyer"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "The city and CVWMA pages checked do not mention aerosol cans. Ask 311 or use the CVWMA Recycling Wizard.",
+   "sources": [
+    "va_cvwma_richmond"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "Aerosol cans are not on the ERRCC accepted list, though paints are. Call (804) 646-4706 before you bring spray paint.",
+   "sources": [
+    "va_rva_trash",
+    "va_rva_flyer"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "Aerosol cans are not on the ERRCC accepted list. Call (804) 646-4706 or use the CVWMA Recycling Wizard.",
+   "sources": [
+    "va_rva_trash",
+    "va_cvwma_hhw"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "home",
+   "facility": null,
+   "why": "Richmond curbside recycling takes cardboard and mixed paper, in the green cart with a blue lid, every other week. Items must be clean. No shredded paper or food-soiled paper. CVWMA lists pizza boxes as not accepted on one page, but a CVWMA news item says pizza boxes are OK, so check.",
+   "sources": [
+    "va_cvwma_richmond"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "No 2027 event dates",
+   "detail": "No posted 2027 household hazardous waste event. The city lists Bring One for the Chipper on Jan 9, 2027 (Christmas tree chipping), with no hours on the page.",
+   "source": "va_cvwma_richmond"
+  },
+  {
+   "topic": "Conflicting facts",
+   "detail": "Southside Transfer Station address (3520 vs 3506 N. Hopkins Rd), weekday opening (6:30 vs 7:00) and pizza box guidance differ between city and CVWMA pages.",
+   "source": "va_cvwma_richmond"
+  },
+  {
+   "topic": "Old flyer",
+   "detail": "The Clean Earth household battery drop-off comes from a July 2021 flyer. Clean Earth's own page says residential electronics drop-offs are suspended, so the battery drop-off is not confirmed.",
+   "source": "va_cleanearth"
+  },
+  {
+   "topic": "State agency blocked",
+   "detail": "Virginia DEQ pages returned Access Denied, so no DEQ statement on trash bans for batteries, bulbs or electronics was read. The state computer take-back law is cited from the Code of Virginia.",
+   "source": "va_code_ewaste"
+  },
+  {
+   "topic": "Holiday closures",
+   "detail": "The city page says closed on holidays but gives no dates.",
+   "source": "va_rva_trash"
+  }
+ ],
+ "contact": {
+  "name": "Richmond Department of Public Works / CVWMA",
+  "phone": "804-646-0999",
+  "url": "https://cvwma.com/cvwma-locations/richmond/"
+ },
+ "directory": {
+  "title": "CVWMA Recycling Wizard",
+  "url": "https://cvwma.com/recycling-wizard/",
+  "agency": "Central Virginia Waste Management Authority"
+ },
+ "unverified": "Virginia DEQ and statewide HHW or stewardship pages were not read (DEQ blocked, web search limit reached). No PaintCare-type program was checked. Textiles, plastic bag drop-off, aerosols and batteries have no confirmed official Richmond answer. Southside ZIP not stated. Securis event page link on the 2021 flyer returned not found; the monthly event is cited from CVWMA only.",
+ "layer_only": true
+}

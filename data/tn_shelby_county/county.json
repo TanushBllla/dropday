@@ -1,0 +1,255 @@
+{
+ "_about": "Shelby County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Shelby County",
+ "state": "TN",
+ "sources": {
+  "tn_shelby_hhw": {
+   "title": "Household Hazardous Waste (Shelby County Government)",
+   "url": "https://www.shelbycountytn.gov/439/Household-Hazardous-Waste",
+   "date": "undated web page (blocked: 403 to checker; not read)"
+  },
+  "tn_shelby_brochure": {
+   "title": "2026 HHW facility brochure (Shelby County Government)",
+   "url": "https://www.shelbycountytn.gov/DocumentCenter/View/44346/2026-HHW-Brouchure",
+   "date": "2026 (blocked: 403 to checker; not read)"
+  },
+  "tn_millington_hhw": {
+   "title": "Household Hazardous Waste Facility (City of Millington)",
+   "url": "https://millingtontn.gov/472/Shelby-County-Hazardous-Waste",
+   "date": "undated web page (read by checker)"
+  },
+  "tn_tdec_hhw": {
+   "title": "Household Hazardous Waste Program (TDEC)",
+   "url": "https://www.tn.gov/environment/program-areas/solid-waste/materials-management/hhw-program.html",
+   "date": "last updated 2026-12-15 as printed (read by checker)"
+  },
+  "tn_tdec_bopae": {
+   "title": "Household Batteries, Oil, Paint, Antifreeze, and Electronics (BOPAE) in Tennessee (TDEC)",
+   "url": "https://www.tn.gov/environment/program-areas/solid-waste/materials-management/bopae.html",
+   "date": "undated web page (blocked: 403 to checker; not read)"
+  },
+  "tn_memphis_hhw": {
+   "title": "Hazardous Waste (City of Memphis)",
+   "url": "https://memphistn.gov/hazardous-waste/",
+   "date": "undated web page; holiday dates on it are from 2021-22"
+  }
+ },
+ "facilities": {
+  "shelby_hhw": {
+   "name": "Memphis and Shelby County Household Hazardous Waste Facility",
+   "address": "6305 Haley Road, Memphis, TN 38134",
+   "where": "Permanent county drop-off site at 6305 Haley Road, off Farm Road between Walnut Grove and Mullins Station.",
+   "phone": "901-222-7729",
+   "sources": [
+    "tn_millington_hhw",
+    "tn_memphis_hhw",
+    "tn_tdec_hhw",
+    "tn_shelby_hhw",
+    "tn_shelby_brochure"
+   ],
+   "regular_hours": {
+    "Tue": [
+     [
+      "08:30",
+      "13:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:30",
+      "13:00"
+     ]
+    ]
+   },
+   "event_dates": {},
+   "schedule_notes": [
+    "The City of Memphis page and the Millington page both say Tuesday and Saturday, 8:30 a.m. to 1 p.m. A news story and a search summary of the county page say Tuesday, Thursday and Saturday from 8 a.m.; we could not read the county page (403), so only Tuesday and Saturday 8:30 to 1 are listed. Call 901-222-7729 to confirm.",
+    "Closed on Shelby County holidays. The Memphis page lists only 2021-22 dates, so 2026-27 closure dates are not confirmed."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Shelby County residents only (Millington and Memphis pages). Bring proof you live in the county; call to ask what is accepted.",
+    "No commercial or business waste, large or small.",
+    "Limit 100 pounds or 15 gallons per vehicle per month (once every 30 days)."
+   ],
+   "prep": [
+    "Electronics: one per household (computer, monitor, keyboard, mouse, printer). TVs are not on the list.",
+    "Oil-based paint only. Latex paint is not taken; dry it and put it in the trash.",
+    "Also listed: antifreeze, fluorescent tubes, cell phones, mercury thermostats, cooking oil. Ask the manager if unsure about an item."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "facility",
+   "facility": "shelby_hhw",
+   "why": "The county facility takes one computer, monitor, keyboard, mouse and printer per household, every 30 days. TVs are not on its list, so call 901-222-7729 about TVs.",
+   "sources": [
+    "tn_millington_hhw",
+    "tn_memphis_hhw"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "We found no official Shelby County page on plastic bag drop-off. Call the county recycle hot line at 901-222-7729.",
+   "sources": [
+    "tn_millington_hhw"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "We found no official Shelby County page on textile drop-off. Call the county recycle hot line at 901-222-7729.",
+   "sources": [
+    "tn_millington_hhw"
+   ]
+  },
+  "yard_waste": {
+   "route": "verify",
+   "facility": null,
+   "why": "We found no official county page on yard waste. Pickup is set by your city, so check with your city or call 901-222-7729.",
+   "sources": [
+    "tn_millington_hhw"
+   ]
+  },
+  "paint_oil": {
+   "route": "facility",
+   "facility": "shelby_hhw",
+   "why": "The county facility takes oil-based paint, stains and varnishes.",
+   "sources": [
+    "tn_millington_hhw",
+    "tn_memphis_hhw"
+   ]
+  },
+  "paint_latex": {
+   "route": "home",
+   "facility": null,
+   "why": "The county does not take latex paint. Take the lid off, let it dry (add mulch or cat litter to larger amounts), then put the dried paint and empty can in your trash.",
+   "sources": [
+    "tn_millington_hhw",
+    "tn_tdec_hhw"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "home",
+   "facility": null,
+   "why": "Tennessee says alkaline batteries may go in the regular trash.",
+   "sources": [
+    "tn_tdec_hhw"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county facility lists car batteries and cell phones, not other rechargeable batteries. The state says rechargeable batteries are not taken at its mobile events. Call 901-222-7729 before you go.",
+   "sources": [
+    "tn_millington_hhw",
+    "tn_tdec_hhw"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "facility",
+   "facility": "shelby_hhw",
+   "why": "The county facility takes automotive (car) batteries.",
+   "sources": [
+    "tn_millington_hhw",
+    "tn_memphis_hhw"
+   ]
+  },
+  "motor_oil": {
+   "route": "facility",
+   "facility": "shelby_hhw",
+   "why": "The county facility takes used motor oil and antifreeze.",
+   "sources": [
+    "tn_millington_hhw",
+    "tn_memphis_hhw"
+   ]
+  },
+  "household_chemicals": {
+   "route": "facility",
+   "facility": "shelby_hhw",
+   "why": "The county facility takes cleaners, drain cleaners, adhesives, pesticides, herbicides, fertilizer, pool chemicals and flammable liquids. Limit 100 pounds or 15 gallons per vehicle per month.",
+   "sources": [
+    "tn_millington_hhw",
+    "tn_memphis_hhw"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "We found no readable official page on empty aerosol cans. Call 901-222-7729.",
+   "sources": [
+    "tn_millington_hhw",
+    "tn_memphis_hhw"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "facility",
+   "facility": "shelby_hhw",
+   "why": "The county facility lists aerosol spray cans as accepted. Call 901-222-7729 if the can is not an ordinary household spray.",
+   "sources": [
+    "tn_millington_hhw",
+    "tn_memphis_hhw"
+   ]
+  },
+  "aerosol_other": {
+   "route": "facility",
+   "facility": "shelby_hhw",
+   "why": "The county facility lists aerosol spray cans as accepted. Call 901-222-7729 if the can is not an ordinary household spray.",
+   "sources": [
+    "tn_millington_hhw",
+    "tn_memphis_hhw"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "verify",
+   "facility": null,
+   "why": "We found no official county page on curbside paper and cardboard. Memphis and the other cities set their own pickup. Call 901-222-7729.",
+   "sources": [
+    "tn_millington_hhw"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "Official county site blocked",
+   "detail": "shelbycountytn.gov and the TDEC BOPAE page returned 403 to us. Facility details come from the Millington and Memphis city pages. Recheck the county page.",
+   "source": "tn_millington_hhw"
+  },
+  {
+   "topic": "Hours conflict",
+   "detail": "City pages: Tue/Sat 8:30-1. A news story and a county-page search summary: Tue/Thu/Sat from 8. Only Tue and Sat 8:30-1 are listed.",
+   "source": "tn_memphis_hhw"
+  },
+  {
+   "topic": "No convenience centers found",
+   "detail": "We did not find an official list of Shelby County convenience centers or a county TV drop-off. Memphis and the other cities run their own trash and recycling.",
+   "source": "tn_tdec_hhw"
+  },
+  {
+   "topic": "State mobile events",
+   "detail": "TDEC says Shelby is one of five counties with a permanent HHW site. State mobile events do not take electronics, latex paint or rechargeable batteries.",
+   "source": "tn_tdec_hhw"
+  },
+  {
+   "topic": "Holidays",
+   "detail": "Closed on Shelby County holidays. No 2026-27 closure dates were found.",
+   "source": "tn_memphis_hhw"
+  }
+ ],
+ "contact": {
+  "name": "Memphis and Shelby County Recycle Hot Line / HHW Facility",
+  "phone": "901-222-7729",
+  "url": "https://www.shelbycountytn.gov/439/Household-Hazardous-Waste"
+ },
+ "directory": {
+  "title": "Household Hazardous Waste Program (TDEC)",
+  "url": "https://www.tn.gov/environment/program-areas/solid-waste/materials-management/hhw-program.html",
+  "agency": "Tennessee Department of Environment and Conservation"
+ },
+ "unverified": "shelbycountytn.gov and the TDEC BOPAE page were blocked (403); facility details rest on Millington and Memphis city pages (undated). Hours conflict with a Thursday report. 2026-27 closures, TV drop-off, textile, bag, yard waste, rechargeable battery drop-offs not verified.",
+ "layer_only": true
+}

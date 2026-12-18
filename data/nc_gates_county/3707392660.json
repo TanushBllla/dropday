@@ -1,0 +1,533 @@
+{
+  "region": "Reynoldson township, Gates County, NC",
+  "town": {
+    "name": "Reynoldson township",
+    "county": "Gates County, NC",
+    "geoid": "3707392660",
+    "area": true
+  },
+  "fallback_contact": "Check https://gatescountync.gov/solid-waste, call Gates County Solid Waste at 252-297-3300.",
+  "sources": {
+    "gates_solidwaste": {
+      "title": "Solid Waste Services - Gates County, NC",
+      "url": "https://gatescountync.gov/solid-waste",
+      "last_checked": "2026-12-15"
+    },
+    "gates_pcg_holiday_2026": {
+      "title": "2026 PCG Holiday Schedule - Gates County, NC",
+      "url": "https://gatescountync.gov/2026PCGS",
+      "last_checked": "2026-12-15"
+    },
+    "gates_recycling_pdf": {
+      "title": "Gates County Solid Waste Recycling Services (flier)",
+      "url": "https://gatescountync.gov/vertical/sites/%7BC4993D33-7F3A-4388-B179-2EC1739C7E2E%7D/uploads/Gates_County_Solid_Waste__Recycling_Services(1).pdf",
+      "last_checked": "2026-12-15"
+    },
+    "gates_electronics_flier": {
+      "title": "Gates County Electronics Recycling flier",
+      "url": "https://gatescountync.gov/vertical/sites/%7BC4993D33-7F3A-4388-B179-2EC1739C7E2E%7D/uploads/Electronics_Flier_Gates_2014.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "gates_brochure_2019": {
+      "title": "Gates County Solid Waste and Recycling Programs brochure",
+      "url": "https://gatescountync.gov/vertical/sites/%7BC4993D33-7F3A-4388-B179-2EC1739C7E2E%7D/uploads/2019_Gates_Recycle_brochure_Final.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "nc_deq_bans": {
+      "title": "North Carolina Landfill Disposal Bans",
+      "url": "https://www.deq.nc.gov/north-carolina-landfill-disposal-bans",
+      "last_checked": "2026-12-15"
+    },
+    "nc_deq_electronics": {
+      "title": "Electronics Management (NC DEQ Solid Waste Section)",
+      "url": "https://www.deq.nc.gov/about/divisions/waste-management/solid-waste-section/special-wastes-and-alternative-handling/electronics-management",
+      "last_checked": "2026-12-15"
+    },
+    "nc_deq_hhw": {
+      "title": "Household Hazardous Waste (NC DEQ Solid Waste Section)",
+      "url": "https://www.deq.nc.gov/about/divisions/waste-management/solid-waste-section/household-hazardous-waste",
+      "last_checked": "2026-12-15"
+    },
+    "nc_deq_hhw_perm": {
+      "title": "Permanent Household Hazardous Waste Collection Facilities (NC DEQ)",
+      "url": "https://www.deq.nc.gov/about/divisions/waste-management/solid-waste-section/special-wastes-and-alternative-handling/household-hazardous-waste/permanent-household-hazardous-waste-collection-facilities",
+      "last_checked": "2026-12-15"
+    },
+    "nc_deq_leadacid": {
+      "title": "Lead Acid Batteries (NC DEQ Solid Waste Section)",
+      "url": "https://www.deq.nc.gov/about/divisions/waste-management/solid-waste-section/special-wastes-and-alternative-handling/batteries",
+      "last_checked": "2026-12-15"
+    },
+    "nc_deq_liion": {
+      "title": "Lithium-Ion Batteries (NC DEQ)",
+      "url": "https://www.deq.nc.gov/batteries",
+      "last_checked": "2026-12-15"
+    },
+    "nc_deq_battery_home": {
+      "title": "Lithium-Ion Battery Safety in the Home (NC DEQ)",
+      "url": "https://www.deq.nc.gov/about/divisions/environmental-assistance-and-customer-service/recycling-and-materials-management/recycle-right/special-recyclables/lithium-ion-batteries/battery-safety-home",
+      "last_checked": "2026-12-15"
+    },
+    "nc_deq_localprograms": {
+      "title": "Local Solid Waste Programs (NC DEQ map of local contacts)",
+      "url": "https://www.deq.nc.gov/recycling/lgcontacts",
+      "last_checked": "2026-12-15"
+    },
+    "nc_deq_staff": {
+      "title": "DEACS Recycling Staff (NC DEQ)",
+      "url": "https://www.deq.nc.gov/about/divisions/environmental-assistance-and-customer-service/recycling-and-materials-management/deacs-recycling-staff",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "Albemarle Regional Solid Waste Management Authority site blocked",
+      "detail": "albemarlesolidwaste.org and arhs-nc.org refused automated requests (HTTP 406). Not used.",
+      "source": "gates_recycling_pdf"
+    },
+    {
+      "topic": "No hazardous waste drop-off",
+      "detail": "Gates County is not on NC DEQ's list of permanent household hazardous waste facilities. No one-day events were found.",
+      "source": "nc_deq_hhw_perm"
+    },
+    {
+      "topic": "Old documents",
+      "detail": "The county electronics flier is from 2014 and the recycling brochure from 2019. The web page and 2026 holiday table are current.",
+      "source": "gates_solidwaste"
+    },
+    {
+      "topic": "Gatesville curbside",
+      "detail": "The Town of Gatesville has curbside trash (Tuesdays) and recycling (every other Thursday). Call 252-357-1001. OneTrip plans the county layer only.",
+      "source": "gates_recycling_pdf"
+    },
+    {
+      "topic": "Holiday closures",
+      "detail": "All county convenience sites and the PCG Landfill are closed 2026-12-24, 2026-12-25 and 2027-01-01.",
+      "source": "gates_pcg_holiday_2026"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Gates County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "gates_solidwaste"
+    }
+  ],
+  "facilities": {
+    "gates_site": {
+      "name": "Gates Convenience Site",
+      "address": "497 Water Plant Road, Gates, NC 27937",
+      "where": "Gates County convenience site. Only county site that takes electronics.",
+      "regular_hours": {
+        "Mon": [
+          [
+            "07:00",
+            "19:00"
+          ]
+        ],
+        "Wed": [
+          [
+            "07:00",
+            "19:00"
+          ]
+        ],
+        "Thu": [
+          [
+            "07:00",
+            "19:00"
+          ]
+        ],
+        "Fri": [
+          [
+            "07:00",
+            "19:00"
+          ]
+        ],
+        "Sat": [
+          [
+            "07:00",
+            "19:00"
+          ]
+        ],
+        "Sun": [
+          [
+            "13:00",
+            "18:00"
+          ]
+        ]
+      },
+      "phone": "252-357-2051",
+      "sources": [
+        "gates_solidwaste",
+        "gates_brochure_2019",
+        "gates_recycling_pdf",
+        "gates_electronics_flier",
+        "gates_pcg_holiday_2026"
+      ],
+      "schedule_notes": [
+        "Open Monday and Wednesday through Saturday 7 a.m. to 7 p.m., Sunday 1 p.m. to 6 p.m. Closed Tuesdays.",
+        "The 2026 holiday schedule says all convenience sites are closed on Christmas Eve, Christmas Day and New Year's Day (2027-01-01).",
+        "Electronics go in the electronics recycling trailer during daylight hours. Ask the attendant for help (2014 county flier).",
+        "The county web page lists 497 Water Plant Road. The 2019 brochure printed 467. Use 497.",
+        "The county page says Monday to Saturday 7 a.m. to 7 p.m. and also closed Tuesdays. The county's 2026 holiday table also says the regular closed day is during the week, so Tuesday is treated as closed."
+      ],
+      "closures": [
+        "2026-12-24",
+        "2026-12-25",
+        "2027-01-01"
+      ],
+      "closures_checked": true,
+      "eligibility_known": true,
+      "eligibility": [
+        "Gates County residents. Town of Gatesville residents may also use the county convenience sites."
+      ],
+      "prep": [
+        "Put recyclables loose into the recycling compactor. No plastic bags, Styrofoam or food-soiled items.",
+        "Put glass bottles in the separate glass container."
+      ]
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "facility",
+        "facility": "gates_site",
+        "why": "The county recycling flier says electronics and TVs are accepted at the Gates site, in the electronics trailer. The PCG Landfill in Belvidere (Mon-Fri) also takes them, per a 2014 county flier. State law bans TVs, computers, monitors and printers from landfills.",
+        "sources": [
+          "gates_recycling_pdf",
+          "gates_brochure_2019",
+          "gates_electronics_flier",
+          "nc_deq_electronics",
+          "nc_deq_bans"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "facility",
+        "facility": "gates_site",
+        "why": "The county recycling flier says electronics and TVs are accepted at the Gates site, in the electronics trailer. The PCG Landfill in Belvidere (Mon-Fri) also takes them, per a 2014 county flier. State law bans TVs, computers, monitors and printers from landfills.",
+        "sources": [
+          "gates_recycling_pdf",
+          "gates_brochure_2019",
+          "gates_electronics_flier",
+          "nc_deq_electronics",
+          "nc_deq_bans"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The county says no plastic bags in the recycling compactor. The county and state pages do not say where to take bags. Ask the county solid waste office at 252-297-3300. Call Gates County Solid Waste at 252-297-3300.",
+        "sources": [
+          "gates_recycling_pdf",
+          "gates_brochure_2019"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "The county pages do not list oil-based paint, and Gates County has no permanent hazardous waste site on the state list. Call the county at 252-297-3300 before you go. Call Gates County Solid Waste at 252-297-3300.",
+          "sources": [
+            "gates_solidwaste",
+            "nc_deq_hhw_perm"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "home",
+          "why": "No trip needed: the state says to let paint air dry and mix it with litter. Once it is dry and solid, it can go in your household trash. Do not pour liquid paint down a drain. Call 252-297-3300 if unsure.",
+          "sources": [
+            "nc_deq_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. The county pages do not list oil-based paint, and Gates County has no permanent hazardous waste site on the state list. Call the county at 252-297-3300 before you go. No trip needed: the state says to let paint air dry and mix it with litter. Once it is dry and solid, it can go in your household trash. Do not pour liquid paint down a drain. Call 252-297-3300 if unsure. Call Gates County Solid Waste at 252-297-3300.",
+          "sources": [
+            "gates_solidwaste",
+            "nc_deq_hhw_perm",
+            "nc_deq_hhw"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "The state says no battery should go in household trash or recycling. The county pages do not list alkaline batteries. Call the county at 252-297-3300 to ask where to take them. Call Gates County Solid Waste at 252-297-3300.",
+          "sources": [
+            "nc_deq_battery_home",
+            "gates_solidwaste"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "Lithium-ion batteries are banned from landfills in NC from December 1, 2026. Never put them in trash or recycling. A 2014 county flier lists rechargeable batteries at the Gates site and PCG Landfill, but it is old. Call 252-297-3300 to confirm first. Stores also take them (batterynetwork.org/locator). Call Gates County Solid Waste at 252-297-3300.",
+          "sources": [
+            "nc_deq_liion",
+            "nc_deq_bans",
+            "gates_electronics_flier"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "State law bans car batteries from landfills. Stores that sell them must take your old one back when you buy a new one. The county pages do not list them. Call 252-297-3300. Call Gates County Solid Waste at 252-297-3300.",
+          "sources": [
+            "nc_deq_leadacid",
+            "nc_deq_bans",
+            "gates_solidwaste"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. The state says no battery should go in household trash or recycling. The county pages do not list alkaline batteries. Call the county at 252-297-3300 to ask where to take them. Lithium-ion batteries are banned from landfills in NC from December 1, 2026. Never put them in trash or recycling. A 2014 county flier lists rechargeable batteries at the Gates site and PCG Landfill, but it is old. Call 252-297-3300 to confirm first. Stores also take them (batterynetwork.org/locator). State law bans car batteries from landfills. Stores that sell them must take your old one back when you buy a new one. The county pages do not list them. Call 252-297-3300. Call Gates County Solid Waste at 252-297-3300.",
+          "sources": [
+            "nc_deq_battery_home",
+            "gates_solidwaste",
+            "nc_deq_liion",
+            "nc_deq_bans",
+            "gates_electronics_flier",
+            "nc_deq_leadacid"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "facility",
+        "facility": "gates_site",
+        "why": "The county says its convenience sites take motor oil, oil filters and antifreeze. State law bans used oil from landfills. Roduco, Hobbsville and Sunbury convenience sites take them too.",
+        "sources": [
+          "gates_solidwaste",
+          "gates_brochure_2019",
+          "nc_deq_bans"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "Gates County is not on the state's list of permanent household hazardous waste sites. The county pages list no chemical drop-off. Call 252-297-3300. Do not put chemicals in the trash or a drain. Call Gates County Solid Waste at 252-297-3300.",
+        "sources": [
+          "nc_deq_hhw_perm",
+          "gates_solidwaste"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The county recycling flier says no textiles in the recycling. The county pages do not list a clothing drop-off. Ask the county solid waste office at 252-297-3300. Call Gates County Solid Waste at 252-297-3300.",
+        "sources": [
+          "gates_recycling_pdf"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "facility",
+        "facility": "gates_site",
+        "why": "The county says yard waste is accepted at its convenience sites. State law bans yard trash from landfills. Roduco, Hobbsville and Sunbury convenience sites take it too.",
+        "sources": [
+          "gates_solidwaste",
+          "gates_brochure_2019",
+          "nc_deq_bans"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "gates_brochure_2019",
+          "gates_recycling_pdf"
+        ],
+        "why": "OneTrip couldn't confirm Reynoldson township's curbside pickup for paper and cardboard. Call Gates County Solid Waste at 252-297-3300."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "No Gates County or state page says what to do with empty spray cans. The county recycles steel and aluminum cans. Ask 252-297-3300 if empty aerosol cans are accepted. Call Gates County Solid Waste at 252-297-3300.",
+          "sources": [
+            "gates_brochure_2019"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "Spray paint with product left is household hazardous waste. Gates County has no listed hazardous waste site. Call 252-297-3300. Call Gates County Solid Waste at 252-297-3300.",
+          "sources": [
+            "nc_deq_hhw",
+            "nc_deq_hhw_perm"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "Aerosol cans with product left have no listed drop-off in Gates County pages. Use up the product or call 252-297-3300. Call Gates County Solid Waste at 252-297-3300.",
+          "sources": [
+            "nc_deq_hhw",
+            "nc_deq_hhw_perm"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. Spray paint with product left is household hazardous waste. Gates County has no listed hazardous waste site. Call 252-297-3300. Aerosol cans with product left have no listed drop-off in Gates County pages. Use up the product or call 252-297-3300. Call Gates County Solid Waste at 252-297-3300.",
+          "sources": [
+            "nc_deq_hhw",
+            "nc_deq_hhw_perm"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Reynoldson township's policy for bottles and cans, so it won't guess. Call Gates County Solid Waste at 252-297-3300.",
+        "sources": [
+          "nc_deq_localprograms"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Reynoldson township's policy for fluorescent tubes, so it won't guess. Call Gates County Solid Waste at 252-297-3300.",
+          "sources": [
+            "nc_deq_localprograms"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Reynoldson township's policy for CFLs, so it won't guess. Call Gates County Solid Waste at 252-297-3300.",
+          "sources": [
+            "nc_deq_localprograms"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Reynoldson township's policy for LED and older-style bulbs, so it won't guess. Call Gates County Solid Waste at 252-297-3300.",
+          "sources": [
+            "nc_deq_localprograms"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Gates County Solid Waste at 252-297-3300.",
+          "sources": [
+            "nc_deq_localprograms"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Reynoldson township's policy for car tires, so it won't guess. Call Gates County Solid Waste at 252-297-3300.",
+        "sources": [
+          "nc_deq_localprograms"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Reynoldson township's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Gates County Solid Waste at 252-297-3300.",
+          "sources": [
+            "nc_deq_localprograms"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Reynoldson township's policy for large appliances, so it won't guess. Call Gates County Solid Waste at 252-297-3300.",
+          "sources": [
+            "nc_deq_localprograms"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Reynoldson township's policy for scrap metal, so it won't guess. Call Gates County Solid Waste at 252-297-3300.",
+          "sources": [
+            "nc_deq_localprograms"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Gates County Solid Waste at 252-297-3300.",
+          "sources": [
+            "nc_deq_localprograms"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Reynoldson township's policy for propane tanks, so it won't guess. Call Gates County Solid Waste at 252-297-3300.",
+          "sources": [
+            "nc_deq_localprograms"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Reynoldson township sends these, so it won't guess. Never put one in the trash or recycling. Call Gates County Solid Waste at 252-297-3300.",
+          "sources": [
+            "gates_solidwaste"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Gates County Solid Waste at 252-297-3300.",
+          "sources": [
+            "nc_deq_localprograms"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "gates_solidwaste"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

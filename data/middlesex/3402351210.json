@@ -1,0 +1,413 @@
+{
+  "region": "New Brunswick City, Middlesex County, NJ",
+  "town": {
+    "name": "New Brunswick City",
+    "county": "Middlesex County",
+    "geoid": "3402351210"
+  },
+  "fallback_contact": "Check https://www.middlesexcountynj.gov/recycle, call Middlesex County Division of Solid Waste Management at 732-745-4170, or ask New Brunswick City at 732-745-5105, or use the free Recycle Coach app.",
+  "sources": {
+    "middlesex_recycle_page": {
+      "title": "Middlesex County: Reduce, Reuse, Recycle",
+      "url": "https://www.middlesexcountynj.gov/recycle",
+      "last_checked": "2026-12-15"
+    },
+    "middlesex_hhw_2026_pdf": {
+      "title": "Middlesex County: Household Hazardous Waste Drop-off Days, 2026 schedule (PDF)",
+      "url": "https://www.middlesexcountynj.gov/home/showpublisheddocument/9531/639071131240300000",
+      "last_checked": "2026-12-15"
+    },
+    "mcua_sw_about": {
+      "title": "MCUA Solid Waste Division: About the Division",
+      "url": "https://www.mcua.com/solid-waste-division/about-the-division",
+      "last_checked": "2026-12-15"
+    },
+    "mcua_sw_fact_sheet": {
+      "title": "MCUA Solid Waste Fact Sheet",
+      "url": "https://www.mcua.com/solid-waste-division/solid-waste-fact-sheet",
+      "last_checked": "2026-12-15"
+    },
+    "mcua_sw_hours_pdf": {
+      "title": "MCUA Solid Waste Division Operating Hours (PDF)",
+      "url": "https://www.mcua.com/solid-waste-division/applications-forms/15-solid-waste-division-operating-hours/file",
+      "last_checked": "2026-12-15"
+    },
+    "mcua_sw_policies_pdf": {
+      "title": "MCUA Solid Waste Division Policies and Procedures for the Middlesex County Landfill (PDF, with 2026 rate schedule)",
+      "url": "https://www.mcua.com/solid-waste-division/applications-forms/12-solid-waste-division-policies-and-procedures/file",
+      "last_checked": "2026-12-15"
+    },
+    "new_brunswick_city_town": {
+      "title": "New Brunswick City: recycling and public works",
+      "url": "https://www.cityofnewbrunswick.org/residents/departments/engineering_and_public_works/trash_and_recycling_info_.php",
+      "last_checked": "2026-12-15"
+    },
+    "new_brunswick_city_source_2": {
+      "title": "City of New Brunswick 2026 Residential Collection Schedule for Trash, Recycling, Leaves & Brush",
+      "url": "https://www.cityofnewbrunswick.org/New%20Brunswick%202026%20Recycling_Trash%20(002).pdf",
+      "last_checked": "2026-12-15"
+    },
+    "new_brunswick_city_items_1": {
+      "title": "New Brunswick City: Recycling by item",
+      "url": "https://www.cityofnewbrunswick.org/residents/departments/engineering_and_public_works/recycling_-_by_item.php",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "County website blocked",
+      "detail": "middlesexcountynj.gov refused every request on 2026-12-15 (HTTP 403 Access Denied), with curl and WebFetch. Nothing on the county site could be re-checked today.",
+      "source": "middlesex_recycle_page"
+    },
+    {
+      "topic": "No 2027 drop-off dates",
+      "detail": "All 2026 hazardous waste drop-off days have passed (last was Sun, Nov 15, 2026). No 2027 dates were found.",
+      "source": "middlesex_hhw_2026_pdf"
+    },
+    {
+      "topic": "Hazardous waste only at events",
+      "detail": "No year-round county hazardous waste facility was found. The county uses one-day drop-off events.",
+      "source": "middlesex_hhw_2026_pdf"
+    },
+    {
+      "topic": "County landfill is for haulers, not a resident drop-off",
+      "detail": "The MCUA runs the Middlesex County Landfill on Edgeboro Road, East Brunswick (scales Mon-Fri 7 AM-3 PM, Sat 7 AM-noon). Its pages describe tipping fees for authorized vehicles and approved haulers. They do not describe a resident drop-off. Hazardous waste is not allowed there.",
+      "source": "mcua_sw_policies_pdf"
+    },
+    {
+      "topic": "Paint drop-off program not checked",
+      "detail": "A county page titled 'Middlesex County Residential Paint Drop-off Program' exists (seen in search results) but was blocked. Its sites and hours are unknown.",
+      "source": "middlesex_recycle_page"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "The 2021 'Recycling Drop Off Center' PDF still linked from the city page names Colgate Paper Stock at 12 Industrial Drive; the 2026 schedule says to drop off at Republic at the same address. The 2026 name is used. Both give Saturdays 7:30-11:30 a.m.",
+      "source": "new_brunswick_city_town"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "The 2026 schedule lists fluorescent tube bulbs among items to put 'in household trash or taken to alternate recycling facilities'. That does not clearly say where to take them, so fluorescent is 'ask' rather than trash.",
+      "source": "new_brunswick_city_town"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "Batteries: the city only links an outside battery locator (Call2Recycle), so batteries are not marked at any city site.",
+      "source": "new_brunswick_city_town"
+    }
+  ],
+  "facilities": {},
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip could not open the county's pages to check electronics drop-off. Ask your town or call the county at 732-745-4170. Ask New Brunswick City at 732-745-5105. Laptops and desktops go to the DPW at 400 Jersey Avenue on the 2nd Saturday of each month, 8 a.m. to noon (city residents).",
+        "sources": [
+          "middlesex_recycle_page",
+          "new_brunswick_city_town"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip could not open the county's pages to check electronics drop-off. Ask your town or call the county at 732-745-4170. Ask New Brunswick City at 732-745-5105.",
+        "sources": [
+          "middlesex_recycle_page"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip could not open the county's pages to check plastic bags. Check your town's recycling guide. Ask New Brunswick City at 732-745-5105.",
+        "sources": [
+          "middlesex_recycle_page"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "The county's drop-off days take oil-based paint, but all 2026 dates have passed and no 2027 dates were found. Call 732-745-4170. Ask New Brunswick City at 732-745-5105.",
+          "sources": [
+            "middlesex_hhw_2026_pdf"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "The county's drop-off days took latex paint in 2026, but no 2027 dates were found. Call 732-745-4170. Ask New Brunswick City at 732-745-5105.",
+          "sources": [
+            "middlesex_hhw_2026_pdf"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. The county's drop-off days take oil-based paint, but all 2026 dates have passed and no 2027 dates were found. Call 732-745-4170. The county's drop-off days took latex paint in 2026, but no 2027 dates were found. Call 732-745-4170. Ask New Brunswick City at 732-745-5105.",
+          "sources": [
+            "middlesex_hhw_2026_pdf"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "home",
+          "why": "No trip needed: middlesex County says alkaline batteries can go in the regular trash.",
+          "sources": [
+            "middlesex_recycle_page"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "The county's drop-off days take rechargeable batteries, but no 2027 dates were found. Call 732-745-4170. Ask New Brunswick City at 732-745-5105.",
+          "sources": [
+            "middlesex_hhw_2026_pdf"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "The county's drop-off days take car batteries, but no 2027 dates were found. Call 732-745-4170. Ask New Brunswick City at 732-745-5105.",
+          "sources": [
+            "middlesex_hhw_2026_pdf"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. No trip needed: middlesex County says alkaline batteries can go in the regular trash. The county's drop-off days take rechargeable batteries, but no 2027 dates were found. Call 732-745-4170. The county's drop-off days take car batteries, but no 2027 dates were found. Call 732-745-4170. Ask New Brunswick City at 732-745-5105.",
+          "sources": [
+            "middlesex_recycle_page",
+            "middlesex_hhw_2026_pdf"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "The county's drop-off days take motor oil, but no 2027 dates were found. Call 732-745-4170. Ask New Brunswick City at 732-745-5105.",
+        "sources": [
+          "middlesex_hhw_2026_pdf"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "The county's drop-off days take household chemicals, but no 2027 dates were found. Call 732-745-4170. Ask New Brunswick City at 732-745-5105.",
+        "sources": [
+          "middlesex_hhw_2026_pdf"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip could not open the county's pages to check clothing and textiles. Check your town's recycling guide. Ask New Brunswick City at 732-745-5105.",
+        "sources": [
+          "middlesex_recycle_page"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "Yard waste is handled by each town. Check your town's schedule. Ask New Brunswick City at 732-745-5105. Brush is picked up by appointment only (call 732-745-5059): bundles tied with string, no longer than 4 feet, no heavier than 50 pounds, six items per collection. Bagged leaves in paper bags on select Wednesdays in April by leaf zone; loose leaves raked to the curb by leaf zone in the fall.",
+        "sources": [
+          "middlesex_recycle_page",
+          "new_brunswick_city_town"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "home",
+        "sources": [
+          "new_brunswick_city_town"
+        ],
+        "why": "No trip needed: New Brunswick City collects paper and cardboard at the curb. Flatten boxes, keep paper clean and dry, and never bag recyclables. Check the town's schedule for your day."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The county's drop-off days do not take empty containers. OneTrip could not check what the county says to do with empty aerosol cans. Ask New Brunswick City at 732-745-5105.",
+          "sources": [
+            "middlesex_hhw_2026_pdf"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "OneTrip could not open the county's pages to check whether the drop-off days take full spray paint cans. Call 732-745-4170. Ask New Brunswick City at 732-745-5105.",
+          "sources": [
+            "middlesex_recycle_page"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "OneTrip could not open the county's pages to check whether the drop-off days take full aerosol cans. Call 732-745-4170. Ask New Brunswick City at 732-745-5105.",
+          "sources": [
+            "middlesex_recycle_page"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. OneTrip could not open the county's pages to check whether the drop-off days take full spray paint cans. Call 732-745-4170. OneTrip could not open the county's pages to check whether the drop-off days take full aerosol cans. Call 732-745-4170. Ask New Brunswick City at 732-745-5105.",
+          "sources": [
+            "middlesex_recycle_page"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "home",
+        "why": "No trip needed: New Brunswick City collects bottles and cans at the curb. Glass bottles and jars and aluminum, steel and tin cans go loose in your single-stream recycling bin, every other week. Not in bags. They are also taken Saturdays 7:30-11:30 a.m. at 12 Industrial Drive.",
+        "sources": [
+          "new_brunswick_city_source_2"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find New Brunswick City's policy for fluorescent tubes, so it won't guess. Ask New Brunswick City at 732-745-5105.",
+          "sources": [
+            "new_brunswick_city_town"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find New Brunswick City's policy for CFLs, so it won't guess. Ask New Brunswick City at 732-745-5105.",
+          "sources": [
+            "new_brunswick_city_town"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "home",
+          "why": "No trip needed: New Brunswick City says LED and older-style bulbs go in your household trash. Light bulbs are not recycled at the curb. The city says to put them in household trash or take them to other recycling facilities.",
+          "sources": [
+            "new_brunswick_city_source_2"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Ask New Brunswick City at 732-745-5105.",
+          "sources": [
+            "new_brunswick_city_town",
+            "new_brunswick_city_source_2"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "Middlesex County residents can bring tires to the County Tire Recycling Centers in East Brunswick, Metuchen, Plainsboro and Woodbridge. Call 732-745-4170. Ask New Brunswick City at 732-745-5105.",
+        "sources": [
+          "new_brunswick_city_items_1"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "home",
+          "why": "No trip needed: New Brunswick City picks up fridges, freezers and other cooling appliances at the curb if you arrange it first. Refrigerators, freezers, air conditioners and dehumidifiers are collected by special appointment only. The city removes the CFCs. Call 732-745-5059 or schedule online.",
+          "sources": [
+            "new_brunswick_city_source_2"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "home",
+          "why": "No trip needed: New Brunswick City picks up large appliances at the curb if you arrange it first. Washers, dryers, stoves, ovens and dishwashers are collected at the curb by special appointment only. Call 732-745-5059 or schedule online.",
+          "sources": [
+            "new_brunswick_city_source_2"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "home",
+          "why": "No trip needed: New Brunswick City picks up scrap metal at the curb if you arrange it first. Scrap metal (grills, bicycles, metal cabinets, bed frames) is collected at the curb by appointment only. Call 732-745-5059 or schedule online. No car parts.",
+          "sources": [
+            "new_brunswick_city_source_2"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Ask New Brunswick City at 732-745-5105.",
+          "sources": [
+            "new_brunswick_city_source_2"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find New Brunswick City's policy for propane tanks, so it won't guess. Ask New Brunswick City at 732-745-5105.",
+          "sources": [
+            "new_brunswick_city_town"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where New Brunswick City sends these, so it won't guess. Never put one in the trash or recycling. Ask New Brunswick City at 732-745-5105.",
+          "sources": [
+            "middlesex_recycle_page"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Ask New Brunswick City at 732-745-5105.",
+          "sources": [
+            "new_brunswick_city_town"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "middlesex_recycle_page"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

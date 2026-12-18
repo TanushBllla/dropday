@@ -1,0 +1,394 @@
+{
+  "region": "District 2 area, Powhatan County, VA",
+  "town": {
+    "name": "District 2 area",
+    "county": "Powhatan County, VA",
+    "geoid": "5114591415",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.powhatanva.gov/305/Convenience-Center, call Powhatan County Convenience Center at 804-598-5673.",
+  "sources": {
+    "va_powhatan_cc": {
+      "title": "Powhatan County Convenience Center",
+      "url": "https://www.powhatanva.gov/305/Convenience-Center",
+      "last_checked": "2026-12-15"
+    },
+    "va_powhatan_recycling": {
+      "title": "Powhatan County Recycling (acceptable items)",
+      "url": "https://www.powhatanva.gov/306/Recycling",
+      "last_checked": "2026-12-15"
+    },
+    "va_powhatan_fees": {
+      "title": "Powhatan County Convenience Center Fee Schedule",
+      "url": "https://www.powhatanva.gov/307/Fee-Schedule",
+      "last_checked": "2026-12-15"
+    },
+    "va_cvwma_powhatan": {
+      "title": "CVWMA: Powhatan County",
+      "url": "https://cvwma.com/cvwma-locations/powhatan-county/",
+      "last_checked": "2026-12-15"
+    },
+    "va_cvwma_electronics": {
+      "title": "CVWMA Electronics Recycling",
+      "url": "https://cvwma.com/programs/electronics-recycling/",
+      "last_checked": "2026-12-15"
+    },
+    "va_cvwma_hhw": {
+      "title": "CVWMA Household Hazardous Waste",
+      "url": "https://cvwma.com/programs/household-hazardous-waste/",
+      "last_checked": "2026-12-15"
+    },
+    "district_2_area_items_1": {
+      "title": "District 2 area: Recycling wizard",
+      "url": "https://cvwma.com/recycling-wizard/",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "Old page",
+      "detail": "The county recycling page gives FY15-FY16 figures and no dated accepted-items list for paint, oil, batteries or electronics. Call before bringing them.",
+      "source": "va_powhatan_recycling"
+    },
+    {
+      "topic": "No event dates",
+      "detail": "No 2027 household hazardous waste or electronics events specific to Powhatan are posted. CVWMA lists none for this county. Electronics: monthly Securis event in Henrico, first Saturday, fees apply.",
+      "source": "va_cvwma_powhatan"
+    },
+    {
+      "topic": "Virginia state pages blocked",
+      "detail": "VA DEQ pages returned 403, so state-law details (e-waste, mercury, batteries) were not checked.",
+      "source": "va_powhatan_cc"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Powhatan County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "va_powhatan_cc"
+    }
+  ],
+  "facilities": {},
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "CVWMA says electronics go to reputable vendors or special events, such as the monthly Securis event in Henrico (fees apply, proof of residency may be needed). The county recycling page lists 'Propane & Electronics' as accepted but gives no details. Call 804-598-5673 before you go. Call Powhatan County Convenience Center at 804-598-5673.",
+        "sources": [
+          "va_cvwma_electronics",
+          "va_powhatan_recycling",
+          "va_cvwma_powhatan"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "CVWMA says electronics go to reputable vendors or special events, such as the monthly Securis event in Henrico (fees apply, proof of residency may be needed). The county recycling page lists 'Propane & Electronics' as accepted but gives no details. Call 804-598-5673 before you go. Call Powhatan County Convenience Center at 804-598-5673.",
+        "sources": [
+          "va_cvwma_electronics",
+          "va_powhatan_recycling",
+          "va_cvwma_powhatan"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "Powhatan's drop-off does not accept plastic bags or bagged recyclables. The county page does not say where to take bags. Call 804-598-5673. Call Powhatan County Convenience Center at 804-598-5673.",
+        "sources": [
+          "va_powhatan_recycling",
+          "va_cvwma_powhatan"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "The county page lists 'Chemicals' as acceptable and reports paint collected, but does not say which paints. CVWMA says oil-based paints are household hazardous waste. Call 804-598-5673 first. Call Powhatan County Convenience Center at 804-598-5673.",
+          "sources": [
+            "va_powhatan_recycling",
+            "va_cvwma_hhw"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "The county pages do not say how to handle latex paint. Call 804-598-5673 before you go. Call Powhatan County Convenience Center at 804-598-5673.",
+          "sources": [
+            "va_powhatan_recycling"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. The county page lists 'Chemicals' as acceptable and reports paint collected, but does not say which paints. CVWMA says oil-based paints are household hazardous waste. Call 804-598-5673 first. The county pages do not say how to handle latex paint. Call 804-598-5673 before you go. Call Powhatan County Convenience Center at 804-598-5673.",
+          "sources": [
+            "va_powhatan_recycling",
+            "va_cvwma_hhw"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "The pages we read do not address alkaline batteries. CVWMA says never put batteries in curbside or drop-off recycling bins. Call Powhatan County Convenience Center at 804-598-5673.",
+          "sources": [
+            "va_cvwma_powhatan",
+            "va_cvwma_electronics"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "CVWMA says never put batteries in recycling bins. The county page does not list a battery drop-off. Call 804-598-5673. Call Powhatan County Convenience Center at 804-598-5673.",
+          "sources": [
+            "va_cvwma_powhatan",
+            "va_cvwma_electronics"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "The pages we read do not list car batteries. Call 804-598-5673. Call Powhatan County Convenience Center at 804-598-5673.",
+          "sources": [
+            "va_powhatan_cc"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. The pages we read do not address alkaline batteries. CVWMA says never put batteries in curbside or drop-off recycling bins. CVWMA says never put batteries in recycling bins. The county page does not list a battery drop-off. Call 804-598-5673. The pages we read do not list car batteries. Call 804-598-5673. Call Powhatan County Convenience Center at 804-598-5673.",
+          "sources": [
+            "va_cvwma_powhatan",
+            "va_cvwma_electronics",
+            "va_powhatan_cc"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "The county reports collecting used oil, antifreeze and oil filters, but its current page gives no accepted-items detail for residents. Call 804-598-5673. Call Powhatan County Convenience Center at 804-598-5673.",
+        "sources": [
+          "va_powhatan_recycling"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "The county page lists 'Chemicals' as acceptable but gives no detail. CVWMA says to check its events calendar for household hazardous waste events. Call 804-598-5673. Call Powhatan County Convenience Center at 804-598-5673.",
+        "sources": [
+          "va_powhatan_recycling",
+          "va_cvwma_hhw"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The county page says Goodwill has a donation trailer at the Convenience Center, but it does not say when it is staffed or what it takes. Check Goodwill's list or call 804-598-5673. Call Powhatan County Convenience Center at 804-598-5673.",
+        "sources": [
+          "va_powhatan_recycling"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "The county pages we read do not say how to dispose of yard waste. Call 804-598-5673. Call Powhatan County Convenience Center at 804-598-5673.",
+        "sources": [
+          "va_powhatan_cc"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "va_cvwma_powhatan",
+          "va_powhatan_recycling"
+        ],
+        "why": "OneTrip couldn't confirm District 2 area's curbside pickup for paper and cardboard. Call Powhatan County Convenience Center at 804-598-5673."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The county pages do not mention aerosol cans. Call 804-598-5673. Call Powhatan County Convenience Center at 804-598-5673.",
+          "sources": [
+            "va_powhatan_cc"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "The county pages do not mention spray paint cans. Treat as household hazardous waste and call 804-598-5673. Call Powhatan County Convenience Center at 804-598-5673.",
+          "sources": [
+            "va_cvwma_hhw"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "The county pages do not mention aerosol cans. Call 804-598-5673. Call Powhatan County Convenience Center at 804-598-5673.",
+          "sources": [
+            "va_powhatan_cc"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. The county pages do not mention spray paint cans. Treat as household hazardous waste and call 804-598-5673. The county pages do not mention aerosol cans. Call 804-598-5673. Call Powhatan County Convenience Center at 804-598-5673.",
+          "sources": [
+            "va_cvwma_hhw",
+            "va_powhatan_cc"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find District 2 area's policy for bottles and cans, so it won't guess. Call Powhatan County Convenience Center at 804-598-5673.",
+        "sources": [
+          "district_2_area_items_1"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 2 area's policy for fluorescent tubes, so it won't guess. Call Powhatan County Convenience Center at 804-598-5673.",
+          "sources": [
+            "district_2_area_items_1"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 2 area's policy for CFLs, so it won't guess. Call Powhatan County Convenience Center at 804-598-5673.",
+          "sources": [
+            "district_2_area_items_1"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 2 area's policy for LED and older-style bulbs, so it won't guess. Call Powhatan County Convenience Center at 804-598-5673.",
+          "sources": [
+            "district_2_area_items_1"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Powhatan County Convenience Center at 804-598-5673.",
+          "sources": [
+            "district_2_area_items_1"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find District 2 area's policy for car tires, so it won't guess. Call Powhatan County Convenience Center at 804-598-5673.",
+        "sources": [
+          "district_2_area_items_1"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 2 area's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Powhatan County Convenience Center at 804-598-5673.",
+          "sources": [
+            "district_2_area_items_1"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 2 area's policy for large appliances, so it won't guess. Call Powhatan County Convenience Center at 804-598-5673.",
+          "sources": [
+            "district_2_area_items_1"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 2 area's policy for scrap metal, so it won't guess. Call Powhatan County Convenience Center at 804-598-5673.",
+          "sources": [
+            "district_2_area_items_1"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Powhatan County Convenience Center at 804-598-5673.",
+          "sources": [
+            "district_2_area_items_1"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 2 area's policy for propane tanks, so it won't guess. Call Powhatan County Convenience Center at 804-598-5673.",
+          "sources": [
+            "district_2_area_items_1"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where District 2 area sends these, so it won't guess. Never put one in the trash or recycling. Call Powhatan County Convenience Center at 804-598-5673.",
+          "sources": [
+            "va_powhatan_cc"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Powhatan County Convenience Center at 804-598-5673.",
+          "sources": [
+            "district_2_area_items_1"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "va_powhatan_cc"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

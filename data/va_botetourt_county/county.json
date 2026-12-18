@@ -1,0 +1,291 @@
+{
+ "_about": "Botetourt County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Botetourt County",
+ "state": "VA",
+ "sources": {
+  "va_bt_solidwaste": {
+   "title": "Solid Waste | Botetourt County, VA",
+   "url": "https://www.botetourtva.gov/362/Solid-Waste",
+   "date": "undated web page (viewed 2026-12-16; lists 2026 calendars)"
+  },
+  "va_bt_recycling": {
+   "title": "Recycling | Botetourt County, VA",
+   "url": "https://www.botetourtva.gov/346/Recycling",
+   "date": "undated web page (viewed 2026-12-16; notes a July 2026 closure)"
+  },
+  "va_bt_hhw_day": {
+   "title": "Household Hazardous Waste Day (County news flash)",
+   "url": "https://www.botetourtva.gov/CivicAlerts.aspx?AID=1257",
+   "date": "2026-12-01"
+  },
+  "va_deq_recycling_guidance": {
+   "title": "Recycling & Disposal Guidance (Virginia DEQ)",
+   "url": "https://www.deq.virginia.gov/land-waste/waste-management/recycling/statewide-recycling-programs/recycling-guidance-by-material",
+   "date": "undated web page (blocked: site returned 403 on 2026-12-16, not read)"
+  }
+ },
+ "facilities": {
+  "va_bt_convenience_center": {
+   "name": "Botetourt County Landfill and Convenience Center",
+   "address": "259 Landfill Road, Troutville, VA 24175",
+   "where": "County landfill site on Landfill Road in Troutville.",
+   "phone": "540-928-2500",
+   "sources": [
+    "va_bt_solidwaste",
+    "va_bt_recycling"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "08:00",
+      "12:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:00",
+      "12:00"
+     ]
+    ]
+   },
+   "event_dates": {},
+   "schedule_notes": [
+    "Mon, Tue, Thu, Fri 8am-5pm; Wed and Sat 8am-noon.",
+    "Closed New Year's Day, Memorial Day, July 4, Labor Day, Thanksgiving and Christmas Day. Days before and after holidays may have different hours."
+   ],
+   "closures": [
+    "2026-12-25",
+    "2027-01-01",
+    "2027-05-31",
+    "2027-09-06",
+    "2027-11-25",
+    "2027-12-25"
+   ],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Household hazardous items (used motor oil, antifreeze, fluorescent bulbs, propane tanks, car and household batteries) are accepted from Botetourt County residents. No containers over 5 gallons.",
+    "Household electronics are taken during regular business hours."
+   ],
+   "prep": [
+    "Remove personal data from computers.",
+    "County lists trash fees (for example $5 per passenger carload under 80 lb). Call 540-928-2500 to confirm fees."
+   ]
+  },
+  "va_gfl_cloverdale": {
+   "name": "GFL Environmental Cloverdale Citizen Convenience Center",
+   "address": "2045 Lee Highway, Daleville, VA 24083",
+   "where": "Lee Highway (US 11) in Cloverdale.",
+   "phone": "540-992-6000",
+   "sources": [
+    "va_bt_solidwaste",
+    "va_bt_recycling"
+   ],
+   "regular_hours": {},
+   "event_dates": {},
+   "schedule_notes": [
+    "Hours are not confirmed. The only hours posted (Mon-Fri 7am-4pm) come from a June 2022 county opening notice, and GFL's own convenience-site page does not list this site. Call 540-992-6000 before you go."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "County page says open to the public; a GFL attendant directs you. GFL takes major credit cards and checks, no cash (2022 notice). Trash has fees; recycling was free in 2022."
+   ],
+   "prep": [
+    "County recycling page says the single-stream compactor takes cardboard, plastic, paper and glass. It also takes metal, yard waste and tires."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "facility",
+   "facility": "va_bt_convenience_center",
+   "why": "The county convenience center takes computers, monitors, printers, scanners, cell phones and similar items during regular business hours. Laptops count as computers. TVs are not on the list, so call 540-928-2500 first about a TV. Remove personal data.",
+   "sources": [
+    "va_bt_recycling"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county says plastic bags do NOT go in curbside recycling. It does not say where to drop them off. Call 540-928-2500.",
+   "sources": [
+    "va_bt_recycling"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages do not list textiles. Call Solid Waste at 540-928-2500.",
+   "sources": [
+    "va_bt_recycling"
+   ]
+  },
+  "yard_waste": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county lists yard waste as accepted at the GFL Cloverdale center, but the only posted hours are from a 2022 notice. Call GFL at 540-992-6000 for hours and fees.",
+   "sources": [
+    "va_bt_recycling",
+    "va_bt_solidwaste"
+   ]
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "Oil-based paint was accepted at the county's Household Hazardous Waste Day on Dec 12, 2026. No 2027 date is posted. Call 540-928-2500.",
+   "sources": [
+    "va_bt_hhw_day"
+   ]
+  },
+  "paint_latex": {
+   "route": "verify",
+   "facility": null,
+   "why": "Latex paint was accepted at the Dec 12, 2026 Household Hazardous Waste Day. No 2027 date is posted, and the county does not say if dried latex paint can go in the trash. Call 540-928-2500.",
+   "sources": [
+    "va_bt_hhw_day"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "facility",
+   "facility": "va_bt_convenience_center",
+   "why": "The convenience center takes household batteries during regular hours, for Botetourt residents.",
+   "sources": [
+    "va_bt_recycling"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "facility",
+   "facility": "va_bt_convenience_center",
+   "why": "The county convenience center takes household batteries and sealed dry or wet cell batteries during regular hours. The page does not name lithium or button batteries, so call 540-928-2500 to confirm them.",
+   "sources": [
+    "va_bt_recycling"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "facility",
+   "facility": "va_bt_convenience_center",
+   "why": "The convenience center takes car batteries from Botetourt residents during regular hours.",
+   "sources": [
+    "va_bt_recycling"
+   ]
+  },
+  "motor_oil": {
+   "route": "facility",
+   "facility": "va_bt_convenience_center",
+   "why": "The convenience center takes used motor oil and antifreeze from Botetourt residents during regular hours. Containers must be 5 gallons or smaller.",
+   "sources": [
+    "va_bt_recycling"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county only collects these at its Household Hazardous Waste Day, held Dec 12, 2026. No 2027 date is posted. Call 540-928-2500. Accepted last time: cleaners, pesticides, solvents, pool chemicals.",
+   "sources": [
+    "va_bt_hhw_day"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages do not say how to handle empty aerosol cans. Call 540-928-2500.",
+   "sources": [
+    "va_bt_recycling"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county only collects these at its Household Hazardous Waste Day, held Dec 12, 2026. No 2027 date is posted. Call 540-928-2500. Aerosol cans were accepted last time.",
+   "sources": [
+    "va_bt_hhw_day"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county only collects these at its Household Hazardous Waste Day, held Dec 12, 2026. No 2027 date is posted. Call 540-928-2500. Aerosol cans were accepted last time.",
+   "sources": [
+    "va_bt_hhw_day"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "home",
+   "facility": null,
+   "why": "Curbside recycling of paper and cardboard is offered if you ask your hauler (Kelley's, Kessler, WasteCo or GFL) to add you to the recycling route. The GFL Cloverdale center and several county school sites also take paper; call GFL at 540-992-6000 for center hours.",
+   "sources": [
+    "va_bt_recycling"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "No 2027 hazardous waste date",
+   "detail": "The county's last Household Hazardous Waste Day was Sat Dec 12, 2026 (12:30-4:30pm, 259 Landfill Rd, Botetourt residents only, no commercial). No 2027 date is posted. Not accepted there: electronics, gasoline/diesel, tires, sharps, containers over 5 gallons.",
+   "source": "va_bt_hhw_day"
+  },
+  {
+   "topic": "Virginia DEQ not read",
+   "detail": "Virginia DEQ pages returned 403 to our tools, so state law (e-waste, mercury, paint, bag rules) is not confirmed. Items depending on it are routed to verify.",
+   "source": "va_deq_recycling_guidance"
+  },
+  {
+   "topic": "Trash is private",
+   "detail": "Trash pickup is by private haulers (GFL, Kelley's, Kessler, WasteCo, C&S in Buchanan). Recycling pickup must be requested from your hauler.",
+   "source": "va_bt_solidwaste"
+  },
+  {
+   "topic": "School recycling sites",
+   "detail": "Cloverdale Elementary drop-off closed July 2026. Other school sites (e.g. Breckinridge, Buchanan, Colonial, Eagle Rock, Greenfield, Troutville Elementary, Lord Botetourt) take paper, plastic, aluminum and tin; no hours were listed.",
+   "source": "va_bt_recycling"
+  },
+  {
+   "topic": "Holiday hours",
+   "detail": "Closed New Year's Day, Memorial Day, July 4, Labor Day, Thanksgiving and Christmas Day. Hours may differ the days around holidays. The county lists holiday names, not dates.",
+   "source": "va_bt_solidwaste"
+  },
+  {
+   "topic": "GFL Cloverdale hours unconfirmed",
+   "detail": "The GFL center's hours come only from a June 2022 opening notice, so they are not shown. Call 540-992-6000.",
+   "source": "va_bt_solidwaste"
+  }
+ ],
+ "contact": {
+  "name": "Botetourt County Solid Waste",
+  "phone": "540-928-2500",
+  "url": "https://www.botetourtva.gov/362/Solid-Waste"
+ },
+ "directory": {
+  "title": "Recycling in Botetourt (county)",
+  "url": "https://www.botetourtva.gov/346/Recycling",
+  "agency": "Botetourt County"
+ },
+ "unverified": "Virginia DEQ pages blocked (403), so state-law items were not confirmed. TVs are not listed for electronics. Lithium and button batteries are not named. Convenience center fees not confirmed. GFL Cloverdale hours only from a 2022 notice, so left empty. No 2027 hazardous waste date. Closure dates computed from named holidays, not listed by the county.",
+ "layer_only": true
+}

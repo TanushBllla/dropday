@@ -1,0 +1,283 @@
+{
+ "_about": "Scott County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Scott County",
+ "state": "VA",
+ "sources": {
+  "va_sc_swc": {
+   "title": "Solid Waste Convenience Centers - Scott County, VA",
+   "url": "https://www.scottcountyva.gov/326/Solid-Waste-Convenience-Centers",
+   "date": "undated web page"
+  },
+  "va_sc_ts": {
+   "title": "Transfer Station - Scott County, VA",
+   "url": "https://www.scottcountyva.gov/325/Transfer-Station",
+   "date": "undated web page"
+  },
+  "va_sc_hhw": {
+   "title": "Household Hazardous Waste Collection Day - Scott County, VA",
+   "url": "https://www.scottcountyva.gov/327/Household-Hazardous-Waste-Collection-Day",
+   "date": "undated web page"
+  },
+  "va_sc_schedule": {
+   "title": "Solid Waste Collection Sites schedule (PDF)",
+   "url": "https://www.scottcountyva.gov/DocumentCenter/View/113/Schedule-PDF",
+   "date": "undated PDF"
+  },
+  "va_sc_rules": {
+   "title": "Laws and Rules for Solid Waste and Recycling Convenience Centers (PDF)",
+   "url": "https://www.scottcountyva.gov/DocumentCenter/View/112/Laws-and-Rules-PDF",
+   "date": "undated PDF"
+  },
+  "va_sc_litter": {
+   "title": "Litter Control - Scott County, VA",
+   "url": "https://www.scottcountyva.gov/330/Litter-Control",
+   "date": "undated web page"
+  }
+ },
+ "facilities": {
+  "va_sc_transfer_station": {
+   "name": "Scott County Transfer Station",
+   "address": "596 Landfill Ln, Gate City, VA 24251",
+   "where": "Landfill Lane, Gate City. The county web page lists 336 Landfill Ln; the county schedule PDF lists 596 Landfill Ln.",
+   "phone": "(276) 452-4825",
+   "sources": [
+    "va_sc_ts",
+    "va_sc_schedule"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "The county web page says Monday to Friday 8:00 AM to 4:00 PM. The county schedule PDF says Monday to Saturday 8 AM to 4 PM. Only Monday to Friday is listed here. Call to check Saturday.",
+    "Closed Sundays and New Year's Day, Memorial Day, July 4, Labor Day, Thanksgiving and Christmas Day. The gate closes at 5 PM the day before a closed holiday."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Open to the public. Residents pay no tipping fee for household waste, bulk waste (appliances, furniture, carpet) and yard waste. Other loads are charged $60 per ton. Tires cost $2 to $15 each."
+   ],
+   "prep": [
+    "No hazardous materials or free liquids such as paint, fuel, pesticides or chemicals."
+   ]
+  },
+  "va_sc_convenience_centers": {
+   "name": "Scott County convenience centers (15 sites)",
+   "address": "Sites in Gate City, Duffield, Dungannon, Nickelsville, Hiltons and Ft. Blackmore, VA. See the county list.",
+   "where": "Hilton's, Yuma, Antioch, East Carter's Valley, Fairview, Duffield, Manville, Dungannon, Daniel Boone, Clinchport, Moccasin Gap, Nickelsville, Hwy 58, Ft. Blackmore, Rye Cove.",
+   "phone": "(276) 386-6521",
+   "sources": [
+    "va_sc_swc",
+    "va_sc_schedule",
+    "va_sc_rules"
+   ],
+   "regular_hours": {},
+   "schedule_notes": [
+    "The county schedule PDF says Monday to Saturday 7 AM to 8 PM. The web page wording is unclear. Not used as trip hours for any item because the pages do not list which items each site takes.",
+    "A site closes when its bins are full until they are serviced. Closed Sundays and New Year's Day, Memorial Day, July 4, Labor Day, Thanksgiving and Christmas Day."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Household solid waste generated in Scott County only."
+   ],
+   "prep": [
+    "No hazardous materials or free liquids."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "verify",
+   "facility": null,
+   "why": "The Scott County pages do not say whether electronics are accepted. Call Scott County Public Works at (276) 386-6521. The state page was blocked, so Virginia law on electronics could not be checked.",
+   "sources": [
+    "va_sc_swc"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages do not say whether plastic bags are accepted for recycling. Ask the convenience center attendant or call (276) 386-6521.",
+   "sources": [
+    "va_sc_swc"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages do not list clothing or textiles. Call (276) 386-6521.",
+   "sources": [
+    "va_sc_swc"
+   ]
+  },
+  "yard_waste": {
+   "route": "facility",
+   "facility": "va_sc_transfer_station",
+   "why": "The Transfer Station page says it accepts brush and yard waste, and residents pay no fee for yard waste. Hours are Monday to Friday on the county web page.",
+   "sources": [
+    "va_sc_ts"
+   ]
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "Paint is not accepted at convenience centers or the Transfer Station. The county's September household hazardous waste event accepts oil-based paint. No 2027 date is posted yet. Call (276) 386-6521.",
+   "sources": [
+    "va_sc_hhw",
+    "va_sc_swc"
+   ]
+  },
+  "paint_latex": {
+   "route": "verify",
+   "facility": null,
+   "why": "Paint is not accepted at convenience centers or the Transfer Station. The county's September hazardous waste event accepts latex paint. No 2027 date is posted yet. Call (276) 386-6521.",
+   "sources": [
+    "va_sc_hhw",
+    "va_sc_swc"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages do not say about alkaline batteries. Call (276) 386-6521.",
+   "sources": [
+    "va_sc_swc"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages do not list rechargeable or lithium batteries. Call (276) 386-6521.",
+   "sources": [
+    "va_sc_swc"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages do not list car batteries. Call (276) 386-6521.",
+   "sources": [
+    "va_sc_swc"
+   ]
+  },
+  "motor_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages do not list motor oil. The hazardous waste event list includes antifreeze and brake fluid but not motor oil. Call (276) 386-6521.",
+   "sources": [
+    "va_sc_hhw"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county holds a one-day household hazardous waste event, usually on a Saturday in September at Gate City, 9 AM to 3 PM. No 2027 date is posted yet. Call (276) 386-6521 for the date. Chemicals, cleaners, pesticides and pool chemicals are on the accepted list. They are not accepted at convenience centers.",
+   "sources": [
+    "va_sc_hhw"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages do not say about empty aerosol cans. Call (276) 386-6521.",
+   "sources": [
+    "va_sc_swc"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county holds a one-day household hazardous waste event, usually on a Saturday in September at Gate City, 9 AM to 3 PM. No 2027 date is posted yet. Call (276) 386-6521 for the date. Aerosols and paint are on the accepted list.",
+   "sources": [
+    "va_sc_hhw"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county holds a one-day household hazardous waste event, usually on a Saturday in September at Gate City, 9 AM to 3 PM. No 2027 date is posted yet. Call (276) 386-6521 for the date. Aerosols are on the accepted list.",
+   "sources": [
+    "va_sc_hhw"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages say convenience centers have recycling bins, but they do not list which paper or cardboard is taken. Ask the attendant or call (276) 386-6521.",
+   "sources": [
+    "va_sc_swc",
+    "va_sc_schedule"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "State pages blocked",
+   "detail": "Virginia DEQ website returned 403 Forbidden, so state law on electronics, batteries, paint and bulbs was not checked.",
+   "source": "https://www.deq.virginia.gov"
+  },
+  {
+   "topic": "No 2027 hazardous waste date",
+   "detail": "The county says the event is usually a Saturday in September at Gate City, 9 AM to 3 PM. The date is set after a contractor is chosen. None is posted.",
+   "source": "va_sc_hhw"
+  },
+  {
+   "topic": "Hours differ",
+   "detail": "Transfer Station hours differ between the county web page (Mon-Fri) and schedule PDF (Mon-Sat). Convenience center web wording is unclear; PDF says Mon-Sat 7 AM-8 PM.",
+   "source": "va_sc_ts"
+  },
+  {
+   "topic": "Moccasin Gap site",
+   "detail": "The schedule PDF lists a Moccasin Gap center (174 Filter Plant Frd.) and a different Rye Cove address. The web page lists neither Moccasin Gap nor the PDF's Rye Cove address.",
+   "source": "va_sc_schedule"
+  },
+  {
+   "topic": "Rye Cove address",
+   "detail": "The county web page lists 3082 Mill Creek Rd; the schedule PDF lists 3238 Mill Creek Rd. Call (276) 940-3140 before going.",
+   "source": "va_sc_swc"
+  }
+ ],
+ "contact": {
+  "name": "Scott County Public Works Department",
+  "phone": "(276) 386-6521",
+  "url": "https://www.scottcountyva.gov/326/Solid-Waste-Convenience-Centers"
+ },
+ "directory": {
+  "title": "Solid Waste Convenience Centers - Scott County, VA",
+  "url": "https://www.scottcountyva.gov/326/Solid-Waste-Convenience-Centers",
+  "agency": "Scott County Public Works"
+ },
+ "unverified": "Virginia DEQ (deq.virginia.gov) returned 403, so no state-law or statewide program facts were verified. Convenience center item lists are not published. Transfer station Saturday hours conflict.",
+ "layer_only": true
+}

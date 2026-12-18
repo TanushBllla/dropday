@@ -1,0 +1,276 @@
+{
+ "_about": "Union County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Union County",
+ "state": "KY",
+ "sources": {
+  "ky_recycling_dir": {
+   "title": "Kentucky Recycling Facilities By County (EEC Recycling and Local Assistance), Union County pages",
+   "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Documents/RecyclingFacilities.pdf",
+   "date": "Friday, July 11, 2025 (as printed)"
+  },
+  "ky_swc_list": {
+   "title": "Solid Waste Coordinators (EEC), Union County entry",
+   "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/Documents/Solid%20Waste%20Coordinators.pdf",
+   "date": "Updated 12-11-26 (as printed)"
+  },
+  "ky_eec_recycling": {
+   "title": "Recycling, Composting, and Household Hazardous Waste Management (EEC)",
+   "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Pages/default.aspx",
+   "date": "undated web page (mentions a May 14, 2026 grant announcement)"
+  },
+  "ky_eec_escrap": {
+   "title": "Electronics Recycling (EEC)",
+   "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Pages/electronics-recycling.aspx",
+   "date": "undated web page"
+  },
+  "ky_used_oil": {
+   "title": "Fact sheet: Disposal of antifreeze and used oil (KY DEP)",
+   "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Documents/Disposal%20of%20antifreeze%20and%20used%20oil.pdf",
+   "date": "undated PDF"
+  },
+  "union_recycle": {
+   "title": "Union County recycle program page (listed by the state directory; site refused automated access, 403)",
+   "url": "https://www.unioncountyky.org/recycle-program",
+   "date": "not read"
+  }
+ },
+ "facilities": {
+  "union_road_dept": {
+   "name": "Union County Road Department recycling drop-off",
+   "address": "212 Airline Rd, Morganfield, KY 42437",
+   "where": "County road department yard; same address as the Union County solid waste coordinator office.",
+   "phone": "270-389-1646",
+   "sources": [
+    "ky_recycling_dir",
+    "ky_swc_list"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "07:00",
+      "15:30"
+     ]
+    ],
+    "Tue": [
+     [
+      "07:00",
+      "15:30"
+     ]
+    ],
+    "Wed": [
+     [
+      "07:00",
+      "15:30"
+     ]
+    ],
+    "Thu": [
+     [
+      "07:00",
+      "15:30"
+     ]
+    ],
+    "Fri": [
+     [
+      "07:00",
+      "15:30"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "State directory lists: 7:00 AM to 3:30 PM Monday through Friday, and 8:00 AM to 12:00 PM on the first Saturday of each month.",
+    "The first-Saturday hours are not weekly, so they are not in regular_hours. Next first Saturday would be 2027-01-02 by the directory's rule, but no dated event is posted.",
+    "Hours come from a July 2025 state listing. The county page could not be read."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "The state directory says this site serves the county (Serves: COUNTY)."
+   ],
+   "prep": [
+    "Directory notes accepts all metal appliances. No plastic appliances, no wire, no fencing.",
+    "Directory lists glass, aluminum, #1 and #2 plastic, cardboard, newspaper, magazines, office paper, steel cans, used oil, e-scrap, white goods, rubber."
+   ]
+  },
+  "sturgis_fire_dept": {
+   "name": "Sturgis Fire Department recycling drop-off",
+   "address": "110 6th St, Sturgis, KY",
+   "where": "Fire department in Sturgis.",
+   "phone": "270-389-1646",
+   "sources": [
+    "ky_recycling_dir"
+   ],
+   "regular_hours": {},
+   "schedule_notes": [
+    "The state directory lists no hours for this site. Call before going."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "The state directory says this site serves the county."
+   ],
+   "prep": [
+    "Directory lists glass, aluminum, #1 and #2 plastic, cans, cardboard, paper, used oil, e-scrap, rubber."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "facility",
+   "facility": "union_road_dept",
+   "why": "The state directory lists e-scrap at the Union County Road Department, 212 Airline Rd. The Sturgis Fire Department is also listed for e-scrap but has no posted hours. Call first to confirm they take TVs.",
+   "sources": [
+    "ky_recycling_dir"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "No official page we could read says where Union County takes this. Call the Union County solid waste coordinator at 270-389-1646.",
+   "sources": [
+    "ky_swc_list"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "No official page we could read says where Union County takes this. Call the Union County solid waste coordinator at 270-389-1646.",
+   "sources": [
+    "ky_swc_list"
+   ]
+  },
+  "yard_waste": {
+   "route": "verify",
+   "facility": null,
+   "why": "No official page we could read says where Union County takes this. Call the Union County solid waste coordinator at 270-389-1646.",
+   "sources": [
+    "ky_swc_list"
+   ]
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "The state pages we read do not say where to take oil-based paint. Call the Union County solid waste coordinator at 270-389-1646.",
+   "sources": [
+    "ky_swc_list"
+   ]
+  },
+  "paint_latex": {
+   "route": "verify",
+   "facility": null,
+   "why": "The state pages we read do not say whether latex paint can go in the trash or where to take it. Call 270-389-1646.",
+   "sources": [
+    "ky_swc_list"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "verify",
+   "facility": null,
+   "why": "No official page we could read says where Union County takes this. Call the Union County solid waste coordinator at 270-389-1646.",
+   "sources": [
+    "ky_swc_list"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "verify",
+   "facility": null,
+   "why": "No official page we could read says where Union County takes this. Call the Union County solid waste coordinator at 270-389-1646.",
+   "sources": [
+    "ky_swc_list"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "verify",
+   "facility": null,
+   "why": "The state directory lists car batteries only at Thorton's Auto Crushing, 1197 St Rt 109, Morganfield, a private business with no posted hours. Call them at 270-389-0206.",
+   "sources": [
+    "ky_recycling_dir"
+   ]
+  },
+  "motor_oil": {
+   "route": "facility",
+   "facility": "union_road_dept",
+   "why": "The state directory lists used oil at the Union County Road Department, 212 Airline Rd. Sturgis Fire Department and Thorton's Auto Crushing are also listed. Kentucky says it is illegal to dump used oil.",
+   "sources": [
+    "ky_recycling_dir",
+    "ky_used_oil"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "The state says it gives grants to counties for household hazardous waste, but we found no Union County collection site or event. Call 270-389-1646.",
+   "sources": [
+    "ky_eec_recycling",
+    "ky_swc_list"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "No official page we could read says where Union County takes this. Call the Union County solid waste coordinator at 270-389-1646.",
+   "sources": [
+    "ky_swc_list"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "No official page we could read says where Union County takes this. Call the Union County solid waste coordinator at 270-389-1646.",
+   "sources": [
+    "ky_swc_list"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "No official page we could read says where Union County takes this. Call the Union County solid waste coordinator at 270-389-1646.",
+   "sources": [
+    "ky_swc_list"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "facility",
+   "facility": "union_road_dept",
+   "why": "The state directory lists cardboard, newspaper, magazines and office paper for drop-off at the Union County Road Department. Sturgis Fire Department is also listed. The state says nothing about curbside pickup.",
+   "sources": [
+    "ky_recycling_dir"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "County site blocked",
+   "detail": "unioncountyky.org returned 403, so hours, closures and accepted items come only from the July 2025 state directory. Confirm by phone.",
+   "source": "ky_recycling_dir"
+  },
+  {
+   "topic": "First Saturday",
+   "detail": "The road department is open 8 AM to 12 PM on the first Saturday of each month per the directory. No dated 2027 events were found.",
+   "source": "ky_recycling_dir"
+  },
+  {
+   "topic": "Contact",
+   "detail": "Union County solid waste coordinator: Kara Rutter, 212 Airline Road, Morganfield, 270-389-1646, kara.rutter@unioncountyky.gov. The directory lists Michael Schmied at the same number for the drop-off sites.",
+   "source": "ky_swc_list"
+  },
+  {
+   "topic": "Not searched",
+   "detail": "State paint, battery and mercury programs and Kentucky e-scrap or trash-ban law were not confirmed from any source we could read. The EEC electronics page was re-opened and gave no Union County site.",
+   "source": "ky_eec_escrap"
+  }
+ ],
+ "contact": {
+  "name": "Union County Solid Waste Coordinator (Kara Rutter)",
+  "phone": "270-389-1646",
+  "url": "https://www.unioncountyky.org/recycle-program"
+ },
+ "directory": {
+  "title": "Recycling, Composting, and Household Hazardous Waste Management (links to recycling facility directory by county and coordinator list)",
+  "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Pages/default.aspx",
+  "agency": "Kentucky Energy and Environment Cabinet"
+ },
+ "unverified": "County website refused access (403) and web search was unavailable. Facility hours and items come from a state directory dated July 11, 2025. Not found: HHW events, paint, battery, textile, bag and yard-waste rules, holiday closures, state trash bans.",
+ "layer_only": true
+}

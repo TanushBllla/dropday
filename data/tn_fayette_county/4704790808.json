@@ -1,0 +1,457 @@
+{
+  "region": "District 5 area, Fayette County, TN",
+  "town": {
+    "name": "District 5 area",
+    "county": "Fayette County, TN",
+    "geoid": "4704790808",
+    "area": true
+  },
+  "fallback_contact": "Check https://fayettetn.us/departments/solid-waste-department/, call Fayette County Solid Waste Department at 901-465-5230.",
+  "sources": {
+    "tn_fayette_landfill_rates": {
+      "title": "Fayette County Solid Waste: Landfill Rates and Hours (effective 7/1/2026)",
+      "url": "https://fayettetn.us/wp-content/uploads/2026/08/Landfill-Rates-Hours-1Jul2026.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "tn_fayette_oakland": {
+      "title": "Oakland, TN Recycling Center hours",
+      "url": "https://fayettetn.us/wp-content/uploads/2026/08/OAKLAND-TN-RECYCLING-HOURS.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "tn_fayette_locations": {
+      "title": "Fayette County Solid Waste Department: Collection Locations",
+      "url": "https://fayettetn.us/departments/solid-waste-department/collection-locations/",
+      "last_checked": "2026-12-15"
+    },
+    "tn_fayette_swdept": {
+      "title": "Fayette County Solid Waste Department",
+      "url": "https://fayettetn.us/?p=3231",
+      "last_checked": "2026-12-15"
+    },
+    "tn_tdec_hhw": {
+      "title": "TDEC Household Hazardous Waste Program (HHW)",
+      "url": "https://www.tn.gov/environment/program-areas/solid-waste/materials-management/hhw-program.html",
+      "last_checked": "2026-12-15"
+    },
+    "district_5_area_items_1": {
+      "title": "District 5 area: Materials management",
+      "url": "https://www.tn.gov/environment/program-areas/solid-waste/materials-management.html",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No 2027 event dates",
+      "detail": "TDEC's page does not list Fayette County for its 2026 mobile household hazardous waste collections; spring 2027 schedule is posted by February. Contact TDEC HHW at 615-532-0079.",
+      "source": "tn_tdec_hhw"
+    },
+    {
+      "topic": "Fees",
+      "detail": "Electronics and oil carry a charge at Somerville; amounts are not posted. Rates are dated 7/1/2026.",
+      "source": "tn_fayette_landfill_rates"
+    },
+    {
+      "topic": "Only 2 sites",
+      "detail": "Fayette County lists one landfill/recycling site and one recycling center. No convenience centers were found on the county pages.",
+      "source": "tn_fayette_locations"
+    },
+    {
+      "topic": "Aluminum cans and metal",
+      "detail": "The 2026 rate sheet no longer lists aluminum cans or metal, and the Oakland sheet takes cardboard only.",
+      "source": "tn_fayette_landfill_rates"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Fayette County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "tn_fayette_landfill_rates"
+    }
+  ],
+  "facilities": {
+    "somerville": {
+      "name": "Fayette County Solid Waste: Landfill and Recycling (Somerville)",
+      "address": "11675 Hwy 76 South, Somerville, TN 38068",
+      "where": "County landfill with a recycling drop-off",
+      "regular_hours": {
+        "Mon": [
+          [
+            "07:00",
+            "16:00"
+          ]
+        ],
+        "Tue": [
+          [
+            "07:00",
+            "16:00"
+          ]
+        ],
+        "Wed": [
+          [
+            "07:00",
+            "16:00"
+          ]
+        ],
+        "Thu": [
+          [
+            "07:00",
+            "16:00"
+          ]
+        ],
+        "Fri": [
+          [
+            "07:00",
+            "16:00"
+          ]
+        ],
+        "Sat": [
+          [
+            "08:00",
+            "15:30"
+          ]
+        ]
+      },
+      "phone": "901-465-5230",
+      "sources": [
+        "tn_fayette_landfill_rates",
+        "tn_fayette_locations",
+        "tn_fayette_swdept"
+      ],
+      "schedule_notes": [
+        "Open Mon-Fri 7:00 AM-4:00 PM and Sat 8:00 AM-3:30 PM; closed Sunday.",
+        "Free: cardboard, batteries. Charged: oil, electronics. Not accepted: liquids and hazardous waste (the sheet adds: we do accept paint).",
+        "Household garbage $1 per bag; over 8 bags is weighed. Cards accepted, 3.5% added. The rate sheet does not list electronics or oil prices."
+      ],
+      "closures": [],
+      "closures_checked": false,
+      "eligibility_known": false,
+      "eligibility": [
+        "The county pages do not say who may use the site. Call 901-465-5230 if unsure."
+      ],
+      "prep": [
+        "Break down cardboard.",
+        "Call ahead for the charge for electronics or oil."
+      ]
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "facility",
+        "facility": "somerville",
+        "why": "The county landfill site in Somerville takes electronics for a charge. The rate sheet does not say the price or which items, so call 901-465-5230 first.",
+        "sources": [
+          "tn_fayette_landfill_rates"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "facility",
+        "facility": "somerville",
+        "why": "The county landfill site in Somerville takes electronics for a charge. The rate sheet does not say the price or which items, so call 901-465-5230 first.",
+        "sources": [
+          "tn_fayette_landfill_rates"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The county pages do not mention plastic bags. Call Fayette County Solid Waste at 901-465-5230. Call Fayette County Solid Waste Department at 901-465-5230.",
+        "sources": [
+          "tn_fayette_landfill_rates"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "The county rate sheet says it does accept paint but also says it does not take liquids or hazardous waste, and it does not say if oil-based paint counts. Call 901-465-5230 before you go. Call Fayette County Solid Waste Department at 901-465-5230.",
+          "sources": [
+            "tn_fayette_landfill_rates"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "facility",
+          "facility": "somerville",
+          "why": "The county rate sheet says it does accept paint at the Somerville landfill site. It does not say which kinds. Call 901-465-5230 to confirm. TDEC says its mobile collections do not take paint.",
+          "sources": [
+            "tn_fayette_landfill_rates",
+            "tn_tdec_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. The county rate sheet says it does accept paint but also says it does not take liquids or hazardous waste, and it does not say if oil-based paint counts. Call 901-465-5230 before you go. The county rate sheet says it does accept paint at the Somerville landfill site. It does not say which kinds. Call 901-465-5230 to confirm. TDEC says its mobile collections do not take paint. Call Fayette County Solid Waste Department at 901-465-5230.",
+          "sources": [
+            "tn_fayette_landfill_rates",
+            "tn_tdec_hhw"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "facility",
+          "facility": "somerville",
+          "why": "The county rate sheet says batteries are accepted at no charge at the Somerville site. It does not name battery types. The state page on alkaline batteries could not be read.",
+          "sources": [
+            "tn_fayette_landfill_rates"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "The county accepts batteries free at Somerville but does not say if rechargeable, lithium or button batteries count. Call 901-465-5230. Do not put lithium batteries in the trash. Call Fayette County Solid Waste Department at 901-465-5230.",
+          "sources": [
+            "tn_fayette_landfill_rates"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "The county accepts batteries free at Somerville but does not say if car (lead-acid) batteries count. Call 901-465-5230. Call Fayette County Solid Waste Department at 901-465-5230.",
+          "sources": [
+            "tn_fayette_landfill_rates"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. The county rate sheet says batteries are accepted at no charge at the Somerville site. It does not name battery types. The state page on alkaline batteries could not be read. The county accepts batteries free at Somerville but does not say if rechargeable, lithium or button batteries count. Call 901-465-5230. Do not put lithium batteries in the trash. The county accepts batteries free at Somerville but does not say if car (lead-acid) batteries count. Call 901-465-5230. Call Fayette County Solid Waste Department at 901-465-5230.",
+          "sources": [
+            "tn_fayette_landfill_rates"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "facility",
+        "facility": "somerville",
+        "why": "The county landfill site in Somerville takes oil for a charge. The sheet does not give the price. Call 901-465-5230.",
+        "sources": [
+          "tn_fayette_landfill_rates"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "The county site does not take liquids or hazardous waste. TDEC runs free spring and fall mobile household hazardous waste collections, but its page does not list Fayette County and no date is confirmed. Call TDEC at 615-532-0079 or the county at 901-465-5230. Call Fayette County Solid Waste Department at 901-465-5230.",
+        "sources": [
+          "tn_fayette_landfill_rates",
+          "tn_tdec_hhw"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The county pages do not mention clothing or textiles. Call Fayette County Solid Waste at 901-465-5230. Call Fayette County Solid Waste Department at 901-465-5230.",
+        "sources": [
+          "tn_fayette_landfill_rates"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "The county pages do not mention yard waste. Call Fayette County Solid Waste at 901-465-5230. Call Fayette County Solid Waste Department at 901-465-5230.",
+        "sources": [
+          "tn_fayette_landfill_rates"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "tn_fayette_landfill_rates",
+          "tn_fayette_oakland"
+        ],
+        "why": "OneTrip couldn't confirm District 5 area's curbside pickup for paper and cardboard. Call Fayette County Solid Waste Department at 901-465-5230."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The county pages do not mention aerosol cans. Call Fayette County Solid Waste at 901-465-5230. Call Fayette County Solid Waste Department at 901-465-5230.",
+          "sources": [
+            "tn_fayette_landfill_rates"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "The county site does not take hazardous waste, and no county page mentions aerosols. TDEC mobile collections take aerosols, but no Fayette date is confirmed. Call 901-465-5230. Call Fayette County Solid Waste Department at 901-465-5230.",
+          "sources": [
+            "tn_fayette_landfill_rates",
+            "tn_tdec_hhw"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "The county site does not take hazardous waste, and no county page mentions aerosols. TDEC mobile collections take aerosols, but no Fayette date is confirmed. Call 901-465-5230. Call Fayette County Solid Waste Department at 901-465-5230.",
+          "sources": [
+            "tn_fayette_landfill_rates",
+            "tn_tdec_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. The county site does not take hazardous waste, and no county page mentions aerosols. TDEC mobile collections take aerosols, but no Fayette date is confirmed. Call 901-465-5230. Call Fayette County Solid Waste Department at 901-465-5230.",
+          "sources": [
+            "tn_fayette_landfill_rates",
+            "tn_tdec_hhw"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find District 5 area's policy for bottles and cans, so it won't guess. Call Fayette County Solid Waste Department at 901-465-5230.",
+        "sources": [
+          "district_5_area_items_1"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 5 area's policy for fluorescent tubes, so it won't guess. Call Fayette County Solid Waste Department at 901-465-5230.",
+          "sources": [
+            "district_5_area_items_1"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 5 area's policy for CFLs, so it won't guess. Call Fayette County Solid Waste Department at 901-465-5230.",
+          "sources": [
+            "district_5_area_items_1"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 5 area's policy for LED and older-style bulbs, so it won't guess. Call Fayette County Solid Waste Department at 901-465-5230.",
+          "sources": [
+            "district_5_area_items_1"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Fayette County Solid Waste Department at 901-465-5230.",
+          "sources": [
+            "district_5_area_items_1"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find District 5 area's policy for car tires, so it won't guess. Call Fayette County Solid Waste Department at 901-465-5230.",
+        "sources": [
+          "district_5_area_items_1"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 5 area's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Fayette County Solid Waste Department at 901-465-5230.",
+          "sources": [
+            "district_5_area_items_1"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 5 area's policy for large appliances, so it won't guess. Call Fayette County Solid Waste Department at 901-465-5230.",
+          "sources": [
+            "district_5_area_items_1"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 5 area's policy for scrap metal, so it won't guess. Call Fayette County Solid Waste Department at 901-465-5230.",
+          "sources": [
+            "district_5_area_items_1"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Fayette County Solid Waste Department at 901-465-5230.",
+          "sources": [
+            "district_5_area_items_1"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 5 area's policy for propane tanks, so it won't guess. Call Fayette County Solid Waste Department at 901-465-5230.",
+          "sources": [
+            "district_5_area_items_1"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where District 5 area sends these, so it won't guess. Never put one in the trash or recycling. Call Fayette County Solid Waste Department at 901-465-5230.",
+          "sources": [
+            "tn_fayette_landfill_rates"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Fayette County Solid Waste Department at 901-465-5230.",
+          "sources": [
+            "district_5_area_items_1"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "tn_fayette_landfill_rates"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

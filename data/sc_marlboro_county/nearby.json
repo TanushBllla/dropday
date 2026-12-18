@@ -1,0 +1,65 @@
+{
+ "_about": "Which county sites to plan for each area, so residents aren't all sent to one site when a closer one takes the same item. Proposed by an auditor from the county's own text (data/<folder>/county.json) and challenged by a second reader on 2026-12-16. by_site keys are 'site|item'; '*' means every area; by_area puts that area's closest site first. Applied by scripts/build_county_rules.py.",
+ "by_site": {
+  "sc_marlboro_red_hill|electronics": {
+   "*": [
+    "sc_marlboro_red_hill",
+    "sc_marlboro_wallace",
+    "sc_marlboro_mccoll"
+   ]
+  },
+  "sc_marlboro_red_hill|battery_lead_acid": {
+   "*": [
+    "sc_marlboro_red_hill",
+    "sc_marlboro_wallace",
+    "sc_marlboro_mccoll"
+   ]
+  },
+  "sc_marlboro_red_hill|motor_oil": {
+   "*": [
+    "sc_marlboro_red_hill",
+    "sc_marlboro_wallace",
+    "sc_marlboro_mccoll"
+   ]
+  },
+  "sc_marlboro_red_hill|cardboard_paper": {
+   "*": [
+    "sc_marlboro_red_hill",
+    "sc_marlboro_wallace",
+    "sc_marlboro_mccoll"
+   ]
+  }
+ },
+ "by_area": {
+  "Bennettsville area": {
+   "sc_marlboro_red_hill|electronics": "sc_marlboro_red_hill",
+   "sc_marlboro_red_hill|battery_lead_acid": "sc_marlboro_red_hill",
+   "sc_marlboro_red_hill|motor_oil": "sc_marlboro_red_hill",
+   "sc_marlboro_red_hill|cardboard_paper": "sc_marlboro_red_hill"
+  },
+  "Blenheim area": {
+   "sc_marlboro_red_hill|electronics": "sc_marlboro_red_hill",
+   "sc_marlboro_red_hill|battery_lead_acid": "sc_marlboro_red_hill",
+   "sc_marlboro_red_hill|motor_oil": "sc_marlboro_red_hill",
+   "sc_marlboro_red_hill|cardboard_paper": "sc_marlboro_red_hill"
+  },
+  "Clio area": {
+   "sc_marlboro_red_hill|electronics": "sc_marlboro_mccoll",
+   "sc_marlboro_red_hill|battery_lead_acid": "sc_marlboro_mccoll",
+   "sc_marlboro_red_hill|motor_oil": "sc_marlboro_mccoll",
+   "sc_marlboro_red_hill|cardboard_paper": "sc_marlboro_mccoll"
+  },
+  "McColl area": {
+   "sc_marlboro_red_hill|electronics": "sc_marlboro_mccoll",
+   "sc_marlboro_red_hill|battery_lead_acid": "sc_marlboro_mccoll",
+   "sc_marlboro_red_hill|motor_oil": "sc_marlboro_mccoll",
+   "sc_marlboro_red_hill|cardboard_paper": "sc_marlboro_mccoll"
+  },
+  "Wallace area": {
+   "sc_marlboro_red_hill|electronics": "sc_marlboro_wallace",
+   "sc_marlboro_red_hill|battery_lead_acid": "sc_marlboro_wallace",
+   "sc_marlboro_red_hill|motor_oil": "sc_marlboro_wallace",
+   "sc_marlboro_red_hill|cardboard_paper": "sc_marlboro_wallace"
+  }
+ }
+}

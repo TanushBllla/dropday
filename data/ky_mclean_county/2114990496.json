@@ -1,0 +1,407 @@
+{
+  "region": "Calhoun area, McLean County, KY",
+  "town": {
+    "name": "Calhoun area",
+    "county": "McLean County, KY",
+    "geoid": "2114990496",
+    "area": true
+  },
+  "fallback_contact": "Check https://mcleancounty.ky.gov/Pages/services.aspx, call McLean County Solid Waste Coordinator Shelley Wood at (270) 273-5307.",
+  "sources": {
+    "ky_mclean_swc_list": {
+      "title": "Solid Waste Coordinators list (Energy and Environment Cabinet)",
+      "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/Documents/Solid%20Waste%20Coordinators.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "ky_eec_recfac": {
+      "title": "Kentucky Recycling Facilities By County (Energy and Environment Cabinet)",
+      "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Documents/RecyclingFacilities.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "ky_eec_escrap": {
+      "title": "E-Scrap Laws (Energy and Environment Cabinet)",
+      "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Pages/e-scrap-laws.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "ky_eec_electronics": {
+      "title": "Electronic Waste (Energy and Environment Cabinet)",
+      "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Pages/electronics-recycling.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "ky_eec_batteries": {
+      "title": "Fact sheet: Household Batteries (Division of Waste Management)",
+      "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/Fact%20Sheets/Fact_sheet_Batteries.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "ky_eec_paint": {
+      "title": "Fact sheet: Paint disposal (Division of Waste Management)",
+      "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/Fact%20Sheets/Paintdisposalfactsheet.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "ky_eec_oil": {
+      "title": "Fact sheet: Disposal of antifreeze and used oil",
+      "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Documents/Disposal%20of%20antifreeze%20and%20used%20oil.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "ky_eec_recycling": {
+      "title": "Recycling, Composting, Household Hazardous Waste Management (Energy and Environment Cabinet)",
+      "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Pages/default.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "ky_mclean_county_site": {
+      "title": "McLean County Fiscal Court services page (listed in the state directory; blocked to OneTrip)",
+      "url": "https://mcleancounty.ky.gov/Pages/services.aspx",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "County site blocked",
+      "detail": "The McLean County Fiscal Court site (mcleancounty.ky.gov) refused OneTrip with a 403 and a bot check, and other county addresses did not respond. Hours, fees and accepted items come only from the state's July 2025 directory.",
+      "source": "ky_mclean_county_site"
+    },
+    {
+      "topic": "No hours posted",
+      "detail": "The transfer site has no confirmed hours, so no item is routed to it as a facility.",
+      "source": "ky_eec_recfac"
+    },
+    {
+      "topic": "No hazardous waste event",
+      "detail": "No McLean County household hazardous waste event dates or electronics collection were found.",
+      "source": "ky_eec_recycling"
+    },
+    {
+      "topic": "Old fact sheets",
+      "detail": "State paint and battery fact sheets are from 2017 and say to contact the county coordinator for local options.",
+      "source": "ky_eec_paint"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from McLean County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "ky_mclean_swc_list"
+    }
+  ],
+  "facilities": {},
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "Kentucky does not ban household electronics from the trash. Households may put them in the garbage if the hauler and landfill accept them, but the state urges recycling. The state directory does not list electronics at the county transfer site. Call McLean County Solid Waste Coordinator Shelley Wood at (270) 273-5307 to ask. Call McLean County Solid Waste Coordinator Shelley Wood at (270) 273-5307.",
+        "sources": [
+          "ky_eec_escrap",
+          "ky_eec_electronics",
+          "ky_eec_recfac"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "Kentucky does not ban household electronics from the trash. Households may put them in the garbage if the hauler and landfill accept them, but the state urges recycling. The state directory does not list electronics at the county transfer site. Call McLean County Solid Waste Coordinator Shelley Wood at (270) 273-5307 to ask. Call McLean County Solid Waste Coordinator Shelley Wood at (270) 273-5307.",
+        "sources": [
+          "ky_eec_escrap",
+          "ky_eec_electronics",
+          "ky_eec_recfac"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The state directory lists plastic bottles (HDPE, PET) at the McLean County Transfer Site but not plastic bags. Call McLean County Solid Waste Coordinator Shelley Wood at (270) 273-5307 to ask. Call McLean County Solid Waste Coordinator Shelley Wood at (270) 273-5307.",
+        "sources": [
+          "ky_eec_recfac"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "The state says oil-based paint must not be left to evaporate because the fumes are toxic and flammable. Ask the county coordinator how to handle it. Call McLean County Solid Waste Coordinator Shelley Wood at (270) 273-5307 to ask. Call McLean County Solid Waste Coordinator Shelley Wood at (270) 273-5307.",
+          "sources": [
+            "ky_eec_paint",
+            "ky_mclean_swc_list"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "home",
+          "why": "No trip needed: the state says to dry small amounts of latex paint with a thickener such as cat litter or sand. When it is solid and not pourable, set the open can out with the garbage. Never pour it down a drain or on the ground.",
+          "sources": [
+            "ky_eec_paint"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. The state says oil-based paint must not be left to evaporate because the fumes are toxic and flammable. Ask the county coordinator how to handle it. Call McLean County Solid Waste Coordinator Shelley Wood at (270) 273-5307 to ask. No trip needed: the state says to dry small amounts of latex paint with a thickener such as cat litter or sand. When it is solid and not pourable, set the open can out with the garbage. Never pour it down a drain or on the ground. Call McLean County Solid Waste Coordinator Shelley Wood at (270) 273-5307.",
+          "sources": [
+            "ky_eec_paint",
+            "ky_mclean_swc_list"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "home",
+          "why": "No trip needed: the state says households may put dry-cell batteries, including alkaline, in the garbage. The only recycling options now are mail-back boxes that you buy.",
+          "sources": [
+            "ky_eec_batteries"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "The state says households may put dry-cell batteries, including rechargeable ones, in the garbage, and some stores take button cells. Lithium batteries can start fires, so ask about a safer drop-off. Call McLean County Solid Waste Coordinator Shelley Wood at (270) 273-5307 to ask. Call McLean County Solid Waste Coordinator Shelley Wood at (270) 273-5307.",
+          "sources": [
+            "ky_eec_batteries",
+            "ky_mclean_swc_list"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "The state says to take a car battery back to the seller when you buy a new one. The state directory also lists car batteries at Don Phillips Auto Salvage, 608 Hwy 81 North, Calhoun, a private business; call (270) 273-5654 for its hours and terms. Call McLean County Solid Waste Coordinator Shelley Wood at (270) 273-5307.",
+          "sources": [
+            "ky_eec_batteries",
+            "ky_eec_recfac"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. No trip needed: the state says households may put dry-cell batteries, including alkaline, in the garbage. The only recycling options now are mail-back boxes that you buy. The state says households may put dry-cell batteries, including rechargeable ones, in the garbage, and some stores take button cells. Lithium batteries can start fires, so ask about a safer drop-off. Call McLean County Solid Waste Coordinator Shelley Wood at (270) 273-5307 to ask. The state says to take a car battery back to the seller when you buy a new one. The state directory also lists car batteries at Don Phillips Auto Salvage, 608 Hwy 81 North, Calhoun, a private business; call (270) 273-5654 for its hours and terms. Call McLean County Solid Waste Coordinator Shelley Wood at (270) 273-5307.",
+          "sources": [
+            "ky_eec_batteries",
+            "ky_mclean_swc_list",
+            "ky_eec_recfac"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "The state says it is illegal to dump used oil. Take it to a collection center in a sealed container. The state directory lists used oil at the McLean County Transfer Site and at Don Phillips Auto Salvage, Calhoun, (270) 273-5654. Hours are not posted, so call first. Call McLean County Solid Waste Coordinator Shelley Wood at (270) 273-5307.",
+        "sources": [
+          "ky_eec_oil",
+          "ky_eec_recfac"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "No McLean County household hazardous waste event or site is posted in the sources OneTrip could read. The state says to ask your county solid waste coordinator. Call McLean County Solid Waste Coordinator Shelley Wood at (270) 273-5307 to ask. Call McLean County Solid Waste Coordinator Shelley Wood at (270) 273-5307.",
+        "sources": [
+          "ky_eec_recycling",
+          "ky_mclean_swc_list"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "No official McLean County or state page OneTrip could read says where to take clothing or textiles. Call McLean County Solid Waste Coordinator Shelley Wood at (270) 273-5307 to ask. Call McLean County Solid Waste Coordinator Shelley Wood at (270) 273-5307.",
+        "sources": [
+          "ky_mclean_swc_list"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "No official McLean County or state page OneTrip could read says what to do with yard waste. Call McLean County Solid Waste Coordinator Shelley Wood at (270) 273-5307 to ask. Call McLean County Solid Waste Coordinator Shelley Wood at (270) 273-5307.",
+        "sources": [
+          "ky_mclean_swc_list"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "ky_eec_recfac"
+        ],
+        "why": "OneTrip couldn't confirm Calhoun area's curbside pickup for paper and cardboard. Call McLean County Solid Waste Coordinator Shelley Wood at (270) 273-5307."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "No official McLean County or state page OneTrip could read covers empty aerosol cans. Call McLean County Solid Waste Coordinator Shelley Wood at (270) 273-5307 to ask. Call McLean County Solid Waste Coordinator Shelley Wood at (270) 273-5307.",
+          "sources": [
+            "ky_mclean_swc_list"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "No official page OneTrip could read says where to take spray paint cans that are not empty. Call McLean County Solid Waste Coordinator Shelley Wood at (270) 273-5307 to ask. Call McLean County Solid Waste Coordinator Shelley Wood at (270) 273-5307.",
+          "sources": [
+            "ky_mclean_swc_list"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "No official page OneTrip could read says where to take aerosol cans that are not empty. Call McLean County Solid Waste Coordinator Shelley Wood at (270) 273-5307 to ask. Call McLean County Solid Waste Coordinator Shelley Wood at (270) 273-5307.",
+          "sources": [
+            "ky_mclean_swc_list"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. No official page OneTrip could read says where to take spray paint cans that are not empty. Call McLean County Solid Waste Coordinator Shelley Wood at (270) 273-5307 to ask. No official page OneTrip could read says where to take aerosol cans that are not empty. Call McLean County Solid Waste Coordinator Shelley Wood at (270) 273-5307 to ask. Call McLean County Solid Waste Coordinator Shelley Wood at (270) 273-5307.",
+          "sources": [
+            "ky_mclean_swc_list"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Calhoun area's policy for bottles and cans, so it won't guess. Call McLean County Solid Waste Coordinator Shelley Wood at (270) 273-5307.",
+        "sources": [
+          "ky_eec_recfac"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Calhoun area's policy for fluorescent tubes, so it won't guess. Call McLean County Solid Waste Coordinator Shelley Wood at (270) 273-5307.",
+          "sources": [
+            "ky_eec_recfac"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Calhoun area's policy for CFLs, so it won't guess. Call McLean County Solid Waste Coordinator Shelley Wood at (270) 273-5307.",
+          "sources": [
+            "ky_eec_recfac"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Calhoun area's policy for LED and older-style bulbs, so it won't guess. Call McLean County Solid Waste Coordinator Shelley Wood at (270) 273-5307.",
+          "sources": [
+            "ky_eec_recfac"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call McLean County Solid Waste Coordinator Shelley Wood at (270) 273-5307.",
+          "sources": [
+            "ky_eec_recfac"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Calhoun area's policy for car tires, so it won't guess. Call McLean County Solid Waste Coordinator Shelley Wood at (270) 273-5307.",
+        "sources": [
+          "ky_eec_recfac"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Calhoun area's policy for fridges, freezers and other cooling appliances, so it won't guess. Call McLean County Solid Waste Coordinator Shelley Wood at (270) 273-5307.",
+          "sources": [
+            "ky_eec_recfac"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Calhoun area's policy for large appliances, so it won't guess. Call McLean County Solid Waste Coordinator Shelley Wood at (270) 273-5307.",
+          "sources": [
+            "ky_eec_recfac"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Calhoun area's policy for scrap metal, so it won't guess. Call McLean County Solid Waste Coordinator Shelley Wood at (270) 273-5307.",
+          "sources": [
+            "ky_eec_recfac"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call McLean County Solid Waste Coordinator Shelley Wood at (270) 273-5307.",
+          "sources": [
+            "ky_eec_recfac"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Calhoun area's policy for propane tanks, so it won't guess. Call McLean County Solid Waste Coordinator Shelley Wood at (270) 273-5307.",
+          "sources": [
+            "ky_eec_recfac"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Calhoun area sends these, so it won't guess. Never put one in the trash or recycling. Call McLean County Solid Waste Coordinator Shelley Wood at (270) 273-5307.",
+          "sources": [
+            "ky_mclean_swc_list"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call McLean County Solid Waste Coordinator Shelley Wood at (270) 273-5307.",
+          "sources": [
+            "ky_eec_recfac"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "ky_mclean_swc_list"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

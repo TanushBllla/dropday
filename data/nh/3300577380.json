@@ -1,0 +1,477 @@
+{
+  "region": "Troy, Cheshire County, NH",
+  "town": {
+    "name": "Troy",
+    "county": "Cheshire County, NH",
+    "geoid": "3300577380"
+  },
+  "fallback_contact": "Check https://www.des.nh.gov/waste/household-hazardous-waste, call NH Department of Environmental Services (NHDES), Household Hazardous Waste program at 603-271-2047, or ask Troy at 603-242-3500.",
+  "sources": {
+    "nh_rsa_149m": {
+      "title": "NH RSA Chapter 149-M, Solid Waste Management (NH General Court, official statute text)",
+      "url": "https://www.gencourt.state.nh.us/rsa/html/X/149-M/149-M-mrg.htm",
+      "last_checked": "2026-12-15"
+    },
+    "nh_rsa_149m_27": {
+      "title": "NH RSA 149-M:27 Disposal Prohibited",
+      "url": "https://www.gencourt.state.nh.us/rsa/html/X/149-M/149-M-27.htm",
+      "last_checked": "2026-12-15"
+    },
+    "paintcare_states": {
+      "title": "PaintCare States (PaintCare, official program site)",
+      "url": "https://www.paintcare.org/paintcare-states/",
+      "last_checked": "2026-12-15"
+    },
+    "nh_des_hhw": {
+      "title": "NH DES Household Hazardous Waste (blocked: HTTP 403, not read; URL as linked from the City of Manchester and City of Portsmouth official pages)",
+      "url": "https://www.des.nh.gov/waste/household-hazardous-waste",
+      "last_checked": "2026-12-15"
+    },
+    "portsmouth_hhw": {
+      "title": "City of Portsmouth Household Hazardous Waste Day (official city page; gives the NH DES HHW phone)",
+      "url": "https://www.portsmouthnh.gov/publicworks/solid-waste-recycling/household-hazardous-waste-day",
+      "last_checked": "2026-12-15"
+    },
+    "manchester_hhw": {
+      "title": "City of Manchester Hazardous Waste (official city page; links to the NH DES HHW page)",
+      "url": "https://www.manchesternh.gov/Departments/Trash-and-Recycling/Hazardous-Waste",
+      "last_checked": "2026-12-15"
+    },
+    "troy_town": {
+      "title": "Troy: recycling and public works",
+      "url": "https://troy.nh.gov/transfer-station",
+      "last_checked": "2026-12-15"
+    },
+    "troy_source_1": {
+      "title": "Transfer Station - Troy, NH; Troy Transfer Station Fee Schedule (effective November 6, 2025)",
+      "url": "https://troy.nh.gov/transfer-station",
+      "last_checked": "2026-12-15"
+    },
+    "troy_items_1": {
+      "title": "Troy: Recycling information (PDF)",
+      "url": "https://troy.nh.gov/vertical/sites/%7B9201E33A-EFFC-40B3-ACBA-1A7C616335B4%7D/uploads/Transfer_Station_Fee_Schedule_Eff_Nov_2025.pdf",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No statewide facility",
+      "detail": "OneTrip found no drop-off facility open to every New Hampshire resident. Towns mostly run their own transfer stations and household hazardous waste days.",
+      "source": "nh_rsa_149m"
+    },
+    {
+      "topic": "Electronics and batteries banned from the trash",
+      "detail": "State law bans electronic devices, wet-cell (car) batteries and, since July 1, 2025, lithium-ion batteries from landfills and incinerators.",
+      "source": "nh_rsa_149m_27"
+    },
+    {
+      "topic": "Mercury items banned from the trash",
+      "detail": "State law says no one may knowingly throw mercury-added products in landfills, transfer stations or incinerators; they must be kept separate for recycling or hazardous waste disposal.",
+      "source": "nh_rsa_149m"
+    },
+    {
+      "topic": "Yard waste banned from landfills",
+      "detail": "State law bans leaves and yard waste from landfills and incinerators.",
+      "source": "nh_rsa_149m_27"
+    },
+    {
+      "topic": "No PaintCare program",
+      "detail": "New Hampshire is not listed on PaintCare's list of states, so there is no PaintCare paint drop-off network here.",
+      "source": "paintcare_states"
+    },
+    {
+      "topic": "State agency site blocked",
+      "detail": "The NH DES website returned HTTP 403 to OneTrip, so its household hazardous waste collection list and recycling advice were not read.",
+      "source": "nh_des_hhw"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "Tuesday has seasonal closing times (5 PM winter, 6 PM from April 1), so only 12-5 PM, which applies all year, is used.",
+      "source": "troy_town"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "The fee sheet gives Saturday as both 8AM-4:30PM and 8AM-5PM; the web page says 4:30 PM, so 4:30 PM is used.",
+      "source": "troy_town"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "Batteries, textiles and yard waste at the station are not described, so they are left unknown.",
+      "source": "troy_town"
+    }
+  ],
+  "facilities": {
+    "troy_dropoff": {
+      "name": "Troy Transfer Station",
+      "address": "60 Quarry Road, Troy, NH, 03465-0239",
+      "where": "Quarry Road, Troy",
+      "regular_hours": {
+        "Tue": [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ],
+        "Fri": [
+          [
+            "12:00",
+            "16:30"
+          ]
+        ],
+        "Sat": [
+          [
+            "08:00",
+            "16:30"
+          ]
+        ]
+      },
+      "phone": "603-242-3500",
+      "sources": [
+        "troy_source_1"
+      ],
+      "schedule_notes": [
+        "Hours as published: Hours of Operation; Friday - 12:00 PM to 4:30 PM; Saturday - 8:00 AM to 4:30 PM; Tuesday - 12:00 PM to 5:00PM (winter hours), 12:00 PM to 6:00 PM Starting April 1st",
+        "Tuesday stays open until 6:00 PM in summer hours (starting April 1st); winter hours close at 5:00 PM.",
+        "The bottom of the fee schedule lists Saturdays 8AM - 5PM, but the web page and the top of the same sheet say 8:00 AM to 4:30 PM; 4:30 PM is used."
+      ],
+      "closures": [],
+      "closures_checked": false,
+      "eligibility_known": true,
+      "eligibility": [
+        "Use limited to Troy residents with a current registration and transfer station sticker.",
+        "Vehicle stickers cost $10.00 for one year or $20.00 for two years.",
+        "Trash must be in required town bags (large $15.00, small $8.00).",
+        "Recycling is mandatory.",
+        "Fees are payable by cash, check, or card reader on-site."
+      ],
+      "prep": []
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "facility",
+        "facility": "troy_dropoff",
+        "why": "Troy Transfer Station takes computers or laptops. Computer drives cost $5 each; monitors cost $0.50 per pound.",
+        "sources": [
+          "troy_source_1",
+          "troy_town"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "facility",
+        "facility": "troy_dropoff",
+        "why": "Troy Transfer Station takes TVs or other electronics.",
+        "sources": [
+          "troy_source_1"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip could not find a statewide rule for plastic bags. Check with your town transfer station. Ask Troy at 603-242-3500.",
+        "sources": [
+          "nh_rsa_149m"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "New Hampshire is not on PaintCare's list of states, so there is no PaintCare paint drop-off network here. Ask your town about its household hazardous waste collection day. Ask Troy at 603-242-3500.",
+          "sources": [
+            "paintcare_states"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "New Hampshire is not on PaintCare's list of states with a paint drop-off program, and OneTrip could not read the state's own advice on latex paint. Ask your town transfer station. Ask Troy at 603-242-3500.",
+          "sources": [
+            "paintcare_states"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. New Hampshire is not on PaintCare's list of states, so there is no PaintCare paint drop-off network here. Ask your town about its household hazardous waste collection day. New Hampshire is not on PaintCare's list of states with a paint drop-off program, and OneTrip could not read the state's own advice on latex paint. Ask your town transfer station. Ask Troy at 603-242-3500.",
+          "sources": [
+            "paintcare_states"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "State law limits mercury in alkaline batteries sold in New Hampshire, but OneTrip could not read state advice on throwing them away. Ask your town transfer station. Ask Troy at 603-242-3500.",
+          "sources": [
+            "nh_rsa_149m"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "Since July 1, 2025, New Hampshire law (RSA 149-M:27) bans lithium-ion batteries from landfills and incinerators. Ask your town transfer station or household hazardous waste day how to recycle them; OneTrip found no statewide drop-off site. Ask Troy at 603-242-3500.",
+          "sources": [
+            "nh_rsa_149m_27"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "New Hampshire law (RSA 149-M:27) bans wet-cell batteries, such as car batteries, from landfills and incinerators. Ask your town transfer station how it takes them. Ask Troy at 603-242-3500.",
+          "sources": [
+            "nh_rsa_149m_27"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. State law limits mercury in alkaline batteries sold in New Hampshire, but OneTrip could not read state advice on throwing them away. Ask your town transfer station. Since July 1, 2025, New Hampshire law (RSA 149-M:27) bans lithium-ion batteries from landfills and incinerators. Ask your town transfer station or household hazardous waste day how to recycle them; OneTrip found no statewide drop-off site. New Hampshire law (RSA 149-M:27) bans wet-cell batteries, such as car batteries, from landfills and incinerators. Ask your town transfer station how it takes them. Ask Troy at 603-242-3500.",
+          "sources": [
+            "nh_rsa_149m",
+            "nh_rsa_149m_27"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "facility",
+        "facility": "troy_dropoff",
+        "why": "Troy Transfer Station takes used motor oil.",
+        "sources": [
+          "troy_source_1"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "In New Hampshire, towns and regions hold their own household hazardous waste collection days. OneTrip could not read the state's list (the NH DES site blocked us), so check your town for dates or call NH DES at 603-271-2047. Ask Troy at 603-242-3500.",
+        "sources": [
+          "nh_des_hhw",
+          "portsmouth_hhw"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip could not find a statewide rule for clothing and textiles. Check with your town transfer station. Ask Troy at 603-242-3500.",
+        "sources": [
+          "nh_rsa_149m"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "New Hampshire law (RSA 149-M:27) bans leaves and yard waste from landfills and incinerators. Ask your town transfer station where to bring yard waste. Ask Troy at 603-242-3500. The fee sheet says wood chips and compost are preferred to go to the town highway garage.",
+        "sources": [
+          "nh_rsa_149m_27",
+          "troy_town"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "troy_town",
+          "nh_rsa_149m"
+        ],
+        "why": "OneTrip couldn't confirm Troy's curbside pickup for paper and cardboard. Ask Troy at 603-242-3500."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "OneTrip could not find a statewide rule for empty aerosol cans. Ask your town transfer station. Ask Troy at 603-242-3500.",
+          "sources": [
+            "nh_rsa_149m"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "OneTrip could not find statewide advice for spray paint cans that are not empty. Ask your town about its household hazardous waste collection day. Ask Troy at 603-242-3500.",
+          "sources": [
+            "nh_rsa_149m"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "OneTrip could not find statewide advice for aerosol cans that are not empty. Ask your town about its household hazardous waste collection day. Ask Troy at 603-242-3500.",
+          "sources": [
+            "nh_rsa_149m"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. OneTrip could not find statewide advice for spray paint cans that are not empty. Ask your town about its household hazardous waste collection day. OneTrip could not find statewide advice for aerosol cans that are not empty. Ask your town about its household hazardous waste collection day. Ask Troy at 603-242-3500.",
+          "sources": [
+            "nh_rsa_149m"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "facility",
+        "facility": "troy_dropoff",
+        "why": "Troy Transfer Station takes bottles and cans. Glass (tops off), aluminum cans and steel cans. Rinse and remove caps.",
+        "sources": [
+          "troy_items_1"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "facility",
+          "facility": "troy_dropoff",
+          "why": "Troy Transfer Station takes fluorescent tubes. Fluorescent tubes: $5.00 each. See the attendant.",
+          "sources": [
+            "troy_items_1"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "facility",
+          "facility": "troy_dropoff",
+          "why": "Troy Transfer Station takes CFLs. Fluorescent tubes: $5.00 each. See the attendant.",
+          "sources": [
+            "troy_items_1"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "facility",
+          "facility": "troy_dropoff",
+          "why": "Troy Transfer Station takes LED and older-style bulbs. LED bulbs: $5.00 each. See the attendant.",
+          "sources": [
+            "troy_items_1"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Ask Troy at 603-242-3500.",
+          "sources": [
+            "troy_items_1"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "facility",
+        "facility": "troy_dropoff",
+        "why": "Troy Transfer Station takes car tires. Passenger car tire under 20 inches, no rim: $7.00 each.",
+        "sources": [
+          "troy_items_1"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "facility",
+          "facility": "troy_dropoff",
+          "why": "Troy Transfer Station takes fridges, freezers and other cooling appliances. Air conditioners, refrigerators, freezers, dehumidifiers, water coolers: $20.00 each.",
+          "sources": [
+            "troy_items_1"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "facility",
+          "facility": "troy_dropoff",
+          "why": "Troy Transfer Station takes large appliances. Washers and dryers go in scrap metal for free.",
+          "sources": [
+            "troy_items_1"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "facility",
+          "facility": "troy_dropoff",
+          "why": "Troy Transfer Station takes scrap metal. Washers, dryers, lawn mowers and light iron are free. Drain fluids from motors.",
+          "sources": [
+            "troy_items_1"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Ask Troy at 603-242-3500.",
+          "sources": [
+            "troy_items_1"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "facility",
+          "facility": "troy_dropoff",
+          "why": "Troy Transfer Station takes propane tanks. 20 pound tanks: $10.00 each.",
+          "sources": [
+            "troy_items_1"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Troy sends these, so it won't guess. Never put one in the trash or recycling. Ask Troy at 603-242-3500.",
+          "sources": [
+            "nh_rsa_149m"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Ask Troy at 603-242-3500.",
+          "sources": [
+            "troy_items_1"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "nh_rsa_149m"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

@@ -1,0 +1,517 @@
+{
+  "region": "Cherry Ridge township, Wayne County, PA",
+  "town": {
+    "name": "Cherry Ridge township",
+    "county": "Wayne County, PA",
+    "geoid": "4212713096",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.waynecountypa.gov/330/Recycling, call Wayne County Solid Waste Department / Recycling Coordinator (Matthew Coar, Solid Waste Director) at 570-253-9727.",
+  "sources": {
+    "pa_wayne_recycling": {
+      "title": "Recycling | Wayne County, PA (Solid Waste Department)",
+      "url": "https://www.waynecountypa.gov/330/Recycling",
+      "last_checked": "2026-12-15"
+    },
+    "pa_wayne_dropoff": {
+      "title": "Municipal Drop-Off Sites | Wayne County, PA",
+      "url": "https://www.waynecountypa.gov/337/Municipal-Drop-Off-Sites",
+      "last_checked": "2026-12-15"
+    },
+    "pa_dep_hhw": {
+      "title": "Household Hazardous Waste (PA DEP)",
+      "url": "https://www.pa.gov/agencies/dep/programs-and-services/waste-programs/solid-waste-programs/hazardous-waste-program/household",
+      "last_checked": "2026-12-15"
+    },
+    "pa_dep_hhw_events": {
+      "title": "HHW Collection Programs (PA DEP, 2026 list by county)",
+      "url": "https://www.pa.gov/agencies/dep/programs-and-services/waste-programs/solid-waste-programs/hazardous-waste-program/household/hhw-collection-programs",
+      "last_checked": "2026-12-15"
+    },
+    "pa_dep_elec_events": {
+      "title": "Electronics Collection Programs (PA DEP, 2026 CDRA collection sites by county)",
+      "url": "https://www.pa.gov/agencies/dep/programs-and-services/waste-programs/recycling-in-pennsylvania/electronics-recycling/electronics-collection-programs",
+      "last_checked": "2026-12-15"
+    },
+    "pa_dep_cdra": {
+      "title": "Electronics Recycling, Covered Device Recycling Act (PA DEP)",
+      "url": "https://www.pa.gov/agencies/dep/programs-and-services/waste-programs/recycling-in-pennsylvania/electronics-recycling",
+      "last_checked": "2026-12-15"
+    },
+    "pa_dep_recycling": {
+      "title": "Recycling and Waste Reduction (PA DEP, residents)",
+      "url": "https://www.pa.gov/agencies/dep/residents/recycling-and-disposal",
+      "last_checked": "2026-12-15"
+    },
+    "pa_wayne_accepted": {
+      "title": "Accepted Materials | Wayne County, PA (Recycling Center)",
+      "url": "https://www.waynecountypa.gov/332/Accepted-Materials",
+      "last_checked": "2026-12-15"
+    },
+    "pa_wayne_closures": {
+      "title": "2026 Holiday Closures | Wayne County, PA (Recycling)",
+      "url": "https://www.waynecountypa.gov/1083/2026-Holiday-Closures",
+      "last_checked": "2026-12-15"
+    },
+    "pa_wayne_programs": {
+      "title": "Programs | Wayne County, PA (Recycling)",
+      "url": "https://www.waynecountypa.gov/335/Programs",
+      "last_checked": "2026-12-15"
+    },
+    "pa_dep_coord": {
+      "title": "County Recycling Coordinators (PA DEP)",
+      "url": "https://www.pa.gov/agencies/dep/programs-and-services/waste-programs/recycling-in-pennsylvania/public-recycling-resources/county-recycling-coordinators",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No household hazardous waste event",
+      "detail": "DEP's 2026 household hazardous waste list has no Wayne County listing, and the county pages post none. No 2027 dates are posted.",
+      "source": "pa_dep_hhw_events"
+    },
+    {
+      "topic": "Electronics not accepted",
+      "detail": "PA law bans computers and TVs from municipal trash, but the Recycling Center says it does not accept electronics and DEP's 2026 list has no Wayne County site.",
+      "source": "pa_wayne_accepted"
+    },
+    {
+      "topic": "Township drop-off sites",
+      "detail": "13 township sites take glass, metal cans, #1 and #2 plastic bottles, newspaper, magazines, junk mail and office paper on set Saturdays (Preston every Saturday 9 to 12; Hawley 1st and 3rd; Lake 2nd and 4th). They are not planned as facilities because most open only some Saturdays and take only these items. List revised 11-17-26.",
+      "source": "pa_wayne_dropoff"
+    },
+    {
+      "topic": "Fees and refused items",
+      "detail": "Fees from Nov. 1, 2026 for tires, refrigerant items and the truck scale. Mattresses and electronics are never accepted.",
+      "source": "pa_wayne_accepted"
+    },
+    {
+      "topic": "Holiday closure",
+      "detail": "Closed Friday, Dec. 25, 2026. No 2027 closure list posted yet.",
+      "source": "pa_wayne_closures"
+    },
+    {
+      "topic": "Christmas trees",
+      "detail": "The Center accepts old Christmas trees each year after Christmas; the county gives no dates or hours different from the regular hours.",
+      "source": "pa_wayne_programs"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Wayne County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "pa_wayne_recycling"
+    }
+  ],
+  "facilities": {
+    "wayne_recycling_center": {
+      "name": "Wayne County Recycling Center (Volunteer Drive Complex)",
+      "address": "66 Volunteer Drive, Honesdale, PA 18431",
+      "where": "Route 652 in Berlin Township, about 1.7 miles northeast of Route 6 and Route 652, between Indian Orchard and Beach Lake. Look for the large white and blue Volunteer Drive Complex sign.",
+      "regular_hours": {
+        "Mon": [
+          [
+            "07:00",
+            "16:30"
+          ]
+        ],
+        "Tue": [
+          [
+            "07:00",
+            "16:30"
+          ]
+        ],
+        "Wed": [
+          [
+            "07:00",
+            "16:30"
+          ]
+        ],
+        "Thu": [
+          [
+            "07:00",
+            "16:30"
+          ]
+        ],
+        "Fri": [
+          [
+            "07:00",
+            "16:30"
+          ]
+        ],
+        "Sat": [
+          [
+            "07:00",
+            "13:00"
+          ]
+        ]
+      },
+      "phone": "570-253-9727",
+      "sources": [
+        "pa_wayne_recycling",
+        "pa_wayne_dropoff",
+        "pa_wayne_accepted",
+        "pa_wayne_closures",
+        "pa_wayne_programs"
+      ],
+      "schedule_notes": [
+        "Closed Sunday.",
+        "Closed Friday, Dec. 25, 2026 (county 2026 holiday closure list). The county has not posted 2027 closure dates.",
+        "Each year after Christmas the Center accepts old Christmas trees from county residents (chipped into mulch). The county page gives no dates.",
+        "Fees: items with refrigerant $20; passenger car tires off the rim $5, on the rim $7; passenger vehicle on the truck scale $10.",
+        "Not accepted: electronic products and mattresses."
+      ],
+      "closures": [
+        "2026-12-25"
+      ],
+      "closures_checked": true,
+      "eligibility_known": true,
+      "eligibility": [
+        "The county says the Center is a public drop-off site for residents and businesses throughout Wayne County."
+      ],
+      "prep": [
+        "Sort materials before drop-off (the county program is source separated).",
+        "Soft plastics must be clean and dry. Flatten cardboard and remove bag inserts. Keep glass colors separate and #1 and #2 plastic bottles separate.",
+        "Call 570-253-9727 if unsure about an item."
+      ]
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "Pennsylvania's Covered Device Recycling Act bans computers, laptops and TVs from municipal trash. The Wayne County Recycling Center says it does not accept electronics, and DEP's 2026 list shows no Wayne County collection site. Call the Wayne County Solid Waste Department at 570-253-9727 to ask about any other option. Call Wayne County Solid Waste Department / Recycling Coordinator (Matthew Coar, Solid Waste Director) at 570-253-9727.",
+        "sources": [
+          "pa_dep_cdra",
+          "pa_dep_elec_events",
+          "pa_wayne_accepted"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "Pennsylvania's Covered Device Recycling Act bans computers, laptops and TVs from municipal trash. The Wayne County Recycling Center says it does not accept electronics, and DEP's 2026 list shows no Wayne County collection site. Call the Wayne County Solid Waste Department at 570-253-9727 to ask about any other option. Call Wayne County Solid Waste Department / Recycling Coordinator (Matthew Coar, Solid Waste Director) at 570-253-9727.",
+        "sources": [
+          "pa_dep_cdra",
+          "pa_dep_elec_events",
+          "pa_wayne_accepted"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "facility",
+        "facility": "wayne_recycling_center",
+        "why": "The Wayne County Recycling Center takes soft plastics free, including grocery, bread, produce and re-closable bags and bubble wrap. They must be clean and dry. The township drop-off sites do not take bags.",
+        "sources": [
+          "pa_wayne_accepted",
+          "pa_wayne_recycling"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "DEP's 2026 list shows no Wayne County household hazardous waste program. DEP urges using a collection program; if none is available you may legally trash small amounts if the liquid is absorbed with cat litter or sawdust and the label is followed. Ask the county first. Call Wayne County Solid Waste Department / Recycling Coordinator (Matthew Coar, Solid Waste Director) at 570-253-9727.",
+          "sources": [
+            "pa_dep_hhw",
+            "pa_dep_hhw_events",
+            "pa_wayne_accepted"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "home",
+          "why": "No trip needed: DEP shows no Wayne County hazardous waste program and the Recycling Center does not list paint. DEP says that without a program you may legally put small amounts in the regular trash. Dry or absorb the liquid with cat litter or sawdust, follow the label, and pack it so it cannot leak. Put it out in small amounts over several pickups.",
+          "sources": [
+            "pa_dep_hhw",
+            "pa_dep_hhw_events",
+            "pa_wayne_accepted"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. DEP's 2026 list shows no Wayne County household hazardous waste program. DEP urges using a collection program; if none is available you may legally trash small amounts if the liquid is absorbed with cat litter or sawdust and the label is followed. Ask the county first. No trip needed: DEP shows no Wayne County hazardous waste program and the Recycling Center does not list paint. DEP says that without a program you may legally put small amounts in the regular trash. Dry or absorb the liquid with cat litter or sawdust, follow the label, and pack it so it cannot leak. Put it out in small amounts over several pickups. Call Wayne County Solid Waste Department / Recycling Coordinator (Matthew Coar, Solid Waste Director) at 570-253-9727.",
+          "sources": [
+            "pa_dep_hhw",
+            "pa_dep_hhw_events",
+            "pa_wayne_accepted"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "DEP points residents to the Call2Recycle drop-off locator (call2recycle.org/locator) for single-use and rechargeable batteries. Retail drop-offs vary, so OneTrip cannot pick one for you. The Recycling Center does not list batteries. Call Wayne County Solid Waste Department / Recycling Coordinator (Matthew Coar, Solid Waste Director) at 570-253-9727.",
+          "sources": [
+            "pa_dep_hhw",
+            "pa_wayne_accepted"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "DEP points residents to the Call2Recycle drop-off locator (call2recycle.org/locator) for rechargeable batteries and cell phones. Retail drop-offs vary, so OneTrip cannot pick one for you. The Recycling Center does not list batteries, but takes cell phones for donation. Call Wayne County Solid Waste Department / Recycling Coordinator (Matthew Coar, Solid Waste Director) at 570-253-9727.",
+          "sources": [
+            "pa_dep_hhw",
+            "pa_wayne_accepted"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "Neither DEP's household hazardous waste page nor the Wayne County pages say where to take car batteries. Call the Wayne County Solid Waste Department at 570-253-9727 to ask. Retail stores that sell batteries may also take old ones; ask them. Call Wayne County Solid Waste Department / Recycling Coordinator (Matthew Coar, Solid Waste Director) at 570-253-9727.",
+          "sources": [
+            "pa_dep_hhw",
+            "pa_wayne_accepted"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. DEP points residents to the Call2Recycle drop-off locator (call2recycle.org/locator) for single-use and rechargeable batteries. Retail drop-offs vary, so OneTrip cannot pick one for you. The Recycling Center does not list batteries. DEP points residents to the Call2Recycle drop-off locator (call2recycle.org/locator) for rechargeable batteries and cell phones. Retail drop-offs vary, so OneTrip cannot pick one for you. The Recycling Center does not list batteries, but takes cell phones for donation. Neither DEP's household hazardous waste page nor the Wayne County pages say where to take car batteries. Call the Wayne County Solid Waste Department at 570-253-9727 to ask. Retail stores that sell batteries may also take old ones; ask them. Call Wayne County Solid Waste Department / Recycling Coordinator (Matthew Coar, Solid Waste Director) at 570-253-9727.",
+          "sources": [
+            "pa_dep_hhw",
+            "pa_wayne_accepted"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "DEP says to use RecycleSearch (recyclesearch.com) or your county recycling coordinator to find a used oil site. The Recycling Center does not list motor oil. Call the Wayne County Solid Waste Department at 570-253-9727 to ask. Call Wayne County Solid Waste Department / Recycling Coordinator (Matthew Coar, Solid Waste Director) at 570-253-9727.",
+        "sources": [
+          "pa_dep_hhw",
+          "pa_wayne_accepted",
+          "pa_dep_coord"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "DEP's 2026 list shows no Wayne County household hazardous waste program. DEP urges using one; if none is available, small amounts may legally go in the trash if absorbed, labeled directions followed, and packed against leaks. Ask the county first. Call Wayne County Solid Waste Department / Recycling Coordinator (Matthew Coar, Solid Waste Director) at 570-253-9727.",
+        "sources": [
+          "pa_dep_hhw",
+          "pa_dep_hhw_events",
+          "pa_wayne_accepted"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "facility",
+        "facility": "wayne_recycling_center",
+        "why": "The Wayne County Recycling Center says it accepts used clothing and textiles for recycling. The page gives no more detail, so call 570-253-9727 if the items are worn or wet.",
+        "sources": [
+          "pa_wayne_accepted",
+          "pa_wayne_recycling"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "The county pages list no yard waste drop-off. The Recycling Center takes old Christmas trees each year after Christmas, but posts no dates. Ask your township or hauler about yard waste, or call 570-253-9727. Call Wayne County Solid Waste Department / Recycling Coordinator (Matthew Coar, Solid Waste Director) at 570-253-9727.",
+        "sources": [
+          "pa_wayne_programs",
+          "pa_wayne_accepted"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "pa_wayne_accepted",
+          "pa_wayne_dropoff"
+        ],
+        "why": "OneTrip couldn't confirm Cherry Ridge township's curbside pickup for paper and cardboard. Call Wayne County Solid Waste Department / Recycling Coordinator (Matthew Coar, Solid Waste Director) at 570-253-9727."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The Wayne County Recycling Center says not to put aerosol cans in with the metal cans. No official page names another route for empty cans. Call the Wayne County Solid Waste Department at 570-253-9727 to ask. Call Wayne County Solid Waste Department / Recycling Coordinator (Matthew Coar, Solid Waste Director) at 570-253-9727.",
+          "sources": [
+            "pa_wayne_accepted",
+            "pa_dep_hhw"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "DEP treats paint products as household hazardous waste and shows no Wayne County collection program. Ask the county before throwing it out. Call Wayne County Solid Waste Department / Recycling Coordinator (Matthew Coar, Solid Waste Director) at 570-253-9727.",
+          "sources": [
+            "pa_dep_hhw",
+            "pa_dep_hhw_events",
+            "pa_wayne_accepted"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "Neither DEP nor the county pages name a disposal route for cans that are not empty, and the Recycling Center says no aerosol cans with metal cans. Call the Wayne County Solid Waste Department at 570-253-9727 to ask. Call Wayne County Solid Waste Department / Recycling Coordinator (Matthew Coar, Solid Waste Director) at 570-253-9727.",
+          "sources": [
+            "pa_dep_hhw",
+            "pa_wayne_accepted"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. DEP treats paint products as household hazardous waste and shows no Wayne County collection program. Ask the county before throwing it out. Neither DEP nor the county pages name a disposal route for cans that are not empty, and the Recycling Center says no aerosol cans with metal cans. Call the Wayne County Solid Waste Department at 570-253-9727 to ask. Call Wayne County Solid Waste Department / Recycling Coordinator (Matthew Coar, Solid Waste Director) at 570-253-9727.",
+          "sources": [
+            "pa_dep_hhw",
+            "pa_dep_hhw_events",
+            "pa_wayne_accepted"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Cherry Ridge township's policy for bottles and cans, so it won't guess. Call Wayne County Solid Waste Department / Recycling Coordinator (Matthew Coar, Solid Waste Director) at 570-253-9727.",
+        "sources": [
+          "pa_dep_recycling"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Cherry Ridge township's policy for fluorescent tubes, so it won't guess. Call Wayne County Solid Waste Department / Recycling Coordinator (Matthew Coar, Solid Waste Director) at 570-253-9727.",
+          "sources": [
+            "pa_dep_recycling"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Cherry Ridge township's policy for CFLs, so it won't guess. Call Wayne County Solid Waste Department / Recycling Coordinator (Matthew Coar, Solid Waste Director) at 570-253-9727.",
+          "sources": [
+            "pa_dep_recycling"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Cherry Ridge township's policy for LED and older-style bulbs, so it won't guess. Call Wayne County Solid Waste Department / Recycling Coordinator (Matthew Coar, Solid Waste Director) at 570-253-9727.",
+          "sources": [
+            "pa_dep_recycling"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Wayne County Solid Waste Department / Recycling Coordinator (Matthew Coar, Solid Waste Director) at 570-253-9727.",
+          "sources": [
+            "pa_dep_recycling"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Cherry Ridge township's policy for car tires, so it won't guess. Call Wayne County Solid Waste Department / Recycling Coordinator (Matthew Coar, Solid Waste Director) at 570-253-9727.",
+        "sources": [
+          "pa_dep_recycling"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Cherry Ridge township's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Wayne County Solid Waste Department / Recycling Coordinator (Matthew Coar, Solid Waste Director) at 570-253-9727.",
+          "sources": [
+            "pa_dep_recycling"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Cherry Ridge township's policy for large appliances, so it won't guess. Call Wayne County Solid Waste Department / Recycling Coordinator (Matthew Coar, Solid Waste Director) at 570-253-9727.",
+          "sources": [
+            "pa_dep_recycling"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Cherry Ridge township's policy for scrap metal, so it won't guess. Call Wayne County Solid Waste Department / Recycling Coordinator (Matthew Coar, Solid Waste Director) at 570-253-9727.",
+          "sources": [
+            "pa_dep_recycling"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Wayne County Solid Waste Department / Recycling Coordinator (Matthew Coar, Solid Waste Director) at 570-253-9727.",
+          "sources": [
+            "pa_dep_recycling"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Cherry Ridge township's policy for propane tanks, so it won't guess. Call Wayne County Solid Waste Department / Recycling Coordinator (Matthew Coar, Solid Waste Director) at 570-253-9727.",
+          "sources": [
+            "pa_dep_recycling"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Cherry Ridge township sends these, so it won't guess. Never put one in the trash or recycling. Call Wayne County Solid Waste Department / Recycling Coordinator (Matthew Coar, Solid Waste Director) at 570-253-9727.",
+          "sources": [
+            "pa_wayne_recycling"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Wayne County Solid Waste Department / Recycling Coordinator (Matthew Coar, Solid Waste Director) at 570-253-9727.",
+          "sources": [
+            "pa_dep_recycling"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "pa_wayne_recycling"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

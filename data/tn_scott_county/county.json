@@ -1,0 +1,266 @@
+{
+ "_about": "Scott County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Scott County",
+ "state": "TN",
+ "sources": {
+  "tn_scott_recycling": {
+   "title": "Scott County, TN: Recycling Center",
+   "url": "https://scottcounty.com/community/recycling-center/",
+   "date": "undated web page"
+  },
+  "tn_scott_moving": {
+   "title": "Scott County, TN: Moving to Scott County (trash collection, recycling phone)",
+   "url": "http://scottcounty.com/moving-to-scott-county/",
+   "date": "undated web page"
+  },
+  "tn_tdec_bopae": {
+   "title": "TDEC Household Batteries, Oil, Paint, Antifreeze, and Electronics (BOPAE)",
+   "url": "https://www.tn.gov/environment/program-areas/solid-waste/materials-management/bopae.html",
+   "date": "Updated October 2, 2026"
+  },
+  "tn_tdec_hhw": {
+   "title": "TDEC Household Hazardous Waste Program (HHW)",
+   "url": "https://www.tn.gov/environment/program-areas/solid-waste/materials-management/hhw-program.html",
+   "date": "Updated December 15, 2026"
+  },
+  "tn_tdec_hhw2026": {
+   "title": "TDEC 2026 Household Hazardous Waste Schedule (PDF)",
+   "url": "https://www.tn.gov/content/dam/tn/environment/solid-waste/2026-hhw-events.pdf",
+   "date": "2026 schedule"
+  }
+ },
+ "facilities": {
+  "scott_recycling_center": {
+   "name": "Scott County Recycling Center",
+   "address": "735 Scott High Drive, Huntsville, TN 37756",
+   "where": "Near the Scott County Justice Center.",
+   "phone": "423-663-9770",
+   "sources": [
+    "tn_scott_recycling",
+    "tn_scott_moving"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "07:30",
+      "17:30"
+     ]
+    ],
+    "Tue": [
+     [
+      "07:30",
+      "17:30"
+     ]
+    ],
+    "Wed": [
+     [
+      "07:30",
+      "17:30"
+     ]
+    ],
+    "Thu": [
+     [
+      "07:30",
+      "17:30"
+     ]
+    ],
+    "Fri": [
+     [
+      "07:30",
+      "17:30"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:00",
+      "16:30"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Mon-Fri 7:30 am-5:30 pm, Sat 8 am-4:30 pm, as the county's Recycling Center page says. The county's older 'Moving to Scott County' page says Mon-Fri 8 am-4:30 pm, so call 423-663-9770 if the hours matter.",
+    "The county lists no holiday closure dates."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "The county page sets no residency limit. It is the county's only listed drop-off site. Tires are limited to 4 per year per driver's license holder, then $1 each."
+   ],
+   "prep": [
+    "Accepts: cardboard and paperboard (clean), office paper, newspaper, mixed paper, #1 and #2 plastic bottles (empty, no lids), household appliances, televisions, electronics, aluminum cans, scrap steel and tin, used oil (free of water, mud and debris), automotive batteries, tires off the rim.",
+    "Not accepted: glass, large amounts of building materials, household furniture."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "facility",
+   "facility": "scott_recycling_center",
+   "why": "The county Recycling Center lists electronics and televisions as accepted. We could not confirm whether Tennessee bans electronics from the trash, so call 423-663-9770 before you go.",
+   "sources": [
+    "tn_scott_recycling"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county lists only #1 and #2 plastic bottles. Plastic bags are not listed. Call the Recycling Center at 423-663-9770.",
+   "sources": [
+    "tn_scott_recycling"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "No county or state page we could read says whether textiles are accepted. Call 423-663-9770, or donate usable items.",
+   "sources": [
+    "tn_scott_recycling"
+   ]
+  },
+  "yard_waste": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county Recycling Center does not list yard waste. Trash pickup is by private contractors in unincorporated areas and by the towns of Huntsville, Oneida and Winfield. Call 423-663-9770.",
+   "sources": [
+    "tn_scott_recycling",
+    "tn_scott_moving"
+   ]
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "TDEC says oil-based paint is hazardous, cannot go in the trash, and should be used up, given away, or taken to a county paint collection facility if there is one. The county lists none. Call 423-663-9770.",
+   "sources": [
+    "tn_tdec_bopae",
+    "tn_scott_recycling"
+   ]
+  },
+  "paint_latex": {
+   "route": "home",
+   "facility": null,
+   "why": "TDEC says it is illegal to put wet latex paint in landfills. Dry it with kitty litter, sawdust or shredded paper, then put it in the regular trash.",
+   "sources": [
+    "tn_tdec_bopae"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "home",
+   "facility": null,
+   "why": "TDEC says alkaline batteries sold after May 1996 have no mercury and may go in the regular trash. Tape the terminals on batteries over 9 volts. Lithium batteries of any kind may not go in the trash.",
+   "sources": [
+    "tn_tdec_bopae"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "verify",
+   "facility": null,
+   "why": "TDEC says NiCd, NiMH and lithium batteries must be recycled, not trashed or put in recycling bins. The county lists only automotive batteries. TDEC points to Earth911 and Call2Recycle for drop-off sites. Tape the terminals.",
+   "sources": [
+    "tn_tdec_bopae",
+    "tn_scott_recycling"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "facility",
+   "facility": "scott_recycling_center",
+   "why": "The county Recycling Center lists automotive batteries as accepted. TDEC says lead-acid batteries cannot go in the trash.",
+   "sources": [
+    "tn_scott_recycling",
+    "tn_tdec_bopae"
+   ]
+  },
+  "motor_oil": {
+   "route": "facility",
+   "facility": "scott_recycling_center",
+   "why": "The county Recycling Center takes used oil. It must be free of water, mud and debris. Do not mix it with antifreeze, gas or paint.",
+   "sources": [
+    "tn_scott_recycling",
+    "tn_tdec_bopae"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county lists no hazardous waste drop-off. TDEC runs free mobile collections each spring and fall and says it posts the schedule on its Household Hazardous Waste page. We could not confirm a Scott County stop. Check that page, or call TDEC at 888-891-8332 or the county at 423-663-2000.",
+   "sources": [
+    "tn_tdec_hhw",
+    "tn_tdec_hhw2026"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "Neither the county nor the state says what to do with empty aerosol cans. Call 423-663-9770.",
+   "sources": [
+    "tn_scott_recycling"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "TDEC hazardous waste events accept household aerosols, but we could not confirm a Scott County event. The county lists no aerosol drop-off.",
+   "sources": [
+    "tn_tdec_hhw",
+    "tn_tdec_hhw2026"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "TDEC hazardous waste events accept household aerosols and compressed gas, but we could not confirm a Scott County event. The county lists no aerosol drop-off.",
+   "sources": [
+    "tn_tdec_hhw",
+    "tn_tdec_hhw2026"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "facility",
+   "facility": "scott_recycling_center",
+   "why": "The county Recycling Center takes clean cardboard, paperboard, office paper, newspaper and mixed paper. Curbside service is private or by town; the pages we read do not say whether it takes recycling.",
+   "sources": [
+    "tn_scott_recycling",
+    "tn_scott_moving"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "Only one drop-off site",
+   "detail": "The county website lists one drop-off, the Recycling Center in Huntsville. No convenience centers or transfer stations are listed on the pages we read.",
+   "source": "tn_scott_recycling"
+  },
+  {
+   "topic": "Hours differ between county pages",
+   "detail": "The Recycling Center page says Mon-Fri 7:30-5:30 and Sat 8-4:30. The Moving to Scott County page says Mon-Fri 8-4:30. We use the Recycling Center page.",
+   "source": "tn_scott_moving"
+  },
+  {
+   "topic": "No HHW dates",
+   "detail": "TDEC mobile hazardous waste events are held in spring (late March to early June) and fall (September to early November). The TDEC page gives conflicting posting dates for the schedule. Scott County is not a permanent or year-round site. No event_dates given.",
+   "source": "tn_tdec_hhw"
+  },
+  {
+   "topic": "Trash pickup",
+   "detail": "Private contractors serve unincorporated areas (Have Garbage Will Travel, 423-663-3735). Huntsville, Oneida and Winfield handle trash for their residents.",
+   "source": "tn_scott_moving"
+  },
+  {
+   "topic": "Mercury bulbs and thermostats",
+   "detail": "TDEC's mercury law bars businesses and large buildings from trashing mercury bulbs. It sets no household ban. TDEC mobile events accept household bulbs and thermostats.",
+   "source": "tn_tdec_hhw"
+  }
+ ],
+ "contact": {
+  "name": "Scott County Recycling Center",
+  "phone": "423-663-9770",
+  "url": "https://scottcounty.com/community/recycling-center/"
+ },
+ "directory": {
+  "title": "TDEC Household Batteries, Oil, Paint, Antifreeze, and Electronics (BOPAE)",
+  "url": "https://www.tn.gov/environment/program-areas/solid-waste/materials-management/bopae.html",
+  "agency": "Tennessee Department of Environment and Conservation"
+ },
+ "unverified": "County pages are undated; the Moving page (older, Mon-Fri 8-4:30) conflicts with the Recycling Center page (used). Holiday closures not listed. TDEC BOPAE page and the 2026 HHW PDF returned 403 to the checker, so the home routes for latex paint and alkaline batteries, and whether Scott County is on the 2026 mobile schedule, could not be re-confirmed. The HHW program page was re-read (updated Dec 15, 2026). Whether town trash services take recycling and any state electronics or mercury trash-ban details were not confirmed.",
+ "layer_only": true
+}

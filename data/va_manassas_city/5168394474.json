@@ -1,0 +1,448 @@
+{
+  "region": "Manassas, Manassas city, VA",
+  "town": {
+    "name": "Manassas",
+    "county": "Manassas city, VA",
+    "geoid": "5168394474",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.manassasva.gov/public_works/trash___recycling/index.php, call City of Manassas Trashline at 703-257-8252.",
+  "sources": {
+    "va_manassas_hhw": {
+      "title": "City of Manassas: Household Hazardous Waste & Shredding",
+      "url": "https://www.manassasva.gov/public_works/trash___recycling/householdhazardouswaste.php",
+      "last_checked": "2026-12-15"
+    },
+    "va_manassas_recycling": {
+      "title": "City of Manassas: Recycling",
+      "url": "https://www.manassasva.gov/public_works/trash___recycling/recycling.php",
+      "last_checked": "2026-12-15"
+    },
+    "va_manassas_trash": {
+      "title": "City of Manassas: Trash",
+      "url": "https://www.manassasva.gov/public_works/trash___recycling/trash.php",
+      "last_checked": "2026-12-15"
+    },
+    "va_manassas_yard": {
+      "title": "City of Manassas: Yard Waste",
+      "url": "https://www.manassasva.gov/public_works/trash___recycling/yard_waste.php",
+      "last_checked": "2026-12-15"
+    },
+    "va_manassas_bulk": {
+      "title": "City of Manassas: Bulk Waste & Large Items",
+      "url": "https://www.manassasva.gov/public_works/trash___recycling/bulk_waste___large_items.php",
+      "last_checked": "2026-12-15"
+    },
+    "manassas_items_1": {
+      "title": "Manassas: Recycling information",
+      "url": "https://www.deq.virginia.gov/",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "Resident only",
+      "detail": "The household hazardous waste days are free for City of Manassas residents. Proof of residency may be required. Manassas is an independent city, not part of Prince William County, so county sites were not used.",
+      "source": "va_manassas_hhw"
+    },
+    {
+      "topic": "Few dates",
+      "detail": "Only six drop-off days are posted for 2027. Electronics and shredding are on May 1 and October 2 only. No dates after Dec 15, 2026 other than these.",
+      "source": "va_manassas_hhw"
+    },
+    {
+      "topic": "Glass",
+      "detail": "Glass bottles and jars are not collected at the curb. Take them to the purple glass bin at 8500 Public Works Drive, open any time.",
+      "source": "va_manassas_recycling"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Manassas city's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "va_manassas_hhw"
+    }
+  ],
+  "facilities": {
+    "manassas_transfer_station": {
+      "name": "Manassas Transfer Station (RecycleFest / household hazardous waste days)",
+      "address": "8305 Quarry Road, Manassas, VA 20110",
+      "where": "Off Liberia Avenue.",
+      "regular_hours": {},
+      "phone": "703-257-8252",
+      "sources": [
+        "va_manassas_hhw"
+      ],
+      "schedule_notes": [
+        "Free household hazardous waste days run 8 a.m. to noon on 2027-04-03, 05-01, 06-05, 09-04, 10-02 and 11-06.",
+        "Electronics and secure document shredding are taken only on May 1 and October 2, 2027.",
+        "The city page lists no hours for other days at this site, and no 2026 dates after Dec 15."
+      ],
+      "closures": [],
+      "closures_checked": false,
+      "eligibility_known": true,
+      "eligibility": [
+        "Free for City of Manassas residents. Proof of residency may be required."
+      ],
+      "prep": [
+        "Bring proof that you live in the City of Manassas.",
+        "Shredding has a four-box limit and no business waste."
+      ],
+      "event_dates": {
+        "2027-04-03": [
+          [
+            "08:00",
+            "12:00"
+          ]
+        ],
+        "2027-05-01": [
+          [
+            "08:00",
+            "12:00"
+          ]
+        ],
+        "2027-06-05": [
+          [
+            "08:00",
+            "12:00"
+          ]
+        ],
+        "2027-09-04": [
+          [
+            "08:00",
+            "12:00"
+          ]
+        ],
+        "2027-10-02": [
+          [
+            "08:00",
+            "12:00"
+          ]
+        ],
+        "2027-11-06": [
+          [
+            "08:00",
+            "12:00"
+          ]
+        ]
+      }
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "facility",
+        "facility": "manassas_transfer_station",
+        "why": "The city takes electronics free at the May 1 and October 2, 2027 events at the Manassas Transfer Station. For TVs and computer monitors you can also call 703-257-8252 to schedule a curbside pickup. The city page also lists Best Buy (7665 Sudley Rd), which has limits, and Potomac Metals; call first. The city page does not say whether Virginia law bans electronics from the trash.",
+        "sources": [
+          "va_manassas_hhw"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "facility",
+        "facility": "manassas_transfer_station",
+        "why": "The city takes electronics free at the May 1 and October 2, 2027 events at the Manassas Transfer Station. For TVs and computer monitors you can also call 703-257-8252 to schedule a curbside pickup. The city page also lists Best Buy (7665 Sudley Rd), which has limits, and Potomac Metals; call first. The city page does not say whether Virginia law bans electronics from the trash.",
+        "sources": [
+          "va_manassas_hhw"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The city says no plastic bags in curbside recycling. The city page does not say where to drop them off, so ask the city at 703-257-8252. Call City of Manassas Trashline at 703-257-8252.",
+        "sources": [
+          "va_manassas_recycling"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "facility",
+          "facility": "manassas_transfer_station",
+          "why": "The city page lists paint and petroleum products on its household hazardous waste days (8 a.m. to noon, next on April 3, 2027) at the Manassas Transfer Station, for City of Manassas residents.",
+          "sources": [
+            "va_manassas_hhw"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "facility",
+          "facility": "manassas_transfer_station",
+          "why": "The city page lists paint on its household hazardous waste days (8 a.m. to noon, next on April 3, 2027) at the Manassas Transfer Station. It does not say whether dried latex paint may go in the trash.",
+          "sources": [
+            "va_manassas_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "facility",
+          "facility": "manassas_transfer_station",
+          "why": "The city page lists paint and petroleum products on its household hazardous waste days (8 a.m. to noon, next on April 3, 2027) at the Manassas Transfer Station, for City of Manassas residents.",
+          "sources": [
+            "va_manassas_hhw"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "facility",
+          "facility": "manassas_transfer_station",
+          "why": "The city page lists batteries (no types given) on its household hazardous waste days (8 a.m. to noon, next on April 3, 2027) at the Manassas Transfer Station.",
+          "sources": [
+            "va_manassas_hhw"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "facility",
+          "facility": "manassas_transfer_station",
+          "why": "The city page lists batteries (no types given) on its household hazardous waste days (8 a.m. to noon, next on April 3, 2027) at the Manassas Transfer Station. Ask first about lithium and button cells.",
+          "sources": [
+            "va_manassas_hhw"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "The city page lists 'batteries' for its household hazardous waste days but does not say if car batteries count. Call 703-257-8252 before you go. Call City of Manassas Trashline at 703-257-8252.",
+          "sources": [
+            "va_manassas_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. The city page lists batteries (no types given) on its household hazardous waste days (8 a.m. to noon, next on April 3, 2027) at the Manassas Transfer Station. The city page lists batteries (no types given) on its household hazardous waste days (8 a.m. to noon, next on April 3, 2027) at the Manassas Transfer Station. Ask first about lithium and button cells. The city page lists 'batteries' for its household hazardous waste days but does not say if car batteries count. Call 703-257-8252 before you go. Call City of Manassas Trashline at 703-257-8252.",
+          "sources": [
+            "va_manassas_hhw"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "facility",
+        "facility": "manassas_transfer_station",
+        "why": "The city page lists motor oil and other petroleum products on its household hazardous waste days (8 a.m. to noon, next on April 3, 2027) at the Manassas Transfer Station.",
+        "sources": [
+          "va_manassas_hhw"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "facility",
+        "facility": "manassas_transfer_station",
+        "why": "The city page lists drain cleaners, herbicides, insecticides, fertilizers, swimming pool chemicals, gasoline, glues and more on its household hazardous waste days (8 a.m. to noon, next on April 3, 2027) at the Manassas Transfer Station.",
+        "sources": [
+          "va_manassas_hhw"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The city pages do not list a textile drop-off. Ask the city at 703-257-8252. Call City of Manassas Trashline at 703-257-8252.",
+        "sources": [
+          "va_manassas_recycling"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "home",
+        "why": "No trip needed: the city collects yard waste at the curb every Monday, all year. Use paper yard waste bags or marked containers, not plastic bags. Brush must be bundled, 4 feet or shorter and 3 inches or thinner. Set it out Sunday night.",
+        "sources": [
+          "va_manassas_yard"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "va_manassas_recycling"
+        ],
+        "why": "OneTrip couldn't confirm Manassas's curbside pickup for paper and cardboard. Call City of Manassas Trashline at 703-257-8252."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The city pages do not mention aerosol cans. Ask the city at 703-257-8252. Call City of Manassas Trashline at 703-257-8252.",
+          "sources": [
+            "va_manassas_hhw"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "The city page lists paint and petroleum products but does not name aerosol cans or spray paint. Ask the city at 703-257-8252 before you go. Call City of Manassas Trashline at 703-257-8252.",
+          "sources": [
+            "va_manassas_hhw"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "The city pages do not mention aerosol cans. Ask the city at 703-257-8252. Call City of Manassas Trashline at 703-257-8252.",
+          "sources": [
+            "va_manassas_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. The city page lists paint and petroleum products but does not name aerosol cans or spray paint. Ask the city at 703-257-8252 before you go. The city pages do not mention aerosol cans. Ask the city at 703-257-8252. Call City of Manassas Trashline at 703-257-8252.",
+          "sources": [
+            "va_manassas_hhw"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Manassas's policy for bottles and cans, so it won't guess. Call City of Manassas Trashline at 703-257-8252.",
+        "sources": [
+          "manassas_items_1"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Manassas's policy for fluorescent tubes, so it won't guess. Call City of Manassas Trashline at 703-257-8252.",
+          "sources": [
+            "manassas_items_1"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Manassas's policy for CFLs, so it won't guess. Call City of Manassas Trashline at 703-257-8252.",
+          "sources": [
+            "manassas_items_1"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Manassas's policy for LED and older-style bulbs, so it won't guess. Call City of Manassas Trashline at 703-257-8252.",
+          "sources": [
+            "manassas_items_1"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call City of Manassas Trashline at 703-257-8252.",
+          "sources": [
+            "manassas_items_1"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Manassas's policy for car tires, so it won't guess. Call City of Manassas Trashline at 703-257-8252.",
+        "sources": [
+          "manassas_items_1"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Manassas's policy for fridges, freezers and other cooling appliances, so it won't guess. Call City of Manassas Trashline at 703-257-8252.",
+          "sources": [
+            "manassas_items_1"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Manassas's policy for large appliances, so it won't guess. Call City of Manassas Trashline at 703-257-8252.",
+          "sources": [
+            "manassas_items_1"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Manassas's policy for scrap metal, so it won't guess. Call City of Manassas Trashline at 703-257-8252.",
+          "sources": [
+            "manassas_items_1"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call City of Manassas Trashline at 703-257-8252.",
+          "sources": [
+            "manassas_items_1"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Manassas's policy for propane tanks, so it won't guess. Call City of Manassas Trashline at 703-257-8252.",
+          "sources": [
+            "manassas_items_1"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Manassas sends these, so it won't guess. Never put one in the trash or recycling. Call City of Manassas Trashline at 703-257-8252.",
+          "sources": [
+            "va_manassas_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call City of Manassas Trashline at 703-257-8252.",
+          "sources": [
+            "manassas_items_1"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "va_manassas_hhw"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

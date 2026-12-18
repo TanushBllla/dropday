@@ -1,0 +1,333 @@
+{
+ "_about": "Randolph County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Randolph County",
+ "state": "AR",
+ "sources": {
+  "ar_deq_rswmd": {
+   "title": "DEQ Regional Solid Waste Management Districts (Northeast Arkansas RSWMD: Clay, Greene, Lawrence, Randolph)",
+   "url": "https://www.adeq.state.ar.us/sw/programs/rswmd.aspx?D_District=Northeast%20Arkansas%20RSWMD",
+   "date": "undated web page"
+  },
+  "ar_nea_home": {
+   "title": "NEA Regional Solid Waste home page",
+   "url": "https://www.nealandfill.com",
+   "date": "undated web page (copyright 2026; holiday notice current Dec 2026)"
+  },
+  "ar_nea_recycling": {
+   "title": "NEA Regional Solid Waste: Recycling",
+   "url": "https://www.nealandfill.com/recycling",
+   "date": "undated web page (copyright 2026)"
+  },
+  "ar_nea_hours": {
+   "title": "NEA Regional Solid Waste: Location & Hours (with 2027 holiday schedule)",
+   "url": "https://www.nealandfill.com/location-hours",
+   "date": "undated web page, 2027 holiday schedule (copyright 2026)"
+  },
+  "ar_nea_dropoffs": {
+   "title": "NEA Regional Solid Waste: Recycling Drop Off Locations",
+   "url": "https://www.nealandfill.com/location-hours/recycling-drop-off-locations",
+   "date": "undated web page (copyright 2026)"
+  },
+  "ar_nea_dumping": {
+   "title": "NEA Regional Solid Waste: Dumping and disposal rates",
+   "url": "https://www.nealandfill.com/dumping",
+   "date": "undated web page (copyright 2026)"
+  },
+  "ar_deq_electronics": {
+   "title": "DEQ: Electronics Reuse and Recycling",
+   "url": "https://www.adeq.state.ar.us/poa/recycling/electronics.aspx",
+   "date": "undated web page"
+  },
+  "ar_deq_ewaste": {
+   "title": "DEQ: E-waste Collection Centers",
+   "url": "https://www.adeq.state.ar.us/poa/recycling/ewaste.aspx",
+   "date": "undated web page"
+  },
+  "ar_deq_hhw": {
+   "title": "DEQ: Household Hazardous Waste Collection Centers",
+   "url": "https://www.adeq.state.ar.us/poa/recycling/hazwaste.aspx",
+   "date": "undated web page"
+  },
+  "ar_deq_recycling": {
+   "title": "DEQ: Recycling Information",
+   "url": "https://www.adeq.state.ar.us/poa/recycling/",
+   "date": "undated web page"
+  }
+ },
+ "facilities": {
+  "ar_nea_landfill": {
+   "name": "NEA Regional Solid Waste (landfill and recycling center)",
+   "address": "1810 Greene Rd 890, Paragould, AR 72450",
+   "where": "Greene County. Serves Clay, Greene, Lawrence and Randolph counties.",
+   "phone": "(870) 239-5572",
+   "sources": [
+    "ar_nea_home",
+    "ar_nea_hours",
+    "ar_nea_recycling",
+    "ar_nea_dumping"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "07:30",
+      "16:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "07:30",
+      "16:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "07:30",
+      "16:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "07:30",
+      "16:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "07:30",
+      "16:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Last load accepted at 3:45 PM. Gate closes at 4:00 PM.",
+    "New customers must arrive by 3:00 PM.",
+    "Closed Friday, December 18, 2026, 11:00 AM to 12:00 PM for a monthly safety meeting.",
+    "Closed Saturday and Sunday."
+   ],
+   "closures": [
+    "2026-12-24",
+    "2026-12-25",
+    "2027-01-01",
+    "2027-05-31",
+    "2027-07-05",
+    "2027-09-06",
+    "2027-11-11",
+    "2027-11-25",
+    "2027-11-26",
+    "2027-12-23",
+    "2027-12-24"
+   ],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "The district says it services all of Clay, Greene, Lawrence and Randolph counties."
+   ],
+   "prep": [
+    "Landfill trash is charged by the cubic yard ($13.00 per yard loose trash, $3.50 per yard wood waste). Recycling is free if it meets the rules.",
+    "Clean recyclables. Do not bring hazardous waste or grass clippings.",
+    "The district's page says to take oil, auto batteries and electronics to the 'recycling center (see our location)' and does not name the site. Call (870) 239-5572 to confirm before you drive."
+   ]
+  },
+  "ar_randolph_transfer": {
+   "name": "Randolph County Transfer Station and recycling drop-off",
+   "address": "145 Landfill Rd, Pocahontas, AR 72455",
+   "where": "Randolph County. Listed by the district as the Pocahontas recycling drop-off.",
+   "phone": "(870) 892-5128",
+   "sources": [
+    "ar_nea_dropoffs",
+    "ar_nea_home"
+   ],
+   "regular_hours": {},
+   "schedule_notes": [
+    "The district posts no hours for this site. Call before you go."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": false,
+   "eligibility": [],
+   "prep": [
+    "Recyclables must be clean. Bundle cardboard and newspaper separately. Plastic bottles need a #1 or #2 symbol."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "facility",
+   "facility": "ar_nea_landfill",
+   "why": "The district's recycling page lists computers, monitors, laptops, keyboards, phones and anything with a circuit board or cord. It says to take them to the recycling center. The state has not started its landfill ban on e-waste, so trash is legal unless a local landfill restricts it. The Randolph site at 145 Landfill Rd has no posted hours. Call first.",
+   "sources": [
+    "ar_nea_recycling",
+    "ar_nea_hours",
+    "ar_deq_electronics"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "The district does not recycle plastic bags or garbage bags. It says to take plastic bags back to a store that has a recycling bin, such as Walmart or Lowe's. Check with the store.",
+   "sources": [
+    "ar_nea_recycling"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "The district's pages do not list clothing or textiles. Call the district at (870) 239-5572 to ask.",
+   "sources": [
+    "ar_nea_recycling"
+   ]
+  },
+  "yard_waste": {
+   "route": "facility",
+   "facility": "ar_nea_landfill",
+   "why": "The landfill takes wood waste such as brush, limbs and clean wood for $3.50 per yard. It does not accept grass clippings. Arkansas law allows burning only your own yard waste from your own yard.",
+   "sources": [
+    "ar_nea_home",
+    "ar_nea_dumping"
+   ]
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "The district's pages do not list paint. The landfill does not take hazardous waste, and its recycling table says no paint cans. DEQ lists no household hazardous waste center in Randolph County. Call the district at (870) 239-5572.",
+   "sources": [
+    "ar_nea_home",
+    "ar_nea_recycling",
+    "ar_deq_hhw"
+   ]
+  },
+  "paint_latex": {
+   "route": "verify",
+   "facility": null,
+   "why": "Neither the district nor the state says how to dispose of latex paint. DEQ lists no household hazardous waste center in Randolph County. Call the district at (870) 239-5572.",
+   "sources": [
+    "ar_nea_recycling",
+    "ar_deq_hhw"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "verify",
+   "facility": null,
+   "why": "Neither the district nor the state says what to do with alkaline batteries. Call the district at (870) 239-5572.",
+   "sources": [
+    "ar_nea_recycling",
+    "ar_deq_hhw"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "verify",
+   "facility": null,
+   "why": "The district lists only car (auto) batteries, not rechargeable, lithium or button batteries. DEQ says household hazardous waste centers take household batteries, but none is listed in Randolph County. Call the district at (870) 239-5572.",
+   "sources": [
+    "ar_nea_recycling",
+    "ar_deq_hhw"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "facility",
+   "facility": "ar_nea_landfill",
+   "why": "The district's recycling page lists auto batteries, to be taken to the recycling center. The Randolph site at 145 Landfill Rd has no posted hours. Call first.",
+   "sources": [
+    "ar_nea_recycling",
+    "ar_nea_hours"
+   ]
+  },
+  "motor_oil": {
+   "route": "facility",
+   "facility": "ar_nea_landfill",
+   "why": "The district's recycling page lists motor oil, hydraulic fluid, diesel fuel and transmission fluid, to be taken to the recycling center. Do not mix in water, antifreeze or debris. The Randolph site at 145 Landfill Rd has no posted hours. Call first.",
+   "sources": [
+    "ar_nea_recycling",
+    "ar_nea_hours"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "The landfill does not accept hazardous waste. DEQ lists no household hazardous waste center in Randolph County. Call the district at (870) 239-5572.",
+   "sources": [
+    "ar_nea_home",
+    "ar_deq_hhw"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "The district's recycling table says no aerosol cans and no paint cans. It does not say how to throw them out. Call the district at (870) 239-5572.",
+   "sources": [
+    "ar_nea_recycling"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "The district does not accept aerosol or paint cans for recycling, and the landfill does not take hazardous waste. Call the district at (870) 239-5572.",
+   "sources": [
+    "ar_nea_home",
+    "ar_nea_recycling"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "The district does not accept aerosol cans for recycling, and the landfill does not take hazardous waste. Call the district at (870) 239-5572.",
+   "sources": [
+    "ar_nea_home",
+    "ar_nea_recycling"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "verify",
+   "facility": null,
+   "why": "The district takes corrugated cardboard, chipboard, newsprint and office paper at its recycling bins. Keep it clean and dry, and bundle cardboard. The Randolph bins at 145 Landfill Rd have no posted hours. The pages do not mention curbside pickup.",
+   "sources": [
+    "ar_nea_recycling",
+    "ar_nea_dropoffs"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "No hours posted for Randolph sites",
+   "detail": "The district lists recycling drop-offs at 145 Landfill Rd, Pocahontas, but posts no hours or staffing for it. The only posted hours are for the Paragould site (Mon-Fri 7:30 AM to 4:00 PM).",
+   "source": "ar_nea_dropoffs"
+  },
+  {
+   "topic": "Electronics may go in the trash",
+   "detail": "DEQ says Arkansas's landfill ban on e-waste has not been put into place, so residents can dispose of e-waste with household items unless a local landfill restricts it.",
+   "source": "ar_deq_electronics"
+  },
+  {
+   "topic": "No household hazardous waste center found in Randolph County",
+   "detail": "DEQ's list of household hazardous waste collection centers has no Randolph County entry. The district landfill does not accept hazardous waste.",
+   "source": "ar_deq_hhw"
+  },
+  {
+   "topic": "Recycling table wording",
+   "detail": "The district's table says to take motor oil, auto batteries, electronics and appliances to the 'recycling center (see our location)'. It does not say which site. We route to the Paragould site because it has posted hours.",
+   "source": "ar_nea_recycling"
+  },
+  {
+   "topic": "Holiday closures",
+   "detail": "The district posts 2027 holiday closures and a current notice for Christmas Eve, Christmas Day and New Year's Day. The 2026 dates are our reading of that notice.",
+   "source": "ar_nea_hours"
+  },
+  {
+   "topic": "No state paint or battery program found",
+   "detail": "We found no official Arkansas paint, mercury thermostat or battery stewardship drop-off list in the pages checked.",
+   "source": "ar_deq_recycling"
+  }
+ ],
+ "contact": {
+  "name": "NEA Regional Solid Waste (Northeast Arkansas RSWMD)",
+  "phone": "(870) 239-5572",
+  "url": "https://www.nealandfill.com"
+ },
+ "directory": {
+  "title": "Regional Solid Waste Management Districts",
+  "url": "https://www.adeq.state.ar.us/sw/programs/rswmd.aspx",
+  "agency": "Arkansas Division of Environmental Quality"
+ },
+ "unverified": "Rechecked against the district and DEQ pages on 2026-12-16. Not checked: the Randolph County website, the City of Pocahontas, ADEQ's e-waste collection center search results for Randolph County (needs a form submit), the district's price sheet and flyer PDFs, Arkansas battery and mercury laws, and any paint stewardship program. Hours of the Randolph drop-off are unknown. The 2026 closure dates (Dec 24, Dec 25, Jan 1) are read from the district's notice, which names the holidays without dates.",
+ "layer_only": true
+}

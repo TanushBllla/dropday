@@ -161,10 +161,10 @@ try:
     time.sleep(1.8)  # the page stays quiet for 1.5 s before it starts announcing changes
     shot("1-start")
     no_sideways("start")
-    check("masthead names the verified towns",
-          "Burlington County towns" in text_of(".mast-cov") and "Old Bridge Township" in text_of(".mast-cov"),
+    check("masthead names the covered towns",
+          "Burlington County towns" in text_of(".mast-cov") and "Middlesex County towns" in text_of(".mast-cov"),
           text_of(".mast-cov")[:120])
-    check("town shows a coverage chip", "Verified town" in text_of("#town-note"), text_of("#town-note")[:80])
+    check("town shows a coverage chip", "Ready to plan" in text_of("#town-note"), text_of("#town-note")[:80])
     check("photo readiness is stated", js("document.querySelector('#photo-path') !== null"))
 
     # Nothing typed: a message beside the box, not a silent no-op.
@@ -215,7 +215,7 @@ try:
           "Chesterfield Township" in text_of("#plan .trip-where") and "Any day" in text_of("#plan .trip-day"))
     check("not-covered item sits apart with a fix link",
           js("document.querySelectorAll('#plan .check-first a.dd-jump').length") == 1, text_of("#plan .check-first")[:120])
-    check("coverage reads 3 of 4", "3 of 4 items placed" in text_of("#plan .coverage"), text_of("#plan .coverage"))
+    check("coverage reads 3 of 4", "3 of 4 items sorted" in text_of("#plan .coverage"), text_of("#plan .coverage"))
     check("trip update is announced", "Trip plan for Chesterfield Township" in text_of("#dd-live"), text_of("#dd-live"))
 
     # Remove the mattress: the row goes, focus stays on the page, the plan follows.
@@ -251,10 +251,10 @@ try:
     check("each stop has tickable items", js("document.querySelectorAll('#plan .stop .tick input[type=checkbox]').length") == 4)
     click("document.querySelector('#plan .stop .tick input')")
     check("an item can be ticked off", js("document.querySelector('#plan .stop .tick input').checked === true"))
-    check("rules are open, sources are folded",
-          js("document.querySelector('#plan .stop details.fold').open === true && "
-             "[...document.querySelectorAll('#plan .stop details.fold')].some(d => !d.open && d.innerText.includes('Official sources'))"))
-    js("[...document.querySelectorAll('#plan .stop details.fold')].find(d => !d.open).querySelector('summary').click()")
+    check("what to know shows, details and sources are folded",
+          js("document.querySelector('#plan .stop .before li').checkVisibility() && "
+             "!document.querySelector('#plan .stop details[open]') && [...document.querySelectorAll('#plan .stop details.fold')].some(d => !d.open && d.innerText.includes('Official sources'))"))
+    js("[...document.querySelectorAll('#plan .stop details.fold')].find(d => d.innerText.includes('Official sources')).querySelector('summary').click()")
     check("sources open on demand", js("document.querySelectorAll('#plan .stop details.fold[open] .sources a').length > 0"))
     shot("4-trip")
     no_sideways("trip")
@@ -328,12 +328,12 @@ try:
     # that already shows text: the first key replaces the old text.
     js("document.querySelector('#town input').focus()")
     time.sleep(0.3)
-    type_keys("Cherry Hill")
+    type_keys("Voorhees")
     time.sleep(0.5)
-    check("typing a town replaces the one shown", js("document.querySelector('#town input').value") == "Cherry Hill",
+    check("typing a town replaces the one shown", js("document.querySelector('#town input').value") == "Voorhees",
           js("document.querySelector('#town input').value"))
     check("the town list narrows as you type",
-          js("(l => l.length >= 1 && l.every(li => li.innerText.toLowerCase().includes('cherry hill')))"
+          js("(l => l.length >= 1 && l.every(li => li.innerText.toLowerCase().includes('voorhees')))"
              "([...document.querySelectorAll('ul[class*=option] li')].filter(li => li.offsetParent !== null))"),
           js("[...document.querySelectorAll('ul[class*=option] li')].filter(li => li.offsetParent !== null)"
              ".map(li => li.innerText.trim()).slice(0, 4).join(' | ')"))
@@ -343,7 +343,7 @@ try:
     plan = text_of("#plan")
     check("directory-only town shows no stops or hours",
           js("document.querySelector('#plan .stop') === null && document.querySelector('#plan .visit-time') === null"))
-    check("directory-only result says so", "Directory only" in plan and "hasn't verified" in plan)
+    check("directory-only result says so", "Directory only" in plan and "doesn't cover this town's own policies" in plan)
     check("directory-only town in a confirmed county shows the county's drop-off, marked county level",
           "County level only" in plan and "Camden County hazardous waste drop-off" in plan and "Perina Boulevard" in plan)
     check("compare is hidden for a directory-only town", js("document.querySelector('.compare-box') === null || "

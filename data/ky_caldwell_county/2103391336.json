@@ -1,0 +1,403 @@
+{
+  "region": "Fredonia area, Caldwell County, KY",
+  "town": {
+    "name": "Fredonia area",
+    "county": "Caldwell County, KY",
+    "geoid": "2103391336",
+    "area": true
+  },
+  "fallback_contact": "Check https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Documents/Solid%20Waste%20Coordinators.pdf, call Caldwell County Solid Waste Coordinator (Lynn Williams) at 270-365-5199.",
+  "sources": {
+    "ky_eec_recfac": {
+      "title": "Kentucky Recycling Facilities By County (Energy and Environment Cabinet)",
+      "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Documents/RecyclingFacilities.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "ky_eec_swc": {
+      "title": "Solid Waste Coordinators list (Energy and Environment Cabinet)",
+      "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Documents/Solid%20Waste%20Coordinators.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "ky_eec_escrap": {
+      "title": "E-Scrap Laws (Energy and Environment Cabinet)",
+      "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Pages/e-scrap-laws.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "ky_eec_batteries": {
+      "title": "Household Batteries fact sheet (Division of Waste Management)",
+      "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/Fact%20Sheets/Fact_sheet_Batteries.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "ky_eec_paint": {
+      "title": "Paint disposal fact sheet (Division of Waste Management)",
+      "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/Fact%20Sheets/Paintdisposalfactsheet.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "ky_dep_swmp_fy26": {
+      "title": "FY2026 Solid Waste Management Plan Annual Report (Dept. for Environmental Protection)",
+      "url": "https://apps.legislature.ky.gov/CommitteeDocuments/262/44418/July%202%202026%20Dept%20for%20Environmental%20Protection%20Solid%20Waste%20Management%20Plan%20Annual%20Report%20Fiscal%20Year%202026.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "ky_eec_recycling": {
+      "title": "Recycling, Composting, Household Hazardous Waste (Energy and Environment Cabinet)",
+      "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Pages/default.aspx",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "County website blocked",
+      "detail": "caldwellcounty.ky.gov could not be opened (connection reset), so county hours and fees were not read. Facts come from the state's recycling directory dated 2025-07-11.",
+      "source": "ky_eec_recfac"
+    },
+    {
+      "topic": "No open hours posted",
+      "detail": "No facility has posted hours in the sources, so no item is routed to a facility.",
+      "source": "ky_eec_recfac"
+    },
+    {
+      "topic": "Directory address conflict",
+      "detail": "The recycling center is listed at 400 Eagon St. and also 200 Eagon St. in the same entry.",
+      "source": "ky_eec_recfac"
+    },
+    {
+      "topic": "Battery trash ban coming",
+      "detail": "SB 49 bars covered batteries from trash and recycling bins. The state report does not give the start date. The stewardship program is expected by March 2027.",
+      "source": "ky_dep_swmp_fy26"
+    },
+    {
+      "topic": "No 2027 event dates",
+      "detail": "No household hazardous waste event for Caldwell County was found.",
+      "source": "ky_eec_recycling"
+    },
+    {
+      "topic": "Old state fact sheets",
+      "detail": "The battery and paint fact sheets are dated 2017. The county website could not be opened, and only commercial listings (not official) show hours, so none are used.",
+      "source": "ky_eec_batteries"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Caldwell County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "ky_eec_recfac"
+    }
+  ],
+  "facilities": {},
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "Kentucky does not ban household electronics from the trash, if your garbage hauler and landfill accept them. The state encourages recycling. The state directory lists e-scrap at the county recycling center and at A & C Recycling (215 S Darby St, 270-365-0219), but no hours are posted. Call the county solid waste coordinator at 270-365-5199. Call Caldwell County Solid Waste Coordinator (Lynn Williams) at 270-365-5199.",
+        "sources": [
+          "ky_eec_escrap",
+          "ky_eec_recfac"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "Kentucky does not ban household electronics from the trash, if your garbage hauler and landfill accept them. The state encourages recycling. The state directory lists e-scrap at the county recycling center and at A & C Recycling (215 S Darby St, 270-365-0219), but no hours are posted. Call the county solid waste coordinator at 270-365-5199. Call Caldwell County Solid Waste Coordinator (Lynn Williams) at 270-365-5199.",
+        "sources": [
+          "ky_eec_escrap",
+          "ky_eec_recfac"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "No Caldwell County or state page says whether plastic bags are accepted. The county center lists only #1 and #2 bottles and jugs. Call the county solid waste coordinator at 270-365-5199. Call Caldwell County Solid Waste Coordinator (Lynn Williams) at 270-365-5199.",
+        "sources": [
+          "ky_eec_recfac"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "The state says oil-based paint should not be left to evaporate. Ask the county solid waste coordinator how to handle it. Call the county solid waste coordinator at 270-365-5199. Call Caldwell County Solid Waste Coordinator (Lynn Williams) at 270-365-5199.",
+          "sources": [
+            "ky_eec_paint"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "home",
+          "why": "No trip needed: a 2017 state fact sheet says to dry small amounts of latex paint with cat litter or a hardener, then set the open can out for garbage pickup. Use it up or donate good paint first.",
+          "sources": [
+            "ky_eec_paint"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. The state says oil-based paint should not be left to evaporate. Ask the county solid waste coordinator how to handle it. Call the county solid waste coordinator at 270-365-5199. No trip needed: a 2017 state fact sheet says to dry small amounts of latex paint with cat litter or a hardener, then set the open can out for garbage pickup. Use it up or donate good paint first. Call Caldwell County Solid Waste Coordinator (Lynn Williams) at 270-365-5199.",
+          "sources": [
+            "ky_eec_paint"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "A 2017 state fact sheet says households may put dry-cell batteries (alkaline, zinc-carbon) in the trash. A 2026 state law (SB 49) now bars covered batteries from trash and recycling bins, and the state's 2026 report does not say when. Ask the county solid waste coordinator at 270-365-5199 before you throw them out. Call Caldwell County Solid Waste Coordinator (Lynn Williams) at 270-365-5199.",
+          "sources": [
+            "ky_eec_batteries",
+            "ky_dep_swmp_fy26"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "The 2017 state fact sheet says some stores take button-cell batteries. A 2026 state law (SB 49) bars covered batteries from trash and recycling bins, and the state's 2026 report does not say when. A stewardship program is expected by March 2027. Lithium batteries are a fire risk, so ask the county first. Call the county solid waste coordinator at 270-365-5199. Call Caldwell County Solid Waste Coordinator (Lynn Williams) at 270-365-5199.",
+          "sources": [
+            "ky_eec_batteries",
+            "ky_dep_swmp_fy26"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "The state says to give car batteries to the store when you buy a new one. A & C Recycling (215 S Darby St, 270-365-0219) lists car batteries, but posts no hours. Call first. Call Caldwell County Solid Waste Coordinator (Lynn Williams) at 270-365-5199.",
+          "sources": [
+            "ky_eec_batteries",
+            "ky_eec_recfac"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. A 2017 state fact sheet says households may put dry-cell batteries (alkaline, zinc-carbon) in the trash. A 2026 state law (SB 49) now bars covered batteries from trash and recycling bins, and the state's 2026 report does not say when. Ask the county solid waste coordinator at 270-365-5199 before you throw them out. The 2017 state fact sheet says some stores take button-cell batteries. A 2026 state law (SB 49) bars covered batteries from trash and recycling bins, and the state's 2026 report does not say when. A stewardship program is expected by March 2027. Lithium batteries are a fire risk, so ask the county first. Call the county solid waste coordinator at 270-365-5199. The state says to give car batteries to the store when you buy a new one. A & C Recycling (215 S Darby St, 270-365-0219) lists car batteries, but posts no hours. Call first. Call Caldwell County Solid Waste Coordinator (Lynn Williams) at 270-365-5199.",
+          "sources": [
+            "ky_eec_batteries",
+            "ky_dep_swmp_fy26",
+            "ky_eec_recfac"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "The county takes used oil at the Highway Garage, 945 Sandlick Road, on the 3rd Thursday of each month. No hours are posted, so call 270-365-6005 or 270-365-5199 first. Call Caldwell County Solid Waste Coordinator (Lynn Williams) at 270-365-5199.",
+        "sources": [
+          "ky_eec_recfac"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "No Caldwell County household hazardous waste program or event was found. Call the county solid waste coordinator at 270-365-5199. Call Caldwell County Solid Waste Coordinator (Lynn Williams) at 270-365-5199.",
+        "sources": [
+          "ky_eec_recycling"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "No official Caldwell County page lists clothing or textile drop-off. Call the county solid waste coordinator at 270-365-5199. Call Caldwell County Solid Waste Coordinator (Lynn Williams) at 270-365-5199.",
+        "sources": [
+          "ky_eec_recfac"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "The county runs a Recycling/Compost Center, but the state directory does not say it takes yard waste. Call the county solid waste coordinator at 270-365-5199. Call Caldwell County Solid Waste Coordinator (Lynn Williams) at 270-365-5199.",
+        "sources": [
+          "ky_eec_recfac"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "ky_eec_recfac"
+        ],
+        "why": "OneTrip couldn't confirm Fredonia area's curbside pickup for paper and cardboard. Call Caldwell County Solid Waste Coordinator (Lynn Williams) at 270-365-5199."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The county center lists steel and aluminum cans. No page mentions empty aerosol cans. Call the county solid waste coordinator at 270-365-5199. Call Caldwell County Solid Waste Coordinator (Lynn Williams) at 270-365-5199.",
+          "sources": [
+            "ky_eec_recfac"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "No Caldwell County or state page covers cans that still hold spray paint. Call the county solid waste coordinator at 270-365-5199. Call Caldwell County Solid Waste Coordinator (Lynn Williams) at 270-365-5199.",
+          "sources": [
+            "ky_eec_paint"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "No Caldwell County or state page covers cans that still hold product. Call the county solid waste coordinator at 270-365-5199. Call Caldwell County Solid Waste Coordinator (Lynn Williams) at 270-365-5199.",
+          "sources": [
+            "ky_eec_recycling"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. No Caldwell County or state page covers cans that still hold spray paint. Call the county solid waste coordinator at 270-365-5199. No Caldwell County or state page covers cans that still hold product. Call the county solid waste coordinator at 270-365-5199. Call Caldwell County Solid Waste Coordinator (Lynn Williams) at 270-365-5199.",
+          "sources": [
+            "ky_eec_paint",
+            "ky_eec_recycling"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Fredonia area's policy for bottles and cans, so it won't guess. Call Caldwell County Solid Waste Coordinator (Lynn Williams) at 270-365-5199.",
+        "sources": [
+          "ky_eec_recfac"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Fredonia area's policy for fluorescent tubes, so it won't guess. Call Caldwell County Solid Waste Coordinator (Lynn Williams) at 270-365-5199.",
+          "sources": [
+            "ky_eec_recfac"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Fredonia area's policy for CFLs, so it won't guess. Call Caldwell County Solid Waste Coordinator (Lynn Williams) at 270-365-5199.",
+          "sources": [
+            "ky_eec_recfac"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Fredonia area's policy for LED and older-style bulbs, so it won't guess. Call Caldwell County Solid Waste Coordinator (Lynn Williams) at 270-365-5199.",
+          "sources": [
+            "ky_eec_recfac"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Caldwell County Solid Waste Coordinator (Lynn Williams) at 270-365-5199.",
+          "sources": [
+            "ky_eec_recfac"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Fredonia area's policy for car tires, so it won't guess. Call Caldwell County Solid Waste Coordinator (Lynn Williams) at 270-365-5199.",
+        "sources": [
+          "ky_eec_recfac"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Fredonia area's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Caldwell County Solid Waste Coordinator (Lynn Williams) at 270-365-5199.",
+          "sources": [
+            "ky_eec_recfac"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Fredonia area's policy for large appliances, so it won't guess. Call Caldwell County Solid Waste Coordinator (Lynn Williams) at 270-365-5199.",
+          "sources": [
+            "ky_eec_recfac"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Fredonia area's policy for scrap metal, so it won't guess. Call Caldwell County Solid Waste Coordinator (Lynn Williams) at 270-365-5199.",
+          "sources": [
+            "ky_eec_recfac"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Caldwell County Solid Waste Coordinator (Lynn Williams) at 270-365-5199.",
+          "sources": [
+            "ky_eec_recfac"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Fredonia area's policy for propane tanks, so it won't guess. Call Caldwell County Solid Waste Coordinator (Lynn Williams) at 270-365-5199.",
+          "sources": [
+            "ky_eec_recfac"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Fredonia area sends these, so it won't guess. Never put one in the trash or recycling. Call Caldwell County Solid Waste Coordinator (Lynn Williams) at 270-365-5199.",
+          "sources": [
+            "ky_eec_recfac"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Caldwell County Solid Waste Coordinator (Lynn Williams) at 270-365-5199.",
+          "sources": [
+            "ky_eec_recfac"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "ky_eec_recfac"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

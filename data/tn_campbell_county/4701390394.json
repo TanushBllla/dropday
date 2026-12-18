@@ -1,0 +1,451 @@
+{
+  "region": "District 3 area, Campbell County, TN",
+  "town": {
+    "name": "District 3 area",
+    "county": "Campbell County, TN",
+    "geoid": "4701390394",
+    "area": true
+  },
+  "fallback_contact": "Check https://campbellcountytn.gov/departments/sanitation/, call Campbell County Sanitation Department (Director David Adkins) at 423-562-1811.",
+  "sources": {
+    "tn_cc_sanitation": {
+      "title": "Campbell County Sanitation Department (convenience centers, MRF)",
+      "url": "https://campbellcountytn.gov/departments/sanitation/",
+      "last_checked": "2026-12-15"
+    },
+    "tn_tdec_bopae": {
+      "title": "TDEC Household Batteries, Oil, Paint, Antifreeze, and Electronics (BOPAE)",
+      "url": "https://www.tn.gov/environment/program-areas/solid-waste/materials-management/bopae.html",
+      "last_checked": "2026-12-15"
+    },
+    "tn_tdec_hhw": {
+      "title": "TDEC Household Hazardous Waste Program (HHW)",
+      "url": "https://www.tn.gov/environment/program-areas/solid-waste/materials-management/hhw-program.html",
+      "last_checked": "2026-12-15"
+    },
+    "tn_tdec_mercury": {
+      "title": "TDEC Mercury Product Disposal Control Act",
+      "url": "https://www.tn.gov/environment/program-areas/solid-waste/hw/mercury-product-disposal-control-act.html",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "Who may use convenience centers",
+      "detail": "The county says the staffed centers are for people without residential garbage pickup. It does not say whether city pickup customers may also use them. Cities run their own trash pickup.",
+      "source": "tn_cc_sanitation"
+    },
+    {
+      "topic": "Conflicting hours",
+      "detail": "The Towe String hours on the county page disagree (7 days 8-6 for household garbage, scale hours Mon-Sat). We list the scale hours. The page has no date.",
+      "source": "tn_cc_sanitation"
+    },
+    {
+      "topic": "Mercury bulbs and thermostats",
+      "detail": "TDEC's mercury law bars businesses and large buildings from trashing mercury bulbs. It does not set a household ban. TDEC mobile events accept household fluorescent and CFL bulbs and mercury thermostats.",
+      "source": "tn_tdec_mercury"
+    },
+    {
+      "topic": "Phone",
+      "detail": "College Hill, Oswego, Vasper, Stinking Creek, Peabody, Stoney Fork and Well Springs list phones. Elk Valley and White Oak list none.",
+      "source": "tn_cc_sanitation"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Campbell County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "tn_cc_sanitation"
+    }
+  ],
+  "facilities": {
+    "towe_string_mrf": {
+      "name": "Towe String Main Office, Transfer Station and Recycling Facility",
+      "address": "745 Towe String Rd, Jacksboro, TN 37757",
+      "where": "County recycling facility (MRF) and transfer station",
+      "regular_hours": {
+        "Mon": [
+          [
+            "07:30",
+            "15:30"
+          ]
+        ],
+        "Tue": [
+          [
+            "07:30",
+            "17:30"
+          ]
+        ],
+        "Wed": [
+          [
+            "07:30",
+            "15:30"
+          ]
+        ],
+        "Thu": [
+          [
+            "07:30",
+            "17:30"
+          ]
+        ],
+        "Fri": [
+          [
+            "07:30",
+            "15:30"
+          ]
+        ],
+        "Sat": [
+          [
+            "08:00",
+            "15:15"
+          ]
+        ]
+      },
+      "phone": "423-562-1811",
+      "sources": [
+        "tn_cc_sanitation"
+      ],
+      "schedule_notes": [
+        "Hours shown are the scale hours the county lists. The same page also says household garbage can be brought 7 days a week, 8 AM to 6 PM, and says the transfer station is closed Sunday. Call before you go.",
+        "Saturday is residential loads only. Hill Top and the transfer station are closed Sunday.",
+        "Closed Good Friday, July 4, Thanksgiving and Christmas. Bad-weather hours are 10 AM to 4 PM and scales may close without notice below 32 F."
+      ],
+      "closures": [],
+      "closures_checked": false,
+      "eligibility_known": true,
+      "eligibility": [
+        "Residential loads are accepted. Commercial loads, contractors and anyone hauling for hire pay disposal fees and are not accepted Saturday."
+      ],
+      "prep": [
+        "Accepts: household waste, yard waste, recyclables, cardboard, appliances, metal, tires, used motor oil, construction debris. Residential tires off the rim are $1 each and mattresses are $5 each, per the county."
+      ]
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "The county page does not list electronics. TDEC says electronics are no longer taken at its mobile hazardous waste events and to contact your local solid waste department. Call the Sanitation Department at 423-562-1811. Call Campbell County Sanitation Department (Director David Adkins) at 423-562-1811.",
+        "sources": [
+          "tn_cc_sanitation",
+          "tn_tdec_hhw",
+          "tn_tdec_bopae"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "The county page does not list electronics. TDEC says electronics are no longer taken at its mobile hazardous waste events and to contact your local solid waste department. Call the Sanitation Department at 423-562-1811. Call Campbell County Sanitation Department (Director David Adkins) at 423-562-1811.",
+        "sources": [
+          "tn_cc_sanitation",
+          "tn_tdec_hhw",
+          "tn_tdec_bopae"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "Neither the county nor the state says whether plastic bags go in the county single-stream recycling. Call 423-562-1811 before you go. Call Campbell County Sanitation Department (Director David Adkins) at 423-562-1811.",
+        "sources": [
+          "tn_cc_sanitation"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "TDEC says oil-based paint is hazardous, cannot go in the trash, and should be used up, given away, or taken to a county paint collection facility if there is one. The county page lists none. TDEC mobile events no longer take paint. Call 423-562-1811. Call Campbell County Sanitation Department (Director David Adkins) at 423-562-1811.",
+          "sources": [
+            "tn_tdec_bopae",
+            "tn_tdec_hhw",
+            "tn_cc_sanitation"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "home",
+          "why": "No trip needed: TDEC says wet latex paint may not go in landfills in Tennessee. Dry it out with kitty litter, sawdust or shredded paper, then put it in the regular trash.",
+          "sources": [
+            "tn_tdec_bopae"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. TDEC says oil-based paint is hazardous, cannot go in the trash, and should be used up, given away, or taken to a county paint collection facility if there is one. The county page lists none. TDEC mobile events no longer take paint. Call 423-562-1811. No trip needed: TDEC says wet latex paint may not go in landfills in Tennessee. Dry it out with kitty litter, sawdust or shredded paper, then put it in the regular trash. Call Campbell County Sanitation Department (Director David Adkins) at 423-562-1811.",
+          "sources": [
+            "tn_tdec_bopae",
+            "tn_tdec_hhw",
+            "tn_cc_sanitation"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "home",
+          "why": "No trip needed: TDEC says alkaline batteries sold after May 1996 have no mercury and may go in the regular trash. Tape terminals on batteries over 9 volts. Lithium batteries of any kind may not go in the trash.",
+          "sources": [
+            "tn_tdec_bopae"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "TDEC says NiCd, NiMH and lithium batteries must be recycled, not trashed or put in curbside recycling. The county page does not list a battery drop-off. TDEC points to Earth911 and Call2Recycle locators for stores. Tape the terminals. Call Campbell County Sanitation Department (Director David Adkins) at 423-562-1811.",
+          "sources": [
+            "tn_tdec_bopae",
+            "tn_cc_sanitation"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "TDEC says lead-acid batteries cannot go in the trash and can be recycled at almost all auto parts stores and county convenience centers. The county page does not list them, so call 423-562-1811 or use an auto parts store. Call Campbell County Sanitation Department (Director David Adkins) at 423-562-1811.",
+          "sources": [
+            "tn_tdec_bopae",
+            "tn_cc_sanitation"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. No trip needed: TDEC says alkaline batteries sold after May 1996 have no mercury and may go in the regular trash. Tape terminals on batteries over 9 volts. Lithium batteries of any kind may not go in the trash. TDEC says NiCd, NiMH and lithium batteries must be recycled, not trashed or put in curbside recycling. The county page does not list a battery drop-off. TDEC points to Earth911 and Call2Recycle locators for stores. Tape the terminals. TDEC says lead-acid batteries cannot go in the trash and can be recycled at almost all auto parts stores and county convenience centers. The county page does not list them, so call 423-562-1811 or use an auto parts store. Call Campbell County Sanitation Department (Director David Adkins) at 423-562-1811.",
+          "sources": [
+            "tn_tdec_bopae",
+            "tn_cc_sanitation"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "facility",
+        "facility": "towe_string_mrf",
+        "why": "The county lists used motor oil at the Towe String facility. Other centers that take used motor oil: College Hill, Elk Valley, Oswego, Vasper, Stinking Creek, Peabody, Well Springs and White Oak (not Stoney Fork). Do not mix it with antifreeze, gas or paint. TDEC says collection sites take up to 5 gallons a day from do-it-yourselfers.",
+        "sources": [
+          "tn_cc_sanitation",
+          "tn_tdec_bopae"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "Campbell County has no year-round hazardous waste site on its page. TDEC runs mobile household hazardous waste collections in spring and fall for any Tennessee household. The schedule is posted by February (spring) and August (fall). We could not read the schedule page. Check the TDEC page or call 423-562-1811. Call Campbell County Sanitation Department (Director David Adkins) at 423-562-1811.",
+        "sources": [
+          "tn_tdec_hhw",
+          "tn_cc_sanitation"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The county page does not list textiles. Call 423-562-1811, or donate usable items. Call Campbell County Sanitation Department (Director David Adkins) at 423-562-1811.",
+        "sources": [
+          "tn_cc_sanitation"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "facility",
+        "facility": "towe_string_mrf",
+        "why": "The county lists yard waste as accepted at the Towe String facility in Jacksboro. The convenience centers do not list it. Commercial brush haulers pay fees.",
+        "sources": [
+          "tn_cc_sanitation"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "tn_cc_sanitation"
+        ],
+        "why": "OneTrip couldn't confirm District 3 area's curbside pickup for paper and cardboard. Call Campbell County Sanitation Department (Director David Adkins) at 423-562-1811."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "Neither the county nor the state says whether empty aerosol cans go in recycling or trash. TDEC says empty containers are not taken at its mobile hazardous waste events. Call 423-562-1811. Call Campbell County Sanitation Department (Director David Adkins) at 423-562-1811.",
+          "sources": [
+            "tn_cc_sanitation",
+            "tn_tdec_hhw"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "TDEC mobile hazardous waste events accept aerosols and compressed gas from households, but we could not confirm a Campbell County event date. The county page lists no aerosol drop-off. Call Campbell County Sanitation Department (Director David Adkins) at 423-562-1811.",
+          "sources": [
+            "tn_tdec_hhw",
+            "tn_cc_sanitation"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "TDEC mobile hazardous waste events accept aerosols and compressed gas from households, but we could not confirm a Campbell County event date. The county page lists no aerosol drop-off. Call Campbell County Sanitation Department (Director David Adkins) at 423-562-1811.",
+          "sources": [
+            "tn_tdec_hhw",
+            "tn_cc_sanitation"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. TDEC mobile hazardous waste events accept aerosols and compressed gas from households, but we could not confirm a Campbell County event date. The county page lists no aerosol drop-off. Call Campbell County Sanitation Department (Director David Adkins) at 423-562-1811.",
+          "sources": [
+            "tn_tdec_hhw",
+            "tn_cc_sanitation"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find District 3 area's policy for bottles and cans, so it won't guess. Call Campbell County Sanitation Department (Director David Adkins) at 423-562-1811.",
+        "sources": [
+          "tn_tdec_bopae"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 3 area's policy for fluorescent tubes, so it won't guess. Call Campbell County Sanitation Department (Director David Adkins) at 423-562-1811.",
+          "sources": [
+            "tn_tdec_bopae"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 3 area's policy for CFLs, so it won't guess. Call Campbell County Sanitation Department (Director David Adkins) at 423-562-1811.",
+          "sources": [
+            "tn_tdec_bopae"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 3 area's policy for LED and older-style bulbs, so it won't guess. Call Campbell County Sanitation Department (Director David Adkins) at 423-562-1811.",
+          "sources": [
+            "tn_tdec_bopae"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Campbell County Sanitation Department (Director David Adkins) at 423-562-1811.",
+          "sources": [
+            "tn_tdec_bopae"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find District 3 area's policy for car tires, so it won't guess. Call Campbell County Sanitation Department (Director David Adkins) at 423-562-1811.",
+        "sources": [
+          "tn_tdec_bopae"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 3 area's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Campbell County Sanitation Department (Director David Adkins) at 423-562-1811.",
+          "sources": [
+            "tn_tdec_bopae"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 3 area's policy for large appliances, so it won't guess. Call Campbell County Sanitation Department (Director David Adkins) at 423-562-1811.",
+          "sources": [
+            "tn_tdec_bopae"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 3 area's policy for scrap metal, so it won't guess. Call Campbell County Sanitation Department (Director David Adkins) at 423-562-1811.",
+          "sources": [
+            "tn_tdec_bopae"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Campbell County Sanitation Department (Director David Adkins) at 423-562-1811.",
+          "sources": [
+            "tn_tdec_bopae"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 3 area's policy for propane tanks, so it won't guess. Call Campbell County Sanitation Department (Director David Adkins) at 423-562-1811.",
+          "sources": [
+            "tn_tdec_bopae"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where District 3 area sends these, so it won't guess. Never put one in the trash or recycling. Call Campbell County Sanitation Department (Director David Adkins) at 423-562-1811.",
+          "sources": [
+            "tn_cc_sanitation"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Campbell County Sanitation Department (Director David Adkins) at 423-562-1811.",
+          "sources": [
+            "tn_tdec_bopae"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "tn_cc_sanitation"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

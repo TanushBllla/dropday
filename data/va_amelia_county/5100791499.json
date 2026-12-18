@@ -1,0 +1,459 @@
+{
+  "region": "District 3 area, Amelia County, VA",
+  "town": {
+    "name": "District 3 area",
+    "county": "Amelia County, VA",
+    "geoid": "5100791499",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.ameliacova.com/departments/environmental_management/, call Amelia County Environmental Management at 804-561-3039.",
+  "sources": {
+    "va_amelia_cc": {
+      "title": "Amelia County: Convenience Centers",
+      "url": "https://www.ameliacova.com/departments/environmental_management/convenience_centers.php",
+      "last_checked": "2026-12-15"
+    },
+    "va_amelia_rec": {
+      "title": "Amelia County: Recycling",
+      "url": "https://www.ameliacova.com/departments/environmental_management/recycling.php",
+      "last_checked": "2026-12-15"
+    },
+    "va_amelia_oil": {
+      "title": "Amelia County: Used Motor Oil",
+      "url": "https://www.ameliacova.com/departments/environmental_management/used_motor_oil/index.php",
+      "last_checked": "2026-12-15"
+    },
+    "va_amelia_env": {
+      "title": "Amelia County: Environmental Management",
+      "url": "https://www.ameliacova.com/departments/environmental_management/",
+      "last_checked": "2026-12-15"
+    },
+    "va_amelia_maplewood": {
+      "title": "Getting to Know Your Maplewood Landfill (county PDF)",
+      "url": "https://www.ameliacova.com/Document%20Center/Court/Getting%20to%20Know%20Your%20Maplewood%20Landfill%20(PDF).pdf",
+      "last_checked": "2026-12-15"
+    },
+    "va_deq_recycling": {
+      "title": "Virginia DEQ: Statewide Recycling Programs",
+      "url": "https://www.deq.virginia.gov/land-waste/waste-management/recycling/statewide-recycling-programs",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "State pages blocked",
+      "detail": "Virginia DEQ pages returned 403 to our requests, so state law on electronics, paint, batteries and mercury was not read. Nothing from the state is claimed.",
+      "source": "va_deq_recycling"
+    },
+    {
+      "topic": "Hours apply to all five convenience centers",
+      "detail": "The county posts one set of hours for the centers. Sundays and Wednesdays closed. Holiday closures are not listed.",
+      "source": "va_amelia_cc"
+    },
+    {
+      "topic": "Six sites listed, five in brochure",
+      "detail": "The county page lists six sites (five centers plus Maplewood Landfill); the older brochure says five centers plus the landfill drop-off.",
+      "source": "va_amelia_cc"
+    },
+    {
+      "topic": "No household hazardous waste event found",
+      "detail": "The county says it helps with household hazardous waste but posts no collection dates or site.",
+      "source": "va_amelia_env"
+    },
+    {
+      "topic": "Landfill brochure undated",
+      "detail": "The list of items taken at the landfill (electronics, textiles, plastic bags, car batteries, appliances, Christmas trees) comes from an undated PDF. Confirm by phone.",
+      "source": "va_amelia_maplewood"
+    },
+    {
+      "topic": "Addresses lack town and ZIP",
+      "detail": "Only the Deatonville and Maplewood addresses name a town. ZIPs for the centers are not on the county page.",
+      "source": "va_amelia_cc"
+    },
+    {
+      "topic": "Holiday closures",
+      "detail": "County offices are closed Dec 24-25, 2026. The county does not say whether convenience centers close; call first.",
+      "source": "va_amelia_env"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Amelia County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "va_amelia_cc"
+    }
+  ],
+  "facilities": {
+    "va_maplewood_oil": {
+      "name": "Maplewood Landfill used motor oil collection facility",
+      "address": "20221 Maplewood Road, Jetersville, VA 23083",
+      "where": "Dark green metal building on the right inside the main gate, past the gantry area",
+      "regular_hours": {
+        "Mon": [
+          [
+            "07:00",
+            "15:30"
+          ]
+        ],
+        "Tue": [
+          [
+            "07:00",
+            "15:30"
+          ]
+        ],
+        "Wed": [
+          [
+            "07:00",
+            "15:30"
+          ]
+        ],
+        "Thu": [
+          [
+            "07:00",
+            "15:30"
+          ]
+        ],
+        "Fri": [
+          [
+            "07:00",
+            "15:30"
+          ]
+        ]
+      },
+      "phone": "804-561-3004",
+      "sources": [
+        "va_amelia_oil"
+      ],
+      "schedule_notes": [
+        "Self-serve. Collection hours Monday to Friday 7 am to 3:30 pm. Holiday closures are not posted; the landfill is closed on major holidays per the county brochure."
+      ],
+      "closures": [],
+      "closures_checked": false,
+      "eligibility_known": true,
+      "eligibility": [
+        "Amelia County citizens only. Household use only, not business."
+      ],
+      "prep": [
+        "Used motor oil only.",
+        "Handheld containers only. No barrels or drums.",
+        "Report spills immediately."
+      ]
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "The county brochure (undated) says electronics are accepted for recycling 'at the landfill', but it does not say whether that is the 24-hour public access area or the staffed landfill (7 am-4 pm Mon-Fri). Call 804-561-3004 before you go. Virginia law on electronics could not be read. Call Amelia County Environmental Management at 804-561-3039.",
+        "sources": [
+          "va_amelia_maplewood",
+          "va_amelia_cc"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "The county brochure (undated) says electronics are accepted for recycling 'at the landfill', but it does not say whether that is the 24-hour public access area or the staffed landfill (7 am-4 pm Mon-Fri). Call 804-561-3004 before you go. Virginia law on electronics could not be read. Call Amelia County Environmental Management at 804-561-3039.",
+        "sources": [
+          "va_amelia_maplewood",
+          "va_amelia_cc"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The county brochure (undated) says plastic bags are accepted for recycling 'at the landfill', but it does not say whether that is the 24-hour public access area or the staffed landfill (7 am-4 pm Mon-Fri). Call 804-561-3004 before you go. Call Amelia County Environmental Management at 804-561-3039.",
+        "sources": [
+          "va_amelia_maplewood",
+          "va_amelia_cc"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "The county pages we could read do not list paint. The county says its office helps with household hazardous waste. Call the county Environmental Management office at 804-561-3039. Call Amelia County Environmental Management at 804-561-3039.",
+          "sources": [
+            "va_amelia_env"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "The county pages we could read do not list paint. The county says its office helps with household hazardous waste. Call the county Environmental Management office at 804-561-3039. Call Amelia County Environmental Management at 804-561-3039.",
+          "sources": [
+            "va_amelia_env"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. The county pages we could read do not list paint. The county says its office helps with household hazardous waste. Call the county Environmental Management office at 804-561-3039. Call Amelia County Environmental Management at 804-561-3039.",
+          "sources": [
+            "va_amelia_env"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "The county pages we could read do not say how to handle alkaline batteries. Call the county Environmental Management office at 804-561-3039. Call Amelia County Environmental Management at 804-561-3039.",
+          "sources": [
+            "va_amelia_env"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "The county pages we could read do not list rechargeable or lithium batteries. Call the county Environmental Management office at 804-561-3039. Call Amelia County Environmental Management at 804-561-3039.",
+          "sources": [
+            "va_amelia_env"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "The county brochure (undated) says automotive batteries are accepted for recycling 'at the landfill', but it does not say whether that is the 24-hour public access area or the staffed landfill (7 am-4 pm Mon-Fri). Call 804-561-3004 before you go. Call Amelia County Environmental Management at 804-561-3039.",
+          "sources": [
+            "va_amelia_maplewood"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. The county pages we could read do not say how to handle alkaline batteries. Call the county Environmental Management office at 804-561-3039. The county pages we could read do not list rechargeable or lithium batteries. Call the county Environmental Management office at 804-561-3039. The county brochure (undated) says automotive batteries are accepted for recycling 'at the landfill', but it does not say whether that is the 24-hour public access area or the staffed landfill (7 am-4 pm Mon-Fri). Call 804-561-3004 before you go. Call Amelia County Environmental Management at 804-561-3039.",
+          "sources": [
+            "va_amelia_env",
+            "va_amelia_maplewood"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "facility",
+        "facility": "va_maplewood_oil",
+        "why": "Amelia County has a self-serve used motor oil facility at the Maplewood Landfill, Monday to Friday 7 am to 3:30 pm. Amelia County households only, handheld containers only, no barrels.",
+        "sources": [
+          "va_amelia_oil"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "The county says its Environmental Management office helps residents with household hazardous waste, but no collection day or site is posted on the pages we read. Call the county Environmental Management office at 804-561-3039. Call Amelia County Environmental Management at 804-561-3039.",
+        "sources": [
+          "va_amelia_env"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The county brochure (undated) says textiles are accepted for recycling 'at the landfill', but it does not say whether that is the 24-hour public access area or the staffed landfill (7 am-4 pm Mon-Fri). Call 804-561-3004 before you go. Call Amelia County Environmental Management at 804-561-3039.",
+        "sources": [
+          "va_amelia_maplewood",
+          "va_amelia_cc"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "The county pages we could read do not say how to dispose of yard waste. Christmas trees are accepted at the Maplewood Landfill. Call the county Environmental Management office at 804-561-3039. Call Amelia County Environmental Management at 804-561-3039.",
+        "sources": [
+          "va_amelia_maplewood"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "va_amelia_maplewood",
+          "va_amelia_cc",
+          "va_amelia_rec"
+        ],
+        "why": "OneTrip couldn't confirm District 3 area's curbside pickup for paper and cardboard. Call Amelia County Environmental Management at 804-561-3039."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The county pages do not say how to handle empty aerosol cans. The county accepts aluminum and metal cans at its recycling bins but does not mention aerosols. Call 804-561-3039. Call Amelia County Environmental Management at 804-561-3039.",
+          "sources": [
+            "va_amelia_maplewood"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "No county page we could read covers spray paint cans that are not empty. Call the county Environmental Management office at 804-561-3039. Call Amelia County Environmental Management at 804-561-3039.",
+          "sources": [
+            "va_amelia_env"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "No county page we could read covers aerosol cans that are not empty. Call the county Environmental Management office at 804-561-3039. Call Amelia County Environmental Management at 804-561-3039.",
+          "sources": [
+            "va_amelia_env"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. No county page we could read covers spray paint cans that are not empty. Call the county Environmental Management office at 804-561-3039. No county page we could read covers aerosol cans that are not empty. Call the county Environmental Management office at 804-561-3039. Call Amelia County Environmental Management at 804-561-3039.",
+          "sources": [
+            "va_amelia_env"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find District 3 area's policy for bottles and cans, so it won't guess. Call Amelia County Environmental Management at 804-561-3039.",
+        "sources": [
+          "va_deq_recycling"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 3 area's policy for fluorescent tubes, so it won't guess. Call Amelia County Environmental Management at 804-561-3039.",
+          "sources": [
+            "va_deq_recycling"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 3 area's policy for CFLs, so it won't guess. Call Amelia County Environmental Management at 804-561-3039.",
+          "sources": [
+            "va_deq_recycling"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 3 area's policy for LED and older-style bulbs, so it won't guess. Call Amelia County Environmental Management at 804-561-3039.",
+          "sources": [
+            "va_deq_recycling"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Amelia County Environmental Management at 804-561-3039.",
+          "sources": [
+            "va_deq_recycling"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find District 3 area's policy for car tires, so it won't guess. Call Amelia County Environmental Management at 804-561-3039.",
+        "sources": [
+          "va_deq_recycling"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 3 area's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Amelia County Environmental Management at 804-561-3039.",
+          "sources": [
+            "va_deq_recycling"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 3 area's policy for large appliances, so it won't guess. Call Amelia County Environmental Management at 804-561-3039.",
+          "sources": [
+            "va_deq_recycling"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 3 area's policy for scrap metal, so it won't guess. Call Amelia County Environmental Management at 804-561-3039.",
+          "sources": [
+            "va_deq_recycling"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Amelia County Environmental Management at 804-561-3039.",
+          "sources": [
+            "va_deq_recycling"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find District 3 area's policy for propane tanks, so it won't guess. Call Amelia County Environmental Management at 804-561-3039.",
+          "sources": [
+            "va_deq_recycling"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where District 3 area sends these, so it won't guess. Never put one in the trash or recycling. Call Amelia County Environmental Management at 804-561-3039.",
+          "sources": [
+            "va_amelia_cc"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Amelia County Environmental Management at 804-561-3039.",
+          "sources": [
+            "va_deq_recycling"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "va_amelia_cc"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

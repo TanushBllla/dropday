@@ -1,0 +1,265 @@
+{
+ "_about": "Powhatan County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Powhatan County",
+ "state": "VA",
+ "sources": {
+  "va_powhatan_cc": {
+   "title": "Powhatan County Convenience Center",
+   "url": "https://www.powhatanva.gov/305/Convenience-Center",
+   "date": "undated web page (Thanksgiving closure Nov 25-26 matches 2026)"
+  },
+  "va_powhatan_recycling": {
+   "title": "Powhatan County Recycling (acceptable items)",
+   "url": "https://www.powhatanva.gov/306/Recycling",
+   "date": "undated web page (tonnage figures are FY15-FY16)"
+  },
+  "va_powhatan_fees": {
+   "title": "Powhatan County Convenience Center Fee Schedule",
+   "url": "https://www.powhatanva.gov/307/Fee-Schedule",
+   "date": "undated web page"
+  },
+  "va_cvwma_powhatan": {
+   "title": "CVWMA: Powhatan County",
+   "url": "https://cvwma.com/cvwma-locations/powhatan-county/",
+   "date": "undated web page"
+  },
+  "va_cvwma_electronics": {
+   "title": "CVWMA Electronics Recycling",
+   "url": "https://cvwma.com/programs/electronics-recycling/",
+   "date": "undated web page"
+  },
+  "va_cvwma_hhw": {
+   "title": "CVWMA Household Hazardous Waste",
+   "url": "https://cvwma.com/programs/household-hazardous-waste/",
+   "date": "undated web page"
+  }
+ },
+ "facilities": {
+  "va_powhatan_cc": {
+   "name": "Powhatan County Convenience Center",
+   "address": "2407 Mitchell Road, Powhatan, VA 23139",
+   "where": "County-run drop-off for household trash and recycling.",
+   "phone": "804-598-5673",
+   "sources": [
+    "va_powhatan_cc",
+    "va_cvwma_powhatan",
+    "va_powhatan_fees"
+   ],
+   "regular_hours": {
+    "Tue": [
+     [
+      "08:00",
+      "18:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "08:00",
+      "18:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "08:00",
+      "18:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "08:00",
+      "18:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:00",
+      "18:00"
+     ]
+    ],
+    "Sun": [
+     [
+      "08:00",
+      "18:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Closed on holidays: New Year's Day, Memorial Day, Fourth of July, Labor Day, Columbus Day, Veterans Day, Thanksgiving, and Christmas (Dec 24 and 25, normal hours resume Dec 26).",
+    "Appliances: $25 each with Freon, $15 each without. Tires: fees apply. Commercial waste is not accepted."
+   ],
+   "closures": [
+    "2026-12-24",
+    "2026-12-25",
+    "2027-01-01"
+   ],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Powhatan County residents only. A county Convenience Center decal is required; get it with your vehicle registration showing a Powhatan address."
+   ],
+   "prep": [
+    "Display your decal on the rear view mirror.",
+    "Flatten cardboard. Rinse bottles and cans. Do not bag recyclables."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "verify",
+   "facility": null,
+   "why": "CVWMA says electronics go to reputable vendors or special events, such as the monthly Securis event in Henrico (fees apply, proof of residency may be needed). The county recycling page lists 'Propane & Electronics' as accepted but gives no details. Call 804-598-5673 before you go.",
+   "sources": [
+    "va_cvwma_electronics",
+    "va_powhatan_recycling",
+    "va_cvwma_powhatan"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "Powhatan's drop-off does not accept plastic bags or bagged recyclables. The county page does not say where to take bags. Call 804-598-5673.",
+   "sources": [
+    "va_powhatan_recycling",
+    "va_cvwma_powhatan"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county page says Goodwill has a donation trailer at the Convenience Center, but it does not say when it is staffed or what it takes. Check Goodwill's list or call 804-598-5673.",
+   "sources": [
+    "va_powhatan_recycling"
+   ]
+  },
+  "yard_waste": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages we read do not say how to dispose of yard waste. Call 804-598-5673.",
+   "sources": [
+    "va_powhatan_cc"
+   ]
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county page lists 'Chemicals' as acceptable and reports paint collected, but does not say which paints. CVWMA says oil-based paints are household hazardous waste. Call 804-598-5673 first.",
+   "sources": [
+    "va_powhatan_recycling",
+    "va_cvwma_hhw"
+   ]
+  },
+  "paint_latex": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages do not say how to handle latex paint. Call 804-598-5673 before you go.",
+   "sources": [
+    "va_powhatan_recycling"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "verify",
+   "facility": null,
+   "why": "The pages we read do not address alkaline batteries. CVWMA says never put batteries in curbside or drop-off recycling bins.",
+   "sources": [
+    "va_cvwma_powhatan",
+    "va_cvwma_electronics"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "verify",
+   "facility": null,
+   "why": "CVWMA says never put batteries in recycling bins. The county page does not list a battery drop-off. Call 804-598-5673.",
+   "sources": [
+    "va_cvwma_powhatan",
+    "va_cvwma_electronics"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "verify",
+   "facility": null,
+   "why": "The pages we read do not list car batteries. Call 804-598-5673.",
+   "sources": [
+    "va_powhatan_cc"
+   ]
+  },
+  "motor_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county reports collecting used oil, antifreeze and oil filters, but its current page gives no accepted-items detail for residents. Call 804-598-5673.",
+   "sources": [
+    "va_powhatan_recycling"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county page lists 'Chemicals' as acceptable but gives no detail. CVWMA says to check its events calendar for household hazardous waste events. Call 804-598-5673.",
+   "sources": [
+    "va_powhatan_recycling",
+    "va_cvwma_hhw"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages do not mention aerosol cans. Call 804-598-5673.",
+   "sources": [
+    "va_powhatan_cc"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages do not mention spray paint cans. Treat as household hazardous waste and call 804-598-5673.",
+   "sources": [
+    "va_cvwma_hhw"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages do not mention aerosol cans. Call 804-598-5673.",
+   "sources": [
+    "va_powhatan_cc"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "facility",
+   "facility": "va_powhatan_cc",
+   "why": "Powhatan's pages describe only drop-off recycling, not curbside pickup. Paper and flattened cardboard go in the recycling containers at the Convenience Center. A county decal is required. Plastic bags and shredded paper are not accepted.",
+   "sources": [
+    "va_cvwma_powhatan",
+    "va_powhatan_recycling"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "Old page",
+   "detail": "The county recycling page gives FY15-FY16 figures and no dated accepted-items list for paint, oil, batteries or electronics. Call before bringing them.",
+   "source": "va_powhatan_recycling"
+  },
+  {
+   "topic": "No event dates",
+   "detail": "No 2027 household hazardous waste or electronics events specific to Powhatan are posted. CVWMA lists none for this county. Electronics: monthly Securis event in Henrico, first Saturday, fees apply.",
+   "source": "va_cvwma_powhatan"
+  },
+  {
+   "topic": "Virginia state pages blocked",
+   "detail": "VA DEQ pages returned 403, so state-law details (e-waste, mercury, batteries) were not checked.",
+   "source": null
+  }
+ ],
+ "contact": {
+  "name": "Powhatan County Convenience Center",
+  "phone": "804-598-5673",
+  "url": "https://www.powhatanva.gov/305/Convenience-Center"
+ },
+ "directory": {
+  "title": "CVWMA Recycling Wizard (pick Powhatan, then a material)",
+  "url": "https://cvwma.com/recycling-wizard/",
+  "agency": "Central Virginia Waste Management Authority"
+ },
+ "unverified": "VA DEQ and PaintCare pages could not be fetched (403/404) and the web search budget was exhausted. Item-level acceptance for paint, oil, batteries, chemicals, textiles, yard waste and aerosols is unverified. The Dec 24-25 closure year is assumed 2026 because the page lists Thanksgiving as Nov 25-26.",
+ "layer_only": true
+}

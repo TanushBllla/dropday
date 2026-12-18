@@ -55,6 +55,8 @@ def visit_status(rules, facility_id, day):
     facility = rules["facilities"][facility_id]
     holidays = rules.get("holidays", {})
     iso = day.isoformat()
+    if iso in facility.get("short_days", {}):   # the site may open briefly, but not for its usual hours
+        return {"status": "closed", "reason": f"short day: {facility['short_days'][iso]}", "hours": []}
     if iso in facility.get("closures", []):
         return {"status": "closed", "reason": "published closure", "hours": []}
     yesterday = (day - timedelta(days=1)).isoformat()
@@ -67,6 +69,9 @@ def visit_status(rules, facility_id, day):
         open_reason = "scheduled one-day event"
     else:
         hours = facility["regular_hours"].get(DAYS[day.weekday()], [])
+        if not hours and DAYS[day.weekday()] in facility.get("unplanned_days", {}):
+            return {"status": "closed", "hours": [], "reason": f"OneTrip doesn't plan {DAY_NAMES[day.weekday()]}s here, but it may be "
+                                                               f"open: {facility['unplanned_days'][DAYS[day.weekday()]]}"}
         if not hours:
             return {"status": "closed", "reason": f"not open on {DAY_NAMES[day.weekday()]}s", "hours": []}
         open_reason = ("regular hours, no published closure that day" if facility.get("closures_checked", True)
@@ -121,7 +126,8 @@ def build_plan(rules, confirmed, day=None, today=None):
       shared_windows: without a day, weekly times when every regular-hours stop is open
       day_windows: with a day, times that day when every stop is open (None if one stop)
     With a day, each item may use its main stop or a listed alternative; OneTrip picks the
-    combination with the fewest stops open that day.
+    combination with the fewest stops open that day. An alternative marked "backup" (the county
+    site behind a town's own) is used only when the main stop is closed.
     """
     today = today or date.today()
     home, check_first, facility_lines = [], [], []
@@ -181,6 +187,7 @@ def _plan_for_day(rules, plan, facility_lines, day):
     choosable = []
     for line, options in facility_lines:
         open_options = [(o, s) for o in options if (s := route_status(rules, o, day))["status"] != "closed"]
+        open_options = [(o, s) for o, s in open_options if not o.get("backup")] or open_options  # backups only if nothing else is open
         if open_options:
             choosable.append((line, open_options))
             continue

@@ -1,0 +1,283 @@
+{
+ "_about": "Conway County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Conway County",
+ "state": "AR",
+ "sources": {
+  "ar_deq_rswmd": {
+   "title": "DEQ Regional Solid Waste Management Districts",
+   "url": "https://adeq.state.ar.us/sw/programs/rswmd.aspx?D_District=West%20River%20Valley%20RSWMD",
+   "date": "undated web page"
+  },
+  "ar_deq_hhw": {
+   "title": "DEQ Household Hazardous Waste Collection Centers",
+   "url": "https://adeq.state.ar.us/poa/recycling/hazwaste.aspx",
+   "date": "undated web page"
+  },
+  "ar_deq_ewaste": {
+   "title": "DEQ E-waste Collection Centers (page and downloadable database, data current as of 2026-12-16)",
+   "url": "https://adeq.state.ar.us/poa/recycling/ewaste.aspx",
+   "date": "data current as of 2026-12-16"
+  },
+  "ar_deq_electronics": {
+   "title": "DEQ Electronics Reuse and Recycling",
+   "url": "https://adeq.state.ar.us/poa/recycling/electronics.aspx",
+   "date": "undated web page"
+  },
+  "ar_deq_usedoil": {
+   "title": "DEQ Used Oil Management",
+   "url": "https://adeq.state.ar.us/hazwaste/enforcement/used-oil.aspx",
+   "date": "undated web page"
+  },
+  "ar_morrilton_sanitation": {
+   "title": "City of Morrilton Sanitation and Recycling",
+   "url": "https://cityofmorrilton.com/sanitation-and-recycling/",
+   "date": "2026 recycling schedule, undated web page"
+  },
+  "ar_morrilton_publicworks": {
+   "title": "City of Morrilton Public Works Department",
+   "url": "https://cityofmorrilton.com/public-works-department/",
+   "date": "undated web page"
+  }
+ },
+ "facilities": {
+  "ar_conway_morrilton_hhw": {
+   "name": "Morrilton Street Department (household hazardous waste)",
+   "address": "709 Fifth Street, Morrilton, AR 72110",
+   "where": "Morrilton Street Department office",
+   "phone": "(501) 354-1370",
+   "sources": [
+    "ar_deq_hhw",
+    "ar_morrilton_publicworks"
+   ],
+   "regular_hours": {},
+   "schedule_notes": [
+    "DEQ lists this as the Conway County household hazardous waste site but posts no hours. Call first."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": false,
+   "eligibility": [],
+   "prep": [
+    "DEQ says to bring items in original, clearly labeled containers."
+   ]
+  },
+  "ar_conway_morrilton_landfill": {
+   "name": "Morrilton landfill",
+   "address": "51 Dump Rd, Morrilton, AR 72110",
+   "where": "Landfill",
+   "phone": null,
+   "sources": [
+    "ar_morrilton_sanitation"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "07:00",
+      "15:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "07:00",
+      "15:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "07:00",
+      "15:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "07:00",
+      "15:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "07:00",
+      "15:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "City of Morrilton says the landfill is open Monday through Friday, 7 am to 3 pm. The page does not say which items it takes or who may use it."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": false,
+   "eligibility": [],
+   "prep": []
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "verify",
+   "facility": null,
+   "why": "Arkansas has allowed DEQ to ban electronics from landfills, but DEQ says that ban has not been put in place, so e-waste can go with household trash unless a local landfill restricts it. DEQ's e-waste list shows no collection site in Conway County. Call (501) 354-1370 or (479) 754-7475 to ask about a local option.",
+   "sources": [
+    "ar_deq_electronics",
+    "ar_deq_ewaste",
+    "ar_deq_rswmd"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "No official Conway County page says where to take plastic bags. Ask the district at (479) 754-7475.",
+   "sources": [
+    "ar_deq_rswmd"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "No official Conway County page says where to take old clothes or textiles. Ask the district at (479) 754-7475.",
+   "sources": [
+    "ar_deq_rswmd"
+   ]
+  },
+  "yard_waste": {
+   "route": "verify",
+   "facility": null,
+   "why": "No official county page on yard waste was found. Ask the district at (479) 754-7475 or your city.",
+   "sources": [
+    "ar_deq_rswmd"
+   ]
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "DEQ lists household hazardous waste centers that take paint and solvents, but its page gives no hours for the Conway County site. No official page gives Conway County residents a drop-off with posted hours for this item. Call the Morrilton Street Department at (501) 354-1370 or the West River Valley district at (479) 754-7475 before you go.",
+   "sources": [
+    "ar_deq_hhw"
+   ]
+  },
+  "paint_latex": {
+   "route": "verify",
+   "facility": null,
+   "why": "DEQ says household hazardous waste centers take paint, but it does not say whether dried latex paint may go in the trash. No official page gives Conway County residents a drop-off with posted hours for this item. Call the Morrilton Street Department at (501) 354-1370 or the West River Valley district at (479) 754-7475 before you go.",
+   "sources": [
+    "ar_deq_hhw"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "verify",
+   "facility": null,
+   "why": "DEQ says household hazardous waste centers take household batteries, but gives no hours for the Conway County site. No official page gives Conway County residents a drop-off with posted hours for this item. Call the Morrilton Street Department at (501) 354-1370 or the West River Valley district at (479) 754-7475 before you go.",
+   "sources": [
+    "ar_deq_hhw"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "verify",
+   "facility": null,
+   "why": "DEQ says household hazardous waste centers take auto and household batteries, but gives no hours for the Conway County site. No official page gives Conway County residents a drop-off with posted hours for this item. Call the Morrilton Street Department at (501) 354-1370 or the West River Valley district at (479) 754-7475 before you go.",
+   "sources": [
+    "ar_deq_hhw"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "verify",
+   "facility": null,
+   "why": "DEQ says household hazardous waste centers take auto batteries, but gives no hours for the Conway County site. No official page gives Conway County residents a drop-off with posted hours for this item. Call the Morrilton Street Department at (501) 354-1370 or the West River Valley district at (479) 754-7475 before you go.",
+   "sources": [
+    "ar_deq_hhw"
+   ]
+  },
+  "motor_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "DEQ says household hazardous waste centers take used oil and asks home oil changers to recycle it, but gives no hours for the Conway County site. No official page gives Conway County residents a drop-off with posted hours for this item. Call the Morrilton Street Department at (501) 354-1370 or the West River Valley district at (479) 754-7475 before you go.",
+   "sources": [
+    "ar_deq_hhw",
+    "ar_deq_usedoil"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "DEQ says household hazardous waste centers take cleaners, pesticides and herbicides. The Conway County site is the Morrilton Street Department, 709 Fifth Street; DEQ gives no hours. Call (501) 354-1370 first.",
+   "sources": [
+    "ar_deq_hhw"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "No official page says how to handle empty aerosol cans in Conway County. Ask the district at (479) 754-7475.",
+   "sources": [
+    "ar_deq_rswmd"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "DEQ says household hazardous waste centers take paint, but gives no hours for the Conway County site. No official page gives Conway County residents a drop-off with posted hours for this item. Call the Morrilton Street Department at (501) 354-1370 or the West River Valley district at (479) 754-7475 before you go.",
+   "sources": [
+    "ar_deq_hhw"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "DEQ says household hazardous waste centers take household chemicals, but gives no hours for the Conway County site. No official page gives Conway County residents a drop-off with posted hours for this item. Call the Morrilton Street Department at (501) 354-1370 or the West River Valley district at (479) 754-7475 before you go.",
+   "sources": [
+    "ar_deq_hhw"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "verify",
+   "facility": null,
+   "why": "Morrilton runs curbside recycling on Fridays with CARDS Recycling, but that is a city service, not a county one. No county-wide curbside rule was found. Ask your city or the district at (479) 754-7475.",
+   "sources": [
+    "ar_morrilton_sanitation"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "District",
+   "detail": "DEQ puts Conway County in the West River Valley RSWMD, run from 24087 Highway 164, Clarksville, AR 72830, (479) 754-7475. The district's website listed by that name (greensourcerecycling.org) is a parked domain, so no district pages could be read.",
+   "source": "ar_deq_rswmd"
+  },
+  {
+   "topic": "County website",
+   "detail": "The county website conwaycounty.org also returned only a parked page, so no county solid waste page was found.",
+   "source": "ar_deq_rswmd"
+  },
+  {
+   "topic": "No hours",
+   "detail": "DEQ lists the Morrilton Street Department as Conway County's household hazardous waste site but gives no hours or eligibility. Call (501) 354-1370.",
+   "source": "ar_deq_hhw"
+  },
+  {
+   "topic": "E-waste",
+   "detail": "DEQ's e-waste search shows no site in Conway County. The state landfill ban on e-waste has not been put in place.",
+   "source": "ar_deq_electronics"
+  },
+  {
+   "topic": "Statewide programs",
+   "detail": "No statewide paint, battery or thermostat program page was found on the DEQ pages read.",
+   "source": "ar_deq_hhw"
+  },
+  {
+   "topic": "Morrilton curbside",
+   "detail": "Morrilton has Friday curbside recycling with CARDS Recycling. This is a city service for city customers.",
+   "source": "ar_morrilton_sanitation"
+  }
+ ],
+ "contact": {
+  "name": "Arkansas DEQ main line (West River Valley RSWMD: (479) 754-7475)",
+  "phone": "501-682-0744",
+  "url": "https://adeq.state.ar.us/sw/programs/rswmd.aspx"
+ },
+ "directory": {
+  "title": "Regional Solid Waste Management Districts",
+  "url": "https://adeq.state.ar.us/sw/programs/rswmd.aspx",
+  "agency": "Arkansas Division of Environmental Quality"
+ },
+ "unverified": "No county or district page could be read (both sites are parked). Eligibility and hours for the Morrilton HHW site, what the landfill accepts, and any statewide paint, battery, mercury or thermostat drop-off were not found, so every item is verify.",
+ "layer_only": true
+}

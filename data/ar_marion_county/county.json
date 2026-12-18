@@ -1,0 +1,260 @@
+{
+ "_about": "Marion County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Marion County",
+ "state": "AR",
+ "sources": {
+  "ar_omswd_marion": {
+   "title": "Ozark Mountain Solid Waste District: Marion County (Transfer Station hours, recycling, e-waste, paint, fees)",
+   "url": "https://www.omswd.com/marion1",
+   "date": "undated web page (page footer shows 2019; fetched 2026-12-16)"
+  },
+  "ar_omswd_roundups": {
+   "title": "Ozark Mountain Solid Waste District: County Roundups",
+   "url": "https://www.omswd.com/county-roundups",
+   "date": "undated web page (footer shows 2019; fetched 2026-12-16)"
+  },
+  "ar_adeq_rswmd": {
+   "title": "ADEQ Regional Solid Waste Management Districts (lists Marion County in the Ozark Mountain Solid Waste District)",
+   "url": "https://www.adeq.state.ar.us/sw/programs/rswmd.aspx",
+   "date": "undated web page (fetched 2026-12-16)"
+  },
+  "ar_adeq_hhw": {
+   "title": "ADEQ Household Hazardous Waste Collection Centers (no Marion County site listed)",
+   "url": "https://www.adeq.state.ar.us/poa/recycling/hazwaste.aspx",
+   "date": "undated web page (fetched 2026-12-16)"
+  },
+  "ar_adeq_electronics": {
+   "title": "ADEQ Electronics Reuse and Recycling",
+   "url": "https://www.adeq.state.ar.us/poa/recycling/electronics.aspx",
+   "date": "undated web page (fetched 2026-12-16)"
+  }
+ },
+ "facilities": {
+  "marion_transfer_station": {
+   "name": "Marion County Transfer Station",
+   "address": "1825 Hwy 62, Yellville, AR 72687",
+   "where": "On Highway 62 at Yellville. Stay in your vehicle; staff take trash and recyclables from it.",
+   "phone": "870-449-5501",
+   "sources": [
+    "ar_omswd_marion"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "07:30",
+      "16:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "07:30",
+      "16:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "07:30",
+      "16:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "07:30",
+      "16:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Also open the 1st and 3rd Saturdays of each month, 8:00 a.m. to noon (not listed as weekly hours here).",
+    "Closed Wednesdays and Sundays.",
+    "Fees: bags up to 33 gallons $1.50 each, over 33 gallons $2.50 each. Some bulky items cost extra.",
+    "Mail: PO Box 545, Yellville, AR 72687. Email mctransfer@yellville.net.",
+    "The county page is undated and its footer shows 2019, so call 870-449-5501 to confirm hours before you go. The page lists no holiday closures."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "The page lists garbage fees for 'Marion County residents' and states no other residency rule."
+   ],
+   "prep": [
+    "Rinse bottles and cans.",
+    "Paint cans must be completely dry (dry wet paint with kitty litter or sawdust).",
+    "Not accepted: plastic shopping bags, yard waste, liquid paint, oil, pesticides, other hazardous materials, brick or masonry."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "facility",
+   "facility": "marion_transfer_station",
+   "why": "The Marion County Transfer Station takes computers, monitors, microwaves and televisions during regular business hours. The state has a law that lets it ban electronics from landfills but says the ban is not in place yet, so electronics can still go in the trash unless a local landfill restricts them.",
+   "sources": [
+    "ar_omswd_marion",
+    "ar_adeq_electronics"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county page says plastic shopping bags are not accepted at the Transfer Station. The pages we found do not say where else to take them.",
+   "sources": [
+    "ar_omswd_marion"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county and state pages we found do not say where to take clothing or textiles in Marion County. Call the Transfer Station at 870-449-5501.",
+   "sources": [
+    "ar_omswd_marion"
+   ]
+  },
+  "yard_waste": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county page says the Transfer Station does not accept yard waste (trees, leaves, sticks). It does not say where else to take it.",
+   "sources": [
+    "ar_omswd_marion"
+   ]
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county page says liquid paint is not accepted. It takes paint cans only if the paint is completely dry. It does not say whether oil-based paint may be dried and dropped off, so call first. The state list of household hazardous waste centers has no Marion County site.",
+   "sources": [
+    "ar_omswd_marion",
+    "ar_adeq_hhw"
+   ]
+  },
+  "paint_latex": {
+   "route": "facility",
+   "facility": "marion_transfer_station",
+   "why": "The Transfer Station takes paint cans during regular hours if the paint is completely dry. To dry wet paint, mix in kitty litter or sawdust. Liquid paint is not accepted.",
+   "sources": [
+    "ar_omswd_marion"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county and state pages we found do not say how to dispose of alkaline batteries. Call the Transfer Station at 870-449-5501.",
+   "sources": [
+    "ar_omswd_marion",
+    "ar_adeq_hhw"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county page does not list rechargeable, lithium or button batteries, and it says hazardous materials are not accepted. Ask the Transfer Station or the Ozark Mountain Solid Waste District before you go.",
+   "sources": [
+    "ar_omswd_marion",
+    "ar_adeq_hhw"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county page does not list car batteries. Call the Transfer Station at 870-449-5501 before you bring one.",
+   "sources": [
+    "ar_omswd_marion"
+   ]
+  },
+  "motor_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county page says oil is not accepted at the Transfer Station. The state list of household hazardous waste centers has no Marion County site, so we cannot name a place.",
+   "sources": [
+    "ar_omswd_marion",
+    "ar_adeq_hhw"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county page says pesticides and hazardous materials are not accepted. No Marion County household hazardous waste site is on the state list, and the district's roundup page shows no events. Ask the district about a roundup.",
+   "sources": [
+    "ar_omswd_marion",
+    "ar_omswd_roundups",
+    "ar_adeq_hhw"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "The pages we found do not say how to dispose of empty aerosol cans in Marion County. Call the Transfer Station at 870-449-5501.",
+   "sources": [
+    "ar_omswd_marion"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "The pages we found do not list spray paint cans that are not empty. The county says hazardous materials are not accepted, so call first.",
+   "sources": [
+    "ar_omswd_marion"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "The pages we found do not list aerosol cans that are not empty. The county says hazardous materials are not accepted, so call first.",
+   "sources": [
+    "ar_omswd_marion"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "facility",
+   "facility": "marion_transfer_station",
+   "why": "The Transfer Station takes newspapers, catalogs, magazines and cardboard, plus rinsed cans and plastic bottles. The pages we found say nothing about curbside paper pickup. Bull Shoals also has a drop-off at 1509 Red Bud Avenue, outside the public works compound fence.",
+   "sources": [
+    "ar_omswd_marion"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "Only one county site",
+   "detail": "The Marion County Transfer Station is the only county site found. The Ozark Mountain Solid Waste District page shows no household hazardous waste site or roundup for Marion County.",
+   "source": "ar_omswd_marion"
+  },
+  {
+   "topic": "Saturday hours",
+   "detail": "The 1st and 3rd Saturdays are open 8:00 a.m. to noon. Weekly hours cover Mon, Tue, Thu and Fri only.",
+   "source": "ar_omswd_marion"
+  },
+  {
+   "topic": "No roundup events posted",
+   "detail": "The district's roundup page says no county roundups are currently scheduled. No 2027 dates or holiday closures are posted.",
+   "source": "ar_omswd_roundups"
+  },
+  {
+   "topic": "Fees",
+   "detail": "Trash bags cost $1.50 (up to 33 gallons) or $2.50 (larger). Furniture, flooring and similar bulky items cost extra.",
+   "source": "ar_omswd_marion"
+  },
+  {
+   "topic": "Bull Shoals drop-off",
+   "detail": "The City of Bull Shoals recycling drop-off at 1509 Red Bud Avenue has no hours or accepted-item list on the page, so it is not planned as a facility.",
+   "source": "ar_omswd_marion"
+  },
+  {
+   "topic": "Page may be old",
+   "detail": "The only county page found is undated (footer 2019). Hours were read from it on 2026-12-16 but no newer official page confirms them. Call first.",
+   "source": "ar_omswd_marion"
+  }
+ ],
+ "contact": {
+  "name": "Marion County Transfer Station (Yellville): 870-449-5501",
+  "phone": null,
+  "url": "https://www.omswd.com/marion1"
+ },
+ "directory": {
+  "title": "Regional Solid Waste Management Districts (find your district and local recycling contacts)",
+  "url": "https://www.adeq.state.ar.us/sw/programs/rswmd.aspx",
+  "agency": "Arkansas Division of Environmental Quality (ADEQ)"
+ },
+ "unverified": "The district site omswd.com blocks curl (Cloudflare 403), so its Marion page was read through WebFetch only and no saved copy exists. Paint stewardship (PaintCare), mercury thermostat and battery programs, Marion County landfill and city drop-offs (Flippin, Yellville, Bull Shoals, Summit) were not checked; no Arkansas paint program page could be confirmed. The search budget ran out, so no extra searches were made. Whether Baxter County's hazardous waste center (Monday mornings) serves Marion residents is not stated, so it is not used. Checker 2026-12-16: re-read the same pages; no newer official page found and the search budget was used up. The district phone 870-209-7024 was not on any page checked, so it was removed. Neighboring HHW sites (Baxter County Monday mornings, Boone County Harrison) are on the ADEQ list but not stated to serve Marion residents, so they are not used.",
+ "layer_only": true
+}

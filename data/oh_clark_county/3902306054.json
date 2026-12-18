@@ -1,0 +1,481 @@
+{
+  "region": "Bethel township, Clark County, OH",
+  "town": {
+    "name": "Bethel township",
+    "county": "Clark County, OH",
+    "geoid": "3902306054",
+    "area": true
+  },
+  "fallback_contact": "Check https://clarkcountyohio.gov/633/Solid-Waste-District, call Clark County Solid Waste District at 937-521-2020.",
+  "sources": {
+    "oh_clark_specialty": {
+      "title": "Clark County Solid Waste District - Specialty Recycling",
+      "url": "https://clarkcountyohio.gov/662/Specialty-Recycling",
+      "last_checked": "2026-12-15"
+    },
+    "oh_clark_hhw": {
+      "title": "Clark County Solid Waste District - Hazardous Waste",
+      "url": "https://clarkcountyohio.gov/655/Hazardous-Waste",
+      "last_checked": "2026-12-15"
+    },
+    "oh_clark_dropoff": {
+      "title": "Clark County Solid Waste District - Recycling Drop Off Stations",
+      "url": "https://clarkcountyohio.gov/635/Recycling",
+      "last_checked": "2026-12-15"
+    },
+    "oh_clark_local": {
+      "title": "Clark County Solid Waste District - Local Recycling Options",
+      "url": "https://clarkcountyohio.gov/652/Local-Recycling-Options",
+      "last_checked": "2026-12-15"
+    },
+    "oh_clark_yard": {
+      "title": "Clark County Solid Waste District - Yard Waste",
+      "url": "https://clarkcountyohio.gov/654/Yard-Waste",
+      "last_checked": "2026-12-15"
+    },
+    "oh_clark_reuse": {
+      "title": "Clark County Solid Waste District - Reuse",
+      "url": "https://clarkcountyohio.gov/651/Reuse",
+      "last_checked": "2026-12-15"
+    },
+    "oh_clark_about": {
+      "title": "Clark County Solid Waste District - About Us",
+      "url": "https://clarkcountyohio.gov/634/About-Us",
+      "last_checked": "2026-12-15"
+    },
+    "oh_epa_hhw_guide": {
+      "title": "Ohio EPA - Handling Household Hazardous Waste",
+      "url": "https://dam.assets.ohio.gov/image/upload/epa.ohio.gov/Portals/41/p2/HouseholdHW.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "oh_epa_battery": {
+      "title": "Ohio EPA - Safe Recycling and Disposal of Household Batteries",
+      "url": "https://dam.assets.ohio.gov/image/upload/epa.ohio.gov/Portals/31/document/general/Battery-Disposal-FS.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "oh_epa_swmd_contacts": {
+      "title": "Ohio EPA - SWMD Coordinator/Director Report (district contacts)",
+      "url": "https://dam.assets.ohio.gov/image/upload/epa.ohio.gov/Portals/34/document/general/swmd_contacts.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "oh_epa_hhw_events": {
+      "title": "Ohio EPA - Special Collection Events by solid waste district",
+      "url": "https://dam.assets.ohio.gov/image/upload/epa.ohio.gov/Portals/34/document/general/HHW%20collection%20events.pdf",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No holiday dates posted",
+      "detail": "The Specialty Recycling Center says it is open Thursdays and the first Saturday each month except major holidays, and opens the second Saturday if the first falls on a holiday weekend. No closure dates are listed, so check before going around holidays (937-521-2020).",
+      "source": "oh_clark_specialty"
+    },
+    {
+      "topic": "Address mix-up",
+      "detail": "The county pages give both 1620 W Main St (Specialty Recycling, drop-off station) and 1602 W Main St (district office and mailing address). They are the same site.",
+      "source": "oh_clark_about"
+    },
+    {
+      "topic": "Pages are undated",
+      "detail": "The county pages carry no date. The Ohio EPA special events list says Clark's Specialty Recycling runs Thursdays and the first Saturday (list updated Dec 2021), which matches the county page.",
+      "source": "oh_epa_hhw_events"
+    },
+    {
+      "topic": "Fees",
+      "detail": "Most Specialty Recycling items cost money (HHW $1.00/lb, paint 30 cents/lb, TVs and monitors 10 cents/lb).",
+      "source": "oh_clark_specialty"
+    },
+    {
+      "topic": "Other stations lack clock hours",
+      "detail": "Five drop-off stations say only 'open during daylight hours', so OneTrip cannot give times for them.",
+      "source": "oh_clark_dropoff"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Clark County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "oh_clark_specialty"
+    }
+  ],
+  "facilities": {
+    "clark_specialty_center": {
+      "name": "Clark County Recycling Center - Specialty Recycling",
+      "address": "1620 W Main St, Springfield, OH 45504",
+      "where": "Recycling Center at the Solid Waste District (office at 1602 W Main St).",
+      "regular_hours": {
+        "Thu": [
+          [
+            "09:00",
+            "18:00"
+          ]
+        ]
+      },
+      "phone": "937-521-2020",
+      "sources": [
+        "oh_clark_specialty",
+        "oh_clark_hhw",
+        "oh_clark_yard",
+        "oh_epa_hhw_events"
+      ],
+      "schedule_notes": [
+        "Thursdays 9 a.m. to 6 p.m.",
+        "Hazardous waste page says it is open except on major holidays. No holiday dates are listed.",
+        "Fees: household hazardous waste $1.00 per lb; paint 30 cents per lb (limit 10 gallons); TVs and monitors 10 cents per lb (limit 5; TV tube alone $10); other electronics free; rechargeable and dry-cell batteries free; yard waste free; tires 10 cents per lb (limit 10); fluorescent bulbs 50 cents each.",
+        "Cash and credit cards accepted."
+      ],
+      "closures": [],
+      "closures_checked": false,
+      "eligibility_known": true,
+      "eligibility": [
+        "Run by the Clark County Solid Waste District for county residents. The page says cooking oil service is for Clark County residents only (no businesses, farms, schools or government). It does not restrict other items by residence."
+      ],
+      "prep": [
+        "Keep hazardous waste in its original container.",
+        "Bring cash or a card for the fee.",
+        "Fluorescent bulbs must not be crushed."
+      ]
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "facility",
+        "facility": "clark_specialty_center",
+        "why": "The county Recycling Center takes computers, laptops and other electronics free. TVs and monitors cost 10 cents a pound (limit 5 per visit; a TV tube alone is $10). Open Thursdays 9 a.m. to 6 p.m. and the first Saturday of the month 9 a.m. to noon. Goodwill (1961 N. Bechtle Ave, 291 E. Leffel Lane) and Best Buy also take some electronics, per the county page.",
+        "sources": [
+          "oh_clark_specialty",
+          "oh_clark_local",
+          "oh_epa_hhw_guide"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "facility",
+        "facility": "clark_specialty_center",
+        "why": "The county Recycling Center takes computers, laptops and other electronics free. TVs and monitors cost 10 cents a pound (limit 5 per visit; a TV tube alone is $10). Open Thursdays 9 a.m. to 6 p.m. and the first Saturday of the month 9 a.m. to noon. Goodwill (1961 N. Bechtle Ave, 291 E. Leffel Lane) and Best Buy also take some electronics, per the county page.",
+        "sources": [
+          "oh_clark_specialty",
+          "oh_clark_local",
+          "oh_epa_hhw_guide"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The county lists Kroger, Meijer and Wal-Mart stores in Springfield as places that take plastic grocery bags. Call ahead. Do not put bags in the drop-off bins; the county says items there must not be bagged. Call Clark County Solid Waste District at 937-521-2020.",
+        "sources": [
+          "oh_clark_local",
+          "oh_clark_dropoff"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "facility",
+          "facility": "clark_specialty_center",
+          "why": "The county Recycling Center takes both latex and oil-based paint at 30 cents a pound, up to 10 gallons per visit, Thursdays 9 a.m. to 6 p.m. and the first Saturday of the month 9 a.m. to noon. Ohio EPA says some districts do not take paint, so use this site as listed.",
+          "sources": [
+            "oh_clark_specialty",
+            "oh_epa_hhw_guide"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "home",
+          "why": "No trip needed: ohio EPA says household paint can go to a landfill once it is solid. Let small amounts dry in the open can, or mix with kitty litter or sawdust or a paint hardener, then leave the lid off so the collector can see it is hard. If you would rather drop it off, the county Recycling Center takes latex paint for 30 cents a pound (Thursdays, first Saturday).",
+          "sources": [
+            "oh_epa_hhw_guide",
+            "oh_clark_specialty"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. The county Recycling Center takes both latex and oil-based paint at 30 cents a pound, up to 10 gallons per visit, Thursdays 9 a.m. to 6 p.m. and the first Saturday of the month 9 a.m. to noon. Ohio EPA says some districts do not take paint, so use this site as listed. No trip needed: ohio EPA says household paint can go to a landfill once it is solid. Let small amounts dry in the open can, or mix with kitty litter or sawdust or a paint hardener, then leave the lid off so the collector can see it is hard. If you would rather drop it off, the county Recycling Center takes latex paint for 30 cents a pound (Thursdays, first Saturday). Call Clark County Solid Waste District at 937-521-2020.",
+          "sources": [
+            "oh_clark_specialty",
+            "oh_epa_hhw_guide"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "home",
+          "why": "No trip needed: ohio EPA says single-use alkaline and zinc-carbon batteries can go in household trash. The county also lists household batteries as safe for the landfill. Never put them in recycling bins. The Recycling Center also takes dry-cell batteries free if you want to recycle them.",
+          "sources": [
+            "oh_epa_battery",
+            "oh_clark_hhw",
+            "oh_clark_specialty"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "facility",
+          "facility": "clark_specialty_center",
+          "why": "The county Recycling Center takes rechargeable and dry-cell batteries free, Thursdays 9 a.m. to 6 p.m. and the first Saturday of the month 9 a.m. to noon. Ohio EPA says rechargeable, lithium and button batteries must not go in the trash or recycling bins; tape the ends or bag each one. Retailer take-back programs also exist (Ohio EPA points to call2recycle.org).",
+          "sources": [
+            "oh_clark_specialty",
+            "oh_epa_battery"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "Ohio law bars car, motorcycle and boat lead-acid batteries from landfills; they must be recycled. The county lists Advance Auto (937-525-9772 or 937-324-5009), AutoZone (937-324-2112) and Wal-Mart (937-399-0704 or 937-652-2827) as places to take them. Call ahead. Ohio retailers that sell car batteries must take your old one back when you buy a new one. The Recycling Center's list does not name car batteries. Call Clark County Solid Waste District at 937-521-2020.",
+          "sources": [
+            "oh_epa_hhw_guide",
+            "oh_clark_local",
+            "oh_clark_specialty",
+            "oh_epa_battery"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. No trip needed: ohio EPA says single-use alkaline and zinc-carbon batteries can go in household trash. The county also lists household batteries as safe for the landfill. Never put them in recycling bins. The Recycling Center also takes dry-cell batteries free if you want to recycle them. The county Recycling Center takes rechargeable and dry-cell batteries free, Thursdays 9 a.m. to 6 p.m. and the first Saturday of the month 9 a.m. to noon. Ohio EPA says rechargeable, lithium and button batteries must not go in the trash or recycling bins; tape the ends or bag each one. Retailer take-back programs also exist (Ohio EPA points to call2recycle.org). Ohio law bars car, motorcycle and boat lead-acid batteries from landfills; they must be recycled. The county lists Advance Auto (937-525-9772 or 937-324-5009), AutoZone (937-324-2112) and Wal-Mart (937-399-0704 or 937-652-2827) as places to take them. Call ahead. Ohio retailers that sell car batteries must take your old one back when you buy a new one. The Recycling Center's list does not name car batteries. Call Clark County Solid Waste District at 937-521-2020.",
+          "sources": [
+            "oh_epa_battery",
+            "oh_clark_hhw",
+            "oh_clark_specialty",
+            "oh_epa_hhw_guide",
+            "oh_clark_local"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "The county lists places that take used motor oil: Advance Auto, AutoZone, Compton Power Equipment (937-390-3998), Grismer Tire (937-322-1074) and TSC Farm House Auto Store (937-399-8664). Call ahead. Ohio EPA says to seal it in a clean container and never mix it with other chemicals. The Recycling Center's list does not name motor oil. Call Clark County Solid Waste District at 937-521-2020.",
+        "sources": [
+          "oh_clark_local",
+          "oh_epa_hhw_guide",
+          "oh_clark_specialty"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "facility",
+        "facility": "clark_specialty_center",
+        "why": "The county Recycling Center takes household hazardous waste for $1.00 a pound, Thursdays 9 a.m. to 6 p.m. and the first Saturday of the month 9 a.m. to noon. Keep items in their original containers. The accepted list includes bug sprays, herbicides, pesticides, fuel, lighter fluid, mothballs, pool acid and wood preservatives. The county says many cleaners (bleach, ammonia, drain cleaner) can be poured down the drain with plenty of water; read labels and check your septic system.",
+        "sources": [
+          "oh_clark_hhw",
+          "oh_clark_specialty"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The county's recycling pages do not list clothing or textiles. Its reuse page lists thrift stores that take donated clothes, such as Goodwill (937-324-8638), Salvation Army (937-398-1054) and St. Vincent de Paul (937-325-9111). Call to check what they accept. Call Clark County Solid Waste District at 937-521-2020.",
+        "sources": [
+          "oh_clark_reuse"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "facility",
+        "facility": "clark_specialty_center",
+        "why": "The county says the Recycling Center takes all natural yard waste from residents free during Specialty Recycling on Thursdays. C&S Tree Service (2551 Dayton Rd, 937-323-4273) also takes it free under a district contract, and Mad River Topsoil (5625 Old Lower Valley Pike) also takes yard waste (check its site for prices). The West Station also has a yard waste container (page gives no extra hours). Ohio EPA has restricted landfill disposal of yard waste.",
+        "sources": [
+          "oh_clark_yard",
+          "oh_clark_dropoff"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "oh_clark_dropoff",
+          "oh_clark_local"
+        ],
+        "why": "OneTrip couldn't confirm Bethel township's curbside pickup for paper and cardboard. Call Clark County Solid Waste District at 937-521-2020."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "home",
+          "why": "No trip needed: the county lists aerosol cans under items that can go in the trash, and says they can be recycled when empty. Check your hauler or the drop-off bins' accepted list before recycling; the county page does not list aerosol cans for the bins.",
+          "sources": [
+            "oh_clark_hhw",
+            "oh_clark_dropoff"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "The county page lists aerosol cans for the trash, but does not say what to do with cans that still hold paint. The Recycling Center takes paint and hazardous waste for a fee (Thursdays, first Saturday). Call 937-521-2020 to ask if they take cans that are not empty. Call Clark County Solid Waste District at 937-521-2020.",
+          "sources": [
+            "oh_clark_hhw",
+            "oh_clark_specialty"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "The county page lists aerosol cans for the trash, but does not say what to do with cans that are not empty. Bug sprays and other chemicals go to the Recycling Center for $1.00 a pound. Call 937-521-2020 to ask about cans that still hold product. Call Clark County Solid Waste District at 937-521-2020.",
+          "sources": [
+            "oh_clark_hhw",
+            "oh_clark_specialty"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. The county page lists aerosol cans for the trash, but does not say what to do with cans that still hold paint. The Recycling Center takes paint and hazardous waste for a fee (Thursdays, first Saturday). Call 937-521-2020 to ask if they take cans that are not empty. The county page lists aerosol cans for the trash, but does not say what to do with cans that are not empty. Bug sprays and other chemicals go to the Recycling Center for $1.00 a pound. Call 937-521-2020 to ask about cans that still hold product. Call Clark County Solid Waste District at 937-521-2020.",
+          "sources": [
+            "oh_clark_hhw",
+            "oh_clark_specialty"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Bethel township's policy for bottles and cans, so it won't guess. Call Clark County Solid Waste District at 937-521-2020.",
+        "sources": [
+          "oh_epa_swmd_contacts"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Bethel township's policy for fluorescent tubes, so it won't guess. Call Clark County Solid Waste District at 937-521-2020.",
+          "sources": [
+            "oh_epa_swmd_contacts"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Bethel township's policy for CFLs, so it won't guess. Call Clark County Solid Waste District at 937-521-2020.",
+          "sources": [
+            "oh_epa_swmd_contacts"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Bethel township's policy for LED and older-style bulbs, so it won't guess. Call Clark County Solid Waste District at 937-521-2020.",
+          "sources": [
+            "oh_epa_swmd_contacts"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Clark County Solid Waste District at 937-521-2020.",
+          "sources": [
+            "oh_epa_swmd_contacts"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Bethel township's policy for car tires, so it won't guess. Call Clark County Solid Waste District at 937-521-2020.",
+        "sources": [
+          "oh_epa_swmd_contacts"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Bethel township's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Clark County Solid Waste District at 937-521-2020.",
+          "sources": [
+            "oh_epa_swmd_contacts"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Bethel township's policy for large appliances, so it won't guess. Call Clark County Solid Waste District at 937-521-2020.",
+          "sources": [
+            "oh_epa_swmd_contacts"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Bethel township's policy for scrap metal, so it won't guess. Call Clark County Solid Waste District at 937-521-2020.",
+          "sources": [
+            "oh_epa_swmd_contacts"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Clark County Solid Waste District at 937-521-2020.",
+          "sources": [
+            "oh_epa_swmd_contacts"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Bethel township's policy for propane tanks, so it won't guess. Call Clark County Solid Waste District at 937-521-2020.",
+          "sources": [
+            "oh_epa_swmd_contacts"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Bethel township sends these, so it won't guess. Never put one in the trash or recycling. Call Clark County Solid Waste District at 937-521-2020.",
+          "sources": [
+            "oh_clark_specialty"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Clark County Solid Waste District at 937-521-2020.",
+          "sources": [
+            "oh_epa_swmd_contacts"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "oh_clark_specialty"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

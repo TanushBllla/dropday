@@ -1,0 +1,333 @@
+{
+ "_about": "Preble County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Preble County",
+ "state": "OH",
+ "sources": {
+  "oh_preble_recycling": {
+   "title": "Preble County Recycles (Solid Waste Management District)",
+   "url": "https://www.prebco.org/306/Recycling",
+   "date": "undated web page (opened 2026-12-16)"
+  },
+  "oh_preble_ewaste": {
+   "title": "Preble County Electronics Recycling",
+   "url": "https://www.prebco.org/336/Electronics-Recycling",
+   "date": "undated web page (opened 2026-12-16)"
+  },
+  "oh_preble_yard": {
+   "title": "Preble County Yard Waste Recycling",
+   "url": "https://www.prebco.org/339/Yard-Waste-Recycling",
+   "date": "undated web page (opened 2026-12-16)"
+  },
+  "oh_preble_landfill": {
+   "title": "Preble County Sanitary Landfill (hours and rates)",
+   "url": "https://www.prebco.org/341/Sanitary-Landfill",
+   "date": "undated web page (opened 2026-12-16)"
+  },
+  "oh_preble_hhw": {
+   "title": "Preble County Household Hazardous Waste",
+   "url": "https://www.prebco.org/342/Household-Hazardous-Waste",
+   "date": "undated web page (opened 2026-12-16)"
+  },
+  "oh_preble_swd": {
+   "title": "Preble County Solid Waste District",
+   "url": "https://www.prebco.org/172/Solid-Waste-District",
+   "date": "undated web page (opened 2026-12-16)"
+  }
+ },
+ "facilities": {
+  "oh_preble_landfill": {
+   "name": "Preble County Landfill (recycling, electronics trailer, household hazardous waste trailer)",
+   "address": "4239 US Route 127 S, Eaton, OH 45320",
+   "where": "Preble County Landfill; electronics trailer and household hazardous waste trailer are on site; used oil and antifreeze go behind the weigh station (ask the attendant).",
+   "phone": "937-456-2621",
+   "sources": [
+    "oh_preble_landfill",
+    "oh_preble_hhw",
+    "oh_preble_ewaste",
+    "oh_preble_yard",
+    "oh_preble_recycling"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "08:30",
+      "16:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "08:30",
+      "16:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "08:30",
+      "16:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "08:30",
+      "16:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "08:30",
+      "16:00"
+     ]
+    ]
+   },
+   "event_dates": {},
+   "schedule_notes": [
+    "Monday to Friday 8:30 AM to 4:00 PM all year.",
+    "Saturday 8:30 AM to noon, but closed Saturdays in winter: the pages say closing starts the first Saturday in December (one page says December, January and February) and reopens the first Saturday in March. Saturday hours are left out of regular_hours for that reason.",
+    "Closed Sunday and holidays; the county does not list its holiday dates."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "The household hazardous waste trailer is for residents only and is free for Preble County residents."
+   ],
+   "prep": [
+    "Take yard waste out of plastic bags.",
+    "Dry out latex paint at home instead; the trailer does not take it.",
+    "Ask the attendant about used oil and antifreeze."
+   ]
+  },
+  "oh_preble_dropoff_eaton": {
+   "name": "Eaton Fire Station #2 recycling drop-off",
+   "address": "391 West Lexington Road, Eaton, OH 45320",
+   "where": "Unstaffed recycling bins; seven other county drop-off bins are listed on the county page.",
+   "phone": "937-456-2621",
+   "sources": [
+    "oh_preble_recycling"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "00:00",
+      "24:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "00:00",
+      "24:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "00:00",
+      "24:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "00:00",
+      "24:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "00:00",
+      "24:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "00:00",
+      "24:00"
+     ]
+    ],
+    "Sun": [
+     [
+      "00:00",
+      "24:00"
+     ]
+    ]
+   },
+   "event_dates": {},
+   "schedule_notes": [
+    "The county says drop-off locations are available 24 hours a day, 7 days a week.",
+    "Other sites: College Corner (209 High St), National Trail School (6940 Oxford Gettysburg Rd), Lewisburg (134 Western Ave), Camden Tyler's-ville Park (100 E. McKinley Dr), Morning Sun (11377 St. Route 177, Robert's Farm Equipment), Lakengren (318 W. Lakengren Dr), West Alexandria (100 Education Dr)."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Meant for residents without curbside recycling. Eaton city and Lewisburg village have curbside recycling."
+   ],
+   "prep": [
+    "Mix everything in one bin; no sorting needed.",
+    "No pizza boxes or greasy boxes, no glass lids, no broken glass."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "facility",
+   "facility": "oh_preble_landfill",
+   "why": "Preble County takes computers, laptops, monitors, printers and other electronics free at the landfill electronics trailer during landfill hours (Monday to Friday). It does NOT take any TVs (CRT, LCD, LED or plasma), so TVs need another plan.",
+   "sources": [
+    "oh_preble_ewaste"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county recycling list covers #1 and #2 bottles and jugs but does not mention plastic bags or film. Ask the district at 937-456-2621 before you bring them.",
+   "sources": [
+    "oh_preble_recycling"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages do not say where to take used clothing or textiles. Call the solid waste district at 937-456-6880.",
+   "sources": [
+    "oh_preble_swd"
+   ]
+  },
+  "yard_waste": {
+   "route": "facility",
+   "facility": "oh_preble_landfill",
+   "why": "The landfill takes grass clippings, tree limbs, brush, shrubs and leaves. Take them out of plastic bags. The landfill rate list shows yard waste at $10.00 per ton with a $15.00 minimum.",
+   "sources": [
+    "oh_preble_yard",
+    "oh_preble_landfill"
+   ]
+  },
+  "paint_oil": {
+   "route": "facility",
+   "facility": "oh_preble_landfill",
+   "why": "Oil-based paint goes in the free household hazardous waste trailer at the landfill (residents only).",
+   "sources": [
+    "oh_preble_hhw"
+   ]
+  },
+  "paint_latex": {
+   "route": "home",
+   "facility": null,
+   "why": "The county does not take latex paint at the trailer. It says to take the lid off and let the paint dry (kitty litter speeds this up). Once dry, set the open can out with your trash, or the landfill will accept it.",
+   "sources": [
+    "oh_preble_hhw"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "facility",
+   "facility": "oh_preble_landfill",
+   "why": "The county electronics page says the landfill electronics trailer takes batteries of all kinds. The county pages do not say whether alkaline batteries may go in the trash.",
+   "sources": [
+    "oh_preble_ewaste",
+    "oh_preble_hhw"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "facility",
+   "facility": "oh_preble_landfill",
+   "why": "The household hazardous waste trailer takes nickel-cadmium, lithium, mercury and silver oxide batteries free for residents; the electronics page says batteries of all kinds.",
+   "sources": [
+    "oh_preble_hhw",
+    "oh_preble_ewaste"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "facility",
+   "facility": "oh_preble_landfill",
+   "why": "The household hazardous waste trailer at the landfill lists lead-acid batteries. It is free for residents.",
+   "sources": [
+    "oh_preble_hhw"
+   ]
+  },
+  "motor_oil": {
+   "route": "facility",
+   "facility": "oh_preble_landfill",
+   "why": "Used oil is taken at the landfill. It is placed behind the weigh station, so ask the office attendant. Antifreeze and lubricants go there too.",
+   "sources": [
+    "oh_preble_hhw"
+   ]
+  },
+  "household_chemicals": {
+   "route": "facility",
+   "facility": "oh_preble_landfill",
+   "why": "The free household hazardous waste trailer takes cleaners, drain cleaner, bleach, ammonia, acids, pool chemicals, pesticides, herbicides and adhesives. Residents only.",
+   "sources": [
+    "oh_preble_hhw"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages do not say how to handle empty aerosol cans. The recycling page says steel and aluminum cans are accepted but does not name aerosols. Call 937-456-2621.",
+   "sources": [
+    "oh_preble_recycling"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "facility",
+   "facility": "oh_preble_landfill",
+   "why": "The household hazardous waste trailer lists aerosols, with the nozzle broken off. Ask the attendant how to prepare spray paint cans.",
+   "sources": [
+    "oh_preble_hhw"
+   ]
+  },
+  "aerosol_other": {
+   "route": "facility",
+   "facility": "oh_preble_landfill",
+   "why": "The household hazardous waste trailer lists aerosols, with the nozzle broken off. Ask the attendant before you bring them.",
+   "sources": [
+    "oh_preble_hhw"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "facility",
+   "facility": "oh_preble_dropoff_eaton",
+   "why": "Curbside recycling is only in Eaton city and Lewisburg village. Everyone else can use the drop-off bins open 24/7 (Eaton Fire Station #2 and seven others) or the landfill. Boxes must be clean; no pizza boxes. Other sites are named in the facility notes.",
+   "sources": [
+    "oh_preble_recycling"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "Ohio EPA unreachable",
+   "detail": "epa.ohio.gov returned 404 for every page tried, and search was unavailable, so no state-law, statewide-program or district-directory pages were checked.",
+   "source": "none"
+  },
+  {
+   "topic": "Winter Saturdays",
+   "detail": "The landfill is closed Saturdays in winter. The pages disagree on when: the first Saturday in December, or the months of December through February. It reopens the first Saturday in March.",
+   "source": "oh_preble_landfill"
+  },
+  {
+   "topic": "No event dates",
+   "detail": "No 2027 collection event dates are posted; the county list of events covers school and fair programs only.",
+   "source": "oh_preble_recycling"
+  },
+  {
+   "topic": "TVs",
+   "detail": "The electronics trailer does not accept any TVs.",
+   "source": "oh_preble_ewaste"
+  },
+  {
+   "topic": "Holiday closures",
+   "detail": "The landfill is closed on holidays but no dates are listed.",
+   "source": "oh_preble_landfill"
+  }
+ ],
+ "contact": {
+  "name": "Preble County Solid Waste District",
+  "phone": "937-456-6880",
+  "url": "https://www.prebco.org/172/Solid-Waste-District"
+ },
+ "directory": {
+  "title": "Preble County Recycles",
+  "url": "https://www.prebco.org/306/Recycling",
+  "agency": "Preble County Solid Waste Management District"
+ },
+ "unverified": "Ohio EPA site could not be fetched, so state law (e-waste, lead-acid batteries, mercury), statewide programs and the Ohio EPA district directory are unchecked. Directory is the county page, not a statewide Ohio EPA page. Textiles and plastic bags are not covered by county pages.",
+ "layer_only": true
+}

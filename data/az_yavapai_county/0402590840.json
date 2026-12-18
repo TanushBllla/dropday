@@ -1,0 +1,389 @@
+{
+  "region": "Cordes Lakes-Mayer area, Yavapai County, AZ",
+  "town": {
+    "name": "Cordes Lakes-Mayer area",
+    "county": "Yavapai County, AZ",
+    "geoid": "0402590840",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.yavapaiaz.gov/Resident-Services/Public-Works/Solid-Waste-Division, call Yavapai County Public Works, Solid Waste Division at (928) 771-3183.",
+  "sources": {
+    "az_yc_swd": {
+      "title": "Yavapai County Solid Waste Division",
+      "url": "https://www.yavapaiaz.gov/Resident-Services/Public-Works/Solid-Waste-Division",
+      "last_checked": "2026-12-15"
+    },
+    "az_yc_fees": {
+      "title": "Yavapai County Transfer Station Fees",
+      "url": "https://www.yavapaiaz.gov/files/sharedassets/public/v/1/resident-services/public-works-amp-roads/documents/transfer-station-fees-2025.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "az_yc_flyer": {
+      "title": "Yavapai County Transfer Station Recycling flyer",
+      "url": "https://www.yavapaiaz.gov/files/sharedassets/public/v/1/development-and-permits/wastewater-amp-solid-waste/documents/recycleflyer.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "az_yc_sedona": {
+      "title": "Sedona Household Hazardous Waste and Electronics Collection Event",
+      "url": "https://www.yavapaiaz.gov/Resident-Services/Public-Works/Solid-Waste-Division/Cleanup-and-Slash-Events/Sedona-Household-Hazardous-Waste-Collection-Event-FY25-26",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "Arizona DEQ blocked",
+      "detail": "azdeq.gov returned 403 to both fetch tools, so state policies (batteries, electronics, paint, mercury) were not read. Those items are verify.",
+      "source": "az_yc_swd"
+    },
+    {
+      "topic": "No 2027 HHW event posted",
+      "detail": "The only county household hazardous waste and electronics event found was Sedona on Oct 4, 2025. No 2027 dates are posted.",
+      "source": "az_yc_sedona"
+    },
+    {
+      "topic": "Which station takes what",
+      "detail": "The county lists 8 stations and a fee schedule but not which sites take each item. Call (928) 771-3183 first.",
+      "source": "az_yc_swd"
+    },
+    {
+      "topic": "City-run sites omitted",
+      "detail": "Cottonwood Transfer Station (928-301-6989), Prescott Sundog Ranch Road Transfer Station (928-777-1116) and Gray Wolf Landfill (928-925-6249) are not county sites and were not read.",
+      "source": "az_yc_swd"
+    },
+    {
+      "topic": "Holiday closures",
+      "detail": "County lists closure holidays by name only; dates are computed from those names (Christmas, New Year's, Civil Rights Day, Presidents Day).",
+      "source": "az_yc_swd"
+    },
+    {
+      "topic": "2026 Sedona event is over",
+      "detail": "A web search showed a 2026 Sedona hazardous waste and electronics event on Oct 24, 2026 (news leads only, not read on an official page; already past). No later event date is posted.",
+      "source": "az_yc_sedona"
+    },
+    {
+      "topic": "Old flyer",
+      "detail": "The county recycling flyer is dated 2019. Its recycling policies may have changed.",
+      "source": "az_yc_flyer"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Yavapai County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "az_yc_swd"
+    }
+  ],
+  "facilities": {},
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "The county recycling flyer lists electronics as not recyclable at transfer stations. The county's free electronics and household hazardous waste event in Sedona on Oct 4, 2025 was open to Sedona and unincorporated county residents only; no future event is posted on the county page. The Arizona DEQ site was blocked, so state law on electronics was not checked. Call (928) 771-3183. Call Yavapai County Public Works, Solid Waste Division at (928) 771-3183.",
+        "sources": [
+          "az_yc_flyer",
+          "az_yc_sedona"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "The county recycling flyer lists electronics as not recyclable at transfer stations. The county's free electronics and household hazardous waste event in Sedona on Oct 4, 2025 was open to Sedona and unincorporated county residents only; no future event is posted on the county page. The Arizona DEQ site was blocked, so state law on electronics was not checked. Call (928) 771-3183. Call Yavapai County Public Works, Solid Waste Division at (928) 771-3183.",
+        "sources": [
+          "az_yc_flyer",
+          "az_yc_sedona"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "home",
+        "why": "No trip needed: the county recycling flyer (dated 2019) lists plastic bags as not recyclable in transfer station recycle bins. Do not put them in recycling.",
+        "sources": [
+          "az_yc_flyer"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "Oil-based paint was taken only at the Oct 4, 2025 Sedona event (Sedona and unincorporated county residents). No 2027 event is posted. Call (928) 771-3183. Call Yavapai County Public Works, Solid Waste Division at (928) 771-3183.",
+          "sources": [
+            "az_yc_sedona"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "The county Sedona event page says latex and acrylic paints are not accepted. No state guidance was read because the Arizona DEQ site blocked access. Ask the county at (928) 771-3183. Call Yavapai County Public Works, Solid Waste Division at (928) 771-3183.",
+          "sources": [
+            "az_yc_sedona"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. Oil-based paint was taken only at the Oct 4, 2025 Sedona event (Sedona and unincorporated county residents). No 2027 event is posted. Call (928) 771-3183. The county Sedona event page says latex and acrylic paints are not accepted. No state guidance was read because the Arizona DEQ site blocked access. Ask the county at (928) 771-3183. Call Yavapai County Public Works, Solid Waste Division at (928) 771-3183.",
+          "sources": [
+            "az_yc_sedona"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "Household batteries were taken at the Oct 4, 2025 Sedona event only. The state rule was not checked (Arizona DEQ site blocked). Call (928) 771-3183. Call Yavapai County Public Works, Solid Waste Division at (928) 771-3183.",
+          "sources": [
+            "az_yc_sedona"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "Household batteries were taken at the Oct 4, 2025 Sedona event only. County clean-up flyers list Ni-Cad batteries as not accepted. Check the Call2Recycle locator or call (928) 771-3183. Call Yavapai County Public Works, Solid Waste Division at (928) 771-3183.",
+          "sources": [
+            "az_yc_sedona"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "The county fee schedule lists car batteries at $5.00 each at county transfer stations, but it does not say which station takes them or whether every county resident may use them. Call (928) 771-3183 before you go. County stations are Camp Verde, Bagdad, Black Canyon City, Congress, Mayer, Paulden, Seligman and Skull Valley. Call Yavapai County Public Works, Solid Waste Division at (928) 771-3183.",
+          "sources": [
+            "az_yc_fees"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. Household batteries were taken at the Oct 4, 2025 Sedona event only. The state rule was not checked (Arizona DEQ site blocked). Call (928) 771-3183. Household batteries were taken at the Oct 4, 2025 Sedona event only. County clean-up flyers list Ni-Cad batteries as not accepted. Check the Call2Recycle locator or call (928) 771-3183. The county fee schedule lists car batteries at $5.00 each at county transfer stations, but it does not say which station takes them or whether every county resident may use them. Call (928) 771-3183 before you go. County stations are Camp Verde, Bagdad, Black Canyon City, Congress, Mayer, Paulden, Seligman and Skull Valley. Call Yavapai County Public Works, Solid Waste Division at (928) 771-3183.",
+          "sources": [
+            "az_yc_sedona",
+            "az_yc_fees"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "The county fee schedule lists used motor oil at $1.00 per gallon, but it does not say which station takes it or whether every county resident may use them. Call (928) 771-3183 before you go. County stations are Camp Verde, Bagdad, Black Canyon City, Congress, Mayer, Paulden, Seligman and Skull Valley. Call Yavapai County Public Works, Solid Waste Division at (928) 771-3183.",
+        "sources": [
+          "az_yc_fees"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "Household chemicals were taken only at the Oct 4, 2025 Sedona event (Sedona and unincorporated county residents). The county flyers say liquids and hazardous materials are not accepted at transfer stations. No 2027 event is posted. Call Yavapai County Public Works, Solid Waste Division at (928) 771-3183.",
+        "sources": [
+          "az_yc_sedona",
+          "az_yc_swd"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The county flyer lists clothing, textiles and carpet as not recyclable at transfer stations. Ask about donation options at (928) 771-3183. Call Yavapai County Public Works, Solid Waste Division at (928) 771-3183.",
+        "sources": [
+          "az_yc_flyer"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "The county fee schedule lists residential green waste at $10 for up to 5 cubic yards, but it does not say which transfer station takes it or whether every county resident may use them. Call (928) 771-3183 before you go. County stations are Camp Verde, Bagdad, Black Canyon City, Congress, Mayer, Paulden, Seligman and Skull Valley. Call Yavapai County Public Works, Solid Waste Division at (928) 771-3183.",
+        "sources": [
+          "az_yc_fees"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "az_yc_flyer"
+        ],
+        "why": "OneTrip couldn't confirm Cordes Lakes-Mayer area's curbside pickup for paper and cardboard. Call Yavapai County Public Works, Solid Waste Division at (928) 771-3183."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The county recycling flyer (dated 2019) lists empty aerosol cans as recyclable metal in transfer station recycle bins. It does not say which stations have bins or what to do otherwise. Call (928) 771-3183. Call Yavapai County Public Works, Solid Waste Division at (928) 771-3183.",
+          "sources": [
+            "az_yc_flyer"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "Aerosol paints were taken only at the Oct 4, 2025 Sedona event. No 2027 event is posted. Call (928) 771-3183. Call Yavapai County Public Works, Solid Waste Division at (928) 771-3183.",
+          "sources": [
+            "az_yc_sedona"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "Aerosol sprays were taken only at the Oct 4, 2025 Sedona event. No 2027 event is posted. Call (928) 771-3183. Call Yavapai County Public Works, Solid Waste Division at (928) 771-3183.",
+          "sources": [
+            "az_yc_sedona"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. Aerosol paints were taken only at the Oct 4, 2025 Sedona event. No 2027 event is posted. Call (928) 771-3183. Aerosol sprays were taken only at the Oct 4, 2025 Sedona event. No 2027 event is posted. Call (928) 771-3183. Call Yavapai County Public Works, Solid Waste Division at (928) 771-3183.",
+          "sources": [
+            "az_yc_sedona"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Cordes Lakes-Mayer area's policy for bottles and cans, so it won't guess. Call Yavapai County Public Works, Solid Waste Division at (928) 771-3183.",
+        "sources": [
+          "az_yc_swd"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Cordes Lakes-Mayer area's policy for fluorescent tubes, so it won't guess. Call Yavapai County Public Works, Solid Waste Division at (928) 771-3183.",
+          "sources": [
+            "az_yc_swd"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Cordes Lakes-Mayer area's policy for CFLs, so it won't guess. Call Yavapai County Public Works, Solid Waste Division at (928) 771-3183.",
+          "sources": [
+            "az_yc_swd"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Cordes Lakes-Mayer area's policy for LED and older-style bulbs, so it won't guess. Call Yavapai County Public Works, Solid Waste Division at (928) 771-3183.",
+          "sources": [
+            "az_yc_swd"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Yavapai County Public Works, Solid Waste Division at (928) 771-3183.",
+          "sources": [
+            "az_yc_swd"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Cordes Lakes-Mayer area's policy for car tires, so it won't guess. Call Yavapai County Public Works, Solid Waste Division at (928) 771-3183.",
+        "sources": [
+          "az_yc_swd"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Cordes Lakes-Mayer area's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Yavapai County Public Works, Solid Waste Division at (928) 771-3183.",
+          "sources": [
+            "az_yc_swd"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Cordes Lakes-Mayer area's policy for large appliances, so it won't guess. Call Yavapai County Public Works, Solid Waste Division at (928) 771-3183.",
+          "sources": [
+            "az_yc_swd"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Cordes Lakes-Mayer area's policy for scrap metal, so it won't guess. Call Yavapai County Public Works, Solid Waste Division at (928) 771-3183.",
+          "sources": [
+            "az_yc_swd"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Yavapai County Public Works, Solid Waste Division at (928) 771-3183.",
+          "sources": [
+            "az_yc_swd"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Cordes Lakes-Mayer area's policy for propane tanks, so it won't guess. Call Yavapai County Public Works, Solid Waste Division at (928) 771-3183.",
+          "sources": [
+            "az_yc_swd"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Cordes Lakes-Mayer area sends these, so it won't guess. Never put one in the trash or recycling. Call Yavapai County Public Works, Solid Waste Division at (928) 771-3183.",
+          "sources": [
+            "az_yc_swd"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Yavapai County Public Works, Solid Waste Division at (928) 771-3183.",
+          "sources": [
+            "az_yc_swd"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "az_yc_swd"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

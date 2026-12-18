@@ -1,0 +1,71 @@
+{
+ "_about": "Which county sites to plan for each area, so residents aren't all sent to one site when a closer one takes the same item. Proposed by an auditor from the county's own text (data/<folder>/county.json) and challenged by a second reader on 2026-12-15. by_site keys are 'site|item'; '*' means every area; by_area puts that area's closest site first. Applied by scripts/build_county_rules.py.",
+ "by_site": {
+  "berlin_hocc|electronics": {
+   "*": [
+    "berlin_hocc",
+    "central_landfill",
+    "pocomoke_hocc",
+    "snowhill_hocc"
+   ]
+  },
+  "berlin_hocc|textiles": {
+   "*": [
+    "berlin_hocc",
+    "central_landfill",
+    "pocomoke_hocc",
+    "snowhill_hocc",
+    "ocean_pines_dropoff"
+   ]
+  },
+  "berlin_hocc|motor_oil": {
+   "*": [
+    "berlin_hocc",
+    "central_landfill",
+    "pocomoke_hocc",
+    "snowhill_hocc"
+   ]
+  },
+  "berlin_hocc|cardboard_paper": {
+   "*": [
+    "berlin_hocc",
+    "central_landfill",
+    "pocomoke_hocc",
+    "snowhill_hocc",
+    "berlin_dropoff",
+    "ocean_pines_dropoff"
+   ]
+  },
+  "central_landfill|yard_waste": {
+   "*": [
+    "central_landfill",
+    "pocomoke_hocc"
+   ]
+  }
+ },
+ "by_area": {
+  "Southern area (District 1)": {
+   "berlin_hocc|electronics": "pocomoke_hocc",
+   "berlin_hocc|textiles": "pocomoke_hocc",
+   "berlin_hocc|motor_oil": "pocomoke_hocc",
+   "berlin_hocc|cardboard_paper": "pocomoke_hocc",
+   "central_landfill|yard_waste": "pocomoke_hocc"
+  },
+  "Central area (District 2)": {
+   "berlin_hocc|electronics": "snowhill_hocc",
+   "berlin_hocc|textiles": "snowhill_hocc",
+   "berlin_hocc|motor_oil": "snowhill_hocc",
+   "berlin_hocc|cardboard_paper": "snowhill_hocc"
+  },
+  "Western area (District 4)": {
+   "berlin_hocc|electronics": "central_landfill",
+   "berlin_hocc|textiles": "central_landfill",
+   "berlin_hocc|motor_oil": "central_landfill",
+   "berlin_hocc|cardboard_paper": "central_landfill"
+  },
+  "Ocean Pines area (District 5)": {
+   "berlin_hocc|textiles": "ocean_pines_dropoff",
+   "berlin_hocc|cardboard_paper": "ocean_pines_dropoff"
+  }
+ }
+}

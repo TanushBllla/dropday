@@ -1,0 +1,531 @@
+{
+  "region": "Wheatland, Monroe County, NY",
+  "town": {
+    "name": "Wheatland",
+    "county": "Monroe County, NY",
+    "geoid": "3605581402",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.monroecounty.gov/ecopark, call Monroe County Environmental Services, Waste Diversion and Education Coordinator (office line, not the ecopark) at 585-753-7646.",
+  "sources": {
+    "ny_mc_ecopark": {
+      "title": "Monroe County: ecopark - Drop Off Specialty Recycling / Hazardous Household Waste",
+      "url": "https://www.monroecounty.gov/ecopark",
+      "last_checked": "2026-12-15"
+    },
+    "ny_mc_hhw_sched": {
+      "title": "Monroe County HHW Appointment Scheduler",
+      "url": "https://wp.monroecounty.gov/hhw",
+      "last_checked": "2026-12-15"
+    },
+    "ny_mc_electronics": {
+      "title": "Monroe County: ecopark Electronics/Cell Phone Recycling",
+      "url": "https://www.monroecounty.gov/ecopark-electronics",
+      "last_checked": "2026-12-15"
+    },
+    "ny_mc_electronics_des": {
+      "title": "Monroe County DES: Electronics Recycling",
+      "url": "https://www.monroecounty.gov/des-electronicsrecycling",
+      "last_checked": "2026-12-15"
+    },
+    "ny_mc_donations": {
+      "title": "Monroe County: Donations/Textile Recycling",
+      "url": "https://www.monroecounty.gov/ecopark-donations",
+      "last_checked": "2026-12-15"
+    },
+    "ny_mc_automotive": {
+      "title": "Monroe County: Automotive Waste (batteries, motor oil, tires)",
+      "url": "https://www.monroecounty.gov/ecopark-automotive",
+      "last_checked": "2026-12-15"
+    },
+    "ny_mc_batteries": {
+      "title": "Monroe County: Household Batteries",
+      "url": "https://www.monroecounty.gov/ecopark-batteries",
+      "last_checked": "2026-12-15"
+    },
+    "ny_mc_misc": {
+      "title": "Monroe County: Miscellaneous Items (aerosols, paint, tanks)",
+      "url": "https://www.monroecounty.gov/ecopark-misc",
+      "last_checked": "2026-12-15"
+    },
+    "ny_mc_organic": {
+      "title": "Monroe County: Yard Waste/Compost Give Back",
+      "url": "https://www.monroecounty.gov/ecopark-organic",
+      "last_checked": "2026-12-15"
+    },
+    "ny_mc_plastic_bags": {
+      "title": "Monroe County: Plastic Bags/Product Wrap",
+      "url": "https://www.monroecounty.gov/ecopark-plastic-bags",
+      "last_checked": "2026-12-15"
+    },
+    "ny_mc_curbside": {
+      "title": "Monroe County: Residential Curbside Recycling",
+      "url": "https://www.monroecounty.gov/ecopark-recycling",
+      "last_checked": "2026-12-15"
+    },
+    "ny_mc_millseat": {
+      "title": "Monroe County DES: Mill Seat Landfill",
+      "url": "https://www.monroecounty.gov/des-millseat",
+      "last_checked": "2026-12-15"
+    },
+    "ny_dec_ewaste": {
+      "title": "NYSDEC: Recycling Consumer Electronic Waste",
+      "url": "https://dec.ny.gov/environmental-protection/recycling-composting/electronic-waste-recycling/recycling-consumer-electronic-waste",
+      "last_checked": "2026-12-15"
+    },
+    "ny_dec_recycling": {
+      "title": "NYSDEC: Recycling and Composting",
+      "url": "https://dec.ny.gov/environmental-protection/recycling-composting",
+      "last_checked": "2026-12-15"
+    },
+    "ny_paintcare": {
+      "title": "PaintCare: New York paint drop-off locations",
+      "url": "https://www.paintcare.org/states/new-york/",
+      "last_checked": "2026-12-15"
+    },
+    "ny_dec_coordinators": {
+      "title": "NYSDEC: Local Recycling Coordinator and DEC Recycling Contacts",
+      "url": "https://dec.ny.gov/environmental-protection/recycling-composting/local-recycling-coordinator-dec-contacts",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "Appointment needed for hazardous waste",
+      "detail": "Paint, household chemicals, aerosol cans with contents, and automotive fluids are taken at the ecopark only by appointment (Wed and Sat). Walk-ins are not accepted. The scheduler showed open dates from 12/19/2026 through 02/27/2027.",
+      "source": "ny_mc_hhw_sched"
+    },
+    {
+      "topic": "Christmas closure",
+      "detail": "The ecopark will be closed Saturday, December 26, 2026. The page says it is closed on holidays but lists only this date.",
+      "source": "ny_mc_ecopark"
+    },
+    {
+      "topic": "No posted one-day events",
+      "detail": "The county lists mobile household hazardous waste collections at town highway departments when available, but none were shown after 2026-12-15 beyond the ecopark days.",
+      "source": "ny_mc_hhw_sched"
+    },
+    {
+      "topic": "Mill Seat Landfill not for residents",
+      "detail": "Mill Seat Landfill takes commercial accounts only, with no residential customers, so it is not a drop-off option.",
+      "source": "ny_mc_millseat"
+    },
+    {
+      "topic": "Tire and appliance fees",
+      "detail": "Tires and appliances with refrigerant carry fees at the ecopark; tires are limited to 4 per person.",
+      "source": "ny_mc_ecopark"
+    },
+    {
+      "topic": "State bans",
+      "detail": "New York bans putting electronics, rechargeable and button batteries, lead-acid batteries and vape products in the trash.",
+      "source": "ny_mc_electronics"
+    },
+    {
+      "topic": "Phone",
+      "detail": "The county ecopark pages list no phone for the ecopark itself. The NYSDEC coordinator list gives 585-753-7646 for the county Department of Environmental Services recycling office.",
+      "source": "ny_dec_coordinators"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Monroe County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "ny_mc_ecopark"
+    }
+  ],
+  "facilities": {
+    "ny_ecopark": {
+      "name": "Monroe County / WM ecopark",
+      "address": "10 Avion Drive, Rochester, NY 14624",
+      "where": "Self-serve drop-off center run by Monroe County with WM. Bring your own help to unload.",
+      "regular_hours": {
+        "Wed": [
+          [
+            "13:00",
+            "18:30"
+          ]
+        ],
+        "Sat": [
+          [
+            "07:30",
+            "13:00"
+          ]
+        ]
+      },
+      "phone": null,
+      "sources": [
+        "ny_mc_ecopark",
+        "ny_mc_hhw_sched"
+      ],
+      "schedule_notes": [
+        "Regular hours listed are for items that need no appointment (electronics, batteries, plastic bags, textiles, recycling, fluorescent bulbs, tires for a fee).",
+        "Household hazardous waste (paint, chemicals, aerosols, automotive fluids) needs an appointment on a Wednesday or Saturday; walk-ins are not accepted. Book at https://wp.monroecounty.gov/hhw. Vape pens and e-liquids, hand sanitizer and swollen batteries need no appointment.",
+        "The county suggests visiting after 3 PM on Wednesdays or before 10 AM on Saturdays to avoid long waits.",
+        "Page says closed on holidays; only the December 26, 2026 closure is listed.",
+        "Tire fees apply, card only (Visa or Mastercard)."
+      ],
+      "closures": [
+        "2026-12-25",
+        "2026-12-26",
+        "2027-01-01"
+      ],
+      "closures_checked": false,
+      "eligibility_known": true,
+      "eligibility": [
+        "Monroe County residents only. Businesses, not-for-profits, churches and out-of-county residents must use a different program (fees apply for some items)."
+      ],
+      "prep": [
+        "Tape the terminals of rechargeable and lithium batteries with clear tape.",
+        "Erase personal data from computers and phones.",
+        "Bring items clean and dry; textiles must be clean, dry and odorless.",
+        "Bring a helper if items are heavy."
+      ]
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "facility",
+        "facility": "ny_ecopark",
+        "why": "New York bans putting computers, laptops and TVs in the trash. The ecopark takes laptops, desktops, tablets, TVs and monitors free from Monroe County residents, with no appointment. Manufacturers and stores like Best Buy and Staples also take electronics; the state lists registered collection sites.",
+        "sources": [
+          "ny_mc_electronics",
+          "ny_mc_electronics_des",
+          "ny_dec_ewaste",
+          "ny_mc_ecopark"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "facility",
+        "facility": "ny_ecopark",
+        "why": "New York bans putting computers, laptops and TVs in the trash. The ecopark takes laptops, desktops, tablets, TVs and monitors free from Monroe County residents, with no appointment. Manufacturers and stores like Best Buy and Staples also take electronics; the state lists registered collection sites.",
+        "sources": [
+          "ny_mc_electronics",
+          "ny_mc_electronics_des",
+          "ny_dec_ewaste",
+          "ny_mc_ecopark"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "facility",
+        "facility": "ny_ecopark",
+        "why": "Plastic bags and wrap do not go in curbside recycling. The ecopark takes clean, dry bags and wrap with no appointment. Most big grocery and retail stores (Walmart, Target, Wegmans, Tops) also take them.",
+        "sources": [
+          "ny_mc_plastic_bags",
+          "ny_mc_ecopark"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "Oil-based paint is taken at the ecopark household hazardous waste collection only with an appointment (book at https://wp.monroecounty.gov/hhw). The county says PaintCare also takes paints, stains and varnishes at retail sites, up to five gallons per visit with no appointment. Call a site before you go. Call Monroe County Environmental Services, Waste Diversion and Education Coordinator (office line, not the ecopark) at 585-753-7646.",
+          "sources": [
+            "ny_mc_ecopark",
+            "ny_mc_misc",
+            "ny_mc_hhw_sched",
+            "ny_paintcare"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "The county says a can that is one-third full or less can go in the trash once it is dried out with kitty litter, and the ecopark will not take it. Paint that is more than one-third full goes to the ecopark household hazardous waste collection (appointment needed) or to a PaintCare retail site (no appointment, up to five gallons). Call Monroe County Environmental Services, Waste Diversion and Education Coordinator (office line, not the ecopark) at 585-753-7646.",
+          "sources": [
+            "ny_mc_misc",
+            "ny_mc_ecopark",
+            "ny_mc_hhw_sched",
+            "ny_paintcare"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. Oil-based paint is taken at the ecopark household hazardous waste collection only with an appointment (book at https://wp.monroecounty.gov/hhw). The county says PaintCare also takes paints, stains and varnishes at retail sites, up to five gallons per visit with no appointment. Call a site before you go. The county says a can that is one-third full or less can go in the trash once it is dried out with kitty litter, and the ecopark will not take it. Paint that is more than one-third full goes to the ecopark household hazardous waste collection (appointment needed) or to a PaintCare retail site (no appointment, up to five gallons). Call Monroe County Environmental Services, Waste Diversion and Education Coordinator (office line, not the ecopark) at 585-753-7646.",
+          "sources": [
+            "ny_mc_ecopark",
+            "ny_mc_misc",
+            "ny_mc_hhw_sched",
+            "ny_paintcare"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "home",
+          "why": "No trip needed: the county says common alkaline and zinc batteries are not recycled and can go in the trash. Staples stores also take them, and the ecopark does not.",
+          "sources": [
+            "ny_mc_batteries",
+            "ny_mc_ecopark"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "facility",
+          "facility": "ny_ecopark",
+          "why": "New York bans putting rechargeable and button batteries in the trash. The ecopark takes rechargeable, lithium-ion, button and e-bike batteries with no appointment. Tape the terminals with clear tape first. Stores like Best Buy, Lowes and Staples also take them. If a battery is smoking, call 911.",
+          "sources": [
+            "ny_mc_batteries",
+            "ny_mc_ecopark"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "New York bans putting car and other lead-acid batteries in the trash, and the ecopark does not take car, boat, motorcycle or lawn mower batteries. The county says retailers like AutoZone must take up to two used batteries a month for free, and your town's public works or a scrap yard may also take them. Call first. Call Monroe County Environmental Services, Waste Diversion and Education Coordinator (office line, not the ecopark) at 585-753-7646.",
+          "sources": [
+            "ny_mc_automotive",
+            "ny_mc_batteries",
+            "ny_mc_ecopark"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. No trip needed: the county says common alkaline and zinc batteries are not recycled and can go in the trash. Staples stores also take them, and the ecopark does not. New York bans putting rechargeable and button batteries in the trash. The ecopark takes rechargeable, lithium-ion, button and e-bike batteries with no appointment. Tape the terminals with clear tape first. Stores like Best Buy, Lowes and Staples also take them. If a battery is smoking, call 911. New York bans putting car and other lead-acid batteries in the trash, and the ecopark does not take car, boat, motorcycle or lawn mower batteries. The county says retailers like AutoZone must take up to two used batteries a month for free, and your town's public works or a scrap yard may also take them. Call first. Call Monroe County Environmental Services, Waste Diversion and Education Coordinator (office line, not the ecopark) at 585-753-7646.",
+          "sources": [
+            "ny_mc_batteries",
+            "ny_mc_ecopark",
+            "ny_mc_automotive"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "The ecopark does not take clean used motor oil. The county says service stations that sell at least 500 gallons of oil a year, and retailers that sell at least 1,000 gallons, must take up to 5 gallons per person per day for free. Oil mixed with gasoline is taken at the ecopark household hazardous waste collection with an appointment. Call Monroe County Environmental Services, Waste Diversion and Education Coordinator (office line, not the ecopark) at 585-753-7646.",
+        "sources": [
+          "ny_mc_automotive",
+          "ny_mc_ecopark"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "The ecopark takes this at its household hazardous waste collection, but only with an appointment, and walk-ins are not accepted. Book at https://wp.monroecounty.gov/hhw (collection days are Wednesdays and Saturdays at 10 Avion Drive). It takes cleaners, pesticides, pool and photo chemicals, solvents, sealers and similar products. Business waste is not included. Call Monroe County Environmental Services, Waste Diversion and Education Coordinator (office line, not the ecopark) at 585-753-7646.",
+        "sources": [
+          "ny_mc_ecopark",
+          "ny_mc_hhw_sched"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "facility",
+        "facility": "ny_ecopark",
+        "why": "The ecopark has a Goodwill bin for clean, dry, odorless textiles and shoes, even if worn or torn. No appointment needed. Goodwill, Salvation Army and Savers also take them. Clothing does not go in curbside recycling.",
+        "sources": [
+          "ny_mc_donations",
+          "ny_mc_ecopark"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "The county says the ecopark does not take yard waste (leaves, grass, brush, limbs), except Christmas trees. Many towns run their own yard waste pickup or drop-off, so check with your town or village. Call Monroe County Environmental Services, Waste Diversion and Education Coordinator (office line, not the ecopark) at 585-753-7646.",
+        "sources": [
+          "ny_mc_organic"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "ny_mc_curbside",
+          "ny_mc_ecopark"
+        ],
+        "why": "OneTrip couldn't confirm Wheatland's curbside pickup for paper and cardboard. Call Monroe County Environmental Services, Waste Diversion and Education Coordinator (office line, not the ecopark) at 585-753-7646."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "home",
+          "why": "No trip needed: the county says completely empty aerosol cans with caps on can go in curbside recycling, if your trash hauler collects recycling. Empty spray paint and pesticide cans do not; they go in the trash or scrap metal.",
+          "sources": [
+            "ny_mc_curbside",
+            "ny_mc_misc"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "The ecopark takes this at its household hazardous waste collection, but only with an appointment, and walk-ins are not accepted. Book at https://wp.monroecounty.gov/hhw (collection days are Wednesdays and Saturdays at 10 Avion Drive). Spray paint cans that are not empty are included. Completely empty spray paint cans go in the trash or scrap metal, not curbside recycling. Call Monroe County Environmental Services, Waste Diversion and Education Coordinator (office line, not the ecopark) at 585-753-7646.",
+          "sources": [
+            "ny_mc_misc",
+            "ny_mc_ecopark",
+            "ny_mc_hhw_sched"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "The ecopark takes this at its household hazardous waste collection, but only with an appointment, and walk-ins are not accepted. Book at https://wp.monroecounty.gov/hhw (collection days are Wednesdays and Saturdays at 10 Avion Drive). Full or partly full aerosol cans (cleaners, lubricants, bug spray) are included. Call Monroe County Environmental Services, Waste Diversion and Education Coordinator (office line, not the ecopark) at 585-753-7646.",
+          "sources": [
+            "ny_mc_misc",
+            "ny_mc_ecopark",
+            "ny_mc_hhw_sched"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. The ecopark takes this at its household hazardous waste collection, but only with an appointment, and walk-ins are not accepted. Book at https://wp.monroecounty.gov/hhw (collection days are Wednesdays and Saturdays at 10 Avion Drive). Spray paint cans that are not empty are included. Completely empty spray paint cans go in the trash or scrap metal, not curbside recycling. The ecopark takes this at its household hazardous waste collection, but only with an appointment, and walk-ins are not accepted. Book at https://wp.monroecounty.gov/hhw (collection days are Wednesdays and Saturdays at 10 Avion Drive). Full or partly full aerosol cans (cleaners, lubricants, bug spray) are included. Call Monroe County Environmental Services, Waste Diversion and Education Coordinator (office line, not the ecopark) at 585-753-7646.",
+          "sources": [
+            "ny_mc_misc",
+            "ny_mc_ecopark",
+            "ny_mc_hhw_sched"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Wheatland's policy for bottles and cans, so it won't guess. Call Monroe County Environmental Services, Waste Diversion and Education Coordinator (office line, not the ecopark) at 585-753-7646.",
+        "sources": [
+          "ny_dec_coordinators"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Wheatland's policy for fluorescent tubes, so it won't guess. Call Monroe County Environmental Services, Waste Diversion and Education Coordinator (office line, not the ecopark) at 585-753-7646.",
+          "sources": [
+            "ny_dec_coordinators"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Wheatland's policy for CFLs, so it won't guess. Call Monroe County Environmental Services, Waste Diversion and Education Coordinator (office line, not the ecopark) at 585-753-7646.",
+          "sources": [
+            "ny_dec_coordinators"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Wheatland's policy for LED and older-style bulbs, so it won't guess. Call Monroe County Environmental Services, Waste Diversion and Education Coordinator (office line, not the ecopark) at 585-753-7646.",
+          "sources": [
+            "ny_dec_coordinators"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Monroe County Environmental Services, Waste Diversion and Education Coordinator (office line, not the ecopark) at 585-753-7646.",
+          "sources": [
+            "ny_dec_coordinators"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Wheatland's policy for car tires, so it won't guess. Call Monroe County Environmental Services, Waste Diversion and Education Coordinator (office line, not the ecopark) at 585-753-7646.",
+        "sources": [
+          "ny_dec_coordinators"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Wheatland's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Monroe County Environmental Services, Waste Diversion and Education Coordinator (office line, not the ecopark) at 585-753-7646.",
+          "sources": [
+            "ny_dec_coordinators"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Wheatland's policy for large appliances, so it won't guess. Call Monroe County Environmental Services, Waste Diversion and Education Coordinator (office line, not the ecopark) at 585-753-7646.",
+          "sources": [
+            "ny_dec_coordinators"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Wheatland's policy for scrap metal, so it won't guess. Call Monroe County Environmental Services, Waste Diversion and Education Coordinator (office line, not the ecopark) at 585-753-7646.",
+          "sources": [
+            "ny_dec_coordinators"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Monroe County Environmental Services, Waste Diversion and Education Coordinator (office line, not the ecopark) at 585-753-7646.",
+          "sources": [
+            "ny_dec_coordinators"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Wheatland's policy for propane tanks, so it won't guess. Call Monroe County Environmental Services, Waste Diversion and Education Coordinator (office line, not the ecopark) at 585-753-7646.",
+          "sources": [
+            "ny_dec_coordinators"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Wheatland sends these, so it won't guess. Never put one in the trash or recycling. Call Monroe County Environmental Services, Waste Diversion and Education Coordinator (office line, not the ecopark) at 585-753-7646.",
+          "sources": [
+            "ny_mc_ecopark"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Monroe County Environmental Services, Waste Diversion and Education Coordinator (office line, not the ecopark) at 585-753-7646.",
+          "sources": [
+            "ny_dec_coordinators"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "ny_mc_ecopark"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

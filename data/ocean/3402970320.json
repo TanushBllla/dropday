@@ -66,6 +66,41 @@
       "title": "FAQs - Garbage & Recycling Collection (Stafford Township)",
       "url": "https://staffordnj.gov/m/faq?cat=21",
       "last_checked": "2026-12-14"
+    },
+    "ocean_bulbs": {
+      "title": "Ocean County: Fluorescent & LED bulbs",
+      "url": "https://www.co.ocean.nj.us/OC/SolidWaste/frmRegContentSW.aspx?ID=7badfeef-21cb-4e0c-a414-f1d61f8ad1e7",
+      "last_checked": "2026-12-15"
+    },
+    "ocean_tires": {
+      "title": "Ocean County: Tires",
+      "url": "https://www.co.ocean.nj.us/OC/SolidWaste/frmRegContentSW.aspx?ID=b90e93a3-28f7-4f94-9bb9-36db366be1f2",
+      "last_checked": "2026-12-15"
+    },
+    "ocean_metal": {
+      "title": "Ocean County: Scrap metal",
+      "url": "https://www.co.ocean.nj.us/OC/SolidWaste/frmRegContentSW.aspx?ID=2ed1e609-ab74-4d52-a89a-2d45d622af44",
+      "last_checked": "2026-12-15"
+    },
+    "ocean_appliances": {
+      "title": "Ocean County: Appliances",
+      "url": "https://www.co.ocean.nj.us/OC/SolidWaste/frmRegContentSW.aspx?ID=07fbdec0-d9d4-4ae0-b847-d93b53ed5c7a",
+      "last_checked": "2026-12-15"
+    },
+    "ocean_propane": {
+      "title": "Ocean County: Propane tanks",
+      "url": "https://www.co.ocean.nj.us/OC/SolidWaste/frmRegContentSW.aspx?ID=a08f62e6-6751-45c5-9518-a4d3888c58a4",
+      "last_checked": "2026-12-15"
+    },
+    "stafford_township_items_1": {
+      "title": "Stafford Township: Automated Household Recycling Collection",
+      "url": "https://staffordnj.gov/213/Automated-Household-Recycling-Collection",
+      "last_checked": "2026-12-15"
+    },
+    "stafford_township_items_2": {
+      "title": "Stafford Township: Bulk Trash Drop off Center",
+      "url": "https://staffordnj.gov/394/Bulk-Trash-Drop-off-Center",
+      "last_checked": "2026-12-15"
     }
   },
   "facilities": {
@@ -249,6 +284,65 @@
         "Paint, motor oil and antifreeze: residents only, no businesses or contractors. Up to 5 gallons of oil and 5 of antifreeze per day."
       ],
       "prep": []
+    },
+    "stafford_township_dropoff": {
+      "name": "Stafford Township bulk and metal drop off",
+      "address": "320 Haywood Road, Stafford, NJ",
+      "where": "",
+      "regular_hours": {
+        "Mon": [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ],
+        "Tue": [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ],
+        "Wed": [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ],
+        "Thu": [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ],
+        "Fri": [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ],
+        "Sat": [
+          [
+            "08:00",
+            "12:00"
+          ]
+        ]
+      },
+      "phone": "609-597-1000 ext. 8556 or 8609",
+      "sources": [
+        "stafford_township_source_1"
+      ],
+      "schedule_notes": [
+        "Hours as published: Hours of operation are Monday - Friday, 8am - 2pm and Saturday 8am - Noon.",
+        "Bulk trash, metal and carpet per the FAQ. The FAQ sends brush and/or leaves to the county Southern Ocean Recycling Center on Haywood Road."
+      ],
+      "closures": [],
+      "closures_checked": false,
+      "eligibility_known": true,
+      "eligibility": [
+        "For township residents, with proof of residency.",
+        "No contractors, commercial vehicles or trailers."
+      ],
+      "prep": []
     }
   },
   "verification_flags": [
@@ -295,7 +389,7 @@
         "sources": [
           "ocean_bags"
         ],
-        "why": "Ocean County says plastic bags and film aren't accepted in curbside recycling, and its recycling centers don't list them. Many grocery and big box stores take them back (the county names Stop & Shop). OneTrip has no verified drop-off with hours for them. Ask Stafford Township public works: 609-597-1000."
+        "why": "Ocean County says plastic bags and film aren't accepted in curbside recycling, and its recycling centers don't list them. Many grocery and big box stores take them back (the county names Stop & Shop). OneTrip has no confirmed drop-off with hours for them. Ask Stafford Township public works: 609-597-1000."
       }
     },
     "paint": {
@@ -469,6 +563,130 @@
         }
       }
     },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "home",
+        "why": "No trip needed: Stafford Township collects bottles and cans at the curb. Put caps and lids in the trash.",
+        "sources": [
+          "stafford_township_items_1"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "facility",
+          "facility": "county_special",
+          "why": "The county's recycling center takes up to 5 tubes, CFLs or LED bulbs a day, free. No broken ones.",
+          "sources": [
+            "ocean_bulbs"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "facility",
+          "facility": "county_special",
+          "why": "The county's recycling center takes up to 5 tubes, CFLs or LED bulbs a day, free. No broken ones.",
+          "sources": [
+            "ocean_bulbs"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "facility",
+          "facility": "county_special",
+          "why": "The county's recycling center takes LED bulbs, up to 5 a day, free. Its list doesn't mention old-style or halogen bulbs, so call first about those.",
+          "sources": [
+            "ocean_bulbs"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Ask Stafford Township public works: 609-597-1000.",
+          "sources": [
+            "ocean_bulbs"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "facility",
+        "facility": "county_special",
+        "why": "The county's recycling center takes up to 5 tires a day for $2 each, exact change. Rims off. No bicycle or motorcycle tires. The township's drop-off yard refuses tires.",
+        "sources": [
+          "ocean_tires",
+          "stafford_township_items_2"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Stafford Township's policy for fridges, freezers and other cooling appliances, so it won't guess. The county's centers don't take them. It points to your town or a scrap yard that accepts cooling appliances. If yours still works, your electric company may pick it up and pay you $50. Ask Stafford Township public works: 609-597-1000.",
+          "sources": [
+            "ocean_appliances",
+            "ocean_metal"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Stafford Township's policy for large appliances, so it won't guess. The county's centers don't take large appliances. It points to your town or a private scrap yard. Ask Stafford Township public works: 609-597-1000.",
+          "sources": [
+            "ocean_appliances"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "facility",
+          "facility": "stafford_township_dropoff",
+          "why": "Stafford Township bulk and metal drop off takes scrap metal. Residents only, with ID. No trailers or commercial vehicles. Metal is also collected at the curb once a month, by zone.",
+          "sources": [
+            "stafford_township_items_2"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Ask Stafford Township public works: 609-597-1000.",
+          "sources": [
+            "ocean_appliances",
+            "stafford_township_items_2"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "The township refuses propane tanks at its drop-off yard and at the curb. The county's centers don't list propane tanks. If your town doesn't take them, it says to ask a propane dealer or swap the tank at a store. Ask Stafford Township public works: 609-597-1000.",
+          "sources": [
+            "stafford_township_items_2",
+            "ocean_propane"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Stafford Township sends these, so it won't guess. Never put one in the trash or recycling. Ask Stafford Township public works: 609-597-1000.",
+          "sources": [
+            "ocean_guide_2026"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Ask Stafford Township public works: 609-597-1000.",
+          "sources": [
+            "stafford_township_items_2"
+          ]
+        }
+      }
+    },
     "not_supported": {
       "label": "Something else (not listed)",
       "route": {
@@ -476,7 +694,7 @@
         "sources": [
           "ocean_guide_2026"
         ],
-        "why": "OneTrip doesn't have a verified rule for this item yet, so it won't guess."
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
       }
     }
   },

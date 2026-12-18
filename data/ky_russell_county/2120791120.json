@@ -1,0 +1,426 @@
+{
+  "region": "Eli area, Russell County, KY",
+  "town": {
+    "name": "Eli area",
+    "county": "Russell County, KY",
+    "geoid": "2120791120",
+    "area": true
+  },
+  "fallback_contact": "Check https://russellcountyky.gov/services/, call Russell County Solid Waste Coordinator (Ashley Coffey) at 270-585-1416.",
+  "sources": {
+    "ky_russell_services": {
+      "title": "Russell County Fiscal Court: Services (recycling center, transfer station, road department)",
+      "url": "https://russellcountyky.gov/services/",
+      "last_checked": "2026-12-15"
+    },
+    "ky_eec_recfac": {
+      "title": "Kentucky Recycling Facilities By County (state directory, Russell County entries)",
+      "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Documents/RecyclingFacilities.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "ky_eec_coord": {
+      "title": "Kentucky Solid Waste Coordinators list",
+      "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/Documents/Solid%20Waste%20Coordinators.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "ky_eec_recycling": {
+      "title": "Kentucky Recycling, Composting, Household Hazardous Waste Management",
+      "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Pages/default.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "ky_eec_escrap": {
+      "title": "Kentucky E-Scrap Laws",
+      "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Pages/e-scrap-laws.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "ky_eec_oil": {
+      "title": "KY Dept for Environmental Protection fact sheet: Disposal of antifreeze and used oil",
+      "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Documents/Disposal%20of%20antifreeze%20and%20used%20oil.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "ky_eec_batteries": {
+      "title": "KY Dept for Environmental Protection fact sheet: Household Batteries",
+      "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/Fact%20Sheets/Fact_sheet_Batteries.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "ky_eec_paint": {
+      "title": "KY Division of Waste Management fact sheet: Paint disposal",
+      "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/Fact%20Sheets/Paintdisposalfactsheet.pdf",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "Two street addresses",
+      "detail": "The county services page says the recycling center is at 210 Landfill Road; the 2025 state directory says 199 Landfill Road. Both are Russell Springs, KY 42642.",
+      "source": "ky_russell_services"
+    },
+    {
+      "topic": "Hours differ",
+      "detail": "County: Monday to Friday 8:30 AM to 3:30 PM. State directory (2025): 7:30 AM to 3:30 PM. OneTrip uses the county's later opening time.",
+      "source": "ky_russell_services"
+    },
+    {
+      "topic": "Transfer station closed Saturdays",
+      "detail": "The county says the transfer station, 323 Landfill Road, Russell Springs (270-866-5900), is open Monday to Friday 7 AM to 3:30 PM and has been closed on Saturdays since 10/18/2025. Its accepted items and fees are not posted, so it is not routed for any item.",
+      "source": "ky_russell_services"
+    },
+    {
+      "topic": "No holiday closure dates posted",
+      "detail": "No holiday closure list for the recycling center or transfer station was found.",
+      "source": "ky_russell_services"
+    },
+    {
+      "topic": "No electronics or hazardous waste program found",
+      "detail": "No Russell County electronics, household hazardous waste, paint, battery or oil event or drop-off was found on county pages. No 2027 event dates are posted.",
+      "source": "ky_russell_services"
+    },
+    {
+      "topic": "State electronics law",
+      "detail": "Kentucky does not ban household electronics from landfills. The state encourages recycling and tells residents to ask their county solid waste coordinator.",
+      "source": "ky_eec_escrap"
+    },
+    {
+      "topic": "No statewide product stewardship program",
+      "detail": "No Kentucky statewide paint, battery or thermostat stewardship program page was found, so none is cited.",
+      "source": "ky_eec_recycling"
+    },
+    {
+      "topic": "Old state fact sheets",
+      "detail": "The state's oil, battery and paint fact sheets are dated 2017. Call the county solid waste coordinator at 270-585-1416 to confirm local policies.",
+      "source": "ky_eec_paint"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Russell County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "ky_russell_services"
+    }
+  ],
+  "facilities": {},
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "Kentucky does not ban household electronics from the trash or landfill, but the state strongly encourages recycling. The 2025 state directory lists no electronics (e-scrap) drop-off for Russell County, and no county electronics event was found. Call the county solid waste coordinator at 270-585-1416. Call Russell County Solid Waste Coordinator (Ashley Coffey) at 270-585-1416.",
+        "sources": [
+          "ky_eec_escrap",
+          "ky_eec_recfac",
+          "ky_russell_services"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "Kentucky does not ban household electronics from the trash or landfill, but the state strongly encourages recycling. The 2025 state directory lists no electronics (e-scrap) drop-off for Russell County, and no county electronics event was found. Call the county solid waste coordinator at 270-585-1416. Call Russell County Solid Waste Coordinator (Ashley Coffey) at 270-585-1416.",
+        "sources": [
+          "ky_eec_escrap",
+          "ky_eec_recfac",
+          "ky_russell_services"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The state directory lists plastic bottles and jugs (HDPE and PET) at the county recycling center, not bags or film. No Russell County bag drop-off is posted. Call the county solid waste coordinator at 270-585-1416. Call Russell County Solid Waste Coordinator (Ashley Coffey) at 270-585-1416.",
+        "sources": [
+          "ky_eec_recfac"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "The state says oil-based paint should not be allowed to evaporate and to ask your county solid waste coordinator how to handle it. No Russell County paint drop-off was found. Call the county solid waste coordinator at 270-585-1416. Call Russell County Solid Waste Coordinator (Ashley Coffey) at 270-585-1416.",
+          "sources": [
+            "ky_eec_paint",
+            "ky_russell_services"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "home",
+          "why": "No trip needed: the state says to mix small amounts of latex paint with a thickener such as paint hardener, cat litter, sand or dry dirt, let it dry outside until solid, then set the open can out with your garbage. Usable larger amounts can be donated.",
+          "sources": [
+            "ky_eec_paint"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. The state says oil-based paint should not be allowed to evaporate and to ask your county solid waste coordinator how to handle it. No Russell County paint drop-off was found. Call the county solid waste coordinator at 270-585-1416. No trip needed: the state says to mix small amounts of latex paint with a thickener such as paint hardener, cat litter, sand or dry dirt, let it dry outside until solid, then set the open can out with your garbage. Usable larger amounts can be donated. Call Russell County Solid Waste Coordinator (Ashley Coffey) at 270-585-1416.",
+          "sources": [
+            "ky_eec_paint",
+            "ky_russell_services"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "home",
+          "why": "No trip needed: the state says households are exempt from the federal universal waste rule and can put dry-cell batteries, including alkaline, in their garbage. Mail-back boxes are the only recycling option the state names.",
+          "sources": [
+            "ky_eec_batteries"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "The state says households may put dry-cell batteries, including rechargeable and button cells, in the garbage, and that some stores take button cells. It names no Russell County drop-off for rechargeable or lithium batteries, and the county recycling center is not listed as taking them. Call the county solid waste coordinator at 270-585-1416. Call Russell County Solid Waste Coordinator (Ashley Coffey) at 270-585-1416.",
+          "sources": [
+            "ky_eec_batteries",
+            "ky_eec_recfac"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "The state says to take car batteries to the wholesaler or retailer when you buy a new one. The county recycling center is not listed as taking them. Call the county solid waste coordinator at 270-585-1416. Call Russell County Solid Waste Coordinator (Ashley Coffey) at 270-585-1416.",
+          "sources": [
+            "ky_eec_batteries",
+            "ky_eec_recfac"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. No trip needed: the state says households are exempt from the federal universal waste rule and can put dry-cell batteries, including alkaline, in their garbage. Mail-back boxes are the only recycling option the state names. The state says households may put dry-cell batteries, including rechargeable and button cells, in the garbage, and that some stores take button cells. It names no Russell County drop-off for rechargeable or lithium batteries, and the county recycling center is not listed as taking them. Call the county solid waste coordinator at 270-585-1416. The state says to take car batteries to the wholesaler or retailer when you buy a new one. The county recycling center is not listed as taking them. Call the county solid waste coordinator at 270-585-1416. Call Russell County Solid Waste Coordinator (Ashley Coffey) at 270-585-1416.",
+          "sources": [
+            "ky_eec_batteries",
+            "ky_eec_recfac"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "Kentucky says used oil should not be dumped, and to check with local government and repair shops. The 2025 state directory lists Brown's Ashland, Hwy 80 and 127, Russell Springs (270-866-3565) as a used oil drop-off. It is a private business with no posted hours, so call first and ask if they take oil from the public. Call Russell County Solid Waste Coordinator (Ashley Coffey) at 270-585-1416.",
+        "sources": [
+          "ky_eec_oil",
+          "ky_eec_recfac"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "No Russell County household hazardous waste day or drop-off was found on the county or state pages we read. Do not pour chemicals down drains or on the ground. Call the county solid waste coordinator at 270-585-1416. Call Russell County Solid Waste Coordinator (Ashley Coffey) at 270-585-1416.",
+        "sources": [
+          "ky_eec_recycling",
+          "ky_russell_services"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "No Russell County or state page we read lists a place for clothes or textiles. Call the county solid waste coordinator at 270-585-1416. Call Russell County Solid Waste Coordinator (Ashley Coffey) at 270-585-1416.",
+        "sources": [
+          "ky_russell_services",
+          "ky_eec_recfac"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "The county services page lists the transfer station (323 Landfill Road, 270-866-5900, Monday to Friday 7 AM to 3:30 PM, closed Saturdays since 10/18/2025) but does not say if it takes yard waste or what it costs. Call 270-866-5900 first. Call Russell County Solid Waste Coordinator (Ashley Coffey) at 270-585-1416.",
+        "sources": [
+          "ky_russell_services"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "ky_russell_services",
+          "ky_eec_recfac"
+        ],
+        "why": "OneTrip couldn't confirm Eli area's curbside pickup for paper and cardboard. Call Russell County Solid Waste Coordinator (Ashley Coffey) at 270-585-1416."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "No Russell County or state page we read says what to do with empty spray cans. The state directory lists steel cans at the county recycling center, but not aerosols. Call the county solid waste coordinator at 270-585-1416. Call Russell County Solid Waste Coordinator (Ashley Coffey) at 270-585-1416.",
+          "sources": [
+            "ky_eec_recfac"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "No Russell County household hazardous waste day or drop-off for spray paint was found. Call the county solid waste coordinator at 270-585-1416. Call Russell County Solid Waste Coordinator (Ashley Coffey) at 270-585-1416.",
+          "sources": [
+            "ky_eec_recycling",
+            "ky_russell_services"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "No Russell County household hazardous waste day or drop-off for these cans was found. Call the county solid waste coordinator at 270-585-1416. Call Russell County Solid Waste Coordinator (Ashley Coffey) at 270-585-1416.",
+          "sources": [
+            "ky_eec_recycling",
+            "ky_russell_services"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. No Russell County household hazardous waste day or drop-off for spray paint was found. Call the county solid waste coordinator at 270-585-1416. No Russell County household hazardous waste day or drop-off for these cans was found. Call the county solid waste coordinator at 270-585-1416. Call Russell County Solid Waste Coordinator (Ashley Coffey) at 270-585-1416.",
+          "sources": [
+            "ky_eec_recycling",
+            "ky_russell_services"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Eli area's policy for bottles and cans, so it won't guess. Call Russell County Solid Waste Coordinator (Ashley Coffey) at 270-585-1416.",
+        "sources": [
+          "ky_eec_recycling"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Eli area's policy for fluorescent tubes, so it won't guess. Call Russell County Solid Waste Coordinator (Ashley Coffey) at 270-585-1416.",
+          "sources": [
+            "ky_eec_recycling"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Eli area's policy for CFLs, so it won't guess. Call Russell County Solid Waste Coordinator (Ashley Coffey) at 270-585-1416.",
+          "sources": [
+            "ky_eec_recycling"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Eli area's policy for LED and older-style bulbs, so it won't guess. Call Russell County Solid Waste Coordinator (Ashley Coffey) at 270-585-1416.",
+          "sources": [
+            "ky_eec_recycling"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Russell County Solid Waste Coordinator (Ashley Coffey) at 270-585-1416.",
+          "sources": [
+            "ky_eec_recycling"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Eli area's policy for car tires, so it won't guess. Call Russell County Solid Waste Coordinator (Ashley Coffey) at 270-585-1416.",
+        "sources": [
+          "ky_eec_recycling"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Eli area's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Russell County Solid Waste Coordinator (Ashley Coffey) at 270-585-1416.",
+          "sources": [
+            "ky_eec_recycling"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Eli area's policy for large appliances, so it won't guess. Call Russell County Solid Waste Coordinator (Ashley Coffey) at 270-585-1416.",
+          "sources": [
+            "ky_eec_recycling"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Eli area's policy for scrap metal, so it won't guess. Call Russell County Solid Waste Coordinator (Ashley Coffey) at 270-585-1416.",
+          "sources": [
+            "ky_eec_recycling"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Russell County Solid Waste Coordinator (Ashley Coffey) at 270-585-1416.",
+          "sources": [
+            "ky_eec_recycling"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Eli area's policy for propane tanks, so it won't guess. Call Russell County Solid Waste Coordinator (Ashley Coffey) at 270-585-1416.",
+          "sources": [
+            "ky_eec_recycling"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Eli area sends these, so it won't guess. Never put one in the trash or recycling. Call Russell County Solid Waste Coordinator (Ashley Coffey) at 270-585-1416.",
+          "sources": [
+            "ky_russell_services"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Russell County Solid Waste Coordinator (Ashley Coffey) at 270-585-1416.",
+          "sources": [
+            "ky_eec_recycling"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "ky_russell_services"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

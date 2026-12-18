@@ -1,0 +1,817 @@
+{
+ "_about": "Lee County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Lee County",
+ "state": "NC",
+ "sources": {
+  "nc_lee_sw": {
+   "title": "Lee County Solid Waste (home; decals valid 2026-27)",
+   "url": "https://leecountync.gov/departments/solid_waste/index.php",
+   "date": "undated web page (mentions decals valid July 1, 2026 to June 30, 2027)"
+  },
+  "nc_lee_cc": {
+   "title": "Lee County Garbage and Trash Disposal Information (convenience centers, hours, accepted items)",
+   "url": "https://leecountync.gov/departments/solid_waste/garbage_and_trash_disposal_information.php",
+   "date": "undated web page"
+  },
+  "nc_lee_recycling": {
+   "title": "Lee County Recycling (items accepted at convenience centers)",
+   "url": "https://leecountync.gov/departments/solid_waste/recycling.php",
+   "date": "undated web page"
+  },
+  "nc_lee_rmf": {
+   "title": "Lee County Resource Management Facility",
+   "url": "https://leecountync.gov/departments/solid_waste/resource_management_facility.php",
+   "date": "undated web page"
+  },
+  "nc_lee_yard": {
+   "title": "Lee County Yard Waste Disposal",
+   "url": "https://leecountync.gov/departments/solid_waste/yard_waste_disposal.php",
+   "date": "undated web page"
+  },
+  "nc_lee_paint": {
+   "title": "Lee County Latex Paint / Fluorescent Bulb Disposal",
+   "url": "https://leecountync.gov/departments/solid_waste/latex_paint___fluorescent_bulb_disposal.php",
+   "date": "undated web page"
+  },
+  "nc_lee_hhw": {
+   "title": "Lee County Household Hazardous Waste (Nov 7, 2026 event)",
+   "url": "https://leecountync.gov/departments/solid_waste/household_hazardous_waste.php",
+   "date": "undated web page (event dated 2026-11-07)"
+  },
+  "nc_lee_decal": {
+   "title": "Lee County Solid Waste Decals",
+   "url": "https://leecountync.gov/departments/solid_waste/decal_information.php",
+   "date": "undated web page (2026-27 decal)"
+  },
+  "nc_lee_faq": {
+   "title": "Lee County Solid Waste FAQs",
+   "url": "https://leecountync.gov/departments/solid_waste/faqs.php",
+   "date": "undated web page"
+  },
+  "nc_deq_bans": {
+   "title": "NC DEQ North Carolina Landfill Disposal Bans",
+   "url": "https://deq.nc.gov/conservation/recycling/banned-materials",
+   "date": "undated web page (lists lithium-ion ban effective 2026-12-01)"
+  },
+  "nc_deq_batteries": {
+   "title": "NC DEQ Lithium-Ion Batteries",
+   "url": "https://www.deq.nc.gov/batteries",
+   "date": "undated web page"
+  },
+  "nc_deq_hhw": {
+   "title": "NC DEQ Household Hazardous Waste (paint: air dry, mix with litter)",
+   "url": "https://www.deq.nc.gov/about/divisions/waste-management/solid-waste-section/special-wastes-and-alternative-handling/household-hazardous-waste",
+   "date": "undated web page"
+  },
+  "nc_deq_elec": {
+   "title": "NC DEQ Electronics: Recycling Opportunities for Households",
+   "url": "https://www.deq.nc.gov/about/divisions/environmental-assistance-and-customer-service/recycling-and-materials-management/recycle-right/special-recyclables/electronics/households",
+   "date": "undated web page"
+  },
+  "nc_deq_fluor": {
+   "title": "NC DEQ Fluorescent Lights and Mercury Thermostats",
+   "url": "https://www.deq.nc.gov/about/divisions/environmental-assistance-and-customer-service/recycling-and-materials-management/recycle-right/special-recyclables/fluorescent-lights-and-mercury-thermostats",
+   "date": "undated web page"
+  },
+  "nc_deq_lg": {
+   "title": "NC DEQ Local Solid Waste Programs (find your community)",
+   "url": "https://www.deq.nc.gov/recycling/lgcontacts",
+   "date": "undated web page"
+  },
+  "nc_deq_deacs": {
+   "title": "NC DEQ Environmental Assistance and Customer Service",
+   "url": "https://www.deq.nc.gov/about/divisions/environmental-assistance-and-customer-service",
+   "date": "undated web page"
+  }
+ },
+ "facilities": {
+  "lee_cc_carbonton": {
+   "name": "Lee County Convenience Center - Carbonton Road",
+   "address": "330 Country Estates Road, Lee County, NC (town and ZIP not given on the county page)",
+   "where": "Staffed county convenience center.",
+   "phone": "919-718-4622",
+   "sources": [
+    "nc_lee_cc",
+    "nc_lee_decal",
+    "nc_lee_faq"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "07:00",
+      "18:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "07:00",
+      "18:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "07:00",
+      "18:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "07:00",
+      "18:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "07:00",
+      "18:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Closed Sundays, Easter Sunday, Thanksgiving Day and Christmas Day.",
+    "The county names the closed holidays but does not list dates. The closure dates above are computed from those holiday names."
+   ],
+   "closures": [
+    "2026-12-25",
+    "2027-11-25",
+    "2027-12-25"
+   ],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Only residents of unincorporated Lee County may use the centers. Residents of the City of Sanford and the Town of Broadway may not.",
+    "A current 2026-27 Solid Waste decal is required (valid July 1, 2026 to June 30, 2027). Show it on your vehicle or to the attendant.",
+    "Household use only. No business, industrial or institutional waste."
+   ],
+   "prep": [
+    "Bag household garbage. Flatten cardboard. Rinse cans and plastic containers.",
+    "Put used oil in sealed, leak-proof containers. Do not mix oil with water, antifreeze, solvents or gasoline."
+   ]
+  },
+  "lee_cc_colon": {
+   "name": "Lee County Convenience Center - Colon Road",
+   "address": "3927 Colon Road, Lee County, NC (town and ZIP not given on the county page)",
+   "where": "Staffed county convenience center.",
+   "phone": "919-718-4622",
+   "sources": [
+    "nc_lee_cc",
+    "nc_lee_decal",
+    "nc_lee_faq"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "07:00",
+      "18:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "07:00",
+      "18:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "07:00",
+      "18:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "07:00",
+      "18:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "07:00",
+      "18:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Closed Sundays, Easter Sunday, Thanksgiving Day and Christmas Day.",
+    "The county names the closed holidays but does not list dates. The closure dates above are computed from those holiday names."
+   ],
+   "closures": [
+    "2026-12-25",
+    "2027-11-25",
+    "2027-12-25"
+   ],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Only residents of unincorporated Lee County may use the centers. Residents of the City of Sanford and the Town of Broadway may not.",
+    "A current 2026-27 Solid Waste decal is required (valid July 1, 2026 to June 30, 2027). Show it on your vehicle or to the attendant.",
+    "Household use only. No business, industrial or institutional waste."
+   ],
+   "prep": [
+    "Bag household garbage. Flatten cardboard. Rinse cans and plastic containers.",
+    "Put used oil in sealed, leak-proof containers. Do not mix oil with water, antifreeze, solvents or gasoline."
+   ]
+  },
+  "lee_cc_landfill": {
+   "name": "Lee County Convenience Center - Landfill Road",
+   "address": "331 Landfill Road, Lemon Springs, NC (ZIP not given on the county page)",
+   "where": "Staffed county convenience center.",
+   "phone": "919-718-4622",
+   "sources": [
+    "nc_lee_cc",
+    "nc_lee_decal",
+    "nc_lee_faq"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:00",
+      "12:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Closed Sundays, Easter Sunday, Thanksgiving Day and Christmas Day.",
+    "The county names the closed holidays but does not list dates. The closure dates above are computed from those holiday names."
+   ],
+   "closures": [
+    "2026-12-25",
+    "2027-11-25",
+    "2027-12-25"
+   ],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Only residents of unincorporated Lee County may use the centers. Residents of the City of Sanford and the Town of Broadway may not.",
+    "A current 2026-27 Solid Waste decal is required (valid July 1, 2026 to June 30, 2027). Show it on your vehicle or to the attendant.",
+    "Household use only. No business, industrial or institutional waste."
+   ],
+   "prep": [
+    "Bag household garbage. Flatten cardboard. Rinse cans and plastic containers.",
+    "Put used oil in sealed, leak-proof containers. Do not mix oil with water, antifreeze, solvents or gasoline."
+   ]
+  },
+  "lee_cc_rockyfork": {
+   "name": "Lee County Convenience Center - Rocky Fork Church Road",
+   "address": "420 Rocky Fork Church Road, Lee County, NC (town and ZIP not given on the county page)",
+   "where": "Staffed county convenience center.",
+   "phone": "919-718-4622",
+   "sources": [
+    "nc_lee_cc",
+    "nc_lee_decal",
+    "nc_lee_faq"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "07:00",
+      "18:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "07:00",
+      "18:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "07:00",
+      "18:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "07:00",
+      "18:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "07:00",
+      "18:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Closed Sundays, Easter Sunday, Thanksgiving Day and Christmas Day.",
+    "The county names the closed holidays but does not list dates. The closure dates above are computed from those holiday names."
+   ],
+   "closures": [
+    "2026-12-25",
+    "2027-11-25",
+    "2027-12-25"
+   ],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Only residents of unincorporated Lee County may use the centers. Residents of the City of Sanford and the Town of Broadway may not.",
+    "A current 2026-27 Solid Waste decal is required (valid July 1, 2026 to June 30, 2027). Show it on your vehicle or to the attendant.",
+    "Household use only. No business, industrial or institutional waste."
+   ],
+   "prep": [
+    "Bag household garbage. Flatten cardboard. Rinse cans and plastic containers.",
+    "Put used oil in sealed, leak-proof containers. Do not mix oil with water, antifreeze, solvents or gasoline."
+   ]
+  },
+  "lee_cc_wilson": {
+   "name": "Lee County Convenience Center - Wilson Road",
+   "address": "211 East Wilson Road, Lee County, NC (town and ZIP not given on the county page)",
+   "where": "Staffed county convenience center.",
+   "phone": "919-718-4622",
+   "sources": [
+    "nc_lee_cc",
+    "nc_lee_decal",
+    "nc_lee_faq"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "07:00",
+      "18:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "07:00",
+      "18:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "07:00",
+      "18:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "07:00",
+      "18:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "07:00",
+      "18:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Closed Sundays, Easter Sunday, Thanksgiving Day and Christmas Day.",
+    "The county names the closed holidays but does not list dates. The closure dates above are computed from those holiday names."
+   ],
+   "closures": [
+    "2026-12-25",
+    "2027-11-25",
+    "2027-12-25"
+   ],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Only residents of unincorporated Lee County may use the centers. Residents of the City of Sanford and the Town of Broadway may not.",
+    "A current 2026-27 Solid Waste decal is required (valid July 1, 2026 to June 30, 2027). Show it on your vehicle or to the attendant.",
+    "Household use only. No business, industrial or institutional waste."
+   ],
+   "prep": [
+    "Bag household garbage. Flatten cardboard. Rinse cans and plastic containers.",
+    "Put used oil in sealed, leak-proof containers. Do not mix oil with water, antifreeze, solvents or gasoline."
+   ]
+  },
+  "lee_cc_woodland": {
+   "name": "Lee County Convenience Center - Woodland Trails",
+   "address": "216 Woodland Trails Drive, Lee County, NC (town and ZIP not given on the county page)",
+   "where": "Staffed county convenience center.",
+   "phone": "919-718-4622",
+   "sources": [
+    "nc_lee_cc",
+    "nc_lee_decal",
+    "nc_lee_faq"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "07:00",
+      "18:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "07:00",
+      "18:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "07:00",
+      "18:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "07:00",
+      "18:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "07:00",
+      "18:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Closed Sundays, Easter Sunday, Thanksgiving Day and Christmas Day.",
+    "The county names the closed holidays but does not list dates. The closure dates above are computed from those holiday names."
+   ],
+   "closures": [
+    "2026-12-25",
+    "2027-11-25",
+    "2027-12-25"
+   ],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Only residents of unincorporated Lee County may use the centers. Residents of the City of Sanford and the Town of Broadway may not.",
+    "A current 2026-27 Solid Waste decal is required (valid July 1, 2026 to June 30, 2027). Show it on your vehicle or to the attendant.",
+    "Household use only. No business, industrial or institutional waste."
+   ],
+   "prep": [
+    "Bag household garbage. Flatten cardboard. Rinse cans and plastic containers.",
+    "Put used oil in sealed, leak-proof containers. Do not mix oil with water, antifreeze, solvents or gasoline."
+   ]
+  },
+  "lee_rmf_yard": {
+   "name": "Lee County Resource Management Facility - Scale House and Yard Waste Area",
+   "address": "331 Landfill Road, Lemon Springs, NC (ZIP not given on the county page)",
+   "where": "County landfill site. Yard waste is ground into mulch.",
+   "phone": "919-499-2312",
+   "sources": [
+    "nc_lee_rmf",
+    "nc_lee_yard"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "Sat": [
+     [
+      "08:00",
+      "12:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Closed Thursdays, Sundays, Thanksgiving Day and Christmas Day.",
+    "The county page also lists latex paint and fluorescent bulbs as accepted at the Resource Management Facility but does not say who may bring them or in which area.",
+    "The county names the closed holidays but does not list dates. The closure dates above are computed from those holiday names."
+   ],
+   "closures": [
+    "2026-12-25",
+    "2027-11-25",
+    "2027-12-25"
+   ],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "Accepts brush, leaves, grass, trees, limbs and stumps from Lee County. The page says wastes generated outside Lee County are not accepted. It does not limit use to unincorporated areas or ask for a decal.",
+    "Tipping fee $43.00 per ton, prorated for the load, paid at the time of disposal. Local checks accepted."
+   ],
+   "prep": [
+    "Keep yard waste separate from other waste. No construction or demolition waste."
+   ]
+  },
+  "lee_general_services": {
+   "name": "Lee County General Services",
+   "address": "805 S. Fifth Street, Sanford, NC 27330",
+   "where": "County office. Takes rechargeable batteries and cell phones.",
+   "phone": "919-718-4622",
+   "sources": [
+    "nc_lee_recycling",
+    "nc_lee_decal"
+   ],
+   "regular_hours": {},
+   "schedule_notes": [
+    "The county recycling page lists this office for rechargeable batteries and cell phones but gives no hours. Call first."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": false,
+   "eligibility": [],
+   "prep": []
+  },
+  "lee_hhw_civic_center": {
+   "name": "Dennis A. Wicker Civic Center (household hazardous waste day site)",
+   "address": "1801 Nash Street, Sanford, NC (ZIP not given on the county page)",
+   "where": "Site of the county's one-day household hazardous waste event.",
+   "phone": "919-718-4622",
+   "sources": [
+    "nc_lee_hhw"
+   ],
+   "regular_hours": {},
+   "schedule_notes": [
+    "The 2026 event was Nov 7, 2026, 9:00 AM to 1:00 PM, and is over. No later date is posted."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "All Lee County residents (households and farmers only). No business waste."
+   ],
+   "prep": [
+    "Leave materials in original containers or sealed, leak-proof containers.",
+    "Never mix chemicals.",
+    "Keep waste away from children and pets in the vehicle."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "verify",
+   "facility": null,
+   "why": "North Carolina bans computer equipment and TVs from landfills. Lee County convenience centers take computers, monitors, printers, TVs and anything with a cord, starting with Carbonton Road (330 Country Estates Road). Other centers: Colon Road (3927 Colon Road), Landfill Road (331 Landfill Road, shorter hours), Rocky Fork Church Road (420 Rocky Fork Church Road), Wilson Road (211 East Wilson Road) and Woodland Trails (216 Woodland Trails Drive). The county says its six convenience centers are only for residents outside the City of Sanford and the Town of Broadway, and you need a current decal. Sanford and Broadway residents should call 919-718-4622.",
+   "sources": [
+    "nc_lee_recycling",
+    "nc_lee_cc",
+    "nc_deq_bans",
+    "nc_deq_elec"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages do not list plastic bags for drop-off, and the recycling page says to keep plastic bags out of the newspaper and magazine bin. Ask Lee County Solid Waste at 919-718-4622.",
+   "sources": [
+    "nc_lee_recycling"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages do not list clothing or textiles for drop-off or recycling. Ask Lee County Solid Waste at 919-718-4622.",
+   "sources": [
+    "nc_lee_recycling",
+    "nc_lee_cc"
+   ]
+  },
+  "yard_waste": {
+   "route": "facility",
+   "facility": "lee_rmf_yard",
+   "why": "Yard waste does not go to the convenience centers. The county takes brush, leaves, grass, trees, limbs and stumps at the Resource Management Facility, 331 Landfill Road. There is a fee of $43 per ton, and Thursday is closed. North Carolina bans yard trash from landfills.",
+   "sources": [
+    "nc_lee_yard",
+    "nc_lee_rmf",
+    "nc_lee_faq",
+    "nc_deq_bans"
+   ]
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county does not take oil-based paint at its convenience centers or Resource Management Facility. It takes oil-based paint only at its household hazardous waste day. The 2026 day was Nov 7 and no later date is posted. Call 919-718-4622.",
+   "sources": [
+    "nc_lee_paint",
+    "nc_lee_hhw"
+   ]
+  },
+  "paint_latex": {
+   "route": "verify",
+   "facility": null,
+   "why": "The state says to let paint air dry, for example by mixing it with litter. It does not say which bin the dried paint goes in. The county lists latex paint as accepted at the Resource Management Facility, 331 Landfill Road, but does not say who may bring it. Call Lee County Solid Waste at 919-718-4622.",
+   "sources": [
+    "nc_deq_hhw",
+    "nc_lee_paint",
+    "nc_lee_rmf"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county recycling page does not list alkaline batteries, and North Carolina's landfill ban list does not include them. Neither page says they may go in the trash. The county's 2026 household hazardous waste day took batteries, but no later date is posted. Call 919-718-4622.",
+   "sources": [
+    "nc_lee_recycling",
+    "nc_deq_bans",
+    "nc_lee_hhw"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "verify",
+   "facility": null,
+   "why": "North Carolina bans lithium-ion batteries from landfills as of Dec 1, 2026. Never put them in trash or recycling. Lee County takes rechargeable batteries and cell phones at its convenience centers (residents outside Sanford and Broadway with a decal), at County General Services, 805 S. Fifth Street, Sanford, and at Lowe's, 3015 South Horner Blvd. The county gives no hours for General Services. The state lists store drop-offs on The Battery Network locator linked from its batteries page. Call 919-718-4622.",
+   "sources": [
+    "nc_lee_recycling",
+    "nc_lee_cc",
+    "nc_deq_batteries",
+    "nc_deq_bans"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "verify",
+   "facility": null,
+   "why": "North Carolina bans lead-acid batteries from landfills. Lee County convenience centers take car batteries, starting with Carbonton Road (330 Country Estates Road), and so do local battery retailers. Other centers: Colon Road (3927 Colon Road), Landfill Road (331 Landfill Road, shorter hours), Rocky Fork Church Road (420 Rocky Fork Church Road), Wilson Road (211 East Wilson Road) and Woodland Trails (216 Woodland Trails Drive). The county says its six convenience centers are only for residents outside the City of Sanford and the Town of Broadway, and you need a current decal. Sanford and Broadway residents should call 919-718-4622.",
+   "sources": [
+    "nc_lee_recycling",
+    "nc_lee_cc",
+    "nc_deq_bans"
+   ]
+  },
+  "motor_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "North Carolina bans used oil from landfills. Lee County convenience centers take used motor oil, oil filters, antifreeze and other automotive fluids, starting with Carbonton Road (330 Country Estates Road). Use sealed, leak-proof containers and do not mix fluids. Other centers: Colon Road (3927 Colon Road), Landfill Road (331 Landfill Road, shorter hours), Rocky Fork Church Road (420 Rocky Fork Church Road), Wilson Road (211 East Wilson Road) and Woodland Trails (216 Woodland Trails Drive). The county says its six convenience centers are only for residents outside the City of Sanford and the Town of Broadway, and you need a current decal. Sanford and Broadway residents should call 919-718-4622.",
+   "sources": [
+    "nc_lee_recycling",
+    "nc_lee_cc",
+    "nc_deq_bans"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "Lee County takes household chemicals only at its one-day household hazardous waste event for all Lee County households. The 2026 event was Nov 7, 2026 and is over. No 2027 date is posted. The convenience centers do not take household hazardous waste or propane tanks. Call 919-718-4622.",
+   "sources": [
+    "nc_lee_hhw",
+    "nc_lee_cc"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county takes empty steel and aluminum aerosol cans with food, drink and paint cans in the cans bin at its convenience centers. Cans must be empty and rinsed. The county says its six convenience centers are only for residents outside the City of Sanford and the Town of Broadway, and you need a current decal. Sanford and Broadway residents should call 919-718-4622.",
+   "sources": [
+    "nc_lee_recycling",
+    "nc_lee_cc"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages do not say what to do with aerosol cans that are not empty. Only empty cans are listed for recycling. Ask Lee County Solid Waste at 919-718-4622.",
+   "sources": [
+    "nc_lee_recycling",
+    "nc_lee_hhw"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages do not say what to do with aerosol cans that are not empty. Only empty cans are listed for recycling. Ask Lee County Solid Waste at 919-718-4622.",
+   "sources": [
+    "nc_lee_recycling",
+    "nc_lee_hhw"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county takes flattened cardboard, newspaper, magazines, mixed paper and books in marked bins at its convenience centers. Keep wax or oiled cardboard and plastic bags out. The county pages do not describe curbside paper recycling. The county says its six convenience centers are only for residents outside the City of Sanford and the Town of Broadway, and you need a current decal. Sanford and Broadway residents should call 919-718-4622.",
+   "sources": [
+    "nc_lee_recycling",
+    "nc_lee_cc"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "Who may use the convenience centers",
+   "detail": "The six county convenience centers are only for residents of unincorporated Lee County with a current decal. Residents of the City of Sanford and the Town of Broadway are not allowed. Because of this, items that go to those centers are routed verify.",
+   "source": "nc_lee_cc"
+  },
+  {
+   "topic": "Decal required",
+   "detail": "The 2026-27 decal is valid July 1, 2026 to June 30, 2027. Each home gets 2 free. Extra decals are $5 each at 805 S. Fifth Street, Sanford, with proof of residence. Renters get theirs through the landlord. Call 919-718-4622 ext. 5371.",
+   "source": "nc_lee_decal"
+  },
+  {
+   "topic": "No household hazardous waste date",
+   "detail": "The county's 2026 household hazardous waste day was Nov 7, 2026 at the Dennis A. Wicker Civic Center. No 2027 date is posted.",
+   "source": "nc_lee_hhw"
+  },
+  {
+   "topic": "Appointment",
+   "detail": "No county site on these pages needs an appointment.",
+   "source": "nc_lee_cc"
+  },
+  {
+   "topic": "Holiday closures",
+   "detail": "All centers close Easter Sunday, Thanksgiving Day and Christmas Day. The Resource Management Facility closes Thanksgiving and Christmas Day.",
+   "source": "nc_lee_cc"
+  },
+  {
+   "topic": "Yard waste fee",
+   "detail": "Yard waste at the Resource Management Facility costs $43.00 per ton. The page says wastes generated outside Lee County are not accepted.",
+   "source": "nc_lee_yard"
+  },
+  {
+   "topic": "Glass",
+   "detail": "Glass bottles and jars have not been accepted for recycling since July 1, 2020. Put them in regular trash.",
+   "source": "nc_lee_recycling"
+  },
+  {
+   "topic": "Fluorescent bulbs",
+   "detail": "The county lists fluorescent bulbs as accepted at the Resource Management Facility. The state encourages households to recycle them. Mercury thermostats can go through the Thermostat Recycling Corporation.",
+   "source": "nc_lee_paint"
+  },
+  {
+   "topic": "Addresses",
+   "detail": "The county pages give street addresses without town or ZIP for the convenience centers, so those are not filled in.",
+   "source": "nc_lee_cc"
+  },
+  {
+   "topic": "Construction waste",
+   "detail": "Building materials do not go to county convenience centers. The county names two private transfer stations in Sanford for them.",
+   "source": "nc_lee_faq"
+  }
+ ],
+ "contact": {
+  "name": "Lee County Solid Waste (Amber Giles, Superintendent)",
+  "phone": "919-718-4622",
+  "url": "https://leecountync.gov/departments/solid_waste/index.php"
+ },
+ "directory": {
+  "title": "Local Solid Waste Programs (find your city, town or county's recycling page)",
+  "url": "https://www.deq.nc.gov/recycling/lgcontacts",
+  "agency": "NC DEQ Division of Environmental Assistance and Customer Service"
+ },
+ "unverified": "Not checked: Sanford city or Broadway town services for residents who cannot use the county centers; hours of County General Services (805 S. Fifth Street); whether Lowe's takes batteries today; plastic bag, textile and spray-paint options; whether the county accepts latex paint from every resident. Convenience center town and ZIP codes are not on the county page. The DEQ recycling hotline 1-877-623-6748 is on the DEQ division page. Holiday closure dates are computed from the named holidays, not listed dates. Lee County is not on the state's list of permanent household hazardous waste facilities. The county pages are undated; the convenience center page still carries 2022 decal wording, but the 2026-27 decal pages confirm the program is current.",
+ "layer_only": true
+}

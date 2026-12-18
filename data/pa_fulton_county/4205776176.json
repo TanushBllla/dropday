@@ -1,0 +1,443 @@
+{
+  "region": "Taylor township, Fulton County, PA",
+  "town": {
+    "name": "Taylor township",
+    "county": "Fulton County, PA",
+    "geoid": "4205776176",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.co.fulton.pa.us/recycling.php, call Fulton County Recycling Coordinator at (717) 485-3717.",
+  "sources": {
+    "pa_fulton_recycling": {
+      "title": "Fulton County Recycling Coordinator",
+      "url": "https://www.co.fulton.pa.us/recycling.php",
+      "last_checked": "2026-12-15"
+    },
+    "pa_fulton_brochure": {
+      "title": "Tri-County (Bedford, Fulton, Huntingdon) Recycling Drop-Off Program brochure",
+      "url": "https://www.co.fulton.pa.us/files/planning/Tri-County%20Recycling%20Brochure.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "pa_fulton_ewaste_days": {
+      "title": "Fulton County Electronics and Appliances Recycling Days flyer",
+      "url": "https://www.co.fulton.pa.us/files/commissioners/Electronics%20and%20Appliance%20Recycling%20Days.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "pa_fulton_cd": {
+      "title": "Fulton County Conservation District, Homeowners",
+      "url": "https://fultoncountyconservationdistrict.org/homeowners/",
+      "last_checked": "2026-12-15"
+    },
+    "pa_dep_electronics": {
+      "title": "DEP Electronics (Covered Device Recycling Act)",
+      "url": "https://www.pa.gov/agencies/dep/residents/recycling-and-disposal/electronics",
+      "last_checked": "2026-12-15"
+    },
+    "pa_dep_ecollect": {
+      "title": "DEP Electronics Recycling Collection Programs and 2026 CDRA Collection Sites",
+      "url": "https://files.dep.state.pa.us/Waste/Recycling/RecyclingPortalFiles/Electronics/2026_Collection_Sites.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "pa_dep_hhw": {
+      "title": "DEP Household Hazardous Waste",
+      "url": "https://www.pa.gov/agencies/dep/residents/recycling-and-disposal/household-hazardous-waste",
+      "last_checked": "2026-12-15"
+    },
+    "pa_dep_batteries": {
+      "title": "DEP Household Battery Recycling",
+      "url": "https://www.pa.gov/agencies/dep/programs-and-services/waste-programs/recycling-in-pennsylvania/public-recycling-resources/household-battery-recycling",
+      "last_checked": "2026-12-15"
+    },
+    "pa_dep_hhw_events": {
+      "title": "DEP HHW Collection Programs list",
+      "url": "https://www.pa.gov/agencies/dep/programs-and-services/waste-programs/solid-waste-programs/hazardous-waste-program/household/hhw-collection-programs",
+      "last_checked": "2026-12-15"
+    },
+    "pa_dep_coordinators": {
+      "title": "DEP County Recycling Coordinators",
+      "url": "https://www.pa.gov/agencies/dep/programs-and-services/waste-programs/recycling-in-pennsylvania/public-recycling-resources/county-recycling-coordinators",
+      "last_checked": "2026-12-15"
+    },
+    "pa_dep_oil": {
+      "title": "DEP Waste Oil Program",
+      "url": "https://www.pa.gov/agencies/dep/programs-and-services/waste-programs/solid-waste-programs/residual-waste-program/waste-oil-program",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No posted hours",
+      "detail": "The McConnellsburg Recycling Center is listed M-W-F in a 2023 brochure with no times, so OneTrip cannot give an open time. Call (717) 485-3938.",
+      "source": "pa_fulton_brochure"
+    },
+    {
+      "topic": "No 2027 electronics dates",
+      "detail": "The only posted electronics and appliance days were Oct 8 and Oct 11, 2025. Vacuum cleaners and Christmas lights were not accepted. Residents only.",
+      "source": "pa_fulton_ewaste_days"
+    },
+    {
+      "topic": "Conflicting contacts",
+      "detail": "The county page lists coordinator Thomas Peppernick at (717) 485-3717. The brochure and flyer list (717) 485-3938. DEP's list names a different coordinator and a 2026 DEP e-waste list shows the Conservation District, but the District says it no longer handles recycling.",
+      "source": "pa_fulton_cd"
+    },
+    {
+      "topic": "No hazardous waste events",
+      "detail": "Fulton County is not on DEP's current HHW or 2026 event lists.",
+      "source": "pa_dep_hhw_events"
+    },
+    {
+      "topic": "Tire events",
+      "detail": "The county posts a 2025 tire recycling events flyer. It was not readable as text and is out of date.",
+      "source": "pa_fulton_recycling"
+    },
+    {
+      "topic": "Unconfirmed trash ban",
+      "detail": "The DEP electronics page we read says to recycle e-waste but does not itself state a landfill ban, so none is claimed here.",
+      "source": "pa_dep_electronics"
+    },
+    {
+      "topic": "Brochure date",
+      "detail": "The Tri-County brochure is dated 2023. Its accepted-material lists are used, but its M-W-F days are not treated as current hours.",
+      "source": "pa_fulton_brochure"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Fulton County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "pa_fulton_recycling"
+    }
+  ],
+  "facilities": {},
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "DEP says not to throw old electronics in the trash, and the Covered Device Recycling Act requires manufacturers to offer recycling for TVs, computers and monitors. Fulton County held resident-only electronics days at 610 East North Street, McConnellsburg (last posted Oct 2025; DEP's 2026 list shows an undated county event there). No future dates are posted. Call the county recycling office at (717) 485-3938. Call Fulton County Recycling Coordinator at (717) 485-3717.",
+        "sources": [
+          "pa_dep_ecollect",
+          "pa_dep_electronics",
+          "pa_fulton_ewaste_days"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "DEP says not to throw old electronics in the trash, and the Covered Device Recycling Act requires manufacturers to offer recycling for TVs, computers and monitors. Fulton County held resident-only electronics days at 610 East North Street, McConnellsburg (last posted Oct 2025; DEP's 2026 list shows an undated county event there). No future dates are posted. Call the county recycling office at (717) 485-3938. Call Fulton County Recycling Coordinator at (717) 485-3717.",
+        "sources": [
+          "pa_dep_ecollect",
+          "pa_dep_electronics",
+          "pa_fulton_ewaste_days"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The county brochure lists plastic bags as not accepted in its paper, cardboard or container bins. The county pages do not list a bag drop-off. Call the county recycling office at (717) 485-3938 for hours. Call Fulton County Recycling Coordinator at (717) 485-3717.",
+        "sources": [
+          "pa_fulton_brochure",
+          "pa_fulton_recycling"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "Pennsylvania DEP lists paint as household hazardous waste and posts no Fulton County collection. Ask the county recycling office at (717) 485-3938 about hazardous waste events. Call Fulton County Recycling Coordinator at (717) 485-3717.",
+          "sources": [
+            "pa_dep_hhw",
+            "pa_dep_hhw_events",
+            "pa_fulton_cd"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "home",
+          "why": "No trip needed: DEP says a community with no HHW program may legally put household hazardous waste in regular trash if liquids are dried out or absorbed, the label is followed, and it is put out in small amounts. Fulton County has no posted HHW event, so let latex paint dry out first.",
+          "sources": [
+            "pa_dep_hhw",
+            "pa_dep_hhw_events"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. Pennsylvania DEP lists paint as household hazardous waste and posts no Fulton County collection. Ask the county recycling office at (717) 485-3938 about hazardous waste events. No trip needed: DEP says a community with no HHW program may legally put household hazardous waste in regular trash if liquids are dried out or absorbed, the label is followed, and it is put out in small amounts. Fulton County has no posted HHW event, so let latex paint dry out first. Call Fulton County Recycling Coordinator at (717) 485-3717.",
+          "sources": [
+            "pa_dep_hhw",
+            "pa_dep_hhw_events",
+            "pa_fulton_cd"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "home",
+          "why": "No trip needed: DEP says alkaline and zinc-carbon batteries are no longer considered hazardous and may go in your normal household trash.",
+          "sources": [
+            "pa_dep_batteries"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "DEP points to retail drop-offs such as Home Depot, Lowe's, Staples and Batteries Plus and to the Call2Recycle locator (call2recycle.org/locator). OneTrip cannot pick a store for you. Tape the terminals first. Call Fulton County Recycling Coordinator at (717) 485-3717.",
+          "sources": [
+            "pa_dep_batteries",
+            "pa_dep_hhw"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "The county and DEP pages we read do not list a Fulton County lead-acid battery drop-off. Ask the county recycling office at (717) 485-3938. Call Fulton County Recycling Coordinator at (717) 485-3717.",
+          "sources": [
+            "pa_fulton_recycling",
+            "pa_dep_hhw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. No trip needed: DEP says alkaline and zinc-carbon batteries are no longer considered hazardous and may go in your normal household trash. DEP points to retail drop-offs such as Home Depot, Lowe's, Staples and Batteries Plus and to the Call2Recycle locator (call2recycle.org/locator). OneTrip cannot pick a store for you. Tape the terminals first. The county and DEP pages we read do not list a Fulton County lead-acid battery drop-off. Ask the county recycling office at (717) 485-3938. Call Fulton County Recycling Coordinator at (717) 485-3717.",
+          "sources": [
+            "pa_dep_batteries",
+            "pa_dep_hhw",
+            "pa_fulton_recycling"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "DEP sends residents to its RecycleSearch directory (recyclesearch.com) or the county recycling coordinator for used motor oil sites. The county pages list none. Call (717) 485-3938. Call Fulton County Recycling Coordinator at (717) 485-3717.",
+        "sources": [
+          "pa_dep_hhw",
+          "pa_dep_oil"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "No Fulton County hazardous waste collection appears on DEP's list. DEP says to read the label, and if no program exists you may legally put small amounts in the trash once liquids are absorbed and packaged. Ask the county office first. Call Fulton County Recycling Coordinator at (717) 485-3717.",
+        "sources": [
+          "pa_dep_hhw",
+          "pa_dep_hhw_events"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "The county and state pages we read do not list textile recycling. Ask the county recycling office at (717) 485-3938. Call Fulton County Recycling Coordinator at (717) 485-3717.",
+        "sources": [
+          "pa_fulton_brochure",
+          "pa_fulton_recycling"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "The county and state pages we read do not say where Fulton County residents take yard waste. The county says bulky and local waste collection goes through your township. Contact your township. Call Fulton County Recycling Coordinator at (717) 485-3717.",
+        "sources": [
+          "pa_fulton_cd",
+          "pa_fulton_recycling"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "pa_fulton_brochure",
+          "pa_fulton_recycling"
+        ],
+        "why": "OneTrip couldn't confirm Taylor township's curbside pickup for paper and cardboard. Call Fulton County Recycling Coordinator at (717) 485-3717."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The county's Tri-County brochure lists aerosol cans among accepted containers at its drop-off sites, but no hours are posted. Call the county recycling office at (717) 485-3938 for hours. Call Fulton County Recycling Coordinator at (717) 485-3717.",
+          "sources": [
+            "pa_fulton_brochure",
+            "pa_fulton_recycling"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "No Fulton County hazardous waste collection is posted. DEP treats paint as household hazardous waste. Ask the county recycling office at (717) 485-3938. Call Fulton County Recycling Coordinator at (717) 485-3717.",
+          "sources": [
+            "pa_dep_hhw",
+            "pa_dep_hhw_events"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "No Fulton County hazardous waste collection is posted for aerosols that are not empty. Ask the county recycling office at (717) 485-3938. Call Fulton County Recycling Coordinator at (717) 485-3717.",
+          "sources": [
+            "pa_dep_hhw",
+            "pa_dep_hhw_events"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. No Fulton County hazardous waste collection is posted. DEP treats paint as household hazardous waste. Ask the county recycling office at (717) 485-3938. No Fulton County hazardous waste collection is posted for aerosols that are not empty. Ask the county recycling office at (717) 485-3938. Call Fulton County Recycling Coordinator at (717) 485-3717.",
+          "sources": [
+            "pa_dep_hhw",
+            "pa_dep_hhw_events"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Taylor township's policy for bottles and cans, so it won't guess. Call Fulton County Recycling Coordinator at (717) 485-3717.",
+        "sources": [
+          "pa_dep_coordinators"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Taylor township's policy for fluorescent tubes, so it won't guess. Call Fulton County Recycling Coordinator at (717) 485-3717.",
+          "sources": [
+            "pa_dep_coordinators"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Taylor township's policy for CFLs, so it won't guess. Call Fulton County Recycling Coordinator at (717) 485-3717.",
+          "sources": [
+            "pa_dep_coordinators"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Taylor township's policy for LED and older-style bulbs, so it won't guess. Call Fulton County Recycling Coordinator at (717) 485-3717.",
+          "sources": [
+            "pa_dep_coordinators"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Fulton County Recycling Coordinator at (717) 485-3717.",
+          "sources": [
+            "pa_dep_coordinators"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Taylor township's policy for car tires, so it won't guess. Call Fulton County Recycling Coordinator at (717) 485-3717.",
+        "sources": [
+          "pa_dep_coordinators"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Taylor township's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Fulton County Recycling Coordinator at (717) 485-3717.",
+          "sources": [
+            "pa_dep_coordinators"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Taylor township's policy for large appliances, so it won't guess. Call Fulton County Recycling Coordinator at (717) 485-3717.",
+          "sources": [
+            "pa_dep_coordinators"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Taylor township's policy for scrap metal, so it won't guess. Call Fulton County Recycling Coordinator at (717) 485-3717.",
+          "sources": [
+            "pa_dep_coordinators"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Fulton County Recycling Coordinator at (717) 485-3717.",
+          "sources": [
+            "pa_dep_coordinators"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Taylor township's policy for propane tanks, so it won't guess. Call Fulton County Recycling Coordinator at (717) 485-3717.",
+          "sources": [
+            "pa_dep_coordinators"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Taylor township sends these, so it won't guess. Never put one in the trash or recycling. Call Fulton County Recycling Coordinator at (717) 485-3717.",
+          "sources": [
+            "pa_fulton_recycling"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Fulton County Recycling Coordinator at (717) 485-3717.",
+          "sources": [
+            "pa_dep_coordinators"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "pa_fulton_recycling"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

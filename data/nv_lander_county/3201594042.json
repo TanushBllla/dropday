@@ -1,0 +1,365 @@
+{
+  "region": "Austin area, Lander County, NV",
+  "town": {
+    "name": "Austin area",
+    "county": "Lander County, NV",
+    "geoid": "3201594042",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.landercountynv.org/departments/public_works/index.php, call Lander County Public Works (Bert Ramos) at 775-635-2885.",
+  "sources": {
+    "nv_ndep_where_recycle": {
+      "title": "Nevada Division of Environmental Protection: Where can I recycle (locations by county)",
+      "url": "https://ndep.nv.gov/nevada-recycles/recycle/where-can-i-recycle",
+      "last_checked": "2026-12-15"
+    },
+    "nv_lander_pw": {
+      "title": "Lander County Public Works (office address 50 State Route 305, Battle Mountain; Bert Ramos 775-635-2885, Director 775-635-2190)",
+      "url": "https://www.landercountynv.org/departments/public_works/index.php",
+      "last_checked": "2026-12-15"
+    },
+    "nv_ndep_bm_landfill": {
+      "title": "NDEP permit: Battle Mountain Landfill",
+      "url": "https://ndep.nv.gov/uploads/land-waste-solid-permit-docs/battle-mountain-landfill.pdf",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No household hazardous waste",
+      "detail": "NDEP's county list says Lander County provides no household hazardous waste services.",
+      "source": "nv_ndep_where_recycle"
+    },
+    {
+      "topic": "Recycling drop-offs closed",
+      "detail": "Recycling drop-off facilities are closed until further notice. Scrap metal is collected about twice a year.",
+      "source": "nv_ndep_where_recycle"
+    },
+    {
+      "topic": "Landfill hours unknown",
+      "detail": "No official hours were found for the Battle Mountain landfill or the Austin transfer facility, so no trips are planned. The New Austin landfill is closed to disposal per its NDEP permit; its Austin phone number came only from a directory and is not used.",
+      "source": "nv_ndep_bm_landfill"
+    },
+    {
+      "topic": "Research limits",
+      "detail": "State e-waste, paint, thermostat and bulb policies were not checked beyond the NDEP county page.",
+      "source": "nv_ndep_where_recycle"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Lander County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "nv_ndep_where_recycle"
+    }
+  ],
+  "facilities": {},
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "Nevada's county list names no electronics drop-off for Lander County. Call Lander County Public Works at 775-635-2885 to ask where to take computers and TVs. Call Lander County Public Works (Bert Ramos) at 775-635-2885.",
+        "sources": [
+          "nv_ndep_where_recycle"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "Nevada's county list names no electronics drop-off for Lander County. Call Lander County Public Works at 775-635-2885 to ask where to take computers and TVs. Call Lander County Public Works (Bert Ramos) at 775-635-2885.",
+        "sources": [
+          "nv_ndep_where_recycle"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "The state page does not say where to take plastic bags. Lander County recycling drop-offs are closed until further notice. Call Lander County Public Works (Bert Ramos) at 775-635-2885.",
+        "sources": [
+          "nv_ndep_where_recycle"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "The state's county list says Lander County offers no household hazardous waste services. Call Lander County Public Works at 775-635-2885 before planning a trip. Call Lander County Public Works (Bert Ramos) at 775-635-2885.",
+          "sources": [
+            "nv_ndep_where_recycle"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "home",
+          "why": "No trip needed: the state says latex paint can be dried out (kitty litter speeds it up) and then put in the trash.",
+          "sources": [
+            "nv_ndep_where_recycle"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. The state's county list says Lander County offers no household hazardous waste services. Call Lander County Public Works at 775-635-2885 before planning a trip. No trip needed: the state says latex paint can be dried out (kitty litter speeds it up) and then put in the trash. Call Lander County Public Works (Bert Ramos) at 775-635-2885.",
+          "sources": [
+            "nv_ndep_where_recycle"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "The state says alkaline batteries are hard to recycle and some Batteries Plus stores take them for a fee. It does not say whether they may go in the trash. Call Lander County Public Works (Bert Ramos) at 775-635-2885.",
+          "sources": [
+            "nv_ndep_where_recycle"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "The state points to the Call2Recycle store locator for rechargeable batteries in Nevada. Stores vary, so OneTrip can't pick one for you. Locator: https://www.call2recycle.org/locator/ Call Lander County Public Works (Bert Ramos) at 775-635-2885.",
+          "sources": [
+            "nv_ndep_where_recycle"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "Lander County's state-listed scrap metal collection takes car batteries, but only about twice a year with no dates posted. Call Hoss Disposal or Public Works. Call Lander County Public Works (Bert Ramos) at 775-635-2885.",
+          "sources": [
+            "nv_ndep_where_recycle"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. The state says alkaline batteries are hard to recycle and some Batteries Plus stores take them for a fee. It does not say whether they may go in the trash. The state points to the Call2Recycle store locator for rechargeable batteries in Nevada. Stores vary, so OneTrip can't pick one for you. Locator: https://www.call2recycle.org/locator/ Lander County's state-listed scrap metal collection takes car batteries, but only about twice a year with no dates posted. Call Hoss Disposal or Public Works. Call Lander County Public Works (Bert Ramos) at 775-635-2885.",
+          "sources": [
+            "nv_ndep_where_recycle"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "The state says many auto parts or service stores take used motor oil. Lander County lists no household hazardous waste service. Call Lander County Public Works (Bert Ramos) at 775-635-2885.",
+        "sources": [
+          "nv_ndep_where_recycle"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "The state's county list says Lander County offers no household hazardous waste services. Call Lander County Public Works at 775-635-2885 before planning a trip. Call Lander County Public Works (Bert Ramos) at 775-635-2885.",
+        "sources": [
+          "nv_ndep_where_recycle"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "Neither the state nor the county page covers textiles. Call Lander County Public Works (Bert Ramos) at 775-635-2885.",
+        "sources": [
+          "nv_ndep_where_recycle"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "Neither the state nor the county page covers yard waste. Ask Lander County Public Works. Call Lander County Public Works (Bert Ramos) at 775-635-2885.",
+        "sources": [
+          "nv_ndep_where_recycle"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "nv_ndep_where_recycle"
+        ],
+        "why": "OneTrip couldn't confirm Austin area's curbside pickup for paper and cardboard. Call Lander County Public Works (Bert Ramos) at 775-635-2885."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "Neither the state nor the county page says how to handle empty aerosol cans. Call Lander County Public Works (Bert Ramos) at 775-635-2885.",
+          "sources": [
+            "nv_ndep_where_recycle"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "The state's county list says Lander County offers no household hazardous waste services. Call Lander County Public Works at 775-635-2885 before planning a trip. Call Lander County Public Works (Bert Ramos) at 775-635-2885.",
+          "sources": [
+            "nv_ndep_where_recycle"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "The state's county list says Lander County offers no household hazardous waste services. Call Lander County Public Works at 775-635-2885 before planning a trip. Call Lander County Public Works (Bert Ramos) at 775-635-2885.",
+          "sources": [
+            "nv_ndep_where_recycle"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. The state's county list says Lander County offers no household hazardous waste services. Call Lander County Public Works at 775-635-2885 before planning a trip. Call Lander County Public Works (Bert Ramos) at 775-635-2885.",
+          "sources": [
+            "nv_ndep_where_recycle"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Austin area's policy for bottles and cans, so it won't guess. Call Lander County Public Works (Bert Ramos) at 775-635-2885.",
+        "sources": [
+          "nv_ndep_where_recycle"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Austin area's policy for fluorescent tubes, so it won't guess. Call Lander County Public Works (Bert Ramos) at 775-635-2885.",
+          "sources": [
+            "nv_ndep_where_recycle"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Austin area's policy for CFLs, so it won't guess. Call Lander County Public Works (Bert Ramos) at 775-635-2885.",
+          "sources": [
+            "nv_ndep_where_recycle"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Austin area's policy for LED and older-style bulbs, so it won't guess. Call Lander County Public Works (Bert Ramos) at 775-635-2885.",
+          "sources": [
+            "nv_ndep_where_recycle"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Lander County Public Works (Bert Ramos) at 775-635-2885.",
+          "sources": [
+            "nv_ndep_where_recycle"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Austin area's policy for car tires, so it won't guess. Call Lander County Public Works (Bert Ramos) at 775-635-2885.",
+        "sources": [
+          "nv_ndep_where_recycle"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Austin area's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Lander County Public Works (Bert Ramos) at 775-635-2885.",
+          "sources": [
+            "nv_ndep_where_recycle"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Austin area's policy for large appliances, so it won't guess. Call Lander County Public Works (Bert Ramos) at 775-635-2885.",
+          "sources": [
+            "nv_ndep_where_recycle"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Austin area's policy for scrap metal, so it won't guess. Call Lander County Public Works (Bert Ramos) at 775-635-2885.",
+          "sources": [
+            "nv_ndep_where_recycle"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Lander County Public Works (Bert Ramos) at 775-635-2885.",
+          "sources": [
+            "nv_ndep_where_recycle"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Austin area's policy for propane tanks, so it won't guess. Call Lander County Public Works (Bert Ramos) at 775-635-2885.",
+          "sources": [
+            "nv_ndep_where_recycle"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Austin area sends these, so it won't guess. Never put one in the trash or recycling. Call Lander County Public Works (Bert Ramos) at 775-635-2885.",
+          "sources": [
+            "nv_ndep_where_recycle"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Lander County Public Works (Bert Ramos) at 775-635-2885.",
+          "sources": [
+            "nv_ndep_where_recycle"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "nv_ndep_where_recycle"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

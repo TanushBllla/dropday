@@ -1,0 +1,284 @@
+{
+ "_about": "Benton County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Benton County",
+ "state": "WA",
+ "sources": {
+  "wa_benton_mrwf": {
+   "title": "Benton County Moderate Risk Waste Facility",
+   "url": "https://www.bentoncountywa.gov/services/public_services/solid_waste_recycling/moderate_risk_waste_facility.php",
+   "date": "undated web page, lists 2026 holiday closures (fetched 2026-12-16)"
+  },
+  "wa_benton_hhw": {
+   "title": "Benton County household hazardous waste",
+   "url": "https://www.bentoncountywa.gov/services/public_services/solid_waste_recycling/types_of_waste_how_to_dispose_of_them/household_hazardous_waste.php",
+   "date": "undated web page"
+  },
+  "wa_benton_faq": {
+   "title": "Benton County Solid Waste FAQs",
+   "url": "https://www.bentoncountywa.gov/services/public_services/solid_waste_recycling/faqs.php",
+   "date": "undated web page"
+  },
+  "wa_benton_paint": {
+   "title": "Benton County: Paint",
+   "url": "https://www.bentoncountywa.gov/services/public_services/solid_waste_recycling/types_of_waste_how_to_dispose_of_them/paint.php",
+   "date": "undated web page"
+  },
+  "wa_benton_aerosol": {
+   "title": "Benton County: Aerosol cans",
+   "url": "https://www.bentoncountywa.gov/services/public_services/solid_waste_recycling/types_of_waste_how_to_dispose_of_them/aerosol_cans.php",
+   "date": "undated web page"
+  },
+  "wa_benton_batteries": {
+   "title": "Benton County: Batteries (non-automotive)",
+   "url": "https://www.bentoncountywa.gov/services/public_services/solid_waste_recycling/types_of_waste_how_to_dispose_of_them/batteries_non_automotive.php",
+   "date": "undated web page"
+  },
+  "wa_benton_auto": {
+   "title": "Benton County: Automotive waste",
+   "url": "https://www.bentoncountywa.gov/services/public_services/solid_waste_recycling/types_of_waste_how_to_dispose_of_them/automotive_waste.php",
+   "date": "undated web page"
+  },
+  "wa_benton_electronics": {
+   "title": "Benton County: Electronics",
+   "url": "https://www.bentoncountywa.gov/services/public_services/solid_waste_recycling/types_of_waste_how_to_dispose_of_them/electronics.php",
+   "date": "undated web page"
+  },
+  "wa_benton_paper": {
+   "title": "Benton County: Paper, plastic, metal, grocery bags",
+   "url": "https://www.bentoncountywa.gov/services/public_services/solid_waste_recycling/types_of_waste_how_to_dispose_of_them/paper_plastic_metal_incl_grocery_bags.php",
+   "date": "undated web page"
+  },
+  "wa_ecology_mrw": {
+   "title": "Ecology: Find a household hazardous waste site",
+   "url": "https://ecology.wa.gov/waste-toxics/community-waste-toxics/household-hazardous-waste-mrw/find-a-household-hazardous-waste-site",
+   "date": "undated web page (fetched 2026-12-16)"
+  },
+  "wa_ecology_ecycle": {
+   "title": "Ecology: Electronics, E-Cycle Washington",
+   "url": "https://ecology.wa.gov/waste-toxics/reducing-recycling-waste/our-recycling-programs/electronics-e-cycle",
+   "date": "undated web page (fetched 2026-12-16)"
+  }
+ },
+ "facilities": {
+  "benton_mrwf": {
+   "name": "Benton County Moderate Risk Waste Facility",
+   "address": "1709 S Ely St, Kennewick, WA",
+   "where": "County public works facility in Kennewick. Ecology's list calls it a Richland site, but the county page gives the Kennewick address.",
+   "phone": "509-786-5611",
+   "sources": [
+    "wa_benton_mrwf",
+    "wa_benton_faq",
+    "wa_ecology_mrw"
+   ],
+   "regular_hours": {
+    "Tue": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ],
+    "Wed": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ],
+    "Thu": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ],
+    "Fri": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Also open the 3rd Saturday of each month, 8:00 a.m. to noon.",
+    "Drop-off may pause while staff load waste for transport.",
+    "Hours can change at the Public Works Manager's discretion."
+   ],
+   "closures": [
+    "2026-12-24",
+    "2026-12-25"
+   ],
+   "closures_checked": true,
+   "eligibility_known": true,
+   "eligibility": [
+    "The county page says it is open for public customer disposal and does not name a residency rule. The county FAQ says each county runs its own program for its own residents, so Franklin County residents are sent to Franklin County's program. Amounts are limited; see the county's full accepted list."
+   ],
+   "prep": [
+    "The county does NOT accept alkaline, lithium-ion or lithium metal batteries, e-cigs, appliances, medicines, needles, compressed cylinders, ammunition or fireworks here."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "verify",
+   "facility": null,
+   "why": "Washington's free E-Cycle program takes TVs, computers, laptops and monitors. The county lists private sites, Clayton Ward Recycling Centers and Horn Rapids Landfill in Richland, but no weekly hours are posted for them. Call first or use the E-Cycle locator at ecyclewa.org or 1-800-RECYCLE.",
+   "sources": [
+    "wa_benton_electronics",
+    "wa_ecology_ecycle"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county says most grocery stores have bag recycling bins near the entrance, and no purchase is needed. Hours depend on the store.",
+   "sources": [
+    "wa_benton_paper"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county's pages do not say where to take clothes or textiles. Ask your waste hauler or the county at 509-786-5611.",
+   "sources": [
+    "wa_benton_faq"
+   ]
+  },
+  "yard_waste": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county pages we read do not list a yard waste drop-off. Ask your waste hauler or city, or call 509-786-5611.",
+   "sources": [
+    "wa_benton_faq"
+   ]
+  },
+  "paint_oil": {
+   "route": "facility",
+   "facility": "benton_mrwf",
+   "why": "The county facility takes paints, varnishes and stains. The county also says PaintCare takes oil-based paint free at its drop-off sites.",
+   "sources": [
+    "wa_benton_mrwf",
+    "wa_benton_paint"
+   ]
+  },
+  "paint_latex": {
+   "route": "home",
+   "facility": null,
+   "why": "The county says latex, acrylic and water-based paint can be dried out (remove the lid, add cat litter or sawdust) and then put in your regular trash. Oil-based paint should never go in the trash, even dry.",
+   "sources": [
+    "wa_benton_paint"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county facility does not accept alkaline batteries. The county only points to a mail-in program (Battery Solutions) and does not say they can go in the trash.",
+   "sources": [
+    "wa_benton_mrwf",
+    "wa_benton_batteries"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county facility does not accept lithium-ion batteries. The county says rechargeable batteries can be recycled at Batteries Plus, 321 N Columbia Center Blvd, Kennewick, 509-783-3400. Call for hours.",
+   "sources": [
+    "wa_benton_mrwf",
+    "wa_benton_batteries"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county lists Horn Rapids Landfill in Richland (proof of residency needed), AutoZone and Batteries Plus for car batteries. No weekly hours are posted, so call first: Horn Rapids 509-942-7700.",
+   "sources": [
+    "wa_benton_auto"
+   ]
+  },
+  "motor_oil": {
+   "route": "facility",
+   "facility": "benton_mrwf",
+   "why": "The county facility lists used oil, antifreeze and brake fluid as accepted. The county also lists drop-off at Horn Rapids Landfill, auto parts stores and two county collection sites (limit 5 gallons).",
+   "sources": [
+    "wa_benton_mrwf",
+    "wa_benton_auto"
+   ]
+  },
+  "household_chemicals": {
+   "route": "facility",
+   "facility": "benton_mrwf",
+   "why": "The county facility accepts pesticides, herbicides, cleaners, solvents, acids and oxidizers. Washington law bars hazardous waste from the garbage, and amounts are limited.",
+   "sources": [
+    "wa_benton_mrwf",
+    "wa_benton_hhw"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "home",
+   "facility": null,
+   "why": "The county says a completely empty aerosol can may go in your regular household trash. Follow any label instructions first.",
+   "sources": [
+    "wa_benton_aerosol"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county says latex or water-based spray paint can be fully emptied outside and then trashed. A can that still has product is hazardous waste. The county list does not name aerosols, so call 509-786-5611 before a trip.",
+   "sources": [
+    "wa_benton_paint",
+    "wa_benton_aerosol",
+    "wa_benton_mrwf"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county says a can that is not empty is hazardous waste if you cannot safely use it up. Its facility list does not name aerosols, so call 509-786-5611 before a trip.",
+   "sources": [
+    "wa_benton_aerosol",
+    "wa_benton_mrwf"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county says Kennewick (Waste Management) and Richland have curbside recycling. Other areas use drop boxes in town parking lots, listed on the county page.",
+   "sources": [
+    "wa_benton_faq",
+    "wa_benton_paper"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "No 2027 event dates",
+   "detail": "The county FAQ says no household hazardous waste collection events are planned at this time.",
+   "source": "wa_benton_faq"
+  },
+  {
+   "topic": "Closures posted only for 2026",
+   "detail": "The county lists closures through Dec 24-25, 2026. No 2027 closure dates are posted.",
+   "source": "wa_benton_mrwf"
+  },
+  {
+   "topic": "Horn Rapids Landfill hours unknown",
+   "detail": "The Richland city page for Horn Rapids Landfill returned 403 (blocked), so its hours were not read. The county says it takes car batteries and antifreeze with proof of residency.",
+   "source": "wa_benton_auto"
+  },
+  {
+   "topic": "Facility address",
+   "detail": "Ecology lists the county facility as in Richland; the county page says 1709 S Ely St, Kennewick.",
+   "source": "wa_benton_mrwf"
+  }
+ ],
+ "contact": {
+  "name": "Benton County Solid Waste & Recycling",
+  "phone": "509-786-5611",
+  "url": "https://www.bentoncountywa.gov/services/public_services/solid_waste_recycling/index.php"
+ },
+ "directory": {
+  "title": "Ecology: Find a household hazardous waste site",
+  "url": "https://ecology.wa.gov/waste-toxics/community-waste-toxics/household-hazardous-waste-mrw/find-a-household-hazardous-waste-site",
+  "agency": "Washington Department of Ecology"
+ },
+ "unverified": "Not checked: Horn Rapids Landfill hours (Richland site returned 403), whether Washington bans electronics or bulbs from the trash (the Ecology E-Cycle page does not say), the county's full accepted-materials list and quantity limits, yard waste, textiles, the PaintCare site list, and whether the county facility asks for proof of residency. County footer number 509-786-5710 is the general county line, not Solid Waste.",
+ "layer_only": true
+}

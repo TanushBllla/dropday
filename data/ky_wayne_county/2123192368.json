@@ -1,0 +1,405 @@
+{
+  "region": "Monticello area, Wayne County, KY",
+  "town": {
+    "name": "Monticello area",
+    "county": "Wayne County, KY",
+    "geoid": "2123192368",
+    "area": true
+  },
+  "fallback_contact": "Check https://waynecounty.ky.gov/services/Pages/sw.aspx, call Wayne County Solid Waste Coordinator (Chad Hancock) at (606) 307-5065.",
+  "sources": {
+    "ky_wayne_sw": {
+      "title": "Wayne County Solid Waste page",
+      "url": "https://waynecounty.ky.gov/services/Pages/sw.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "ky_eec_coord": {
+      "title": "Kentucky Solid Waste Coordinators list",
+      "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/Documents/Solid%20Waste%20Coordinators.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "ky_eec_escrap": {
+      "title": "Electronics Recycling (KY Energy and Environment Cabinet)",
+      "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Pages/electronics-recycling.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "ky_eec_escrap_laws": {
+      "title": "E-Scrap Laws (KY Energy and Environment Cabinet)",
+      "url": "https://eec.ky.gov/environmental-protection/waste/recycling-and-local-assistance/recycling/pages/e-scrap-laws.aspx",
+      "last_checked": "2026-12-15"
+    },
+    "ky_eec_paint": {
+      "title": "Paint disposal fact sheet",
+      "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/Fact%20Sheets/Paintdisposalfactsheet.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "ky_eec_uw": {
+      "title": "The Universal Waste Rule fact sheet",
+      "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/Fact%20Sheets/Universalwastefactsheet.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "ky_eec_oil": {
+      "title": "Disposal of antifreeze and used oil fact sheet",
+      "url": "https://eec.ky.gov/Environmental-Protection/Waste/recycling-and-local-assistance/recycling/Documents/Disposal%20of%20antifreeze%20and%20used%20oil.pdf",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "No hours posted",
+      "detail": "The county page posts no hours or addresses for its recycling drop-box trailers or Industrial Park recycling center, so no item is routed to a facility.",
+      "source": "ky_wayne_sw"
+    },
+    {
+      "topic": "County page may be dated",
+      "detail": "The county page is undated and its footer shows 2022. Confirm everything by phone.",
+      "source": "ky_wayne_sw"
+    },
+    {
+      "topic": "White goods",
+      "detail": "Iron Man Recycling on W. Hwy 90, (606) 340-8198, takes stoves, refrigerators, washers, dryers and large metal items free for Wayne County residents. The county will schedule pickup via (606) 348-4241 or solidwaste@wcfiscalcourt.com.",
+      "source": "ky_wayne_sw"
+    },
+    {
+      "topic": "Items the county cannot accept",
+      "detail": "The county page lists tires, chemicals, batteries, household garbage, yard waste, construction and demolition materials, ride-on toys and large wooden items as items it cannot accept. The list sits in the white goods section, so it may not cover the recycling drop-boxes. Ask the coordinator.",
+      "source": "ky_wayne_sw"
+    },
+    {
+      "topic": "Cardinal Sanitation Transfer Station",
+      "detail": "Listed at 448 Danny Flynn Rd., Monticello, KY 42633, (606) 340-9070, with no explanation of its role. The county page gives no hours or resident eligibility.",
+      "source": "ky_wayne_sw"
+    },
+    {
+      "topic": "No statewide paint program",
+      "detail": "No Kentucky paint stewardship program with a drop-off locator was found on the state pages checked.",
+      "source": "ky_eec_paint"
+    },
+    {
+      "topic": "Coordinator office hours",
+      "detail": "The Solid Waste Coordinator's office is at 55 N. Main St., Ste. 103, Monticello, open Monday to Friday, 8 a.m. to 4 p.m. This is an office, not a drop-off site. Call before you go.",
+      "source": "ky_wayne_sw"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Wayne County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "ky_wayne_sw"
+    }
+  ],
+  "facilities": {},
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "Kentucky does not ban household electronics from the trash if your garbage collector and landfill accept them, but the state strongly encourages recycling. The state tells the public to contact the local Solid Waste Coordinator. Call the Wayne County Solid Waste Coordinator, Chad Hancock, at (606) 307-5065 to ask where to take this. Call Wayne County Solid Waste Coordinator (Chad Hancock) at (606) 307-5065.",
+        "sources": [
+          "ky_eec_escrap",
+          "ky_eec_escrap_laws"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "Kentucky does not ban household electronics from the trash if your garbage collector and landfill accept them, but the state strongly encourages recycling. The state tells the public to contact the local Solid Waste Coordinator. Call the Wayne County Solid Waste Coordinator, Chad Hancock, at (606) 307-5065 to ask where to take this. Call Wayne County Solid Waste Coordinator (Chad Hancock) at (606) 307-5065.",
+        "sources": [
+          "ky_eec_escrap",
+          "ky_eec_escrap_laws"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "No official Wayne County or state page says where to take plastic bags. The county recycling list covers plastic bottles only. Call the Wayne County Solid Waste Coordinator, Chad Hancock, at (606) 307-5065 to ask where to take this. Call Wayne County Solid Waste Coordinator (Chad Hancock) at (606) 307-5065.",
+        "sources": [
+          "ky_wayne_sw"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "The state says not to let oil-based paint evaporate and to contact your county Solid Waste Coordinator for the preferred way to handle it. Call the Wayne County Solid Waste Coordinator, Chad Hancock, at (606) 307-5065 to ask where to take this. Call Wayne County Solid Waste Coordinator (Chad Hancock) at (606) 307-5065.",
+          "sources": [
+            "ky_eec_paint",
+            "ky_eec_coord"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "home",
+          "why": "No trip needed: the state says to mix small amounts of latex paint with litter, sand or dry dirt and let it dry outside, away from pets and children. Once solid, set the open can out for garbage pickup. Do not pour it down the drain or on the ground. (State fact sheet dated April 2017.)",
+          "sources": [
+            "ky_eec_paint"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. The state says not to let oil-based paint evaporate and to contact your county Solid Waste Coordinator for the preferred way to handle it. Call the Wayne County Solid Waste Coordinator, Chad Hancock, at (606) 307-5065 to ask where to take this. No trip needed: the state says to mix small amounts of latex paint with litter, sand or dry dirt and let it dry outside, away from pets and children. Once solid, set the open can out for garbage pickup. Do not pour it down the drain or on the ground. (State fact sheet dated April 2017.) Call Wayne County Solid Waste Coordinator (Chad Hancock) at (606) 307-5065.",
+          "sources": [
+            "ky_eec_paint",
+            "ky_eec_coord"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "verify",
+          "why": "No official page found says how to dispose of alkaline batteries. The state fact sheet covers only nickel-cadmium and small sealed lead-acid batteries. Call the Wayne County Solid Waste Coordinator, Chad Hancock, at (606) 307-5065 to ask where to take this. Call Wayne County Solid Waste Coordinator (Chad Hancock) at (606) 307-5065.",
+          "sources": [
+            "ky_eec_uw"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "verify",
+          "why": "The state fact sheet says households may put universal-waste batteries such as nickel-cadmium in the trash, but encourages taking them to a local collection center. It does not mention lithium or button batteries. Stores that take them may exist, but OneTrip cannot pick one for you. Call the Wayne County Solid Waste Coordinator, Chad Hancock, at (606) 307-5065 to ask where to take this. Call Wayne County Solid Waste Coordinator (Chad Hancock) at (606) 307-5065.",
+          "sources": [
+            "ky_eec_uw"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "verify",
+          "why": "No official Wayne County or state page was found for car batteries. The state fact sheet only says households may put small sealed lead-acid batteries in the trash. Call the Wayne County Solid Waste Coordinator, Chad Hancock, at (606) 307-5065 to ask where to take this. Call Wayne County Solid Waste Coordinator (Chad Hancock) at (606) 307-5065.",
+          "sources": [
+            "ky_eec_uw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label on the battery. No official page found says how to dispose of alkaline batteries. The state fact sheet covers only nickel-cadmium and small sealed lead-acid batteries. Call the Wayne County Solid Waste Coordinator, Chad Hancock, at (606) 307-5065 to ask where to take this. The state fact sheet says households may put universal-waste batteries such as nickel-cadmium in the trash, but encourages taking them to a local collection center. It does not mention lithium or button batteries. Stores that take them may exist, but OneTrip cannot pick one for you. Call the Wayne County Solid Waste Coordinator, Chad Hancock, at (606) 307-5065 to ask where to take this. No official Wayne County or state page was found for car batteries. The state fact sheet only says households may put small sealed lead-acid batteries in the trash. Call the Wayne County Solid Waste Coordinator, Chad Hancock, at (606) 307-5065 to ask where to take this. Call Wayne County Solid Waste Coordinator (Chad Hancock) at (606) 307-5065.",
+          "sources": [
+            "ky_eec_uw"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "verify",
+        "why": "The state says dumping used oil is illegal and can bring a fine of up to $1,000. It says to take it in a sealed container to a service station or business collection center. No Wayne County drop-off with posted hours was found. Call the Wayne County Solid Waste Coordinator, Chad Hancock, at (606) 307-5065 to ask where to take this. Call Wayne County Solid Waste Coordinator (Chad Hancock) at (606) 307-5065.",
+        "sources": [
+          "ky_eec_oil",
+          "ky_wayne_sw"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "The county's list of items it cannot accept includes chemicals. No Wayne County household hazardous waste program was found. Call the Wayne County Solid Waste Coordinator, Chad Hancock, at (606) 307-5065 to ask where to take this. Call Wayne County Solid Waste Coordinator (Chad Hancock) at (606) 307-5065.",
+        "sources": [
+          "ky_wayne_sw"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "No official Wayne County or state page lists textiles. Call the Wayne County Solid Waste Coordinator, Chad Hancock, at (606) 307-5065 to ask where to take this. Call Wayne County Solid Waste Coordinator (Chad Hancock) at (606) 307-5065.",
+        "sources": [
+          "ky_wayne_sw"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "verify",
+        "why": "The county's list of items it cannot accept includes yard waste. No other official page was found. Call the Wayne County Solid Waste Coordinator, Chad Hancock, at (606) 307-5065 to ask where to take this. Call Wayne County Solid Waste Coordinator (Chad Hancock) at (606) 307-5065.",
+        "sources": [
+          "ky_wayne_sw"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "ky_wayne_sw"
+        ],
+        "why": "OneTrip couldn't confirm Monticello area's curbside pickup for paper and cardboard. Call Wayne County Solid Waste Coordinator (Chad Hancock) at (606) 307-5065."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "No official Wayne County or state page was found for empty spray cans. Call the Wayne County Solid Waste Coordinator, Chad Hancock, at (606) 307-5065 to ask where to take this. Call Wayne County Solid Waste Coordinator (Chad Hancock) at (606) 307-5065.",
+          "sources": [
+            "ky_wayne_sw"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "No official page was found for spray paint. The county's list of items it cannot accept includes chemicals. Call the Wayne County Solid Waste Coordinator, Chad Hancock, at (606) 307-5065 to ask where to take this. Call Wayne County Solid Waste Coordinator (Chad Hancock) at (606) 307-5065.",
+          "sources": [
+            "ky_wayne_sw"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "No official page was found for other full or part-full spray cans. The county's list of items it cannot accept includes chemicals. Call the Wayne County Solid Waste Coordinator, Chad Hancock, at (606) 307-5065 to ask where to take this. Call Wayne County Solid Waste Coordinator (Chad Hancock) at (606) 307-5065.",
+          "sources": [
+            "ky_wayne_sw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. No official page was found for spray paint. The county's list of items it cannot accept includes chemicals. Call the Wayne County Solid Waste Coordinator, Chad Hancock, at (606) 307-5065 to ask where to take this. No official page was found for other full or part-full spray cans. The county's list of items it cannot accept includes chemicals. Call the Wayne County Solid Waste Coordinator, Chad Hancock, at (606) 307-5065 to ask where to take this. Call Wayne County Solid Waste Coordinator (Chad Hancock) at (606) 307-5065.",
+          "sources": [
+            "ky_wayne_sw"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Monticello area's policy for bottles and cans, so it won't guess. Call Wayne County Solid Waste Coordinator (Chad Hancock) at (606) 307-5065.",
+        "sources": [
+          "ky_eec_coord"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Monticello area's policy for fluorescent tubes, so it won't guess. Call Wayne County Solid Waste Coordinator (Chad Hancock) at (606) 307-5065.",
+          "sources": [
+            "ky_eec_coord"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Monticello area's policy for CFLs, so it won't guess. Call Wayne County Solid Waste Coordinator (Chad Hancock) at (606) 307-5065.",
+          "sources": [
+            "ky_eec_coord"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Monticello area's policy for LED and older-style bulbs, so it won't guess. Call Wayne County Solid Waste Coordinator (Chad Hancock) at (606) 307-5065.",
+          "sources": [
+            "ky_eec_coord"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Wayne County Solid Waste Coordinator (Chad Hancock) at (606) 307-5065.",
+          "sources": [
+            "ky_eec_coord"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Monticello area's policy for car tires, so it won't guess. Call Wayne County Solid Waste Coordinator (Chad Hancock) at (606) 307-5065.",
+        "sources": [
+          "ky_eec_coord"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Monticello area's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Wayne County Solid Waste Coordinator (Chad Hancock) at (606) 307-5065.",
+          "sources": [
+            "ky_eec_coord"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Monticello area's policy for large appliances, so it won't guess. Call Wayne County Solid Waste Coordinator (Chad Hancock) at (606) 307-5065.",
+          "sources": [
+            "ky_eec_coord"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Monticello area's policy for scrap metal, so it won't guess. Call Wayne County Solid Waste Coordinator (Chad Hancock) at (606) 307-5065.",
+          "sources": [
+            "ky_eec_coord"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Wayne County Solid Waste Coordinator (Chad Hancock) at (606) 307-5065.",
+          "sources": [
+            "ky_eec_coord"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Monticello area's policy for propane tanks, so it won't guess. Call Wayne County Solid Waste Coordinator (Chad Hancock) at (606) 307-5065.",
+          "sources": [
+            "ky_eec_coord"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Monticello area sends these, so it won't guess. Never put one in the trash or recycling. Call Wayne County Solid Waste Coordinator (Chad Hancock) at (606) 307-5065.",
+          "sources": [
+            "ky_wayne_sw"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Wayne County Solid Waste Coordinator (Chad Hancock) at (606) 307-5065.",
+          "sources": [
+            "ky_eec_coord"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "ky_wayne_sw"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

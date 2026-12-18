@@ -1,0 +1,274 @@
+{
+ "_about": "Grant County's own sites and policies for every resident, read from official county pages on 2026-12-15 and re-checked by a second reader. Built into each town's rules file by scripts/build_county_rules.py.",
+ "county": "Grant County",
+ "state": "AR",
+ "sources": {
+  "ar_grant_sw": {
+   "title": "Grant County, AR: Solid Waste (county page)",
+   "url": "https://grantcountyar.com/solid-waste/",
+   "date": "undated web page (county site shows 2026 notices)"
+  },
+  "ar_grant_home": {
+   "title": "Grant County, AR home page (holiday closure notices)",
+   "url": "https://grantcountyar.com/",
+   "date": "2026 notices on undated page"
+  },
+  "ar_adeq_rswmd": {
+   "title": "ADEQ Regional Solid Waste Management Districts (Southeast Arkansas RSWMD lists Grant County)",
+   "url": "https://www.adeq.state.ar.us/sw/programs/rswmd.aspx?D_District=Southeast%20Arkansas%20RSWMD",
+   "date": "undated web page"
+  },
+  "ar_sear_recycling": {
+   "title": "Southeast Arkansas Economic Development District: Recycling (district locations) (blocked: site returned a bot check on 2026-12-16; claims from it not confirmed)",
+   "url": "https://www.southeastarkansas.org/recycling",
+   "date": "undated web page"
+  },
+  "ar_adeq_electronics": {
+   "title": "ADEQ Electronics Reuse and Recycling",
+   "url": "https://www.adeq.state.ar.us/poa/recycling/electronics.aspx",
+   "date": "undated web page"
+  },
+  "ar_adeq_ewaste": {
+   "title": "ADEQ E-waste Collection Centers (data search, no Grant County record; data current 2026-12-16)",
+   "url": "https://www.adeq.state.ar.us/poa/recycling/ewaste.aspx?D_County=Grant",
+   "date": "2026-12-16"
+  },
+  "ar_adeq_hhw": {
+   "title": "ADEQ Household Hazardous Waste Collection Centers",
+   "url": "https://www.adeq.state.ar.us/poa/recycling/hazwaste.aspx",
+   "date": "undated web page"
+  }
+ },
+ "facilities": {
+  "ar_grant_solid_waste": {
+   "name": "Grant County Solid Waste",
+   "address": "309 Gatzke Dr, Sheridan, AR 72150",
+   "where": "County solid waste site in Sheridan, the county seat.",
+   "phone": "870-942-2740",
+   "sources": [
+    "ar_grant_sw"
+   ],
+   "regular_hours": {
+    "Mon": [
+     [
+      "07:00",
+      "15:00"
+     ]
+    ],
+    "Tue": [
+     [
+      "07:00",
+      "16:30"
+     ]
+    ],
+    "Wed": [
+     [
+      "07:00",
+      "16:30"
+     ]
+    ],
+    "Thu": [
+     [
+      "07:00",
+      "16:30"
+     ]
+    ],
+    "Fri": [
+     [
+      "07:00",
+      "16:30"
+     ]
+    ],
+    "Sat": [
+     [
+      "07:00",
+      "15:00"
+     ]
+    ]
+   },
+   "schedule_notes": [
+    "Hours from the county page: Mon 7:00-3:00, Tue-Fri 7:00-4:30, Sat 7:00-3:00. Closed Sundays and major holidays.",
+    "The county home page says Grant County offices close Dec 24 and 25, 2026. It does not say if this site follows that, so call first.",
+    "Fees for trash are posted by the county (bagged trash from $3 each). No fee for recycling or electronics is posted."
+   ],
+   "closures": [],
+   "closures_checked": false,
+   "eligibility_known": true,
+   "eligibility": [
+    "The county page sets no residency limit and posts public prices. It does not say in words that every county resident may use it."
+   ],
+   "prep": [
+    "Page lists paper, cardboard, glass and electronics recycling. Call to ask about fees and accepted electronics."
+   ]
+  }
+ },
+ "items": {
+  "electronics": {
+   "route": "facility",
+   "facility": "ar_grant_solid_waste",
+   "why": "Grant County's solid waste page says the county site takes electronic recycling. State law: Arkansas gave DEQ the power to ban e-waste from landfills, but ADEQ says the ban has not been put in place, so residents may trash e-waste unless the local landfill restricts it. The county page lists no fee or item list for electronics, so call first.",
+   "sources": [
+    "ar_grant_sw",
+    "ar_adeq_electronics",
+    "ar_adeq_ewaste"
+   ]
+  },
+  "plastic_bags": {
+   "route": "verify",
+   "facility": null,
+   "why": "The county solid waste page lists paper, cardboard, glass and electronics only, not plastic bags. Call Grant County Solid Waste at 870-942-2740 to ask.",
+   "sources": [
+    "ar_grant_sw"
+   ]
+  },
+  "textiles": {
+   "route": "verify",
+   "facility": null,
+   "why": "No official Grant County or state page found lists textile drop-off. Call Grant County Solid Waste at 870-942-2740 to ask.",
+   "sources": [
+    "ar_grant_sw"
+   ]
+  },
+  "yard_waste": {
+   "route": "verify",
+   "facility": null,
+   "why": "No official Grant County or state page read says where to take yard waste. Call Grant County Solid Waste at 870-942-2740 to ask.",
+   "sources": [
+    "ar_grant_sw"
+   ]
+  },
+  "paint_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "No Grant County or state page found says where to take oil-based paint. Household hazardous waste is not on the county page, and ADEQ's household hazardous waste list has no Grant County site. Call Grant County Solid Waste at 870-942-2740 to ask.",
+   "sources": [
+    "ar_grant_sw",
+    "ar_adeq_hhw"
+   ]
+  },
+  "paint_latex": {
+   "route": "verify",
+   "facility": null,
+   "why": "No official page found says what to do with latex paint. ADEQ's list of household hazardous waste sites has none in Grant County. Call Grant County Solid Waste at 870-942-2740 to ask.",
+   "sources": [
+    "ar_grant_sw",
+    "ar_adeq_hhw"
+   ]
+  },
+  "battery_alkaline": {
+   "route": "verify",
+   "facility": null,
+   "why": "No official page found answers this for Grant County. Call Grant County Solid Waste at 870-942-2740 to ask.",
+   "sources": [
+    "ar_grant_sw"
+   ]
+  },
+  "battery_rechargeable": {
+   "route": "verify",
+   "facility": null,
+   "why": "No official page found lists a rechargeable or lithium battery drop-off in Grant County. ADEQ's e-waste search had no Grant County record. Call Grant County Solid Waste at 870-942-2740 to ask.",
+   "sources": [
+    "ar_grant_sw",
+    "ar_adeq_ewaste"
+   ]
+  },
+  "battery_lead_acid": {
+   "route": "verify",
+   "facility": null,
+   "why": "No official page found lists a car battery drop-off in Grant County. Call Grant County Solid Waste at 870-942-2740 to ask.",
+   "sources": [
+    "ar_grant_sw"
+   ]
+  },
+  "motor_oil": {
+   "route": "verify",
+   "facility": null,
+   "why": "No official page found lists a used motor oil drop-off in Grant County. Call Grant County Solid Waste at 870-942-2740 to ask.",
+   "sources": [
+    "ar_grant_sw"
+   ]
+  },
+  "household_chemicals": {
+   "route": "verify",
+   "facility": null,
+   "why": "ADEQ's household hazardous waste list has no Grant County site, and the county page does not list household chemicals. Call Grant County Solid Waste at 870-942-2740 to ask.",
+   "sources": [
+    "ar_adeq_hhw",
+    "ar_grant_sw"
+   ]
+  },
+  "aerosol_empty": {
+   "route": "verify",
+   "facility": null,
+   "why": "No official page found answers this for Grant County. Call Grant County Solid Waste at 870-942-2740 to ask.",
+   "sources": [
+    "ar_grant_sw"
+   ]
+  },
+  "aerosol_spray_paint": {
+   "route": "verify",
+   "facility": null,
+   "why": "No official page found says where to take spray paint cans that are not empty. ADEQ's household hazardous waste list has no Grant County site. Call Grant County Solid Waste at 870-942-2740 to ask.",
+   "sources": [
+    "ar_grant_sw",
+    "ar_adeq_hhw"
+   ]
+  },
+  "aerosol_other": {
+   "route": "verify",
+   "facility": null,
+   "why": "No official page found says where to take aerosol cans that are not empty. ADEQ's household hazardous waste list has no Grant County site. Call Grant County Solid Waste at 870-942-2740 to ask.",
+   "sources": [
+    "ar_grant_sw",
+    "ar_adeq_hhw"
+   ]
+  },
+  "cardboard_paper": {
+   "route": "facility",
+   "facility": "ar_grant_solid_waste",
+   "why": "The Grant County solid waste page says the county site takes paper and cardboard recycling. The pages read do not describe curbside paper pickup, and no state rule on it was found.",
+   "sources": [
+    "ar_grant_sw"
+   ]
+  }
+ },
+ "flags": [
+  {
+   "topic": "No household hazardous waste site",
+   "detail": "ADEQ's household hazardous waste list has no Grant County site. Jefferson County Recycling Center in Pine Bluff is listed there, but nothing read says Grant County residents may use it.",
+   "source": "ar_adeq_hhw"
+  },
+  {
+   "topic": "No electronics collection record at ADEQ",
+   "detail": "ADEQ's e-waste search found no Grant County records (Goodwill in Pine Bluff is the only one in the district).",
+   "source": "ar_adeq_ewaste"
+  },
+  {
+   "topic": "Undated pages",
+   "detail": "County and district hours are on undated pages. No 2027 event dates or holiday closure list for this site were found.",
+   "source": "ar_grant_sw"
+  },
+  {
+   "topic": "E-waste landfill ban",
+   "detail": "ADEQ says the landfill ban on e-waste authorized in 2010 has not been put in place.",
+   "source": "ar_adeq_electronics"
+  },
+  {
+   "topic": "District site blocked",
+   "detail": "The Southeast Arkansas district recycling page refused automated access (bot check), so it was not used. Only the county page and ADEQ pages are relied on.",
+   "source": "ar_adeq_rswmd"
+  }
+ ],
+ "contact": {
+  "name": "Southeast Arkansas Regional Solid Waste Management District (Patrecia Hargrove)",
+  "phone": "870-536-1971",
+  "url": "https://www.adeq.state.ar.us/sw/programs/rswmd.aspx?D_District=Southeast%20Arkansas%20RSWMD"
+ },
+ "directory": {
+  "title": "Regional Solid Waste Management Districts (ADEQ)",
+  "url": "https://www.adeq.state.ar.us/sw/programs/rswmd.aspx",
+  "agency": "Arkansas Division of Environmental Quality"
+ },
+ "unverified": "Paint, batteries, motor oil, textiles, plastic bags, yard waste, household chemicals and aerosols were not found on any official page read. The district (SEAEDD) site was blocked. Arkansas PaintCare/product stewardship was not checked. Whether Grant County residents may use Jefferson County's hazardous waste site is unknown.",
+ "layer_only": true
+}

@@ -17,6 +17,10 @@ import rules as rl
 SCOPE = "county"
 
 
+# Added 2026-12-15 from each town's own pages, not from the county hazardous waste lists.
+TOWN_BY_TOWN = {"bottles_cans", "light_bulbs", "tires", "metal_appliances", "propane_tank"}
+
+
 def keys_for(item, detail):
     """Which county accept-list keys a confirmed item maps to. [] means it isn't a county hazardous-waste item."""
     detail = detail or ""
@@ -40,12 +44,16 @@ def plannable(program, on):
 def _route(item, detail, program, county, site_ids, source_ids):
     """One item's route at county level. Never routes an item the county's page doesn't list as accepted."""
     if item == "not_supported":
-        return {"type": "none", "why": "OneTrip doesn't have a rule for this item, so it won't guess.", "sources": []}
+        return {"type": "none", "why": "OneTrip doesn't have a policy for this item, so it won't guess.", "sources": []}
     keys = keys_for(item, detail)
+    if item in TOWN_BY_TOWN:
+        return {"type": "verify", "sources": [],
+                "why": "OneTrip checks this item town by town and hasn't checked your town's policy for it. "
+                       "Check your town's policies in Recycle Coach."}
     if not keys:
         return {"type": "verify", "sources": [],
                 "why": "This isn't a county hazardous waste item, so OneTrip doesn't plan it at county level. "
-                       "Check your town's rules in Recycle Coach."}
+                       "Check your town's policies in Recycle Coach."}
     if item == "aerosol_can" and (detail or "").startswith("Spray paint") and "spray_paint" in program["accepts"]:
         keys = ["spray_paint"]                       # the county's list names spray paint itself
     who = program.get("short_name") or county       # the body whose page this is (e.g. SCMUA)
@@ -116,7 +124,7 @@ def county_rules(geoid, base, on):
         "scope": SCOPE,
         "region": f"{pl.town_name(geoid)}, {county}, NJ (county level only)",
         "town": {"name": pl.town_name(geoid), "county": county, "geoid": geoid},
-        "fallback_contact": f"Check your town's rules in Recycle Coach for {county}: {info['recycle_coach_url']}",
+        "fallback_contact": f"Check your town's policies in Recycle Coach for {county}: {info['recycle_coach_url']}",
         "sources": sources, "facilities": facilities, "items": items,
         "holidays": dict(base.get("holidays", {})), "verification_flags": []}
 

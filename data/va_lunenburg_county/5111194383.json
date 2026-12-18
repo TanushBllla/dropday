@@ -1,0 +1,452 @@
+{
+  "region": "Loves Mill district, Lunenburg County, VA",
+  "town": {
+    "name": "Loves Mill district",
+    "county": "Lunenburg County, VA",
+    "geoid": "5111194383",
+    "area": true
+  },
+  "fallback_contact": "Check https://www.lunenburgva.gov/services/waste___recycling/index.php, call Lunenburg County Administration Office at 434-696-2142.",
+  "sources": {
+    "va_lun_solidwaste": {
+      "title": "Lunenburg County Solid Waste (landfill, hours, rules)",
+      "url": "https://www.lunenburgva.gov/services/waste___recycling/index.php",
+      "last_checked": "2026-12-15"
+    },
+    "va_lun_recycling": {
+      "title": "Lunenburg County Recycling (containers and landfill battery bin)",
+      "url": "https://www.lunenburgva.gov/services/waste___recycling/recycling.php",
+      "last_checked": "2026-12-15"
+    },
+    "va_lun_sites": {
+      "title": "Solid Waste Convenience Site Schedules (PDF)",
+      "url": "https://www.lunenburgva.gov/Document%20Center/Service/Waste%20&%20Recycling/SW-Convenience-Site-Schedule.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "va_lun_price": {
+      "title": "Meridian Waste Cash Customer Price Sheet (PDF)",
+      "url": "https://www.lunenburgva.gov/Document%20Center/Service/Waste%20&%20Recycling/Meridian%20Waste%20Customer%20Price%20Sheet.pdf",
+      "last_checked": "2026-12-15"
+    },
+    "loves_mill_district_items_1": {
+      "title": "Loves Mill district: Recycling",
+      "url": "https://www.deq.virginia.gov/get-involved/topics-of-interest/recycling",
+      "last_checked": "2026-12-15"
+    }
+  },
+  "holidays": {
+    "_note": "US federal holiday dates. OneTrip uses them only to warn that a facility's holiday hours aren't published.",
+    "2026-11-26": "Thanksgiving Day",
+    "2026-12-25": "Christmas Day",
+    "2027-01-01": "New Year's Day",
+    "2027-01-18": "Martin Luther King Jr. Day",
+    "2027-02-15": "Presidents' Day"
+  },
+  "verification_flags": [
+    {
+      "topic": "State pages blocked",
+      "detail": "Virginia DEQ pages returned 403, so state law on electronics, paint, mercury and batteries was not checked.",
+      "source": "va_lun_solidwaste"
+    },
+    {
+      "topic": "Undated sources",
+      "detail": "County pages and PDFs show no dates. Holiday closure dates are not listed; holiday hours may vary.",
+      "source": "va_lun_solidwaste"
+    },
+    {
+      "topic": "No curbside",
+      "detail": "County pages list only drop-off sites. Dumpster sites are for residents only; furniture, appliances, stumps, limbs and tires may not go in them.",
+      "source": "va_lun_solidwaste"
+    },
+    {
+      "topic": "Checked 2026-12-16",
+      "detail": "County solid waste page, recycling page, convenience site schedule PDF and landfill price sheet were re-read and match the file. No newer official page found. Virginia DEQ still returns 403.",
+      "source": "va_lun_solidwaste"
+    },
+    {
+      "topic": "How OneTrip reads this town's pages",
+      "detail": "This is a Census area, not a town with its own government. OneTrip plans it from Lunenburg County's statewide sites only; your city or town may also collect some items at the curb.",
+      "source": "va_lun_solidwaste"
+    }
+  ],
+  "facilities": {
+    "lun_landfill": {
+      "name": "Lunenburg Disposal & Recycling Center (landfill)",
+      "address": "45 Landfill Road, Lunenburg, VA 23952",
+      "where": "Run by Meridian Waste for the county. Has the battery bin, waste oil, and a yard waste and scrap area.",
+      "regular_hours": {
+        "Mon": [
+          [
+            "07:00",
+            "16:30"
+          ]
+        ],
+        "Tue": [
+          [
+            "07:00",
+            "16:30"
+          ]
+        ],
+        "Wed": [
+          [
+            "07:00",
+            "16:30"
+          ]
+        ],
+        "Thu": [
+          [
+            "07:00",
+            "16:30"
+          ]
+        ],
+        "Fri": [
+          [
+            "07:00",
+            "16:30"
+          ]
+        ],
+        "Sat": [
+          [
+            "08:00",
+            "12:00"
+          ]
+        ]
+      },
+      "phone": "434-696-2559",
+      "sources": [
+        "va_lun_solidwaste",
+        "va_lun_recycling",
+        "va_lun_price"
+      ],
+      "schedule_notes": [
+        "Holiday hours may vary."
+      ],
+      "closures": [],
+      "closures_checked": false,
+      "eligibility_known": true,
+      "eligibility": [
+        "County residents with a personal vehicle pay nothing. Non-residents pay $48 per ton."
+      ],
+      "prep": [
+        "Call before bringing waste oil because storage is limited.",
+        "Not accepted: TVs, electronics, hazardous waste, liquids, items with Freon."
+      ]
+    }
+  },
+  "items": {
+    "laptop": {
+      "label": "Laptop or Chromebook",
+      "route": {
+        "type": "verify",
+        "why": "The county landfill says it does not accept TVs or electronics. The county pages list no other electronics drop-off. Call County Administration at 434-696-2142. Call Lunenburg County Administration Office at 434-696-2142.",
+        "sources": [
+          "va_lun_price"
+        ]
+      }
+    },
+    "electronics": {
+      "label": "TV, monitor, or other electronics",
+      "route": {
+        "type": "verify",
+        "why": "The county landfill says it does not accept TVs or electronics. The county pages list no other electronics drop-off. Call County Administration at 434-696-2142. Call Lunenburg County Administration Office at 434-696-2142.",
+        "sources": [
+          "va_lun_price"
+        ]
+      }
+    },
+    "plastic_bags": {
+      "label": "Plastic bags",
+      "route": {
+        "type": "verify",
+        "why": "County recycling containers do not take plastic bags. The county does not say where bags go. The county does not list this item, and the state pages were blocked, so check with the county before a trip. Call Lunenburg County Administration Office at 434-696-2142.",
+        "sources": [
+          "va_lun_recycling"
+        ]
+      }
+    },
+    "paint": {
+      "label": "Paint",
+      "question": "What kind of paint is it? Check the label on the can.",
+      "options": {
+        "Oil-based": {
+          "type": "verify",
+          "why": "The landfill does not take hazardous waste or liquids. The county does not list this item, and the state pages were blocked, so check with the county before a trip. Call Lunenburg County Administration Office at 434-696-2142.",
+          "sources": [
+            "va_lun_price"
+          ]
+        },
+        "Latex or water-based": {
+          "type": "verify",
+          "why": "The landfill does not take liquids. The county does not say how to dispose of latex paint. The county does not list this item, and the state pages were blocked, so check with the county before a trip. Call Lunenburg County Administration Office at 434-696-2142.",
+          "sources": [
+            "va_lun_price"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Check the label: 'clean up with soap and water' means latex. The landfill does not take hazardous waste or liquids. The county does not list this item, and the state pages were blocked, so check with the county before a trip. The landfill does not take liquids. The county does not say how to dispose of latex paint. The county does not list this item, and the state pages were blocked, so check with the county before a trip. Call Lunenburg County Administration Office at 434-696-2142.",
+          "sources": [
+            "va_lun_price"
+          ]
+        }
+      }
+    },
+    "battery": {
+      "label": "Battery",
+      "question": "What kind of battery is it?",
+      "options": {
+        "Alkaline (AA, AAA, C, D)": {
+          "type": "facility",
+          "facility": "lun_landfill",
+          "why": "The landfill battery bin takes household batteries (9-volt, AA, AAA, C, D). This is only at the landfill.",
+          "sources": [
+            "va_lun_recycling",
+            "va_lun_solidwaste"
+          ]
+        },
+        "Rechargeable, lithium-ion, or button cell": {
+          "type": "facility",
+          "facility": "lun_landfill",
+          "why": "The landfill battery bin takes rechargeable batteries. This is only at the landfill. The county does not mention lithium or button cells.",
+          "sources": [
+            "va_lun_recycling",
+            "va_lun_solidwaste"
+          ]
+        },
+        "Car, truck, or other lead-acid": {
+          "type": "facility",
+          "facility": "lun_landfill",
+          "why": "The landfill battery bin takes car, golf cart and lawn mower batteries. This is only at the landfill.",
+          "sources": [
+            "va_lun_recycling",
+            "va_lun_solidwaste"
+          ]
+        },
+        "Not sure": {
+          "type": "facility",
+          "facility": "lun_landfill",
+          "why": "The landfill battery bin takes household batteries (9-volt, AA, AAA, C, D). This is only at the landfill.",
+          "sources": [
+            "va_lun_recycling",
+            "va_lun_solidwaste"
+          ]
+        }
+      }
+    },
+    "motor_oil": {
+      "label": "Motor oil or antifreeze",
+      "route": {
+        "type": "facility",
+        "facility": "lun_landfill",
+        "why": "The landfill takes waste oil. Call 434-696-2559 first because storage is limited.",
+        "sources": [
+          "va_lun_recycling",
+          "va_lun_solidwaste"
+        ]
+      }
+    },
+    "household_chemicals": {
+      "label": "Pesticides, pool chemicals, or other household chemicals",
+      "route": {
+        "type": "verify",
+        "why": "The landfill does not accept hazardous waste. The county pages list no household hazardous waste day. Call County Administration at 434-696-2142. Call Lunenburg County Administration Office at 434-696-2142.",
+        "sources": [
+          "va_lun_price"
+        ]
+      }
+    },
+    "textiles": {
+      "label": "Clothes, linens, or other textiles",
+      "route": {
+        "type": "verify",
+        "why": "County recycling containers do not take clothing or fabric. The county does not list this item, and the state pages were blocked, so check with the county before a trip. Call Lunenburg County Administration Office at 434-696-2142.",
+        "sources": [
+          "va_lun_recycling"
+        ]
+      }
+    },
+    "yard_waste": {
+      "label": "Brush or leaves",
+      "route": {
+        "type": "facility",
+        "facility": "lun_landfill",
+        "why": "The landfill accepts vegetation. Stumps and tree limbs may not go in the convenience site dumpsters, so haul them to the landfill. Free for county residents in a personal vehicle.",
+        "sources": [
+          "va_lun_price",
+          "va_lun_solidwaste"
+        ]
+      }
+    },
+    "cardboard_paper": {
+      "label": "Cardboard or paper",
+      "route": {
+        "type": "verify",
+        "sources": [
+          "va_lun_recycling",
+          "va_lun_solidwaste",
+          "va_lun_sites"
+        ],
+        "why": "OneTrip couldn't confirm Loves Mill district's curbside pickup for paper and cardboard. Call Lunenburg County Administration Office at 434-696-2142."
+      }
+    },
+    "aerosol_can": {
+      "label": "Aerosol or spray can",
+      "question": "Is the can empty, and what was in it? Check the label.",
+      "options": {
+        "Empty": {
+          "type": "verify",
+          "why": "The county does not list this item, and the state pages were blocked, so check with the county before a trip. Call Lunenburg County Administration Office at 434-696-2142.",
+          "sources": [
+            "va_lun_solidwaste"
+          ]
+        },
+        "Spray paint, not empty": {
+          "type": "verify",
+          "why": "The landfill does not accept hazardous waste. The county does not list this item, and the state pages were blocked, so check with the county before a trip. Call Lunenburg County Administration Office at 434-696-2142.",
+          "sources": [
+            "va_lun_price"
+          ]
+        },
+        "Something else, not empty": {
+          "type": "verify",
+          "why": "The landfill does not accept hazardous waste. The county does not list this item, and the state pages were blocked, so check with the county before a trip. Call Lunenburg County Administration Office at 434-696-2142.",
+          "sources": [
+            "va_lun_price"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Cans that still hold something go to hazardous waste. The landfill does not accept hazardous waste. The county does not list this item, and the state pages were blocked, so check with the county before a trip. Call Lunenburg County Administration Office at 434-696-2142.",
+          "sources": [
+            "va_lun_price"
+          ]
+        }
+      }
+    },
+    "bottles_cans": {
+      "label": "Bottles, jars, and food or drink cans",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Loves Mill district's policy for bottles and cans, so it won't guess. Call Lunenburg County Administration Office at 434-696-2142.",
+        "sources": [
+          "loves_mill_district_items_1"
+        ]
+      }
+    },
+    "light_bulbs": {
+      "label": "Light bulb",
+      "question": "What kind of bulb is it?",
+      "options": {
+        "Fluorescent tube": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Loves Mill district's policy for fluorescent tubes, so it won't guess. Call Lunenburg County Administration Office at 434-696-2142.",
+          "sources": [
+            "loves_mill_district_items_1"
+          ]
+        },
+        "Compact fluorescent (CFL, the spiral kind)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Loves Mill district's policy for CFLs, so it won't guess. Call Lunenburg County Administration Office at 434-696-2142.",
+          "sources": [
+            "loves_mill_district_items_1"
+          ]
+        },
+        "LED, halogen, or old-style": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Loves Mill district's policy for LED and older-style bulbs, so it won't guess. Call Lunenburg County Administration Office at 434-696-2142.",
+          "sources": [
+            "loves_mill_district_items_1"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Tubes and spiral CFLs contain a little mercury, so keep them out of the trash and recycling until you know where they go. The type is usually printed on the base. Call Lunenburg County Administration Office at 434-696-2142.",
+          "sources": [
+            "loves_mill_district_items_1"
+          ]
+        }
+      }
+    },
+    "tires": {
+      "label": "Car tires",
+      "route": {
+        "type": "verify",
+        "why": "OneTrip couldn't find Loves Mill district's policy for car tires, so it won't guess. Call Lunenburg County Administration Office at 434-696-2142.",
+        "sources": [
+          "loves_mill_district_items_1"
+        ]
+      }
+    },
+    "metal_appliances": {
+      "label": "Scrap metal or large appliance",
+      "question": "What is it?",
+      "options": {
+        "Fridge, freezer, AC, or dehumidifier": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Loves Mill district's policy for fridges, freezers and other cooling appliances, so it won't guess. Call Lunenburg County Administration Office at 434-696-2142.",
+          "sources": [
+            "loves_mill_district_items_1"
+          ]
+        },
+        "Washer, dryer, stove, or dishwasher": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Loves Mill district's policy for large appliances, so it won't guess. Call Lunenburg County Administration Office at 434-696-2142.",
+          "sources": [
+            "loves_mill_district_items_1"
+          ]
+        },
+        "Pipes, pots, tools, or other metal": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Loves Mill district's policy for scrap metal, so it won't guess. Call Lunenburg County Administration Office at 434-696-2142.",
+          "sources": [
+            "loves_mill_district_items_1"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Anything that cools (a fridge, freezer, AC or dehumidifier) holds a gas that must be removed, so it often goes somewhere else. Check the label on the back. Call Lunenburg County Administration Office at 434-696-2142.",
+          "sources": [
+            "loves_mill_district_items_1"
+          ]
+        }
+      }
+    },
+    "propane_tank": {
+      "label": "Propane tank",
+      "question": "What size is it?",
+      "options": {
+        "Grill tank (about 20 pounds)": {
+          "type": "verify",
+          "why": "OneTrip couldn't find Loves Mill district's policy for propane tanks, so it won't guess. Call Lunenburg County Administration Office at 434-696-2142.",
+          "sources": [
+            "loves_mill_district_items_1"
+          ]
+        },
+        "Small camping cylinder": {
+          "type": "verify",
+          "why": "OneTrip doesn't know where Loves Mill district sends these, so it won't guess. Never put one in the trash or recycling. Call Lunenburg County Administration Office at 434-696-2142.",
+          "sources": [
+            "va_lun_solidwaste"
+          ]
+        },
+        "Not sure": {
+          "type": "verify",
+          "why": "Never put a propane tank in the trash or recycling, even if it's empty. Check the size on the label. Call Lunenburg County Administration Office at 434-696-2142.",
+          "sources": [
+            "loves_mill_district_items_1"
+          ]
+        }
+      }
+    },
+    "not_supported": {
+      "label": "Something else (not listed)",
+      "route": {
+        "type": "none",
+        "sources": [
+          "va_lun_solidwaste"
+        ],
+        "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."
+      }
+    }
+  }
+}

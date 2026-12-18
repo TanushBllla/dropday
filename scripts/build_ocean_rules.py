@@ -16,7 +16,8 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from build_burlington_rules import eligibility, slug, usable  # noqa: E402  same town-site rules as Burlington
+import new_items  # noqa: E402
+from build_burlington_rules import add_county_options, add_item_notes, all_closures, closures_known, day_notes, eligibility, slug, usable  # noqa: E402  same town-site rules as Burlington
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
@@ -110,7 +111,7 @@ def county_items(base_items):
     items["plastic_bags"]["route"] = {
         "type": "verify", "sources": ["ocean_bags"],
         "why": "Ocean County says plastic bags and film aren't accepted in curbside recycling, and its recycling centers don't list "
-               "them. Many grocery and big box stores take them back (the county names Stop & Shop). OneTrip has no verified "
+               "them. Many grocery and big box stores take them back (the county names Stop & Shop). OneTrip has no confirmed "
                "drop-off with hours for them."}
     paint = "The county takes latex, oil-based, boat and spray paint at its special waste drop-off (residents only, up to 20 gallons a day)."
     items["paint"]["options"] = {k: fac("county_special", paint, ["ocean_guide_2026", "ocean_paint"]) for k in items["paint"]["options"]}
@@ -146,7 +147,7 @@ def county_items(base_items):
     aer = "The county takes aerosol cans at its special waste drop-off. Never put pressurized cans in your recycling bin."
     items["aerosol_can"]["options"] = {k: fac("county_special", aer, ["ocean_guide_2026"]) for k in items["aerosol_can"]["options"]}
     items["not_supported"]["route"] = {"type": "none", "sources": ["ocean_guide_2026"],
-                                       "why": "OneTrip doesn't have a verified rule for this item yet, so it won't guess."}
+                                       "why": "OneTrip doesn't have a policy for this item yet, so it won't guess."}
     return items
 
 
@@ -158,7 +159,8 @@ def town_address(site, name):
     return addr
 
 
-def build(town, base):
+def build(town, base, recs):
+    new_items.offer(town, recs)
     rules = copy.deepcopy(base)
     name = town["name"]
     rules["region"] = f"{name}, Ocean County, NJ"
@@ -186,8 +188,8 @@ def build(town, base):
         notes = ([f"Hours as published: {site['hours_quote'].strip()}"] if site.get("hours_quote") else []) + list(site.get("schedule_notes") or [])
         facility = {"name": site["name"], "address": town_address(site, name), "where": "" if (site.get("where") or "").split(",")[0] in site["address"] else (site.get("where") or ""),
                     "regular_hours": site["regular_hours"], "phone": site.get("phone"), "sources": [sid], "schedule_notes": notes,
-                    "closures": sorted(site.get("closures") or []), "closures_checked": bool(site.get("closures")),
-                    "eligibility_known": bool(site.get("eligibility_known")), "eligibility": eligibility(site, "website"), "prep": []}
+                    "closures": all_closures(site), "closures_checked": closures_known(site),
+                    "eligibility_known": bool(site.get("eligibility_known")), "eligibility": eligibility(site, "website"), "prep": list(site.get("prep") or []), **day_notes(site)}
         if site.get("closures_note"):
             facility["closures_note"] = site["closures_note"]
         facilities[fid] = facility
@@ -219,8 +221,13 @@ def build(town, base):
         items["battery"]["options"]["Car, truck, or other lead-acid"] = {
             "type": "facility", "facility": fid, "sources": facilities[fid]["sources"],
             "why": f"{name}'s own drop-off takes car batteries. The county's special waste drop-off also takes them."}
-    used = {r["facility"] for info in items.values() for r in (info["options"].values() if "options" in info else [info["route"]])
-            if r["type"] == "facility"}
+    add_item_notes(town, rules, [k for k in rules["sources"] if k.startswith(f"{slug(name)}_source_")][:1])
+    add_county_options(rules, base["items"])
+    rules["facilities"] = facilities
+    new_items.add(rules, "ocean", town["geoid"], recs, stops.get, ask)
+    items = rules["items"]
+    used = {o["facility"] for info in items.values() for r in (info["options"].values() if "options" in info else [info["route"]])
+            for o in [r, *r.get("alternatives", [])] if o["type"] == "facility"}
     rules["facilities"] = {k: v for k, v in facilities.items() if k in used}
     rules["verification_flags"] = flags
     return rules
@@ -234,8 +241,9 @@ def main():
     statewide_path = DATA / "nj" / "statewide.json"
     statewide = json.loads(statewide_path.read_text(encoding="utf-8"))
     verified = {g: f for g, f in statewide["verified_towns"].items() if not f.startswith("ocean/")}
+    recs = new_items.records()
     for town in towns:
-        rules = build(town, base)
+        rules = build(town, base, recs)
         (OUT / f"{town['geoid']}.json").write_text(json.dumps(rules, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
         verified[town["geoid"]] = f"ocean/{town['geoid']}.json"
     statewide["verified_towns"] = verified
